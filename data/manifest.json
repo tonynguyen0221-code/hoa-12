@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 788,
-  "totalImages": 170,
+  "totalQuestions": 863,
+  "totalImages": 174,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -588,6 +588,84 @@
       ],
       "path": "data/lt-dem-nang-cao.json",
       "sizeKB": 397.7
+    },
+    {
+      "id": "ds-nang-cao-03",
+      "title": "Đúng-Sai Nâng Cao – Đề 03",
+      "group": "Chuyên đề nâng cao",
+      "count": 38,
+      "byType": {
+        "mcq": 0,
+        "tf": 38,
+        "sa": 0
+      },
+      "byLevel": {
+        "VDC": 17,
+        "Vận dụng": 21
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine",
+        "Amine – Amino acid – Protein",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng & Quy trình Haber",
+        "Cân bằng hóa học",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Ester – Lipid & Biodiesel",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl",
+        "Hữu cơ & Chuẩn độ",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Pin điện hóa đặc biệt",
+        "Polymer",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-03.json",
+      "sizeKB": 113.9
+    },
+    {
+      "id": "ds-nang-cao-07",
+      "title": "Đúng-Sai Nâng Cao – Đề 07",
+      "group": "Chuyên đề nâng cao",
+      "count": 37,
+      "byType": {
+        "mcq": 0,
+        "tf": 37,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 22,
+        "VDC": 15
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng & Quy trình Haber",
+        "Ester – Lipid",
+        "Liên kết hóa học",
+        "Năng lượng hóa học",
+        "Pin điện hóa đặc biệt",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương hữu cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-07.json",
+      "sizeKB": 100.6
     }
   ]
 }

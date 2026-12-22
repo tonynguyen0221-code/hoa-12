@@ -9,6 +9,7 @@
       wrongIds: [],
       bookmarks: [],
       seenMap: {},       // id -> timestamp (chống lặp câu)
+      antiRepeat: false, // chỉ chống trùng lặp khi người dùng bật
       examHistory: [],   // [{ date, presetLabel, score, maxScore, scale10, p1, p2, p3, durationSec }]
       trapMode: false,
       activeTab: 'chapters',
@@ -26,6 +27,7 @@
         if (Array.isArray(parsed.bookmarks)) state.bookmarks = parsed.bookmarks;
         if (parsed.answered && typeof parsed.answered === 'object') state.answered = parsed.answered;
         if (parsed.seenMap && typeof parsed.seenMap === 'object') state.seenMap = parsed.seenMap;
+        if (typeof parsed.antiRepeat === 'boolean') state.antiRepeat = parsed.antiRepeat;
         if (Array.isArray(parsed.examHistory)) state.examHistory = parsed.examHistory;
         if (Array.isArray(parsed.customQuestions) && parsed.customQuestions.length) {
           state._pendingCustomQuestions = parsed.customQuestions;
@@ -43,6 +45,7 @@
           bookmarks: state.bookmarks,
           answered: state.answered,
           seenMap: state.seenMap,
+          antiRepeat: !!state.antiRepeat,
           examHistory: state.examHistory.slice(0, 30),
           customQuestions,
           dark: document.documentElement.classList.contains('dark')
@@ -612,9 +615,11 @@
         if (!grouped.has(ch)) grouped.set(ch, []);
         grouped.get(ch).push(q);
       });
-      grouped.forEach(arr => {
-        arr.sort((a, b) => (state.seenMap[a.id] || 0) - (state.seenMap[b.id] || 0));
-      });
+      if (state.antiRepeat) {
+        grouped.forEach(arr => {
+          arr.sort((a, b) => (state.seenMap[a.id] || 0) - (state.seenMap[b.id] || 0));
+        });
+      }
       const chapters = shuffle(Array.from(grouped.keys()));
       const picked = [];
       let round = 0;
@@ -835,10 +840,12 @@
         toast('Không có câu hỏi phù hợp với bộ lọc tự chọn!');
         return;
       }
-      // Record seen timestamp immediately to guarantee anti-repeat on next build
-      const now = Date.now();
-      built.items.forEach(it => { state.seenMap[it.q.id] = now; });
-      saveState();
+      // Chỉ ghi nhận lịch sử chống trùng lặp khi người dùng bật chế độ này
+      if (state.antiRepeat) {
+        const now = Date.now();
+        built.items.forEach(it => { state.seenMap[it.q.id] = now; });
+        saveState();
+      }
       updateAntiRepeatBadge();
 
       state.exam = built;
@@ -1226,11 +1233,27 @@
     }
 
     function updateAntiRepeatBadge() {
-      const b = document.getElementById('anti-repeat-badge');
-      if (!b) return;
+      const cb = document.getElementById('opt-anti-repeat');
+      if (cb) cb.checked = !!state.antiRepeat;
       const seenCount = Object.keys(state.seenMap).length;
       const total = state.questions.length;
-      b.textContent = `Chống lặp: đã gặp ${seenCount}/${total} câu`;
+      const b = document.getElementById('anti-repeat-badge');
+      if (b) {
+        if (state.antiRepeat) {
+          b.textContent = `Đang bật • đã gặp ${seenCount}/${total} câu`;
+          b.className = 'text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/40 px-2.5 py-1 rounded-full';
+        } else {
+          b.textContent = seenCount > 0 ? `Đang tắt • lưu ${seenCount} câu` : 'Chống lặp: Đang tắt';
+          b.className = 'text-[11px] font-semibold text-slate-600 dark:text-slate-300 bg-slate-200/70 dark:bg-slate-700/70 px-2.5 py-1 rounded-full';
+        }
+      }
+      const btnTop = document.getElementById('btn-reset-seen');
+      if (btnTop) btnTop.textContent = `Xóa lịch sử chống lặp (${seenCount})`;
+      const btnInline = document.getElementById('btn-clear-seen-inline');
+      if (btnInline) {
+        btnInline.textContent = `Xóa (${seenCount})`;
+        btnInline.classList.toggle('opacity-50', seenCount === 0);
+      }
     }
 
     function renderExamHistory() {
@@ -1499,18 +1522,34 @@
           });
         });
       }
-      const btnResetSeen = document.getElementById('btn-reset-seen');
-      if (btnResetSeen) {
-        btnResetSeen.addEventListener('click', () => {
-          openConfirm('Làm mới lịch sử chống lặp?', 'Đặt lại số câu đã gặp về 0 để hệ thống có thể trộn lại toàn bộ kho câu hỏi.', () => {
-            state.seenMap = {};
-            saveState();
-            updateAntiRepeatBadge();
-            updateCustomPreviewCount();
-            toast('Đã làm mới lịch sử chống lặp!');
-          });
+      const optAntiRepeat = document.getElementById('opt-anti-repeat');
+      if (optAntiRepeat) {
+        optAntiRepeat.checked = !!state.antiRepeat;
+        optAntiRepeat.addEventListener('change', () => {
+          state.antiRepeat = !!optAntiRepeat.checked;
+          saveState();
+          updateAntiRepeatBadge();
+          toast(state.antiRepeat ? 'Đã bật chế độ chống trùng lặp câu hỏi!' : 'Đã tắt chế độ chống trùng lặp câu hỏi.');
         });
       }
+      function handleClearSeen() {
+        const seenCount = Object.keys(state.seenMap).length;
+        if (!seenCount) {
+          toast('Lịch sử chống trùng lặp hiện đang trống (0 câu).');
+          return;
+        }
+        openConfirm('Xóa lịch sử chống trùng lặp?', `Xóa toàn bộ ${seenCount} câu đã lưu về 0 để hệ thống có thể trộn lại từ đầu?`, () => {
+          state.seenMap = {};
+          saveState();
+          updateAntiRepeatBadge();
+          updateCustomPreviewCount();
+          toast('Đã xóa lịch sử chống trùng lặp!');
+        });
+      }
+      const btnResetSeen = document.getElementById('btn-reset-seen');
+      if (btnResetSeen) btnResetSeen.addEventListener('click', handleClearSeen);
+      const btnClearSeenInline = document.getElementById('btn-clear-seen-inline');
+      if (btnClearSeenInline) btnClearSeenInline.addEventListener('click', handleClearSeen);
 
       document.getElementById('btn-start-exam').addEventListener('click', startExam);
       document.getElementById('btn-exam-prev').addEventListener('click', () => {

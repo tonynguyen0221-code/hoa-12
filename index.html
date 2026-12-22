@@ -255,11 +255,11 @@
               </div>
               <div>
                 <h2 class="text-lg sm:text-xl font-bold">Phòng thi thử &amp; Tạo đề tự chọn</h2>
-                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Thang chuẩn Bộ GD&amp;ĐT: P1 (0,25đ) • P2 (0,1 / 0,25 / 0,5 / 1,0đ) • P3 (0,25đ) — Chống lặp &amp; rải đều chương.</p>
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">Thang chuẩn Bộ GD&amp;ĐT: P1 (0,25đ) • P2 (0,1 / 0,25 / 0,5 / 1,0đ) • P3 (0,25đ) — Rải đều chương &amp; tùy chọn chống trùng lặp.</p>
               </div>
             </div>
-            <button id="btn-reset-seen" type="button" class="text-[11px] font-semibold px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-800 dark:hover:text-slate-200 transition">
-              Làm mới lịch sử chống lặp
+            <button id="btn-reset-seen" type="button" class="text-[11px] font-semibold px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:text-red-600 hover:border-red-300 dark:hover:text-red-400 transition">
+              Xóa lịch sử chống lặp (0)
             </button>
           </div>
 
@@ -388,12 +388,23 @@
             </div>
           </div>
 
-          <div class="flex flex-wrap items-center justify-between gap-3 mt-4 mb-4 p-3 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-700/80">
+          <div class="space-y-2.5 mt-4 mb-4 p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/40 border border-slate-200/80 dark:border-slate-700/80">
             <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium cursor-pointer">
               <input id="opt-shuffle-choices" type="checkbox" checked class="rounded accent-blue-600" />
               <span>Trộn luôn vị trí đáp án A/B/C/D <span class="text-xs text-slate-400">(tự bỏ qua câu kiểu "Cả A và B")</span></span>
             </label>
-            <span id="anti-repeat-badge" class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/40 px-2.5 py-1 rounded-full">Chống lặp: sẵn sàng</span>
+            <div class="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200/70 dark:border-slate-700/70">
+              <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium cursor-pointer">
+                <input id="opt-anti-repeat" type="checkbox" class="rounded accent-emerald-600" />
+                <span>Chống trùng lặp câu hỏi <span class="text-xs text-slate-400">(khi bật mới tránh lặp câu đã làm)</span></span>
+              </label>
+              <div class="flex items-center gap-2">
+                <span id="anti-repeat-badge" class="text-[11px] font-semibold text-slate-600 dark:text-slate-300 bg-slate-200/70 dark:bg-slate-700/70 px-2.5 py-1 rounded-full">Chống lặp: Đang tắt</span>
+                <button id="btn-clear-seen-inline" type="button" class="text-[11px] font-semibold px-2.5 py-1 rounded-full border border-rose-200 dark:border-rose-800/70 text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">
+                  Xóa (0)
+                </button>
+              </div>
+            </div>
           </div>
 
           <button id="btn-start-exam" type="button" class="w-full py-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-md transition inline-flex items-center justify-center gap-2">
