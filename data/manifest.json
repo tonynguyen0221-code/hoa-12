@@ -1,0 +1,544 @@
+{
+  "version": "2.0.0",
+  "title": "Hóa Học 12 Studio",
+  "totalQuestions": 594,
+  "totalImages": 116,
+  "banks": [
+    {
+      "id": "chuyen-de-nhiet-hydrocarbon",
+      "title": "Nhiệt hóa học & Hydrocarbon",
+      "group": "Chuyên đề Nhiệt & Hydrocarbon",
+      "count": 42,
+      "byType": {
+        "sa": 20,
+        "mcq": 22
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 16,
+        "VDC": 4
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amino acid & Kết tinh",
+        "Cân bằng & Quy trình Haber",
+        "Ester – Lipid & Biodiesel",
+        "Hydrocarbon & Nhiên liệu",
+        "Nhiệt hóa học – Bình gas"
+      ],
+      "path": "data/chuyen-de-nhiet-hydrocarbon.json",
+      "sizeKB": 52.3
+    },
+    {
+      "id": "chuyen-de-pin-dien-hoa",
+      "title": "Pin điện hóa đặc biệt (P1 & P2)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 36,
+      "byType": {
+        "tf": 23,
+        "sa": 13
+      },
+      "byLevel": {
+        "VDC": 23,
+        "Vận dụng": 11,
+        "Cơ bản": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Pin điện hóa đặc biệt"
+      ],
+      "path": "data/chuyen-de-pin-dien-hoa.json",
+      "sizeKB": 75.5
+    },
+    {
+      "id": "chuyen-de-dien-phan-ma-dien",
+      "title": "Điện phân, Mạ điện & Tinh chế",
+      "group": "Chuyên đề Điện hóa",
+      "count": 55,
+      "byType": {
+        "sa": 28,
+        "tf": 27
+      },
+      "byLevel": {
+        "VDC": 24,
+        "Cơ bản": 13,
+        "Vận dụng": 18
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Pin điện hóa đặc biệt",
+        "Điện phân – Tinh chế – Mạ điện"
+      ],
+      "path": "data/chuyen-de-dien-phan-ma-dien.json",
+      "sizeKB": 79.3
+    },
+    {
+      "id": "de-tong-hop-khac",
+      "title": "Đề luyện tập tổng hợp",
+      "group": "Tổng hợp",
+      "count": 2,
+      "byType": {
+        "sa": 2
+      },
+      "byLevel": {
+        "Cơ bản": 1,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Điện phân – Tinh chế – Mạ điện"
+      ],
+      "path": "data/de-tong-hop-khac.json",
+      "sizeKB": 1.7
+    },
+    {
+      "id": "de-son-dong-1-bn",
+      "title": "THPT Sơn Động số 1 – BN",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "sa": 6,
+        "tf": 4
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 5,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Ester – Lipid & Biodiesel",
+        "Nhận biết & Tổng hợp",
+        "Pin điện hóa đặc biệt",
+        "Polymer",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-son-dong-1-bn.json",
+      "sizeKB": 28.9
+    },
+    {
+      "id": "de-duong-xa-hn",
+      "title": "THPT Dương Xá – HN",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "sa": 6,
+        "tf": 4
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 6,
+        "VDC": 3
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Amino acid & Kết tinh",
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Carboxylic acid & Ester",
+        "Cân bằng & Quy trình Haber",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Hydrocarbon & Nhiên liệu",
+        "Hữu cơ & Chuẩn độ",
+        "Nhiệt hóa học – Bình gas",
+        "Nitrogen – Sulfur",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-duong-xa-hn.json",
+      "sizeKB": 28.7
+    },
+    {
+      "id": "de-han-thuyen-bn",
+      "title": "THPT Hàn Thuyên – BN",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "tf": 4,
+        "sa": 6,
+        "mcq": 18
+      },
+      "byLevel": {
+        "VDC": 2,
+        "Cơ bản": 19,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Cân bằng & Quy trình Haber",
+        "Ester – Lipid",
+        "Hữu cơ & Chuẩn độ",
+        "Nhiệt hóa học",
+        "Pin điện hóa",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-han-thuyen-bn.json",
+      "sizeKB": 25.6
+    },
+    {
+      "id": "de-le-xoay-pt",
+      "title": "THPT Lê Xoay – Phú Thọ",
+      "group": "Đề thi thử",
+      "count": 27,
+      "byType": {
+        "sa": 5,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "VDC": 3,
+        "Cơ bản": 18,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Ester – Lipid",
+        "Nhiệt hóa học",
+        "Nhận biết & Tổng hợp",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-le-xoay-pt.json",
+      "sizeKB": 26.4
+    },
+    {
+      "id": "de-an-thi-hy",
+      "title": "THPT Ân Thi – Hưng Yên",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "Vận dụng": 8,
+        "Cơ bản": 18,
+        "VDC": 2
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Hydrocarbon & Nhiên liệu",
+        "Hữu cơ & Chuẩn độ",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-an-thi-hy.json",
+      "sizeKB": 25.8
+    },
+    {
+      "id": "de-so-bac-ninh-104",
+      "title": "Sở Bắc Ninh Lần 1 (Mã 104)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "Vận dụng": 7,
+        "Cơ bản": 19,
+        "VDC": 2
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Ester – Lipid",
+        "Ester – Lipid & Biodiesel",
+        "Hydrocarbon & Nhiên liệu",
+        "Nhiệt hóa học",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-so-bac-ninh-104.json",
+      "sizeKB": 27.4
+    },
+    {
+      "id": "de-chuyen-son-tay-hn",
+      "title": "Chuyên Sơn Tây – HN (2315)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "tf": 4,
+        "sa": 6,
+        "mcq": 18
+      },
+      "byLevel": {
+        "Vận dụng": 4,
+        "VDC": 3,
+        "Cơ bản": 21
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Cân bằng & Quy trình Haber",
+        "Ester – Lipid",
+        "Hydrocarbon & Nhiên liệu",
+        "Nhiệt hóa học",
+        "Nhiệt hóa học – Bình gas",
+        "Pin điện hóa",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-chuyen-son-tay-hn.json",
+      "sizeKB": 28.5
+    },
+    {
+      "id": "de-luong-tai-2-bn",
+      "title": "THPT Lương Tài số 2 – BN",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "VDC": 3,
+        "Cơ bản": 18,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Carbonyl & Carboxylic acid",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Ester – Lipid & Biodiesel",
+        "Hydrocarbon & Nhiên liệu",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-luong-tai-2-bn.json",
+      "sizeKB": 29.8
+    },
+    {
+      "id": "de-le-van-thinh-bn",
+      "title": "THPT Lê Văn Thịnh – BN (2201)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "Vận dụng": 3,
+        "Cơ bản": 24,
+        "VDC": 1
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Carbohydrate",
+        "Carboxylic acid & Phenol",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl",
+        "Sulfur & Hợp chất",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương Hóa học hữu cơ"
+      ],
+      "path": "data/de-le-van-thinh-bn.json",
+      "sizeKB": 29.1
+    },
+    {
+      "id": "de-cum-bac-ninh-3001",
+      "title": "Cụm THPT Bắc Ninh (3001)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "VDC": 2,
+        "Cơ bản": 1,
+        "Nhận biết": 12,
+        "Thông hiểu": 9,
+        "VD": 4
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử – BTH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Liên kết hóa học",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Năng lượng – Nhiên liệu",
+        "Thí nghiệm hóa học",
+        "Tổng hợp hữu cơ"
+      ],
+      "path": "data/de-cum-bac-ninh-3001.json",
+      "sizeKB": 39.8
+    },
+    {
+      "id": "de-my-hao-hy",
+      "title": "THPT Mỹ Hào – HY (0302)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 8,
+        "VDC": 1
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Carboxylic acid & Phenol",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl",
+        "Năng lượng hóa học",
+        "Polymer",
+        "Sulfur & Hợp chất",
+        "Đại cương Hóa học",
+        "Đại cương Hóa học hữu cơ",
+        "Đại cương kim loại & Pin điện"
+      ],
+      "path": "data/de-my-hao-hy.json",
+      "sizeKB": 33.0
+    },
+    {
+      "id": "de-chuyen-ha-long-0304",
+      "title": "Chuyên Hạ Long (0304)",
+      "group": "Đề thi thử",
+      "count": 53,
+      "byType": {
+        "mcq": 34,
+        "tf": 8,
+        "sa": 11
+      },
+      "byLevel": {
+        "Nhận biết": 33,
+        "Thông hiểu": 13,
+        "VD": 5,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Polymer"
+      ],
+      "path": "data/de-chuyen-ha-long-0304.json",
+      "sizeKB": 54.5
+    },
+    {
+      "id": "lt-co-ban-huu-co-01",
+      "title": "100 Lý thuyết cơ bản (Đề 01)",
+      "group": "Lý thuyết cơ bản",
+      "count": 99,
+      "byType": {
+        "mcq": 99
+      },
+      "byLevel": {
+        "Nhận biết": 63,
+        "Cơ bản": 32,
+        "Vận dụng": 2,
+        "VDC": 2
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Phenol",
+        "Polymer",
+        "Thí nghiệm hóa học"
+      ],
+      "path": "data/lt-co-ban-huu-co-01.json",
+      "sizeKB": 83.6
+    }
+  ]
+}
