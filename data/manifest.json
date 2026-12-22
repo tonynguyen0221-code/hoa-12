@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 594,
-  "totalImages": 116,
+  "totalQuestions": 788,
+  "totalImages": 170,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -539,6 +539,55 @@
       ],
       "path": "data/lt-co-ban-huu-co-01.json",
       "sizeKB": 83.6
+    },
+    {
+      "id": "lt-dem-nang-cao",
+      "title": "200 Câu Lý Thuyết Đếm Nâng Cao",
+      "group": "Chuyên đề Lý thuyết Đếm",
+      "count": 194,
+      "byType": {
+        "mcq": 194
+      },
+      "byLevel": {
+        "Thông hiểu": 101,
+        "Vận dụng": 68,
+        "Nhận biết": 18,
+        "VDC": 7
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Carboxylic acid & Ester",
+        "Cân bằng hóa học",
+        "Cân bằng hóa học & pH",
+        "Cấu tạo nguyên tử – BTH",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hydrocarbon & Nhiên liệu",
+        "Hợp chất Carbonyl",
+        "Liên kết hóa học",
+        "Nhận biết & Tổng hợp",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Năng lượng – Nhiên liệu",
+        "Pin điện hóa",
+        "Polymer",
+        "Thí nghiệm hóa học",
+        "Tổng hợp hữu cơ",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương Hóa học hữu cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/lt-dem-nang-cao.json",
+      "sizeKB": 397.7
     }
   ]
 }
