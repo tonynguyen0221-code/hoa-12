@@ -1,0 +1,1540 @@
+[
+  {
+    "id": "ds03_q1",
+    "grade": "12",
+    "chapter": "Hữu cơ & Chuẩn độ",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q1.webp",
+    "stem": "<p>Vaniline là một dẫn xuất họ phenol – một trong những thành phần dùng để tạo hương vani trong thực phẩm. Một nhóm học sinh xác định độ tinh khiết của vaniline thương mại bằng phương pháp chuẩn độ acid – base: khi chuẩn độ dung dịch chứa đồng thời NaOH và muối của vaniline bằng chỉ thị thymolphthalein và methyl da cam thì dung dịch chuyển từ xanh sang vàng khi NaOH vừa hết, và từ vàng sang đỏ khi muối của vaniline phản ứng vừa hết.</p><p>• <b>Bước 1:</b> Cân 5,050 g vaniline thương mại cho vào bình định mức 500 mL, hòa tan và định mức bằng dung dịch NaOH 0,100 M đến vạch định mức được dung dịch X.<br>• <b>Bước 2:</b> Lấy dung dịch HCl 0,200 M vào burette và 20 mL dung dịch X vào cốc, thêm chỉ thị và chuẩn độ ở 50 °C.<br>• <b>Bước 3:</b> Ghi thể tích HCl khi chuyển xanh → vàng (V<sub>1</sub>) và vàng → đỏ (V<sub>2</sub>) qua 3 lần lặp lại:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td>V<sub>1</sub> (mL)</td><td>3,45</td><td>3,35</td><td>3,40</td></tr><tr><td>V<sub>2</sub> (mL)</td><td>10,1</td><td>9,9</td><td>10,0</td></tr></tbody></table></div><p>Nhóm học sinh đặt giả thuyết: <i>“Dựa vào sự chênh lệch thể tích V<sub>2</sub> với V<sub>1</sub> có thể xác định được hàm lượng vaniline trong mẫu”</i>. Cho công thức cấu tạo của Vaniline như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Hàm lượng vaniline xác định được dựa vào phép chuẩn độ khoảng 99,33%.",
+        "ans": true,
+        "trap": "V<sub>tb1</sub> = 3,40 mL; V<sub>tb2</sub> = 10,0 mL ⇒ V<sub>2</sub> − V<sub>1</sub> = 6,60 mL. n<sub>vaniline (500 mL)</sub> = 0,200 × 6,60×10<sup>-3</sup> × (500/20) = 0,033 mol ⇒ %m = 0,033 × 152 / 5,050 = 99,33%."
+      },
+      {
+        "label": "b",
+        "text": "Biểu thức tính toán hàm lượng vaniline là: %m<sub>vaniline</sub> = [0,200 × (V<sub>tb2</sub> − V<sub>tb1</sub>) / 20] × (500 / 1000) × (152 / 5,0500) × 100%.",
+        "ans": true,
+        "trap": "Công thức chuẩn xác: đổi mL sang L (chia 1000), nhân tỉ lệ bình định mức (500/20), nhân M<sub>vaniline</sub> = 152 (C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>) rồi chia khối lượng mẫu 5,0500 g."
+      },
+      {
+        "label": "c",
+        "text": "Giả thuyết của nhóm học sinh là chính xác.",
+        "ans": true,
+        "trap": "Lượng HCl từ V<sub>1</sub> đến V<sub>2</sub> phản ứng vừa đủ với muối sodium của vaniline theo tỉ lệ 1:1 nên xác định được chính xác hàm lượng vaniline."
+      },
+      {
+        "label": "d",
+        "text": "Tại thời điểm dung dịch chuyển sang đỏ, thành phần chất tan chủ yếu của dung dịch là NaCl và muối sodium của vaniline.",
+        "ans": false,
+        "trap": "Khi chuyển sang màu đỏ, muối sodium của vaniline đã bị HCl đẩy hoàn toàn thành vaniline tự do, nên chất tan chủ yếu là NaCl và vaniline (không còn muối sodium của vaniline)."
+      }
+    ],
+    "hints": [
+      "Vaniline là C<sub>8</sub>H<sub>8</sub>O<sub>3</sub> (M = 152); thể tích HCl trung hòa muối vaniline là V<sub>2</sub> − V<sub>1</sub>."
+    ],
+    "solution": "<b>a) Đúng:</b> V<sub>tb1</sub> = 3,40 mL; V<sub>tb2</sub> = 10,00 mL ⇒ ΔV = 6,60 mL. Số mol vaniline trong 500 mL: n = 0,200 × (6,60/1000) × (500/20) = 0,033 mol ⇒ m = 0,033 × 152 = 5,016 g ⇒ %m = 5,016 / 5,050 × 100% = <b>99,33%</b>.<br><b>b) Đúng:</b> Rút gọn trực tiếp từ bước tính trên với M(C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>) = 152.<br><b>c) Đúng:</b> HCl trung hòa NaOH dư trước (0 → V<sub>1</sub>), sau đó tái tạo vaniline từ muối (V<sub>1</sub> → V<sub>2</sub>) theo tỉ lệ 1:1.<br><b>d) Sai:</b> Tại điểm chuyển sang màu đỏ, muối sodium của vaniline đã phản ứng hết thành vaniline tự do, chất tan gồm NaCl và vaniline."
+  },
+  {
+    "id": "ds03_q2",
+    "grade": "12",
+    "chapter": "Hợp chất Carbonyl",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Khi nói về thuốc thử Tollens, nhận định nào đúng, nhận định nào sai?</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong thuốc thử Tollens, nguyên tử trung tâm là NH<sub>3</sub>.",
+        "ans": false,
+        "trap": "Nguyên tử trung tâm là ion Ag<sup>+</sup>, còn NH<sub>3</sub> là phối tử."
+      },
+      {
+        "label": "b",
+        "text": "Cation cầu nội [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> quyết định tính chất của thuốc thử Tollens.",
+        "ans": true,
+        "trap": "Phức [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> có tính oxi hóa, bị aldehyde khử thành Ag kết tủa tráng bạc."
+      },
+      {
+        "label": "c",
+        "text": "Thuốc thử Tollens thường dùng để phân biệt aldehyde với ketone.",
+        "ans": true,
+        "trap": "Aldehyde cho phản ứng tráng bạc với thuốc thử Tollens, còn ketone thì không."
+      },
+      {
+        "label": "d",
+        "text": "[Ag(NH<sub>3</sub>)<sub>2</sub>]OH là công thức của thuốc thử Tollens.",
+        "ans": true,
+        "trap": "Thuốc thử Tollens là dung dịch phức bạc ammonia có công thức [Ag(NH<sub>3</sub>)<sub>2</sub>]OH."
+      }
+    ],
+    "hints": [
+      "Trong phức [Ag(NH<sub>3</sub>)<sub>2</sub>]OH, Ag<sup>+</sup> là nguyên tử trung tâm, NH<sub>3</sub> là phối tử."
+    ],
+    "solution": "<b>a) Sai:</b> Nguyên tử trung tâm là Ag<sup>+</sup>; NH<sub>3</sub> là phối tử.<br><b>b) Đúng:</b> Ion phức [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> trực tiếp oxi hóa nhóm –CHO thành –COONH<sub>4</sub> và tạo lớp bạc kim loại.<br><b>c) Đúng:</b> Aldehyde tham gia phản ứng tráng gương, ketone không phản ứng.<br><b>d) Đúng:</b> Công thức chuẩn của thuốc thử Tollens là [Ag(NH<sub>3</sub>)<sub>2</sub>]OH."
+  },
+  {
+    "id": "ds03_q3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Tinh bột biến tính (<i>modified starch</i>) là tinh bột được biến đổi bằng phương pháp vật lí, hoá học hoặc enzyme để tăng cường tính chất đặc thù. Tinh bột kháng (<i>resistant starch</i>) là loại tinh bột không bị thuỷ phân ở ruột non mà đi đến và lên men trong ruột già, tạo ra nhiều vi khuẩn tốt, đóng vai trò như chất xơ có lợi cho tiêu hoá.</p><p>Tinh bột kháng xuất hiện tự nhiên trong khoai tây, yến mạch, đu đủ, chuối xanh... Yến mạch, chuối xanh sẽ mất một phần tinh bột kháng khi nấu chín; ngược lại, cơm nguội có hàm lượng tinh bột kháng cao hơn cơm nóng. Ngoài ra, bổ sung enzyme <i>maltogenic amylase</i> vào tinh bột tự nhiên cũng tạo tinh bột kháng do kéo dài thời gian thuỷ phân thành glucose.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chuối xanh, yến mạch, đu đủ, khoai tây có hàm lượng tinh bột kháng cao.",
+        "ans": true,
+        "trap": "Đoạn văn nêu rõ các thực phẩm này chứa tinh bột kháng tự nhiên."
+      },
+      {
+        "label": "b",
+        "text": "Tinh bột kháng do không bị thuỷ phân thành glucose ở ruột non mà lên men trong ruột già nên tạo ra ít năng lượng hơn so với tinh bột bình thường, giúp hạn chế tình trạng béo phì và ổn định lượng đường huyết, hạn chế bệnh đái tháo đường.",
+        "ans": true,
+        "trap": "Không thủy phân nhanh thành glucose ở ruột non nên giảm tăng đường huyết đột ngột và cung cấp ít calo hơn."
+      },
+      {
+        "label": "c",
+        "text": "Tinh bột kháng giúp ruột kết khoẻ mạnh nhờ các vi khuẩn tốt trong ruột già có tác dụng biến tinh bột kháng thành các acid béo chuỗi ngắn. Đây là nguồn năng lượng “ưa thích” của các tế bào ruột kết.",
+        "ans": true,
+        "trap": "Lên men tinh bột kháng tại ruột già tạo các acid béo chuỗi ngắn (như butyrate) nuôi dưỡng tế bào niêm mạc ruột kết."
+      },
+      {
+        "label": "d",
+        "text": "Cách đơn giản để tăng lượng tinh bột kháng trong khẩu phần ăn hằng ngày là để nguội các thực phẩm chứa tinh bột đã được nấu chín như cơm, mì trong tủ lạnh qua đêm hoặc bổ sung thêm men maltogenic amylase vào tinh bột tự nhiên.",
+        "ans": true,
+        "trap": "Quá trình làm nguội (thoái hóa tinh bột) và dùng enzyme maltogenic amylase đều làm tăng hàm lượng tinh bột kháng."
+      }
+    ],
+    "hints": [
+      "Đọc kỹ dữ kiện đoạn văn về cơ chế tiêu hóa tinh bột kháng ở ruột non/ruột già và cách tạo tinh bột kháng."
+    ],
+    "solution": "<b>a) Đúng:</b> Khoai tây, yến mạch, đu đủ, chuối xanh là các nguồn giàu tinh bột kháng tự nhiên.<br><b>b) Đúng:</b> Không giải phóng glucose ồ ạt ở ruột non nên sinh ít năng lượng hơn và giúp ổn định đường huyết.<br><b>c) Đúng:</b> Hệ vi sinh ruột già lên men tinh bột kháng thành acid béo chuỗi ngắn (SCFA) rất tốt cho tế bào ruột kết.<br><b>d) Đúng:</b> Làm nguội cơm/mì đã nấu chín hoặc xử lí bằng enzyme maltogenic amylase đều làm tăng tinh bột kháng."
+  },
+  {
+    "id": "ds03_q4",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q4.webp",
+    "stem": "<p>DHA (Docosahexaenoic acid) là acid béo rất cần thiết cho sự phát triển trí não, thị giác của con người. Oleic acid rất tốt cho tim mạch và kiểm soát đường huyết. Cho cấu trúc và nhiệt độ nóng chảy của DHA (−44 °C) và oleic acid (14 °C) như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "DHA thuộc nhóm acid béo omega-3.",
+        "ans": true,
+        "trap": "Đếm từ đầu nhóm –CH<sub>3</sub> bên trái: liên kết đôi đầu tiên nằm ở vị trí C3 ⇒ omega-3."
+      },
+      {
+        "label": "b",
+        "text": "Do có tương tác van der Waals mạnh hơn oleic acid, nên DHA có nhiệt độ nóng chảy cao hơn oleic acid.",
+        "ans": false,
+        "trap": "Hình cho thấy t<sub>nc</sub>(DHA) = −44 °C &lt; t<sub>nc</sub>(oleic acid) = 14 °C; do DHA có tới 6 nối đôi cis làm mạch gấp khúc mạnh, đóng gói kém chặt hơn."
+      },
+      {
+        "label": "c",
+        "text": "Phần trăm khối lượng nguyên tố carbon trong DHA là 80,49%.",
+        "ans": true,
+        "trap": "DHA là C<sub>22</sub>H<sub>32</sub>O<sub>2</sub> (M = 328) ⇒ %C = (22 × 12 / 328) × 100% = 80,49%."
+      },
+      {
+        "label": "d",
+        "text": "Phân tử DHA có cấu hình dạng trans.",
+        "ans": false,
+        "trap": "Các nối đôi C=C trong DHA tự nhiên (và trên hình vẽ) đều có cấu hình dạng cis."
+      }
+    ],
+    "hints": [
+      "DHA có 22 nguyên tử C và 6 nối đôi cis ⇒ CTPT C<sub>22</sub>H<sub>32</sub>O<sub>2</sub> (M = 328)."
+    ],
+    "solution": "<b>a) Đúng:</b> Tính từ đầu methyl (–CH<sub>3</sub>), liên kết đôi đầu tiên ở C3 nên DHA là acid béo omega-3.<br><b>b) Sai:</b> Nhiệt độ nóng chảy của DHA (−44 °C) thấp hơn nhiều so với oleic acid (14 °C) vì 6 liên kết đôi cis làm phân tử uốn cong mạnh, tương tác van der Waals giữa các phân tử yếu hơn.<br><b>c) Đúng:</b> CTPT DHA: C<sub>22</sub>H<sub>32</sub>O<sub>2</sub> (M = 328) ⇒ %C = 264/328 × 100% = <b>80,49%</b>.<br><b>d) Sai:</b> Toàn bộ 6 liên kết đôi C=C trong DHA đều có cấu hình dạng <i>cis</i>."
+  },
+  {
+    "id": "ds03_q5",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q5.webp",
+    "stem": "<p>Trong tinh dầu của nhiều loại thảo mộc chứa các alcohol có bậc khác nhau, có mùi thơm dễ chịu nên được dùng phổ biến làm hương liệu, mĩ phẩm. Công thức cấu tạo của geraniol, citronellol, menthol và α-terpineol được cho như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Các hợp chất trên đều thuộc loại alcohol không no, đơn chức.",
+        "ans": false,
+        "trap": "Menthol là alcohol no (vòng cyclohexane không có liên kết đôi C=C)."
+      },
+      {
+        "label": "b",
+        "text": "Độ bất bão hòa trong phân tử citronellol và trong menthol bằng nhau.",
+        "ans": true,
+        "trap": "Citronellol có 1 nối đôi C=C (k = 1); menthol có 1 vòng no (k = 1) ⇒ đều có k = 1 (C<sub>10</sub>H<sub>20</sub>O)."
+      },
+      {
+        "label": "c",
+        "text": "Tên gọi theo danh pháp thay thế của geraniol là 3,7,7-trimethylpenta-2,6-dien-1-ol.",
+        "ans": false,
+        "trap": "Mạch chính của geraniol dài 8C (octa), tên đúng là 3,7-dimethylocta-2,6-dien-1-ol."
+      },
+      {
+        "label": "d",
+        "text": "Phân tử α-terpineol có chứa 10,25% oxygen về khối lượng.",
+        "ans": false,
+        "trap": "α-terpineol có CTPT C<sub>10</sub>H<sub>18</sub>O (M = 154) ⇒ %O = 16 / 154 × 100% = 10,39% ≠ 10,25%."
+      }
+    ],
+    "hints": [
+      "Đếm số C và độ bất bão hòa k (vòng + liên kết π) từ khung carbon trên hình."
+    ],
+    "solution": "<b>a) Sai:</b> Menthol chỉ có vòng no, không có liên kết bội nên là alcohol no, đơn chức, mạch vòng.<br><b>b) Đúng:</b> Citronellol (1 π, 0 vòng) và menthol (0 π, 1 vòng) đều có k = 1, cùng CTPT C<sub>10</sub>H<sub>20</sub>O.<br><b>c) Sai:</b> Mạch chính chứa nhóm –OH dài 8C ⇒ tên thay thế đúng là <b>3,7-dimethylocta-2,6-dien-1-ol</b>.<br><b>d) Sai:</b> α-terpineol có 10C, 1 vòng, 1 nối đôi (k = 2) ⇒ C<sub>10</sub>H<sub>18</sub>O (M = 154) ⇒ %O = 16/154 × 100% = <b>10,39%</b>."
+  },
+  {
+    "id": "ds03_q6",
+    "grade": "12",
+    "chapter": "Điện phân – Tinh chế – Mạ điện",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q6.webp",
+    "stem": "<p>Một nhóm học sinh tiến hành thí nghiệm mạ đồng (Cu) lên chiếc chìa khoá với giả thuyết: <i>“Nồng độ của dung dịch CuSO<sub>4</sub> trước và sau quá trình mạ là không đổi”</i>.</p><p>• <b>Bước 1:</b> Cân khối lượng ban đầu: chìa khoá = 10 g, thanh đồng nguyên chất = 15 g.<br>• <b>Bước 2:</b> Nối chìa khoá và thanh đồng với nguồn điện một chiều rồi nhúng vào cốc dung dịch CuSO<sub>4</sub> như hình vẽ.<br>• <b>Bước 3:</b> Sau 15 phút điện phân, làm khô và cân lại: chìa khoá = 10,32 g, thanh đồng = 14,68 g (hiệu suất 100%).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thanh đồng được nối với cực âm, chiếc chìa khoá được nối với cực dương của nguồn điện.",
+        "ans": false,
+        "trap": "Quan sát hình vẽ và nguyên lí mạ điện: thanh đồng nối cực dương (anode), chìa khóa cần mạ nối cực âm (cathode)."
+      },
+      {
+        "label": "b",
+        "text": "Tại cathode xảy ra quá trình khử ion Cu<sup>2+</sup>, tại anode xảy ra quá trình oxi hoá Cu.",
+        "ans": true,
+        "trap": "Cathode (−): Cu<sup>2+</sup> + 2e → Cu; Anode (+): Cu → Cu<sup>2+</sup> + 2e (anode tan)."
+      },
+      {
+        "label": "c",
+        "text": "Do khối lượng của thanh đồng giảm nên giả thuyết ban đầu của nhóm học sinh là sai.",
+        "ans": false,
+        "trap": "Lượng Cu tan ở anode (0,32 g) bằng đúng lượng Cu<sup>2+</sup> bị khử bám vào chìa khóa (0,32 g) ⇒ nồng độ CuSO<sub>4</sub> không đổi, giả thuyết ĐÚNG."
+      },
+      {
+        "label": "d",
+        "text": "Sau khi mạ xong, độ giảm khối lượng của thanh đồng bằng độ tăng khối lượng của chiếc chìa khoá.",
+        "ans": true,
+        "trap": "Δm<sub>Cu giảm</sub> = 15 − 14,68 = 0,32 g = Δm<sub>chìa khóa tăng</sub> = 10,32 − 10 = 0,32 g."
+      }
+    ],
+    "hints": [
+      "Trong mạ điện với anode tan bằng Cu: lượng Cu tan ra đúng bằng lượng Cu bám vào vật cần mạ."
+    ],
+    "solution": "<b>a) Sai:</b> Vật cần mạ (chìa khoá) phải nối với cực âm (cathode), thanh đồng nguyên chất nối với cực dương (anode).<br><b>b) Đúng:</b> Cathode: Cu<sup>2+</sup> + 2e → Cu (khử); Anode: Cu → Cu<sup>2+</sup> + 2e (oxi hóa).<br><b>c) Sai:</b> Số mol Cu<sup>2+</sup> sinh ra ở anode bằng số mol Cu<sup>2+</sup> bị khử ở cathode nên nồng độ CuSO<sub>4</sub> không đổi ⇒ giả thuyết đúng.<br><b>d) Đúng:</b> Độ giảm của thanh đồng = 15 − 14,68 = 0,32 g; độ tăng của chìa khóa = 10,32 − 10 = 0,32 g."
+  },
+  {
+    "id": "ds03_q7",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Một nhóm học sinh nghiên cứu hệ cân bằng ở 25 °C: 2NO<sub>2</sub>(g, nâu đỏ) ⇌ N<sub>2</sub>O<sub>4</sub>(g, không màu) (*). Dữ liệu thực nghiệm thu được như bảng dưới đây:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thí nghiệm</th><th>C<sub>NO<sub>2</sub></sub> ban đầu (M)</th><th>C<sub>N<sub>2</sub>O<sub>4</sub></sub> ban đầu (M)</th><th>[NO<sub>2</sub>] cân bằng (M)</th><th>[N<sub>2</sub>O<sub>4</sub>] cân bằng (M)</th></tr></thead><tbody><tr><td>1</td><td>0,0000</td><td>0,6700</td><td>0,0547</td><td>0,6430</td></tr><tr><td>2</td><td>0,0500</td><td>0,4460</td><td>0,0457</td><td>0,4480</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Giá trị của biểu thức [NO<sub>2</sub>]<sup>2</sup> / [N<sub>2</sub>O<sub>4</sub>] gọi là hằng số cân bằng K<sub>C</sub> của phản ứng (*) đang nghiên cứu.",
+        "ans": false,
+        "trap": "K<sub>C</sub> = [sản phẩm] / [chất đầu] = [N<sub>2</sub>O<sub>4</sub>] / [NO<sub>2</sub>]<sup>2</sup> (ngược lại)."
+      },
+      {
+        "label": "b",
+        "text": "Hằng số cân bằng K<sub>C</sub> của hai thí nghiệm trên có giá trị bằng nhau (kết quả làm tròn đến hàng đơn vị).",
+        "ans": true,
+        "trap": "TN1: 0,6430 / 0,0547<sup>2</sup> = 214,90 ≈ 215; TN2: 0,4480 / 0,0457<sup>2</sup> = 214,51 ≈ 215."
+      },
+      {
+        "label": "c",
+        "text": "Nếu thực hiện khảo sát cân bằng này ở 70 °C thì giá trị biểu thức [N<sub>2</sub>O<sub>4</sub>] / [NO<sub>2</sub>]<sup>2</sup> của phản ứng không thay đổi.",
+        "ans": false,
+        "trap": "Hằng số cân bằng K<sub>C</sub> phụ thuộc vào nhiệt độ, nên đổi từ 25 °C lên 70 °C thì K<sub>C</sub> thay đổi."
+      },
+      {
+        "label": "d",
+        "text": "Nhóm học sinh ngâm hệ cân bằng trên vào nước đá thấy màu nâu đỏ nhạt màu dần chứng tỏ phản ứng theo chiều thuận có Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> &gt; 0.",
+        "ans": false,
+        "trap": "Giảm nhiệt độ làm màu nâu đỏ nhạt dần ⇒ cân bằng chuyển dịch theo chiều thuận (tạo N<sub>2</sub>O<sub>4</sub> không màu) ⇒ chiều thuận tỏa nhiệt (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> &lt; 0)."
+      }
+    ],
+    "hints": [
+      "K<sub>C</sub> = [N<sub>2</sub>O<sub>4</sub>] / [NO<sub>2</sub>]<sup>2</sup>; chỉ phụ thuộc vào nhiệt độ và bản chất phản ứng."
+    ],
+    "solution": "<b>a) Sai:</b> Biểu thức đúng là K<sub>C</sub> = [N<sub>2</sub>O<sub>4</sub>] / [NO<sub>2</sub>]<sup>2</sup>.<br><b>b) Đúng:</b> TN1: K<sub>C</sub> = 0,6430 / 0,0547<sup>2</sup> ≈ 215; TN2: K<sub>C</sub> = 0,4480 / 0,0457<sup>2</sup> ≈ 215 (cùng ở 25 °C).<br><b>c) Sai:</b> Khi thay đổi nhiệt độ (25 °C → 70 °C), giá trị K<sub>C</sub> thay đổi.<br><b>d) Sai:</b> Hạ nhiệt độ (ngâm nước đá) làm cân bằng chuyển dịch theo chiều thuận (tỏa nhiệt) ⇒ Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> &lt; 0."
+  },
+  {
+    "id": "ds03_q8",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Cho các quá trình tạo phức chất bát diện sau:</p><p>(1) Fe<sup>3+</sup> + 6H<sub>2</sub>O ⇌ [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup>(aq)<br>(2) [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> + SCN<sup>-</sup> ⇌ [Fe(OH<sub>2</sub>)<sub>5</sub>(SCN)]<sup>2+</sup> + H<sub>2</sub>O; K<sub>C</sub> = 1,4×10<sup>2</sup><br>(3) [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> + F<sup>-</sup> ⇌ [Fe(OH<sub>2</sub>)<sub>5</sub>F]<sup>2+</sup> + H<sub>2</sub>O; K<sub>C</sub> = 2,0×10<sup>5</sup></p><p>Biết dung dịch [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> màu vàng nâu, [Fe(OH<sub>2</sub>)<sub>5</sub>(SCN)]<sup>2+</sup> màu đỏ, còn [Fe(OH<sub>2</sub>)<sub>5</sub>F]<sup>2+</sup>, SCN<sup>-</sup> và F<sup>-</sup> đều không màu. K<sub>C</sub> càng lớn, phức chất tạo ra càng bền.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong các quá trình (1), (2) và (3), mỗi phân tử H<sub>2</sub>O hoặc anion SCN<sup>-</sup> hay anion F<sup>-</sup> đều sử dụng số cặp electron hoá trị riêng như nhau để cho vào orbital trống của cation Fe<sup>3+</sup>.",
+        "ans": true,
+        "trap": "H<sub>2</sub>O, SCN<sup>-</sup>, F<sup>-</sup> đều là phối tử đơn càng, mỗi phối tử cho đúng 1 cặp electron hóa trị riêng tạo 1 liên kết cho – nhận với Fe<sup>3+</sup>."
+      },
+      {
+        "label": "b",
+        "text": "[Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> là phức chất aqua của ion kim loại chuyển tiếp.",
+        "ans": true,
+        "trap": "Fe là kim loại chuyển tiếp dãy thứ nhất; phức chỉ gồm phối tử H<sub>2</sub>O gọi là phức chất aqua."
+      },
+      {
+        "label": "c",
+        "text": "So với anion F<sup>-</sup>, anion SCN<sup>-</sup> dễ thay thế phối tử H<sub>2</sub>O trong [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> hơn.",
+        "ans": false,
+        "trap": "K<sub>C(3)</sub> = 2,0×10<sup>5</sup> &gt; K<sub>C(2)</sub> = 1,4×10<sup>2</sup> ⇒ F<sup>-</sup> thay thế H<sub>2</sub>O dễ hơn nhiều so với SCN<sup>-</sup>."
+      },
+      {
+        "label": "d",
+        "text": "Khi cho từ từ dung dịch KSCN vào dung dịch ở quá trình (3) thì dung dịch này sẽ có màu đỏ.",
+        "ans": false,
+        "trap": "Phức [Fe(OH<sub>2</sub>)<sub>5</sub>F]<sup>2+</sup> bền hơn rất nhiều (K<sub>C</sub> lớn hơn >1000 lần) nên SCN<sup>-</sup> không đẩy được F<sup>-</sup> ra khỏi phức để tạo màu đỏ (ngược lại, thêm KF vào phức đỏ sẽ làm mất màu đỏ)."
+      }
+    ],
+    "hints": [
+      "So sánh K<sub>C</sub>: 2,0×10<sup>5</sup> lớn hơn 1,4×10<sup>2</sup> hơn 1400 lần nên phức với F<sup>-</sup> bền hơn nhiều."
+    ],
+    "solution": "<b>a) Đúng:</b> Cả H<sub>2</sub>O, SCN<sup>-</sup> và F<sup>-</sup> đều là phối tử đơn càng (cho 1 cặp electron riêng vào orbital trống của Fe<sup>3+</sup>).<br><b>b) Đúng:</b> [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> là phức chất aqua của ion kim loại chuyển tiếp Fe<sup>3+</sup>.<br><b>c) Sai:</b> Vì K<sub>C(3)</sub> = 2,0×10<sup>5</sup> &gt;&gt; K<sub>C(2)</sub> = 1,4×10<sup>2</sup> nên F<sup>-</sup> thay thế H<sub>2</sub>O dễ hơn SCN<sup>-</sup>.<br><b>d) Sai:</b> Phức [Fe(OH<sub>2</sub>)<sub>5</sub>F]<sup>2+</sup> rất bền, SCN<sup>-</sup> không thể thay thế F<sup>-</sup> nên dung dịch không chuyển màu đỏ."
+  },
+  {
+    "id": "ds03_q9",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q9.webp",
+    "stem": "<p>Trong công nghiệp, ammonia được tổng hợp theo phương trình: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) (1). Sự phụ thuộc của hiệu suất phản ứng tổng hợp ammonia vào áp suất và nhiệt độ được thể hiện ở giản đồ bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng (1) thực hiện ở nhiệt độ cao nên là phản ứng thu nhiệt.",
+        "ans": false,
+        "trap": "Đồ thị cho thấy khi tăng nhiệt độ (350 °C → 550 °C) hiệu suất giảm ⇒ chiều thuận tỏa nhiệt (Δ<sub>r</sub>H &lt; 0); cần đun nóng chỉ để tăng tốc độ phản ứng."
+      },
+      {
+        "label": "b",
+        "text": "Hiệu suất của phản ứng ở 500 °C, 300 atm cao hơn hiệu suất ở 450 °C, 200 atm.",
+        "ans": false,
+        "trap": "Tra đồ thị: ở 500 °C, 300 atm hiệu suất ~31%, còn ở 450 °C, 200 atm hiệu suất ~36% (cao hơn)."
+      },
+      {
+        "label": "c",
+        "text": "Ở nhiệt độ 500 °C, 250 atm, 2 mol N<sub>2</sub> tác dụng với 3 mol H<sub>2</sub> thu được 0,6 mol NH<sub>3</sub>.",
+        "ans": true,
+        "trap": "Tại 500 °C, 250 atm: H ≈ 30%. H<sub>2</sub> hết trước (3/3 &lt; 2/1) ⇒ n<sub>NH<sub>3</sub></sub> = (2/3)×3×30% = 0,6 mol."
+      },
+      {
+        "label": "d",
+        "text": "Khi tăng áp suất thì cân bằng của phản ứng (1) chuyển dịch theo chiều thuận.",
+        "ans": true,
+        "trap": "Số mol khí giảm (4 mol → 2 mol) nên tăng áp suất làm cân bằng chuyển dịch theo chiều thuận (hiệu suất tăng trên đồ thị)."
+      }
+    ],
+    "hints": [
+      "Đọc đúng tung độ hiệu suất theo đường nhiệt độ 450 °C và 500 °C; chú ý H<sub>2</sub> là chất hết trước ở ý c."
+    ],
+    "solution": "<b>a) Sai:</b> Tăng nhiệt độ làm giảm hiệu suất ⇒ phản ứng thuận tỏa nhiệt (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = −91,8 kJ &lt; 0).<br><b>b) Sai:</b> Trên đồ thị, ở (500 °C; 300 atm) hiệu suất ≈ 31% &lt; ở (450 °C; 200 atm) hiệu suất ≈ 36%.<br><b>c) Đúng:</b> Ở (500 °C; 250 atm) hiệu suất ≈ 30%. Vì n<sub>N<sub>2</sub></sub>/1 = 2 &gt; n<sub>H<sub>2</sub></sub>/3 = 1 nên tính theo H<sub>2</sub>: n<sub>NH<sub>3</sub></sub> = 2 × 0,30 = <b>0,6 mol</b>.<br><b>d) Đúng:</b> Chiều thuận làm giảm số mol khí (4 → 2) nên tăng áp suất đẩy cân bằng sang chiều thuận."
+  },
+  {
+    "id": "ds03_q10",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Nghiên cứu mối liên hệ giữa sự hình thành thạch nhũ và nguồn gốc CO<sub>2</sub> tại Vườn Quốc gia Phong Nha – Kẻ Bàng sử dụng phân tích đồng vị δ<sup>13</sup>C (‰ VPDB):</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Nguồn</th><th>Giá trị δ<sup>13</sup>C (‰ VPDB)</th></tr></thead><tbody><tr><td>Carbon vô cơ (đá vôi, trầm tích biển)</td><td>~0‰ đến +2‰</td></tr><tr><td>Carbon hữu cơ (thực vật, CO<sub>2</sub> sinh học)</td><td>−10‰ đến −30‰</td></tr><tr><td>CO<sub>2</sub> khí quyển</td><td>khoảng −7‰ đến −8‰</td></tr></tbody></table></div><p>Kết quả phân tích mẫu thạch nhũ và đá gốc (‰ VPDB): Đá gốc tại Cửa hang Thiên Đường (−0,47‰), Giữa động Phong Nha (−10,96‰ — mẫu thạch nhũ), Cuối hang Tiên Sơn (−9,94‰ — mẫu thạch nhũ).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phương trình Ca(HCO<sub>3</sub>)<sub>2</sub> ⇌ CaCO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O có thể được sử dụng để giải thích vấn đề hình thành thạch nhũ trong hang động.",
+        "ans": true,
+        "trap": "Sự phân hủy Ca(HCO<sub>3</sub>)<sub>2</sub> tạo kết tủa CaCO<sub>3</sub> tích tụ lâu năm tạo nên thạch nhũ."
+      },
+      {
+        "label": "b",
+        "text": "Tăng khí CO<sub>2</sub> do các hoạt động du lịch sẽ làm giảm khả năng kết tủa tạo thạch nhũ nên cần có biện pháp để phát triển du lịch bền vững tại Phong Nha – Kẻ Bàng.",
+        "ans": true,
+        "trap": "Tăng [CO<sub>2</sub>] làm cân bằng chuyển dịch theo chiều nghịch (hòa tan CaCO<sub>3</sub>), ức chế tạo thạch nhũ."
+      },
+      {
+        "label": "c",
+        "text": "Một giả thuyết phù hợp với mục tiêu của nghiên cứu trên là: “Nếu môi trường hang động có nhiều nguồn làm tăng CO<sub>2</sub> sinh học (như hô hấp của thảm thực vật bề mặt và du khách tham quan) thì giá trị δ<sup>13</sup>C của thạch nhũ sẽ giảm xuống”.",
+        "ans": true,
+        "trap": "CO<sub>2</sub> sinh học có δ<sup>13</sup>C rất âm (−10‰ đến −30‰) nên càng nhiều CO<sub>2</sub> sinh học, δ<sup>13</sup>C càng giảm (càng âm)."
+      },
+      {
+        "label": "d",
+        "text": "Phân tích dữ liệu từ kết quả phân tích cho thấy δ<sup>13</sup>C trong thạch nhũ có giá trị âm hơn rất nhiều so với δ<sup>13</sup>C trong đá gốc, chứng minh rằng CO<sub>2</sub> từ môi trường sinh học không ảnh hưởng đến quá trình hình thành thạch nhũ.",
+        "ans": false,
+        "trap": "Ngược lại! Giá trị δ<sup>13</sup>C âm mạnh (−9,94‰ đến −10,96‰) chứng tỏ có sự tham gia rất rõ rệt của CO<sub>2</sub> nguồn gốc sinh học."
+      }
+    ],
+    "hints": [
+      "Đối chiếu giá trị δ<sup>13</sup>C của thạch nhũ (−9,94‰; −10,96‰) với khoảng của CO<sub>2</sub> sinh học (−10‰ đến −30‰)."
+    ],
+    "solution": "<b>a) Đúng:</b> Cân bằng Ca(HCO<sub>3</sub>)<sub>2</sub> ⇌ CaCO<sub>3</sub>↓ + CO<sub>2</sub>↑ + H<sub>2</sub>O giải thích trực tiếp cơ chế tạo thạch nhũ.<br><b>b) Đúng:</b> Theo nguyên lí Le Chatelier, tăng CO<sub>2</sub> làm cân bằng chuyển dịch sang chiều nghịch, cản trở kết tủa CaCO<sub>3</sub>.<br><b>c) Đúng:</b> CO<sub>2</sub> sinh học có δ<sup>13</sup>C rất âm (−10‰ đến −30‰), làm giảm giá trị δ<sup>13</sup>C của thạch nhũ.<br><b>d) Sai:</b> δ<sup>13</sup>C của thạch nhũ âm hơn rất nhiều so với đá gốc (−0,47‰) chứng minh CO<sub>2</sub> sinh học <b>có ảnh hưởng mạnh</b> đến quá trình hình thành thạch nhũ."
+  },
+  {
+    "id": "ds03_q11",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q11.webp",
+    "stem": "<p>Trên bao bì một số sản phẩm được làm từ polymer X có kí hiệu tái chế số 3 (PVC) như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong công nghiệp, PVC được sản xuất từ ethylene theo sơ đồ: C<sub>2</sub>H<sub>4</sub> → C<sub>2</sub>H<sub>4</sub>Cl<sub>2</sub> → CH<sub>2</sub>=CHCl → PVC (hiệu suất lần lượt 85%, 68%, 79%). Để sản xuất 1,0 tấn PVC cần dùng 1,2 tấn ethylene (làm tròn đến hàng phần chục).",
+        "ans": false,
+        "trap": "H<sub>tổng</sub> = 0,85 × 0,68 × 0,79 = 0,45662 ⇒ m(C<sub>2</sub>H<sub>4</sub>) = (1,0 / 62,5) × 28 / 0,45662 = 0,981 tấn ≈ 1,0 tấn (không phải 1,2 tấn)."
+      },
+      {
+        "label": "b",
+        "text": "Polymer X được điều chế bằng phản ứng trùng ngưng vinyl chloride.",
+        "ans": false,
+        "trap": "PVC được điều chế bằng phản ứng trùng hợp (không phải trùng ngưng) vinyl chloride CH<sub>2</sub>=CHCl."
+      },
+      {
+        "label": "c",
+        "text": "Kí hiệu 3 mũi tên tạo vòng khép kín có nghĩa sản phẩm làm từ PVC có thể tái chế, tái sử dụng và hạn chế sử dụng tránh ô nhiễm môi trường.",
+        "ans": true,
+        "trap": "Biểu tượng 3 mũi tên khép kín là ký hiệu nhựa có thể tái chế (nhóm 3 – PVC)."
+      },
+      {
+        "label": "d",
+        "text": "Polymer X là poly(vinyl chloride) (PVC).",
+        "ans": true,
+        "trap": "Kí hiệu số 3 kèm chữ PVC biểu thị poly(vinyl chloride)."
+      }
+    ],
+    "hints": [
+      "Tính hiệu suất chung H = 0,85 × 0,68 × 0,79 rồi tính m(C<sub>2</sub>H<sub>4</sub>) với M(C<sub>2</sub>H<sub>4</sub>) = 28, M(mắt xích PVC) = 62,5."
+    ],
+    "solution": "<b>a) Sai:</b> H = 0,85 × 0,68 × 0,79 = 0,45662. Khối lượng ethylene cần dùng: m = (1,0 / 62,5) × 28 / 0,45662 = <b>0,981 tấn ≈ 1,0 tấn</b> (≠ 1,2 tấn).<br><b>b) Sai:</b> Vinyl chloride tham gia phản ứng <b>trùng hợp</b> tạo PVC.<br><b>c) Đúng:</b> Vòng 3 mũi tên là biểu tượng tái chế nhựa.<br><b>d) Đúng:</b> X là poly(vinyl chloride) (PVC)."
+  },
+  {
+    "id": "ds03_q12",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q12.webp",
+    "stem": "<p>Thí nghiệm điều chế butyl acetate được tiến hành như sau:<br>• <b>Bước 1:</b> Cho 64 mL butyl alcohol, 50 mL acetic acid “băng” (nguyên chất, lỏng) và 10 mL H<sub>2</sub>SO<sub>4</sub> đặc vào bình cầu 200 mL thu được hỗn hợp X.<br>• <b>Bước 2:</b> Lắp sinh hàn hồi lưu (Hình 1), đun nóng có khuấy từ 3 giờ.<br>• <b>Bước 3:</b> Chuyển vào phễu chiết, rửa 2 lần bằng nước cất (bỏ lớp dưới).<br>• <b>Bước 4:</b> Rửa 2 lần bằng dung dịch NaHCO<sub>3</sub> bão hòa (bỏ lớp dưới).<br>• <b>Bước 5:</b> Thêm CaCl<sub>2</sub> khan vào cốc, lắc đều.<br>• <b>Bước 6:</b> Tách phần hữu cơ (hỗn hợp Y), lắp sinh hàn chưng cất (Hình 2), thu được 68,1 g butyl acetate.</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>Butyl alcohol</th><th>Acetic acid (l)</th><th>Butyl acetate</th></tr></thead><tbody><tr><td>Khối lượng riêng (g/cm<sup>3</sup>)</td><td>0,81</td><td>1,05</td><td>0,88</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở bước 2, lắp sinh hàn như Hình 1 để hạn chế sự thất thoát các hóa chất; còn ở bước 6, lắp sinh hàn như Hình 2 là để tinh chế ester.",
+        "ans": true,
+        "trap": "Hình 1 là sinh hàn hồi lưu (ngưng tụ hơi trở lại bình cầu); Hình 2 là chưng cất thường để thu ester tinh khiết."
+      },
+      {
+        "label": "b",
+        "text": "Công thức phân tử của butyl acetate là C<sub>6</sub>H<sub>12</sub>O<sub>2</sub>.",
+        "ans": true,
+        "trap": "CH<sub>3</sub>COOC<sub>4</sub>H<sub>9</sub> có CTPT C<sub>6</sub>H<sub>12</sub>O<sub>2</sub> (M = 116)."
+      },
+      {
+        "label": "c",
+        "text": "Vai trò của calcium chloride khan ở bước 5 là loại bỏ hoàn toàn nước có trong hỗn hợp.",
+        "ans": true,
+        "trap": "CaCl<sub>2</sub> khan là chất hút ẩm mạnh, dùng để làm khô (loại nước lẫn trong) pha hữu cơ trước khi chưng cất."
+      },
+      {
+        "label": "d",
+        "text": "Hiệu suất của phản ứng ester hóa này là 67,1% (làm tròn đến hàng phần chục).",
+        "ans": false,
+        "trap": "n<sub>alcohol</sub> = 64×0,81/74 = 0,7005 mol &lt; n<sub>acid</sub> = 50×1,05/60 = 0,875 mol; n<sub>ester</sub> = 68,1/116 = 0,5871 mol ⇒ H = 0,5871 / 0,7005 = 83,8% (≠ 67,1%)."
+      }
+    ],
+    "hints": [
+      "Tính số mol từng chất ban đầu từ V và d; chú ý chất thiếu là butyl alcohol (0,7005 mol)."
+    ],
+    "solution": "<b>a) Đúng:</b> Hình 1 (hồi lưu) tránh thất thoát chất dễ bay hơi khi đun lâu; Hình 2 (chưng cất) tinh chế ester.<br><b>b) Đúng:</b> Butyl acetate là CH<sub>3</sub>COOC<sub>4</sub>H<sub>9</sub> (C<sub>6</sub>H<sub>12</sub>O<sub>2</sub>, M = 116).<br><b>c) Đúng:</b> CaCl<sub>2</sub> khan hút nước còn sót trong lớp hữu cơ sau khi chiết.<br><b>d) Sai:</b> n(C<sub>4</sub>H<sub>9</sub>OH) = 64×0,81/74 = 0,7005 mol; n(CH<sub>3</sub>COOH) = 50×1,05/60 = 0,875 mol ⇒ tính theo alcohol. n(ester) = 68,1/116 = 0,5871 mol ⇒ H = (0,5871/0,7005)×100% = <b>83,8%</b>."
+  },
+  {
+    "id": "ds03_q13",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Cho sơ đồ chuyển hóa tạo poly(vinyl chloride) (PVC): monomer X → PVC. Xét các phát biểu sau:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "PVC là một polymer có khả năng hòa tan trong nước do có nhóm –Cl phân cực.",
+        "ans": false,
+        "trap": "PVC là chất rắn vô định hình, không tan trong nước."
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng tạo PVC từ X là một phản ứng trùng hợp.",
+        "ans": true,
+        "trap": "nCH<sub>2</sub>=CHCl → (–CH<sub>2</sub>–CHCl–)<sub>n</sub> là phản ứng trùng hợp."
+      },
+      {
+        "label": "c",
+        "text": "Một nhà máy sử dụng 518 400 tấn X / năm để sản xuất PVC; khi hiệu suất tăng từ 90% lên 95% thì khối lượng PVC tạo ra tăng 25 920 tấn / năm.",
+        "ans": true,
+        "trap": "Theo bảo toàn khối lượng (trùng hợp): Δm<sub>PVC</sub> = 518 400 × (95% − 90%) = 518 400 × 0,05 = 25 920 tấn."
+      },
+      {
+        "label": "d",
+        "text": "Monomer X có tên thay thế là chloroethane.",
+        "ans": false,
+        "trap": "X là CH<sub>2</sub>=CHCl, tên thay thế là chloroethene (không phải chloroethane)."
+      }
+    ],
+    "hints": [
+      "Trong phản ứng trùng hợp, m<sub>polymer</sub> = m<sub>monomer</sub> × H."
+    ],
+    "solution": "<b>a) Sai:</b> PVC không tan trong nước.<br><b>b) Đúng:</b> Trùng hợp vinyl chloride tạo PVC.<br><b>c) Đúng:</b> Δm<sub>PVC</sub> = 518 400 × (0,95 − 0,90) = <b>25 920 tấn/năm</b>.<br><b>d) Sai:</b> Tên thay thế của CH<sub>2</sub>=CHCl là <b>chloroethene</b> (chloroethane là C<sub>2</sub>H<sub>5</sub>Cl)."
+  },
+  {
+    "id": "ds03_q14",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q14.webp",
+    "stem": "<p>Nghiên cứu sự biến đổi khí CO<sub>2</sub> trong lòng các hang động khai thác du lịch tại Vườn Quốc gia Phong Nha – Kẻ Bàng vào mùa hè:<br>• Phong Nha: hang thông, có nhiều sông ngầm.<br>• Tiên Sơn: hang đóng kín, ít thông gió.<br>• Thiên Đường: hang thông, có nhiều suối ngầm.<br>Kết quả đo hàm lượng CO<sub>2</sub> theo thời gian trong một ngày đêm thể hiện ở đồ thị bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Về phương diện hóa học, sự hình thành thạch nhũ trong hang động núi đá vôi dựa trên cân bằng: Ca(HCO<sub>3</sub>)<sub>2</sub> ⇌ CaCO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O.",
+        "ans": true,
+        "trap": "Phản ứng thuận phân hủy Ca(HCO<sub>3</sub>)<sub>2</sub> tạo kết tủa CaCO<sub>3</sub> hình thành thạch nhũ."
+      },
+      {
+        "label": "b",
+        "text": "Khi nồng độ CO<sub>2</sub> tăng sẽ làm chậm quá trình hình thành thạch nhũ, do đó cần có biện pháp thích hợp để phát triển du lịch bền vững tại Phong Nha – Kẻ Bàng.",
+        "ans": true,
+        "trap": "Tăng nồng độ CO<sub>2</sub> đẩy cân bằng sang chiều nghịch, làm chậm tạo thạch nhũ và thậm chí hòa tan đá vôi."
+      },
+      {
+        "label": "c",
+        "text": "Giả thuyết phù hợp với mục đích nghiên cứu trên là: “Nếu có nhiều khách du lịch tham quan làm tăng hàm lượng CO<sub>2</sub> trong lòng hang động thì tốc độ hình thành thạch nhũ giảm”.",
+        "ans": true,
+        "trap": "Giả thuyết gắn trực tiếp lượng khách du lịch (nguồn CO<sub>2</sub> hô hấp) với sự giảm tốc độ tạo thạch nhũ."
+      },
+      {
+        "label": "d",
+        "text": "Trong đồ thị trên, vào khoảng thời gian tham quan của khách du lịch (8 – 16h) thì hàm lượng CO<sub>2</sub> tăng mạnh nhất ở những hang thông, thoáng.",
+        "ans": false,
+        "trap": "Trên đồ thị, CO<sub>2</sub> tăng vọt mạnh nhất (~3000 ppm) ở hang Tiên Sơn — là hang đóng kín, ít thông gió (còn Phong Nha, Thiên Đường là hang thông nên CO<sub>2</sub> chỉ tăng nhẹ)."
+      }
+    ],
+    "hints": [
+      "Đối chiếu đường cong cao nhất trên đồ thị (Tiên Sơn) với đặc điểm của hang Tiên Sơn trong đề bài."
+    ],
+    "solution": "<b>a) Đúng:</b> Cân bằng tạo thạch nhũ là Ca(HCO<sub>3</sub>)<sub>2</sub> ⇌ CaCO<sub>3</sub>↓ + CO<sub>2</sub> + H<sub>2</sub>O.<br><b>b) Đúng:</b> Tăng CO<sub>2</sub> dịch chuyển cân bằng theo chiều nghịch, cản trở tạo thạch nhũ.<br><b>c) Đúng:</b> Phù hợp mục tiêu quan trắc CO<sub>2</sub> mùa cao điểm du lịch.<br><b>d) Sai:</b> CO<sub>2</sub> tăng mạnh nhất ở hang <b>Tiên Sơn (hang đóng kín, ít thông gió)</b>, không phải hang thông thoáng."
+  },
+  {
+    "id": "ds03_q15",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q15.webp",
+    "stem": "<p>Một học sinh tổng hợp chất X (isoamyl acetate — thành phần chính của dầu chuối) từ acetic acid và isoamyl alcohol theo phương trình như hình bên, sau đó ghi phổ hồng ngoại (IR) của 3 chất. Cho số sóng hấp thụ đặc trưng:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Liên kết</th><th>O–H (alcohol)</th><th>O–H (carboxylic acid)</th><th>C=O (ester, acid)</th></tr></thead><tbody><tr><td>Số sóng (cm<sup>-1</sup>)</td><td>3650 – 3200</td><td>3300 – 2500</td><td>1780 – 1650</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phổ hồng ngoại có số sóng hấp thụ ở 1750 cm<sup>-1</sup> mà không có số sóng hấp thụ đặc trưng của liên kết O–H là phổ của isoamyl acetate.",
+        "ans": true,
+        "trap": "Ester có nhóm C=O (~1750 cm<sup>-1</sup>) và không có nhóm –OH."
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng tổng hợp trong thí nghiệm này được gọi là phản ứng thủy phân ester.",
+        "ans": false,
+        "trap": "Tổng hợp ester từ acid và alcohol gọi là phản ứng ester hóa (chiều nghịch mới là thủy phân)."
+      },
+      {
+        "label": "c",
+        "text": "Công thức phân tử của X là C<sub>7</sub>H<sub>14</sub>O<sub>2</sub>.",
+        "ans": true,
+        "trap": "CH<sub>3</sub>COOCH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub> có 7C, no đơn chức ⇒ C<sub>7</sub>H<sub>14</sub>O<sub>2</sub>."
+      },
+      {
+        "label": "d",
+        "text": "Dựa vào phổ hồng ngoại, có thể phân biệt được acetic acid, isoamyl alcohol và isoamyl acetate.",
+        "ans": true,
+        "trap": "Acid có cả O–H và C=O; alcohol chỉ có O–H (không có C=O); ester chỉ có C=O (không có O–H)."
+      }
+    ],
+    "hints": [
+      "So sánh sự xuất hiện của 2 tín hiệu đặc trưng O–H và C=O ở cả 3 chất."
+    ],
+    "solution": "<b>a) Đúng:</b> Isoamyl acetate là ester nên chỉ có peak C=O (1750 cm<sup>-1</sup>), không có peak O–H.<br><b>b) Sai:</b> Đây là phản ứng <b>ester hóa</b>.<br><b>c) Đúng:</b> Acetic acid (C<sub>2</sub>) + isoamyl alcohol (C<sub>5</sub>) → isoamyl acetate C<sub>7</sub>H<sub>14</sub>O<sub>2</sub>.<br><b>d) Đúng:</b> Ba chất có tổ hợp tín hiệu IR hoàn toàn khác nhau: acid (O–H + C=O), alcohol (chỉ O–H), ester (chỉ C=O)."
+  },
+  {
+    "id": "ds03_q16",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Khi cháy, sulfur cũng như hợp chất của sulfur tạo khí SO<sub>2</sub>. Khí SO<sub>2</sub> làm mất màu tím dung dịch thuốc tím theo sơ đồ: SO<sub>2</sub> + KMnO<sub>4</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub>. Hàm lượng sulfur cho phép trong xăng là dưới 0,30% (về khối lượng).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Đốt cháy hoàn toàn 10,0 g một mẫu xăng thu được sản phẩm cháy làm mất màu vừa đủ dung dịch chứa 3,5×10<sup>-4</sup> mol KMnO<sub>4</sub>; tính toán cho thấy hàm lượng sulfur trong mẫu xăng này đã gấp 1,5 lần mức cho phép.",
+        "ans": false,
+        "trap": "5SO<sub>2</sub> + 2KMnO<sub>4</sub> + 2H<sub>2</sub>O → 2H<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> ⇒ n<sub>SO<sub>2</sub></sub> = 2,5 × 3,5×10<sup>-4</sup> = 8,75×10<sup>-4</sup> mol ⇒ m<sub>S</sub> = 0,028 g ⇒ %S = 0,28% &lt; 0,30% (đạt chuẩn!)."
+      },
+      {
+        "label": "b",
+        "text": "Trong phản ứng của SO<sub>2</sub> và thuốc tím, SO<sub>2</sub> đóng vai trò là chất khử.",
+        "ans": true,
+        "trap": "Số oxi hóa của S tăng từ +4 (SO<sub>2</sub>) lên +6 (H<sub>2</sub>SO<sub>4</sub>, SO<sub>4</sub><sup>2-</sup>) nên SO<sub>2</sub> là chất khử."
+      },
+      {
+        "label": "c",
+        "text": "Khi cho SO<sub>2</sub> vào dung dịch thuốc tím thì màu tím của dung dịch bị nhạt dần, đồng thời cuối cùng thu được kết tủa nâu đen.",
+        "ans": false,
+        "trap": "Sản phẩm tạo thành là H<sub>2</sub>SO<sub>4</sub>, MnSO<sub>4</sub>, K<sub>2</sub>SO<sub>4</sub> đều tan, dung dịch mất màu tím (không tạo kết tủa nâu đen MnO<sub>2</sub>)."
+      },
+      {
+        "label": "d",
+        "text": "Xăng chứa một lượng nhất định sulfur nên khi sử dụng sẽ tạo khí có thể gây mưa acid.",
+        "ans": true,
+        "trap": "Khí SO<sub>2</sub> sinh ra bị oxi hóa và hòa tan trong nước mưa tạo H<sub>2</sub>SO<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub> gây mưa acid."
+      }
+    ],
+    "hints": [
+      "Cân bằng phản ứng: 5SO<sub>2</sub> + 2KMnO<sub>4</sub> + 2H<sub>2</sub>O → 2H<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "solution": "<b>a) Sai:</b> n<sub>SO<sub>2</sub></sub> = (5/2) × 3,5×10<sup>-4</sup> = 8,75×10<sup>-4</sup> mol ⇒ m<sub>S</sub> = 8,75×10<sup>-4</sup> × 32 = 0,028 g ⇒ %m<sub>S</sub> = (0,028/10,0)×100% = <b>0,28%</b> (thấp hơn mức cho phép 0,30%).<br><b>b) Đúng:</b> S<sup>+4</sup> → S<sup>+6</sup> + 2e nên SO<sub>2</sub> là chất khử.<br><b>c) Sai:</b> Mn<sup>+7</sup> bị khử về Mn<sup>2+</sup> (MnSO<sub>4</sub> tan, không màu), không tạo kết tủa nâu đen MnO<sub>2</sub>.<br><b>d) Đúng:</b> SO<sub>2</sub> là một trong các tác nhân chính gây mưa acid."
+  },
+  {
+    "id": "ds03_q17",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q17.webp",
+    "stem": "<p>Tiến hành điều chế ethyl acetate trong phòng thí nghiệm:<br>• <b>Bước 1:</b> Cho 5 mL ethanol và 5 mL acetic acid tuyệt đối vào ống nghiệm.<br>• <b>Bước 2:</b> Thêm vài giọt H<sub>2</sub>SO<sub>4</sub> đặc.<br>• <b>Bước 3:</b> Đun cách thủy ở 60–70 °C trong 5 phút, để nguội rồi rót sang ống nghiệm chứa 10 mL dung dịch NaCl bão hòa thấy tách thành 2 lớp, lớp trên có mùi thơm.<br>Phương trình: CH<sub>3</sub>COOH + C<sub>2</sub>H<sub>5</sub>OH ⇌ CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub>O (1); K<sub>C</sub> = 4. Cho phổ IR của hai hợp chất hữu cơ trong phản ứng như hình bên và bảng số sóng đặc trưng:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Liên kết</th><th>O–H (alcohol)</th><th>O–H (acid)</th><th>C=O</th><th>C–O (ester)</th></tr></thead><tbody><tr><td>Số sóng (cm<sup>-1</sup>)</td><td>3650–3200</td><td>3300–2500</td><td>1780–1650</td><td>1300–1000</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dung dịch NaCl bão hoà có vai trò làm tăng hiệu suất phản ứng ester hóa.",
+        "ans": false,
+        "trap": "NaCl bão hòa chỉ làm tăng khối lượng riêng lớp nước và giảm độ tan của ester để ester tách lớp dễ hơn, không làm tăng hiệu suất phản ứng."
+      },
+      {
+        "label": "b",
+        "text": "Ban đầu, nếu cho 0,762 mol acetic acid tác dụng với 1 mol ethanol thì khi đạt đến trạng thái cân bằng, hiệu suất phản ứng ester hóa là 75%.",
+        "ans": true,
+        "trap": "K<sub>C</sub> = x<sup>2</sup> / [(0,762 − x)(1 − x)] = 4 ⇒ x = 0,5715 mol ⇒ H = 0,5715 / 0,762 = 75,0%."
+      },
+      {
+        "label": "c",
+        "text": "Phổ IR trong Hình 1 là của C<sub>2</sub>H<sub>5</sub>OH, Hình 2 là của CH<sub>3</sub>COOH.",
+        "ans": false,
+        "trap": "Hình 1 có peak C=O nhọn rất mạnh ở ~1710 cm<sup>-1</sup> kèm dải O–H rộng (3300–2500 cm<sup>-1</sup>) ⇒ CH<sub>3</sub>COOH; Hình 2 có dải O–H tù ở ~3350 cm<sup>-1</sup> và KHÔNG có peak C=O ở ~1700 cm<sup>-1</sup> ⇒ C<sub>2</sub>H<sub>5</sub>OH."
+      },
+      {
+        "label": "d",
+        "text": "Sulfuric acid đặc vừa là chất xúc tác, vừa có tác dụng hút nước, làm tăng hiệu suất tạo ester.",
+        "ans": true,
+        "trap": "H<sub>2</sub>SO<sub>4</sub> đặc xúc tác phản ứng và hút nước làm cân bằng chuyển dịch theo chiều thuận."
+      }
+    ],
+    "hints": [
+      "Giải phương trình K<sub>C</sub> = x<sup>2</sup>/[(0,762−x)(1−x)] = 4; kiểm tra peak C=O (~1710 cm<sup>-1</sup>) ở Hình 1 và Hình 2."
+    ],
+    "solution": "<b>a) Sai:</b> NaCl bão hòa giúp tách lớp ethyl acetate tốt hơn, không ảnh hưởng hiệu suất phản ứng.<br><b>b) Đúng:</b> Đặt số mol phản ứng là x: x<sup>2</sup>/[(0,762 − x)(1 − x)] = 4 ⇒ 3x<sup>2</sup> − 7,048x + 3,048 = 0 ⇒ x = 0,5715 mol ⇒ H = (0,5715/0,762)×100% = <b>75,0%</b>.<br><b>c) Sai:</b> Hình 1 có peak mạnh ở ~1710 cm<sup>-1</sup> (C=O) và dải rộng 3300–2500 cm<sup>-1</sup> là <b>CH<sub>3</sub>COOH</b>; Hình 2 chỉ có dải O–H ở ~3350 cm<sup>-1</sup> (không có C=O) là <b>C<sub>2</sub>H<sub>5</sub>OH</b>.<br><b>d) Đúng:</b> H<sub>2</sub>SO<sub>4</sub> đặc vừa xúc tác vừa hút nước."
+  },
+  {
+    "id": "ds03_q18",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Một học sinh tiến hành thí nghiệm nghiên cứu phức chất của iron(III):<br>• <b>Bước 1:</b> Hòa tan Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> vào nước thu được dung dịch màu vàng nâu; sau một thời gian thấy kết tủa nâu đỏ.<br>• <b>Bước 2:</b> Lọc bỏ kết tủa, thêm KSCN vào nước lọc thấy dung dịch chuyển sang màu đỏ máu của các phức bát diện chứa từ 1 đến 6 phối tử SCN<sup>-</sup>.<br>• <b>Bước 3:</b> Thêm tiếp dung dịch KF dư thấy dung dịch nhạt màu và mất màu do tạo phức [FeF<sub>6</sub>]<sup>3-</sup>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Các phức chất được tạo thành ở bước 2 đều là phức chất trung tính, không mang điện tích.",
+        "ans": false,
+        "trap": "Các phức [Fe(H<sub>2</sub>O)<sub>6-n</sub>(SCN)<sub>n</sub>]<sup>3-n</sup> có thể là cation (n=1,2), trung hòa (n=3) hoặc anion (n=4,5,6)."
+      },
+      {
+        "label": "b",
+        "text": "Ở bước 2, xảy ra phản ứng thay thế phối tử H<sub>2</sub>O bằng phối tử SCN<sup>-</sup>.",
+        "ans": true,
+        "trap": "Phối tử SCN<sup>-</sup> lần lượt thay thế phối tử H<sub>2</sub>O trong phức aqua [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup>."
+      },
+      {
+        "label": "c",
+        "text": "Trong thí nghiệm trên, khi tạo phức với ion Fe<sup>3+</sup>, phối tử là anion luôn tạo ra phức chất có màu đậm hơn phối tử là phân tử trung hòa.",
+        "ans": false,
+        "trap": "Ở bước 3, phối tử anion F<sup>-</sup> tạo phức [FeF<sub>6</sub>]<sup>3-</sup> không màu (nhạt hơn phức aqua màu vàng nâu với phân tử trung hòa H<sub>2</sub>O)."
+      },
+      {
+        "label": "d",
+        "text": "Ở bước 1 đã xảy ra quá trình hình thành và thủy phân phức chất aqua của ion Fe<sup>3+</sup>.",
+        "ans": true,
+        "trap": "Fe<sup>3+</sup> tạo phức aqua [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> rồi bị thủy phân tạo kết tủa nâu đỏ Fe(OH)<sub>3</sub>."
+      }
+    ],
+    "hints": [
+      "Tính điện tích phức [Fe(H<sub>2</sub>O)<sub>6-n</sub>(SCN)<sub>n</sub>]<sup>3-n</sup> và màu của phức [FeF<sub>6</sub>]<sup>3-</sup>."
+    ],
+    "solution": "<b>a) Sai:</b> Chỉ phức với n = 3 ([Fe(H<sub>2</sub>O)<sub>3</sub>(SCN)<sub>3</sub>]) mới trung hòa điện; với n = 1, 2 mang điện dương và n = 4, 5, 6 mang điện âm.<br><b>b) Đúng:</b> Xảy ra sự thay thế phối tử H<sub>2</sub>O bằng SCN<sup>-</sup>.<br><b>c) Sai:</b> Anion F<sup>-</sup> tạo phức [FeF<sub>6</sub>]<sup>3-</sup> không màu, nhạt hơn phức aqua [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> màu vàng nâu.<br><b>d) Đúng:</b> Fe<sup>3+</sup> hydrate hóa tạo phức aqua rồi thủy phân sinh Fe(OH)<sub>3</sub> nâu đỏ."
+  },
+  {
+    "id": "ds03_q19",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Đường nghịch chuyển (<i>invert sugar</i>) là hỗn hợp đồng mol của fructose và glucose tạo ra từ thủy phân saccharose, có vị ngọt cao hơn saccharose 20–25%, giữ ẩm tốt và hạn chế kết tinh đường. Trong sản xuất, người ta đun sôi nhẹ dung dịch saccharose với xúc tác citric acid (pH ≈ 1,6), cuối cùng trung hòa acid bằng NaHCO<sub>3</sub>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phương trình hoá học của phản ứng tạo đường nghịch chuyển là: C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> (saccharose) + H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (glucose) + C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (fructose) (xúc tác H<sup>+</sup>, t<sup>o</sup>).",
+        "ans": true,
+        "trap": "Phản ứng thủy phân saccharose trong môi trường acid tạo glucose và fructose theo tỉ lệ 1:1."
+      },
+      {
+        "label": "b",
+        "text": "Đường nghịch chuyển ngọt hơn so với saccharose vì trong đường nghịch chuyển chứa fructose làm tăng độ ngọt của đường.",
+        "ans": true,
+        "trap": "Fructose có độ ngọt cao nhất trong các đường phổ biến (ngọt hơn saccharose và glucose)."
+      },
+      {
+        "label": "c",
+        "text": "Trong quá trình chế biến mứt, đường nghịch chuyển được hình thành vì có sự hỗ trợ bởi xúc tác là acid có trong trái cây và nhiệt độ khi đun nóng.",
+        "ans": true,
+        "trap": "Acid hữu cơ tự nhiên trong trái cây (citric, malic...) đóng vai trò xúc tác H<sup>+</sup> khi đun nóng nấu mứt."
+      },
+      {
+        "label": "d",
+        "text": "Từ 20 tấn saccharose có thể thu được tối đa 21,05 tấn đường nghịch chuyển (làm tròn tới hàng phần trăm).",
+        "ans": true,
+        "trap": "m = 20 × (180 + 180) / 342 = 20 × 360 / 342 = 21,0526 ≈ 21,05 tấn."
+      }
+    ],
+    "hints": [
+      "M(saccharose) = 342; tổng M(glucose + fructose) = 360."
+    ],
+    "solution": "<b>a) Đúng:</b> C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> + H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (glucose) + C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (fructose) (H<sup>+</sup>, t<sup>o</sup>).<br><b>b) Đúng:</b> Fructose rất ngọt nên hỗn hợp đường nghịch chuyển ngọt hơn saccharose.<br><b>c) Đúng:</b> Acid tự nhiên trong trái cây + nhiệt độ đun sên mứt xúc tác thủy phân saccharose.<br><b>d) Đúng:</b> m<sub>tối đa</sub> = 20 × 360 / 342 = <b>21,05 tấn</b>."
+  },
+  {
+    "id": "ds03_q20",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Ở các cây cầu bê tông, cốt thép (thành phần chính là Fe) có thể bị ăn mòn theo các quá trình:<br>(1) Fe(s) → Fe<sup>2+</sup>(aq) + 2e<br>(2) O<sub>2</sub>(g) + 2H<sub>2</sub>O(l) + 4e → 4OH<sup>-</sup>(aq)<br>Một pin điện được thiết lập để mô phỏng quá trình ăn mòn này ở 25 °C. Cho thế điện cực chuẩn: E<sup>o</sup>(Fe<sup>2+</sup>/Fe) = −0,44 V; E<sup>o</sup>(O<sub>2</sub>, H<sub>2</sub>O / 4OH<sup>-</sup>) = +0,40 V.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Cho pin hoạt động trong 24 giờ tại điều kiện chuẩn với dòng điện không đổi 0,12 A (O<sub>2</sub> và H<sub>2</sub>O dư). Khối lượng Fe bị oxi hóa thành Fe<sup>2+</sup> sau 24 giờ là 3 gam (làm tròn đến hàng đơn vị).",
+        "ans": true,
+        "trap": "n<sub>e</sub> = It/F = 0,12 × 24 × 3600 / 96500 = 0,10744 mol ⇒ m<sub>Fe</sub> = (0,10744 / 2) × 56 = 3,008 g ≈ 3 g."
+      },
+      {
+        "label": "b",
+        "text": "Cathode của pin là Fe.",
+        "ans": false,
+        "trap": "Fe bị oxi hóa (nhường electron) nên Fe đóng vai trò là cực âm (anode), không phải cathode."
+      },
+      {
+        "label": "c",
+        "text": "Sức điện động chuẩn của pin (E<sup>o</sup><sub>pin</sub>) ở 25 °C bằng 0,84 V.",
+        "ans": true,
+        "trap": "E<sup>o</sup><sub>pin</sub> = E<sup>o</sup><sub>cathode</sub> − E<sup>o</sup><sub>anode</sub> = 0,40 − (−0,44) = 0,84 V."
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng xảy ra khi pin hoạt động là: 2Fe + O<sub>2</sub> + 2H<sub>2</sub>O → 2Fe<sup>2+</sup> + 4OH<sup>-</sup>.",
+        "ans": true,
+        "trap": "Nhân quá trình (1) với 2 rồi cộng với quá trình (2) thu được đúng phương trình này."
+      }
+    ],
+    "hints": [
+      "E<sup>o</sup><sub>pin</sub> = E<sup>o</sup><sub>(+)</sub> − E<sup>o</sup><sub>(−)</sub>; dùng định luật Faraday m = (A·I·t)/(n·F)."
+    ],
+    "solution": "<b>a) Đúng:</b> m<sub>Fe</sub> = (56 × 0,12 × 24 × 3600) / (2 × 96500) = <b>3,008 g ≈ 3 g</b>.<br><b>b) Sai:</b> Tại cực Fe xảy ra sự oxi hóa Fe → Fe<sup>2+</sup> + 2e nên Fe là <b>anode</b>.<br><b>c) Đúng:</b> E<sup>o</sup><sub>pin</sub> = 0,40 − (−0,44) = <b>0,84 V</b>.<br><b>d) Đúng:</b> Cộng 2×(1) + (2) ⇒ 2Fe + O<sub>2</sub> + 2H<sub>2</sub>O → 2Fe<sup>2+</sup> + 4OH<sup>-</sup>."
+  },
+  {
+    "id": "ds03_q21",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q21.webp",
+    "stem": "<p>Glutathione disulfide (GSSG) hình thành do 2 đơn vị Cysteine của peptide glutathione (GSH) tạo cầu nối disulfide (–S–S–) với nhau (cấu tạo như hình bên). Hệ thống GSH/GSSG duy trì cân bằng oxi hóa – khử trong tế bào theo phương trình: 2GSH → GSSG + 2H<sup>+</sup> + 2e.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "GSH có 3 liên kết peptide, GSSG có 4 liên kết peptide.",
+        "ans": false,
+        "trap": "Mỗi phân tử GSH (tripeptide Glu–Cys–Gly) chỉ có 2 liên kết –CO–NH– (liên kết giữa γ-COOH của Glu với Cys và Cys với Gly), không phải 3."
+      },
+      {
+        "label": "b",
+        "text": "GSH là tripeptide, GSSG là hexapeptide.",
+        "ans": false,
+        "trap": "GSSG gồm 2 mạch tripeptide nối với nhau bằng cầu disulfide –S–S– (không phải 6 gốc α-amino acid nối liên tiếp bằng liên kết peptide; hơn nữa liên kết Glu–Cys dùng nhóm γ-COOH)."
+      },
+      {
+        "label": "c",
+        "text": "GSSG là dạng oxi hóa, GSH là dạng khử.",
+        "ans": true,
+        "trap": "Theo phương trình 2GSH → GSSG + 2H<sup>+</sup> + 2e, GSH nhường electron (dạng khử), GSSG là sản phẩm sau khi bị oxi hóa (dạng oxi hóa)."
+      },
+      {
+        "label": "d",
+        "text": "GSSG và GSH đều ở trạng thái rắn ở điều kiện thường (25 °C).",
+        "ans": true,
+        "trap": "Các peptide (như GSH, GSSG) có phân tử khối lớn, chứa nhiều nhóm phân cực –COOH, –NH<sub>2</sub>, –CO–NH– nên đều là chất rắn ở điều kiện thường."
+      }
+    ],
+    "hints": [
+      "Đếm trực tiếp số nhóm –CO–NH– trên hình vẽ của GSSG (4 nhóm, mỗi nửa GSH có 2 nhóm) và chú ý cầu nối –S–S–."
+    ],
+    "solution": "<b>a) Sai:</b> Trên hình vẽ, cả phân tử GSSG có 4 liên kết –CO–NH– ⇒ mỗi phân tử GSH chỉ có <b>2</b> liên kết –CO–NH– (không phải 3).<br><b>b) Sai:</b> GSSG là dimer của GSH nối qua cầu disulfide –S–S–, không phải một mạch hexapeptide.<br><b>c) Đúng:</b> GSH nhường 2e thành GSSG ⇒ GSH là dạng khử, GSSG là dạng oxi hóa.<br><b>d) Đúng:</b> Cả GSH và GSSG đều là chất rắn kết tinh ở 25 °C."
+  },
+  {
+    "id": "ds03_q22",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Khảo sát cấu trúc và nguyên tắc hoạt động của Silicagel hút ẩm:<br>• <b>Dữ liệu 1:</b> Silicagel (SiO<sub>2</sub>·nH<sub>2</sub>O, n &lt; 2) có hàng triệu lỗ xốp li ti, diện tích bề mặt nội tại rất lớn (~700–800 m<sup>2</sup>/g) để giữ phân tử nước.<br>• <b>Dữ liệu 2:</b> Ba loại silicagel phổ biến trên thị trường:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Loại</th><th>Giá (1 kg)</th><th>Chất chỉ thị</th><th>Màu khô</th><th>Màu hút ẩm</th></tr></thead><tbody><tr><td>WSG (trong)</td><td>90K</td><td>Không</td><td>Trắng trong/đục</td><td>Trắng trong/đục</td></tr><tr><td>BSG (xanh)</td><td>450K</td><td>CoCl<sub>2</sub></td><td>Xanh dương</td><td>Hồng</td></tr><tr><td>OSG (cam)</td><td>1200K</td><td>Methyl Violet</td><td>Cam</td><td>Xanh lá</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "OSG sử dụng chất chỉ thị thuộc loại chỉ thị acid – base thay đổi màu theo pH.",
+        "ans": true,
+        "trap": "Methyl Violet trong OSG là chất chỉ thị màu hữu cơ (chỉ thị pH/acid–base) không chứa kim loại nặng."
+      },
+      {
+        "label": "b",
+        "text": "Dựa vào cấu trúc silicagel, khả năng hấp phụ nước lớn được giải thích dựa trên tổng diện tích bề mặt lớn và khả năng tạo liên kết cộng hóa trị giữa silicagel với các phân tử nước.",
+        "ans": false,
+        "trap": "Silicagel hút ẩm nhờ hấp phụ vật lí (liên kết hydrogen và tương tác van der Waals với nhóm –Si–OH trên bề mặt), KHÔNG tạo liên kết cộng hóa trị nên có thể sấy tái sử dụng."
+      },
+      {
+        "label": "c",
+        "text": "Loại BSG và OSG có dùng chỉ thị, hai loại này khi hấp phụ nước đều hình thành phức chất aqua nên đổi màu.",
+        "ans": false,
+        "trap": "Chỉ BSG (CoCl<sub>2</sub> khan xanh dương → [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> màu hồng) đổi màu do tạo phức chất aqua; còn OSG dùng chỉ thị hữu cơ Methyl Violet."
+      },
+      {
+        "label": "d",
+        "text": "Giá thành có sự chênh lệch lớn: WSG rẻ nhất do không thêm chỉ thị; OSG đắt nhất do dùng chỉ thị an toàn, còn BSG chứa kim loại nặng (Co) có nguy cơ độc hại nên giá vừa phải.",
+        "ans": true,
+        "trap": "Hoàn toàn khớp bảng giá (90K &lt; 450K &lt; 1200K) và đặc tính an toàn của Methyl Violet so với muối CoCl<sub>2</sub>."
+      }
+    ],
+    "hints": [
+      "Phân biệt hấp phụ vật lí (liên kết hydrogen) với liên kết cộng hóa trị; CoCl<sub>2</sub> tạo phức aqua còn Methyl Violet là chỉ thị hữu cơ."
+    ],
+    "solution": "<b>a) Đúng:</b> Methyl Violet là chất chỉ thị acid – base hữu cơ.<br><b>b) Sai:</b> Silicagel giữ nước bằng liên kết hydrogen/hấp phụ vật lí (có thể hoàn nguyên bằng cách sấy khô), không tạo liên kết cộng hóa trị.<br><b>c) Sai:</b> Chỉ BSG (CoCl<sub>2</sub> → [Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>) đổi màu theo cơ chế tạo phức aqua; OSG đổi màu nhờ chỉ thị hữu cơ Methyl Violet.<br><b>d) Đúng:</b> Khớp hoàn toàn với bảng giá và tính an toàn (OSG không chứa cobalt độc hại)."
+  },
+  {
+    "id": "ds03_q24",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q24.webp",
+    "stem": "<p>Lactose là disaccharide có trong sữa, gồm galactose và glucose nối với nhau bằng liên kết β-1,4-glycoside, được thủy phân nhờ enzyme lactase ở ruột non (pH 5–7). Người thiếu lactase sẽ gặp tình trạng không dung nạp lactose, tuy nhiên các chế phẩm thương mại bổ sung lactase hoặc sữa tách lactose vẫn giúp họ tiêu thụ sữa bình thường. Hình bên minh họa hoạt độ enzyme lactase theo pH.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Lactose chứa liên kết β-1,4-glycoside hình thành giữa nhóm hydroxyl trên C-1 của galactose và C-4 của glucose.",
+        "ans": true,
+        "trap": "Đúng với cấu tạo chuẩn của lactose (β-D-galactose nối C1 → C4 của D-glucose)."
+      },
+      {
+        "label": "b",
+        "text": "Lactose có thể tồn tại cả dạng vòng và dạng mở vòng.",
+        "ans": true,
+        "trap": "Nhóm –OH hemiacetal ở C-1 của đơn vị glucose vẫn tự do nên lactose có khả năng mở vòng (là đường khử)."
+      },
+      {
+        "label": "c",
+        "text": "Enzyme lactase hoạt động tối ưu ở pH gần bằng 6. Nếu pH dưới 5 hoặc trên 7 thì hoạt động của enzyme lactase giảm mạnh.",
+        "ans": true,
+        "trap": "Quan sát đồ thị: đỉnh hoạt độ 100% tại pH ≈ 6 và dốc xuống rất nhanh khi pH &lt; 5 hoặc pH &gt; 7."
+      },
+      {
+        "label": "d",
+        "text": "Những người gặp phải tình trạng không dung nạp lactose sẽ vĩnh viễn không sử dụng được sữa.",
+        "ans": false,
+        "trap": "Đoạn văn nêu rõ các chế phẩm thương mại (men lactase, sữa không lactose) cho phép họ sử dụng sản phẩm sữa bình thường."
+      }
+    ],
+    "hints": [
+      "Lactose còn nhóm –OH hemiacetal tự do ở vòng glucose; đọc đỉnh đồ thị pH ở hình bên."
+    ],
+    "solution": "<b>a) Đúng:</b> Liên kết β-1,4-glycoside hình thành giữa C-1 của galactose và C-4 của glucose.<br><b>b) Đúng:</b> Nhóm –OH hemiacetal của đơn vị glucose còn tự do nên lactose có thể mở vòng trong dung dịch.<br><b>c) Đúng:</b> Đồ thị đạt cực đại 100% tại pH ≈ 6 và giảm mạnh ngoài khoảng pH 5–7.<br><b>d) Sai:</b> Có thể dùng chế phẩm chứa enzyme lactase hoặc sữa tách lactose."
+  },
+  {
+    "id": "ds03_q25",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q25.webp",
+    "stem": "<p>Aniline (t<sub>nc</sub> = −6,3 °C; t<sub>s</sub> = 184,13 °C; độ tan 3,6 g/100 g nước ở 20 °C) được điều chế trong phòng thí nghiệm từ nitrobenzene theo sơ đồ như hình bên: C<sub>6</sub>H<sub>5</sub>NO<sub>2</sub> → C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub>Cl → C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong phản ứng khử nitrobenzene bằng (Zn + HCl), tác nhân khử là hydrogen mới sinh [H].",
+        "ans": true,
+        "trap": "Zn + 2HCl → ZnCl<sub>2</sub> + 2[H]; hydrogen mới sinh [H] khử nhóm –NO<sub>2</sub> thành –NH<sub>2</sub> (rồi tạo muối C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub>Cl)."
+      },
+      {
+        "label": "b",
+        "text": "Nitrobenzene được điều chế trực tiếp từ benzene bằng phản ứng nitro hóa.",
+        "ans": true,
+        "trap": "C<sub>6</sub>H<sub>6</sub> + HNO<sub>3</sub> (đặc, xt H<sub>2</sub>SO<sub>4</sub> đặc) → C<sub>6</sub>H<sub>5</sub>NO<sub>2</sub> + H<sub>2</sub>O."
+      },
+      {
+        "label": "c",
+        "text": "Phương pháp có thể sử dụng để tách aniline ra khỏi hỗn hợp sau kiềm hóa là phương pháp chiết lỏng – lỏng.",
+        "ans": true,
+        "trap": "Aniline ít tan trong nước (3,6 g/100 g nước) nên tách lớp với dung dịch nước muối sau khi kiềm hóa, có thể tách bằng chiết lỏng – lỏng."
+      },
+      {
+        "label": "d",
+        "text": "Độ tan của aniline trong nước lớn hơn độ tan của aniline trong dung dịch acid và dung dịch kiềm.",
+        "ans": false,
+        "trap": "Aniline phản ứng với dung dịch acid tạo muối anilinium (C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub><sup>+</sup>) tan rất tốt trong nước ⇒ độ tan trong dung dịch acid lớn hơn nhiều so với trong nước."
+      }
+    ],
+    "hints": [
+      "Aniline là base yếu: ít tan trong nước nhưng tan tốt trong dung dịch acid mạnh (tạo muối tan)."
+    ],
+    "solution": "<b>a) Đúng:</b> Tác nhân khử trực tiếp là [H] mới sinh từ Zn + HCl.<br><b>b) Đúng:</b> Nitro hóa benzene bằng hỗn hợp HNO<sub>3</sub>/H<sub>2</sub>SO<sub>4</sub> đặc thu được nitrobenzene.<br><b>c) Đúng:</b> Sau kiềm hóa bằng NaOH, aniline lỏng tách lớp với pha nước nên tách được bằng chiết lỏng – lỏng.<br><b>d) Sai:</b> Aniline tan tốt trong dung dịch acid (do tạo muối C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub>Cl) hơn nhiều so với trong nước."
+  },
+  {
+    "id": "ds03_q26",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Tiến hành thí nghiệm thủy phân cellulose:<br>• <b>Bước 1:</b> Cho nhúm bông (~2 g) vào cốc chứa 20 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 70%, khuấy nhẹ đến khi bông tan hết thu được dung dịch (1).<br>• <b>Bước 2:</b> Thêm dung dịch NaOH 1 M vào dung dịch (1) cho đến khi quỳ tím chuyển xanh, rồi thêm 1 mL CuSO<sub>4</sub> 5% và 1 mL NaOH 1 M thu được dung dịch (2).<br>• <b>Bước 3:</b> Ngâm cốc đựng dung dịch (2) trong nồi nước nóng khoảng 10 phút.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sau bước 2, dung dịch thu được có màu xanh lam.",
+        "ans": true,
+        "trap": "Glucose sinh ra sau thủy phân hòa tan Cu(OH)<sub>2</sub> ở nhiệt độ thường tạo phức đồng(II) màu xanh lam."
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng thủy phân cellulose xảy ra ở bước 1.",
+        "ans": true,
+        "trap": "Cellulose (bông) bị thủy phân trong dung dịch H<sub>2</sub>SO<sub>4</sub> 70% tạo glucose."
+      },
+      {
+        "label": "c",
+        "text": "Sau bước 3, trong cốc xuất hiện kết tủa màu đỏ gạch.",
+        "ans": true,
+        "trap": "Khi đun nóng, nhóm –CHO của glucose khử Cu(OH)<sub>2</sub> tạo kết tủa đỏ gạch Cu<sub>2</sub>O."
+      },
+      {
+        "label": "d",
+        "text": "Tại bước 1, có thể thay dung dịch H<sub>2</sub>SO<sub>4</sub> 70% bằng dung dịch H<sub>2</sub>SO<sub>4</sub> 98% thì kết quả các bước sau tương tự.",
+        "ans": false,
+        "trap": "H<sub>2</sub>SO<sub>4</sub> 98% có tính háo nước và oxi hóa rất mạnh sẽ làm than hóa bông (chuyển màu đen) thay vì thủy phân tạo glucose."
+      }
+    ],
+    "hints": [
+      "H<sub>2</sub>SO<sub>4</sub> 70% thủy phân cellulose thành glucose; còn H<sub>2</sub>SO<sub>4</sub> 98% làm than hóa carbohydrate."
+    ],
+    "solution": "<b>a) Đúng:</b> Glucose có nhiều nhóm –OH kề nhau hòa tan Cu(OH)<sub>2</sub> tạo dung dịch màu xanh lam.<br><b>b) Đúng:</b> Bước 1 là phản ứng thủy phân cellulose thành glucose.<br><b>c) Đúng:</b> Đun nóng dung dịch (2) tạo kết tủa đỏ gạch Cu<sub>2</sub>O.<br><b>d) Sai:</b> H<sub>2</sub>SO<sub>4</sub> 98% gây phản ứng than hóa bông (tạo C màu đen)."
+  },
+  {
+    "id": "ds03_q28",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q28.webp",
+    "stem": "<p>Gang là hợp kim chứa khoảng 95% sắt, 2% đến 5% carbon và một số nguyên tố khác, được sản xuất trong lò cao theo các vùng nhiệt độ như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Quặng sắt dùng sản xuất gang là quặng hematit (thành phần chính Fe<sub>2</sub>O<sub>3</sub>) và manhetit (thành phần chính Fe<sub>3</sub>O<sub>4</sub>).",
+        "ans": true,
+        "trap": "Hematite (Fe<sub>2</sub>O<sub>3</sub>) và magnetite (Fe<sub>3</sub>O<sub>4</sub>) là 2 loại quặng giàu sắt phổ biến nhất để luyện gang."
+      },
+      {
+        "label": "b",
+        "text": "Gang được tạo ra ở nhiệt độ 800 °C.",
+        "ans": false,
+        "trap": "Ở 700–800 °C mới chỉ tạo Fe rắn; gang lỏng chỉ tạo thành ở vùng bụng/nồi lò (1500–1800 °C) khi sắt nóng chảy hòa tan thêm carbon."
+      },
+      {
+        "label": "c",
+        "text": "Xỉ có thành phần chính là CaSiO<sub>3</sub> và có khối lượng riêng nhẹ hơn gang.",
+        "ans": true,
+        "trap": "Quan sát nồi lò: lớp xỉ (CaSiO<sub>3</sub>) nổi lên trên lớp gang lỏng để bảo vệ gang không bị oxi hóa lại."
+      },
+      {
+        "label": "d",
+        "text": "Trộn 3,5 tấn sắt thép phế liệu (75% Fe, 23% Fe<sub>2</sub>O<sub>3</sub>, 2% C) với 6 tấn gang (95% Fe, 5% C) để luyện thép theo phản ứng 2Fe<sub>2</sub>O<sub>3</sub> + 3C → 4Fe + 3CO<sub>2</sub> thì thu được thép chứa 1,6% C.",
+        "ans": false,
+        "trap": "m(Fe<sub>2</sub>O<sub>3</sub>) = 0,805 tấn ⇒ n = 0,005031 Mmol ⇒ m(C pư) = 0,09056 tấn, m(Fe tạo) = 0,5635 tấn ⇒ m(C dư) = 0,2794 tấn; m(Fe tổng) = 8,8885 tấn ⇒ %C = 0,2794 / 9,1679 = 3,05% (≠ 1,6%)."
+      }
+    ],
+    "hints": [
+      "Tính lượng Fe<sub>2</sub>O<sub>3</sub> trong 3,5 tấn phế liệu → lượng C bị oxi hóa thành CO<sub>2</sub> → %C còn lại trong hỗn hợp Fe + C."
+    ],
+    "solution": "<b>a) Đúng:</b> Quặng hematite (Fe<sub>2</sub>O<sub>3</sub>) và magnetite (Fe<sub>3</sub>O<sub>4</sub>) được dùng phổ biến để luyện gang.<br><b>b) Sai:</b> 700–800 °C là vùng khử FeO thành Fe; gang lỏng hình thành ở vùng nóng chảy 1500–1800 °C.<br><b>c) Đúng:</b> Xỉ CaSiO<sub>3</sub> nhẹ hơn nên nổi phía trên gang lỏng.<br><b>d) Sai:</b> m<sub>Fe<sub>2</sub>O<sub>3</sub></sub> = 3,5×0,23 = 0,805 tấn (0,005031 Mmol) ⇒ m<sub>C pư</sub> = 0,005031×1,5×12 = 0,09056 tấn; m<sub>Fe mới</sub> = 0,005031×2×56 = 0,5635 tấn. Tổng m<sub>Fe</sub> = 3,5×0,75 + 6×0,95 + 0,5635 = 8,8885 tấn; m<sub>C dư</sub> = 3,5×0,02 + 6×0,05 − 0,09056 = 0,2794 tấn ⇒ %C = 0,2794 / (8,8885 + 0,2794) = <b>3,05%</b>."
+  },
+  {
+    "id": "ds03_q29",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Trong phương pháp nấu rượu gạo truyền thống, tinh bột được thủy phân rồi lên men rượu nhờ enzyme:<br>(C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> + nH<sub>2</sub>O → nC<sub>6</sub>H<sub>12</sub>O<sub>6</sub><br>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub><br>Biết độ rượu là % thể tích ethanol trong rượu và khối lượng riêng của ethanol là 0,8 g/mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khối lượng của ethanol có trong 1,5 lít rượu 30° là 450 gam (làm tròn đến hàng đơn vị).",
+        "ans": false,
+        "trap": "V<sub>ethanol</sub> = 1500 × 30% = 450 mL ⇒ m<sub>ethanol</sub> = 450 × 0,8 = 360 g (450 là thể tích mL, chưa nhân d = 0,8!)."
+      },
+      {
+        "label": "b",
+        "text": "Công thức phân tử của ethanol là C<sub>2</sub>H<sub>6</sub>O.",
+        "ans": true,
+        "trap": "C<sub>2</sub>H<sub>5</sub>OH có CTPT là C<sub>2</sub>H<sub>6</sub>O."
+      },
+      {
+        "label": "c",
+        "text": "Phương pháp điều chế ethanol bằng cách trên được gọi là phương pháp sinh học.",
+        "ans": true,
+        "trap": "Lên men tinh bột nhờ vi sinh vật/enzyme là phương pháp sinh học (sinh hóa)."
+      },
+      {
+        "label": "d",
+        "text": "Để tách rượu (hỗn hợp ethanol và nước) ra khỏi hỗn hợp sau lên men, sử dụng phương pháp chưng cất là phù hợp nhất.",
+        "ans": true,
+        "trap": "Ethanol (t<sub>s</sub> = 78,3 °C) bay hơi trước nước (100 °C) và tách khỏi bã rượu rắn bằng phương pháp chưng cất."
+      }
+    ],
+    "hints": [
+      "Nhớ công thức m = V × d: tính V<sub>ethanol</sub> trước rồi mới nhân d = 0,8 g/mL."
+    ],
+    "solution": "<b>a) Sai:</b> V<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 1500 × 0,30 = 450 mL ⇒ m = 450 × 0,8 = <b>360 g</b> (≠ 450 g).<br><b>b) Đúng:</b> CTPT của ethanol là C<sub>2</sub>H<sub>6</sub>O.<br><b>c) Đúng:</b> Lên men từ nguồn nông sản chứa tinh bột gọi là phương pháp sinh học.<br><b>d) Đúng:</b> Chưng cất là phương pháp chuẩn để tách hỗn hợp ethanol – nước khỏi bã rượu."
+  },
+  {
+    "id": "ds03_q30",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q30.webp",
+    "stem": "<p>Tylenol 500 mg (mỗi viên chứa 500 mg acetaminophen/paracetamol tinh khiết) là thuốc giảm đau, hạ sốt phổ biến. Tylenol được điều chế từ <i>p</i>-aminophenol và acetic anhydride theo sơ đồ như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tylenol chứa liên kết peptide.",
+        "ans": false,
+        "trap": "Liên kết –NH–CO– trong Tylenol là liên kết amide thường (tạo từ amine thơm và acetic anhydride), KHÔNG phải liên kết peptide (chỉ có giữa các đơn vị α-amino acid)."
+      },
+      {
+        "label": "b",
+        "text": "1 mol Tylenol phản ứng với tối đa 2 mol NaOH.",
+        "ans": true,
+        "trap": "Khi đun nóng với NaOH dư: nhóm –OH phenol phản ứng với 1 mol NaOH và nhóm amide –NH–CO–CH<sub>3</sub> bị thủy phân tiêu thụ thêm 1 mol NaOH (tổng tối đa 2 mol)."
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng điều chế Tylenol là phản ứng ester hóa.",
+        "ans": false,
+        "trap": "Nhóm –NH<sub>2</sub> phản ứng với acetic anhydride tạo liên kết amide (phản ứng acyl hóa/amide hóa), không phải ester hóa."
+      },
+      {
+        "label": "d",
+        "text": "Để sản xuất 10 nghìn hộp thuốc, mỗi hộp chứa 325 viên Tylenol 500 mg (hiệu suất cả quá trình 75%) cần 1564 kg p-aminophenol (làm tròn đến hàng đơn vị).",
+        "ans": true,
+        "trap": "m<sub>Tylenol</sub> = 10000 × 325 × 0,5 g = 1625 kg; M<sub>Tylenol</sub> = 151; M<sub>p-aminophenol</sub> = 109 ⇒ m = (1625/151) × 109 / 0,75 = 1564,02 ≈ 1564 kg."
+      }
+    ],
+    "hints": [
+      "Phân biệt liên kết amide và liên kết peptide; M(C<sub>8</sub>H<sub>9</sub>NO<sub>2</sub>) = 151, M(C<sub>6</sub>H<sub>7</sub>NO) = 109."
+    ],
+    "solution": "<b>a) Sai:</b> Nhóm –CO–NH– trong Tylenol là nhóm amide, không phải liên kết peptide (vì không tạo từ 2 α-amino acid).<br><b>b) Đúng:</b> 1 mol nhóm –OH phenol + 1 mol thủy phân nhóm amide –NH–CO–CH<sub>3</sub> trong NaOH đun nóng ⇒ tối đa 2 mol NaOH.<br><b>c) Sai:</b> Đây là phản ứng acyl hóa nhóm –NH<sub>2</sub> tạo amide.<br><b>d) Đúng:</b> m<sub>Tylenol</sub> = 10 000 × 325 × 0,5×10<sup>-3</sup> = 1625 kg ⇒ m(p-aminophenol) = (1625 / 151) × 109 / 0,75 = <b>1564 kg</b>."
+  },
+  {
+    "id": "ds03_q31",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Một nhóm học sinh đo pH các dung dịch 0,1 M ở 25 °C để kiểm chứng giả thuyết: <i>“Khi tăng số lượng carbon trong phân tử amine thì tính base của amine tăng làm cho pH của dung dịch tăng”</i>. Kết quả đo được như sau:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Dung dịch (0,1 M)</th><th>NH<sub>3</sub></th><th>CH<sub>3</sub>NH<sub>2</sub></th><th>CH<sub>3</sub>CH<sub>2</sub>NH<sub>2</sub></th><th>CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub></th><th>(CH<sub>3</sub>)<sub>2</sub>NH</th></tr></thead><tbody><tr><td>Giá trị pH</td><td>11,1</td><td>11,3</td><td>11,4</td><td>11,5</td><td>11,7</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Từ kết quả thí nghiệm, kết luận giả thuyết ban đầu của nhóm học sinh là chưa đúng.",
+        "ans": true,
+        "trap": "(CH<sub>3</sub>)<sub>2</sub>NH chỉ có 2C nhưng pH = 11,7 cao hơn CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> có 3C (pH = 11,5) ⇒ số C không phải yếu tố duy nhất quyết định."
+      },
+      {
+        "label": "b",
+        "text": "Trong các chất được khảo sát, CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> có tính base mạnh nhất.",
+        "ans": false,
+        "trap": "(CH<sub>3</sub>)<sub>2</sub>NH có pH = 11,7 cao nhất nên có tính base mạnh nhất trong dãy."
+      },
+      {
+        "label": "c",
+        "text": "Bậc amine không ảnh hưởng đến tính base của amine.",
+        "ans": false,
+        "trap": "So sánh hai đồng phân C<sub>2</sub>H<sub>7</sub>N: amine bậc II (CH<sub>3</sub>)<sub>2</sub>NH (pH = 11,7) mạnh hơn hẳn amine bậc I C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub> (pH = 11,4)."
+      },
+      {
+        "label": "d",
+        "text": "CH<sub>3</sub>NH<sub>2</sub> có tên gốc – chức là methylamine.",
+        "ans": true,
+        "trap": "Tên gốc – chức chuẩn của CH<sub>3</sub>NH<sub>2</sub> là methylamine."
+      }
+    ],
+    "hints": [
+      "So sánh cặp đồng phân CH<sub>3</sub>CH<sub>2</sub>NH<sub>2</sub> (2C, bậc I) và (CH<sub>3</sub>)<sub>2</sub>NH (2C, bậc II) với CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> (3C)."
+    ],
+    "solution": "<b>a) Đúng:</b> (CH<sub>3</sub>)<sub>2</sub>NH (2C) có pH = 11,7 &gt; CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub> (3C, pH = 11,5) ⇒ giả thuyết ban đầu chưa đúng.<br><b>b) Sai:</b> (CH<sub>3</sub>)<sub>2</sub>NH có pH lớn nhất (11,7) nên tính base mạnh nhất.<br><b>c) Sai:</b> Bậc amine ảnh hưởng rõ rệt (amine bậc II mạnh hơn amine bậc I cùng số C).<br><b>d) Đúng:</b> Tên gốc – chức của CH<sub>3</sub>NH<sub>2</sub> là methylamine."
+  },
+  {
+    "id": "ds03_q32",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Để xác định hàm lượng nước kết tinh trong muối FeSO<sub>4</sub>·xH<sub>2</sub>O (chất A màu xanh nhạt, tinh khiết), nhóm học sinh tiến hành cân chén nung (m<sub>1</sub>), thêm chất A rồi cân (m<sub>2</sub>), sau đó đun nóng nhẹ nhiều lần (tránh phân hủy FeSO<sub>4</sub> thành Fe<sub>2</sub>O<sub>3</sub> đỏ nâu), để nguội và cân (m<sub>3</sub>) đến khối lượng không đổi (chất rắn không có màu đỏ nâu):</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Lần cân</th><th>Khối lượng (g)</th></tr></thead><tbody><tr><td>m<sub>1</sub> (chén nung)</td><td>28,10</td></tr><tr><td>m<sub>2</sub> (chén + chất A)</td><td>29,60</td></tr><tr><td>m<sub>3</sub> sau lần nung 1</td><td>29,30</td></tr><tr><td>m<sub>3</sub> sau lần nung 2</td><td>29,10</td></tr><tr><td>m<sub>3</sub> sau lần nung 3 / 4 / 5</td><td>28,90</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Giả thuyết phù hợp với mục đích thí nghiệm là: “Nếu đun nóng nhẹ mẫu rắn FeSO<sub>4</sub>·xH<sub>2</sub>O thì nước kết tinh sẽ tách ra ở dạng hơi làm khối lượng mẫu rắn giảm, nhờ đó xác định được hàm lượng nước kết tinh”.",
+        "ans": true,
+        "trap": "Giả thuyết nêu đúng cơ sở phương pháp trọng lượng (tách nước kết tinh bằng nhiệt)."
+      },
+      {
+        "label": "b",
+        "text": "Chưa có dấu hiệu hình thành iron(III) oxide trong quá trình nung.",
+        "ans": true,
+        "trap": "Đề bài nêu rõ chất rắn sau nung không có màu đỏ nâu của Fe<sub>2</sub>O<sub>3</sub>."
+      },
+      {
+        "label": "c",
+        "text": "Phần trăm khối lượng (làm tròn đến hàng phần mười) của nước kết tinh trong muối FeSO<sub>4</sub>·xH<sub>2</sub>O xác định được từ thí nghiệm là 13,3%.",
+        "ans": false,
+        "trap": "m<sub>mẫu</sub> = 29,60 − 28,10 = 1,50 g; m<sub>H<sub>2</sub>O</sub> = 29,60 − 28,90 = 0,70 g ⇒ %m<sub>H<sub>2</sub>O</sub> = (0,70/1,50)×100% = 46,7% (≠ 13,3%)."
+      },
+      {
+        "label": "d",
+        "text": "Sự giảm khối lượng của chén nung chứa A là do nước kết tinh tách ra khỏi A và bay hơi.",
+        "ans": true,
+        "trap": "Do muối không bị phân hủy thành Fe<sub>2</sub>O<sub>3</sub> nên toàn bộ độ giảm khối lượng là hơi nước thoát ra."
+      }
+    ],
+    "hints": [
+      "m<sub>A</sub> = m<sub>2</sub> − m<sub>1</sub> = 1,50 g; m<sub>H<sub>2</sub>O</sub> = m<sub>2</sub> − m<sub>3(không đổi)</sub> = 0,70 g."
+    ],
+    "solution": "<b>a) Đúng:</b> Đúng bản chất thí nghiệm xác định nước kết tinh bằng cách đun nóng nhẹ.<br><b>b) Đúng:</b> Chất rắn còn lại không xuất hiện màu đỏ nâu của Fe<sub>2</sub>O<sub>3</sub>.<br><b>c) Sai:</b> m<sub>A</sub> = 29,60 − 28,10 = 1,50 g; m<sub>H<sub>2</sub>O</sub> = 29,60 − 28,90 = 0,70 g ⇒ %m<sub>H<sub>2</sub>O</sub> = (0,70 / 1,50) × 100% = <b>46,7%</b> (tương ứng x ≈ 7).<br><b>d) Đúng:</b> Độ giảm khối lượng chính là lượng nước kết tinh bay hơi."
+  },
+  {
+    "id": "ds03_q33",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q33.webp",
+    "stem": "<p>Trong dung dịch, glucose tồn tại chủ yếu ở hai dạng mạch vòng α-glucose và β-glucose, chuyển hóa lẫn nhau thông qua dạng mạch hở như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dạng α-glucose và β-glucose khác nhau vị trí trong không gian của nhóm –OH hemiacetal.",
+        "ans": true,
+        "trap": "Ở α-glucose nhóm –OH tại C1 hướng xuống dưới (trans với –CH<sub>2</sub>OH), ở β-glucose hướng lên trên (cis với –CH<sub>2</sub>OH)."
+      },
+      {
+        "label": "b",
+        "text": "Khi phản ứng với CH<sub>3</sub>OH (dư) trong HCl thì chỉ có nhóm –OH hemiacetal của α-glucose bị ether hoá.",
+        "ans": false,
+        "trap": "Cả nhóm –OH hemiacetal của α-glucose và β-glucose đều phản ứng tạo methyl α-glucoside và methyl β-glucoside."
+      },
+      {
+        "label": "c",
+        "text": "Glucose ở dạng vòng α và β đều không tham gia phản ứng lên men.",
+        "ans": false,
+        "trap": "Trong dung dịch, hai dạng vòng và dạng hở nằm trong cân bằng chuyển hóa nên glucose lên men rượu bình thường."
+      },
+      {
+        "label": "d",
+        "text": "Khi phản ứng với Cu(OH)<sub>2</sub>/NaOH ở nhiệt độ thường và Cu(OH)<sub>2</sub>/NaOH đun nóng thì glucose đều bị oxi hóa.",
+        "ans": false,
+        "trap": "Ở nhiệt độ thường chỉ xảy ra phản ứng tạo phức xanh lam (không phải phản ứng oxi hóa – khử); chỉ khi đun nóng glucose mới bị oxi hóa tạo Cu<sub>2</sub>O đỏ gạch."
+      }
+    ],
+    "hints": [
+      "Phân biệt phản ứng tạo phức của polyalcohol (nhiệt độ thường) với phản ứng oxi hóa nhóm –CHO (đun nóng)."
+    ],
+    "solution": "<b>a) Đúng:</b> α- và β-glucose là hai đồng phân anomer khác nhau ở cấu hình nhóm –OH hemiacetal (C1).<br><b>b) Sai:</b> Cả hai dạng α và β đều phản ứng với CH<sub>3</sub>OH/HCl khan tạo hỗn hợp methyl α- và β-glucoside.<br><b>c) Sai:</b> Dung dịch glucose lên men rượu tạo C<sub>2</sub>H<sub>5</sub>OH và CO<sub>2</sub>.<br><b>d) Sai:</b> Ở nhiệt độ thường chỉ có phản ứng tạo phức màu xanh lam, không xảy ra oxi hóa – khử."
+  },
+  {
+    "id": "ds03_q34",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q34.webp",
+    "stem": "<p>Thí nghiệm điều chế và thử tính chất hóa học của khí X:<br>• <b>Bước 1:</b> Cho khoảng 5 g đất đèn vào bình cầu có nhánh, nước cất vào phễu nhỏ giọt như hình bên.<br>• <b>Bước 2:</b> Nhỏ từ từ nước xuống, dẫn khí X qua bình rửa khí NaOH rồi sục vào ống nghiệm chứa nước Br<sub>2</sub> loãng thấy mất màu.<br>• <b>Bước 3:</b> Đốt cháy khí X ở đầu ống dẫn khí vuốt nhọn.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Đất đèn có thành phần chính là Al<sub>4</sub>C<sub>3</sub>.",
+        "ans": false,
+        "trap": "Thành phần chính của đất đèn là calcium carbide (CaC<sub>2</sub>); Al<sub>4</sub>C<sub>3</sub> tạo khí methane (CH<sub>4</sub>)."
+      },
+      {
+        "label": "b",
+        "text": "Bình chứa dung dịch NaOH dùng để hấp thụ các tạp chất độc hại như phosphine, arsine có mùi sốc (có thể có trong đất đèn).",
+        "ans": true,
+        "trap": "Đất đèn kỹ thuật chứa tạp chất Ca<sub>3</sub>P<sub>2</sub>, CaS, Ca<sub>3</sub>As<sub>2</sub> sinh ra PH<sub>3</sub>, H<sub>2</sub>S, AsH<sub>3</sub>... được giữ lại bớt qua bình rửa khí."
+      },
+      {
+        "label": "c",
+        "text": "Khí X thoát ra có tên thông thường là ethyne và làm mất màu nước bromine.",
+        "ans": false,
+        "trap": "X là C<sub>2</sub>H<sub>2</sub>: <b>acetylene</b> mới là tên thông thường, còn <b>ethyne</b> là tên thay thế (bẫy đổi tên gọi!)."
+      },
+      {
+        "label": "d",
+        "text": "1 phân tử X có thể cộng tối đa với 2 phân tử bromine.",
+        "ans": true,
+        "trap": "C<sub>2</sub>H<sub>2</sub> có 1 liên kết ba (2 liên kết π) nên cộng tối đa 2 phân tử Br<sub>2</sub> tạo C<sub>2</sub>H<sub>2</sub>Br<sub>4</sub>."
+      }
+    ],
+    "hints": [
+      "Cẩn thận bẫy ở ý c: acetylene là tên thông thường, ethyne là tên thay thế!"
+    ],
+    "solution": "<b>a) Sai:</b> Thành phần chính của đất đèn là <b>CaC<sub>2</sub></b> (CaC<sub>2</sub> + 2H<sub>2</sub>O → C<sub>2</sub>H<sub>2</sub>↑ + Ca(OH)<sub>2</sub>).<br><b>b) Đúng:</b> Dung dịch NaOH giúp loại bỏ bớt tạp chất khí mùi khó chịu (H<sub>2</sub>S, PH<sub>3</sub>, AsH<sub>3</sub>...).<br><b>c) Sai:</b> Tên thông thường của C<sub>2</sub>H<sub>2</sub> là <b>acetylene</b>; <i>ethyne</i> là tên thay thế.<br><b>d) Đúng:</b> CH≡CH + 2Br<sub>2</sub> → CHBr<sub>2</sub>–CHBr<sub>2</sub>."
+  },
+  {
+    "id": "ds03_q35",
+    "grade": "12",
+    "chapter": "Điện phân – Tinh chế – Mạ điện",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Để mạ nickel (Ni) lên thanh sắt (Fe), có thể tiến hành theo hai cách:<br>• <b>Cách 1:</b> Nhúng thanh Fe vào dung dịch NiSO<sub>4</sub> thích hợp.<br>• <b>Cách 2:</b> Mạ điện bằng cách điện phân dung dịch NiSO<sub>4</sub> và H<sub>2</sub>SO<sub>4</sub> với một điện cực là thanh Fe cần mạ và điện cực còn lại là thanh Ni.<br>Cho E<sup>o</sup>(Fe<sup>2+</sup>/Fe) = −0,440 V; E<sup>o</sup>(Ni<sup>2+</sup>/Ni) = −0,236 V.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong khoảng thời gian như nhau, cả 2 cách đều xuất hiện lớp Ni phủ trên bề mặt thanh sắt với lượng bằng nhau.",
+        "ans": false,
+        "trap": "Cách 1 phản ứng tự diễn biến và nhanh chóng dừng lại khi lớp Ni mỏng phủ kín bề mặt Fe, còn cách 2 mạ điện chủ động theo cường độ dòng điện nên lượng Ni phủ lớn hơn nhiều."
+      },
+      {
+        "label": "b",
+        "text": "Sử dụng cách 1 chỉ mạ được một lớp nickel rất mỏng lên bề mặt thanh sắt và tốc độ của phản ứng giảm nhanh theo thời gian.",
+        "ans": true,
+        "trap": "Khi lớp Ni bám kín bề mặt Fe, Fe không còn tiếp xúc với dung dịch NiSO<sub>4</sub> nên phản ứng Fe + Ni<sup>2+</sup> → Fe<sup>2+</sup> + Ni chậm dần rồi dừng."
+      },
+      {
+        "label": "c",
+        "text": "Cả 2 cách Ni đều đóng vai trò cực âm và xảy ra quá trình oxi hoá.",
+        "ans": false,
+        "trap": "Ở cách 2 (mạ điện), thanh Ni là cực dương (anode, bị oxi hóa Ni → Ni<sup>2+</sup> + 2e); còn ở cách 1 (ăn mòn điện hóa), Ni là cực dương (xảy ra sự khử Ni<sup>2+</sup> + 2e → Ni)."
+      },
+      {
+        "label": "d",
+        "text": "Để mạ lớp Ni dày 0,2 mm lên mặt xung quanh thanh sắt hình trụ đường kính 5 cm, dài 12 cm theo cách 2 với I = 8,0 A cần thời gian 3,83 giờ (biết d<sub>Ni</sub> = 8,91 g/cm<sup>3</sup>, π = 3,14, F = 96 500, Ni = 59, làm tròn đến hàng phần trăm).",
+        "ans": true,
+        "trap": "R = 2,5 cm; d = 0,02 cm ⇒ V<sub>Ni</sub> = π[(2,52)<sup>2</sup> − 2,5<sup>2</sup>]×12 = 3,783 cm<sup>3</sup> ⇒ m<sub>Ni</sub> = 33,707 g ⇒ t = (33,707/59)×2×96500 / (8,0×3600) = 3,83 giờ."
+      }
+    ],
+    "hints": [
+      "Tính thể tích lớp mạ hình trụ rỗng V = π[(R + δ)<sup>2</sup> − R<sup>2</sup>]·h với R = 2,5 cm, δ = 0,02 cm, h = 12 cm."
+    ],
+    "solution": "<b>a) Sai:</b> Hai cơ chế khác hẳn nhau nên lượng Ni phủ trong cùng thời gian không bằng nhau.<br><b>b) Đúng:</b> Lớp Ni phủ kín bề mặt cản trở tiếp xúc giữa Fe và Ni<sup>2+</sup> nên phản ứng dừng sớm.<br><b>c) Sai:</b> Ở cách 2, thanh Ni nối cực dương (anode) bị oxi hóa; ở cách 1, Ni là cực dương xảy ra quá trình khử Ni<sup>2+</sup>.<br><b>d) Đúng:</b> V = 3,14 × (2,52<sup>2</sup> − 2,50<sup>2</sup>) × 12 = 3,78307 cm<sup>3</sup> ⇒ m<sub>Ni</sub> = 3,78307 × 8,91 = 33,707 g ⇒ t = (33,707 / 59) × 2 × 96500 / 8,0 = 13 782 s = <b>3,83 giờ</b>."
+  },
+  {
+    "id": "ds03_q36",
+    "grade": "12",
+    "chapter": "Ester – Lipid & Biodiesel",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>• <b>Biodiesel</b> là hỗn hợp các methyl ester của acid béo điều chế từ dầu thực vật/mỡ động vật với methanol dư (xt KOH/NaOH). Thành phần 100 g biodiesel như sau:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>C<sub>15</sub>H<sub>31</sub>COOCH<sub>3</sub></th><th>C<sub>17</sub>H<sub>33</sub>COOCH<sub>3</sub></th><th>C<sub>17</sub>H<sub>31</sub>COOCH<sub>3</sub></th><th>C<sub>17</sub>H<sub>29</sub>COOCH<sub>3</sub></th></tr></thead><tbody><tr><td>14 g</td><td>23 g</td><td>51 g</td><td>12 g</td></tr></tbody></table></div><p>• <b>Xăng E5</b> chứa 5% thể tích ethanol (d = 0,789 g/mL), còn lại là hỗn hợp 2 alkane C<sub>8</sub>H<sub>18</sub> và C<sub>9</sub>H<sub>20</sub> tỉ lệ mol 4 : 3 (d = 0,7 g/mL).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong 4 methyl ester trên, có 1 methyl ester thuộc loại no, đơn chức, mạch hở.",
+        "ans": true,
+        "trap": "Chỉ có C<sub>15</sub>H<sub>31</sub>COOCH<sub>3</sub> (methyl palmitate, C<sub>17</sub>H<sub>34</sub>O<sub>2</sub>) là no, đơn chức, mạch hở; 3 chất còn lại có 1, 2 và 3 nối đôi C=C."
+      },
+      {
+        "label": "b",
+        "text": "Dầu ăn đã qua sử dụng có thể thu gom để chế tạo dầu biodiesel.",
+        "ans": true,
+        "trap": "Dầu ăn thải vẫn giàu triglyceride nên có thể tinh lọc và chuyển hóa ester với CH<sub>3</sub>OH tạo biodiesel."
+      },
+      {
+        "label": "c",
+        "text": "Đốt cháy hoàn toàn cùng 1 thể tích dầu biodiesel (d = 0,88 kg/L) hoặc xăng E5 thì lượng khí CO<sub>2</sub> thoát ra của dầu biodiesel nhiều hơn so với xăng E5.",
+        "ans": true,
+        "trap": "Xét 1 L: biodiesel (880 g) sinh 56,62 mol CO<sub>2</sub>; xăng E5 (50 mL ethanol + 950 mL alkane) sinh 1,72 + 46,70 = 48,42 mol CO<sub>2</sub> ⇒ biodiesel nhiều hơn."
+      },
+      {
+        "label": "d",
+        "text": "Điểm hạn chế của dầu biodiesel là khó dùng ở những nơi có thời tiết lạnh, vì dễ bị đóng thành lớp mỡ.",
+        "ans": true,
+        "trap": "Biodiesel có điểm đông đặc/điểm vẩn đục cao hơn diesel hóa thạch nên dễ đông đặc ở nhiệt độ thấp."
+      }
+    ],
+    "hints": [
+      "Tính tổng số mol CO<sub>2</sub> khi đốt 1 L biodiesel (880 g) so với 1 L xăng E5 (50 mL C<sub>2</sub>H<sub>5</sub>OH + 950 mL hỗn hợp alkane)."
+    ],
+    "solution": "<b>a) Đúng:</b> Duy nhất C<sub>15</sub>H<sub>31</sub>COOCH<sub>3</sub> là ester no, đơn chức, mạch hở.<br><b>b) Đúng:</b> Tái chế dầu ăn đã qua sử dụng làm biodiesel rất phổ biến và thân thiện môi trường.<br><b>c) Đúng:</b> Trong 1 L biodiesel (880 g): n<sub>CO<sub>2</sub></sub> = 8,8 × (14/270×17 + 23/296×19 + 51/294×19 + 12/292×19) = <b>56,62 mol</b>. Trong 1 L xăng E5: n<sub>CO<sub>2</sub>(ethanol)</sub> = (50×0,789/46)×2 = 1,72 mol; n<sub>CO<sub>2</sub>(alkane)</sub> = [950×0,7 / (4×114 + 3×128)]×(4×8 + 3×9) = 46,70 mol ⇒ tổng = <b>48,42 mol</b> &lt; 56,62 mol.<br><b>d) Đúng:</b> Biodiesel dễ bị đông đặc (tạo sáp/mỡ) khi trời lạnh."
+  },
+  {
+    "id": "ds03_q37",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "image": "images/ds03_q37.webp",
+    "stem": "<p>Cho công thức khung phân tử của 2 hydrocarbon A (Limonene — có trong tinh dầu cam, chanh) và B (Isooctane — một thành phần của xăng) như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "A là alkene, B là alkane.",
+        "ans": false,
+        "trap": "A (limonene, C<sub>10</sub>H<sub>16</sub>) có 1 vòng và 2 liên kết đôi C=C nên là cyclodiene (không phải alkene mạch hở C<sub>n</sub>H<sub>2n</sub>); B là alkane."
+      },
+      {
+        "label": "b",
+        "text": "A có số nguyên tử carbon nhiều hơn B.",
+        "ans": true,
+        "trap": "A (limonene) có 10 nguyên tử C (C<sub>10</sub>H<sub>16</sub>); B (isooctane) có 8 nguyên tử C (C<sub>8</sub>H<sub>18</sub>)."
+      },
+      {
+        "label": "c",
+        "text": "Để nhận biết A và B có thể dùng phản ứng với dung dịch bromine hoặc dung dịch KMnO<sub>4</sub>.",
+        "ans": true,
+        "trap": "A có liên kết đôi C=C nên làm mất màu dung dịch Br<sub>2</sub> và KMnO<sub>4</sub> ở nhiệt độ thường; B (alkane) không phản ứng."
+      },
+      {
+        "label": "d",
+        "text": "B tác dụng với Cl<sub>2</sub> (ánh sáng, tỉ lệ 1:1) có thể cho tối đa 5 sản phẩm thế monohalogen.",
+        "ans": false,
+        "trap": "Isooctane là (CH<sub>3</sub>)<sub>3</sub>C–CH<sub>2</sub>–CH(CH<sub>3</sub>)<sub>2</sub> chỉ có 4 loại nguyên tử H khác nhau (C bậc 4 không có H) ⇒ tối đa 4 dẫn xuất monochloro."
+      }
+    ],
+    "hints": [
+      "Alkene phải mạch hở có 1 nối đôi C=C; đếm số vị trí H không tương đương trong (CH<sub>3</sub>)<sub>3</sub>C–CH<sub>2</sub>–CH(CH<sub>3</sub>)<sub>2</sub>."
+    ],
+    "solution": "<b>a) Sai:</b> Limonene có vòng 6 cạnh và 2 liên kết đôi (C<sub>10</sub>H<sub>16</sub>), không phải alkene.<br><b>b) Đúng:</b> A có 10C &gt; B có 8C.<br><b>c) Đúng:</b> A làm mất màu nước Br<sub>2</sub> và dung dịch KMnO<sub>4</sub>; B không phản ứng.<br><b>d) Sai:</b> (CH<sub>3</sub>)<sub>3</sub>C–CH<sub>2</sub>–CH(CH<sub>3</sub>)<sub>2</sub> có 4 vị trí thế H khác nhau (3 nhóm –CH<sub>3</sub> đầu trái tương đương, –CH<sub>2</sub>–, –CH–, và 2 nhóm –CH<sub>3</sub> đầu phải tương đương) ⇒ tối đa <b>4</b> sản phẩm thế monochloro."
+  },
+  {
+    "id": "ds03_q38",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Thuốc mỡ xoa bóp Salymet chứa hợp chất hữu cơ X. Phân tích nguyên tố cho thấy X chứa 63,16% C, 5,26% H về khối lượng, còn lại là O. Phổ IR của X có các peak đặc trưng: C=O (1750–1735 cm<sup>-1</sup>), C–O (1300–1000 cm<sup>-1</sup>) và O–H (3600–3200 cm<sup>-1</sup>). Phổ khối (MS) cho phân tử khối của X là 152 amu. Hợp chất X được điều chế từ phản ứng giữa alcohol Y và hợp chất hữu cơ tạp chức Z (có vòng benzene).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Y là ethyl alcohol.",
+        "ans": false,
+        "trap": "X là C<sub>8</sub>H<sub>8</sub>O<sub>3</sub> (methyl salicylate: o-HO–C<sub>6</sub>H<sub>4</sub>–COOCH<sub>3</sub>) ⇒ Y là methyl alcohol (CH<sub>3</sub>OH), không phải ethyl alcohol."
+      },
+      {
+        "label": "b",
+        "text": "Tổng số nguyên tử trong phân tử X là 17.",
+        "ans": false,
+        "trap": "X có CTPT C<sub>8</sub>H<sub>8</sub>O<sub>3</sub> ⇒ tổng số nguyên tử = 8 + 8 + 3 = 19 (≠ 17)."
+      },
+      {
+        "label": "c",
+        "text": "Z có nhóm –OH và –COOH.",
+        "ans": true,
+        "trap": "Z là salicylic acid (o-HO–C<sub>6</sub>H<sub>4</sub>–COOH), chứa cả nhóm –OH phenol và –COOH."
+      },
+      {
+        "label": "d",
+        "text": "1 mol Z tác dụng vừa đủ với 1 mol sodium hydroxide.",
+        "ans": false,
+        "trap": "Z có 1 nhóm –OH phenol và 1 nhóm –COOH nên 1 mol Z tác dụng vừa đủ với 2 mol NaOH."
+      }
+    ],
+    "hints": [
+      "Từ %C, %H, M = 152 suy ra X là C<sub>8</sub>H<sub>8</sub>O<sub>3</sub> (methyl salicylate — dầu nóng giảm đau)."
+    ],
+    "solution": "<b>Tìm X:</b> C = 152×0,6316/12 = 8; H = 152×0,0526/1 = 8; O = (152 − 96 − 8)/16 = 3 ⇒ X là <b>C<sub>8</sub>H<sub>8</sub>O<sub>3</sub></b> (o-HO–C<sub>6</sub>H<sub>4</sub>–COOCH<sub>3</sub>, methyl salicylate).<br><b>a) Sai:</b> Y là methyl alcohol (CH<sub>3</sub>OH).<br><b>b) Sai:</b> Tổng số nguyên tử = 8 + 8 + 3 = <b>19</b>.<br><b>c) Đúng:</b> Z là salicylic acid (HO–C<sub>6</sub>H<sub>4</sub>–COOH) có cả nhóm –OH và –COOH.<br><b>d) Sai:</b> 1 mol Z phản ứng với tối đa <b>2 mol</b> NaOH (1 mol ở –COOH, 1 mol ở –OH phenol)."
+  },
+  {
+    "id": "ds03_q39",
+    "grade": "10",
+    "chapter": "Năng lượng hóa học",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Trinitroglycerin (C<sub>3</sub>H<sub>5</sub>N<sub>3</sub>O<sub>9</sub>, M = 227) vừa là thuốc nổ vừa được dùng làm thuốc giãn mạch giảm đau thắt ngực. Ở 1 bar và 25 °C, enthalpy phân hủy trinitroglycerin tạo khí N<sub>2</sub>, khí CO<sub>2</sub>, nước lỏng và khí O<sub>2</sub> là −1541,4 kJ/mol. Biết Δ<sub>f</sub>H<sup>o</sup><sub>298</sub> của CO<sub>2</sub>(g) và H<sub>2</sub>O(l) lần lượt là −393,5 kJ/mol và −285,8 kJ/mol.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phương trình hóa học của quá trình phân hủy trinitroglycerin là: 4C<sub>3</sub>H<sub>5</sub>N<sub>3</sub>O<sub>9</sub>(l) → 6N<sub>2</sub>(g) + 12CO<sub>2</sub>(g) + 10H<sub>2</sub>O(l) + O<sub>2</sub>(g).",
+        "ans": true,
+        "trap": "Kiểm tra cân bằng: 12 C, 20 H, 12 N, 36 O (24 + 10 + 2 = 36) — chuẩn xác."
+      },
+      {
+        "label": "b",
+        "text": "Nhiệt tạo thành tiêu chuẩn của trinitroglycerin là −353,6 kJ/mol.",
+        "ans": true,
+        "trap": "Cho 1 mol: Δ<sub>r</sub>H = 3(−393,5) + 2,5(−285,8) − Δ<sub>f</sub>H(TNG) = −1541,4 ⇒ Δ<sub>f</sub>H(TNG) = −1895,0 + 1541,4 = −353,6 kJ/mol."
+      },
+      {
+        "label": "c",
+        "text": "Liều tiêu chuẩn giảm đau thắt ngực là 0,60 mg; nếu toàn bộ lượng thuốc này phân hủy ở điều kiện chuẩn thì năng lượng giải phóng là 4,1 J (làm tròn đến hàng phần mười).",
+        "ans": true,
+        "trap": "Q = (0,60×10<sup>-3</sup> / 227) × 1541,4 × 1000 = 4,074 J ≈ 4,1 J."
+      },
+      {
+        "label": "d",
+        "text": "Để sản xuất 1 tấn thuốc nổ chứa 90,8% trinitroglycerin (hiệu suất 80%) cần 460 kg glycerol.",
+        "ans": true,
+        "trap": "n<sub>TNG</sub> = 908 / 227 = 4 kmol ⇒ m<sub>glycerol</sub> = 4 × 92 / 0,80 = 460 kg."
+      }
+    ],
+    "hints": [
+      "M(C<sub>3</sub>H<sub>5</sub>N<sub>3</sub>O<sub>9</sub>) = 227; M(glycerol C<sub>3</sub>H<sub>8</sub>O<sub>3</sub>) = 92; Δ<sub>f</sub>H<sup>o</sup> của đơn chất N<sub>2</sub>, O<sub>2</sub> bằng 0."
+    ],
+    "solution": "<b>a) Đúng:</b> 4C<sub>3</sub>H<sub>5</sub>N<sub>3</sub>O<sub>9</sub>(l) → 6N<sub>2</sub>(g) + 12CO<sub>2</sub>(g) + 10H<sub>2</sub>O(l) + O<sub>2</sub>(g) cân bằng đủ 12C, 20H, 12N, 36O.<br><b>b) Đúng:</b> Với 1 mol TNG: −1541,4 = 3×(−393,5) + 2,5×(−285,8) − Δ<sub>f</sub>H<sup>o</sup>(TNG) ⇒ Δ<sub>f</sub>H<sup>o</sup>(TNG) = <b>−353,6 kJ/mol</b>.<br><b>c) Đúng:</b> Q = (0,60×10<sup>-3</sup> / 227) × 1541,4 × 10<sup>3</sup> = <b>4,07 J ≈ 4,1 J</b>.<br><b>d) Đúng:</b> n<sub>TNG</sub> = (1000 × 0,908)/227 = 4 kmol ⇒ m<sub>glycerol</sub> = (4 × 92) / 0,80 = <b>460 kg</b>."
+  },
+  {
+    "id": "ds03_q40",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 03",
+    "stem": "<p>Hệ đệm bicarbonate đóng vai trò quan trọng trong điều hòa pH của máu thông qua cân bằng: CO<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>2</sub>CO<sub>3</sub> ⇌ HCO<sub>3</sub><sup>-</sup> + H<sup>+</sup>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tăng nồng độ carbon dioxide trong máu sẽ làm cân bằng chuyển dịch về phía tạo ra nhiều H<sup>+</sup> và HCO<sub>3</sub><sup>-</sup>.",
+        "ans": true,
+        "trap": "Theo nguyên lí Le Chatelier, tăng [CO<sub>2</sub>] đẩy cân bằng theo chiều thuận tạo thêm H<sub>2</sub>CO<sub>3</sub>, H<sup>+</sup> và HCO<sub>3</sub><sup>-</sup>."
+      },
+      {
+        "label": "b",
+        "text": "Giảm nồng độ carbon dioxide trong máu sẽ làm cân bằng chuyển dịch về phía tạo ra nhiều carbonic acid.",
+        "ans": false,
+        "trap": "Giảm [CO<sub>2</sub>] làm cân bằng chuyển dịch theo chiều nghịch (phân hủy H<sub>2</sub>CO<sub>3</sub> thành CO<sub>2</sub> + H<sub>2</sub>O)."
+      },
+      {
+        "label": "c",
+        "text": "Khi carbon dioxide được thở ra ở phổi, cân bằng chuyển dịch về phía tạo ra nhiều carbonic acid.",
+        "ans": false,
+        "trap": "Thở ra CO<sub>2</sub> làm giảm [CO<sub>2</sub>] trong máu nên cân bằng chuyển dịch theo chiều nghịch (giảm H<sub>2</sub>CO<sub>3</sub>)."
+      },
+      {
+        "label": "d",
+        "text": "Khi cơ thể hoạt động mạnh và liên tục, nồng độ carbon dioxide trong máu sẽ tăng; để bù đắp, cơ thể sẽ kích thích hô hấp để thải carbon dioxide ra ngoài.",
+        "ans": true,
+        "trap": "Hô hấp nhanh và sâu giúp thải bớt CO<sub>2</sub> dư, ngăn pH máu giảm quá mức (nhiễm toan)."
+      }
+    ],
+    "hints": [
+      "Áp dụng nguyên lí chuyển dịch cân bằng Le Chatelier khi tăng/giảm nồng độ CO<sub>2</sub>."
+    ],
+    "solution": "<b>a) Đúng:</b> Tăng [CO<sub>2</sub>] đẩy cân bằng sang phải tạo thêm H<sup>+</sup> và HCO<sub>3</sub><sup>-</sup>.<br><b>b) Sai:</b> Giảm [CO<sub>2</sub>] đẩy cân bằng sang trái (giảm lượng H<sub>2</sub>CO<sub>3</sub>).<br><b>c) Sai:</b> Thải CO<sub>2</sub> qua phổi làm giảm [CO<sub>2</sub>] nên cân bằng chuyển dịch theo chiều nghịch.<br><b>d) Đúng:</b> Cơ thể tăng nhịp thở để thải CO<sub>2</sub> dư, duy trì pH máu ổn định."
+  }
+]
