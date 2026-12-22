@@ -283,7 +283,35 @@
           </div>
 
           <!-- Custom Exam Builder Panel -->
-          <div id="custom-builder-panel" class="hidden mt-4 p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700 space-y-4">
+          <div id="custom-builder-panel" class="hidden mt-4 p-4 sm:p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-indigo-200/80 dark:border-indigo-900/60 space-y-4">
+            <!-- Quick Topic Generator -->
+            <div class="p-3.5 rounded-xl bg-indigo-50/80 dark:bg-indigo-950/30 border border-indigo-200/80 dark:border-indigo-800/60 space-y-2.5">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <div class="text-xs font-bold text-indigo-700 dark:text-indigo-300 flex items-center gap-1.5">
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>Ôn nhanh theo chuyên đề (tự chia câu &amp; đề xuất thời gian)
+                </div>
+                <span class="text-[11px] text-indigo-600/80 dark:text-indigo-300/80">Luôn kèm câu VDC</span>
+              </div>
+              <div class="grid sm:grid-cols-12 gap-2">
+                <div class="sm:col-span-6">
+                  <input id="cb-quick-topic" type="text" list="cb-topic-suggestions" placeholder="Nhập chuyên đề muốn ôn (VD: Điện phân, Ester, Pin điện hóa...)" class="w-full px-3 py-2 rounded-xl border border-indigo-200 dark:border-indigo-700 bg-white dark:bg-slate-900 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                  <datalist id="cb-topic-suggestions"></datalist>
+                </div>
+                <div class="sm:col-span-3">
+                  <div class="relative">
+                    <input id="cb-quick-total" type="number" min="4" max="60" value="15" class="w-full pl-3 pr-10 py-2 rounded-xl border border-indigo-200 dark:border-indigo-700 bg-white dark:bg-slate-900 text-xs sm:text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+                    <span class="absolute right-3 top-1/2 -translate-y-1/2 text-[11px] text-slate-400 font-semibold pointer-events-none">câu</span>
+                  </div>
+                </div>
+                <div class="sm:col-span-3">
+                  <button id="btn-cb-quick-apply" type="button" class="w-full h-full py-2 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm transition inline-flex items-center justify-center gap-1.5">
+                    <i data-lucide="wand-2" class="w-3.5 h-3.5"></i>Tạo cấu hình
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Question Counts & Smart Time -->
             <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
               <div>
                 <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Phần I — Trắc nghiệm</label>
@@ -298,19 +326,37 @@
                 <input id="cb-p3" type="number" min="0" max="20" value="4" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-sm font-semibold" />
               </div>
               <div>
-                <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1">Thời gian (phút, 0 = tự do)</label>
-                <input id="cb-mins" type="number" min="0" max="180" value="30" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-sm font-semibold" />
+                <div class="flex items-center justify-between gap-1 mb-1">
+                  <label class="text-[11px] font-bold uppercase text-slate-500">Thời gian (phút)</label>
+                  <button id="btn-cb-suggest-time" type="button" class="text-[11px] font-bold text-indigo-600 dark:text-indigo-400 hover:underline" title="Nhấn để áp dụng thời gian đề xuất">Đề xuất: 28p</button>
+                </div>
+                <input id="cb-mins" type="number" min="0" max="180" value="28" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-sm font-semibold" />
+                <label class="inline-flex items-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400 mt-1 cursor-pointer">
+                  <input id="cb-auto-time" type="checkbox" checked class="rounded accent-indigo-600" />
+                  <span>Tự đề xuất theo số câu (0 = tự do)</span>
+                </label>
               </div>
             </div>
 
-            <div>
-              <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1.5">Nguồn ưu tiên câu hỏi</label>
-              <select id="cb-source-pool" class="w-full sm:w-80 px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs sm:text-sm font-medium">
-                <option value="all">Tất cả (ưu tiên câu chưa làm gần đây)</option>
-                <option value="unseen">Chỉ câu chưa làm bao giờ</option>
-                <option value="wrong">Chỉ câu trong Sổ tay câu sai</option>
-                <option value="bookmark">Chỉ câu đã đánh dấu</option>
-              </select>
+            <!-- Source Pool & Guaranteed VDC -->
+            <div class="grid sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-slate-500 mb-1.5">Nguồn ưu tiên câu hỏi</label>
+                <select id="cb-source-pool" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs sm:text-sm font-medium">
+                  <option value="all">Tất cả (ưu tiên câu chưa làm gần đây)</option>
+                  <option value="unseen">Chỉ câu chưa làm bao giờ</option>
+                  <option value="wrong">Chỉ câu trong Sổ tay câu sai</option>
+                  <option value="bookmark">Chỉ câu đã đánh dấu</option>
+                </select>
+              </div>
+              <div>
+                <div class="flex items-center justify-between gap-2 mb-1.5">
+                  <label class="text-[11px] font-bold uppercase text-amber-600 dark:text-amber-400">Số câu VDC tối thiểu trong đề</label>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-950/60 text-amber-700 dark:text-amber-300">Bắt buộc có VDC</span>
+                </div>
+                <input id="cb-min-vdc" type="number" min="1" max="15" value="2" class="w-full px-3 py-2 rounded-xl border border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 text-sm font-semibold" />
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1">Mỗi đề luôn có tối thiểu số câu VDC này (tự bổ sung từ kho VDC nếu chuyên đề chọn chưa đủ).</p>
+              </div>
             </div>
 
             <div>
@@ -325,18 +371,20 @@
             </div>
 
             <div>
-              <div class="flex items-center justify-between mb-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
                 <label class="text-[11px] font-bold uppercase text-slate-500">Chuyên đề áp dụng</label>
-                <div class="flex gap-2">
+                <div class="flex items-center gap-2">
+                  <input id="cb-ch-search" type="search" placeholder="Lọc nhanh chuyên đề..." class="px-2.5 py-1 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-[11px] w-40 sm:w-48 focus:outline-none focus:ring-1 focus:ring-blue-500" />
                   <button type="button" id="cb-ch-all" class="text-[11px] font-semibold text-blue-600 hover:underline">Chọn tất cả</button>
                   <button type="button" id="cb-ch-none" class="text-[11px] font-semibold text-slate-500 hover:underline">Bỏ chọn</button>
                 </div>
               </div>
-              <div id="cb-chapters" class="flex flex-wrap gap-1.5 max-h-40 overflow-y-auto p-1"></div>
+              <div id="cb-chapters" class="flex flex-wrap gap-1.5 max-h-44 overflow-y-auto p-1"></div>
             </div>
 
-            <div class="text-xs text-slate-500 dark:text-slate-400 flex items-center justify-between pt-2 border-t border-slate-200 dark:border-slate-700">
+            <div class="text-xs text-slate-600 dark:text-slate-300 flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-slate-200 dark:border-slate-700">
               <span id="cb-preview-count">Đang tính số câu khả dụng...</span>
+              <span id="cb-preview-plan" class="font-semibold text-indigo-600 dark:text-indigo-400"></span>
             </div>
           </div>
 

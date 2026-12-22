@@ -575,6 +575,33 @@
       return 'Cơ bản';
     }
 
+    function isVdc(q) {
+      return q.category === 'vdc' || normLevel(q.level) === 'VDC';
+    }
+
+    function levelRank(lv) {
+      const n = normLevel(lv);
+      if (n === 'Nhận biết') return 1;
+      if (n === 'Cơ bản') return 2;
+      if (n === 'Thông hiểu') return 3;
+      if (n === 'Vận dụng') return 4;
+      if (n === 'VDC') return 5;
+      return 2;
+    }
+
+    function stripAccents(str) {
+      return String(str || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').toLowerCase();
+    }
+
+    function calcSuggestedMinutes(p1, p2, p3, minVdc = 0) {
+      const total = p1 + p2 + p3;
+      if (total <= 0) return 0;
+      let mins = p1 * 1.1 + p2 * 4.0 + p3 * 2.3;
+      const extraVdc = Math.max(0, minVdc - Math.floor(total * 0.2));
+      mins += extraVdc * 1.2;
+      return Math.max(5, Math.min(180, Math.round(mins)));
+    }
+
     function pickDiverse(pool, count, avoidSet) {
       if (count <= 0 || !pool.length) return [];
       const avail = pool.filter(q => !avoidSet || !avoidSet.has(q.id));
@@ -648,26 +675,81 @@
       if (preset === 'fast') {
         presetLabel = 'Luyện nhanh (20 phút)';
         p1 = pickDiverse(mcqs, 5, used);
-        p2 = pickDiverse(tfs, 2, used);
-        p3 = pickDiverse(sas, 3, used);
+        // Luôn đảm bảo có câu VDC trong đề luyện nhanh (ít nhất 1 Đ/S VDC + 1 TLN VDC)
+        const vdcTfs = tfs.filter(isVdc);
+        const vdcSas = sas.filter(isVdc);
+        p2 = [...pickDiverse(tfs.filter(q => !isVdc(q)), 1, used), ...pickDiverse(vdcTfs, 1, used)];
+        if (p2.length < 2) p2.push(...pickDiverse(tfs, 2 - p2.length, used));
+        p3 = [...pickDiverse(sas.filter(q => !isVdc(q)), 2, used), ...pickDiverse(vdcSas, 1, used)];
+        if (p3.length < 3) p3.push(...pickDiverse(sas, 3 - p3.length, used));
         mins = 20;
       } else if (preset === 'vdc') {
         presetLabel = 'Chuyên VDC Điện hóa (35 phút)';
         const vdcTfs = tfs.filter(q => q.image && (q.chapter || '').toLowerCase().includes('điện'));
-        p2 = pickDiverse(vdcTfs.length >= 3 ? vdcTfs : tfs.filter(q => q.image), 3, used);
-        const vdcSas = sas.filter(q => q.category === 'vdc');
+        p2 = pickDiverse(vdcTfs.length >= 3 ? vdcTfs : tfs.filter(q => q.image || isVdc(q)), 3, used);
+        const vdcSas = sas.filter(isVdc);
         p3 = pickDiverse(vdcSas.length >= 6 ? vdcSas : sas, 6, used);
         mins = 35;
       } else if (preset === 'custom') {
-        presetLabel = 'Đề tự chọn';
         const cP1 = Math.max(0, Math.min(40, Number(document.getElementById('cb-p1')?.value || 0)));
         const cP2 = Math.max(0, Math.min(12, Number(document.getElementById('cb-p2')?.value || 0)));
         const cP3 = Math.max(0, Math.min(20, Number(document.getElementById('cb-p3')?.value || 0)));
+        const totalReq = cP1 + cP2 + cP3;
         mins = Math.max(0, Math.min(180, Number(document.getElementById('cb-mins')?.value || 0)));
+        const minVdc = totalReq > 0
+          ? Math.max(1, Math.min(totalReq, Number(document.getElementById('cb-min-vdc')?.value || 2)))
+          : 0;
+
         const pool = getCustomFilteredPool();
-        p1 = pickDiverse(pool.filter(q => q.type === 'mcq'), cP1, used);
-        p2 = pickDiverse(pool.filter(q => q.type === 'tf'), cP2, used);
-        p3 = pickDiverse(pool.filter(q => q.type === 'sa'), cP3, used);
+        const selCh = new Set(Array.from(document.querySelectorAll('#cb-chapters input:checked')).map(el => el.value));
+        const srcPool = document.getElementById('cb-source-pool')?.value || 'all';
+        const matchSrc = q => {
+          if (srcPool === 'unseen' && state.seenMap[q.id]) return false;
+          if (srcPool === 'wrong' && !state.wrongIds.includes(q.id)) return false;
+          if (srcPool === 'bookmark' && !state.bookmarks.includes(q.id)) return false;
+          return true;
+        };
+
+        // Kho VDC ưu tiên trong đúng các chuyên đề đã chọn, nếu thiếu sẽ bổ sung từ toàn kho VDC
+        const chVdcPool = all.filter(q => isVdc(q) && selCh.has(q.chapter || 'Khác') && matchSrc(q));
+        const globalVdcPool = all.filter(q => isVdc(q) && matchSrc(q));
+        const anyVdcPool = all.filter(isVdc);
+
+        const pickVdcByType = (type, need) => {
+          if (need <= 0) return [];
+          const out = pickDiverse(chVdcPool.filter(q => q.type === type), need, used);
+          if (out.length < need) out.push(...pickDiverse(globalVdcPool.filter(q => q.type === type), need - out.length, used));
+          if (out.length < need) out.push(...pickDiverse(anyVdcPool.filter(q => q.type === type), need - out.length, used));
+          return out;
+        };
+
+        // Phân bổ suất VDC bắt buộc (ưu tiên P3 TLN -> P2 Đ/S -> P1 TN theo số câu yêu cầu)
+        let remVdc = minVdc;
+        let v3 = Math.min(cP3, remVdc); remVdc -= v3;
+        let v2 = Math.min(cP2, remVdc); remVdc -= v2;
+        let v1 = Math.min(cP1, remVdc); remVdc -= v1;
+
+        p3.push(...pickVdcByType('sa', v3));
+        p2.push(...pickVdcByType('tf', v2));
+        p1.push(...pickVdcByType('mcq', v1));
+
+        // Bù phần còn lại từ pool người dùng đã lọc
+        if (p1.length < cP1) p1.push(...pickDiverse(pool.filter(q => q.type === 'mcq'), cP1 - p1.length, used));
+        if (p2.length < cP2) p2.push(...pickDiverse(pool.filter(q => q.type === 'tf'), cP2 - p2.length, used));
+        if (p3.length < cP3) p3.push(...pickDiverse(pool.filter(q => q.type === 'sa'), cP3 - p3.length, used));
+
+        // Sắp xếp dễ -> khó trong từng phần cho tự nhiên
+        const byDiff = (a, b) => levelRank(a.level) - levelRank(b.level);
+        p1.sort(byDiff);
+        p2.sort(byDiff);
+        p3.sort(byDiff);
+
+        const totalGot = p1.length + p2.length + p3.length;
+        if (selCh.size > 0 && selCh.size <= 2) {
+          presetLabel = `Tự chọn: ${Array.from(selCh).join(', ')} (${totalGot} câu)`;
+        } else {
+          presetLabel = `Đề tự chọn (${totalGot} câu)`;
+        }
       } else {
         // ĐỀ CHUẨN CẤU TRÚC & MA TRẬN ĐỘ KHÓ BỘ GD&ĐT (18 TN - 4 Đ/S - 6 TLN, 50 phút, 10đ)
         const prefer12 = (arr, n) => {
@@ -691,17 +773,17 @@
         ];
         if (p1.length < 18) p1.push(...pickDiverse(mcqs, 18 - p1.length, used));
 
-        const tfEasy = tfs.filter(q => ['Nhận biết', 'Cơ bản', 'Thông hiểu', 'Vận dụng'].includes(normLevel(q.level)));
-        const tfHard = tfs.filter(q => ['VDC', 'Vận dụng'].includes(normLevel(q.level)));
+        const tfEasy = tfs.filter(q => !isVdc(q));
+        const tfVdc  = tfs.filter(isVdc);
         p2 = [
           ...prefer12(tfEasy, 2),
-          ...prefer12(tfHard, 2)
+          ...prefer12(tfVdc, 2)
         ];
         if (p2.length < 4) p2.push(...pickDiverse(tfs, 4 - p2.length, used));
 
-        const saEasy = sas.filter(q => ['Nhận biết', 'Cơ bản', 'Thông hiểu'].includes(normLevel(q.level)));
-        const saMid  = sas.filter(q => normLevel(q.level) === 'Vận dụng');
-        const saHard = sas.filter(q => normLevel(q.level) === 'VDC');
+        const saEasy = sas.filter(q => ['Nhận biết', 'Cơ bản', 'Thông hiểu'].includes(normLevel(q.level)) && !isVdc(q));
+        const saMid  = sas.filter(q => normLevel(q.level) === 'Vận dụng' && !isVdc(q));
+        const saHard = sas.filter(isVdc);
         p3 = [
           ...prefer12(saEasy, 2),
           ...prefer12(saMid, 2),
@@ -990,10 +1072,11 @@
     function getCustomFilteredPool() {
       const selCh = new Set(Array.from(document.querySelectorAll('#cb-chapters input:checked')).map(el => el.value));
       const selLv = new Set(Array.from(document.querySelectorAll('#cb-levels input:checked')).map(el => el.value));
+      if (!selCh.size || !selLv.size) return [];
       const srcPool = document.getElementById('cb-source-pool')?.value || 'all';
       return state.questions.filter(q => {
-        if (selCh.size && !selCh.has(q.chapter || 'Khác')) return false;
-        if (selLv.size && !selLv.has(normLevel(q.level))) return false;
+        if (!selCh.has(q.chapter || 'Khác')) return false;
+        if (!selLv.has(normLevel(q.level))) return false;
         if (srcPool === 'unseen' && state.seenMap[q.id]) return false;
         if (srcPool === 'wrong' && !state.wrongIds.includes(q.id)) return false;
         if (srcPool === 'bookmark' && !state.bookmarks.includes(q.id)) return false;
@@ -1001,24 +1084,144 @@
       });
     }
 
+    function syncCustomTimeSuggestion(forceApply = false) {
+      const cP1 = Math.max(0, Math.min(40, Number(document.getElementById('cb-p1')?.value || 0)));
+      const cP2 = Math.max(0, Math.min(12, Number(document.getElementById('cb-p2')?.value || 0)));
+      const cP3 = Math.max(0, Math.min(20, Number(document.getElementById('cb-p3')?.value || 0)));
+      const minVdc = Math.max(1, Math.min(15, Number(document.getElementById('cb-min-vdc')?.value || 2)));
+      const sug = calcSuggestedMinutes(cP1, cP2, cP3, minVdc);
+      const btnSug = document.getElementById('btn-cb-suggest-time');
+      if (btnSug) btnSug.textContent = `Đề xuất: ${sug}p`;
+      const autoEl = document.getElementById('cb-auto-time');
+      const minsEl = document.getElementById('cb-mins');
+      if (minsEl && (forceApply || (autoEl && autoEl.checked))) {
+        minsEl.value = sug;
+      }
+      return sug;
+    }
+
     function updateCustomPreviewCount() {
       const el = document.getElementById('cb-preview-count');
+      const planEl = document.getElementById('cb-preview-plan');
       if (!el) return;
+      const selChCount = document.querySelectorAll('#cb-chapters input:checked').length;
+      const selLvCount = document.querySelectorAll('#cb-levels input:checked').length;
+      if (!selChCount) {
+        el.innerHTML = '<span class="text-amber-600 dark:text-amber-400 font-semibold">Vui lòng chọn ít nhất 1 chuyên đề để tạo đề.</span>';
+        if (planEl) planEl.textContent = '';
+        return;
+      }
+      if (!selLvCount) {
+        el.innerHTML = '<span class="text-amber-600 dark:text-amber-400 font-semibold">Vui lòng chọn ít nhất 1 mức độ.</span>';
+        if (planEl) planEl.textContent = '';
+        return;
+      }
       const pool = getCustomFilteredPool();
       const c1 = pool.filter(q => q.type === 'mcq').length;
       const c2 = pool.filter(q => q.type === 'tf').length;
       const c3 = pool.filter(q => q.type === 'sa').length;
-      el.innerHTML = `Kho khả dụng: <strong>${pool.length} câu</strong> (${c1} TN • ${c2} Đ/S • ${c3} TLN)`;
+      const vdcCnt = pool.filter(isVdc).length;
+      el.innerHTML = `Kho khớp bộ lọc: <strong>${pool.length} câu</strong> (${c1} TN • ${c2} Đ/S • ${c3} TLN • <span class="text-amber-600 dark:text-amber-400 font-semibold">${vdcCnt} VDC</span>)`;
+
+      if (planEl) {
+        const r1 = Math.max(0, Math.min(40, Number(document.getElementById('cb-p1')?.value || 0)));
+        const r2 = Math.max(0, Math.min(12, Number(document.getElementById('cb-p2')?.value || 0)));
+        const r3 = Math.max(0, Math.min(20, Number(document.getElementById('cb-p3')?.value || 0)));
+        const tot = r1 + r2 + r3;
+        const mins = Math.max(0, Number(document.getElementById('cb-mins')?.value || 0));
+        const minVdc = tot > 0 ? Math.max(1, Math.min(tot, Number(document.getElementById('cb-min-vdc')?.value || 2))) : 0;
+        const timeStr = mins > 0 ? `${mins} phút` : 'Không giới hạn';
+        planEl.textContent = `Đề dự kiến: ${tot} câu • ${timeStr} • ≥ ${minVdc} VDC`;
+      }
+    }
+
+    function applyQuickTopicConfig() {
+      const qInput = document.getElementById('cb-quick-topic');
+      const tInput = document.getElementById('cb-quick-total');
+      const rawQuery = (qInput?.value || '').trim();
+      const normQuery = stripAccents(rawQuery);
+      const totalReq = Math.max(4, Math.min(60, Number(tInput?.value || 15)));
+
+      const checkboxes = Array.from(document.querySelectorAll('#cb-chapters input[type="checkbox"]'));
+      let matchedBoxes = [];
+      if (!normQuery) {
+        matchedBoxes = checkboxes;
+      } else {
+        matchedBoxes = checkboxes.filter(cb => stripAccents(cb.value).includes(normQuery));
+      }
+
+      if (!matchedBoxes.length) {
+        toast(`Không tìm thấy chuyên đề khớp "${rawQuery}". Hãy thử từ khóa ngắn hơn (VD: Điện phân, Ester, Pin...).`);
+        return;
+      }
+
+      // Chọn đúng các chuyên đề khớp & bật đủ mức độ
+      const matchedSet = new Set(matchedBoxes.map(cb => cb.value));
+      checkboxes.forEach(cb => { cb.checked = matchedSet.has(cb.value); });
+      document.querySelectorAll('#cb-levels input[type="checkbox"]').forEach(cb => { cb.checked = true; });
+
+      // Đếm câu khả dụng theo từng dạng trong nhóm chuyên đề vừa chọn
+      const pool = getCustomFilteredPool();
+      const avail1 = pool.filter(q => q.type === 'mcq').length;
+      const avail2 = pool.filter(q => q.type === 'tf').length;
+      const avail3 = pool.filter(q => q.type === 'sa').length;
+      const maxTotal = Math.min(totalReq, avail1 + avail2 + avail3);
+
+      // Chia tỷ lệ hợp lý (ưu tiên ~55% TN, 18% Đ/S, 27% TLN nếu đều có sẵn)
+      let p1 = Math.min(avail1, Math.round(maxTotal * 0.55));
+      let p2 = Math.min(avail2, Math.max(avail2 > 0 ? 1 : 0, Math.round(maxTotal * 0.18)));
+      let p3 = Math.min(avail3, Math.max(avail3 > 0 ? 1 : 0, maxTotal - p1 - p2));
+
+      // Bù nếu còn thiếu so với maxTotal
+      let rem = maxTotal - (p1 + p2 + p3);
+      if (rem > 0 && p1 < avail1) { const add = Math.min(rem, avail1 - p1); p1 += add; rem -= add; }
+      if (rem > 0 && p3 < avail3) { const add = Math.min(rem, avail3 - p3); p3 += add; rem -= add; }
+      if (rem > 0 && p2 < avail2) { const add = Math.min(rem, avail2 - p2); p2 += add; rem -= add; }
+      // Cắt nếu lỡ vượt maxTotal
+      while (p1 + p2 + p3 > maxTotal) {
+        if (p1 > 0) p1--;
+        else if (p3 > 0) p3--;
+        else if (p2 > 0) p2--;
+        else break;
+      }
+
+      const minVdc = Math.max(1, Math.min(p1 + p2 + p3, Math.min(6, Math.max(2, Math.round((p1 + p2 + p3) * 0.2)))));
+      document.getElementById('cb-p1').value = p1;
+      document.getElementById('cb-p2').value = p2;
+      document.getElementById('cb-p3').value = p3;
+      document.getElementById('cb-min-vdc').value = minVdc;
+      const autoEl = document.getElementById('cb-auto-time');
+      if (autoEl) autoEl.checked = true;
+      const sugMins = syncCustomTimeSuggestion(true);
+      updateCustomPreviewCount();
+
+      const topicDesc = rawQuery ? `"${rawQuery}" (${matchedBoxes.length} chuyên đề)` : 'tất cả chuyên đề';
+      toast(`Đã cấu hình ${topicDesc}: ${p1} TN • ${p2} Đ/S • ${p3} TLN (≥ ${minVdc} VDC) — ${sugMins} phút`);
     }
 
     function populateCustomBuilderChapters() {
       const wrap = document.getElementById('cb-chapters');
       if (!wrap) return;
-      const chapters = Array.from(new Set(state.questions.map(q => q.chapter || 'Khác'))).sort((a, b) => a.localeCompare(b, 'vi'));
-      wrap.innerHTML = chapters.map(ch =>
-        `<label class="builder-chip"><input type="checkbox" value="${escapeHtml(ch)}" checked />${escapeHtml(ch)}</label>`
-      ).join('');
+      const stats = {};
+      state.questions.forEach(q => {
+        const ch = q.chapter || 'Khác';
+        if (!stats[ch]) stats[ch] = { total: 0, vdc: 0 };
+        stats[ch].total += 1;
+        if (isVdc(q)) stats[ch].vdc += 1;
+      });
+      const chapters = Object.keys(stats).sort((a, b) => a.localeCompare(b, 'vi'));
+      wrap.innerHTML = chapters.map(ch => {
+        const s = stats[ch];
+        const vdcTag = s.vdc > 0 ? ` <span class="text-[10px] text-amber-600 dark:text-amber-400">• ${s.vdc} VDC</span>` : '';
+        return `<label class="builder-chip" data-ch-name="${escapeHtml(stripAccents(ch))}"><input type="checkbox" value="${escapeHtml(ch)}" checked /><span>${escapeHtml(ch)} <span class="opacity-60">(${s.total})</span>${vdcTag}</span></label>`;
+      }).join('');
       wrap.querySelectorAll('input').forEach(inp => inp.addEventListener('change', updateCustomPreviewCount));
+
+      const dl = document.getElementById('cb-topic-suggestions');
+      if (dl) {
+        dl.innerHTML = chapters.map(ch => `<option value="${escapeHtml(ch)}"></option>`).join('');
+      }
+      syncCustomTimeSuggestion(false);
       updateCustomPreviewCount();
     }
 
@@ -1039,7 +1242,7 @@
         return;
       }
       card.classList.remove('hidden');
-      list.innerHTML = state.examHistory.map(h => {
+      list.innerHTML = state.examHistory.map((h, idx) => {
         const dt = new Date(h.date);
         const dateStr = `${String(dt.getDate()).padStart(2,'0')}/${String(dt.getMonth()+1).padStart(2,'0')} ${String(dt.getHours()).padStart(2,'0')}:${String(dt.getMinutes()).padStart(2,'0')}`;
         const color = h.scale10 >= 8 ? 'text-emerald-600 dark:text-emerald-400' : h.scale10 >= 6 ? 'text-blue-600 dark:text-blue-400' : 'text-rose-600 dark:text-rose-400';
@@ -1048,9 +1251,23 @@
             <div class="font-bold">${escapeHtml(h.presetLabel)} <span class="font-normal text-slate-400 ml-1">${dateStr}</span></div>
             <div class="text-slate-500 mt-0.5">P1: ${h.p1} • P2: ${h.p2} • P3: ${h.p3} • TG: ${formatClock(h.durationSec)}</div>
           </div>
-          <div class="text-right font-extrabold text-sm ${color}">${Number(h.scale10).toFixed(2)} đ</div>
+          <div class="flex items-center gap-2.5">
+            <div class="text-right font-extrabold text-sm ${color}">${Number(h.scale10).toFixed(2)} đ</div>
+            <button type="button" data-del-history="${idx}" title="Xóa lần thi này" class="p-1 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">✕</button>
+          </div>
         </div>`;
       }).join('');
+      list.querySelectorAll('[data-del-history]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const idx = Number(btn.dataset.delHistory);
+          if (idx >= 0 && idx < state.examHistory.length) {
+            state.examHistory.splice(idx, 1);
+            saveState();
+            renderExamHistory();
+            toast('Đã xóa 1 mục khỏi lịch sử thi.');
+          }
+        });
+      });
     }
 
     // --- Chapter Weakness Analytics ---
@@ -1194,8 +1411,106 @@
           });
           b.classList.add('border-blue-500', 'bg-blue-50/70', 'dark:bg-blue-950/30');
           b.classList.remove('border-slate-200', 'dark:border-slate-700');
+          const cbPanel = document.getElementById('custom-builder-panel');
+          if (cbPanel) {
+            cbPanel.classList.toggle('hidden', state.examPreset !== 'custom');
+            if (state.examPreset === 'custom') {
+              syncCustomTimeSuggestion(false);
+              updateCustomPreviewCount();
+              if (window.lucide) lucide.createIcons({ nodes: [cbPanel] });
+            }
+          }
         });
       });
+
+      // Custom Builder controls
+      ['cb-p1', 'cb-p2', 'cb-p3', 'cb-min-vdc'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('input', () => {
+          syncCustomTimeSuggestion(false);
+          updateCustomPreviewCount();
+        });
+      });
+      const cbMins = document.getElementById('cb-mins');
+      if (cbMins) cbMins.addEventListener('input', () => {
+        const autoEl = document.getElementById('cb-auto-time');
+        if (autoEl) autoEl.checked = false;
+        updateCustomPreviewCount();
+      });
+      const cbAutoTime = document.getElementById('cb-auto-time');
+      if (cbAutoTime) cbAutoTime.addEventListener('change', () => {
+        if (cbAutoTime.checked) syncCustomTimeSuggestion(true);
+        updateCustomPreviewCount();
+      });
+      const btnSuggestTime = document.getElementById('btn-cb-suggest-time');
+      if (btnSuggestTime) btnSuggestTime.addEventListener('click', () => {
+        const autoEl = document.getElementById('cb-auto-time');
+        if (autoEl) autoEl.checked = true;
+        const sug = syncCustomTimeSuggestion(true);
+        updateCustomPreviewCount();
+        toast(`Đã áp dụng thời gian đề xuất: ${sug} phút`);
+      });
+      const cbSrcPool = document.getElementById('cb-source-pool');
+      if (cbSrcPool) cbSrcPool.addEventListener('change', updateCustomPreviewCount);
+      document.querySelectorAll('#cb-levels input').forEach(inp => inp.addEventListener('change', updateCustomPreviewCount));
+
+      const btnChAll = document.getElementById('cb-ch-all');
+      if (btnChAll) btnChAll.addEventListener('click', () => {
+        document.querySelectorAll('#cb-chapters label').forEach(lbl => {
+          if (!lbl.classList.contains('hidden')) {
+            const inp = lbl.querySelector('input');
+            if (inp) inp.checked = true;
+          }
+        });
+        updateCustomPreviewCount();
+      });
+      const btnChNone = document.getElementById('cb-ch-none');
+      if (btnChNone) btnChNone.addEventListener('click', () => {
+        document.querySelectorAll('#cb-chapters input').forEach(inp => { inp.checked = false; });
+        updateCustomPreviewCount();
+      });
+      const cbChSearch = document.getElementById('cb-ch-search');
+      if (cbChSearch) cbChSearch.addEventListener('input', () => {
+        const q = stripAccents(cbChSearch.value.trim());
+        document.querySelectorAll('#cb-chapters label').forEach(lbl => {
+          const name = lbl.dataset.chName || '';
+          lbl.classList.toggle('hidden', !!q && !name.includes(q));
+        });
+      });
+
+      const btnQuickApply = document.getElementById('btn-cb-quick-apply');
+      if (btnQuickApply) btnQuickApply.addEventListener('click', applyQuickTopicConfig);
+      ['cb-quick-topic', 'cb-quick-total'].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('keydown', e => {
+          if (e.key === 'Enter') { e.preventDefault(); applyQuickTopicConfig(); }
+        });
+      });
+
+      // Clear Exam History & Reset Anti-Repeat
+      const btnClearHistory = document.getElementById('btn-clear-history');
+      if (btnClearHistory) {
+        btnClearHistory.addEventListener('click', () => {
+          openConfirm('Xóa toàn bộ lịch sử làm đề?', 'Danh sách kết quả các lần thi thử gần đây sẽ bị xóa sạch.', () => {
+            state.examHistory = [];
+            saveState();
+            renderExamHistory();
+            toast('Đã xóa toàn bộ lịch sử làm đề!');
+          });
+        });
+      }
+      const btnResetSeen = document.getElementById('btn-reset-seen');
+      if (btnResetSeen) {
+        btnResetSeen.addEventListener('click', () => {
+          openConfirm('Làm mới lịch sử chống lặp?', 'Đặt lại số câu đã gặp về 0 để hệ thống có thể trộn lại toàn bộ kho câu hỏi.', () => {
+            state.seenMap = {};
+            saveState();
+            updateAntiRepeatBadge();
+            updateCustomPreviewCount();
+            toast('Đã làm mới lịch sử chống lặp!');
+          });
+        });
+      }
 
       document.getElementById('btn-start-exam').addEventListener('click', startExam);
       document.getElementById('btn-exam-prev').addEventListener('click', () => {
