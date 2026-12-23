@@ -122,7 +122,7 @@
 
     function renderChemArrows(html) {
       if (!html) return html;
-      let src = String(html);
+      let src = (window.Hoa12Sanitizer ? window.Hoa12Sanitizer.sanitizeChemText(html) : String(html));
       // Safety net: convert any →<sup>cond</sup> / ⇌<sup>cond</sup> / <span class="arrow">⟶<sup>cond</sup></span> into stacked arrow
       if (src.includes('<sup>')) {
         src = src.replace(/<span\s+class="arrow">\s*([→⟶⇌⇄])\s*<sup>([\s\S]*?)<\/sup>\s*<\/span>/g,
@@ -245,7 +245,7 @@
 
     function formatExamStem(raw, traps, trapOn) {
       if (!raw) return '';
-      let str = String(raw).trim();
+      let str = (window.Hoa12Sanitizer ? window.Hoa12Sanitizer.prepareExamStem(raw) : String(raw).trim());
       // Unwrap a single outer <p>...</p> wrapper (no tables/divs/lists/br) so multi-step stems still format cleanly
       if (/^<p>[^]*<\/p>$/i.test(str) && !/<(?:div|table|ul|ol|br)\b/i.test(str) && (str.match(/<p\b/gi) || []).length === 1) {
         str = str.slice(3, -4).trim();
