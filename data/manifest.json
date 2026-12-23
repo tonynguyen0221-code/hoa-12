@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 863,
-  "totalImages": 174,
+  "totalQuestions": 998,
+  "totalImages": 271,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -666,6 +666,163 @@
       ],
       "path": "data/ds-nang-cao-07.json",
       "sizeKB": 100.6
+    },
+    {
+      "id": "ds-nang-cao-08",
+      "title": "Đúng-Sai Nâng Cao – Đề 08",
+      "group": "Chuyên đề nâng cao",
+      "count": 31,
+      "byType": {
+        "mcq": 0,
+        "tf": 31,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 18,
+        "VDC": 13
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Dẫn xuất halogen – Alcohol – Phenol",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nguyên tố nhóm IA & IIA",
+        "Năng lượng hóa học",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-08.json",
+      "sizeKB": 72.6
+    },
+    {
+      "id": "ds-nang-cao-09",
+      "title": "Đúng-Sai Nâng Cao – Đề 09",
+      "group": "Chuyên đề nâng cao",
+      "count": 36,
+      "byType": {
+        "mcq": 0,
+        "tf": 36,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 19,
+        "VDC": 17
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Carboxylic acid",
+        "Cân bằng hóa học",
+        "Cấu tạo & Dung dịch",
+        "Dẫn xuất halogen – Alcohol – Phenol",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nguyên tố nhóm IA & IIA",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-09.json",
+      "sizeKB": 82.7
+    },
+    {
+      "id": "ds-nang-cao-10",
+      "title": "Đúng-Sai Nâng Cao – Đề 10",
+      "group": "Chuyên đề nâng cao",
+      "count": 30,
+      "byType": {
+        "mcq": 0,
+        "tf": 30,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 18,
+        "VDC": 12
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử & Bảng tuần hoàn",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nguyên tố nhóm IA & IIA",
+        "Nitrogen – Sulfur",
+        "Phản ứng oxi hóa – khử",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Đại cương hóa hữu cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-10.json",
+      "sizeKB": 66.9
+    },
+    {
+      "id": "ds-nang-cao-19",
+      "title": "Đúng-Sai Nâng Cao – Đề 19",
+      "group": "Chuyên đề nâng cao",
+      "count": 38,
+      "byType": {
+        "mcq": 0,
+        "tf": 38,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 21,
+        "VDC": 17
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Carboxylic acid & Phenol",
+        "Cân bằng & Quy trình Haber",
+        "Cân bằng hóa học & pH",
+        "Cấu tạo nguyên tử",
+        "Dẫn xuất halogen – Alcohol",
+        "Ester – Lipid",
+        "Halogen",
+        "Hydrocarbon",
+        "Kim loại chuyển tiếp & Chuẩn độ",
+        "Kim loại nhóm IA – IIA",
+        "Liên kết hóa học",
+        "Nitrogen – Sulfur",
+        "Phức chất & Kim loại chuyển tiếp",
+        "Polymer",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/ds-nang-cao-19.json",
+      "sizeKB": 101.5
     }
   ]
 }

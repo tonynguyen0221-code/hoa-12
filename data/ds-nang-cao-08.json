@@ -1,0 +1,1265 @@
+[
+  {
+    "id": "ds08_q1",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q1.webp",
+    "stem": "<p>Chuẩn độ acid–base là phương pháp được sử dụng để xác định nồng độ acid hoặc base chưa biết nồng độ bằng dung dịch acid hoặc dung dịch base đã biết chính xác nồng độ. Để xác định nồng độ dung dịch HCl bằng dung dịch NaOH 0,1 M với chỉ thị phenolphthalein, người ta thêm từ từ dung dịch NaOH 0,1 M đựng trong burette vào 10 mL dung dịch HCl đựng trong bình tam giác có thêm vài giọt chỉ thị phenolphthalein.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dung dịch NaOH gọi là dung dịch chuẩn, dung dịch HCl gọi là dung dịch cần chuẩn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Thời điểm kết thúc chuẩn độ được xác định bằng giọt dung dịch NaOH cuối cùng nhỏ xuống từ burette làm dung dịch trong bình tam giác chuyển từ không màu sang màu hồng nhạt bền trong khoảng 20 giây.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trước khi cho HCl vào bình tam giác phải tráng bằng chính dung dịch HCl, còn burette tráng bằng dung dịch NaOH 0,1 M.",
+        "ans": false,
+        "trap": "Bình tam giác chỉ tráng bằng nước cất, không tráng bằng HCl!"
+      },
+      {
+        "label": "d",
+        "text": "Để nhận biết điểm tương đương, người ta thường dùng những chất chỉ thị acid–base có sự đổi màu ở khoảng pH gần với điểm tương đương.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Kiểm tra nguyên tắc tráng dụng cụ chuẩn độ (burette tráng bằng dung dịch chuẩn, bình tam giác chỉ tráng nước cất)."
+    ],
+    "solution": "<b>a) Đúng:</b> NaOH 0,1 M đã biết chính xác nồng độ là dung dịch chuẩn; HCl là dung dịch cần chuẩn.<br><b>b) Đúng:</b> Phenolphthalein chuyển từ không màu sang hồng nhạt bền khoảng 20–30 giây là dấu hiệu kết thúc chuẩn độ.<br><b>c) Sai:</b> Bình tam giác chỉ tráng bằng <b>nước cất</b> (nếu tráng bằng HCl sẽ làm tăng lượng mol HCl trong bình gây sai số).<br><b>d) Đúng:</b> Chỉ thị phải có khoảng chuyển màu gần pH điểm tương đương."
+  },
+  {
+    "id": "ds08_q2",
+    "grade": "11",
+    "chapter": "Dẫn xuất halogen – Alcohol – Phenol",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q2.webp",
+    "stem": "<p>Bọ cánh cứng Pháo thủ (Bombardier beetle) có hai ngăn chứa hóa chất <b>X</b> (chứa vòng benzene) và H<sub>2</sub>O<sub>2</sub>. Khi phòng vệ, phản ứng xảy ra: <b>X</b>(aq) + H<sub>2</sub>O<sub>2</sub>(aq) → <b>Y</b>(aq) + 2H<sub>2</sub>O(l) (*). Biết <b>X</b> có thành phần phần trăm khối lượng: 65,455% C; 5,454% H; còn lại là O. Phổ MS và IR của X như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "CTPT của Y là C<sub>6</sub>H<sub>4</sub>O<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "X có 3 đồng phân cấu tạo (chứa vòng benzene) cùng loại nhóm chức.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Nếu khả năng tạo liên kết hydrogen nội phân tử của X thấp hơn các đồng phân còn lại thì tên gọi của X là Catechol (2-hydroxyphenol).",
+        "ans": false,
+        "trap": "Catechol (đồng phân ortho) mới tạo liên kết H nội phân tử mạnh nhất; hydroquinone (para) thấp nhất!"
+      },
+      {
+        "label": "d",
+        "text": "Cho 5,00·10<sup>−4</sup> mL dung dịch X 3,16 mol/L tác dụng với lượng dư H<sub>2</sub>O<sub>2</sub> theo (*) thấy nhiệt tỏa ra làm 1,00·10<sup>−3</sup> mL nước tăng từ 25°C lên 100°C (c = 4,184 J·K<sup>−1</sup>·g<sup>−1</sup>; d = 1,00 g/mL). Hiệu ứng nhiệt của phản ứng (*) là −199 kJ (làm tròn đến hàng đơn vị).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Từ phổ MS tìm M<sub>X</sub> = 110 → C<sub>6</sub>H<sub>6</sub>O<sub>2</sub> (hydroquinone).",
+      "Tính q = m·c·ΔT rồi chia cho n<sub>X</sub> để ra Δ<sub>r</sub>H."
+    ],
+    "solution": "<b>a) Đúng:</b> Từ phổ MS có M<sub>X</sub> = 110; tỉ lệ C : H : O = (65,455/12) : (5,454/1) : (29,091/16) = 3 : 3 : 1 → X là C<sub>6</sub>H<sub>6</sub>O<sub>2</sub> (hydroquinone). Theo (*), Y là C<sub>6</sub>H<sub>4</sub>O<sub>2</sub> (p-benzoquinone).<br><b>b) Đúng:</b> C<sub>6</sub>H<sub>4</sub>(OH)<sub>2</sub> có 3 đồng phân vị trí nhóm −OH: ortho (catechol), meta (resorcinol) và para (hydroquinone).<br><b>c) Sai:</b> Catechol (ortho) có hai nhóm −OH kề nhau nên tạo liên kết hydrogen nội phân tử <b>mạnh nhất</b>; đồng phân có khả năng tạo liên kết H nội phân tử thấp nhất là hydroquinone (para).<br><b>d) Đúng:</b> n<sub>X</sub> = 5,00·10<sup>−7</sup> L × 3,16 = 1,58·10<sup>−6</sup> mol; q = 1,00·10<sup>−3</sup> × 4,184 × (100 − 25) = 0,3138 J → Δ<sub>r</sub>H = −0,3138 / (1,58·10<sup>−6</sup> × 1000) = −198,61 kJ ≈ −199 kJ."
+  },
+  {
+    "id": "ds08_q3",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Xét các phát biểu về phức chất aqua.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong nước, cation của kim loại M (có hóa trị n) thường tồn tại ở dạng phức chất aqua [M(OH<sub>2</sub>)<sub>m</sub>]<sup>n+</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Các phức chất aqua [M(OH<sub>2</sub>)<sub>m</sub>]<sup>n+</sup> luôn có màu.",
+        "ans": false,
+        "trap": "Nhiều phức aqua như [Al(OH₂)₆]³⁺, [Zn(OH₂)₆]²⁺ không màu!"
+      },
+      {
+        "label": "c",
+        "text": "Trong nhiều phức chất aqua [M(OH<sub>2</sub>)<sub>m</sub>]<sup>n+</sup>, số phối tử thường là 6.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phức chất aqua [M(OH<sub>2</sub>)<sub>m</sub>]<sup>n+</sup> có thể tan hoặc không tan trong nước.",
+        "ans": false,
+        "trap": "Phức aqua là ion tồn tại trong dung dịch nước nên luôn tan trong nước!"
+      }
+    ],
+    "hints": [
+      "Nhớ lại màu sắc và tính tan của các ion phức aqua [M(OH₂)₆]ⁿ⁺ trong SGK Hóa 12."
+    ],
+    "solution": "<b>a) Đúng:</b> Trong nước, cation kim loại bị hydrate hóa tạo phức aqua [M(OH<sub>2</sub>)<sub>m</sub>]<sup>n+</sup>.<br><b>b) Sai:</b> Không phải phức aqua nào cũng có màu (ví dụ [Al(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup>, [Zn(OH<sub>2</sub>)<sub>6</sub>]<sup>2+</sup>, [Sc(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> không màu).<br><b>c) Đúng:</b> Đa số phức aqua của kim loại chuyển tiếp dãy 1 có dạng bát diện với 6 phối tử H<sub>2</sub>O.<br><b>d) Sai:</b> Phức chất aqua tồn tại ở dạng ion trong dung dịch nên tan tốt trong nước."
+  },
+  {
+    "id": "ds08_q4",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Peptide – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Cho sơ đồ chuyển hóa: <b>X</b> (Glu–Glu) <span class='rxn-arrow'>—(1) NaOH dư→</span> <b>Y</b> <span class='rxn-arrow'>—(2) HCl dư→</span> <b>Z</b>. Biết Y và Z là các hợp chất hữu cơ; mỗi mũi tên ứng với một phương trình hóa học.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dùng quỳ tím để phân biệt 3 dung dịch riêng biệt Z, Y và glycine.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "1 mol Y tác dụng tối đa với dung dịch chứa 1 mol HCl.",
+        "ans": false,
+        "trap": "Y là NaOOC–(CH₂)₂–CH(NH₂)–COONa tác dụng tối đa với 3 mol HCl!"
+      },
+      {
+        "label": "c",
+        "text": "Glutamic acid có vai trò quan trọng trong việc trao đổi chất của cơ thể động vật.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Ở điều kiện thường, glutamic acid dễ tan trong nước.",
+        "ans": false,
+        "trap": "Glutamic acid ít tan trong nước ở điều kiện thường!"
+      }
+    ],
+    "hints": [
+      "Xác định Y là muối dinatri của glutamic acid, Z là muối hydrochloride của glutamic acid."
+    ],
+    "solution": "<b>a) Đúng:</b> Y là NaOOC–(CH<sub>2</sub>)<sub>2</sub>–CH(NH<sub>2</sub>)–COONa làm quỳ hóa xanh; Z là HOOC–(CH<sub>2</sub>)<sub>2</sub>–CH(NH<sub>3</sub>Cl)–COOH làm quỳ hóa đỏ; glycine không đổi màu quỳ tím.<br><b>b) Sai:</b> 1 mol Y có 2 nhóm −COONa và 1 nhóm −NH<sub>2</sub> nên tác dụng tối đa với <b>3 mol HCl</b>.<br><b>c) Đúng:</b> Glutamic acid là amino acid thiết yếu về mặt sinh lý (chất dẫn truyền thần kinh, trao đổi chất).<br><b>d) Sai:</b> Ở điều kiện thường, glutamic acid ít tan trong nước (khoảng 8,6 g/L ở 25°C)."
+  },
+  {
+    "id": "ds08_q7",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q7.webp",
+    "stem": "<p>Cho cấu tạo của benzene như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Công thức phân tử của benzene là C<sub>6</sub>H<sub>6</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Tất cả các nguyên tử carbon và hydrogen đều nằm trên một mặt phẳng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Độ dài liên kết giữa carbon – carbon đều bằng nhau.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng cộng H<sub>2</sub> (xúc tác Ni, đun nóng) vào benzene luôn đạt tỉ lệ mol tối đa là 1 : 2.",
+        "ans": false,
+        "trap": "Benzene cộng tối đa 3 mol H₂ (tỉ lệ 1 : 3) tạo cyclohexane!"
+      }
+    ],
+    "hints": [
+      "Nhớ đặc điểm hệ liên hợp thơm của vòng benzene C₆H₆."
+    ],
+    "solution": "<b>a) Đúng:</b> Benzene có CTPT C<sub>6</sub>H<sub>6</sub>.<br><b>b) Đúng:</b> Cả 6 nguyên tử C và 6 nguyên tử H đều đồng phẳng (hình lục giác đều).<br><b>c) Đúng:</b> Do hệ electron π giải tỏa đều nên 6 liên kết C–C có độ dài bằng nhau (139 pm).<br><b>d) Sai:</b> C<sub>6</sub>H<sub>6</sub> + 3H<sub>2</sub> → C<sub>6</sub>H<sub>12</sub> (tỉ lệ mol tối đa là <b>1 : 3</b>)."
+  },
+  {
+    "id": "ds08_q8",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Peptide – Protein",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q8.webp",
+    "stem": "<p>Thủy phân hoàn toàn peptide <b>X</b> (Gly–Glu–Arg) thu được các amino acid như hình vẽ. Biết điểm đẳng điện (pI) là giá trị pH mà tại đó amino acid tồn tại ở dạng ion lưỡng cực (tổng điện tích bằng 0); khi pH &lt; pI tồn tại chủ yếu ở dạng cation, khi pH &gt; pI tồn tại chủ yếu ở dạng anion. Giá trị pI của Glu, Gly, Arg lần lượt là 3,08; 6,06; 10,76.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong phân tử X, nhóm −COOH số (2) của Glu đã tham gia tạo liên kết peptide với nhóm −NH<sub>2</sub> số (2) của Arg.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Tại pH = 6,06 thì Glu tồn tại chủ yếu ở dạng cation.",
+        "ans": false,
+        "trap": "pH = 6,06 > pI(Glu) = 3,08 → Glu tồn tại dạng anion!"
+      },
+      {
+        "label": "c",
+        "text": "Tại pH = 12, khi đặt trong điện trường cả ba amino acid cùng di chuyển về cực dương.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Cho glutamic acid tác dụng với NaOH trong dung dịch theo tỉ lệ mol 1 : 1 thu được chất hữu cơ Y, khi đặt trong điện trường chất Y sẽ di chuyển về phía cực dương.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Liên kết peptide hình thành giữa α-COOH và α-NH₂.",
+      "So sánh pH với pI để xác định điện tích và chiều điện di."
+    ],
+    "solution": "<b>a) Đúng:</b> Liên kết peptide hình thành giữa nhóm α−COOH (vị trí số 2 của Glu) và nhóm α−NH<sub>2</sub> (vị trí số 2 của Arg).<br><b>b) Sai:</b> Tại pH = 6,06 &gt; pI(Glu) = 3,08 nên Glu tồn tại chủ yếu ở dạng <b>anion</b>.<br><b>c) Đúng:</b> Tại pH = 12 lớn hơn pI của cả ba amino acid nên cả ba đều tích điện âm (anion) và cùng dịch chuyển về cực dương.<br><b>d) Đúng:</b> Glu + NaOH (1 : 1) tạo muối monosodium glutamate (dạng ion âm <sup>−</sup>OOC–CH<sub>2</sub>–CH<sub>2</sub>–CH(NH<sub>3</sub><sup>+</sup>)–COO<sup>−</sup> có tổng điện tích −1, pH dung dịch ≈ 7 &gt; 3,08) nên di chuyển về cực dương."
+  },
+  {
+    "id": "ds08_q10",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q10.webp",
+    "stem": "<p>Ethyl benzoate là hợp chất chính tạo mùi thơm của quả anh đào (cherry), được tổng hợp từ benzoic acid và ethyl alcohol theo phương trình như hình vẽ. Sau thí nghiệm ghi phổ hồng ngoại của 3 chất. Cho số sóng hấp thụ đặc trưng:</p><table class='data-table'><tr><th>Liên kết</th><th>O–H (alcohol)</th><th>O–H (carboxylic acid)</th><th>C=O (ester, carboxylic acid)</th></tr><tr><td>Số sóng (cm<sup>−1</sup>)</td><td>3650 – 3200</td><td>3300 – 2500</td><td>1780 – 1650</td></tr></table>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phổ hồng ngoại có số sóng hấp thụ đặc trưng ở 3391 cm<sup>−1</sup> là phổ của ethyl alcohol.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Phổ hồng ngoại có số sóng hấp thụ đặc trưng ở 1726 cm<sup>−1</sup> mà không có số sóng hấp thụ đặc trưng của liên kết O–H là của ethyl benzoate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Dựa vào phổ hồng ngoại phân biệt được benzoic acid, ethyl alcohol và ethyl benzoate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng ester hóa ở trên có sự tách nguyên tử H từ phân tử benzoic acid và nhóm OH từ phân tử ethyl alcohol.",
+        "ans": false,
+        "trap": "Phản ứng ester hóa tách nhóm −OH từ acid và nguyên tử H từ alcohol!"
+      }
+    ],
+    "hints": [
+      "Đối chiếu dải số sóng IR của O–H alcohol, O–H acid và C=O.",
+      "Nhớ cơ chế đánh dấu đồng vị ¹⁸O của phản ứng ester hóa."
+    ],
+    "solution": "<b>a) Đúng:</b> 3391 cm<sup>−1</sup> nằm trong vùng O–H alcohol (3650–3200 cm<sup>−1</sup>) → ethyl alcohol.<br><b>b) Đúng:</b> 1726 cm<sup>−1</sup> là C=O và không có đỉnh O–H → ester ethyl benzoate.<br><b>c) Đúng:</b> Alcohol chỉ có O–H; ester chỉ có C=O; carboxylic acid có cả O–H (3300–2500 cm<sup>−1</sup>) và C=O.<br><b>d) Sai:</b> Phản ứng ester hóa tách <b>nhóm −OH từ benzoic acid</b> và <b>nguyên tử H từ ethyl alcohol</b>."
+  },
+  {
+    "id": "ds08_q11",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Peptide – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Tiến hành thí nghiệm phản ứng màu biuret theo các bước:<br><i>Bước 1:</i> Cho vào ống nghiệm khoảng 1 mL dung dịch NaOH 30%, thêm vài giọt dung dịch CuSO<sub>4</sub> 2%, lắc đều.<br><i>Bước 2:</i> Thêm tiếp vào ống nghiệm khoảng 3 mL dung dịch protein (lòng trắng trứng), lắc đều hỗn hợp, rồi đặt lên giá ống nghiệm khoảng 2 – 3 phút.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sau bước 1, trong ống nghiệm xuất hiện kết tủa màu xanh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Sau bước 2, kết tủa trong ống nghiệm bị hòa tan và tạo thành dung dịch có màu vàng.",
+        "ans": false,
+        "trap": "Phản ứng màu biuret tạo dung dịch màu tím đặc trưng (màu vàng là phản ứng với HNO₃ đặc)!"
+      },
+      {
+        "label": "c",
+        "text": "Thí nghiệm này còn được dùng để nhận biết dung dịch protein.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Kết quả thí nghiệm chứng tỏ phân tử protein có nhiều liên kết peptide.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Phân biệt màu biuret (tím) với phản ứng protein + HNO₃ đặc (kết tủa vàng)."
+    ],
+    "solution": "<b>a) Đúng:</b> CuSO<sub>4</sub> + 2NaOH → Cu(OH)<sub>2</sub>↓ (xanh lam) + Na<sub>2</sub>SO<sub>4</sub>.<br><b>b) Sai:</b> Protein hòa tan Cu(OH)<sub>2</sub> tạo phức chất có <b>màu tím</b> đặc trưng (không phải màu vàng).<br><b>c) Đúng:</b> Phản ứng màu biuret dùng nhận biết dung dịch protein và peptide có từ 2 liên kết peptide trở lên.<br><b>d) Đúng:</b> Điều kiện có phản ứng màu biuret là phân tử có từ 2 liên kết peptide trở lên."
+  },
+  {
+    "id": "ds08_q12",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q12.webp",
+    "stem": "<p>Trong quá trình sản xuất sơn và mực in, các phức chất của kim loại chuyển tiếp được sử dụng rộng rãi để tạo màu sắc. Phức chất của đồng với ammonia/amine tạo ra màu xanh dương đặc trưng; phức chất của sắt với phenanthroline tạo ra màu đỏ cam như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phức chất của đồng với ammonia (như hình vẽ) có cấu trúc vuông phẳng (square planar).",
+        "ans": false,
+        "trap": "Hình vẽ cho thấy Cu liên kết với 6 phối tử (4 ở mặt phẳng và 2 H₂O ở trục) → cấu trúc bát diện!"
+      },
+      {
+        "label": "b",
+        "text": "Màu xanh dương đặc trưng của phức chất đồng với ammonia là do sự chuyển đổi electron giữa các orbital.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong phức chất của sắt và phenanthroline (như hình vẽ), ion kim loại là ion Fe<sup>3+</sup>.",
+        "ans": false,
+        "trap": "Phức ferroin [Fe(phen)₃]²⁺ có điện tích 2+ và phenanthroline trung hòa → ion trung tâm là Fe²⁺!"
+      },
+      {
+        "label": "d",
+        "text": "Để tăng độ bền màu của phức chất trong sản xuất sơn, người ta có thể thay đổi loại ligand phối trí với ion kim loại.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Quan sát số phối tử (6) ở hình bên trái và điện tích tổng (2+) ở hình bên phải."
+    ],
+    "solution": "<b>a) Sai:</b> Theo hình vẽ, phức đồng có 6 phối tử (4 phối tử amine ở mặt phẳng xích đạo và 2 phối tử H<sub>2</sub>O ở hai đỉnh trục) nên có dạng hình học <b>bát diện</b> (octahedral), không phải vuông phẳng.<br><b>b) Đúng:</b> Màu sắc của phức kim loại chuyển tiếp bắt nguồn từ sự chuyển dịch electron giữa các orbital d bị tách mức năng lượng.<br><b>c) Sai:</b> Điện tích của phức trên hình là <b>2+</b> và phối tử phenanthroline trung hòa điện → ion trung tâm là <b>Fe<sup>2+</sup></b>.<br><b>d) Đúng:</b> Bản chất phối tử (ligand) ảnh hưởng trực tiếp đến hằng số bền và độ bền màu của phức chất."
+  },
+  {
+    "id": "ds08_q13",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Vật liệu polymer được sử dụng rộng rãi trong đời sống làm vật liệu cách điện, sơn chống thấm, bê tông siêu nhẹ, gỗ công nghiệp,... Các polymer được điều chế bằng phản ứng trùng hợp hoặc trùng ngưng.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sự khác biệt cơ bản giữa hai loại phản ứng điều chế polymer là: phản ứng trùng ngưng có tạo ra các phân tử nhỏ, còn trùng hợp thì không tạo ra phân tử nhỏ.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Trùng hợp buta-1,3-diene thu được polymer có tính đàn hồi.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Poly(vinyl acetate) (PVA) được dùng chế tạo sơn, keo dán. Monomer dùng để trùng hợp tạo PVA là CH<sub>2</sub>=CHCOOCH<sub>3</sub>.",
+        "ans": false,
+        "trap": "CH₂=CHCOOCH₃ là methyl acrylate; vinyl acetate là CH₃COOCH=CH₂!"
+      },
+      {
+        "label": "d",
+        "text": "Nylon-6,6 được sử dụng phổ biến trong ngành dệt may và được điều chế từ phản ứng trùng ngưng.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Kiểm tra công thức của vinyl acetate (CH₃COOCH=CH₂) vs methyl acrylate (CH₂=CHCOOCH₃)."
+    ],
+    "solution": "<b>a) Đúng:</b> Trùng ngưng giải phóng phân tử nhỏ (như H<sub>2</sub>O), trùng hợp cộng hợp các monomer không tách phân tử nhỏ.<br><b>b) Đúng:</b> Trùng hợp buta-1,3-diene tạo cao su buna (polybutadiene) có tính đàn hồi.<br><b>c) Sai:</b> Monomer tạo poly(vinyl acetate) là <b>vinyl acetate CH<sub>3</sub>COOCH=CH<sub>2</sub></b> (còn CH<sub>2</sub>=CHCOOCH<sub>3</sub> là methyl acrylate).<br><b>d) Đúng:</b> Nylon-6,6 điều chế bằng đồng trùng ngưng hexamethylenediamine và adipic acid."
+  },
+  {
+    "id": "ds08_q14",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q14.webp",
+    "stem": "<p>Tiến hành điện phân dung dịch CuSO<sub>4</sub> theo sơ đồ điện phân như hình vẽ (điện cực là than chì).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thay dung dịch CuSO<sub>4</sub> bằng dung dịch CuCl<sub>2</sub> thì bản chất quá trình điện phân không thay đổi.",
+        "ans": false,
+        "trap": "CuSO₄ điện phân nước ở anode (sinh O₂ + H⁺), còn CuCl₂ oxi hóa Cl⁻ sinh Cl₂!"
+      },
+      {
+        "label": "b",
+        "text": "Điện phân một thời gian Cu bám trên anode đồng thời cathode tan ra.",
+        "ans": false,
+        "trap": "Cu bám trên cathode và điện cực than chì trơ không tan!"
+      },
+      {
+        "label": "c",
+        "text": "Trong quá trình điện phân pH của dung dịch giảm.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Khi CuSO<sub>4</sub> bị điện phân hết sẽ có khí H<sub>2</sub> thoát ra bên anode.",
+        "ans": false,
+        "trap": "Khi Cu²⁺ hết, H₂O bị khử sinh H₂ ở cathode (anode vẫn thoát O₂)!"
+      }
+    ],
+    "hints": [
+      "Viết bán phản ứng tại cathode (−) và anode (+) với điện cực trơ."
+    ],
+    "solution": "<b>a) Sai:</b> Với CuSO<sub>4</sub>, anode oxi hóa H<sub>2</sub>O tạo O<sub>2</sub> + H<sup>+</sup>; với CuCl<sub>2</sub>, anode oxi hóa Cl<sup>−</sup> tạo Cl<sub>2</sub>.<br><b>b) Sai:</b> Cu bám trên <b>cathode</b> (−), còn điện cực than chì trơ nên không tan.<br><b>c) Đúng:</b> 2CuSO<sub>4</sub> + 2H<sub>2</sub>O → 2Cu + O<sub>2</sub> + 2H<sub>2</sub>SO<sub>4</sub> sinh acid nên pH giảm.<br><b>d) Sai:</b> Khi CuSO<sub>4</sub> hết, nước bị điện phân: khí H<sub>2</sub> thoát ra ở <b>cathode</b>, khí O<sub>2</sub> thoát ra ở anode."
+  },
+  {
+    "id": "ds08_q15",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA & IIA",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q15.webp",
+    "stem": "<p>Quặng sylvinite là một khoáng chất phổ biến có thành phần chính là NaCl·KCl. Sự phụ thuộc của độ tan các muối vào nhiệt độ được biểu diễn ở đồ thị như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Độ tan của KCl giảm chậm khi giảm nhiệt độ từ 100°C về 0°C.",
+        "ans": false,
+        "trap": "Đường KCl rất dốc: giảm mạnh từ ~56 g xuống ~28 g/100 g H₂O!"
+      },
+      {
+        "label": "b",
+        "text": "Tách được KCl khỏi dung dịch NaCl bằng phương pháp kết tinh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Độ tan của NaCl tăng nhanh khi nhiệt độ từ 0°C đến 100°C.",
+        "ans": false,
+        "trap": "Đường NaCl gần như nằm ngang (tăng rất chậm từ ~35,7 g lên ~39 g)!"
+      },
+      {
+        "label": "d",
+        "text": "Độ tan của KCl giảm nhanh hơn của NaCl khi giảm nhiệt độ từ 100°C về 0°C.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "So sánh độ dốc của hai đường biểu diễn KCl và NaCl trên đồ thị."
+    ],
+    "solution": "<b>a) Sai:</b> Độ tan KCl giảm <b>nhanh</b> từ khoảng 56 g (100°C) xuống khoảng 28 g (0°C).<br><b>b) Đúng:</b> Dựa vào sự khác biệt lớn về biến thiên độ tan theo nhiệt độ, làm lạnh dung dịch bão hòa nóng giúp KCl kết tinh tách khỏi NaCl.<br><b>c) Sai:</b> Độ tan NaCl tăng rất chậm (từ ~35,7 g lên ~39 g/100 g H<sub>2</sub>O).<br><b>d) Đúng:</b> Độ dốc đường KCl lớn hơn hẳn đường NaCl."
+  },
+  {
+    "id": "ds08_q16",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Một nhà máy sản xuất NaOH và Cl<sub>2</sub> bằng phương pháp điện phân dung dịch NaCl có màng ngăn: 2NaCl(aq) + 2H<sub>2</sub>O(l) → 2NaOH(aq) + H<sub>2</sub>(g) + Cl<sub>2</sub>(g). Sodium hydroxide rắn thu được bằng cách cô đặc rồi hạ nhiệt độ dung dịch chứa NaOH sau điện phân.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong quá trình điện phân, dung dịch ở khu vực cathode có pH &lt; 7.",
+        "ans": false,
+        "trap": "Tại cathode sinh OH⁻ (2H₂O + 2e → H₂ + 2OH⁻) nên pH > 7!"
+      },
+      {
+        "label": "b",
+        "text": "Màng ngăn giúp ngăn phản ứng giữa sodium hydroxide và chlorine trong quá trình điện phân.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Tại anode, khí chlorine thu được do sự oxi hóa ion chloride.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Sodium hydroxide rắn thu được từ dung dịch chứa NaOH bằng phương pháp chiết.",
+        "ans": false,
+        "trap": "Cô đặc rồi hạ nhiệt độ là phương pháp kết tinh, không phải chiết!"
+      }
+    ],
+    "hints": [
+      "Kiểm tra sản phẩm tại cathode (H₂, OH⁻) và anode (Cl₂), phân biệt chiết với kết tinh."
+    ],
+    "solution": "<b>a) Sai:</b> Ở cathode: 2H<sub>2</sub>O + 2e → H<sub>2</sub> + 2OH<sup>−</sup> nên môi trường base (pH &gt; 7).<br><b>b) Đúng:</b> Nếu không có màng ngăn, Cl<sub>2</sub> sẽ phản ứng với NaOH tạo nước Javel (NaCl + NaClO).<br><b>c) Đúng:</b> Tại anode: 2Cl<sup>−</sup> → Cl<sub>2</sub> + 2e (quá trình oxi hóa Cl<sup>−</sup>).<br><b>d) Sai:</b> Cô đặc rồi hạ nhiệt độ để thu chất rắn là phương pháp <b>kết tinh</b>."
+  },
+  {
+    "id": "ds08_q17",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA & IIA",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Các muối carbonate của kim loại nhóm IIA đều bị phân hủy bởi nhiệt: MCO<sub>3</sub>(s) → MO(s) + CO<sub>2</sub>(g). Biết biến thiên enthalpy chuẩn Δ<sub>r</sub>H°<sub>298</sub>:</p><table class='data-table'><tr><th>Muối</th><th>MgCO<sub>3</sub>(s)</th><th>CaCO<sub>3</sub>(s)</th><th>SrCO<sub>3</sub>(s)</th><th>BaCO<sub>3</sub>(s)</th></tr><tr><td>Δ<sub>r</sub>H°<sub>298</sub> (kJ)</td><td>100,7</td><td>179,2</td><td>234,6</td><td>271,5</td></tr></table><p>Nhiệt độ bắt đầu xảy ra phản ứng nhiệt phân (sắp xếp ngẫu nhiên) là 882°C; 1360°C; 542°C; 1155°C.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Độ bền nhiệt của các muối tăng dần từ MgCO<sub>3</sub> đến BaCO<sub>3</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Các phản ứng nhiệt phân ở trên đều là phản ứng tỏa nhiệt.",
+        "ans": false,
+        "trap": "ΔᵣH°₂₉₈ đều dương (> 0) → đều là phản ứng thu nhiệt!"
+      },
+      {
+        "label": "c",
+        "text": "Ở nhiệt độ 1155°C, phản ứng nhiệt phân SrCO<sub>3</sub> bắt đầu xảy ra.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Trong quá trình nung vôi xảy ra phản ứng nhiệt phân CaCO<sub>3</sub>.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "ΔᵣH°₂₉₈ càng dương thì muối càng bền nhiệt, nhiệt độ phân hủy càng cao."
+    ],
+    "solution": "<b>a) Đúng:</b> Δ<sub>r</sub>H°<sub>298</sub> tăng dần từ MgCO<sub>3</sub> (100,7) đến BaCO<sub>3</sub> (271,5 kJ) → độ bền nhiệt tăng dần.<br><b>b) Sai:</b> Δ<sub>r</sub>H°<sub>298</sub> &gt; 0 nên các phản ứng đều là phản ứng <b>thu nhiệt</b>.<br><b>c) Đúng:</b> Xếp tăng dần nhiệt độ phân hủy: MgCO<sub>3</sub> (542°C) &lt; CaCO<sub>3</sub> (882°C) &lt; SrCO<sub>3</sub> (1155°C) &lt; BaCO<sub>3</sub> (1360°C).<br><b>d) Đúng:</b> Nung vôi: CaCO<sub>3</sub> → CaO + CO<sub>2</sub>."
+  },
+  {
+    "id": "ds08_q18",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA & IIA",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Beryllium carbonate (BeCO<sub>3</sub>) khan là chất bột màu trắng, dễ phân hủy ngay ở điều kiện thường tạo BeO, do đó thường được bảo quản trong khí quyển tạo bởi chất <b>X</b>. Cation Be<sup>2+</sup> có bán kính nhỏ hơn nhiều so với các cation nhóm IIA khác nên dễ bị thủy phân tạo [Be(OH)<sub>4</sub>]<sup>2−</sup>. Nếu đi vào cơ thể, Be<sup>2+</sup> có thể vô hiệu hóa các enzyme chứa phức chất có nguyên tử trung tâm là Mg<sup>2+</sup>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phần trăm khối lượng của beryllium trong beryllium carbonate tinh khiết khan là 6,25%.",
+        "ans": false,
+        "trap": "%Be = 9 / (9 + 12 + 48) = 9/69 ≈ 13,04%!"
+      },
+      {
+        "label": "b",
+        "text": "Khí X là carbon dioxide.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Mật độ điện tích của ion bằng điện tích chia cho thể tích ion (tỉ lệ với r<sup>3</sup>). Cation Be<sup>2+</sup> dễ bị thủy phân hơn Ca<sup>2+</sup> là do mật độ điện tích trên Be<sup>2+</sup> nhỏ hơn Ca<sup>2+</sup>.",
+        "ans": false,
+        "trap": "Bán kính Be²⁺ nhỏ hơn rất nhiều nên mật độ điện tích của Be²⁺ LỚN hơn nhiều so với Ca²⁺!"
+      },
+      {
+        "label": "d",
+        "text": "Cation Be<sup>2+</sup> có khả năng thay thế nguyên tử trung tâm magnesium của phức chất trong một số enzyme, tạo phức chất bền hơn.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Tính %Be với M(Be) = 9, M(BeCO₃) = 69.",
+      "Mật độ điện tích ∝ q/r³, bán kính càng nhỏ thì mật độ điện tích càng lớn."
+    ],
+    "solution": "<b>a) Sai:</b> %m<sub>Be</sub> = 9 / (9 + 12 + 48) × 100% = <b>13,04%</b> (không phải 6,25%).<br><b>b) Đúng:</b> Bảo quản BeCO<sub>3</sub> trong khí quyển CO<sub>2</sub> giúp cân bằng BeCO<sub>3</sub> ⇌ BeO + CO<sub>2</sub> chuyển dịch theo chiều nghịch.<br><b>c) Sai:</b> Do bán kính Be<sup>2+</sup> rất nhỏ nên mật độ điện tích của Be<sup>2+</sup> <b>lớn hơn nhiều</b> so với Ca<sup>2+</sup>, làm phân cực mạnh liên kết O–H của nước nên dễ thủy phân.<br><b>d) Đúng:</b> Be<sup>2+</sup> có mật độ điện tích lớn hơn Mg<sup>2+</sup> nên thay thế Mg<sup>2+</sup> tạo phức bền hơn, làm bất hoạt enzyme."
+  },
+  {
+    "id": "ds08_q19",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q19.webp",
+    "stem": "<p>Theo công nghệ Hall–Héroult, người ta hòa tan Al<sub>2</sub>O<sub>3</sub> trong cryolite (Na<sub>3</sub>AlF<sub>6</sub>) nóng chảy (~1000°C) để điện phân sản xuất Al (hiệu điện thế U = 5 V, cường độ 100–300 kA). Năng lượng điện tiêu thụ lí thuyết: A<sub>lt</sub> = (U · m<sub>Al</sub> · F) / (9 × 3,6·10<sup>6</sup>) (kWh), với m<sub>Al</sub> tính bằng gam và F = 96485 C·mol<sup>−1</sup>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tại cathode xảy ra quá trình khử cation Al<sup>3+</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Cryolite không bị điện phân trong thùng điện phân.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Năng lượng điện tiêu thụ để sản xuất được 1 kg Al theo lí thuyết là 10 kWh (đã làm tròn đến hàng đơn vị).",
+        "ans": false,
+        "trap": "A_lt = (5 × 1000 × 96485) / (9 × 3,6·10⁶) = 14,89 ≈ 15 kWh!"
+      },
+      {
+        "label": "d",
+        "text": "Trong quá trình xảy ra điện phân tỉ lệ mol Al<sub>2</sub>O<sub>3</sub> và Na<sub>3</sub>AlF<sub>6</sub> không thay đổi.",
+        "ans": false,
+        "trap": "Al₂O₃ bị điện phân tiêu hao dần còn Na₃AlF₆ không đổi nên tỉ lệ mol thay đổi!"
+      }
+    ],
+    "hints": [
+      "Thay m_Al = 1000 g, U = 5 V, F = 96485 vào công thức A_lt."
+    ],
+    "solution": "<b>a) Đúng:</b> Tại cathode (−): Al<sup>3+</sup> + 3e → Al.<br><b>b) Đúng:</b> Cryolite chỉ đóng vai trò hạ nhiệt độ nóng chảy, tăng độ dẫn điện và tạo lớp nổi bảo vệ Al lỏng.<br><b>c) Sai:</b> A<sub>lt</sub> = (5 × 1000 × 96485) / (9 × 3,6·10<sup>6</sup>) = <b>14,89 kWh ≈ 15 kWh</b> (không phải 10 kWh).<br><b>d) Sai:</b> Al<sub>2</sub>O<sub>3</sub> bị điện phân giảm dần lượng mol nên phải nạp bổ sung định kỳ, tỉ lệ mol thay đổi."
+  },
+  {
+    "id": "ds08_q20",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q20.webp",
+    "stem": "<p>“Aspirin 81” là thuốc chống đột quỵ, mỗi viên chứa 81 mg aspirin. Aspirin được tổng hợp bằng cách đun hỗn hợp salicylic acid và acetic anhydride có xúc tác H<sub>2</sub>SO<sub>4</sub> đặc theo phương trình như hình vẽ. Hỗn hợp sau phản ứng được làm lạnh để tạo tinh thể aspirin, lọc, rửa, làm khô.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng tổng hợp aspirin là phản ứng ester hóa.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Sử dụng phương pháp kết tinh để tách aspirin ra khỏi hỗn hợp sau phản ứng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "1 mol aspirin tác dụng tối đa với 2 mol NaOH trong dung dịch.",
+        "ans": false,
+        "trap": "Aspirin có 1 nhóm −COOH và 1 nhóm ester của phenol → tác dụng tối đa với 3 mol NaOH!"
+      },
+      {
+        "label": "d",
+        "text": "Để tổng hợp aspirin đủ sản xuất 1 triệu viên “aspirin 81” cần dùng ít nhất 62,1 kg salicylic acid.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đếm số mol NaOH phản ứng với nhóm −COOH và ester phenol.",
+      "M(salicylic acid) = 138, M(aspirin) = 180."
+    ],
+    "solution": "<b>a) Đúng:</b> Nhóm −OH phenol của salicylic acid bị ester hóa bởi acetic anhydride.<br><b>b) Đúng:</b> Làm lạnh cho aspirin kết tinh rồi lọc tách là phương pháp kết tinh.<br><b>c) Sai:</b> Aspirin (CH<sub>3</sub>COO–C<sub>6</sub>H<sub>4</sub>–COOH) có 1 nhóm −COOH (tốn 1 NaOH) và 1 nhóm ester phenol (tốn 2 NaOH) → tổng cộng <b>3 mol NaOH</b>.<br><b>d) Đúng:</b> m<sub>aspirin</sub> = 10<sup>6</sup> × 81 mg = 81 kg → n = 81/180 = 0,45 kmol → m<sub>salicylic acid</sub> tối thiểu (H = 100%) = 0,45 × 138 = <b>62,1 kg</b>."
+  },
+  {
+    "id": "ds08_q23",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA & IIA",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Soda được sản xuất theo phương pháp Solvay theo các phương trình hóa học:<br>(1) NaCl(aq) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l) + NH<sub>3</sub>(aq) → NaHCO<sub>3</sub>(s) + NH<sub>4</sub>Cl(aq)<br>(2) 2NaHCO<sub>3</sub>(s) → Na<sub>2</sub>CO<sub>3</sub>(s) + CO<sub>2</sub>(g) + H<sub>2</sub>O(g)<br>(3) 2NH<sub>4</sub>Cl(aq) + CaO(s) → 2NH<sub>3</sub>(g) + CaCl<sub>2</sub>(aq) + H<sub>2</sub>O(l)</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng (1) cho thấy H<sub>2</sub>CO<sub>3</sub> (CO<sub>2</sub> + H<sub>2</sub>O) có tính acid mạnh hơn dung dịch HCl.",
+        "ans": false,
+        "trap": "Phản ứng (1) xảy ra nhờ NaHCO₃ ít tan kết tinh tách ra, không phải do H₂CO₃ mạnh hơn HCl!"
+      },
+      {
+        "label": "b",
+        "text": "Muối sodium hydrogencarbonate ít tan trong nước và kém bền khi bị nung nóng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng (3) nhằm thu hồi và tái sử dụng NH<sub>3</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Trong phản ứng (2) khối lượng chất rắn giảm 45% sau khi nung (giả sử hiệu suất nung là 100%).",
+        "ans": false,
+        "trap": "% giảm = (44 + 18) / (2 × 84) = 62/168 ≈ 36,90%!"
+      }
+    ],
+    "hints": [
+      "Tính % giảm khối lượng chất rắn từ 2 mol NaHCO₃ (168 g) sang 1 mol Na₂CO₃ (106 g)."
+    ],
+    "solution": "<b>a) Sai:</b> HCl là acid mạnh hơn H<sub>2</sub>CO<sub>3</sub> rất nhiều; phản ứng (1) xảy ra vì NaHCO<sub>3</sub> ít tan kết tinh khỏi dung dịch.<br><b>b) Đúng:</b> NaHCO<sub>3</sub> ít tan hơn các muối còn lại và dễ bị nhiệt phân.<br><b>c) Đúng:</b> NH<sub>3</sub> được thu hồi tuần hoàn lại vào quá trình (1).<br><b>d) Sai:</b> 2 mol NaHCO<sub>3</sub> (168 g) → 1 mol Na<sub>2</sub>CO<sub>3</sub> (106 g) ⇒ % khối lượng rắn giảm = (168 − 106)/168 × 100% = <b>36,90%</b>."
+  },
+  {
+    "id": "ds08_q24",
+    "grade": "10",
+    "chapter": "Năng lượng hóa học",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Nhiệt tạo thành chuẩn Δ<sub>f</sub>H°<sub>298</sub> (kJ·mol<sup>−1</sup>) của một số chất được cho trong bảng sau:</p><table class='data-table'><tr><th>Chất</th><th>Na<sub>2</sub>CO<sub>3</sub>(s)</th><th>NaHCO<sub>3</sub>(s)</th><th>Na<sub>2</sub>O(s)</th><th>CO<sub>2</sub>(g)</th><th>H<sub>2</sub>O(l)</th></tr><tr><td>Δ<sub>f</sub>H°<sub>298</sub></td><td>−1130,70</td><td>−950,81</td><td>−414,20</td><td>−393,51</td><td>−285,83</td></tr></table>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Quá trình hình thành muối NaHCO<sub>3</sub> từ các đơn chất thuận lợi về năng lượng hơn so với quá trình hình thành muối Na<sub>2</sub>CO<sub>3</sub> từ các đơn chất.",
+        "ans": false,
+        "trap": "Δ_fH°(Na₂CO₃) = −1130,70 kJ/mol âm hơn NaHCO₃ (−950,81) nên Na₂CO₃ thuận lợi hơn!"
+      },
+      {
+        "label": "b",
+        "text": "Giá trị biến thiên enthalpy chuẩn của phản ứng: 2NaHCO<sub>3</sub>(s) → Na<sub>2</sub>CO<sub>3</sub>(s) + H<sub>2</sub>O(l) + CO<sub>2</sub>(g) là −91,28 kJ.",
+        "ans": false,
+        "trap": "ΔᵣH° = (−1130,70 − 285,83 − 393,51) − 2(−950,81) = +91,58 kJ!"
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng Na<sub>2</sub>CO<sub>3</sub>(s) → Na<sub>2</sub>O(s) + CO<sub>2</sub>(g) không diễn ra ở điều kiện thường, phù hợp với giá trị biến thiên enthalpy chuẩn của phản ứng khá dương.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Na<sub>2</sub>CO<sub>3</sub> bền với nhiệt hơn NaHCO<sub>3</sub>.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Áp dụng ΔᵣH° = ΣΔ_fH°(sản phẩm) − ΣΔ_fH°(chất đầu)."
+    ],
+    "solution": "<b>a) Sai:</b> Δ<sub>f</sub>H°(Na<sub>2</sub>CO<sub>3</sub>) = −1130,70 kJ/mol âm hơn NaHCO<sub>3</sub> (−950,81 kJ/mol) nên sự hình thành Na<sub>2</sub>CO<sub>3</sub> thuận lợi về năng lượng hơn.<br><b>b) Sai:</b> Δ<sub>r</sub>H° = (−1130,70 − 285,83 − 393,51) − 2×(−950,81) = <b>+91,58 kJ</b> (thu nhiệt, không phải −91,28 kJ).<br><b>c) Đúng:</b> Δ<sub>r</sub>H° = (−414,20 − 393,51) − (−1130,70) = <b>+322,99 kJ</b> rất dương nên không tự diễn ra ở điều kiện thường.<br><b>d) Đúng:</b> Nhiệt phân Na<sub>2</sub>CO<sub>3</sub> đòi hỏi năng lượng (+322,99 kJ) lớn hơn rất nhiều so với NaHCO<sub>3</sub> (+91,58 kJ)."
+  },
+  {
+    "id": "ds08_q25",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Chất béo là một trong ba nhóm chất dinh dưỡng chính, cùng với carbohydrate và protein, đóng vai trò quan trọng trong cơ thể con người.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chất béo là triester của glycerol và acid béo.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Tinh bột là một polysaccharide, gồm nhiều đơn vị glucose liên kết với nhau theo hai dạng chính: amylose và amylopectin.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Protein được cấu tạo từ các amino acid liên kết với nhau bằng liên kết peptide.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Chất béo cung cấp 9 kcal/g, carbohydrate cung cấp 4 kcal/g và protein cung cấp 4 kcal/g. Một người mẫu một ngày dùng 70 gam chất béo, 250 gam carbohydrate và 80 gam protein. Tổng năng lượng mà thức ăn trên cung cấp là 2000 kcal.",
+        "ans": false,
+        "trap": "70×9 + 250×4 + 80×4 = 630 + 1000 + 320 = 1950 kcal!"
+      }
+    ],
+    "hints": [
+      "Tính tổng năng lượng: 70×9 + 250×4 + 80×4."
+    ],
+    "solution": "<b>a) Đúng:</b> Định nghĩa chất béo (triglyceride).<br><b>b) Đúng:</b> Tinh bột gồm amylose (không nhánh) và amylopectin (phân nhánh).<br><b>c) Đúng:</b> Chuỗi polypeptide của protein gồm các α-amino acid nối bằng liên kết peptide.<br><b>d) Sai:</b> Tổng năng lượng = 70 × 9 + 250 × 4 + 80 × 4 = 630 + 1000 + 320 = <b>1950 kcal</b> (không phải 2000 kcal)."
+  },
+  {
+    "id": "ds08_q26",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q26.webp",
+    "stem": "<p>Ba acid thơm <b>X</b> (phthalic acid), <b>Y</b> (isophthalic acid), <b>Z</b> (terephthalic acid) có công thức cấu tạo như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Công thức phân tử của X là C<sub>8</sub>H<sub>6</sub>O<sub>4</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Diethyl phthalate (DEP), dùng điều trị bệnh ghẻ là một ester của X và ethanol.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Poly(ethylene terephthalate) (PET) được tạo ra từ phản ứng trùng hợp giữa Z và ethylene glycol.",
+        "ans": false,
+        "trap": "PET được điều chế bằng phản ứng trùng ngưng (tách H₂O), không phải trùng hợp!"
+      },
+      {
+        "label": "d",
+        "text": "Trong các acid X, Y, Z thì X có hằng số acid (K<sub>a1</sub>) lớn nhất.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Phthalic acid có 2 nhóm −COOH ở vị trí ortho nên anion sau nấc 1 được bền hóa mạnh nhờ liên kết H nội phân tử."
+    ],
+    "solution": "<b>a) Đúng:</b> C<sub>6</sub>H<sub>4</sub>(COOH)<sub>2</sub> có CTPT là C<sub>8</sub>H<sub>6</sub>O<sub>4</sub>.<br><b>b) Đúng:</b> DEP là C<sub>6</sub>H<sub>4</sub>(COOC<sub>2</sub>H<sub>5</sub>)<sub>2</sub>, tạo từ phthalic acid và ethanol.<br><b>c) Sai:</b> PET được tổng hợp bằng phản ứng <b>trùng ngưng</b> giữa terephthalic acid và ethylene glycol.<br><b>d) Đúng:</b> Do hiệu ứng ortho và liên kết hydrogen nội phân tử làm bền hóa mạnh ion hydrogen phthalate (HC<sub>8</sub>H<sub>4</sub>O<sub>4</sub><sup>−</sup>), phthalic acid (X) có K<sub>a1</sub> lớn nhất."
+  },
+  {
+    "id": "ds08_q27",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Hiện nay nhiều loại pin và acquy đang được sử dụng phổ biến. Xét bảng ưu điểm và khuyết điểm của các loại pin sau:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Acquy chì — Ưu điểm: Giá thành thấp; Khuyết điểm: Gây ngộ độc chì ở làng nghề tái chế acquy cũ.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Acquy chì — Ưu điểm: Hoạt động ổn định; Khuyết điểm: Nặng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Pin nhiên liệu — Ưu điểm: Phát thải CO<sub>2</sub> thấp; Khuyết điểm: Giá thành cao.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Pin mặt trời — Ưu điểm: Tận dụng năng lượng vô tận của Mặt Trời; Khuyết điểm: Phụ thuộc vào thời tiết.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu đặc điểm thực tế của acquy chì, pin nhiên liệu và pin mặt trời trong SGK Hóa 12."
+    ],
+    "solution": "<b>a) Đúng:</b> Acquy chì rẻ, dễ sản xuất nhưng chứa chì độc hại, dễ gây ô nhiễm khi tái chế thủ công.<br><b>b) Đúng:</b> Acquy chì có điện áp ổn định nhưng khối lượng lớn.<br><b>c) Đúng:</b> Pin nhiên liệu (như pin H<sub>2</sub>–O<sub>2</sub>) sạch, phát thải CO<sub>2</sub> rất thấp hoặc bằng 0 nhưng chi phí sản xuất và xúc tác còn cao.<br><b>d) Đúng:</b> Pin mặt trời khai thác nguồn năng lượng tái tạo vô tận nhưng phụ thuộc cường độ ánh sáng và thời tiết."
+  },
+  {
+    "id": "ds08_q28",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA & IIA",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Xét các thao tác thí nghiệm, hiện tượng quan sát và kết luận sau đây:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Cho vài hạt kẽm vào dung dịch H<sub>2</sub>SO<sub>4</sub> 10% → Sủi bọt khí → Kết luận: Zn phản ứng được với dung dịch H<sub>2</sub>SO<sub>4</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Cho đinh sắt vào dung dịch CuSO<sub>4</sub> 1 M → Màu xanh của dung dịch CuSO<sub>4</sub> nhạt dần → Kết luận: Fe phản ứng được với dung dịch CuSO<sub>4</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Cho Na kim loại vào chậu thủy tinh chứa nước → Mẩu kim loại tạo thành khối cầu, chạy trên mặt nước → Kết luận: Na phản ứng được với nước giải phóng khí.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Cho từng giọt dung dịch CuSO<sub>4</sub> 1 M vào mỗi ống nghiệm chứa CaCl<sub>2</sub> 1 M và BaCl<sub>2</sub> 1 M → Ống nghiệm chứa BaCl<sub>2</sub> xuất hiện kết tủa trước → Kết luận: Độ tan của BaSO<sub>4</sub> lớn hơn CaSO<sub>4</sub>.",
+        "ans": false,
+        "trap": "BaSO₄ kết tủa trước chứng tỏ độ tan của BaSO₄ NHỎ hơn CaSO₄!"
+      }
+    ],
+    "hints": [
+      "Muối nào ít tan hơn sẽ đạt tích số tan và kết tủa trước."
+    ],
+    "solution": "<b>a) Đúng:</b> Zn + H<sub>2</sub>SO<sub>4</sub> → ZnSO<sub>4</sub> + H<sub>2</sub>↑.<br><b>b) Đúng:</b> Fe + CuSO<sub>4</sub> → FeSO<sub>4</sub> + Cu (nồng độ Cu<sup>2+</sup> giảm nên màu xanh nhạt dần).<br><b>c) Đúng:</b> 2Na + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>↑ (tỏa nhiệt mạnh làm Na nóng chảy thành giọt tròn, khí H<sub>2</sub> đẩy chạy trên mặt nước).<br><b>d) Sai:</b> BaSO<sub>4</sub> xuất hiện kết tủa trước chứng tỏ độ tan của BaSO<sub>4</sub> <b>nhỏ hơn</b> CaSO<sub>4</sub> rất nhiều."
+  },
+  {
+    "id": "ds08_q29",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Peptide – Protein",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q29.webp",
+    "stem": "<p>Điểm đẳng điện (pI) của amino acid là giá trị pH mà ở đó nồng độ ion lưỡng cực đạt cực đại (tổng điện tích bằng 0). Khi pH &lt; pI tồn tại chủ yếu ở dạng cation; khi pH &gt; pI tồn tại chủ yếu ở dạng anion. Cho bảng công thức và pI của leucine (6,04), aspartic acid (2,77) và arginine (10,76) như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu đặt dung dịch chứa hỗn hợp leucine, aspartic acid và arginine ở pH = 6,04 trong một điện trường thì có thể tách riêng từng amino acid.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Nếu đặt dung dịch chứa hỗn hợp leucine, aspartic acid và arginine ở pH = 2,77 trong một điện trường thì có 2 amino acid dịch chuyển về điện cực âm.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Nếu đặt dung dịch chứa hỗn hợp leucine, aspartic acid và arginine ở pH = 10,76 trong một điện trường thì có 2 amino acid dịch chuyển về điện cực dương.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Trong dung dịch pH = 6,04, leucine tồn tại chủ yếu dạng CH<sub>3</sub>–CH<sub>2</sub>–CH(CH<sub>3</sub>)–CH(NH<sub>3</sub><sup>+</sup>)–COO<sup>−</sup>.",
+        "ans": false,
+        "trap": "Công thức đó là isoleucine! Leucine có nhánh isobutyl: (CH₃)₂CH–CH₂–CH(NH₃⁺)–COO⁻!"
+      }
+    ],
+    "hints": [
+      "Soi kỹ mạch carbon của leucine trên hình vẽ so với phát biểu d)."
+    ],
+    "solution": "<b>a) Đúng:</b> Ở pH = 6,04: Leu hầu như đứng yên, Asp (pI = 2,77) thành anion về cực dương, Arg (pI = 10,76) thành cation về cực âm → tách riêng được cả 3.<br><b>b) Đúng:</b> Ở pH = 2,77: Asp đứng yên; Leu và Arg đều có pH &lt; pI nên thành cation dịch chuyển về cực âm.<br><b>c) Đúng:</b> Ở pH = 10,76: Arg đứng yên; Leu và Asp đều có pH &gt; pI nên thành anion dịch chuyển về cực dương.<br><b>d) Sai:</b> Công thức CH<sub>3</sub>–CH<sub>2</sub>–CH(CH<sub>3</sub>)–CH(NH<sub>3</sub><sup>+</sup>)–COO<sup>−</sup> là <b>isoleucine</b>; leucine (như hình vẽ) phải là <b>(CH<sub>3</sub>)<sub>2</sub>CH–CH<sub>2</sub>–CH(NH<sub>3</sub><sup>+</sup>)–COO<sup>−</sup></b>."
+  },
+  {
+    "id": "ds08_q30",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q30.webp",
+    "stem": "<p>Poly(ethylene terephthalate) (PET) là một polymer nhiệt dẻo phổ biến dùng đóng gói đồ uống, thực phẩm và sản xuất sợi dệt, có công thức mắt xích như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Poly(ethylene terephthalate) thuộc loại polyester.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Poly(ethylene terephthalate) được tổng hợp từ phản ứng trùng hợp giữa terephthalic acid và ethylene glycol, giải phóng phân tử nước.",
+        "ans": false,
+        "trap": "Phản ứng giải phóng nước là phản ứng trùng ngưng, không phải trùng hợp!"
+      },
+      {
+        "label": "c",
+        "text": "PET được tổng hợp từ 2 monomer đều là hợp chất hữu cơ tạp chức.",
+        "ans": false,
+        "trap": "Cả terephthalic acid (2 nhóm −COOH) và ethylene glycol (2 nhóm −OH) đều là hợp chất đa chức!"
+      },
+      {
+        "label": "d",
+        "text": "Terephthalic acid có chứa một vòng benzene, do đó mỗi mắt xích của poly(ethylene terephthalate) cũng sẽ chứa một vòng benzene.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Phân biệt hợp chất đa chức (chỉ 1 loại nhóm chức lặp lại) với tạp chức (từ 2 loại nhóm chức khác nhau)."
+    ],
+    "solution": "<b>a) Đúng:</b> Mạch polymer chứa nhiều nhóm chức ester −COO− nên thuộc loại polyester.<br><b>b) Sai:</b> Đây là phản ứng <b>trùng ngưng</b> (có tách H<sub>2</sub>O), không phải trùng hợp.<br><b>c) Sai:</b> Terephthalic acid (2 nhóm −COOH) và ethylene glycol (2 nhóm −OH) đều là hợp chất hữu cơ <b>đa chức</b>, không phải tạp chức.<br><b>d) Đúng:</b> Mỗi mắt xích −OC–C<sub>6</sub>H<sub>4</sub>–COO–CH<sub>2</sub>–CH<sub>2</sub>–O− chứa đúng 1 vòng benzene."
+  },
+  {
+    "id": "ds08_q32",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q32.webp",
+    "stem": "<p>Để tăng khả năng thủy phân cellulose, người ta xử lý cellulose với H<sub>2</sub>SO<sub>4</sub> đặc 70% (tỉ lệ thể tích 1 : 2,5) trong các khoảng thời gian 5, 10, 15, 20, 30 phút (kí hiệu Cellulose-5 đến Cellulose-30), sau đó cho thủy phân bằng enzyme ở 50°C (khuấy 150 vòng/phút). Kết quả hiệu suất thủy phân theo thời gian như biểu đồ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Đối với cellulose thô, hiệu suất của quá trình thủy phân sau 72 giờ là thấp nhất.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Mẫu cellulose được xử lí trong 20 phút sẽ giúp hiệu suất của quá trình thủy phân tốt hơn mẫu được xử lí trong 15 phút.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Mẫu cellulose được xử lí với sulfuric acid đậm đặc 70% trong 30 phút sẽ giúp hiệu suất quá trình thủy phân là lớn nhất (trong các mẫu khảo sát).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Từ kết quả thí nghiệm có thể đưa ra kết luận là thời gian xử lí cellulose với sulfuric acid đậm đặc 70% càng lâu thì hiệu suất của quá trình thủy phân càng lớn.",
+        "ans": false,
+        "trap": "Thí nghiệm chỉ khảo sát đến 30 phút — không thể ngoại suy vô hạn vì H₂SO₄ đặc quá lâu sẽ phân hủy/than hóa cellulose!"
+      }
+    ],
+    "hints": [
+      "Đọc vị trí các đường trên đồ thị tại t = 72 giờ và lưu ý giới hạn kết luận thực nghiệm."
+    ],
+    "solution": "<b>a) Đúng:</b> Đường Cellulose thô nằm dưới cùng (~57% sau 72 giờ).<br><b>b) Đúng:</b> Đường Cellulose-20 nằm phía trên đường Cellulose-15 ở mọi mốc thời gian.<br><b>c) Đúng:</b> Trong các mẫu thí nghiệm, đường Cellulose-30 đạt hiệu suất cao nhất (~85% sau 72 giờ).<br><b>d) Sai:</b> Kết quả chỉ mới khảo sát tối đa 30 phút; nếu xử lí với H<sub>2</sub>SO<sub>4</sub> đặc quá lâu, cellulose sẽ bị phân hủy/mất cấu trúc dẫn đến giảm hiệu suất thu hồi."
+  },
+  {
+    "id": "ds08_q33",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p><b>X</b> là một kim loại tạo muối XSO<sub>4</sub> có M<sub>XSO4</sub> = 160 g/mol, được dùng để diệt rêu tảo trong hồ bơi, làm thuốc trừ sâu/kháng sinh cây trồng và bổ sung vi lượng.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "X là kim loại có màu đỏ, có khả năng dẫn điện tốt hơn Ag.",
+        "ans": false,
+        "trap": "X là Cu, dẫn điện đứng thứ 2 (kém hơn Ag)!"
+      },
+      {
+        "label": "b",
+        "text": "Tinh thể XSO<sub>4</sub>·5H<sub>2</sub>O không màu, tan tốt trong nước.",
+        "ans": false,
+        "trap": "CuSO₄·5H₂O có màu xanh lam đặc trưng (chỉ CuSO₄ khan mới màu trắng)!"
+      },
+      {
+        "label": "c",
+        "text": "Dung dịch CH<sub>3</sub>NH<sub>2</sub> có khả năng hòa tan X(OH)<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Sản xuất XSO<sub>4</sub>·5H<sub>2</sub>O từ XO qua 2 giai đoạn với hiệu suất cả quá trình 80%. Một ao nuôi thủy sản diện tích 1000 m<sup>2</sup>, sâu trung bình 0,7 m cần xử lí tảo bằng XSO<sub>4</sub>·5H<sub>2</sub>O trong 3 ngày, mỗi ngày 0,25 g cho 1 m<sup>3</sup> nước. Phải dùng 0,52 kg nguyên liệu chứa 84% XO theo khối lượng để điều chế lượng muối vừa đủ trên (làm tròn đến hàng phần trăm).",
+        "ans": false,
+        "trap": "m(CuSO₄·5H₂O) = 525 g → m(nguyên liệu) = 0,25 kg (không phải 0,52 kg)!"
+      }
+    ],
+    "hints": [
+      "M(X) = 160 − 96 = 64 → X là Cu.",
+      "Tính thể tích nước ao V = 1000 × 0,7 = 700 m³, suy ra m(CuSO₄·5H₂O) rồi tính ngược ra m nguyên liệu."
+    ],
+    "solution": "<b>a) Sai:</b> X = 160 − 96 = 64 (Cu). Độ dẫn điện của kim loại: Ag &gt; Cu &gt; Au &gt; Al &gt; Fe nên Cu dẫn điện <b>kém hơn</b> Ag.<br><b>b) Sai:</b> Tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O có <b>màu xanh lam</b> (không phải không màu).<br><b>c) Đúng:</b> Tương tự NH<sub>3</sub>, dung dịch CH<sub>3</sub>NH<sub>2</sub> tạo phức tan màu xanh lam với Cu(OH)<sub>2</sub>.<br><b>d) Sai:</b> V<sub>ao</sub> = 1000 × 0,7 = 700 m<sup>3</sup> → m<sub>CuSO4·5H2O</sub> = 3 × 0,25 × 700 = 525 g → n = 525/250 = 2,1 mol → m<sub>CuO thực</sub> = 2,1 × 80 / 0,8 = 210 g → m<sub>nguyên liệu</sub> = 210 / 0,84 = 250 g = <b>0,25 kg</b> (đề gài bẫy đảo số thành 0,52 kg)."
+  },
+  {
+    "id": "ds08_q34",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Peptide – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q34.webp",
+    "stem": "<p>Alanine (pI = 6,00) và glutamic acid (pI = 3,22) tồn tại ở dạng ion lưỡng cực trong môi trường pH tương ứng như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong môi trường pH = 10, glutamic acid bị di chuyển về phía cực âm của điện trường.",
+        "ans": false,
+        "trap": "pH = 10 > 3,22 → Glu là anion → di chuyển về cực dương!"
+      },
+      {
+        "label": "b",
+        "text": "Trong môi trường pH = 10, alanine tồn tại chủ yếu dưới dạng anion.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong môi trường pH = 6, glutamic acid tồn tại dưới dạng cation.",
+        "ans": false,
+        "trap": "pH = 6 > pI(Glu) = 3,22 → Glu tồn tại dạng anion!"
+      },
+      {
+        "label": "d",
+        "text": "Trong môi trường pH = 2, alanine bị di chuyển về phía cực dương của điện trường.",
+        "ans": false,
+        "trap": "pH = 2 < 6,00 → Ala là cation → di chuyển về cực âm!"
+      }
+    ],
+    "hints": [
+      "pH > pI → anion (về cực dương); pH < pI → cation (về cực âm)."
+    ],
+    "solution": "<b>a) Sai:</b> Ở pH = 10 &gt; pI(Glu) = 3,22 → Glu ở dạng anion nên di chuyển về <b>cực dương</b>.<br><b>b) Đúng:</b> Ở pH = 10 &gt; pI(Ala) = 6,00 → Ala tồn tại chủ yếu dạng anion.<br><b>c) Sai:</b> Ở pH = 6 &gt; pI(Glu) = 3,22 → Glu tồn tại chủ yếu dạng <b>anion</b>.<br><b>d) Sai:</b> Ở pH = 2 &lt; pI(Ala) = 6,00 → Ala ở dạng cation nên di chuyển về <b>cực âm</b>."
+  },
+  {
+    "id": "ds08_q37",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Peptide – Protein",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q37.webp",
+    "stem": "<p>Một nhóm học sinh khảo sát sự ảnh hưởng của pH đến sự thủy phân albumin (lòng trắng trứng) bằng enzyme pepsin:</p><table class='data-table'><tr><th>Ống nghiệm</th><th>Thành phần</th><th>t = 0 phút</th><th>t = 20 phút</th></tr><tr><td>1</td><td>Albumin + Pepsin + HCl 0,01 M</td><td>Đục</td><td>Trong</td></tr><tr><td>2</td><td>Albumin + Pepsin + H<sub>2</sub>O</td><td>Đục</td><td>Đục</td></tr><tr><td>3</td><td>Albumin + Pepsin + NaHCO<sub>3</sub> 0,01 M</td><td>Đục</td><td>Đục</td></tr></table><p>Thí nghiệm tương tự với chymotrypsin cho đồ thị hoạt tính theo pH như hình vẽ.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Albumin là protein dạng sợi, không tan trong nước nên ban đầu dung dịch bị đục.",
+        "ans": false,
+        "trap": "Albumin là protein dạng hình cầu, tan trong nước tạo dung dịch keo!"
+      },
+      {
+        "label": "b",
+        "text": "Pepsin hoạt động tốt nhất ở pH = 2.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Từ kết quả thí nghiệm thì enzyme pepsin và chymotrypsin đều hoạt động tốt trong môi trường acid.",
+        "ans": false,
+        "trap": "Đồ thị cho thấy chymotrypsin hoạt động tối ưu ở pH ≈ 7,5–8 (môi trường trung tính/kiềm nhẹ)!"
+      },
+      {
+        "label": "d",
+        "text": "Ở ống nghiệm 3, nếu thay Pepsin thành Chymotrypsin thì hiện tượng quan sát được là “từ đục thành trong” sau thí nghiệm.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đọc đỉnh hoạt tính của Pepsin (pH = 2) và Chymotrypsin (pH ≈ 7,5–8) trên đồ thị."
+    ],
+    "solution": "<b>a) Sai:</b> Albumin là protein <b>dạng hình cầu</b>, tan trong nước tạo dung dịch keo (không phải protein dạng sợi như keratin, fibroin).<br><b>b) Đúng:</b> Đỉnh đồ thị của pepsin ở pH = 2, khớp với ống 1 chứa HCl 0,01 M (pH = 2) thủy phân albumin làm dung dịch trong.<br><b>c) Sai:</b> Pepsin hoạt động tốt trong môi trường acid mạnh (pH ≈ 2), còn chymotrypsin hoạt động tốt trong môi trường kiềm nhẹ/trung tính (pH ≈ 7,5–8).<br><b>d) Đúng:</b> Dung dịch NaHCO<sub>3</sub> 0,01 M có pH ≈ 8,3 (môi trường kiềm nhẹ), phù hợp với vùng hoạt tính cao của chymotrypsin nên albumin bị thủy phân làm dung dịch chuyển từ đục thành trong."
+  },
+  {
+    "id": "ds08_q38",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "image": "images/ds08_q38.webp",
+    "stem": "<p>Cisplatin (hợp chất <b>A</b>, [Pt(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub>]) được dùng làm thuốc hóa trị ung thư. Sự thủy phân <b>A</b> diễn ra khác nhau trong máu ([Cl<sup>−</sup>] ≈ 100·10<sup>−3</sup> M) và trong tế bào ([Cl<sup>−</sup>] ≈ 4·10<sup>−3</sup> – 20·10<sup>−3</sup> M) theo cân bằng (1) như hình vẽ. Phức chất <b>B</b> là dạng hoạt động sinh học có khả năng tương tác với DNA tế bào tốt hơn <b>A</b>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "A và B đều có dạng hình học tứ diện.",
+        "ans": false,
+        "trap": "Cisplatin và phức B của Pt(II) đều có dạng hình học vuông phẳng!"
+      },
+      {
+        "label": "b",
+        "text": "Nguyên tử trung tâm trong A và B đều là Pt<sup>2+</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Transplatin là đồng phân hình học của A, trong đó hai phối tử NH<sub>3</sub> nằm đối diện nhau và hai phối tử Cl<sup>−</sup> nằm đối diện nhau qua tâm Pt.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Hoạt tính sinh học của cisplatin khi ở trong tế bào sẽ cao hơn khi ở trong máu.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Nhớ hình học vuông phẳng của phức Pt(II) và áp dụng nguyên lý chuyển dịch cân bằng Le Chatelier với nồng độ Cl⁻."
+    ],
+    "solution": "<b>a) Sai:</b> Phức 4 phối tử của Pt<sup>2+</sup> (A và B) đều có dạng hình học <b>vuông phẳng</b> (nên mới có đồng phân cis–trans).<br><b>b) Đúng:</b> Trong A ([Pt(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub>]) và B ([Pt(NH<sub>3</sub>)<sub>2</sub>Cl(OH<sub>2</sub>)]<sup>+</sup>), nguyên tử trung tâm đều là Pt<sup>2+</sup>.<br><b>c) Đúng:</b> Đồng phân transplatin có cặp phối tử giống nhau nằm ở vị trí đối diện nhau (góc 180°).<br><b>d) Đúng:</b> Trong tế bào nồng độ Cl<sup>−</sup> thấp hơn nhiều so với trong máu nên cân bằng (1) chuyển dịch mạnh theo chiều thuận tạo nhiều phức hoạt động sinh học B hơn."
+  },
+  {
+    "id": "ds08_q39",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Đúng-Sai Nâng Cao – Đề 08",
+    "stem": "<p>Cho pin Galvani Zn–Cu hoạt động theo phương trình: Zn(s) + Cu<sup>2+</sup>(aq) → Cu(s) + Zn<sup>2+</sup>(aq).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Điện cực đồng là cực dương.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Khi pin hoạt động thì khối lượng điện cực đồng giảm.",
+        "ans": false,
+        "trap": "Cu²⁺ nhận electron tạo Cu bám vào điện cực đồng nên khối lượng điện cực đồng TĂNG!"
+      },
+      {
+        "label": "c",
+        "text": "Sức điện động chuẩn của pin được tính bằng công thức E°<sub>pin</sub> = E°<sub>Cu<sup>2+</sup>/Cu</sub> − E°<sub>Zn<sup>2+</sup>/Zn</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Sử dụng pin này thắp sáng một bóng đèn nhỏ với cường độ I = 0,02 A (Q = n<sub>e</sub>·F = I·t, F = 96500 C·mol<sup>−1</sup>). Nếu điện cực kẽm hao mòn 0,1 mol do pin phóng điện thì thời gian tối đa pin thắp sáng được bóng đèn là 268 giờ (làm tròn đến hàng đơn vị).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "1 mol Zn bị oxi hóa nhường 2 mol electron → n_e = 0,2 mol → t = n_e·F / I."
+    ],
+    "solution": "<b>a) Đúng:</b> Cu là cathode (cực dương), Zn là anode (cực âm).<br><b>b) Sai:</b> Tại cực dương: Cu<sup>2+</sup> + 2e → Cu bám lên điện cực nên khối lượng điện cực đồng <b>tăng</b>.<br><b>c) Đúng:</b> E°<sub>pin</sub> = E°<sub>cathode</sub> − E°<sub>anode</sub> = E°<sub>Cu<sup>2+</sup>/Cu</sub> − E°<sub>Zn<sup>2+</sup>/Zn</sub> (= 1,10 V).<br><b>d) Đúng:</b> n<sub>Zn</sub> = 0,1 mol ⇒ n<sub>e</sub> = 0,2 mol ⇒ t = (0,2 × 96500) / 0,02 = 965000 giây ≈ <b>268,06 giờ ≈ 268 giờ</b>."
+  }
+]
