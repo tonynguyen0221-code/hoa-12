@@ -1,472 +1,467 @@
-{
-  "id": "vdc-23-do-thi-thuc-te-04",
-  "title": "VDC 23: Đồ thị – Bảng biểu – Thực tế (Phần 4)",
-  "group": "Chuyên đề VDC",
-  "questions": [
-    {
-      "id": "vdc23_q1",
-      "grade": "12",
-      "chapter": "Pin điện & Điện phân",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 2)",
-      "stem": "<p>Pin “cúc áo” lithium là pin sơ cấp, còn pin lithium-ion là pin thứ cấp. Quá trình xảy ra khi <b>sạc</b> pin lithium-ion: Điện cực dương: LiCoO<sub>2</sub> → CoO<sub>2</sub> + Li<sup>+</sup> + e; Điện cực âm: 6C + Li<sup>+</sup> + e → LiC<sub>6</sub>.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Pin sơ cấp và pin thứ cấp đều có thể sạc lại và sử dụng nhiều lần.",
-          "ans": false,
-          "trap": "Pin sơ cấp không sạc lại được (dùng 1 lần); chỉ pin thứ cấp sạc lại được."
-        },
-        {
-          "label": "b",
-          "text": "Lithium có thế điện cực chuẩn rất âm, là chất khử mạnh nên được dùng trong pin lithium.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Khi pin lithium-ion xả điện, cả electron (mạch ngoài) và cation Li<sup>+</sup> (trong chất điện li) đều di chuyển về phía điện cực dương.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Điện phân nóng chảy LiCl với dòng điện 6,50 A trong 48,0 giờ tạo ra 81,5 gam Li (Li = 7; F = 96 500).",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "m(Li) = (6,50 × 48 × 3600 / 96500) × 7 = 81,48 g ≈ 81,5 g."
-      ],
-      "solution": "<p><b>a) Sai</b> (pin sơ cấp không sạc lại được). <b>b) Đúng.</b> <b>c) Đúng.</b> <b>d) Đúng:</b> m<sub>Li</sub> = (6,50 × 48 × 3600 / 96 500) × 7 = 81,48 g ≈ 81,5 g.</p>"
-    },
-    {
-      "id": "vdc23_q2",
-      "grade": "12",
-      "chapter": "Amine – Amino acid – Protein",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 3)",
-      "stem": "<p>Đồ thị bên khảo sát ảnh hưởng của pH và nhiệt độ đến hoạt độ của enzyme invertase (xúc tác thủy phân sucrose thành glucose và fructose) trong 30 phút.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Trung tâm hoạt động của enzyme có cấu trúc không gian đặc thù chỉ phù hợp với cơ chất tương ứng.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Enzyme invertase trong nghiên cứu đạt hoạt độ tối đa ở 65 °C và pH = 5.",
-          "ans": false,
-          "trap": "Đường cao nhất trên đồ thị (hình tam giác, ~400 mmol/mg) ứng với 55 °C, còn 65 °C là đường thấp nhất!"
-        },
-        {
-          "label": "c",
-          "text": "Ở pH quá cao hoặc quá thấp so với pH tối ưu, enzyme có thể bị biến tính và mất hoạt tính.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Với lượng sucrose dư, có 5,4 gam glucose (M = 180) tạo ra trong 30 phút từ 1,00×10<sup>−4</sup> g invertase khi hoạt độ bằng 300 mmol glucose/mg invertase.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "1,00×10^−4 g = 0,1 mg invertase ⇒ 0,1 × 300 = 30 mmol = 0,03 mol glucose ⇒ 0,03 × 180 = 5,4 g."
-      ],
-      "solution": "<p><b>a) Đúng.</b> <b>b) Sai</b> (tối đa tại 55 °C, pH = 5). <b>c) Đúng.</b> <b>d) Đúng:</b> 0,1 mg × 300 mmol/mg = 0,03 mol ⇒ 0,03 × 180 = 5,4 g glucose.</p>",
-      "image": "images/vdc23_q2_invertase.webp"
-    },
-    {
-      "id": "vdc23_q3",
-      "grade": "12",
-      "chapter": "Pin điện & Điện phân",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 6)",
-      "stem": "<p>Trong công nghiệp, sodium được điều chế bằng cách điện phân nóng chảy NaCl trong bình điện phân Downs với các điện cực bằng than chì và sắt như sơ đồ bên.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Ở anode xảy ra quá trình Na<sup>+</sup> + 1e → Na.",
-          "ans": false,
-          "trap": "Khử Na+ xảy ra ở cathode; anode xảy ra 2Cl− → Cl2 + 2e."
-        },
-        {
-          "label": "b",
-          "text": "Điện cực anode làm bằng sắt, điện cực cathode làm bằng than chì.",
-          "ans": false,
-          "trap": "Ngược lại: anode làm bằng than chì (trơ với Cl2), cathode làm bằng sắt/thép."
-        },
-        {
-          "label": "c",
-          "text": "Lưới thép ngăn không cho Na nóng chảy phản ứng trở lại với khí Cl<sub>2</sub>.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Với cường độ dòng điện 30 000 A sau 24 giờ sản xuất được 618 kg Na (hiệu suất 80%; Na = 23; F = 96 500).",
-          "ans": false,
-          "trap": "618 kg là khối lượng ở hiệu suất 100%; với H = 80% chỉ thu được 494,2 kg."
-        }
-      ],
-      "hints": [
-        "m(Na) = (30000 × 24 × 3600 / 96500) × 23 × 0,80 = 494,2 kg."
-      ],
-      "solution": "<p><b>a) Sai</b> (xảy ra ở cathode). <b>b) Sai</b> (anode là than chì, cathode là sắt). <b>c) Đúng.</b> <b>d) Sai:</b> m<sub>Na</sub> = (30 000 × 86 400 / 96 500) × 23 × 80% = 494,2 kg ≠ 618 kg.</p>",
-      "image": "images/vdc23_q3_downs_cell.webp"
-    },
-    {
-      "id": "vdc23_q4",
-      "grade": "12",
-      "chapter": "Carbohydrate",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 7)",
-      "stem": "<p>Từ 300 gam glucose, thực hiện quá trình lên men rượu trong phòng thí nghiệm, số mol ethyl alcohol thu được theo thời gian biểu diễn như đồ thị bên.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Trong quá trình lên men có thể sinh ra sản phẩm phụ như CH<sub>3</sub>CHO, CH<sub>3</sub>COOH hoặc CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Sau 12 ngày lên men từ 300 gam glucose thu được 2 mol ethyl alcohol.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Hiệu suất của quá trình lên men tại ngày thứ 10 là 85%.",
-          "ans": false,
-          "trap": "300 g glucose = 5/3 mol ⇒ tối đa 10/3 = 3,33 mol ethanol; thu 2 mol ⇒ H = 2 / (10/3) = 60%."
-        },
-        {
-          "label": "d",
-          "text": "Phương trình lên men tinh bột là C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> →<sup>men rượu</sup> 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub>.",
-          "ans": false,
-          "trap": "Đây là phương trình lên men GLUCOSE, không phải tinh bột."
-        }
-      ],
-      "hints": [
-        "n(glucose) = 300/180 = 5/3 mol ⇒ n(ethanol max) = 10/3 mol ⇒ H = 2 / (10/3) = 60%."
-      ],
-      "solution": "<p><b>a) Đúng.</b> <b>b) Đúng</b> (đồ thị đi ngang ở 2 mol từ ngày 10–14). <b>c) Sai</b> (H = 60%). <b>d) Sai</b> (đó là phương trình lên men glucose).</p>",
-      "image": "images/vdc23_q4_ethanol_ferm.webp"
-    },
-    {
-      "id": "vdc23_q5",
-      "grade": "12",
-      "chapter": "Pin điện & Điện phân",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 8)",
-      "stem": "<p>Một học sinh thực hiện thí nghiệm mạ kẽm lên chiếc chìa khóa sắt bằng phương pháp điện phân dung dịch muối Zn<sup>2+</sup> (Zn = 65; F = 96 500 C/mol).</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Để mạ 1,3 g Zn với I = 1,5 A (hiệu suất 100%) cần thời gian 45 phút.",
-          "ans": false,
-          "trap": "n(Zn) = 0,02 mol ⇒ ne = 0,04 mol ⇒ t = 0,04 × 96500 / 1,5 = 2573,3 s ≈ 42,9 phút."
-        },
-        {
-          "label": "b",
-          "text": "Cực cathode gắn với vật cần mạ (chiếc chìa khóa).",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Cực anode là thanh kim loại Zn.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Máy biến áp một chiều (DC/DC converter) là thiết bị chuyển đổi nguồn điện xoay chiều thành một chiều.",
-          "ans": false,
-          "trap": "DC/DC converter chỉ biến đổi điện áp một chiều sang một chiều; chuyển AC sang DC là bộ chỉnh lưu (AC/DC)."
-        }
-      ],
-      "hints": [
-        "t = (2 × 1,3/65 × 96500) / (1,5 × 60) = 42,89 phút."
-      ],
-      "solution": "<p><b>a) Sai</b> (42,9 phút ≠ 45 phút). <b>b) Đúng.</b> <b>c) Đúng.</b> <b>d) Sai</b> (DC/DC chỉ đổi một chiều sang một chiều).</p>"
-    },
-    {
-      "id": "vdc23_q6",
-      "grade": "10",
-      "chapter": "Tốc độ phản ứng & Cân bằng",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 9)",
-      "stem": "<p>Ở 150 °C, quá trình điều chế isosorbide từ sorbitol (qua chất trung gian 1,4-anhydrosorbitol) và đồ thị biến thiên nồng độ theo thời gian cho như hình bên. Sau 15 giờ, nồng độ isosorbide gần như không đổi.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Tại thời điểm t = 3 h, tốc độ phản ứng (1) và tốc độ phản ứng (2) bằng nhau.",
-          "ans": false,
-          "trap": "Giao điểm (3; 0,042) chỉ cho biết NỒNG ĐỘ của 1,4-anhydrosorbitol và isosorbide bằng nhau, không phải tốc độ hai phản ứng bằng nhau."
-        },
-        {
-          "label": "b",
-          "text": "Tốc độ trung bình điều chế isosorbide trong 3 giờ đầu là 0,014 mol/(kg·h).",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Sau 15 giờ, thêm chất xúc tác vào phản ứng (2) sẽ làm chuyển dịch cân bằng.",
-          "ans": false,
-          "trap": "Chất xúc tác không làm chuyển dịch cân bằng hóa học."
-        },
-        {
-          "label": "d",
-          "text": "Theo thời gian, nồng độ sorbitol giảm dần, còn nồng độ 1,4-anhydrosorbitol tăng rồi giảm do tiếp tục chuyển hóa thành isosorbide.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "v_tb = (0,042 − 0) / 3 = 0,014 mol/(kg·h)."
-      ],
-      "solution": "<p><b>a) Sai</b> (bằng nhau về nồng độ, không phải tốc độ). <b>b) Đúng</b> (0,042 / 3 = 0,014). <b>c) Sai</b> (xúc tác không làm chuyển dịch cân bằng). <b>d) Đúng.</b></p>",
-      "image": "images/vdc23_q6_isosorbide.webp"
-    },
-    {
-      "id": "vdc23_q7",
-      "grade": "12",
-      "chapter": "Pin điện & Điện phân",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 10)",
-      "stem": "<p>Cho thế điện cực chuẩn của pin cúc áo Zn–Ag<sub>2</sub>O: ZnO<sub>2</sub><sup>2−</sup> + 2H<sub>2</sub>O + 2e ⇌ Zn + 4OH<sup>−</sup> (E° = −1,216 V); Ag<sub>2</sub>O + H<sub>2</sub>O + 2e ⇌ 2Ag + 2OH<sup>−</sup> (E° = +0,342 V). Một viên pin chứa 0,4875 g Zn hoạt động đến khi tiêu thụ 80% lượng Zn ở dòng điện 0,03 mA (Zn = 65, Ag = 108, O = 16, F = 96 500).</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Bán phản ứng xảy ra ở cực âm (anode) của pin là: ZnO<sub>2</sub><sup>2−</sup> + 2H<sub>2</sub>O + 2e → Zn + 4OH<sup>−</sup>.",
-          "ans": false,
-          "trap": "Ở cực âm xảy ra quá trình OXI HÓA Zn: Zn + 4OH− → ZnO2^2− + 2H2O + 2e."
-        },
-        {
-          "label": "b",
-          "text": "Phản ứng tổng khi pin hoạt động: Zn(s) + Ag<sub>2</sub>O(s) + 2OH<sup>−</sup>(aq) → ZnO<sub>2</sub><sup>2−</sup>(aq) + 2Ag(s) + H<sub>2</sub>O(l).",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Khối lượng Ag<sub>2</sub>O đã tiêu thụ khi pin dừng hoạt động là 1,392 gam.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Thời gian hoạt động tối đa của pin là 347 ngày.",
-          "ans": false,
-          "trap": "ne = 0,012 mol ⇒ t = 0,012 × 96500 / (0,03×10^−3 × 86400) = 446,8 ngày."
-        }
-      ],
-      "hints": [
-        "n(Zn pư) = (0,4875/65) × 80% = 0,006 mol = n(Ag2O) ⇒ m(Ag2O) = 0,006 × 232 = 1,392 g."
-      ],
-      "solution": "<p><b>a) Sai</b> (phải là chiều oxi hóa Zn). <b>b) Đúng.</b> <b>c) Đúng:</b> n<sub>Zn pư</sub> = 0,006 mol ⇒ m<sub>Ag<sub>2</sub>O</sub> = 0,006 × 232 = 1,392 g. <b>d) Sai:</b> t = 0,012 × 96 500 / (3×10<sup>−5</sup> × 86 400) ≈ 446,8 ngày.</p>"
-    },
-    {
-      "id": "vdc23_q8",
-      "grade": "12",
-      "chapter": "Carbohydrate",
-      "type": "tf",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 11)",
-      "stem": "<p>Một học sinh thử nghiệm làm 3 lọ mẻ (lên men kị khí tạo lactic acid) từ 100 g cơm nát để nguội: Lọ 1 thêm nước cơm; Lọ 2 thêm nước đường glucose; Lọ 3 thêm một ít mẻ có sẵn (đậy kín, cùng điều kiện).</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Thứ tự bắt đầu thu được mẻ nhanh nhất đến chậm nhất là lọ 3, lọ 1, lọ 2.",
-          "ans": false,
-          "trap": "Lọ 2 có sẵn glucose (bỏ qua bước thủy phân tinh bột) nên lên men nhanh hơn lọ 1: thứ tự đúng là lọ 3, lọ 2, lọ 1."
-        },
-        {
-          "label": "b",
-          "text": "Trong ba lọ đều xảy ra phản ứng thủy phân tinh bột thành glucose rồi lên men tạo CH<sub>3</sub>CH(OH)COOH.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Vai trò của nước cơm, nước đường và mẻ có sẵn trong ba lọ đều là chất xúc tác.",
-          "ans": false,
-          "trap": "Nước cơm và nước đường là cơ chất (nguyên liệu), chỉ mẻ có sẵn mới cung cấp giống vi sinh vật/enzyme xúc tác."
-        },
-        {
-          "label": "d",
-          "text": "Nếu không có sẵn mẻ thì ở lọ 3 có thể thay bằng sữa chua không đường.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "Sữa chua chứa vi khuẩn lactic nên có thể dùng làm men giống thay mẻ."
-      ],
-      "solution": "<p><b>a) Sai</b> (lọ 3 → lọ 2 → lọ 1). <b>b) Đúng.</b> <b>c) Sai</b> (nước cơm, nước đường là nguyên liệu). <b>d) Đúng.</b></p>"
-    },
-    {
-      "id": "vdc23_q9",
-      "grade": "11",
-      "chapter": "Hấp phụ & Môi trường",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 12)",
-      "stem": "<p>Khảo sát khả năng hấp phụ ion Pb<sup>2+</sup> của cát (100 g) và hỗn hợp (100 g cát + 15 g than tồn tính vỏ trấu). Tại thời điểm xử lí xong 8 lít nước nhiễm chì, mức độ hấp phụ của cát là A<sub>1</sub> = 10,3% và của hỗn hợp cát + than là A<sub>2</sub> = 80,2%. Mức độ hấp phụ ion chì của 1 gam than tồn tính tại thời điểm đó là bao nhiêu %? (Làm tròn đến hàng phần mười)</p>",
-      "answer": "4,7",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Quên trừ phần hấp phụ của 100 g cát (10,3%) trước khi chia cho 15 g than."
-      ],
-      "hints": [
-        "(80,2 − 10,3) / 15 = 4,66%."
-      ],
-      "solution": "<p>Mức độ hấp phụ riêng của 15 g than tồn tính = 80,2% − 10,3% = 69,9% ⇒ 1 gam than hấp phụ 69,9 / 15 = 4,66% ≈ <b>4,7%</b>.</p>"
-    },
-    {
-      "id": "vdc23_q10",
-      "grade": "12",
-      "chapter": "Polymer",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 13)",
-      "stem": "<p>Polymer chống cháy Nomex (mắt xích [–HN–C<sub>6</sub>H<sub>4</sub>–NH–CO–C<sub>6</sub>H<sub>4</sub>–CO–], M = 238) được điều chế từ phản ứng trùng ngưng m-phenylenediamine (C<sub>6</sub>H<sub>4</sub>(NH<sub>2</sub>)<sub>2</sub>, M = 108) và isophthaloyl chloride. Tính khối lượng m-phenylenediamine (kg) cần dùng để sản xuất 1 tấn Nomex với hiệu suất 76%. (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "597",
-      "tolerance": 1,
-      "unit": "kg",
-      "traps": [
-        "Tính sai khối lượng mol mắt xích Nomex (phải trừ 2HCl: 108 + 203 − 73 = 238)."
-      ],
-      "hints": [
-        "m = (1000 / 238) × 108 / 0,76."
-      ],
-      "solution": "<p>n<sub>mắt xích Nomex</sub> = 1 000 / 238 kmol ⇒ m<sub>m-PDA</sub> = (1 000 / 238) × 108 / 0,76 = 597,08 kg ≈ <b>597 kg</b>.</p>"
-    },
-    {
-      "id": "vdc23_q11",
-      "grade": "11",
-      "chapter": "Cân bằng hóa học",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 15)",
-      "stem": "<p>Dựa vào giản đồ phụ thuộc hiệu suất phản ứng tổng hợp NH<sub>3</sub> (N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>) vào nhiệt độ và áp suất như hình bên: ở 450 °C và 250 atm, trộn 2 mol N<sub>2</sub> với 4,5 mol H<sub>2</sub> thu được bao nhiêu mol NH<sub>3</sub>?</p>",
-      "answer": "1,2",
-      "tolerance": 0.05,
-      "unit": "mol",
-      "traps": [
-        "Tính hiệu suất theo N2 (chất dư) thay vì theo H2 (chất hết: 4,5/3 = 1,5 < 2)."
-      ],
-      "hints": [
-        "Đọc đường 450 °C tại 250 atm ⇒ H = 40%; H2 hết ⇒ n(NH3) = (2/3) × 4,5 × 40%."
-      ],
-      "solution": "<p>Tại 450 °C và 250 atm, đường cong 450 °C cắt mức hiệu suất H = 40%. Vì 4,5/3 = 1,5 &lt; 2 nên tính theo H<sub>2</sub>:</p><p>n<sub>NH<sub>3</sub></sub> = (2/3) × 4,5 × 40% = <b>1,2 mol</b>.</p>",
-      "image": "images/vdc23_q11_nh3_yield.webp"
-    },
-    {
-      "id": "vdc23_q12",
-      "grade": "12",
-      "chapter": "Phức chất & Đại cương kim loại",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 16)",
-      "stem": "<p>Trong phương pháp cyanide tách Ag, dùng 1,50 kg Zn dư khử ion Ag<sup>+</sup> trong phức Na[Ag(CN)<sub>2</sub>] theo phản ứng: Zn + 2[Ag(CN)<sub>2</sub>]<sup>−</sup> → [Zn(CN)<sub>4</sub>]<sup>2−</sup> + 2Ag. Sau phản ứng hoàn toàn thu được 4,52 kg chất rắn gồm Ag và Zn dư. Khối lượng Ag thu được là bao nhiêu kg? (Làm tròn đến hàng phần trăm)</p>",
-      "answer": "4,32",
-      "tolerance": 0.02,
-      "unit": "kg",
-      "traps": [
-        "Quên tỉ lệ 1 mol Zn đẩy ra 2 mol Ag nên tính nhầm Δm = (108 − 65)x thay vì (216 − 65)x."
-      ],
-      "hints": [
-        "Tăng giảm khối lượng: (2×108 − 65)x = 4,52 − 1,50 = 3,02 kg ⇒ x = 0,02 kmol ⇒ m(Ag) = 0,04 × 108."
-      ],
-      "solution": "<p>Đặt n<sub>Zn pư</sub> = x kmol ⇒ n<sub>Ag</sub> = 2x kmol. Độ tăng khối lượng rắn: (216 − 65)x = 4,52 − 1,50 = 3,02 kg ⇒ x = 0,02 kmol.</p><p>m<sub>Ag</sub> = 2 × 0,02 × 108 = <b>4,32 kg</b>.</p>"
-    },
-    {
-      "id": "vdc23_q13",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp (Fe)",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 17)",
-      "stem": "<p>Khử sắt trong nước ngầm theo phản ứng: 2Fe(HCO<sub>3</sub>)<sub>2</sub> + Cl<sub>2</sub> + Ca(HCO<sub>3</sub>)<sub>2</sub> → 2Fe(OH)<sub>3</sub>↓ + CaCl<sub>2</sub> + 6CO<sub>2</sub>. Sục 7,00 gam khí Cl<sub>2</sub> qua 30 000 L nước ngầm chứa 38 982 mg Fe(HCO<sub>3</sub>)<sub>2</sub> (M = 178) và 16,2 gam Ca(HCO<sub>3</sub>)<sub>2</sub> (M = 162). Tính khối lượng (gam) kết tủa Fe(OH)<sub>3</sub> tạo thành (phản ứng hoàn toàn, làm tròn đến hàng phần mười).</p>",
-      "answer": "21,1",
-      "tolerance": 0.1,
-      "unit": "g",
-      "traps": [
-        "Không kiểm tra chất phản ứng hết — tính theo Fe(HCO3)2 hoặc Ca(HCO3)2 thay vì Cl2 (chất thiếu nhất!)."
-      ],
-      "hints": [
-        "So sánh tỉ lệ mol: n(Fe)/2 = 0,1095; n(Cl2)/1 = 0,09859; n(Ca)/1 = 0,10 ⇒ Cl2 hết!"
-      ],
-      "solution": "<p>n<sub>Fe(HCO<sub>3</sub>)<sub>2</sub></sub> = 38,982 / 178 = 0,219 mol; n<sub>Cl<sub>2</sub></sub> = 7 / 71 = 0,09859 mol; n<sub>Ca(HCO<sub>3</sub>)<sub>2</sub></sub> = 16,2 / 162 = 0,10 mol.</p><p>So sánh 0,09859 &lt; 0,10 &lt; 0,219/2 ⇒ tính theo Cl<sub>2</sub>: m<sub>Fe(OH)<sub>3</sub></sub> = 2 × 0,09859 × 107 = 21,10 g ≈ <b>21,1 g</b>.</p>"
-    },
-    {
-      "id": "vdc23_q14",
-      "grade": "12",
-      "chapter": "Amine – Amino acid – Protein",
-      "type": "sa",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 19)",
-      "stem": "<p>Cho bảng thành phần trong 100 mL của 4 loại nước uống:<br>(1) Nước tăng lực Rockstar: 0 g protein, 87 g carbohydrate.<br>(2) Sữa đậu nành Fami: 2,5 g protein, 1,4 g chất béo, 6,9 g carbohydrate.<br>(3) Trà bí đao Wonderfarm: 0 g protein, 8,5 g carbohydrate.<br>(4) BCAA Amino-Hydrate (chứa các amino acid phân nhánh tự do): 1,52 g amino acid.<br>Liệt kê theo thứ tự tăng dần số thứ tự những loại đồ uống cho phản ứng màu tím (dương tính) với thuốc thử biuret.</p>",
-      "answer": "2",
-      "tolerance": 0.01,
-      "unit": "",
-      "traps": [
-        "Chọn cả (4) vì thấy 1,52 g — thực chất BCAA là các amino acid tự do (không có liên kết peptide) nên không có phản ứng màu biuret!"
-      ],
-      "hints": [
-        "Phản ứng màu biuret chỉ dương tính với peptide có từ 2 liên kết peptide trở lên (tripeptide, protein)."
-      ],
-      "solution": "<p>Chỉ có <b>(2) Sữa đậu nành Fami</b> chứa protein cho phản ứng màu biuret; (4) chỉ chứa các amino acid tự do (BCAA). Đáp số: <b>2</b>.</p>"
-    },
-    {
-      "id": "vdc23_q15",
-      "grade": "12",
-      "chapter": "Pin điện & Điện phân",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 4 (Câu 25)",
-      "stem": "<p>Một loại nước Javel (D = 1,15 g/cm<sup>3</sup>) đóng can 5,0 L có nồng độ NaClO 10%, NaCl 8% và NaOH 0,8% (sản xuất bằng điện phân dung dịch NaCl không màng ngăn). Để sản xuất 500 can nước Javel trên cần bao nhiêu kg dung dịch NaCl 18,5%? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "2645",
-      "tolerance": 2,
-      "unit": "kg",
-      "traps": [
-        "Quên tính cả lượng Na trong NaOH dư (0,8%) khi bảo toàn nguyên tố Na."
-      ],
-      "hints": [
-        "m(Javel) = 500 × 5 × 1,15 = 2 875 kg. Bảo toàn Na: n(NaCl) = n(NaClO) + n(NaCl dư) + n(NaOH)."
-      ],
-      "solution": "<p>Tổng khối lượng nước Javel = 500 × 5 × 1,15 = 2 875 kg, chứa 287,5 kg NaClO; 230 kg NaCl và 23 kg NaOH.</p><p>Bảo toàn nguyên tố Na: n<sub>NaCl ban đầu</sub> = 287,5/74,5 + 230/58,5 + 23/40 = 8,36569 kmol.</p><p>m<sub>dd NaCl 18,5%</sub> = (8,36569 × 58,5) / 0,185 = 2 645,37 kg ≈ <b>2645 kg</b>.</p>"
-    }
-  ]
-}
+[
+  {
+    "id": "vdc23_q1",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 2)",
+    "stem": "<p>Pin “cúc áo” lithium là pin sơ cấp, còn pin lithium-ion là pin thứ cấp. Quá trình xảy ra khi <b>sạc</b> pin lithium-ion: Điện cực dương: LiCoO<sub>2</sub> → CoO<sub>2</sub> + Li<sup>+</sup> + e; Điện cực âm: 6C + Li<sup>+</sup> + e → LiC<sub>6</sub>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Pin sơ cấp và pin thứ cấp đều có thể sạc lại và sử dụng nhiều lần.",
+        "ans": false,
+        "trap": "Pin sơ cấp không sạc lại được (dùng 1 lần); chỉ pin thứ cấp sạc lại được."
+      },
+      {
+        "label": "b",
+        "text": "Lithium có thế điện cực chuẩn rất âm, là chất khử mạnh nên được dùng trong pin lithium.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Khi pin lithium-ion xả điện, cả electron (mạch ngoài) và cation Li<sup>+</sup> (trong chất điện li) đều di chuyển về phía điện cực dương.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Điện phân nóng chảy LiCl với dòng điện 6,50 A trong 48,0 giờ tạo ra 81,5 gam Li (Li = 7; F = 96 500).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "m(Li) = (6,50 × 48 × 3600 / 96500) × 7 = 81,48 g ≈ 81,5 g."
+    ],
+    "solution": "<p><b>a) Sai</b> (pin sơ cấp không sạc lại được). <b>b) Đúng.</b> <b>c) Đúng.</b> <b>d) Đúng:</b> m<sub>Li</sub> = (6,50 × 48 × 3600 / 96 500) × 7 = 81,48 g ≈ 81,5 g.</p>"
+  },
+  {
+    "id": "vdc23_q2",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 3)",
+    "stem": "<p>Đồ thị bên khảo sát ảnh hưởng của pH và nhiệt độ đến hoạt độ của enzyme invertase (xúc tác thủy phân sucrose thành glucose và fructose) trong 30 phút.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trung tâm hoạt động của enzyme có cấu trúc không gian đặc thù chỉ phù hợp với cơ chất tương ứng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Enzyme invertase trong nghiên cứu đạt hoạt độ tối đa ở 65 °C và pH = 5.",
+        "ans": false,
+        "trap": "Đường cao nhất trên đồ thị (hình tam giác, ~400 mmol/mg) ứng với 55 °C, còn 65 °C là đường thấp nhất!"
+      },
+      {
+        "label": "c",
+        "text": "Ở pH quá cao hoặc quá thấp so với pH tối ưu, enzyme có thể bị biến tính và mất hoạt tính.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Với lượng sucrose dư, có 5,4 gam glucose (M = 180) tạo ra trong 30 phút từ 1,00×10<sup>−4</sup> g invertase khi hoạt độ bằng 300 mmol glucose/mg invertase.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "1,00×10^−4 g = 0,1 mg invertase ⇒ 0,1 × 300 = 30 mmol = 0,03 mol glucose ⇒ 0,03 × 180 = 5,4 g."
+    ],
+    "solution": "<p><b>a) Đúng.</b> <b>b) Sai</b> (tối đa tại 55 °C, pH = 5). <b>c) Đúng.</b> <b>d) Đúng:</b> 0,1 mg × 300 mmol/mg = 0,03 mol ⇒ 0,03 × 180 = 5,4 g glucose.</p>",
+    "image": "images/vdc23_q2_invertase.webp"
+  },
+  {
+    "id": "vdc23_q3",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 6)",
+    "stem": "<p>Trong công nghiệp, sodium được điều chế bằng cách điện phân nóng chảy NaCl trong bình điện phân Downs với các điện cực bằng than chì và sắt như sơ đồ bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở anode xảy ra quá trình Na<sup>+</sup> + 1e → Na.",
+        "ans": false,
+        "trap": "Khử Na+ xảy ra ở cathode; anode xảy ra 2Cl− → Cl2 + 2e."
+      },
+      {
+        "label": "b",
+        "text": "Điện cực anode làm bằng sắt, điện cực cathode làm bằng than chì.",
+        "ans": false,
+        "trap": "Ngược lại: anode làm bằng than chì (trơ với Cl2), cathode làm bằng sắt/thép."
+      },
+      {
+        "label": "c",
+        "text": "Lưới thép ngăn không cho Na nóng chảy phản ứng trở lại với khí Cl<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Với cường độ dòng điện 30 000 A sau 24 giờ sản xuất được 618 kg Na (hiệu suất 80%; Na = 23; F = 96 500).",
+        "ans": false,
+        "trap": "618 kg là khối lượng ở hiệu suất 100%; với H = 80% chỉ thu được 494,2 kg."
+      }
+    ],
+    "hints": [
+      "m(Na) = (30000 × 24 × 3600 / 96500) × 23 × 0,80 = 494,2 kg."
+    ],
+    "solution": "<p><b>a) Sai</b> (xảy ra ở cathode). <b>b) Sai</b> (anode là than chì, cathode là sắt). <b>c) Đúng.</b> <b>d) Sai:</b> m<sub>Na</sub> = (30 000 × 86 400 / 96 500) × 23 × 80% = 494,2 kg ≠ 618 kg.</p>",
+    "image": "images/vdc23_q3_downs_cell.webp"
+  },
+  {
+    "id": "vdc23_q4",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 7)",
+    "stem": "<p>Từ 300 gam glucose, thực hiện quá trình lên men rượu trong phòng thí nghiệm, số mol ethyl alcohol thu được theo thời gian biểu diễn như đồ thị bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong quá trình lên men có thể sinh ra sản phẩm phụ như CH<sub>3</sub>CHO, CH<sub>3</sub>COOH hoặc CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Sau 12 ngày lên men từ 300 gam glucose thu được 2 mol ethyl alcohol.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Hiệu suất của quá trình lên men tại ngày thứ 10 là 85%.",
+        "ans": false,
+        "trap": "300 g glucose = 5/3 mol ⇒ tối đa 10/3 = 3,33 mol ethanol; thu 2 mol ⇒ H = 2 / (10/3) = 60%."
+      },
+      {
+        "label": "d",
+        "text": "Phương trình lên men tinh bột là C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> →<sup>men rượu</sup> 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub>.",
+        "ans": false,
+        "trap": "Đây là phương trình lên men GLUCOSE, không phải tinh bột."
+      }
+    ],
+    "hints": [
+      "n(glucose) = 300/180 = 5/3 mol ⇒ n(ethanol max) = 10/3 mol ⇒ H = 2 / (10/3) = 60%."
+    ],
+    "solution": "<p><b>a) Đúng.</b> <b>b) Đúng</b> (đồ thị đi ngang ở 2 mol từ ngày 10–14). <b>c) Sai</b> (H = 60%). <b>d) Sai</b> (đó là phương trình lên men glucose).</p>",
+    "image": "images/vdc23_q4_ethanol_ferm.webp"
+  },
+  {
+    "id": "vdc23_q5",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 8)",
+    "stem": "<p>Một học sinh thực hiện thí nghiệm mạ kẽm lên chiếc chìa khóa sắt bằng phương pháp điện phân dung dịch muối Zn<sup>2+</sup> (Zn = 65; F = 96 500 C/mol).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Để mạ 1,3 g Zn với I = 1,5 A (hiệu suất 100%) cần thời gian 45 phút.",
+        "ans": false,
+        "trap": "n(Zn) = 0,02 mol ⇒ ne = 0,04 mol ⇒ t = 0,04 × 96500 / 1,5 = 2573,3 s ≈ 42,9 phút."
+      },
+      {
+        "label": "b",
+        "text": "Cực cathode gắn với vật cần mạ (chiếc chìa khóa).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Cực anode là thanh kim loại Zn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Máy biến áp một chiều (DC/DC converter) là thiết bị chuyển đổi nguồn điện xoay chiều thành một chiều.",
+        "ans": false,
+        "trap": "DC/DC converter chỉ biến đổi điện áp một chiều sang một chiều; chuyển AC sang DC là bộ chỉnh lưu (AC/DC)."
+      }
+    ],
+    "hints": [
+      "t = (2 × 1,3/65 × 96500) / (1,5 × 60) = 42,89 phút."
+    ],
+    "solution": "<p><b>a) Sai</b> (42,9 phút ≠ 45 phút). <b>b) Đúng.</b> <b>c) Đúng.</b> <b>d) Sai</b> (DC/DC chỉ đổi một chiều sang một chiều).</p>"
+  },
+  {
+    "id": "vdc23_q6",
+    "grade": "10",
+    "chapter": "Tốc độ phản ứng & Cân bằng",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 9)",
+    "stem": "<p>Ở 150 °C, quá trình điều chế isosorbide từ sorbitol (qua chất trung gian 1,4-anhydrosorbitol) và đồ thị biến thiên nồng độ theo thời gian cho như hình bên. Sau 15 giờ, nồng độ isosorbide gần như không đổi.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tại thời điểm t = 3 h, tốc độ phản ứng (1) và tốc độ phản ứng (2) bằng nhau.",
+        "ans": false,
+        "trap": "Giao điểm (3; 0,042) chỉ cho biết NỒNG ĐỘ của 1,4-anhydrosorbitol và isosorbide bằng nhau, không phải tốc độ hai phản ứng bằng nhau."
+      },
+      {
+        "label": "b",
+        "text": "Tốc độ trung bình điều chế isosorbide trong 3 giờ đầu là 0,014 mol/(kg·h).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Sau 15 giờ, thêm chất xúc tác vào phản ứng (2) sẽ làm chuyển dịch cân bằng.",
+        "ans": false,
+        "trap": "Chất xúc tác không làm chuyển dịch cân bằng hóa học."
+      },
+      {
+        "label": "d",
+        "text": "Theo thời gian, nồng độ sorbitol giảm dần, còn nồng độ 1,4-anhydrosorbitol tăng rồi giảm do tiếp tục chuyển hóa thành isosorbide.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "v_tb = (0,042 − 0) / 3 = 0,014 mol/(kg·h)."
+    ],
+    "solution": "<p><b>a) Sai</b> (bằng nhau về nồng độ, không phải tốc độ). <b>b) Đúng</b> (0,042 / 3 = 0,014). <b>c) Sai</b> (xúc tác không làm chuyển dịch cân bằng). <b>d) Đúng.</b></p>",
+    "image": "images/vdc23_q6_isosorbide.webp"
+  },
+  {
+    "id": "vdc23_q7",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 10)",
+    "stem": "<p>Cho thế điện cực chuẩn của pin cúc áo Zn–Ag<sub>2</sub>O: ZnO<sub>2</sub><sup>2−</sup> + 2H<sub>2</sub>O + 2e ⇌ Zn + 4OH<sup>−</sup> (E° = −1,216 V); Ag<sub>2</sub>O + H<sub>2</sub>O + 2e ⇌ 2Ag + 2OH<sup>−</sup> (E° = +0,342 V). Một viên pin chứa 0,4875 g Zn hoạt động đến khi tiêu thụ 80% lượng Zn ở dòng điện 0,03 mA (Zn = 65, Ag = 108, O = 16, F = 96 500).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Bán phản ứng xảy ra ở cực âm (anode) của pin là: ZnO<sub>2</sub><sup>2−</sup> + 2H<sub>2</sub>O + 2e → Zn + 4OH<sup>−</sup>.",
+        "ans": false,
+        "trap": "Ở cực âm xảy ra quá trình OXI HÓA Zn: Zn + 4OH− → ZnO2^2− + 2H2O + 2e."
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng tổng khi pin hoạt động: Zn(s) + Ag<sub>2</sub>O(s) + 2OH<sup>−</sup>(aq) → ZnO<sub>2</sub><sup>2−</sup>(aq) + 2Ag(s) + H<sub>2</sub>O(l).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Khối lượng Ag<sub>2</sub>O đã tiêu thụ khi pin dừng hoạt động là 1,392 gam.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Thời gian hoạt động tối đa của pin là 347 ngày.",
+        "ans": false,
+        "trap": "ne = 0,012 mol ⇒ t = 0,012 × 96500 / (0,03×10^−3 × 86400) = 446,8 ngày."
+      }
+    ],
+    "hints": [
+      "n(Zn pư) = (0,4875/65) × 80% = 0,006 mol = n(Ag2O) ⇒ m(Ag2O) = 0,006 × 232 = 1,392 g."
+    ],
+    "solution": "<p><b>a) Sai</b> (phải là chiều oxi hóa Zn). <b>b) Đúng.</b> <b>c) Đúng:</b> n<sub>Zn pư</sub> = 0,006 mol ⇒ m<sub>Ag<sub>2</sub>O</sub> = 0,006 × 232 = 1,392 g. <b>d) Sai:</b> t = 0,012 × 96 500 / (3×10<sup>−5</sup> × 86 400) ≈ 446,8 ngày.</p>"
+  },
+  {
+    "id": "vdc23_q8",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 11)",
+    "stem": "<p>Một học sinh thử nghiệm làm 3 lọ mẻ (lên men kị khí tạo lactic acid) từ 100 g cơm nát để nguội: Lọ 1 thêm nước cơm; Lọ 2 thêm nước đường glucose; Lọ 3 thêm một ít mẻ có sẵn (đậy kín, cùng điều kiện).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thứ tự bắt đầu thu được mẻ nhanh nhất đến chậm nhất là lọ 3, lọ 1, lọ 2.",
+        "ans": false,
+        "trap": "Lọ 2 có sẵn glucose (bỏ qua bước thủy phân tinh bột) nên lên men nhanh hơn lọ 1: thứ tự đúng là lọ 3, lọ 2, lọ 1."
+      },
+      {
+        "label": "b",
+        "text": "Trong ba lọ đều xảy ra phản ứng thủy phân tinh bột thành glucose rồi lên men tạo CH<sub>3</sub>CH(OH)COOH.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Vai trò của nước cơm, nước đường và mẻ có sẵn trong ba lọ đều là chất xúc tác.",
+        "ans": false,
+        "trap": "Nước cơm và nước đường là cơ chất (nguyên liệu), chỉ mẻ có sẵn mới cung cấp giống vi sinh vật/enzyme xúc tác."
+      },
+      {
+        "label": "d",
+        "text": "Nếu không có sẵn mẻ thì ở lọ 3 có thể thay bằng sữa chua không đường.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Sữa chua chứa vi khuẩn lactic nên có thể dùng làm men giống thay mẻ."
+    ],
+    "solution": "<p><b>a) Sai</b> (lọ 3 → lọ 2 → lọ 1). <b>b) Đúng.</b> <b>c) Sai</b> (nước cơm, nước đường là nguyên liệu). <b>d) Đúng.</b></p>"
+  },
+  {
+    "id": "vdc23_q9",
+    "grade": "11",
+    "chapter": "Hấp phụ & Môi trường",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 12)",
+    "stem": "<p>Khảo sát khả năng hấp phụ ion Pb<sup>2+</sup> của cát (100 g) và hỗn hợp (100 g cát + 15 g than tồn tính vỏ trấu). Tại thời điểm xử lí xong 8 lít nước nhiễm chì, mức độ hấp phụ của cát là A<sub>1</sub> = 10,3% và của hỗn hợp cát + than là A<sub>2</sub> = 80,2%. Mức độ hấp phụ ion chì của 1 gam than tồn tính tại thời điểm đó là bao nhiêu %? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "4,7",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên trừ phần hấp phụ của 100 g cát (10,3%) trước khi chia cho 15 g than."
+    ],
+    "hints": [
+      "(80,2 − 10,3) / 15 = 4,66%."
+    ],
+    "solution": "<p>Mức độ hấp phụ riêng của 15 g than tồn tính = 80,2% − 10,3% = 69,9% ⇒ 1 gam than hấp phụ 69,9 / 15 = 4,66% ≈ <b>4,7%</b>.</p>"
+  },
+  {
+    "id": "vdc23_q10",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 13)",
+    "stem": "<p>Polymer chống cháy Nomex (mắt xích [–HN–C<sub>6</sub>H<sub>4</sub>–NH–CO–C<sub>6</sub>H<sub>4</sub>–CO–], M = 238) được điều chế từ phản ứng trùng ngưng m-phenylenediamine (C<sub>6</sub>H<sub>4</sub>(NH<sub>2</sub>)<sub>2</sub>, M = 108) và isophthaloyl chloride. Tính khối lượng m-phenylenediamine (kg) cần dùng để sản xuất 1 tấn Nomex với hiệu suất 76%. (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "597",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Tính sai khối lượng mol mắt xích Nomex (phải trừ 2HCl: 108 + 203 − 73 = 238)."
+    ],
+    "hints": [
+      "m = (1000 / 238) × 108 / 0,76."
+    ],
+    "solution": "<p>n<sub>mắt xích Nomex</sub> = 1 000 / 238 kmol ⇒ m<sub>m-PDA</sub> = (1 000 / 238) × 108 / 0,76 = 597,08 kg ≈ <b>597 kg</b>.</p>"
+  },
+  {
+    "id": "vdc23_q11",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 15)",
+    "stem": "<p>Dựa vào giản đồ phụ thuộc hiệu suất phản ứng tổng hợp NH<sub>3</sub> (N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>) vào nhiệt độ và áp suất như hình bên: ở 450 °C và 250 atm, trộn 2 mol N<sub>2</sub> với 4,5 mol H<sub>2</sub> thu được bao nhiêu mol NH<sub>3</sub>?</p>",
+    "answer": "1,2",
+    "tolerance": 0.05,
+    "unit": "mol",
+    "traps": [
+      "Tính hiệu suất theo N2 (chất dư) thay vì theo H2 (chất hết: 4,5/3 = 1,5 < 2)."
+    ],
+    "hints": [
+      "Đọc đường 450 °C tại 250 atm ⇒ H = 40%; H2 hết ⇒ n(NH3) = (2/3) × 4,5 × 40%."
+    ],
+    "solution": "<p>Tại 450 °C và 250 atm, đường cong 450 °C cắt mức hiệu suất H = 40%. Vì 4,5/3 = 1,5 &lt; 2 nên tính theo H<sub>2</sub>:</p><p>n<sub>NH<sub>3</sub></sub> = (2/3) × 4,5 × 40% = <b>1,2 mol</b>.</p>",
+    "image": "images/vdc23_q11_nh3_yield.webp"
+  },
+  {
+    "id": "vdc23_q12",
+    "grade": "12",
+    "chapter": "Phức chất & Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 16)",
+    "stem": "<p>Trong phương pháp cyanide tách Ag, dùng 1,50 kg Zn dư khử ion Ag<sup>+</sup> trong phức Na[Ag(CN)<sub>2</sub>] theo phản ứng: Zn + 2[Ag(CN)<sub>2</sub>]<sup>−</sup> → [Zn(CN)<sub>4</sub>]<sup>2−</sup> + 2Ag. Sau phản ứng hoàn toàn thu được 4,52 kg chất rắn gồm Ag và Zn dư. Khối lượng Ag thu được là bao nhiêu kg? (Làm tròn đến hàng phần trăm)</p>",
+    "answer": "4,32",
+    "tolerance": 0.02,
+    "unit": "kg",
+    "traps": [
+      "Quên tỉ lệ 1 mol Zn đẩy ra 2 mol Ag nên tính nhầm Δm = (108 − 65)x thay vì (216 − 65)x."
+    ],
+    "hints": [
+      "Tăng giảm khối lượng: (2×108 − 65)x = 4,52 − 1,50 = 3,02 kg ⇒ x = 0,02 kmol ⇒ m(Ag) = 0,04 × 108."
+    ],
+    "solution": "<p>Đặt n<sub>Zn pư</sub> = x kmol ⇒ n<sub>Ag</sub> = 2x kmol. Độ tăng khối lượng rắn: (216 − 65)x = 4,52 − 1,50 = 3,02 kg ⇒ x = 0,02 kmol.</p><p>m<sub>Ag</sub> = 2 × 0,02 × 108 = <b>4,32 kg</b>.</p>"
+  },
+  {
+    "id": "vdc23_q13",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp (Fe)",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 17)",
+    "stem": "<p>Khử sắt trong nước ngầm theo phản ứng: 2Fe(HCO<sub>3</sub>)<sub>2</sub> + Cl<sub>2</sub> + Ca(HCO<sub>3</sub>)<sub>2</sub> → 2Fe(OH)<sub>3</sub>↓ + CaCl<sub>2</sub> + 6CO<sub>2</sub>. Sục 7,00 gam khí Cl<sub>2</sub> qua 30 000 L nước ngầm chứa 38 982 mg Fe(HCO<sub>3</sub>)<sub>2</sub> (M = 178) và 16,2 gam Ca(HCO<sub>3</sub>)<sub>2</sub> (M = 162). Tính khối lượng (gam) kết tủa Fe(OH)<sub>3</sub> tạo thành (phản ứng hoàn toàn, làm tròn đến hàng phần mười).</p>",
+    "answer": "21,1",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Không kiểm tra chất phản ứng hết — tính theo Fe(HCO3)2 hoặc Ca(HCO3)2 thay vì Cl2 (chất thiếu nhất!)."
+    ],
+    "hints": [
+      "So sánh tỉ lệ mol: n(Fe)/2 = 0,1095; n(Cl2)/1 = 0,09859; n(Ca)/1 = 0,10 ⇒ Cl2 hết!"
+    ],
+    "solution": "<p>n<sub>Fe(HCO<sub>3</sub>)<sub>2</sub></sub> = 38,982 / 178 = 0,219 mol; n<sub>Cl<sub>2</sub></sub> = 7 / 71 = 0,09859 mol; n<sub>Ca(HCO<sub>3</sub>)<sub>2</sub></sub> = 16,2 / 162 = 0,10 mol.</p><p>So sánh 0,09859 &lt; 0,10 &lt; 0,219/2 ⇒ tính theo Cl<sub>2</sub>: m<sub>Fe(OH)<sub>3</sub></sub> = 2 × 0,09859 × 107 = 21,10 g ≈ <b>21,1 g</b>.</p>"
+  },
+  {
+    "id": "vdc23_q14",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 19)",
+    "stem": "<p>Cho bảng thành phần trong 100 mL của 4 loại nước uống:<br>(1) Nước tăng lực Rockstar: 0 g protein, 87 g carbohydrate.<br>(2) Sữa đậu nành Fami: 2,5 g protein, 1,4 g chất béo, 6,9 g carbohydrate.<br>(3) Trà bí đao Wonderfarm: 0 g protein, 8,5 g carbohydrate.<br>(4) BCAA Amino-Hydrate (chứa các amino acid phân nhánh tự do): 1,52 g amino acid.<br>Liệt kê theo thứ tự tăng dần số thứ tự những loại đồ uống cho phản ứng màu tím (dương tính) với thuốc thử biuret.</p>",
+    "answer": "2",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Chọn cả (4) vì thấy 1,52 g — thực chất BCAA là các amino acid tự do (không có liên kết peptide) nên không có phản ứng màu biuret!"
+    ],
+    "hints": [
+      "Phản ứng màu biuret chỉ dương tính với peptide có từ 2 liên kết peptide trở lên (tripeptide, protein)."
+    ],
+    "solution": "<p>Chỉ có <b>(2) Sữa đậu nành Fami</b> chứa protein cho phản ứng màu biuret; (4) chỉ chứa các amino acid tự do (BCAA). Đáp số: <b>2</b>.</p>"
+  },
+  {
+    "id": "vdc23_q15",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 4 (Câu 25)",
+    "stem": "<p>Một loại nước Javel (D = 1,15 g/cm<sup>3</sup>) đóng can 5,0 L có nồng độ NaClO 10%, NaCl 8% và NaOH 0,8% (sản xuất bằng điện phân dung dịch NaCl không màng ngăn). Để sản xuất 500 can nước Javel trên cần bao nhiêu kg dung dịch NaCl 18,5%? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "2645",
+    "tolerance": 2,
+    "unit": "kg",
+    "traps": [
+      "Quên tính cả lượng Na trong NaOH dư (0,8%) khi bảo toàn nguyên tố Na."
+    ],
+    "hints": [
+      "m(Javel) = 500 × 5 × 1,15 = 2 875 kg. Bảo toàn Na: n(NaCl) = n(NaClO) + n(NaCl dư) + n(NaOH)."
+    ],
+    "solution": "<p>Tổng khối lượng nước Javel = 500 × 5 × 1,15 = 2 875 kg, chứa 287,5 kg NaClO; 230 kg NaCl và 23 kg NaOH.</p><p>Bảo toàn nguyên tố Na: n<sub>NaCl ban đầu</sub> = 287,5/74,5 + 230/58,5 + 23/40 = 8,36569 kmol.</p><p>m<sub>dd NaCl 18,5%</sub> = (8,36569 × 58,5) / 0,185 = 2 645,37 kg ≈ <b>2645 kg</b>.</p>"
+  }
+]

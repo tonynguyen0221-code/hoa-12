@@ -1,1046 +1,1041 @@
-{
-  "id": "vdc-11-chuan-do-oxi-hoa-khu",
-  "title": "VDC 11 — Chuẩn độ Oxi hóa – Khử Nâng cao (38 câu)",
-  "group": "Chuyên đề VDC",
-  "questions": [
-    {
-      "id": "vdc11_q1",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Tiến hành thí nghiệm theo các bước sau:</p><p><strong>Bước 1:</strong> Dùng pipette hút chính xác 5 mL dung dịch FeSO<sub>4</sub> nồng độ <em>a</em> mol/L cho vào bình định mức loại 50 mL. Thêm tiếp nước cất và định mức đến vạch, thu được 50 mL dung dịch Y.</p><p><strong>Bước 2:</strong> Chuẩn độ 10 mL dung dịch Y trong môi trường H<sub>2</sub>SO<sub>4</sub> loãng cần vừa đủ 8,8 mL dung dịch KMnO<sub>4</sub> 0,02 M.</p><p>Giá trị của <em>a</em> là bao nhiêu? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "0,88",
-      "tolerance": 0.01,
-      "unit": "mol/L",
-      "traps": [
-        "Quên nhân hệ số pha loãng 50/10 = 5 lần",
-        "Quên hệ số tỉ lệ 5Fe²⁺ : 1MnO₄⁻"
-      ],
-      "hints": [
-        "Áp dụng bảo toàn electron: n(Fe²⁺) = 5·n(KMnO₄).",
-        "Tính số mol Fe²⁺ trong 10 mL Y, nhân 5 để ra số mol trong 50 mL Y (= 5 mL dung dịch gốc)."
-      ],
-      "solution": "<p><strong>Bước 1:</strong> Trong 10 mL dung dịch Y:<br>n(KMnO<sub>4</sub>) = 0,0088 × 0,02 = 1,76×10<sup>−4</sup> mol<br>Phương trình ion: 5Fe<sup>2+</sup> + MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> → 5Fe<sup>3+</sup> + Mn<sup>2+</sup> + 4H<sub>2</sub>O<br>⇒ n(Fe<sup>2+</sup> trong 10 mL Y) = 5 × 1,76×10<sup>−4</sup> = 8,8×10<sup>−4</sup> mol.</p><p><strong>Bước 2:</strong> Trong 50 mL dung dịch Y (= 5 mL dung dịch ban đầu):<br>n(FeSO<sub>4</sub>) = 5 × 8,8×10<sup>−4</sup> = 4,4×10<sup>−3</sup> mol.<br>⇒ a = 4,4×10<sup>−3</sup> / 0,005 = <strong>0,88 M</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q2",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Trong phòng thí nghiệm, một học sinh tiến hành xác định hàm lượng FeSO<sub>4</sub> trong mẫu dung dịch gồm FeSO<sub>4</sub> và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> theo các bước sau:</p><p><strong>Bước 1:</strong> Cho vào hai bình tam giác, mỗi bình 5,00 mL dung dịch mẫu, thêm dung dịch H<sub>2</sub>SO<sub>4</sub> dư làm môi trường.</p><p><strong>Bước 2:</strong> Chuẩn độ dung dịch trong hai bình tam giác trên bằng dung dịch KMnO<sub>4</sub> 0,02 M cần thể tích trung bình là 4,20 mL.</p><p>Nồng độ mol của FeSO<sub>4</sub> trong mẫu bằng <em>a</em>·10<sup>−2</sup> mol/L. Giá trị của <em>a</em> bằng bao nhiêu? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
-      "answer": "8,4",
-      "tolerance": 0.1,
-      "unit": "",
-      "traps": [
-        "Quên chuyển về dạng a·10⁻² (nhập 0,084 thay vì 8,4)",
-        "Nhầm lẫn Fe₂(SO₄)₃ cũng phản ứng với KMnO₄"
-      ],
-      "hints": [
-        "Chỉ có Fe²⁺ phản ứng với MnO₄⁻; Fe³⁺ đã ở mức oxi hóa cao nhất nên không phản ứng.",
-        "C(FeSO₄) = 5·C(KMnO₄)·V(KMnO₄) / V(mẫu)."
-      ],
-      "solution": "<p>Chỉ có FeSO<sub>4</sub> phản ứng với KMnO<sub>4</sub> theo tỉ lệ mol 5 : 1.<br>n(FeSO<sub>4</sub> trong 5,00 mL) = 5 × 0,00420 × 0,02 = 4,2×10<sup>−4</sup> mol.<br>C<sub>M</sub>(FeSO<sub>4</sub>) = 4,2×10<sup>−4</sup> / 0,005 = 0,084 M = <strong>8,4</strong>·10<sup>−2</sup> mol/L.<br>⇒ a = <strong>8,4</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q3",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Chuẩn độ hàm lượng ion Fe<sup>2+</sup> trong môi trường acid (chứa trong bình tam giác) bằng dung dịch KMnO<sub>4</sub> đã biết nồng độ (chứa trên burette). Trong quá trình chuẩn độ, nếu dung dịch trên burette được thêm vào bình tam giác quá nhanh thì trong bình sẽ xuất hiện kết tủa nâu MnO<sub>2</sub> theo sơ đồ phản ứng:</p><p>MnO<sub>4</sub><sup>−</sup>(aq) + H<sup>+</sup>(aq) + Fe<sup>2+</sup>(aq) → MnO<sub>2</sub>(s) + Fe<sup>3+</sup>(aq) + H<sub>2</sub>O(l)</p><p>Giả sử một học sinh thao tác chuẩn độ sai, làm 55% lượng MnO<sub>4</sub><sup>−</sup> chuẩn độ chuyển thành MnO<sub>2</sub> (phần còn lại vẫn phản ứng tạo Mn<sup>2+</sup>), tổng lượng Fe<sup>2+</sup> bị oxi hóa là 2,4 mmol. Thể tích dung dịch KMnO<sub>4</sub> 0,02 M đã dùng tăng bao nhiêu mL so với khi chuẩn độ với thao tác phù hợp? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "6,77",
-      "tolerance": 0.02,
-      "unit": "mL",
-      "traps": [
-        "Nhầm số electron nhận của MnO₄⁻ → MnO₂ là 4e thay vì 3e",
-        "Tính thể tích KMnO₄ bị sai nhưng quên trừ đi thể tích chuẩn độ đúng"
-      ],
-      "hints": [
-        "Mn⁺⁷ → Mn⁺⁴ nhận 3e; Mn⁺⁷ → Mn⁺² nhận 5e.",
-        "Đặt tổng số mol KMnO₄ khi sai là x mmol: 3·(0,55x) + 5·(0,45x) = 2,4."
-      ],
-      "solution": "<p><strong>1. Khi chuẩn độ đúng (100% tạo Mn<sup>2+</sup>):</strong><br>n(KMnO<sub>4</sub>)<sub>đúng</sub> = 2,4 / 5 = 0,48 mmol ⇒ V<sub>đúng</sub> = 0,48 / 0,02 = 24,00 mL.</p><p><strong>2. Khi chuẩn độ sai (55% tạo MnO<sub>2</sub> nhận 3e; 45% tạo Mn<sup>2+</sup> nhận 5e):</strong><br>Bảo toàn electron: n(KMnO<sub>4</sub>)<sub>sai</sub> × (0,55 × 3 + 0,45 × 5) = 2,4<br>⇒ 3,9 · n(KMnO<sub>4</sub>)<sub>sai</sub> = 2,4 ⇒ n(KMnO<sub>4</sub>)<sub>sai</sub> = 2,4 / 3,9 ≈ 0,61538 mmol<br>⇒ V<sub>sai</sub> = 0,61538 / 0,02 ≈ 30,7692 mL.</p><p><strong>3. Độ tăng thể tích:</strong><br>ΔV = 30,7692 − 24,00 = <strong>6,77 mL</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q4",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Một mẫu chất có thành phần chính là muối Mohr có công thức hóa học là (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O. Hòa tan 0,2151 g mẫu chất trong dung dịch sulfuric acid loãng dư, thu được dung dịch có chứa cation Fe<sup>2+</sup>. Lượng Fe<sup>2+</sup> trong dung dịch này phản ứng vừa đủ với 5,40 mL dung dịch thuốc tím nồng độ 0,020 M (các chất và ion khác trong dung dịch không phản ứng với thuốc tím). Phần trăm khối lượng của (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O trong mẫu chất là bao nhiêu %? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
-      "answer": "98",
-      "tolerance": 1,
-      "unit": "%",
-      "traps": [
-        "Tính sai phân tử khối muối Mohr (quên 6H₂O, đúng là M = 392 g/mol)",
-        "Quên nhân hệ số 5 cho n(Fe²⁺)"
-      ],
-      "hints": [
-        "M((NH₄)₂SO₄·FeSO₄·6H₂O) = 132 + 152 + 6×18 = 392 g/mol.",
-        "n(muối Mohr) = n(Fe²⁺) = 5·n(KMnO₄)."
-      ],
-      "solution": "<p>n(KMnO<sub>4</sub>) = 0,00540 × 0,020 = 1,08×10<sup>−4</sup> mol.<br>n(muối Mohr) = n(Fe<sup>2+</sup>) = 5 × 1,08×10<sup>−4</sup> = 5,40×10<sup>−4</sup> mol.<br>m(muối Mohr) = 5,40×10<sup>−4</sup> × 392 = 0,21168 g.<br>%m = (0,21168 / 0,2151) × 100% = 98,41% ≈ <strong>98%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q5",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Khi bảo quản trong phòng thí nghiệm, muối Mohr FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O hút ẩm và bị oxi hóa một phần bởi O<sub>2</sub> trong không khí thành hỗn hợp X. Để xác định phần trăm khối lượng muối Mohr trong X, tiến hành hòa tan hoàn toàn 2,656 gam X trong nước rồi pha thành 100 mL dung dịch Y. Chuẩn độ 10 mL dung dịch Y (trong môi trường sulfuric acid loãng, dư) bằng dung dịch KMnO<sub>4</sub> nồng độ 0,012 M đến khi xuất hiện màu hồng nhạt thì dừng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần nữa. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 9,72 mL. Phần trăm khối lượng của muối Mohr trong X là <em>a</em>%. Tính giá trị của <em>a</em>. <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
-      "answer": "86,1",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Quên nhân hệ số pha loãng 100/10 = 10 lần",
-        "Dùng sai phân tử khối muối Mohr"
-      ],
-      "hints": [
-        "Tính n(Fe²⁺) trong 10 mL Y = 5·n(KMnO₄), rồi nhân 10 để ra lượng trong 100 mL Y.",
-        "M(muối Mohr) = 392 g/mol."
-      ],
-      "solution": "<p>Trong 10 mL dung dịch Y: n(KMnO<sub>4</sub>) = 0,00972 × 0,012 = 1,1664×10<sup>−4</sup> mol.<br>⇒ n(Fe<sup>2+</sup> trong 100 mL Y) = 10 × 5 × 1,1664×10<sup>−4</sup> = 5,832×10<sup>−3</sup> mol.<br>m(muối Mohr) = 5,832×10<sup>−3</sup> × 392 = 2,286144 g.<br>⇒ a = (2,286144 / 2,656) × 100% = 86,075% ≈ <strong>86,1%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q6",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Để xác định hàm lượng của FeCO<sub>3</sub> trong quặng siderite, người ta làm như sau: Cân 0,300 g mẫu quặng, xử lí theo một quy trình thích hợp, thu được dung dịch FeSO<sub>4</sub> trong môi trường H<sub>2</sub>SO<sub>4</sub> loãng. Coi như dung dịch không chứa tạp chất tác dụng với KMnO<sub>4</sub>. Chuẩn độ dung dịch thu được bằng dung dịch KMnO<sub>4</sub> 0,02 M thì dùng hết 12,5 mL. Thành phần phần trăm theo khối lượng của FeCO<sub>3</sub> trong quặng là bao nhiêu %? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
-      "answer": "48",
-      "tolerance": 1,
-      "unit": "%",
-      "traps": [
-        "Tính %Fe thay vì %FeCO₃ (M = 116 g/mol)",
-        "Quên nhân hệ số 5"
-      ],
-      "hints": [
-        "n(FeCO₃) = n(FeSO₄) = 5·n(KMnO₄).",
-        "M(FeCO₃) = 56 + 60 = 116 g/mol."
-      ],
-      "solution": "<p>n(KMnO<sub>4</sub>) = 0,0125 × 0,02 = 2,5×10<sup>−4</sup> mol.<br>n(FeCO<sub>3</sub>) = 5 × 2,5×10<sup>−4</sup> = 1,25×10<sup>−3</sup> mol.<br>m(FeCO<sub>3</sub>) = 1,25×10<sup>−3</sup> × 116 = 0,145 g.<br>%m(FeCO<sub>3</sub>) = (0,145 / 0,300) × 100% = 48,33% ≈ <strong>48%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q7",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Trong quá trình bảo quản, muối FeSO<sub>4</sub>·7H<sub>2</sub>O thường bị oxi hóa bởi oxygen không khí tạo thành hỗn hợp X chứa các hợp chất của Fe(II) và Fe(III). Để xác định lượng Fe(II) bị oxi hóa, người ta hòa tan một lượng X trong dung dịch loãng chứa 0,05 mol H<sub>2</sub>SO<sub>4</sub>, thu được 100 mL dung dịch Y. Tiến hành hai thí nghiệm với Y:</p><p>• <strong>Thí nghiệm 1:</strong> Cho lượng dư dung dịch BaCl<sub>2</sub> vào 25 mL dung dịch Y, lọc kết tủa, sấy khô rồi đem cân thu được 4,66 gam chất rắn.</p><p>• <strong>Thí nghiệm 2:</strong> Thêm dung dịch H<sub>2</sub>SO<sub>4</sub> (loãng, dư) vào 25 mL dung dịch Y, thu được dung dịch Z. Chuẩn độ dung dịch Z bằng dung dịch chuẩn KMnO<sub>4</sub> 0,1 M đến khi bắt đầu xuất hiện màu hồng (tồn tại khoảng 20 giây) thì hết 13,5 mL.</p><p>Phần trăm Fe(II) đã bị oxi hóa trong không khí bằng bao nhiêu %? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
-      "answer": "10",
-      "tolerance": 0.5,
-      "unit": "%",
-      "traps": [
-        "Quên trừ 0,05 mol SO₄²⁻ từ H₂SO₄ thêm vào khi tính tổng mol Fe ban đầu",
-        "Tính % Fe(II) còn lại (90%) thay vì % đã bị oxi hóa (10%)"
-      ],
-      "hints": [
-        "Trong muối FeSO₄·7H₂O ban đầu, n(Fe tổng) = n(SO₄²⁻ trong X) = n(BaSO₄ tổng) − n(H₂SO₄ thêm vào).",
-        "Nhớ quy đổi cả hai thí nghiệm từ 25 mL lên 100 mL (×4)."
-      ],
-      "solution": "<p><strong>Thí nghiệm 1 (quy về 100 mL Y):</strong><br>n(BaSO<sub>4</sub>) = 4 × (4,66 / 233) = 0,08 mol.<br>Do toàn bộ Fe ban đầu đều ở dạng FeSO<sub>4</sub>·7H<sub>2</sub>O (tỉ lệ Fe : SO<sub>4</sub><sup>2−</sup> = 1 : 1), nên:<br>n(Fe<sub>tổng</sub>) = n(SO<sub>4</sub><sup>2−</sup> trong X) = 0,08 − 0,05 = 0,03 mol.</p><p><strong>Thí nghiệm 2 (quy về 100 mL Y):</strong><br>n(Fe<sup>2+</sup> còn lại) = 4 × 5 × (0,0135 × 0,1) = 0,027 mol.</p><p><strong>Phần trăm Fe(II) đã bị oxi hóa:</strong><br>%Fe(II)<sub>oxi hóa</sub> = [(0,03 − 0,027) / 0,03] × 100% = <strong>10%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q8",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Trong quá trình bảo quản, một mẫu muối FeSO<sub>4</sub>·7H<sub>2</sub>O bị oxi hóa bởi oxygen không khí tạo thành hỗn hợp X chứa các hợp chất của Fe(II) và Fe(III). Hòa tan toàn bộ X trong dung dịch loãng chứa 0,035 mol H<sub>2</sub>SO<sub>4</sub>, thu được 100 mL dung dịch Y. Tiến hành hai thí nghiệm với Y:</p><p>• <strong>Thí nghiệm 1:</strong> Cho lượng dư dung dịch BaCl<sub>2</sub> vào 20 mL dung dịch Y, thu được 2,33 gam kết tủa.</p><p>• <strong>Thí nghiệm 2:</strong> Thêm dung dịch H<sub>2</sub>SO<sub>4</sub> loãng vào 20 mL dung dịch Y, thu được dung dịch Z. Nhỏ từ từ dung dịch KMnO<sub>4</sub> 0,03 M vào Z đến khi phản ứng vừa đủ thì hết 18 mL.</p><p>Từ kết quả các thí nghiệm, tính toán thấy có <em>a</em> phần trăm số mol Fe(II) đã bị oxi hóa trong không khí. Giá trị của <em>a</em> là bao nhiêu? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
-      "answer": "10",
-      "tolerance": 0.5,
-      "unit": "%",
-      "traps": [
-        "Quên nhân hệ số 100/20 = 5 lần cho cả hai thí nghiệm",
-        "Quên trừ 0,035 mol H₂SO₄ khi tìm tổng mol SO₄²⁻ từ muối"
-      ],
-      "hints": [
-        "n(Fe ban đầu) = n(SO₄²⁻ trong X) = 5·n(BaSO₄) − 0,035.",
-        "n(Fe²⁺ còn lại) = 5 × 5·n(KMnO₄)."
-      ],
-      "solution": "<p><strong>Thí nghiệm 1 (quy về 100 mL Y):</strong><br>n(SO<sub>4</sub><sup>2−</sup> tổng) = 5 × (2,33 / 233) = 0,05 mol.<br>⇒ n(Fe<sub>tổng</sub>) = 0,05 − 0,035 = 0,015 mol.</p><p><strong>Thí nghiệm 2 (quy về 100 mL Y):</strong><br>n(Fe<sup>2+</sup> còn lại) = 5 × 5 × (0,018 × 0,03) = 0,0135 mol.</p><p>⇒ a = [(0,015 − 0,0135) / 0,015] × 100% = <strong>10%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q11",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Trong công nghiệp, KMnO<sub>4</sub> được điều chế từ quặng pyrolusite (thành phần chính là MnO<sub>2</sub>). Trong phòng thí nghiệm, một học sinh tiến hành thí nghiệm theo các bước sau:</p><p><strong>Bước 1:</strong> Đun nóng hỗn hợp gồm KClO<sub>3</sub>, KOH và 3,00 gam MnO<sub>2</sub> trong chén nickel trơ:<br>3MnO<sub>2</sub> + KClO<sub>3</sub> + 6KOH → 3K<sub>2</sub>MnO<sub>4</sub> + KCl + 3H<sub>2</sub>O (1)</p><p><strong>Bước 2:</strong> Để nguội, hòa tan bằng nước, lọc lấy dung dịch rồi sục khí Cl<sub>2</sub> dư:<br>2K<sub>2</sub>MnO<sub>4</sub> + Cl<sub>2</sub> → 2KMnO<sub>4</sub> + 2KCl (2)</p><p><strong>Bước 3:</strong> Làm lạnh kết tinh, lọc, sấy khô thu được 3,33 gam sản phẩm X gồm KMnO<sub>4</sub> có lẫn một lượng nhỏ KCl.</p><p><strong>Bước 4:</strong> Hòa tan 0,16 gam X vào nước và định mức thành 50 mL dung dịch Y. Chuyển Y lên burette để chuẩn độ 10,0 mL dung dịch H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 0,05 M (đun nóng, môi trường H<sub>2</sub>SO<sub>4</sub>) thì cần vừa đủ 10,1 mL dung dịch Y theo phản ứng:<br>5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2KMnO<sub>4</sub> + 3H<sub>2</sub>SO<sub>4</sub> → 10CO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 8H<sub>2</sub>O (3)</p><p>Hiệu suất quá trình tổng hợp KMnO<sub>4</sub> và độ tinh khiết của KMnO<sub>4</sub> trong X lần lượt là <em>x</em>% và <em>y</em>% (<em>x</em>, <em>y</em> đều làm tròn đến hàng đơn vị). Hãy xác định bộ số <em>xy</em> gồm bốn chữ số.</p>",
-      "answer": "6098",
-      "tolerance": 0,
-      "unit": "",
-      "traps": [
-        "Viết ngược thứ tự yx (9860) thay vì xy (6098)",
-        "Quên nhân hệ số pha loãng 50 / 10,1 khi tính KMnO₄ trong 0,16 g X"
-      ],
-      "hints": [
-        "Tính độ tinh khiết y% trước từ bước 4: n(KMnO₄ trong 10,1 mL Y) = (2/5)·n(H₂C₂O₄).",
-        "Tính tổng mol KMnO₄ trong 3,33 g X rồi chia cho n(MnO₂ ban đầu) để ra hiệu suất x%."
-      ],
-      "solution": "<p><strong>1. Độ tinh khiết y% của KMnO<sub>4</sub> trong X:</strong><br>n(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = 0,010 × 0,05 = 5×10<sup>−4</sup> mol.<br>n(KMnO<sub>4</sub> trong 10,1 mL Y) = (2/5) × 5×10<sup>−4</sup> = 2×10<sup>−4</sup> mol.<br>n(KMnO<sub>4</sub> trong 50 mL Y = 0,16 g X) = 2×10<sup>−4</sup> × (50 / 10,1) = 9,901×10<sup>−4</sup> mol.<br>m(KMnO<sub>4</sub>) = 9,901×10<sup>−4</sup> × 158 = 0,15644 g.<br>⇒ y = (0,15644 / 0,16) × 100% = 97,77% ≈ <strong>98</strong>.</p><p><strong>2. Hiệu suất tổng hợp x%:</strong><br>n(KMnO<sub>4</sub> trong 3,33 g X) = 9,901×10<sup>−4</sup> × (3,33 / 0,16) = 0,020606 mol.<br>n(MnO<sub>2</sub> ban đầu) = 3,00 / 87 = 0,034483 mol.<br>⇒ x = (0,020606 / 0,034483) × 100% = 59,76% ≈ <strong>60</strong>.</p><p>Vậy bộ số xy là <strong>6098</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q12",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Mùn là loại vật chất hữu cơ phức tạp trong đất, độ màu mỡ của đất phụ thuộc vào hàm lượng mùn trong đất. Xác định carbon trong đất để tính hàm lượng mùn theo phương pháp Tiurin như sau:</p><p><strong>Bước 1:</strong> Cân 0,35 gam một mẫu đất khô rồi cho phản ứng với 11,7 mL dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,1 M trong H<sub>2</sub>SO<sub>4</sub> loãng, dư, đun nóng (biết có 90% lượng carbon bị oxi hóa ở phản ứng này) thu được dung dịch X:<br>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + C + H<sub>2</sub>SO<sub>4</sub> → K<sub>2</sub>SO<sub>4</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O (1)</p><p><strong>Bước 2:</strong> Chuẩn độ dung dịch X bằng dung dịch FeSO<sub>4</sub> 0,1221 M trong H<sub>2</sub>SO<sub>4</sub> loãng với chỉ thị thích hợp thì dùng hết 18,7 mL:<br>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + FeSO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> → Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O (2)</p><p>Theo phương pháp Tiurin, khối lượng mùn trong đất bằng khối lượng carbon nhân với hệ số 1,724. Hàm lượng mùn trong đất là <em>a</em>% khối lượng. Giá trị của <em>a</em> bằng bao nhiêu? <em>(Không làm tròn trung gian, kết quả cuối làm tròn đến hàng phần mười)</em></p>",
-      "answer": "7,8",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Quên chia cho 0,90 (vì chỉ 90% lượng carbon bị oxi hóa)",
-        "Quên nhân hệ số 1,724 để đổi từ %C sang %mùn"
-      ],
-      "hints": [
-        "Dùng bảo toàn electron cho toàn bộ quá trình: 6·n(K₂Cr₂O₇ ban đầu) = 4·n(C bị oxi hóa) + 1·n(FeSO₄).",
-        "Sau khi tìm n(C bị oxi hóa), chia cho 0,90 để ra tổng n(C) trong đất."
-      ],
-      "solution": "<p>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> ban đầu) = 0,0117 × 0,1 = 1,17×10<sup>−3</sup> mol.<br>n(FeSO<sub>4</sub>) = 0,0187 × 0,1221 = 2,28327×10<sup>−3</sup> mol.<br>Bảo toàn electron (Cr<sup>+6</sup> → Cr<sup>+3</sup> nhận 6e/phân tử K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>; C<sup>0</sup> → C<sup>+4</sup> nhường 4e; Fe<sup>2+</sup> → Fe<sup>3+</sup> nhường 1e):<br>6 × 1,17×10<sup>−3</sup> = 4·n(C<sub>pư</sub>) + 2,28327×10<sup>−3</sup><br>⇒ n(C<sub>pư</sub>) = (7,02×10<sup>−3</sup> − 2,28327×10<sup>−3</sup>) / 4 = 1,1841825×10<sup>−3</sup> mol.<br>Do chỉ 90% C bị oxi hóa ⇒ n(C<sub>tổng</sub>) = 1,1841825×10<sup>−3</sup> / 0,9 = 1,315758×10<sup>−3</sup> mol.<br>m(mùn) = 1,315758×10<sup>−3</sup> × 12 × 1,724 = 0,0272204 g.<br>⇒ a = (0,0272204 / 0,35) × 100% = 7,777% ≈ <strong>7,8%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q15",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Một viên thực phẩm chức năng có khối lượng 200 mg chứa nguyên tố sắt (iron) ở dạng muối Fe(II) cùng một số chất khác. Kết quả kiểm nghiệm thấy lượng Fe(II) trong viên này phản ứng vừa đủ với 8,5 mL dung dịch KMnO<sub>4</sub> 0,04 M. Phần trăm khối lượng của nguyên tố sắt trong viên thực phẩm chức năng trên là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
-      "answer": "47,6",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Nhầm đơn vị mg với g khi tính phần trăm",
-        "Quên nhân hệ số 5"
-      ],
-      "hints": [
-        "n(Fe²⁺) = 5·n(KMnO₄) (đổi sang mmol để tính thẳng m(Fe) theo mg)."
-      ],
-      "solution": "<p>n(KMnO<sub>4</sub>) = 8,5 × 0,04 = 0,34 mmol.<br>n(Fe<sup>2+</sup>) = 5 × 0,34 = 1,70 mmol.<br>m(Fe) = 1,70 × 56 = 95,2 mg.<br>%m(Fe) = (95,2 / 200) × 100% = <strong>47,6%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q16",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Siderite là một khoáng vật quan trọng có thành phần chính là FeCO<sub>3</sub>. Để xác định hàm lượng sắt trong quặng, người ta tiến hành:</p><p><strong>Bước 1:</strong> Cân chính xác 1,095 gam mẫu quặng siderite đã nghiền mịn cho vào cốc thủy tinh 100 mL.</p><p><strong>Bước 2:</strong> Thêm 50 mL dung dịch H<sub>2</sub>SO<sub>4</sub> loãng, đun nhẹ hòa tan quặng và đuổi khí CO<sub>2</sub>. Lọc bỏ phần không tan rồi định mức thành 100 mL dung dịch.</p><p><strong>Bước 3:</strong> Hút chính xác 10,00 mL dung dịch sau định mức vào bình tam giác, thêm 2 mL H<sub>2</sub>SO<sub>4</sub> loãng và 10 giọt H<sub>3</sub>PO<sub>4</sub> (để che màu vàng của Fe<sup>3+</sup>). Đun nóng đến 60 °C, chuẩn độ bằng dung dịch KMnO<sub>4</sub> 0,015 M đến khi xuất hiện màu hồng nhạt bền trong 10 giây. Lặp lại thêm 2 lần, thể tích trung bình của KMnO<sub>4</sub> sau 3 lần chuẩn độ là 10,06 mL.</p><p>Phần trăm khối lượng sắt trong quặng siderite là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
-      "answer": "38,6",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Tính %FeCO₃ thay vì %Fe như đề hỏi",
-        "Quên nhân hệ số pha loãng 100/10 = 10"
-      ],
-      "hints": [
-        "Đề hỏi phần trăm khối lượng NGUYÊN TỐ SẮT (M = 56), không phải FeCO₃.",
-        "n(Fe tổng) = 10 × 5·n(KMnO₄)."
-      ],
-      "solution": "<p>n(KMnO<sub>4</sub>) = 0,01006 × 0,015 = 1,509×10<sup>−4</sup> mol.<br>n(Fe trong 100 mL) = 10 × 5 × 1,509×10<sup>−4</sup> = 7,545×10<sup>−3</sup> mol.<br>m(Fe) = 7,545×10<sup>−3</sup> × 56 = 0,42252 g.<br>%m(Fe) = (0,42252 / 1,095) × 100% = 38,586% ≈ <strong>38,6%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q17",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Đem 9,8 gam ammonium iron(II) sulfate hexahydrate, FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O hòa tan vào nước cất và định mức thành 250 mL cùng với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng. Tiến hành chuẩn độ 25 mL dung dịch này với dung dịch KMnO<sub>4</sub> chưa rõ nồng độ, thể tích trung bình 3 lần chuẩn độ là 24,65 mL. Nồng độ mol/L của dung dịch KMnO<sub>4</sub> là bao nhiêu M? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "0,02",
-      "tolerance": 0.005,
-      "unit": "M",
-      "traps": [
-        "Quên chia 10 khi lấy 25 mL từ 250 mL",
-        "Quên chia 5 cho tỉ lệ KMnO₄ : Fe²⁺ = 1 : 5"
-      ],
-      "hints": [
-        "M(muối Mohr) = 392 g/mol ⇒ n(muối Mohr tổng) = 9,8 / 392 = 0,025 mol.",
-        "Trong 25 mL có 0,0025 mol Fe²⁺ ⇒ n(KMnO₄) = 0,0005 mol."
-      ],
-      "solution": "<p>n(muối Mohr trong 250 mL) = 9,8 / 392 = 0,025 mol.<br>⇒ n(Fe<sup>2+</sup> trong 25 mL) = 0,025 × (25 / 250) = 2,5×10<sup>−3</sup> mol.<br>n(KMnO<sub>4</sub>) = 2,5×10<sup>−3</sup> / 5 = 5×10<sup>−4</sup> mol.<br>C<sub>M</sub>(KMnO<sub>4</sub>) = 5×10<sup>−4</sup> / 0,02465 = 0,02028 M ≈ <strong>0,02 M</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q18",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Đem 39,2 gam mẫu muối Mohr chứa tạp chất hòa tan trong bình định mức 250 mL, thêm dung dịch H<sub>2</sub>SO<sub>4</sub> loãng rồi định mức đến vạch. Dùng pipette lấy 25 mL cho vào bình tam giác và chuẩn độ 3 lần với dung dịch KMnO<sub>4</sub> 0,05 M, thể tích trung bình 3 lần chuẩn độ là 22,5 mL. Phần trăm khối lượng ammonium iron(II) sulfate hexahydrate trong mẫu muối Mohr là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
-      "answer": "56,3",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Quên nhân 10 khi quy từ 25 mL về 250 mL",
-        "Làm tròn sai 56,25% thành 56,2% (quy tắc làm tròn nửa lên là 56,3%)"
-      ],
-      "hints": [
-        "n(Fe²⁺ trong 250 mL) = 10 × 5·n(KMnO₄).",
-        "M(muối Mohr) = 392 g/mol."
-      ],
-      "solution": "<p>n(KMnO<sub>4</sub>) = 0,0225 × 0,05 = 1,125×10<sup>−3</sup> mol.<br>n(muối Mohr trong 250 mL) = 10 × 5 × 1,125×10<sup>−3</sup> = 0,05625 mol.<br>m(muối Mohr) = 0,05625 × 392 = 22,05 g.<br>%m = (22,05 / 39,2) × 100% = 56,25% ≈ <strong>56,3%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q19",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O. Để xác định độ tinh khiết của một loại muối Mohr (chỉ gồm muối kép ngậm nước và tạp chất trơ), một học sinh cân chính xác 9,81 gam muối Mohr, pha thành 200 mL dung dịch X. Lấy chính xác 10 mL dung dịch X, thêm 10 mL H<sub>2</sub>SO<sub>4</sub> 10% được dung dịch Y rồi chuẩn độ bằng KMnO<sub>4</sub> 0,02 M qua 3 lần:</p><table class='data-table'><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO4</sub> (mL)</td><td>12,5</td><td>12,0</td><td>12,2</td></tr></table><p>Độ tinh khiết (% khối lượng (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O) của mẫu muối Mohr là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
-      "answer": "97,8",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Làm tròn V trung bình quá sớm (12,2 mL thay vì 36,7/3 mL)",
-        "Quên hệ số pha loãng 200/10 = 20"
-      ],
-      "hints": [
-        "V_tb = (12,5 + 12,0 + 12,2) / 3 = 36,7 / 3 mL.",
-        "n(muối Mohr trong 200 mL) = 20 × 5·n(KMnO₄)."
-      ],
-      "solution": "<p>V<sub>tb</sub>(KMnO<sub>4</sub>) = (12,5 + 12,0 + 12,2) / 3 = 12,2333 mL.<br>n(muối Mohr trong 200 mL) = 20 × 5 × (12,2333×10<sup>−3</sup> × 0,02) = 0,0244667 mol.<br>m(muối Mohr) = 0,0244667 × 392 = 9,5909 g.<br>%m = (9,5909 / 9,81) × 100% = 97,767% ≈ <strong>97,8%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q20",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Khi bảo quản trong phòng thí nghiệm, muối Mohr FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O hút ẩm và bị oxi hóa một phần bởi O<sub>2</sub> thành hỗn hợp X. Cân chính xác 3,0 gam X, hòa tan và định mức thành 100 mL dung dịch Y. Lấy 10,00 mL dung dịch Y thêm 5 mL H<sub>2</sub>SO<sub>4</sub> 1 M rồi chuẩn độ bằng KMnO<sub>4</sub> 0,015 M qua 3 lần thu được kết quả:</p><table class='data-table'><tr><th>Thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO4</sub> (mL)</td><td>9,4</td><td>9,2</td><td>9,3</td></tr></table><p>Phần trăm khối lượng của muối Mohr trong X là <em>a</em>%. Tính giá trị của <em>a</em>. <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
-      "answer": "91,1",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Quên nhân hệ số 100/10 = 10",
-        "Quên hệ số 5 trong bảo toàn electron"
-      ],
-      "hints": [
-        "V_tb = (9,4 + 9,2 + 9,3) / 3 = 9,3 mL.",
-        "m(muối Mohr) = 10 × 5 × 0,0093 × 0,015 × 392."
-      ],
-      "solution": "<p>V<sub>tb</sub>(KMnO<sub>4</sub>) = (9,4 + 9,2 + 9,3) / 3 = 9,3 mL.<br>n(muối Mohr trong 100 mL) = 10 × 5 × (0,0093 × 0,015) = 6,975×10<sup>−3</sup> mol.<br>m(muối Mohr) = 6,975×10<sup>−3</sup> × 392 = 2,7342 g.<br>⇒ a = (2,7342 / 3,0) × 100% = 91,14% ≈ <strong>91,1%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q21",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Để xác định hàm lượng của FeCO<sub>3</sub> trong quặng siderite, người ta cân 0,6 gam mẫu quặng, chế hóa theo quy trình hợp lí thu được dung dịch FeSO<sub>4</sub> trong môi trường H<sub>2</sub>SO<sub>4</sub> loãng. Chuẩn độ dung dịch thu được bằng dung dịch chuẩn KMnO<sub>4</sub> 0,025 M thì dùng vừa hết 25,2 mL. Phần trăm theo khối lượng của FeCO<sub>3</sub> trong quặng là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
-      "answer": "60,9",
-      "tolerance": 0.1,
-      "unit": "%",
-      "traps": [
-        "Nhầm M(FeCO₃) = 116 với M(Fe) = 56",
-        "Quên nhân hệ số 5"
-      ],
-      "hints": [
-        "n(FeCO₃) = 5·n(KMnO₄) = 5 × 0,0252 × 0,025."
-      ],
-      "solution": "<p>n(KMnO<sub>4</sub>) = 0,0252 × 0,025 = 6,3×10<sup>−4</sup> mol.<br>n(FeCO<sub>3</sub>) = 5 × 6,3×10<sup>−4</sup> = 3,15×10<sup>−3</sup> mol.<br>m(FeCO<sub>3</sub>) = 3,15×10<sup>−3</sup> × 116 = 0,3654 g.<br>%m(FeCO<sub>3</sub>) = (0,3654 / 0,6) × 100% = <strong>60,9%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q22",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Một kim loại M là kim loại phổ biến nhất trong số tất cả các kim loại chuyển tiếp, chiếm khoảng 5% khối lượng vỏ Trái Đất, tồn tại chủ yếu ở dạng oxide và muối. Một học sinh tiến hành hai thí nghiệm:</p><p>• <strong>Thí nghiệm 1:</strong> Nung nóng MCO<sub>3</sub> trong khí quyển nitrogen tới phản ứng hoàn toàn, thu được chất rắn có khối lượng giảm 37,93% so với ban đầu.</p><p>• <strong>Thí nghiệm 2:</strong> Cho 0,75 gam mẫu quặng chứa MCO<sub>3</sub> và tạp chất (SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>, CaCO<sub>3</sub>, MgCO<sub>3</sub>) tác dụng với dung dịch H<sub>2</sub>SO<sub>4</sub> 20% dư. Lọc bỏ SiO<sub>2</sub> không tan, thu phần nước lọc định mức thành 50 mL. Chuẩn độ 10,0 mL dung dịch ở bình định mức bằng KMnO<sub>4</sub> 0,02 M trong H<sub>2</sub>SO<sub>4</sub> loãng dư đến khi xuất hiện màu hồng nhạt thì hết 11,80 mL.</p><p>Hàm lượng phần trăm của MCO<sub>3</sub> trong mẫu quặng là <em>a</em>%. Giá trị của <em>a</em> bằng bao nhiêu? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
-      "answer": "91",
-      "tolerance": 1,
-      "unit": "%",
-      "traps": [
-        "Quên nhân hệ số pha loãng 50/10 = 5 lần",
-        "Cho rằng CaCO₃ hay MgCO₃ cũng làm mất màu KMnO₄"
-      ],
-      "hints": [
-        "Từ TN1: MCO₃ → MO + CO₂, %m giảm = 44 / (M + 60) = 0,3793 ⇒ M = 56 (Fe).",
-        "Trong dung dịch chỉ có Fe²⁺ phản ứng với KMnO₄."
-      ],
-      "solution": "<p><strong>Thí nghiệm 1:</strong> MCO<sub>3</sub> → MO + CO<sub>2</sub>↑.<br>Phần trăm khối lượng giảm = 44 / (M + 60) = 0,3793 ⇒ M ≈ 56 (Fe). Vậy muối là FeCO<sub>3</sub>.</p><p><strong>Thí nghiệm 2:</strong> Các tạp chất tạo Al<sup>3+</sup>, Ca<sup>2+</sup>, Mg<sup>2+</sup> đều không phản ứng với KMnO<sub>4</sub>.<br>n(FeCO<sub>3</sub> trong 50 mL) = 5 × 5 × (0,01180 × 0,02) = 5,9×10<sup>−3</sup> mol.<br>m(FeCO<sub>3</sub>) = 5,9×10<sup>−3</sup> × 116 = 0,6844 g.<br>⇒ a = (0,6844 / 0,75) × 100% = 91,25% ≈ <strong>91%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q23",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Trong phòng thí nghiệm, một học sinh điều chế K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> từ 1,5 gam Cr<sub>2</sub>O<sub>3</sub> theo các bước sau:</p><p><strong>Bước 1:</strong> Đun nóng hỗn hợp KNO<sub>3</sub>, KOH và 1,5 gam Cr<sub>2</sub>O<sub>3</sub>:<br>Cr<sub>2</sub>O<sub>3</sub> + 3KNO<sub>3</sub> + 4KOH → 2K<sub>2</sub>CrO<sub>4</sub> + 3KNO<sub>2</sub> + 2H<sub>2</sub>O (1)</p><p><strong>Bước 2:</strong> Hòa tan, lọc lấy dung dịch và acid hóa bằng H<sub>2</sub>SO<sub>4</sub> 20%:<br>2K<sub>2</sub>CrO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> → K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O (2)</p><p><strong>Bước 3:</strong> Kết tinh, lọc, sấy khô thu được 2,21 gam sản phẩm X gồm K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> lẫn một lượng nhỏ K<sub>2</sub>SO<sub>4</sub>.</p><p><strong>Bước 4:</strong> Hòa tan 0,20 gam X thành 50 mL dung dịch Y. Chuyển Y lên burette để chuẩn độ 10,0 mL dung dịch FeSO<sub>4</sub> 0,1 M (chỉ thị diphenylamine) thì cần vừa đủ 12,60 mL dung dịch Y theo phản ứng:<br>6FeSO<sub>4</sub> + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + 7H<sub>2</sub>SO<sub>4</sub> → 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 7H<sub>2</sub>O (3)</p><p>Hiệu suất quá trình tổng hợp K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> và độ tinh khiết của K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong X lần lượt là <em>x</em>% và <em>y</em>% (<em>x</em>, <em>y</em> đều làm tròn đến số nguyên có hai chữ số). Xác định bộ số <em>xy</em> gồm bốn chữ số.</p>",
-      "answer": "7497",
-      "tolerance": 0,
-      "unit": "",
-      "traps": [
-        "Viết ngược thứ tự yx (9774) thay vì xy (7497)",
-        "Nhầm tỉ lệ mol Cr₂O₃ : K₂Cr₂O₇ là 1 : 2 thay vì 1 : 1"
-      ],
-      "hints": [
-        "Tính độ tinh khiết y% từ Bước 4: n(K₂Cr₂O₇ trong 12,60 mL Y) = (1/6)·n(FeSO₄).",
-        "Bảo toàn nguyên tố Cr: 1 mol Cr₂O₃ tạo tối đa 1 mol K₂Cr₂O₇."
-      ],
-      "solution": "<p><strong>1. Độ tinh khiết y% trong X:</strong><br>n(FeSO<sub>4</sub>) = 0,010 × 0,1 = 10<sup>−3</sup> mol.<br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong 12,60 mL Y) = 10<sup>−3</sup> / 6 mol.<br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong 50 mL Y = 0,20 g X) = (10<sup>−3</sup> / 6) × (50 / 12,60) = 6,6138×10<sup>−4</sup> mol.<br>m(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 6,6138×10<sup>−4</sup> × 294 = 0,19444 g.<br>⇒ y = (0,19444 / 0,20) × 100% = 97,22% ≈ <strong>97</strong>.</p><p><strong>2. Hiệu suất tổng hợp x%:</strong><br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong 2,21 g X) = 6,6138×10<sup>−4</sup> × (2,21 / 0,20) = 7,3082×10<sup>−3</sup> mol.<br>n(Cr<sub>2</sub>O<sub>3</sub> ban đầu) = 1,5 / 152 = 9,8684×10<sup>−3</sup> mol.<br>⇒ x = (7,3082×10<sup>−3</sup> / 9,8684×10<sup>−3</sup>) × 100% = 74,06% ≈ <strong>74</strong>.</p><p>Vậy bộ số xy là <strong>7497</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q24",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Thuốc tím dễ bị phân hủy khi bảo quản nên trước khi sử dụng cần xác định lại nồng độ bằng cách chuẩn độ với dung dịch H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>:</p><p><strong>Bước 1:</strong> Cân chính xác lượng oxalic acid ngậm nước (H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O, M = 126,07) để pha chế được 100 mL dung dịch H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> có nồng độ chuẩn 0,05 M.</p><p><strong>Bước 2:</strong> Dùng pipette hút 5 mL dung dịch H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> vừa pha cho vào bình tam giác. Chuẩn độ bằng dung dịch KMnO<sub>4</sub> nồng độ <em>a</em>·10<sup>−2</sup> mol/L (trong môi trường acid, đun nóng) đến khi xuất hiện màu hồng nhạt bền khoảng 10 giây thì vừa hết 5,1 mL.</p><p>Giá trị của <em>a</em> là bao nhiêu? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "1,96",
-      "tolerance": 0.01,
-      "unit": "",
-      "traps": [
-        "Nhầm tỉ lệ mol H₂C₂O₄ : KMnO₄ là 5 : 1 thay vì 5 : 2",
-        "Quên chuyển sang dạng a·10⁻²"
-      ],
-      "hints": [
-        "5H₂C₂O₄ + 2KMnO₄ + 3H₂SO₄ → 10CO₂ + K₂SO₄ + 2MnSO₄ + 8H₂O.",
-        "n(KMnO₄) = (2/5)·n(H₂C₂O₄)."
-      ],
-      "solution": "<p>Phương trình phản ứng: 5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2KMnO<sub>4</sub> + 3H<sub>2</sub>SO<sub>4</sub> → 10CO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 8H<sub>2</sub>O.<br>n(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = 0,005 × 0,05 = 2,5×10<sup>−4</sup> mol.<br>n(KMnO<sub>4</sub>) = (2/5) × 2,5×10<sup>−4</sup> = 10<sup>−4</sup> mol.<br>C<sub>M</sub>(KMnO<sub>4</sub>) = 10<sup>−4</sup> / 0,0051 = 0,019608 M = <strong>1,96</strong>·10<sup>−2</sup> mol/L.<br>⇒ a = <strong>1,96</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q25",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Ion Ca<sup>2+</sup> cần thiết cho máu của người hoạt động bình thường. Để xác định nồng độ ion calcium, người ta lấy mẫu máu, kết tủa Ca<sup>2+</sup> dưới dạng calcium oxalate (CaC<sub>2</sub>O<sub>4</sub>) rồi cho tác dụng với KMnO<sub>4</sub> trong môi trường acid theo sơ đồ:</p><p>CaC<sub>2</sub>O<sub>4</sub> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> → CaSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + MnSO<sub>4</sub> + H<sub>2</sub>O + CO<sub>2</sub></p><p>Giả sử CaC<sub>2</sub>O<sub>4</sub> kết tủa từ 1 mL mẫu máu tác dụng vừa hết với 2,05 mL dung dịch KMnO<sub>4</sub> 4,88×10<sup>−4</sup> M. Xác định nồng độ ion calcium trong máu người đó theo đơn vị mg Ca<sup>2+</sup>/100 mL mẫu. <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
-      "answer": "10",
-      "tolerance": 0.5,
-      "unit": "mg/100 mL",
-      "traps": [
-        "Quên quy đổi từ 1 mL mẫu lên 100 mL mẫu",
-        "Nhầm tỉ lệ 5CaC₂O₄ : 2KMnO₄"
-      ],
-      "hints": [
-        "5CaC₂O₄ + 2KMnO₄ + 8H₂SO₄ → 5CaSO₄ + K₂SO₄ + 2MnSO₄ + 8H₂O + 10CO₂.",
-        "n(Ca²⁺ trong 1 mL) = (5/2)·n(KMnO₄), sau đó nhân 100 để ra 100 mL."
-      ],
-      "solution": "<p>n(KMnO<sub>4</sub>) = 2,05×10<sup>−3</sup> × 4,88×10<sup>−4</sup> = 1,0004×10<sup>−6</sup> mol.<br>Theo PTHH: n(Ca<sup>2+</sup> trong 1 mL) = n(CaC<sub>2</sub>O<sub>4</sub>) = (5/2) × 1,0004×10<sup>−6</sup> = 2,501×10<sup>−6</sup> mol.<br>Trong 100 mL mẫu máu:<br>m(Ca<sup>2+</sup>) = 100 × 2,501×10<sup>−6</sup> × 40 × 1000 = 10,004 mg ≈ <strong>10 mg/100 mL</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q26",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Để xác định hàm lượng ethanol trong máu người lái xe, người ta chuẩn độ ethanol bằng K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub>. Khi đó Cr<sup>+6</sup> bị khử thành Cr<sup>+3</sup>, còn ethanol (C<sub>2</sub>H<sub>5</sub>OH) bị oxi hóa thành acetaldehyde (CH<sub>3</sub>CHO). Khi chuẩn độ 45 gam huyết tương máu của một lái xe cần dùng 20 mL dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,02 M (giả sử chỉ có ethanol tác dụng với K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>). Tính phần trăm theo khối lượng của ethanol trong mẫu huyết tương đó? <em>(Làm tròn kết quả đến hàng phần nghìn)</em></p>",
-      "answer": "0,123",
-      "tolerance": 0.002,
-      "unit": "%",
-      "traps": [
-        "Nhầm ethanol oxi hóa lên CH₃COOH (4e) thay vì CH₃CHO (2e) như đề bài cho",
-        "Quên nhân hệ số 3 cho n(C₂H₅OH)"
-      ],
-      "hints": [
-        "C₂H₅OH → CH₃CHO + 2H⁺ + 2e (nhường 2e); Cr₂O₇²⁻ nhận 6e ⇒ 3C₂H₅OH : 1K₂Cr₂O₇."
-      ],
-      "solution": "<p>Phương trình ion: 3C<sub>2</sub>H<sub>5</sub>OH + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 8H<sup>+</sup> → 3CH<sub>3</sub>CHO + 2Cr<sup>3+</sup> + 7H<sub>2</sub>O.<br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 0,020 × 0,02 = 4×10<sup>−4</sup> mol.<br>n(C<sub>2</sub>H<sub>5</sub>OH) = 3 × 4×10<sup>−4</sup> = 1,2×10<sup>−3</sup> mol.<br>m(C<sub>2</sub>H<sub>5</sub>OH) = 1,2×10<sup>−3</sup> × 46 = 0,0552 g.<br>%m = (0,0552 / 45) × 100% = 0,12267% ≈ <strong>0,123%</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q27",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Thép thường (thép carbon) là hợp kim của Fe và C (≤ 2%). Để xác định hàm lượng Fe trong một mẫu thép chứa Fe, C và Si, người ta cân 10,00 gam mẫu thép cho vào 200 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M đến khi phản ứng hoàn toàn thu được 200,0 mL dung dịch X. Lấy 10,0 mL dung dịch X vào cốc thủy tinh, thêm tiếp H<sub>2</sub>SO<sub>4</sub> 1 M (dư) rồi chuẩn độ bằng KMnO<sub>4</sub> 0,1 M qua 3 lần thu được:</p><table class='data-table'><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO4</sub> (mL)</td><td>17,6</td><td>17,4</td><td>17,5</td></tr></table>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Vai trò của C trong thép là bảo vệ Fe không bị ăn mòn điện hóa.",
-          "ans": false,
-          "trap": "C đóng vai trò cực dương (cathode), làm tăng tốc độ ăn mòn điện hóa Fe"
-        },
-        {
-          "label": "b",
-          "text": "Hàm lượng Fe trong mẫu thép là 98,0%.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Trong phản ứng chuẩn độ, chất khử là KMnO<sub>4</sub>.",
-          "ans": false,
-          "trap": "KMnO₄ là chất oxi hóa; FeSO₄ là chất khử"
-        },
-        {
-          "label": "d",
-          "text": "Điểm tương đương (kết thúc chuẩn độ) là khi dung dịch trong cốc bắt đầu chuyển sang màu tím.",
-          "ans": false,
-          "trap": "Điểm kết thúc là xuất hiện màu hồng nhạt bền khoảng 20 giây; chuyển màu tím là đã dư nhiều KMnO₄"
-        }
-      ],
-      "hints": [
-        "C trong thép làm cực dương nên thúc đẩy ăn mòn điện hóa sắt.",
-        "V_tb = 17,5 mL; nhân hệ số 200/10 = 20 để ra tổng mol Fe."
-      ],
-      "solution": "<p>• <strong>a) Sai:</strong> Trong không khí ẩm, Fe–C tạo pin điện hóa với Fe là cực âm (anode) bị oxi hóa nhanh hơn, nên C không bảo vệ Fe.<br>• <strong>b) Đúng:</strong> V<sub>tb</sub> = (17,6 + 17,4 + 17,5)/3 = 17,5 mL. n(Fe trong 200 mL) = 20 × 5 × 0,0175 × 0,1 = 0,175 mol ⇒ m(Fe) = 0,175 × 56 = 9,80 g ⇒ %Fe = <strong>98,0%</strong>.<br>• <strong>c) Sai:</strong> KMnO<sub>4</sub> là chất oxi hóa (Mn<sup>+7</sup> → Mn<sup>+2</sup>), còn Fe<sup>2+</sup> là chất khử.<br>• <strong>d) Sai:</strong> Điểm kết thúc chuẩn độ là khi dung dịch xuất hiện <strong>màu hồng nhạt</strong> bền trong khoảng 20 giây (không phải màu tím đậm).</p>"
-    },
-    {
-      "id": "vdc11_q28",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Tiến hành thí nghiệm phân tích hàm lượng Cu có trong đồng xu (nặng 4,5 gam) làm từ hợp kim Cu – Zn theo các bước sau:</p><p><strong>Bước 1:</strong> Hòa tan hoàn toàn đồng xu trong dung dịch HNO<sub>3</sub> dư, thu được 200 mL dung dịch X và khí NO (sản phẩm khử duy nhất).</p><p><strong>Bước 2:</strong> Lấy 10,0 mL dung dịch X cho vào bình tam giác, trung hòa acid dư bằng KOH, rồi thêm dung dịch KI dư:<br>2Cu(NO<sub>3</sub>)<sub>2</sub>(aq) + 4KI(aq) → 2CuI(s) + I<sub>2</sub>(aq) + 4KNO<sub>3</sub>(aq)</p><p><strong>Bước 3:</strong> Chuẩn độ I<sub>2</sub> tạo thành cần vừa đủ 16,70 mL dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,2 M (chỉ thị hồ tinh bột):<br>2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>(aq) + I<sub>2</sub>(aq) → Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub>(aq) + 2NaI(aq)</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Dung dịch X chứa hai muối nitrate và HNO<sub>3</sub> còn dư.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Ở bước 2, ion Cu<sup>2+</sup> đã bị oxi hóa bởi ion I<sup>−</sup>.",
-          "ans": false,
-          "trap": "Cu²⁺ giảm số oxi hóa từ +2 xuống +1 nên bị khử, không phải bị oxi hóa"
-        },
-        {
-          "label": "c",
-          "text": "Ở bước 3, khi dung dịch mất màu xanh thì dừng chuẩn độ.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Phần trăm khối lượng của đồng có trong hợp kim là 95%.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "Theo hai PTHH: n(Cu²⁺) = 2·n(I₂) = n(Na₂S₂O₃).",
-        "Nhớ nhân hệ số pha loãng 200/10 = 20."
-      ],
-      "solution": "<p>• <strong>a) Đúng:</strong> Cu và Zn tan hết trong HNO<sub>3</sub> dư tạo Cu(NO<sub>3</sub>)<sub>2</sub>, Zn(NO<sub>3</sub>)<sub>2</sub> và còn HNO<sub>3</sub> dư.<br>• <strong>b) Sai:</strong> Cu<sup>+2</sup> → Cu<sup>+1</sup> (trong CuI) là quá trình <strong>khử</strong> (Cu<sup>2+</sup> bị khử bởi I<sup>−</sup>).<br>• <strong>c) Đúng:</strong> Phức màu xanh của I<sub>2</sub> với hồ tinh bột biến mất hoàn toàn khi I<sub>2</sub> vừa phản ứng hết.<br>• <strong>d) Đúng:</strong> n(Cu trong 200 mL) = 20 × n(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = 20 × 0,01670 × 0,2 = 0,0668 mol ⇒ m(Cu) = 0,0668 × 64 = 4,2752 g ⇒ %Cu = (4,2752 / 4,5) × 100% = 95,00%.</p>"
-    },
-    {
-      "id": "vdc11_q29",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Để xác định hàm lượng Fe<sup>2+</sup> trong một lọ muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O, người ta cân 5,00 gam muối hòa tan vào nước, thêm tiếp 5 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 20% rồi thêm nước cất đến 100 mL (dung dịch X). Lấy 10 mL dung dịch X đem chuẩn độ bằng dung dịch chuẩn KMnO<sub>4</sub> 0,02 M thì thấy hết 10 mL.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Phương trình phản ứng chuẩn độ là: 6FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 4H<sub>2</sub>SO<sub>4</sub> → 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnO<sub>4</sub> + 4H<sub>2</sub>O.",
-          "ans": false,
-          "trap": "PTHH đúng phải là 10FeSO₄ + 2KMnO₄ + 8H₂SO₄ → 5Fe₂(SO₄)₃ + K₂SO₄ + 2MnSO₄ + 8H₂O"
-        },
-        {
-          "label": "b",
-          "text": "Thời điểm kết thúc chuẩn độ là lúc dung dịch xuất hiện màu hồng và tồn tại khoảng 20 giây.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Khi để trong không khí lâu ngày thì hàm lượng FeSO<sub>4</sub> trong muối Mohr sẽ thay đổi.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Hàm lượng Fe<sup>2+</sup> trong mẫu muối Mohr đem phân tích ở trên là 1,12%.",
-          "ans": false,
-          "trap": "Bẫy quên nhân hệ số pha loãng 100/10 = 10 lần; kết quả đúng là 11,2%"
-        }
-      ],
-      "hints": [
-        "Kiểm tra tỉ lệ FeSO₄ : KMnO₄ phải là 10 : 2 (tức 5 : 1) và sản phẩm là MnSO₄.",
-        "Tính m(Fe²⁺) trong cả 100 mL dung dịch X (nhân 10)."
-      ],
-      "solution": "<p>• <strong>a) Sai:</strong> Phương trình đúng là 10FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 8H<sub>2</sub>SO<sub>4</sub> → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 8H<sub>2</sub>O.<br>• <strong>b) Đúng:</strong> Dấu hiệu kết thúc chuẩn độ permanganate là màu hồng nhạt bền khoảng 20 giây.<br>• <strong>c) Đúng:</strong> Muối Mohr dễ hút ẩm và Fe<sup>2+</sup> bị oxi hóa dần bởi O<sub>2</sub> không khí.<br>• <strong>d) Sai:</strong> n(Fe<sup>2+</sup> trong 100 mL X) = 10 × 5 × (0,010 × 0,02) = 0,01 mol ⇒ m(Fe<sup>2+</sup>) = 0,56 g ⇒ %Fe<sup>2+</sup> = (0,56 / 5,00) × 100% = <strong>11,2%</strong> (không phải 1,12%).</p>",
-      "image": "images/vdc11_q29_chuan_do.webp"
-    },
-    {
-      "id": "vdc11_q30",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Trong phòng thí nghiệm, một nhóm học sinh xác định thành phần của chiếc đinh sắt (hợp kim của Fe với C và một số nguyên tố trơ khác) đã bị oxi hóa một phần thành gỉ sắt (Fe<sub>2</sub>O<sub>3</sub>·<em>n</em>H<sub>2</sub>O) theo các bước:</p><p><strong>Bước 1:</strong> Hòa tan hoàn toàn đinh sắt vào dung dịch H<sub>2</sub>SO<sub>4</sub> loãng, nóng (dùng gấp đôi lượng phản ứng), thu được 200 mL dung dịch X và 0,2225 mol H<sub>2</sub>.</p><p><strong>Bước 2:</strong> Cho dung dịch Ba(OH)<sub>2</sub> dư vào 20 mL dung dịch X, thu được 14,4 gam kết tủa.</p><p><strong>Bước 3:</strong> Nhỏ từ từ dung dịch KMnO<sub>4</sub> 0,1 M vào 20 mL dung dịch X đến khi phản ứng vừa đủ thì hết 46 mL.</p><p>Giả thiết toàn bộ gỉ sắt tạo ra bám trên đinh sắt; C và các nguyên tố khác không phản ứng trong các bước trên.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Ở bước 1 và bước 3 đều xảy ra phản ứng oxi hóa – khử.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Đinh sắt bị gỉ chủ yếu do ăn mòn điện hóa học.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Phần trăm khối lượng sắt đã bị oxi hóa thành gỉ sắt là 20% (làm tròn đến hàng đơn vị).",
-          "ans": false,
-          "trap": "Kết quả đúng là 10% (n(Fe trong gỉ) = 0,025 mol trên tổng 0,25 mol Fe)"
-        },
-        {
-          "label": "d",
-          "text": "Sau bước 1, trong dung dịch X chỉ chứa hai muối tan.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "Từ Bước 3 tìm n(Fe²⁺) trong 200 mL X = 0,23 mol. Đặt n(Fe³⁺) trong 200 mL X = z mol.",
-        "Do H₂SO₄ dùng gấp đôi lượng phản ứng ⇒ n(SO₄²⁻ tổng trong X) = 2·(0,23 + 1,5z). Lập phương trình khối lượng kết tủa (BaSO₄ + Fe(OH)₂ + Fe(OH)₃) ở Bước 2 để tìm z."
-      ],
-      "solution": "<p>• <strong>a) Đúng:</strong> Bước 1 có Fe + H<sub>2</sub>SO<sub>4</sub> → FeSO<sub>4</sub> + H<sub>2</sub> và Fe + Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → 3FeSO<sub>4</sub>; Bước 3 có chuẩn độ Fe<sup>2+</sup> bằng MnO<sub>4</sub><sup>−</sup>.<br>• <strong>b) Đúng:</strong> Đinh sắt là hợp kim Fe–C nên trong không khí ẩm chủ yếu bị ăn mòn điện hóa.<br>• <strong>c) Sai:</strong> Quy về 200 mL dung dịch X:<br>– Từ Bước 3: n(Fe<sup>2+</sup>) = 10 × 5 × (0,046 × 0,1) = 0,23 mol.<br>– Đặt n(Fe<sup>3+</sup>) trong 200 mL X = z mol. Tổng n(SO<sub>4</sub><sup>2−</sup> trong muối) = 0,23 + 1,5z. Vì H<sub>2</sub>SO<sub>4</sub> dùng gấp đôi lượng phản ứng ⇒ n(SO<sub>4</sub><sup>2−</sup> tổng trong X) = 2(0,23 + 1,5z) = 0,46 + 3z.<br>– Ở Bước 2 (20 mL = 1/10 X): m<sub>kết tủa</sub> = 233(0,046 + 0,3z) + 90×0,023 + 107×0,1z = 14,4 ⇒ 12,788 + 80,6z = 14,4 ⇒ z = 0,02 mol.<br>– Bảo toàn electron Bước 1 (đặt n(Fe<sub>kim loại</sub>) = x, n(Fe<sub>trong gỉ</sub>) = 2y): x + 2y = 0,23 + 0,02 = 0,25 và 2·(0,23) + 3·(0,02) − 3·(2y) = 2×0,2225 ⇒ 2y = 0,025 mol.<br>⇒ %Fe bị oxi hóa = (0,025 / 0,25) × 100% = <strong>10%</strong> (không phải 20%).<br>• <strong>d) Đúng:</strong> Dung dịch X chỉ chứa 2 muối tan là FeSO<sub>4</sub> (0,23 mol) và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> (0,01 mol) (cùng H<sub>2</sub>SO<sub>4</sub> dư là acid).</p>"
-    },
-    {
-      "id": "vdc11_q31",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Chuẩn độ V<sub>1</sub> mL dung dịch chứa muối Fe<sup>2+</sup>, nồng độ C<sub>1</sub> (M) và dung dịch H<sub>2</sub>SO<sub>4</sub> loãng đựng trong bình tam giác bằng dung dịch KMnO<sub>4</sub> nồng độ C<sub>2</sub> (M) đặt trên burette (ở vạch 0). Khi vạch thể tích dung dịch KMnO<sub>4</sub> trên burette là V<sub>2</sub> mL thì trong bình tam giác xuất hiện màu hồng tồn tại bền trong khoảng 20 giây.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Dung dịch H<sub>2</sub>SO<sub>4</sub> được thêm vào để tạo môi trường acid, không tham gia phản ứng.",
-          "ans": false,
-          "trap": "H⁺ tham gia trực tiếp vào phản ứng oxi hóa – khử (hệ số 8H⁺)"
-        },
-        {
-          "label": "b",
-          "text": "Khi kết thúc chuẩn độ, dung dịch trong bình tam giác có màu hồng tồn tại bền trong khoảng 20 giây là của lượng rất nhỏ KMnO<sub>4</sub> dư.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Phương trình ion chuẩn độ là: MnO<sub>4</sub><sup>−</sup>(aq) + 5Fe<sup>2+</sup>(aq) + 8H<sup>+</sup>(aq) → Mn<sup>2+</sup>(aq) + 5Fe<sup>3+</sup>(aq) + 4H<sub>2</sub>O(l).",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Dung dịch muối Fe<sup>2+</sup> được cho vào burette khi chuẩn độ.",
-          "ans": false,
-          "trap": "Burette chứa dung dịch chuẩn KMnO₄; bình tam giác chứa Fe²⁺"
-        }
-      ],
-      "hints": [
-        "Xem kĩ phương trình ion ở ý c để kiểm tra xem H⁺ có tham gia phản ứng không.",
-        "Đọc lại đề bài: dung dịch nào để ở burette, dung dịch nào trong bình tam giác."
-      ],
-      "solution": "<p>• <strong>a) Sai:</strong> H<sub>2</sub>SO<sub>4</sub> vừa tạo môi trường acid vừa cung cấp ion H<sup>+</sup> <strong>tham gia trực tiếp</strong> vào phản ứng tạo H<sub>2</sub>O.<br>• <strong>b) Đúng:</strong> KMnO<sub>4</sub> tự làm chất chỉ thị; giọt KMnO<sub>4</sub> dư đầu tiên tạo màu hồng nhạt bền ~20 giây.<br>• <strong>c) Đúng:</strong> Phương trình ion thu gọn đã cân bằng chính xác điện tích và nguyên tố.<br>• <strong>d) Sai:</strong> Dung dịch KMnO<sub>4</sub> đặt trên burette, còn dung dịch Fe<sup>2+</sup> đặt trong bình tam giác.</p>"
-    },
-    {
-      "id": "vdc11_q32",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Cân 3,2005 gam quặng sắt chứa Fe<sub>2</sub>O<sub>3</sub> và các tạp chất trơ đem hòa tan trong dung dịch H<sub>2</sub>SO<sub>4</sub> loãng dư, sau đó khử hoàn toàn hết Fe<sup>3+</sup> trong dung dịch bằng Zn thành Fe<sup>2+</sup>, định mức thành 100,0 mL dung dịch X. Lấy chính xác 10,00 mL dung dịch X thêm H<sub>2</sub>SO<sub>4</sub> loãng dư rồi chuẩn độ bằng KMnO<sub>4</sub> 9,147×10<sup>−3</sup> M đến khi xuất hiện màu hồng nhạt bền khoảng 20 giây. Thể tích KMnO<sub>4</sub> tiêu tốn cho 3 lần thí nghiệm lần lượt là 8,24 mL; 8,28 mL và 8,20 mL.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Phản ứng hòa tan Fe<sub>2</sub>O<sub>3</sub> trong quặng: Fe<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub>SO<sub>4</sub> → Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 3H<sub>2</sub>O.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Phương trình ion rút gọn của phản ứng chuẩn độ là: MnO<sub>4</sub><sup>−</sup> + 5Fe<sup>2+</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Khi màu hồng nhạt trong bình tam giác bền trong khoảng 20 giây thì có thể coi như phản ứng vừa đủ.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Từ kết quả chuẩn độ, xác định được phần trăm khối lượng của Fe<sub>2</sub>O<sub>3</sub> trong quặng là 18,8%.",
-          "ans": false,
-          "trap": "Bẫy quên chia 2 khi quy đổi từ n(Fe²⁺) sang n(Fe₂O₃); kết quả đúng là 9,42%"
-        }
-      ],
-      "hints": [
-        "V_tb = (8,24 + 8,28 + 8,20) / 3 = 8,24 mL.",
-        "Chú ý 1 mol Fe₂O₃ chứa 2 mol Fe ⇒ n(Fe₂O₃) = n(Fe²⁺) / 2."
-      ],
-      "solution": "<p>• <strong>a) Đúng:</strong> Fe<sub>2</sub>O<sub>3</sub> tan trong H<sub>2</sub>SO<sub>4</sub> loãng tạo muối sắt(III) sulfate.<br>• <strong>b) Đúng:</strong> Phương trình ion chuẩn độ permanganate chính xác.<br>• <strong>c) Đúng:</strong> Đây là dấu hiệu nhận biết điểm kết thúc chuẩn độ.<br>• <strong>d) Sai:</strong> V<sub>tb</sub> = 8,24 mL.<br>n(Fe<sup>2+</sup> trong 100 mL X) = 10 × 5 × (8,24×10<sup>−3</sup> × 9,147×10<sup>−3</sup>) = 3,7686×10<sup>−3</sup> mol.<br>⇒ n(Fe<sub>2</sub>O<sub>3</sub>) = n(Fe<sup>2+</sup>) / 2 = 1,8843×10<sup>−3</sup> mol.<br>⇒ %Fe<sub>2</sub>O<sub>3</sub> = (1,8843×10<sup>−3</sup> × 160 / 3,2005) × 100% = <strong>9,42%</strong> (không phải 18,8%).</p>"
-    },
-    {
-      "id": "vdc11_q33",
-      "grade": "12",
-      "chapter": "Pin điện và điện phân",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Một nhóm học sinh tra cứu thế điện cực chuẩn: E°(Cu<sup>2+</sup>/CuI) = 0,86 V; E°(I<sub>2</sub>/2I<sup>−</sup>) = 0,54 V; E°(S<sub>4</sub>O<sub>6</sub><sup>2−</sup>/2S<sub>2</sub>O<sub>3</sub><sup>2−</sup>) = 0,09 V. Nhóm đưa ra giả thuyết: <em>“Trong dung dịch, ion Cu<sup>2+</sup> phản ứng với ion I<sup>−</sup> tạo kết tủa CuI và I<sub>2</sub>. Chuẩn độ I<sub>2</sub> sinh ra bằng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> cho phép xác định nồng độ Cu<sup>2+</sup> ban đầu với sai số không quá 5%”</em>.</p><p><strong>Thí nghiệm:</strong> Lấy 10 mL dung dịch chuẩn CuSO<sub>4</sub> 0,1 M vào bình tam giác, thêm 5 mL KI 10% (xuất hiện kết tủa và dung dịch màu nâu). Lắc đều rồi chuẩn độ ngay bằng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,1 M (chỉ thị hồ tinh bột thêm vào khi dung dịch vàng nhạt) đến khi mất màu xanh thì hết 10,1 mL.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Ở bước thêm KI xảy ra phản ứng: 2Cu<sup>2+</sup> + 4I<sup>−</sup> → 2CuI + I<sub>2</sub>.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Từ kết quả thí nghiệm tính được nồng độ Cu<sup>2+</sup> là 0,101 M.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Biết E°(Fe<sup>3+</sup>/Fe<sup>2+</sup>) = 0,77 V, nếu dung dịch Cu<sup>2+</sup> ban đầu có lẫn Fe<sup>3+</sup> mà vẫn tính theo quy trình trên thì kết quả thu được bé hơn thực tế.",
-          "ans": false,
-          "trap": "Fe³⁺ cũng oxi hóa I⁻ tạo thêm I₂ nên tốn nhiều Na₂S₂O₃ hơn → kết quả tính được LỚN hơn thực tế"
-        },
-        {
-          "label": "d",
-          "text": "Từ kết quả thí nghiệm, khẳng định giả thuyết của nhóm học sinh là đúng.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "So sánh E°(Fe³⁺/Fe²⁺) = 0,77 V > E°(I₂/2I⁻) = 0,54 V để xét ảnh hưởng của tạp chất Fe³⁺.",
-        "Tính sai số phần trăm giữa 0,101 M và 0,100 M."
-      ],
-      "solution": "<p>• <strong>a) Đúng:</strong> Cu<sup>2+</sup> oxi hóa I<sup>−</sup> tạo kết tủa trắng CuI và I<sub>2</sub> (màu nâu).<br>• <strong>b) Đúng:</strong> n(Cu<sup>2+</sup>) = n(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = 0,0101 × 0,1 = 1,01×10<sup>−3</sup> mol ⇒ C<sub>M</sub>(Cu<sup>2+</sup>) = 1,01×10<sup>−3</sup> / 0,010 = <strong>0,101 M</strong>.<br>• <strong>c) Sai:</strong> Do E°(Fe<sup>3+</sup>/Fe<sup>2+</sup>) = 0,77 V &gt; E°(I<sub>2</sub>/2I<sup>−</sup>) = 0,54 V nên Fe<sup>3+</sup> cũng phản ứng với I<sup>−</sup> tạo thêm I<sub>2</sub> (2Fe<sup>3+</sup> + 2I<sup>−</sup> → 2Fe<sup>2+</sup> + I<sub>2</sub>), làm lượng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> tiêu tốn tăng lên ⇒ kết quả nồng độ Cu<sup>2+</sup> tính được <strong>lớn hơn</strong> thực tế.<br>• <strong>d) Đúng:</strong> Sai số = |0,101 − 0,1| / 0,1 × 100% = 1% ≤ 5%, giả thuyết đúng.</p>"
-    },
-    {
-      "id": "vdc11_q34",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Trong dung dịch, ion Fe<sup>2+</sup> có thể bị oxi hóa bởi ion Ag<sup>+</sup> theo cân bằng ở 25 °C:<br>Fe<sup>2+</sup>(aq) + Ag<sup>+</sup>(aq) ⇌ Fe<sup>3+</sup>(aq) + Ag(s) (*)</p><p><strong>Bước 1:</strong> Trộn 100,0 mL AgNO<sub>3</sub> 0,20 M với 100,0 mL Fe(NO<sub>3</sub>)<sub>2</sub> 0,20 M, lắc nhẹ và để đạt cân bằng trong 1 giờ.</p><p><strong>Bước 2:</strong> Hút 20,0 mL dung dịch sau phản ứng vào bình tam giác, thêm 5,0 mL NaCl 1,0 M (thấy kết tủa trắng), thêm tiếp 20,0 mL H<sub>2</sub>SO<sub>4</sub> 1,0 M.</p><p><strong>Bước 3:</strong> Chuẩn độ dung dịch trong bình tam giác bằng KMnO<sub>4</sub> 0,020 M. Thể tích KMnO<sub>4</sub> qua 3 lần đo lần lượt là 16,70 mL; 16,80 mL và 16,90 mL.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Phản ứng (*) chứng tỏ Ag<sup>+</sup> có tính oxi hóa mạnh hơn Fe<sup>3+</sup>.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Ở bước 3, dung dịch KMnO<sub>4</sub> phải để ở trên burette.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Trong bước 3 cần dùng thêm chất chỉ thị để kết quả chuẩn độ chính xác hơn.",
-          "ans": false,
-          "trap": "KMnO₄ tự làm chất chỉ thị"
-        },
-        {
-          "label": "d",
-          "text": "Giá trị hằng số cân bằng K<sub>C</sub> của phản ứng (*) ở 25 °C xấp xỉ 2,27.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "Khi trộn hai dung dịch thể tích bằng nhau (100 mL + 100 mL), nồng độ ban đầu giảm một nửa: [Ag⁺]₀ = [Fe²⁺]₀ = 0,10 M.",
-        "Từ V_tb = 16,80 mL tính [Fe²⁺]cb, suy ra [Ag⁺]cb và [Fe³⁺]cb, rồi tính K_C = [Fe³⁺] / ([Fe²⁺]·[Ag⁺])."
-      ],
-      "solution": "<p>• <strong>a) Đúng:</strong> E°(Ag<sup>+</sup>/Ag) = +0,80 V &gt; E°(Fe<sup>3+</sup>/Fe<sup>2+</sup>) = +0,77 V nên Ag<sup>+</sup> oxi hóa được Fe<sup>2+</sup> thành Fe<sup>3+</sup>.<br>• <strong>b) Đúng:</strong> Dung dịch chuẩn KMnO<sub>4</sub> luôn đặt trên burette.<br>• <strong>c) Sai:</strong> KMnO<sub>4</sub> tự làm chất chỉ thị nhờ màu tím đặc trưng.<br>• <strong>d) Đúng:</strong> Sau khi trộn 200 mL: [Fe<sup>2+</sup>]<sub>0</sub> = [Ag<sup>+</sup>]<sub>0</sub> = 0,10 M.<br>V<sub>tb</sub>(KMnO<sub>4</sub>) = (16,70 + 16,80 + 16,90)/3 = 16,80 mL.<br>[Fe<sup>2+</sup>]<sub>cb</sub> = (5 × 16,80 × 0,020) / 20,0 = 0,084 M ⇒ [Ag<sup>+</sup>]<sub>cb</sub> = 0,084 M; [Fe<sup>3+</sup>]<sub>cb</sub> = 0,10 − 0,084 = 0,016 M.<br>⇒ K<sub>C</sub> = 0,016 / (0,084 × 0,084) ≈ <strong>2,27</strong> (Ag rắn không có mặt trong biểu thức K<sub>C</sub>).</p>"
-    },
-    {
-      "id": "vdc11_q35",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Hàm lượng cho phép của tạp chất sulfur trong nhiên liệu là 0,30% theo khối lượng. Người ta đốt cháy hoàn toàn 100,0 gam một loại nhiên liệu và dẫn sản phẩm cháy (giả thiết chỉ có CO<sub>2</sub>, SO<sub>2</sub> và hơi nước) qua dung dịch KMnO<sub>4</sub> 5,0×10<sup>−3</sup> M trong H<sub>2</sub>SO<sub>4</sub> thì thể tích dung dịch KMnO<sub>4</sub> đã phản ứng vừa hết với lượng sản phẩm cháy trên là 625 mL.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Nhiên liệu trên có hàm lượng sulfur trong mức cho phép.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Lượng KMnO<sub>4</sub> đã tham gia phản ứng là 3,125 mol.",
-          "ans": false,
-          "trap": "Bẫy quên đổi 625 mL sang 0,625 L; đúng là 3,125×10⁻³ mol (3,125 mmol)"
-        },
-        {
-          "label": "c",
-          "text": "Trong phản ứng giữa SO<sub>2</sub> với dung dịch KMnO<sub>4</sub> thì SO<sub>2</sub> đóng vai trò là chất khử.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Tổng hệ số nguyên tối giản của SO<sub>2</sub> và KMnO<sub>4</sub> trong phản ứng là 7.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "5SO₂ + 2KMnO₄ + 2H₂O → K₂SO₄ + 2MnSO₄ + 2H₂SO₄.",
-        "Chú ý đơn vị mL → L khi tính n(KMnO₄)."
-      ],
-      "solution": "<p>Phương trình phản ứng: 5SO<sub>2</sub> + 2KMnO<sub>4</sub> + 2H<sub>2</sub>O → K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 2H<sub>2</sub>SO<sub>4</sub>.<br>• <strong>a) Đúng:</strong> n(KMnO<sub>4</sub>) = 0,625 × 5,0×10<sup>−3</sup> = 3,125×10<sup>−3</sup> mol ⇒ n(S) = n(SO<sub>2</sub>) = (5/2) × 3,125×10<sup>−3</sup> = 7,8125×10<sup>−3</sup> mol ⇒ m(S) = 0,25 g ⇒ %S = 0,25% ≤ 0,30%.<br>• <strong>b) Sai:</strong> Lượng KMnO<sub>4</sub> phản ứng là <strong>3,125×10<sup>−3</sup> mol</strong> (3,125 mmol), không phải 3,125 mol.<br>• <strong>c) Đúng:</strong> S<sup>+4</sup> trong SO<sub>2</sub> bị oxi hóa lên S<sup>+6</sup> trong SO<sub>4</sub><sup>2−</sup> nên SO<sub>2</sub> là chất khử.<br>• <strong>d) Đúng:</strong> Hệ số tối giản của SO<sub>2</sub> là 5, KMnO<sub>4</sub> là 2 ⇒ tổng = <strong>7</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q36",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-      "stem": "<p>Để xác định hàm lượng Fe<sup>2+</sup> trong một lọ muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O, người ta tiến hành:</p><p>• Cân 5,00 gam muối hòa tan vào nước, thêm tiếp 5 mL H<sub>2</sub>SO<sub>4</sub> 20%, thêm nước cất định mức thành 200 mL (dung dịch X).</p><p>• Lấy 10 mL dung dịch X đem chuẩn độ bằng dung dịch chuẩn KMnO<sub>4</sub> 0,02 M thì thấy hết 5 mL.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Phương trình phản ứng chuẩn độ: 6FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 4H<sub>2</sub>SO<sub>4</sub> → 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnO<sub>2</sub> + 4H<sub>2</sub>O.",
-          "ans": false,
-          "trap": "Trong môi trường acid, MnO₄⁻ bị khử về MnSO₄ (tỉ lệ 10FeSO₄ : 2KMnO₄), không tạo MnO₂"
-        },
-        {
-          "label": "b",
-          "text": "Thời điểm kết thúc chuẩn độ là lúc dung dịch xuất hiện màu hồng ổn định khoảng 20 giây.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Khi hòa tan muối Mohr trong nước sẽ cho môi trường acid.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Hàm lượng Fe trong mẫu muối Mohr đem phân tích ở trên là 1,12%.",
-          "ans": false,
-          "trap": "Bẫy quên nhân đủ hệ số pha loãng 200/10 = 20; kết quả đúng là 11,2%"
-        }
-      ],
-      "hints": [
-        "Cả NH₄⁺ và Fe²⁺ đều bị thủy phân tạo H⁺ trong nước nên dung dịch muối Mohr có môi trường acid.",
-        "n(Fe trong 200 mL) = 20 × 5·n(KMnO₄)."
-      ],
-      "solution": "<p>• <strong>a) Sai:</strong> Phản ứng chuẩn độ trong môi trường H<sub>2</sub>SO<sub>4</sub> tạo MnSO<sub>4</sub> theo tỉ lệ 10FeSO<sub>4</sub> : 2KMnO<sub>4</sub>.<br>• <strong>b) Đúng:</strong> Điểm kết thúc khi xuất hiện màu hồng nhạt bền khoảng 20 giây.<br>• <strong>c) Đúng:</strong> Cả ion NH<sub>4</sub><sup>+</sup> và Fe<sup>2+</sup> đều bị thủy phân nhẹ tạo môi trường acid (pH &lt; 7).<br>• <strong>d) Sai:</strong> n(Fe trong 200 mL) = 20 × 5 × (0,005 × 0,02) = 0,01 mol ⇒ m(Fe) = 0,56 g ⇒ %Fe = (0,56 / 5,00) × 100% = <strong>11,2%</strong> (không phải 1,12%).</p>"
-    },
-    {
-      "id": "vdc11_q37",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
-      "stem": "<p>Hòa tan 5,6 gam Fe bằng dung dịch H<sub>2</sub>SO<sub>4</sub> loãng (dư), thu được dung dịch X. Dung dịch X phản ứng vừa đủ với <em>V</em> mL dung dịch KMnO<sub>4</sub> 0,5 M. Giá trị của <em>V</em> là bao nhiêu?</p>",
-      "answer": "40",
-      "tolerance": 0.1,
-      "unit": "mL",
-      "traps": [
-        "Quên chia 5 theo tỉ lệ n(KMnO₄) = n(Fe²⁺)/5",
-        "Quên đổi L sang mL"
-      ],
-      "hints": [
-        "Fe + H₂SO₄ loãng → FeSO₄ + H₂ (n(Fe²⁺) = 0,1 mol).",
-        "n(KMnO₄) = n(Fe²⁺) / 5 = 0,02 mol."
-      ],
-      "solution": "<p>n(Fe) = 5,6 / 56 = 0,1 mol ⇒ n(Fe<sup>2+</sup>) = 0,1 mol.<br>Bảo toàn electron: n(KMnO<sub>4</sub>) = n(Fe<sup>2+</sup>) / 5 = 0,02 mol.<br>⇒ V = 0,02 / 0,5 = 0,04 L = <strong>40 mL</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q38",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
-      "stem": "<p>Cần dùng 22,5 mL dung dịch KMnO<sub>4</sub> 0,04 M để phản ứng vừa đủ với 20 mL dung dịch A gồm Fe<sup>2+</sup>, H<sup>+</sup> và SO<sub>4</sub><sup>2−</sup>. Giá trị nồng độ mol của Fe<sup>2+</sup> trong dung dịch A là bao nhiêu M? <em>(Làm tròn kết quả đến hàng phần nghìn)</em></p>",
-      "answer": "0,225",
-      "tolerance": 0.002,
-      "unit": "M",
-      "traps": [
-        "Quên nhân hệ số 5 cho n(Fe²⁺)"
-      ],
-      "hints": [
-        "C(Fe²⁺)·V(A) = 5·C(KMnO₄)·V(KMnO₄)."
-      ],
-      "solution": "<p>n(KMnO<sub>4</sub>) = 0,0225 × 0,04 = 9×10<sup>−4</sup> mol.<br>n(Fe<sup>2+</sup>) = 5 × 9×10<sup>−4</sup> = 4,5×10<sup>−3</sup> mol.<br>C<sub>M</sub>(Fe<sup>2+</sup>) = 4,5×10<sup>−3</sup> / 0,020 = <strong>0,225 M</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q39",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
-      "stem": "<p>Cho 50 mL dung dịch FeSO<sub>4</sub> chưa rõ nồng độ vào bình tam giác, tiến hành chuẩn độ với dung dịch KMnO<sub>4</sub> 0,02 M trong môi trường acid. Kết thúc chuẩn độ tiêu tốn hết 12,0 mL dung dịch KMnO<sub>4</sub> 0,02 M. Nồng độ mol của dung dịch FeSO<sub>4</sub> là bao nhiêu M? <em>(Làm tròn kết quả đến hàng phần nghìn)</em></p>",
-      "answer": "0,024",
-      "tolerance": 0.001,
-      "unit": "M",
-      "traps": [
-        "Quên nhân hệ số 5"
-      ],
-      "hints": [
-        "C(FeSO₄) = 5 × 12,0 × 0,02 / 50."
-      ],
-      "solution": "<p>n(FeSO<sub>4</sub>) = 5 × 0,0120 × 0,02 = 1,2×10<sup>−3</sup> mol.<br>C<sub>M</sub>(FeSO<sub>4</sub>) = 1,2×10<sup>−3</sup> / 0,050 = <strong>0,024 M</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q40",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
-      "stem": "<p>Hòa tan 0,422 g mẫu khoáng vật của sắt trong dung dịch sulfuric acid dư, sao cho tất cả lượng sắt có trong quặng đều chuyển thành Fe<sup>2+</sup>, thu được dung dịch A. Chuẩn độ Fe<sup>2+</sup> trong dung dịch A bằng dung dịch chuẩn KMnO<sub>4</sub> 0,040 M. Khi đã sử dụng 23,50 mL thì phản ứng vừa qua điểm tương đương.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Nếu chỉ có Fe<sup>2+</sup> trong dung dịch A tác dụng với thuốc tím thì tính được % khối lượng nguyên tố sắt trong mẫu khoáng vật là 60,26%.",
-          "ans": false,
-          "trap": "Kết quả tính đúng là 62,37%"
-        },
-        {
-          "label": "b",
-          "text": "Trong quá trình chuẩn độ trên, cần nhỏ từ từ dung dịch thuốc tím từ burette vào bình tam giác chứa dung dịch A.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Cần thêm chất chỉ thị phù hợp vào bình tam giác chứa dung dịch A để xác định thời điểm kết thúc chuẩn độ.",
-          "ans": false,
-          "trap": "KMnO₄ tự làm chất chỉ thị nhờ màu tím đặc trưng"
-        },
-        {
-          "label": "d",
-          "text": "Cần lặp lại thí nghiệm chuẩn độ 2 lần nữa (tổng 3 lần) để bảo đảm tính chính xác của kết quả.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "Tính n(Fe²⁺) = 5 × 0,02350 × 0,040 rồi nhân 56 và chia cho 0,422.",
-        "Chuẩn độ KMnO₄ không cần thêm chất chỉ thị ngoài."
-      ],
-      "solution": "<p>• <strong>a) Sai:</strong> n(Fe) = 5 × 0,02350 × 0,040 = 4,7×10<sup>−3</sup> mol ⇒ m(Fe) = 4,7×10<sup>−3</sup> × 56 = 0,2632 g ⇒ %Fe = (0,2632 / 0,422) × 100% = <strong>62,37%</strong> (không phải 60,26%).<br>• <strong>b) Đúng:</strong> Dung dịch chuẩn KMnO<sub>4</sub> đặt trên burette và nhỏ từ từ vào bình tam giác chứa Fe<sup>2+</sup>.<br>• <strong>c) Sai:</strong> Thuốc tím KMnO<sub>4</sub> tự đóng vai trò chất chỉ thị.<br>• <strong>d) Đúng:</strong> Trong thực hành chuẩn độ luôn lặp lại thí nghiệm (thường 3 lần đo) rồi lấy giá trị trung bình.</p>"
-    },
-    {
-      "id": "vdc11_q41",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
-      "stem": "<p>Hòa tan <em>m</em> gam hỗn hợp FeO, Fe<sub>2</sub>O<sub>3</sub> và Fe<sub>3</sub>O<sub>4</sub> bằng dung dịch H<sub>2</sub>SO<sub>4</sub> loãng dư thu được dung dịch X. Chia dung dịch X thành 2 phần bằng nhau:</p><p>• <strong>Phần 1:</strong> Đem cô cạn thu được 67,48 gam muối khan.</p><p>• <strong>Phần 2:</strong> Làm mất màu vừa hết 46 mL dung dịch KMnO<sub>4</sub> 0,5 M.</p><p>Giá trị của <em>m</em> là bao nhiêu gam? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "56,56",
-      "tolerance": 0.05,
-      "unit": "gam",
-      "traps": [
-        "Quên nhân 2 vì dung dịch X được chia thành 2 phần bằng nhau",
-        "Không quy đổi Fe₃O₄ thành FeO·Fe₂O₃"
-      ],
-      "hints": [
-        "Quy đổi hỗn hợp oxide trong mỗi phần thành FeO (x mol) và Fe₂O₃ (y mol).",
-        "Phần 2 cho x = n(Fe²⁺) = 5·n(KMnO₄); Phần 1 cho 152x + 400y = 67,48."
-      ],
-      "solution": "<p>Quy đổi hỗn hợp oxide ứng với <strong>mỗi phần</strong> thành FeO (x mol) và Fe<sub>2</sub>O<sub>3</sub> (y mol).<br><strong>Phần 2:</strong> x = n(FeSO<sub>4</sub>) = 5 × 0,046 × 0,5 = 0,115 mol.<br><strong>Phần 1:</strong> m<sub>muối khan</sub> = 152x + 400y = 67,48<br>⇒ 152 × 0,115 + 400y = 67,48 ⇒ 400y = 50,00 ⇒ y = 0,125 mol.<br><strong>Tổng khối lượng m (cả 2 phần):</strong><br>m = 2 × (72 × 0,115 + 160 × 0,125) = 2 × 28,28 = <strong>56,56 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc11_q42",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
-      "stem": "<p>Chuẩn độ hàm lượng ion Fe<sup>2+</sup> trong môi trường acid bằng dung dịch KMnO<sub>4</sub>. Nếu nhỏ dung dịch trên burette quá nhanh sẽ xuất hiện kết tủa nâu MnO<sub>2</sub>:<br>MnO<sub>4</sub><sup>−</sup>(aq) + 4H<sup>+</sup>(aq) + 3Fe<sup>2+</sup>(aq) → MnO<sub>2</sub>(s) + 3Fe<sup>3+</sup>(aq) + 2H<sub>2</sub>O(l)</p><p>Giả sử một học sinh thao tác sai, làm 60% lượng MnO<sub>4</sub><sup>−</sup> chuẩn độ chuyển thành MnO<sub>2</sub> (phần còn lại vẫn phản ứng tạo Mn<sup>2+</sup>), tổng lượng Fe<sup>2+</sup> bị oxi hóa là 2,2 mmol. Thể tích dung dịch KMnO<sub>4</sub> 0,020 M đã dùng tăng bao nhiêu mL so với khi chuẩn độ với thao tác phù hợp? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "6,95",
-      "tolerance": 0.02,
-      "unit": "mL",
-      "traps": [
-        "Nhầm tỉ lệ phần trăm 60% / 40% giữa hai quá trình nhận 3e và 5e",
-        "Quên trừ thể tích chuẩn độ đúng (22 mL)"
-      ],
-      "hints": [
-        "Khi đúng: V_đúng = (2,2 / 5) / 0,020 = 22 mL.",
-        "Khi sai: n(KMnO₄)·(0,60×3 + 0,40×5) = 2,2 mmol."
-      ],
-      "solution": "<p><strong>1. Khi chuẩn độ đúng:</strong> n(KMnO<sub>4</sub>) = 2,2 / 5 = 0,44 mmol ⇒ V<sub>đúng</sub> = 0,44 / 0,020 = 22,00 mL.<br><strong>2. Khi chuẩn độ sai:</strong><br>Bảo toàn electron: n(KMnO<sub>4</sub>)<sub>sai</sub> × (0,60 × 3 + 0,40 × 5) = 2,2<br>⇒ 3,8 · n(KMnO<sub>4</sub>)<sub>sai</sub> = 2,2 ⇒ n(KMnO<sub>4</sub>)<sub>sai</sub> = 0,57895 mmol<br>⇒ V<sub>sai</sub> = 0,57895 / 0,020 = 28,9474 mL.<br><strong>3. Độ tăng thể tích:</strong> ΔV = 28,9474 − 22,00 = <strong>6,95 mL</strong>.</p>"
-    }
-  ]
-}
+[
+  {
+    "id": "vdc11_q1",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Tiến hành thí nghiệm theo các bước sau:</p><p><strong>Bước 1:</strong> Dùng pipette hút chính xác 5 mL dung dịch FeSO<sub>4</sub> nồng độ <em>a</em> mol/L cho vào bình định mức loại 50 mL. Thêm tiếp nước cất và định mức đến vạch, thu được 50 mL dung dịch Y.</p><p><strong>Bước 2:</strong> Chuẩn độ 10 mL dung dịch Y trong môi trường H<sub>2</sub>SO<sub>4</sub> loãng cần vừa đủ 8,8 mL dung dịch KMnO<sub>4</sub> 0,02 M.</p><p>Giá trị của <em>a</em> là bao nhiêu? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "0,88",
+    "tolerance": 0.01,
+    "unit": "mol/L",
+    "traps": [
+      "Quên nhân hệ số pha loãng 50/10 = 5 lần",
+      "Quên hệ số tỉ lệ 5Fe²⁺ : 1MnO₄⁻"
+    ],
+    "hints": [
+      "Áp dụng bảo toàn electron: n(Fe²⁺) = 5·n(KMnO₄).",
+      "Tính số mol Fe²⁺ trong 10 mL Y, nhân 5 để ra số mol trong 50 mL Y (= 5 mL dung dịch gốc)."
+    ],
+    "solution": "<p><strong>Bước 1:</strong> Trong 10 mL dung dịch Y:<br>n(KMnO<sub>4</sub>) = 0,0088 × 0,02 = 1,76×10<sup>−4</sup> mol<br>Phương trình ion: 5Fe<sup>2+</sup> + MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> → 5Fe<sup>3+</sup> + Mn<sup>2+</sup> + 4H<sub>2</sub>O<br>⇒ n(Fe<sup>2+</sup> trong 10 mL Y) = 5 × 1,76×10<sup>−4</sup> = 8,8×10<sup>−4</sup> mol.</p><p><strong>Bước 2:</strong> Trong 50 mL dung dịch Y (= 5 mL dung dịch ban đầu):<br>n(FeSO<sub>4</sub>) = 5 × 8,8×10<sup>−4</sup> = 4,4×10<sup>−3</sup> mol.<br>⇒ a = 4,4×10<sup>−3</sup> / 0,005 = <strong>0,88 M</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q2",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Trong phòng thí nghiệm, một học sinh tiến hành xác định hàm lượng FeSO<sub>4</sub> trong mẫu dung dịch gồm FeSO<sub>4</sub> và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> theo các bước sau:</p><p><strong>Bước 1:</strong> Cho vào hai bình tam giác, mỗi bình 5,00 mL dung dịch mẫu, thêm dung dịch H<sub>2</sub>SO<sub>4</sub> dư làm môi trường.</p><p><strong>Bước 2:</strong> Chuẩn độ dung dịch trong hai bình tam giác trên bằng dung dịch KMnO<sub>4</sub> 0,02 M cần thể tích trung bình là 4,20 mL.</p><p>Nồng độ mol của FeSO<sub>4</sub> trong mẫu bằng <em>a</em>·10<sup>−2</sup> mol/L. Giá trị của <em>a</em> bằng bao nhiêu? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "answer": "8,4",
+    "tolerance": 0.1,
+    "unit": "",
+    "traps": [
+      "Quên chuyển về dạng a·10⁻² (nhập 0,084 thay vì 8,4)",
+      "Nhầm lẫn Fe₂(SO₄)₃ cũng phản ứng với KMnO₄"
+    ],
+    "hints": [
+      "Chỉ có Fe²⁺ phản ứng với MnO₄⁻; Fe³⁺ đã ở mức oxi hóa cao nhất nên không phản ứng.",
+      "C(FeSO₄) = 5·C(KMnO₄)·V(KMnO₄) / V(mẫu)."
+    ],
+    "solution": "<p>Chỉ có FeSO<sub>4</sub> phản ứng với KMnO<sub>4</sub> theo tỉ lệ mol 5 : 1.<br>n(FeSO<sub>4</sub> trong 5,00 mL) = 5 × 0,00420 × 0,02 = 4,2×10<sup>−4</sup> mol.<br>C<sub>M</sub>(FeSO<sub>4</sub>) = 4,2×10<sup>−4</sup> / 0,005 = 0,084 M = <strong>8,4</strong>·10<sup>−2</sup> mol/L.<br>⇒ a = <strong>8,4</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q3",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Chuẩn độ hàm lượng ion Fe<sup>2+</sup> trong môi trường acid (chứa trong bình tam giác) bằng dung dịch KMnO<sub>4</sub> đã biết nồng độ (chứa trên burette). Trong quá trình chuẩn độ, nếu dung dịch trên burette được thêm vào bình tam giác quá nhanh thì trong bình sẽ xuất hiện kết tủa nâu MnO<sub>2</sub> theo sơ đồ phản ứng:</p><p>MnO<sub>4</sub><sup>−</sup>(aq) + H<sup>+</sup>(aq) + Fe<sup>2+</sup>(aq) → MnO<sub>2</sub>(s) + Fe<sup>3+</sup>(aq) + H<sub>2</sub>O(l)</p><p>Giả sử một học sinh thao tác chuẩn độ sai, làm 55% lượng MnO<sub>4</sub><sup>−</sup> chuẩn độ chuyển thành MnO<sub>2</sub> (phần còn lại vẫn phản ứng tạo Mn<sup>2+</sup>), tổng lượng Fe<sup>2+</sup> bị oxi hóa là 2,4 mmol. Thể tích dung dịch KMnO<sub>4</sub> 0,02 M đã dùng tăng bao nhiêu mL so với khi chuẩn độ với thao tác phù hợp? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "6,77",
+    "tolerance": 0.02,
+    "unit": "mL",
+    "traps": [
+      "Nhầm số electron nhận của MnO₄⁻ → MnO₂ là 4e thay vì 3e",
+      "Tính thể tích KMnO₄ bị sai nhưng quên trừ đi thể tích chuẩn độ đúng"
+    ],
+    "hints": [
+      "Mn⁺⁷ → Mn⁺⁴ nhận 3e; Mn⁺⁷ → Mn⁺² nhận 5e.",
+      "Đặt tổng số mol KMnO₄ khi sai là x mmol: 3·(0,55x) + 5·(0,45x) = 2,4."
+    ],
+    "solution": "<p><strong>1. Khi chuẩn độ đúng (100% tạo Mn<sup>2+</sup>):</strong><br>n(KMnO<sub>4</sub>)<sub>đúng</sub> = 2,4 / 5 = 0,48 mmol ⇒ V<sub>đúng</sub> = 0,48 / 0,02 = 24,00 mL.</p><p><strong>2. Khi chuẩn độ sai (55% tạo MnO<sub>2</sub> nhận 3e; 45% tạo Mn<sup>2+</sup> nhận 5e):</strong><br>Bảo toàn electron: n(KMnO<sub>4</sub>)<sub>sai</sub> × (0,55 × 3 + 0,45 × 5) = 2,4<br>⇒ 3,9 · n(KMnO<sub>4</sub>)<sub>sai</sub> = 2,4 ⇒ n(KMnO<sub>4</sub>)<sub>sai</sub> = 2,4 / 3,9 ≈ 0,61538 mmol<br>⇒ V<sub>sai</sub> = 0,61538 / 0,02 ≈ 30,7692 mL.</p><p><strong>3. Độ tăng thể tích:</strong><br>ΔV = 30,7692 − 24,00 = <strong>6,77 mL</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q4",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Một mẫu chất có thành phần chính là muối Mohr có công thức hóa học là (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O. Hòa tan 0,2151 g mẫu chất trong dung dịch sulfuric acid loãng dư, thu được dung dịch có chứa cation Fe<sup>2+</sup>. Lượng Fe<sup>2+</sup> trong dung dịch này phản ứng vừa đủ với 5,40 mL dung dịch thuốc tím nồng độ 0,020 M (các chất và ion khác trong dung dịch không phản ứng với thuốc tím). Phần trăm khối lượng của (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O trong mẫu chất là bao nhiêu %? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
+    "answer": "98",
+    "tolerance": 1,
+    "unit": "%",
+    "traps": [
+      "Tính sai phân tử khối muối Mohr (quên 6H₂O, đúng là M = 392 g/mol)",
+      "Quên nhân hệ số 5 cho n(Fe²⁺)"
+    ],
+    "hints": [
+      "M((NH₄)₂SO₄·FeSO₄·6H₂O) = 132 + 152 + 6×18 = 392 g/mol.",
+      "n(muối Mohr) = n(Fe²⁺) = 5·n(KMnO₄)."
+    ],
+    "solution": "<p>n(KMnO<sub>4</sub>) = 0,00540 × 0,020 = 1,08×10<sup>−4</sup> mol.<br>n(muối Mohr) = n(Fe<sup>2+</sup>) = 5 × 1,08×10<sup>−4</sup> = 5,40×10<sup>−4</sup> mol.<br>m(muối Mohr) = 5,40×10<sup>−4</sup> × 392 = 0,21168 g.<br>%m = (0,21168 / 0,2151) × 100% = 98,41% ≈ <strong>98%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q5",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Khi bảo quản trong phòng thí nghiệm, muối Mohr FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O hút ẩm và bị oxi hóa một phần bởi O<sub>2</sub> trong không khí thành hỗn hợp X. Để xác định phần trăm khối lượng muối Mohr trong X, tiến hành hòa tan hoàn toàn 2,656 gam X trong nước rồi pha thành 100 mL dung dịch Y. Chuẩn độ 10 mL dung dịch Y (trong môi trường sulfuric acid loãng, dư) bằng dung dịch KMnO<sub>4</sub> nồng độ 0,012 M đến khi xuất hiện màu hồng nhạt thì dừng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần nữa. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 9,72 mL. Phần trăm khối lượng của muối Mohr trong X là <em>a</em>%. Tính giá trị của <em>a</em>. <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "answer": "86,1",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên nhân hệ số pha loãng 100/10 = 10 lần",
+      "Dùng sai phân tử khối muối Mohr"
+    ],
+    "hints": [
+      "Tính n(Fe²⁺) trong 10 mL Y = 5·n(KMnO₄), rồi nhân 10 để ra lượng trong 100 mL Y.",
+      "M(muối Mohr) = 392 g/mol."
+    ],
+    "solution": "<p>Trong 10 mL dung dịch Y: n(KMnO<sub>4</sub>) = 0,00972 × 0,012 = 1,1664×10<sup>−4</sup> mol.<br>⇒ n(Fe<sup>2+</sup> trong 100 mL Y) = 10 × 5 × 1,1664×10<sup>−4</sup> = 5,832×10<sup>−3</sup> mol.<br>m(muối Mohr) = 5,832×10<sup>−3</sup> × 392 = 2,286144 g.<br>⇒ a = (2,286144 / 2,656) × 100% = 86,075% ≈ <strong>86,1%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q6",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Để xác định hàm lượng của FeCO<sub>3</sub> trong quặng siderite, người ta làm như sau: Cân 0,300 g mẫu quặng, xử lí theo một quy trình thích hợp, thu được dung dịch FeSO<sub>4</sub> trong môi trường H<sub>2</sub>SO<sub>4</sub> loãng. Coi như dung dịch không chứa tạp chất tác dụng với KMnO<sub>4</sub>. Chuẩn độ dung dịch thu được bằng dung dịch KMnO<sub>4</sub> 0,02 M thì dùng hết 12,5 mL. Thành phần phần trăm theo khối lượng của FeCO<sub>3</sub> trong quặng là bao nhiêu %? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
+    "answer": "48",
+    "tolerance": 1,
+    "unit": "%",
+    "traps": [
+      "Tính %Fe thay vì %FeCO₃ (M = 116 g/mol)",
+      "Quên nhân hệ số 5"
+    ],
+    "hints": [
+      "n(FeCO₃) = n(FeSO₄) = 5·n(KMnO₄).",
+      "M(FeCO₃) = 56 + 60 = 116 g/mol."
+    ],
+    "solution": "<p>n(KMnO<sub>4</sub>) = 0,0125 × 0,02 = 2,5×10<sup>−4</sup> mol.<br>n(FeCO<sub>3</sub>) = 5 × 2,5×10<sup>−4</sup> = 1,25×10<sup>−3</sup> mol.<br>m(FeCO<sub>3</sub>) = 1,25×10<sup>−3</sup> × 116 = 0,145 g.<br>%m(FeCO<sub>3</sub>) = (0,145 / 0,300) × 100% = 48,33% ≈ <strong>48%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q7",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Trong quá trình bảo quản, muối FeSO<sub>4</sub>·7H<sub>2</sub>O thường bị oxi hóa bởi oxygen không khí tạo thành hỗn hợp X chứa các hợp chất của Fe(II) và Fe(III). Để xác định lượng Fe(II) bị oxi hóa, người ta hòa tan một lượng X trong dung dịch loãng chứa 0,05 mol H<sub>2</sub>SO<sub>4</sub>, thu được 100 mL dung dịch Y. Tiến hành hai thí nghiệm với Y:</p><p>• <strong>Thí nghiệm 1:</strong> Cho lượng dư dung dịch BaCl<sub>2</sub> vào 25 mL dung dịch Y, lọc kết tủa, sấy khô rồi đem cân thu được 4,66 gam chất rắn.</p><p>• <strong>Thí nghiệm 2:</strong> Thêm dung dịch H<sub>2</sub>SO<sub>4</sub> (loãng, dư) vào 25 mL dung dịch Y, thu được dung dịch Z. Chuẩn độ dung dịch Z bằng dung dịch chuẩn KMnO<sub>4</sub> 0,1 M đến khi bắt đầu xuất hiện màu hồng (tồn tại khoảng 20 giây) thì hết 13,5 mL.</p><p>Phần trăm Fe(II) đã bị oxi hóa trong không khí bằng bao nhiêu %? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
+    "answer": "10",
+    "tolerance": 0.5,
+    "unit": "%",
+    "traps": [
+      "Quên trừ 0,05 mol SO₄²⁻ từ H₂SO₄ thêm vào khi tính tổng mol Fe ban đầu",
+      "Tính % Fe(II) còn lại (90%) thay vì % đã bị oxi hóa (10%)"
+    ],
+    "hints": [
+      "Trong muối FeSO₄·7H₂O ban đầu, n(Fe tổng) = n(SO₄²⁻ trong X) = n(BaSO₄ tổng) − n(H₂SO₄ thêm vào).",
+      "Nhớ quy đổi cả hai thí nghiệm từ 25 mL lên 100 mL (×4)."
+    ],
+    "solution": "<p><strong>Thí nghiệm 1 (quy về 100 mL Y):</strong><br>n(BaSO<sub>4</sub>) = 4 × (4,66 / 233) = 0,08 mol.<br>Do toàn bộ Fe ban đầu đều ở dạng FeSO<sub>4</sub>·7H<sub>2</sub>O (tỉ lệ Fe : SO<sub>4</sub><sup>2−</sup> = 1 : 1), nên:<br>n(Fe<sub>tổng</sub>) = n(SO<sub>4</sub><sup>2−</sup> trong X) = 0,08 − 0,05 = 0,03 mol.</p><p><strong>Thí nghiệm 2 (quy về 100 mL Y):</strong><br>n(Fe<sup>2+</sup> còn lại) = 4 × 5 × (0,0135 × 0,1) = 0,027 mol.</p><p><strong>Phần trăm Fe(II) đã bị oxi hóa:</strong><br>%Fe(II)<sub>oxi hóa</sub> = [(0,03 − 0,027) / 0,03] × 100% = <strong>10%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q8",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Trong quá trình bảo quản, một mẫu muối FeSO<sub>4</sub>·7H<sub>2</sub>O bị oxi hóa bởi oxygen không khí tạo thành hỗn hợp X chứa các hợp chất của Fe(II) và Fe(III). Hòa tan toàn bộ X trong dung dịch loãng chứa 0,035 mol H<sub>2</sub>SO<sub>4</sub>, thu được 100 mL dung dịch Y. Tiến hành hai thí nghiệm với Y:</p><p>• <strong>Thí nghiệm 1:</strong> Cho lượng dư dung dịch BaCl<sub>2</sub> vào 20 mL dung dịch Y, thu được 2,33 gam kết tủa.</p><p>• <strong>Thí nghiệm 2:</strong> Thêm dung dịch H<sub>2</sub>SO<sub>4</sub> loãng vào 20 mL dung dịch Y, thu được dung dịch Z. Nhỏ từ từ dung dịch KMnO<sub>4</sub> 0,03 M vào Z đến khi phản ứng vừa đủ thì hết 18 mL.</p><p>Từ kết quả các thí nghiệm, tính toán thấy có <em>a</em> phần trăm số mol Fe(II) đã bị oxi hóa trong không khí. Giá trị của <em>a</em> là bao nhiêu? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
+    "answer": "10",
+    "tolerance": 0.5,
+    "unit": "%",
+    "traps": [
+      "Quên nhân hệ số 100/20 = 5 lần cho cả hai thí nghiệm",
+      "Quên trừ 0,035 mol H₂SO₄ khi tìm tổng mol SO₄²⁻ từ muối"
+    ],
+    "hints": [
+      "n(Fe ban đầu) = n(SO₄²⁻ trong X) = 5·n(BaSO₄) − 0,035.",
+      "n(Fe²⁺ còn lại) = 5 × 5·n(KMnO₄)."
+    ],
+    "solution": "<p><strong>Thí nghiệm 1 (quy về 100 mL Y):</strong><br>n(SO<sub>4</sub><sup>2−</sup> tổng) = 5 × (2,33 / 233) = 0,05 mol.<br>⇒ n(Fe<sub>tổng</sub>) = 0,05 − 0,035 = 0,015 mol.</p><p><strong>Thí nghiệm 2 (quy về 100 mL Y):</strong><br>n(Fe<sup>2+</sup> còn lại) = 5 × 5 × (0,018 × 0,03) = 0,0135 mol.</p><p>⇒ a = [(0,015 − 0,0135) / 0,015] × 100% = <strong>10%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q11",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Trong công nghiệp, KMnO<sub>4</sub> được điều chế từ quặng pyrolusite (thành phần chính là MnO<sub>2</sub>). Trong phòng thí nghiệm, một học sinh tiến hành thí nghiệm theo các bước sau:</p><p><strong>Bước 1:</strong> Đun nóng hỗn hợp gồm KClO<sub>3</sub>, KOH và 3,00 gam MnO<sub>2</sub> trong chén nickel trơ:<br>3MnO<sub>2</sub> + KClO<sub>3</sub> + 6KOH → 3K<sub>2</sub>MnO<sub>4</sub> + KCl + 3H<sub>2</sub>O (1)</p><p><strong>Bước 2:</strong> Để nguội, hòa tan bằng nước, lọc lấy dung dịch rồi sục khí Cl<sub>2</sub> dư:<br>2K<sub>2</sub>MnO<sub>4</sub> + Cl<sub>2</sub> → 2KMnO<sub>4</sub> + 2KCl (2)</p><p><strong>Bước 3:</strong> Làm lạnh kết tinh, lọc, sấy khô thu được 3,33 gam sản phẩm X gồm KMnO<sub>4</sub> có lẫn một lượng nhỏ KCl.</p><p><strong>Bước 4:</strong> Hòa tan 0,16 gam X vào nước và định mức thành 50 mL dung dịch Y. Chuyển Y lên burette để chuẩn độ 10,0 mL dung dịch H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 0,05 M (đun nóng, môi trường H<sub>2</sub>SO<sub>4</sub>) thì cần vừa đủ 10,1 mL dung dịch Y theo phản ứng:<br>5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2KMnO<sub>4</sub> + 3H<sub>2</sub>SO<sub>4</sub> → 10CO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 8H<sub>2</sub>O (3)</p><p>Hiệu suất quá trình tổng hợp KMnO<sub>4</sub> và độ tinh khiết của KMnO<sub>4</sub> trong X lần lượt là <em>x</em>% và <em>y</em>% (<em>x</em>, <em>y</em> đều làm tròn đến hàng đơn vị). Hãy xác định bộ số <em>xy</em> gồm bốn chữ số.</p>",
+    "answer": "6098",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Viết ngược thứ tự yx (9860) thay vì xy (6098)",
+      "Quên nhân hệ số pha loãng 50 / 10,1 khi tính KMnO₄ trong 0,16 g X"
+    ],
+    "hints": [
+      "Tính độ tinh khiết y% trước từ bước 4: n(KMnO₄ trong 10,1 mL Y) = (2/5)·n(H₂C₂O₄).",
+      "Tính tổng mol KMnO₄ trong 3,33 g X rồi chia cho n(MnO₂ ban đầu) để ra hiệu suất x%."
+    ],
+    "solution": "<p><strong>1. Độ tinh khiết y% của KMnO<sub>4</sub> trong X:</strong><br>n(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = 0,010 × 0,05 = 5×10<sup>−4</sup> mol.<br>n(KMnO<sub>4</sub> trong 10,1 mL Y) = (2/5) × 5×10<sup>−4</sup> = 2×10<sup>−4</sup> mol.<br>n(KMnO<sub>4</sub> trong 50 mL Y = 0,16 g X) = 2×10<sup>−4</sup> × (50 / 10,1) = 9,901×10<sup>−4</sup> mol.<br>m(KMnO<sub>4</sub>) = 9,901×10<sup>−4</sup> × 158 = 0,15644 g.<br>⇒ y = (0,15644 / 0,16) × 100% = 97,77% ≈ <strong>98</strong>.</p><p><strong>2. Hiệu suất tổng hợp x%:</strong><br>n(KMnO<sub>4</sub> trong 3,33 g X) = 9,901×10<sup>−4</sup> × (3,33 / 0,16) = 0,020606 mol.<br>n(MnO<sub>2</sub> ban đầu) = 3,00 / 87 = 0,034483 mol.<br>⇒ x = (0,020606 / 0,034483) × 100% = 59,76% ≈ <strong>60</strong>.</p><p>Vậy bộ số xy là <strong>6098</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q12",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Mùn là loại vật chất hữu cơ phức tạp trong đất, độ màu mỡ của đất phụ thuộc vào hàm lượng mùn trong đất. Xác định carbon trong đất để tính hàm lượng mùn theo phương pháp Tiurin như sau:</p><p><strong>Bước 1:</strong> Cân 0,35 gam một mẫu đất khô rồi cho phản ứng với 11,7 mL dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,1 M trong H<sub>2</sub>SO<sub>4</sub> loãng, dư, đun nóng (biết có 90% lượng carbon bị oxi hóa ở phản ứng này) thu được dung dịch X:<br>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + C + H<sub>2</sub>SO<sub>4</sub> → K<sub>2</sub>SO<sub>4</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O (1)</p><p><strong>Bước 2:</strong> Chuẩn độ dung dịch X bằng dung dịch FeSO<sub>4</sub> 0,1221 M trong H<sub>2</sub>SO<sub>4</sub> loãng với chỉ thị thích hợp thì dùng hết 18,7 mL:<br>K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + FeSO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> → Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O (2)</p><p>Theo phương pháp Tiurin, khối lượng mùn trong đất bằng khối lượng carbon nhân với hệ số 1,724. Hàm lượng mùn trong đất là <em>a</em>% khối lượng. Giá trị của <em>a</em> bằng bao nhiêu? <em>(Không làm tròn trung gian, kết quả cuối làm tròn đến hàng phần mười)</em></p>",
+    "answer": "7,8",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên chia cho 0,90 (vì chỉ 90% lượng carbon bị oxi hóa)",
+      "Quên nhân hệ số 1,724 để đổi từ %C sang %mùn"
+    ],
+    "hints": [
+      "Dùng bảo toàn electron cho toàn bộ quá trình: 6·n(K₂Cr₂O₇ ban đầu) = 4·n(C bị oxi hóa) + 1·n(FeSO₄).",
+      "Sau khi tìm n(C bị oxi hóa), chia cho 0,90 để ra tổng n(C) trong đất."
+    ],
+    "solution": "<p>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> ban đầu) = 0,0117 × 0,1 = 1,17×10<sup>−3</sup> mol.<br>n(FeSO<sub>4</sub>) = 0,0187 × 0,1221 = 2,28327×10<sup>−3</sup> mol.<br>Bảo toàn electron (Cr<sup>+6</sup> → Cr<sup>+3</sup> nhận 6e/phân tử K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>; C<sup>0</sup> → C<sup>+4</sup> nhường 4e; Fe<sup>2+</sup> → Fe<sup>3+</sup> nhường 1e):<br>6 × 1,17×10<sup>−3</sup> = 4·n(C<sub>pư</sub>) + 2,28327×10<sup>−3</sup><br>⇒ n(C<sub>pư</sub>) = (7,02×10<sup>−3</sup> − 2,28327×10<sup>−3</sup>) / 4 = 1,1841825×10<sup>−3</sup> mol.<br>Do chỉ 90% C bị oxi hóa ⇒ n(C<sub>tổng</sub>) = 1,1841825×10<sup>−3</sup> / 0,9 = 1,315758×10<sup>−3</sup> mol.<br>m(mùn) = 1,315758×10<sup>−3</sup> × 12 × 1,724 = 0,0272204 g.<br>⇒ a = (0,0272204 / 0,35) × 100% = 7,777% ≈ <strong>7,8%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q15",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Một viên thực phẩm chức năng có khối lượng 200 mg chứa nguyên tố sắt (iron) ở dạng muối Fe(II) cùng một số chất khác. Kết quả kiểm nghiệm thấy lượng Fe(II) trong viên này phản ứng vừa đủ với 8,5 mL dung dịch KMnO<sub>4</sub> 0,04 M. Phần trăm khối lượng của nguyên tố sắt trong viên thực phẩm chức năng trên là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "answer": "47,6",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Nhầm đơn vị mg với g khi tính phần trăm",
+      "Quên nhân hệ số 5"
+    ],
+    "hints": [
+      "n(Fe²⁺) = 5·n(KMnO₄) (đổi sang mmol để tính thẳng m(Fe) theo mg)."
+    ],
+    "solution": "<p>n(KMnO<sub>4</sub>) = 8,5 × 0,04 = 0,34 mmol.<br>n(Fe<sup>2+</sup>) = 5 × 0,34 = 1,70 mmol.<br>m(Fe) = 1,70 × 56 = 95,2 mg.<br>%m(Fe) = (95,2 / 200) × 100% = <strong>47,6%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q16",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Siderite là một khoáng vật quan trọng có thành phần chính là FeCO<sub>3</sub>. Để xác định hàm lượng sắt trong quặng, người ta tiến hành:</p><p><strong>Bước 1:</strong> Cân chính xác 1,095 gam mẫu quặng siderite đã nghiền mịn cho vào cốc thủy tinh 100 mL.</p><p><strong>Bước 2:</strong> Thêm 50 mL dung dịch H<sub>2</sub>SO<sub>4</sub> loãng, đun nhẹ hòa tan quặng và đuổi khí CO<sub>2</sub>. Lọc bỏ phần không tan rồi định mức thành 100 mL dung dịch.</p><p><strong>Bước 3:</strong> Hút chính xác 10,00 mL dung dịch sau định mức vào bình tam giác, thêm 2 mL H<sub>2</sub>SO<sub>4</sub> loãng và 10 giọt H<sub>3</sub>PO<sub>4</sub> (để che màu vàng của Fe<sup>3+</sup>). Đun nóng đến 60 °C, chuẩn độ bằng dung dịch KMnO<sub>4</sub> 0,015 M đến khi xuất hiện màu hồng nhạt bền trong 10 giây. Lặp lại thêm 2 lần, thể tích trung bình của KMnO<sub>4</sub> sau 3 lần chuẩn độ là 10,06 mL.</p><p>Phần trăm khối lượng sắt trong quặng siderite là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "answer": "38,6",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Tính %FeCO₃ thay vì %Fe như đề hỏi",
+      "Quên nhân hệ số pha loãng 100/10 = 10"
+    ],
+    "hints": [
+      "Đề hỏi phần trăm khối lượng NGUYÊN TỐ SẮT (M = 56), không phải FeCO₃.",
+      "n(Fe tổng) = 10 × 5·n(KMnO₄)."
+    ],
+    "solution": "<p>n(KMnO<sub>4</sub>) = 0,01006 × 0,015 = 1,509×10<sup>−4</sup> mol.<br>n(Fe trong 100 mL) = 10 × 5 × 1,509×10<sup>−4</sup> = 7,545×10<sup>−3</sup> mol.<br>m(Fe) = 7,545×10<sup>−3</sup> × 56 = 0,42252 g.<br>%m(Fe) = (0,42252 / 1,095) × 100% = 38,586% ≈ <strong>38,6%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q17",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Đem 9,8 gam ammonium iron(II) sulfate hexahydrate, FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O hòa tan vào nước cất và định mức thành 250 mL cùng với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng. Tiến hành chuẩn độ 25 mL dung dịch này với dung dịch KMnO<sub>4</sub> chưa rõ nồng độ, thể tích trung bình 3 lần chuẩn độ là 24,65 mL. Nồng độ mol/L của dung dịch KMnO<sub>4</sub> là bao nhiêu M? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "0,02",
+    "tolerance": 0.005,
+    "unit": "M",
+    "traps": [
+      "Quên chia 10 khi lấy 25 mL từ 250 mL",
+      "Quên chia 5 cho tỉ lệ KMnO₄ : Fe²⁺ = 1 : 5"
+    ],
+    "hints": [
+      "M(muối Mohr) = 392 g/mol ⇒ n(muối Mohr tổng) = 9,8 / 392 = 0,025 mol.",
+      "Trong 25 mL có 0,0025 mol Fe²⁺ ⇒ n(KMnO₄) = 0,0005 mol."
+    ],
+    "solution": "<p>n(muối Mohr trong 250 mL) = 9,8 / 392 = 0,025 mol.<br>⇒ n(Fe<sup>2+</sup> trong 25 mL) = 0,025 × (25 / 250) = 2,5×10<sup>−3</sup> mol.<br>n(KMnO<sub>4</sub>) = 2,5×10<sup>−3</sup> / 5 = 5×10<sup>−4</sup> mol.<br>C<sub>M</sub>(KMnO<sub>4</sub>) = 5×10<sup>−4</sup> / 0,02465 = 0,02028 M ≈ <strong>0,02 M</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q18",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Đem 39,2 gam mẫu muối Mohr chứa tạp chất hòa tan trong bình định mức 250 mL, thêm dung dịch H<sub>2</sub>SO<sub>4</sub> loãng rồi định mức đến vạch. Dùng pipette lấy 25 mL cho vào bình tam giác và chuẩn độ 3 lần với dung dịch KMnO<sub>4</sub> 0,05 M, thể tích trung bình 3 lần chuẩn độ là 22,5 mL. Phần trăm khối lượng ammonium iron(II) sulfate hexahydrate trong mẫu muối Mohr là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "answer": "56,3",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên nhân 10 khi quy từ 25 mL về 250 mL",
+      "Làm tròn sai 56,25% thành 56,2% (quy tắc làm tròn nửa lên là 56,3%)"
+    ],
+    "hints": [
+      "n(Fe²⁺ trong 250 mL) = 10 × 5·n(KMnO₄).",
+      "M(muối Mohr) = 392 g/mol."
+    ],
+    "solution": "<p>n(KMnO<sub>4</sub>) = 0,0225 × 0,05 = 1,125×10<sup>−3</sup> mol.<br>n(muối Mohr trong 250 mL) = 10 × 5 × 1,125×10<sup>−3</sup> = 0,05625 mol.<br>m(muối Mohr) = 0,05625 × 392 = 22,05 g.<br>%m = (22,05 / 39,2) × 100% = 56,25% ≈ <strong>56,3%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q19",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O. Để xác định độ tinh khiết của một loại muối Mohr (chỉ gồm muối kép ngậm nước và tạp chất trơ), một học sinh cân chính xác 9,81 gam muối Mohr, pha thành 200 mL dung dịch X. Lấy chính xác 10 mL dung dịch X, thêm 10 mL H<sub>2</sub>SO<sub>4</sub> 10% được dung dịch Y rồi chuẩn độ bằng KMnO<sub>4</sub> 0,02 M qua 3 lần:</p><table class='data-table'><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO4</sub> (mL)</td><td>12,5</td><td>12,0</td><td>12,2</td></tr></table><p>Độ tinh khiết (% khối lượng (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O) của mẫu muối Mohr là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "answer": "97,8",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Làm tròn V trung bình quá sớm (12,2 mL thay vì 36,7/3 mL)",
+      "Quên hệ số pha loãng 200/10 = 20"
+    ],
+    "hints": [
+      "V_tb = (12,5 + 12,0 + 12,2) / 3 = 36,7 / 3 mL.",
+      "n(muối Mohr trong 200 mL) = 20 × 5·n(KMnO₄)."
+    ],
+    "solution": "<p>V<sub>tb</sub>(KMnO<sub>4</sub>) = (12,5 + 12,0 + 12,2) / 3 = 12,2333 mL.<br>n(muối Mohr trong 200 mL) = 20 × 5 × (12,2333×10<sup>−3</sup> × 0,02) = 0,0244667 mol.<br>m(muối Mohr) = 0,0244667 × 392 = 9,5909 g.<br>%m = (9,5909 / 9,81) × 100% = 97,767% ≈ <strong>97,8%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q20",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Khi bảo quản trong phòng thí nghiệm, muối Mohr FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O hút ẩm và bị oxi hóa một phần bởi O<sub>2</sub> thành hỗn hợp X. Cân chính xác 3,0 gam X, hòa tan và định mức thành 100 mL dung dịch Y. Lấy 10,00 mL dung dịch Y thêm 5 mL H<sub>2</sub>SO<sub>4</sub> 1 M rồi chuẩn độ bằng KMnO<sub>4</sub> 0,015 M qua 3 lần thu được kết quả:</p><table class='data-table'><tr><th>Thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO4</sub> (mL)</td><td>9,4</td><td>9,2</td><td>9,3</td></tr></table><p>Phần trăm khối lượng của muối Mohr trong X là <em>a</em>%. Tính giá trị của <em>a</em>. <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "answer": "91,1",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên nhân hệ số 100/10 = 10",
+      "Quên hệ số 5 trong bảo toàn electron"
+    ],
+    "hints": [
+      "V_tb = (9,4 + 9,2 + 9,3) / 3 = 9,3 mL.",
+      "m(muối Mohr) = 10 × 5 × 0,0093 × 0,015 × 392."
+    ],
+    "solution": "<p>V<sub>tb</sub>(KMnO<sub>4</sub>) = (9,4 + 9,2 + 9,3) / 3 = 9,3 mL.<br>n(muối Mohr trong 100 mL) = 10 × 5 × (0,0093 × 0,015) = 6,975×10<sup>−3</sup> mol.<br>m(muối Mohr) = 6,975×10<sup>−3</sup> × 392 = 2,7342 g.<br>⇒ a = (2,7342 / 3,0) × 100% = 91,14% ≈ <strong>91,1%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q21",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Để xác định hàm lượng của FeCO<sub>3</sub> trong quặng siderite, người ta cân 0,6 gam mẫu quặng, chế hóa theo quy trình hợp lí thu được dung dịch FeSO<sub>4</sub> trong môi trường H<sub>2</sub>SO<sub>4</sub> loãng. Chuẩn độ dung dịch thu được bằng dung dịch chuẩn KMnO<sub>4</sub> 0,025 M thì dùng vừa hết 25,2 mL. Phần trăm theo khối lượng của FeCO<sub>3</sub> trong quặng là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "answer": "60,9",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Nhầm M(FeCO₃) = 116 với M(Fe) = 56",
+      "Quên nhân hệ số 5"
+    ],
+    "hints": [
+      "n(FeCO₃) = 5·n(KMnO₄) = 5 × 0,0252 × 0,025."
+    ],
+    "solution": "<p>n(KMnO<sub>4</sub>) = 0,0252 × 0,025 = 6,3×10<sup>−4</sup> mol.<br>n(FeCO<sub>3</sub>) = 5 × 6,3×10<sup>−4</sup> = 3,15×10<sup>−3</sup> mol.<br>m(FeCO<sub>3</sub>) = 3,15×10<sup>−3</sup> × 116 = 0,3654 g.<br>%m(FeCO<sub>3</sub>) = (0,3654 / 0,6) × 100% = <strong>60,9%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q22",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Một kim loại M là kim loại phổ biến nhất trong số tất cả các kim loại chuyển tiếp, chiếm khoảng 5% khối lượng vỏ Trái Đất, tồn tại chủ yếu ở dạng oxide và muối. Một học sinh tiến hành hai thí nghiệm:</p><p>• <strong>Thí nghiệm 1:</strong> Nung nóng MCO<sub>3</sub> trong khí quyển nitrogen tới phản ứng hoàn toàn, thu được chất rắn có khối lượng giảm 37,93% so với ban đầu.</p><p>• <strong>Thí nghiệm 2:</strong> Cho 0,75 gam mẫu quặng chứa MCO<sub>3</sub> và tạp chất (SiO<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>, CaCO<sub>3</sub>, MgCO<sub>3</sub>) tác dụng với dung dịch H<sub>2</sub>SO<sub>4</sub> 20% dư. Lọc bỏ SiO<sub>2</sub> không tan, thu phần nước lọc định mức thành 50 mL. Chuẩn độ 10,0 mL dung dịch ở bình định mức bằng KMnO<sub>4</sub> 0,02 M trong H<sub>2</sub>SO<sub>4</sub> loãng dư đến khi xuất hiện màu hồng nhạt thì hết 11,80 mL.</p><p>Hàm lượng phần trăm của MCO<sub>3</sub> trong mẫu quặng là <em>a</em>%. Giá trị của <em>a</em> bằng bao nhiêu? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
+    "answer": "91",
+    "tolerance": 1,
+    "unit": "%",
+    "traps": [
+      "Quên nhân hệ số pha loãng 50/10 = 5 lần",
+      "Cho rằng CaCO₃ hay MgCO₃ cũng làm mất màu KMnO₄"
+    ],
+    "hints": [
+      "Từ TN1: MCO₃ → MO + CO₂, %m giảm = 44 / (M + 60) = 0,3793 ⇒ M = 56 (Fe).",
+      "Trong dung dịch chỉ có Fe²⁺ phản ứng với KMnO₄."
+    ],
+    "solution": "<p><strong>Thí nghiệm 1:</strong> MCO<sub>3</sub> → MO + CO<sub>2</sub>↑.<br>Phần trăm khối lượng giảm = 44 / (M + 60) = 0,3793 ⇒ M ≈ 56 (Fe). Vậy muối là FeCO<sub>3</sub>.</p><p><strong>Thí nghiệm 2:</strong> Các tạp chất tạo Al<sup>3+</sup>, Ca<sup>2+</sup>, Mg<sup>2+</sup> đều không phản ứng với KMnO<sub>4</sub>.<br>n(FeCO<sub>3</sub> trong 50 mL) = 5 × 5 × (0,01180 × 0,02) = 5,9×10<sup>−3</sup> mol.<br>m(FeCO<sub>3</sub>) = 5,9×10<sup>−3</sup> × 116 = 0,6844 g.<br>⇒ a = (0,6844 / 0,75) × 100% = 91,25% ≈ <strong>91%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q23",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Trong phòng thí nghiệm, một học sinh điều chế K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> từ 1,5 gam Cr<sub>2</sub>O<sub>3</sub> theo các bước sau:</p><p><strong>Bước 1:</strong> Đun nóng hỗn hợp KNO<sub>3</sub>, KOH và 1,5 gam Cr<sub>2</sub>O<sub>3</sub>:<br>Cr<sub>2</sub>O<sub>3</sub> + 3KNO<sub>3</sub> + 4KOH → 2K<sub>2</sub>CrO<sub>4</sub> + 3KNO<sub>2</sub> + 2H<sub>2</sub>O (1)</p><p><strong>Bước 2:</strong> Hòa tan, lọc lấy dung dịch và acid hóa bằng H<sub>2</sub>SO<sub>4</sub> 20%:<br>2K<sub>2</sub>CrO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> → K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O (2)</p><p><strong>Bước 3:</strong> Kết tinh, lọc, sấy khô thu được 2,21 gam sản phẩm X gồm K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> lẫn một lượng nhỏ K<sub>2</sub>SO<sub>4</sub>.</p><p><strong>Bước 4:</strong> Hòa tan 0,20 gam X thành 50 mL dung dịch Y. Chuyển Y lên burette để chuẩn độ 10,0 mL dung dịch FeSO<sub>4</sub> 0,1 M (chỉ thị diphenylamine) thì cần vừa đủ 12,60 mL dung dịch Y theo phản ứng:<br>6FeSO<sub>4</sub> + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + 7H<sub>2</sub>SO<sub>4</sub> → 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 7H<sub>2</sub>O (3)</p><p>Hiệu suất quá trình tổng hợp K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> và độ tinh khiết của K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong X lần lượt là <em>x</em>% và <em>y</em>% (<em>x</em>, <em>y</em> đều làm tròn đến số nguyên có hai chữ số). Xác định bộ số <em>xy</em> gồm bốn chữ số.</p>",
+    "answer": "7497",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Viết ngược thứ tự yx (9774) thay vì xy (7497)",
+      "Nhầm tỉ lệ mol Cr₂O₃ : K₂Cr₂O₇ là 1 : 2 thay vì 1 : 1"
+    ],
+    "hints": [
+      "Tính độ tinh khiết y% từ Bước 4: n(K₂Cr₂O₇ trong 12,60 mL Y) = (1/6)·n(FeSO₄).",
+      "Bảo toàn nguyên tố Cr: 1 mol Cr₂O₃ tạo tối đa 1 mol K₂Cr₂O₇."
+    ],
+    "solution": "<p><strong>1. Độ tinh khiết y% trong X:</strong><br>n(FeSO<sub>4</sub>) = 0,010 × 0,1 = 10<sup>−3</sup> mol.<br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong 12,60 mL Y) = 10<sup>−3</sup> / 6 mol.<br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong 50 mL Y = 0,20 g X) = (10<sup>−3</sup> / 6) × (50 / 12,60) = 6,6138×10<sup>−4</sup> mol.<br>m(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 6,6138×10<sup>−4</sup> × 294 = 0,19444 g.<br>⇒ y = (0,19444 / 0,20) × 100% = 97,22% ≈ <strong>97</strong>.</p><p><strong>2. Hiệu suất tổng hợp x%:</strong><br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong 2,21 g X) = 6,6138×10<sup>−4</sup> × (2,21 / 0,20) = 7,3082×10<sup>−3</sup> mol.<br>n(Cr<sub>2</sub>O<sub>3</sub> ban đầu) = 1,5 / 152 = 9,8684×10<sup>−3</sup> mol.<br>⇒ x = (7,3082×10<sup>−3</sup> / 9,8684×10<sup>−3</sup>) × 100% = 74,06% ≈ <strong>74</strong>.</p><p>Vậy bộ số xy là <strong>7497</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q24",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Thuốc tím dễ bị phân hủy khi bảo quản nên trước khi sử dụng cần xác định lại nồng độ bằng cách chuẩn độ với dung dịch H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>:</p><p><strong>Bước 1:</strong> Cân chính xác lượng oxalic acid ngậm nước (H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O, M = 126,07) để pha chế được 100 mL dung dịch H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> có nồng độ chuẩn 0,05 M.</p><p><strong>Bước 2:</strong> Dùng pipette hút 5 mL dung dịch H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> vừa pha cho vào bình tam giác. Chuẩn độ bằng dung dịch KMnO<sub>4</sub> nồng độ <em>a</em>·10<sup>−2</sup> mol/L (trong môi trường acid, đun nóng) đến khi xuất hiện màu hồng nhạt bền khoảng 10 giây thì vừa hết 5,1 mL.</p><p>Giá trị của <em>a</em> là bao nhiêu? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "1,96",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Nhầm tỉ lệ mol H₂C₂O₄ : KMnO₄ là 5 : 1 thay vì 5 : 2",
+      "Quên chuyển sang dạng a·10⁻²"
+    ],
+    "hints": [
+      "5H₂C₂O₄ + 2KMnO₄ + 3H₂SO₄ → 10CO₂ + K₂SO₄ + 2MnSO₄ + 8H₂O.",
+      "n(KMnO₄) = (2/5)·n(H₂C₂O₄)."
+    ],
+    "solution": "<p>Phương trình phản ứng: 5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2KMnO<sub>4</sub> + 3H<sub>2</sub>SO<sub>4</sub> → 10CO<sub>2</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 8H<sub>2</sub>O.<br>n(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) = 0,005 × 0,05 = 2,5×10<sup>−4</sup> mol.<br>n(KMnO<sub>4</sub>) = (2/5) × 2,5×10<sup>−4</sup> = 10<sup>−4</sup> mol.<br>C<sub>M</sub>(KMnO<sub>4</sub>) = 10<sup>−4</sup> / 0,0051 = 0,019608 M = <strong>1,96</strong>·10<sup>−2</sup> mol/L.<br>⇒ a = <strong>1,96</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q25",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Ion Ca<sup>2+</sup> cần thiết cho máu của người hoạt động bình thường. Để xác định nồng độ ion calcium, người ta lấy mẫu máu, kết tủa Ca<sup>2+</sup> dưới dạng calcium oxalate (CaC<sub>2</sub>O<sub>4</sub>) rồi cho tác dụng với KMnO<sub>4</sub> trong môi trường acid theo sơ đồ:</p><p>CaC<sub>2</sub>O<sub>4</sub> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> → CaSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + MnSO<sub>4</sub> + H<sub>2</sub>O + CO<sub>2</sub></p><p>Giả sử CaC<sub>2</sub>O<sub>4</sub> kết tủa từ 1 mL mẫu máu tác dụng vừa hết với 2,05 mL dung dịch KMnO<sub>4</sub> 4,88×10<sup>−4</sup> M. Xác định nồng độ ion calcium trong máu người đó theo đơn vị mg Ca<sup>2+</sup>/100 mL mẫu. <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
+    "answer": "10",
+    "tolerance": 0.5,
+    "unit": "mg/100 mL",
+    "traps": [
+      "Quên quy đổi từ 1 mL mẫu lên 100 mL mẫu",
+      "Nhầm tỉ lệ 5CaC₂O₄ : 2KMnO₄"
+    ],
+    "hints": [
+      "5CaC₂O₄ + 2KMnO₄ + 8H₂SO₄ → 5CaSO₄ + K₂SO₄ + 2MnSO₄ + 8H₂O + 10CO₂.",
+      "n(Ca²⁺ trong 1 mL) = (5/2)·n(KMnO₄), sau đó nhân 100 để ra 100 mL."
+    ],
+    "solution": "<p>n(KMnO<sub>4</sub>) = 2,05×10<sup>−3</sup> × 4,88×10<sup>−4</sup> = 1,0004×10<sup>−6</sup> mol.<br>Theo PTHH: n(Ca<sup>2+</sup> trong 1 mL) = n(CaC<sub>2</sub>O<sub>4</sub>) = (5/2) × 1,0004×10<sup>−6</sup> = 2,501×10<sup>−6</sup> mol.<br>Trong 100 mL mẫu máu:<br>m(Ca<sup>2+</sup>) = 100 × 2,501×10<sup>−6</sup> × 40 × 1000 = 10,004 mg ≈ <strong>10 mg/100 mL</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q26",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Để xác định hàm lượng ethanol trong máu người lái xe, người ta chuẩn độ ethanol bằng K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub>. Khi đó Cr<sup>+6</sup> bị khử thành Cr<sup>+3</sup>, còn ethanol (C<sub>2</sub>H<sub>5</sub>OH) bị oxi hóa thành acetaldehyde (CH<sub>3</sub>CHO). Khi chuẩn độ 45 gam huyết tương máu của một lái xe cần dùng 20 mL dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> 0,02 M (giả sử chỉ có ethanol tác dụng với K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>). Tính phần trăm theo khối lượng của ethanol trong mẫu huyết tương đó? <em>(Làm tròn kết quả đến hàng phần nghìn)</em></p>",
+    "answer": "0,123",
+    "tolerance": 0.002,
+    "unit": "%",
+    "traps": [
+      "Nhầm ethanol oxi hóa lên CH₃COOH (4e) thay vì CH₃CHO (2e) như đề bài cho",
+      "Quên nhân hệ số 3 cho n(C₂H₅OH)"
+    ],
+    "hints": [
+      "C₂H₅OH → CH₃CHO + 2H⁺ + 2e (nhường 2e); Cr₂O₇²⁻ nhận 6e ⇒ 3C₂H₅OH : 1K₂Cr₂O₇."
+    ],
+    "solution": "<p>Phương trình ion: 3C<sub>2</sub>H<sub>5</sub>OH + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 8H<sup>+</sup> → 3CH<sub>3</sub>CHO + 2Cr<sup>3+</sup> + 7H<sub>2</sub>O.<br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 0,020 × 0,02 = 4×10<sup>−4</sup> mol.<br>n(C<sub>2</sub>H<sub>5</sub>OH) = 3 × 4×10<sup>−4</sup> = 1,2×10<sup>−3</sup> mol.<br>m(C<sub>2</sub>H<sub>5</sub>OH) = 1,2×10<sup>−3</sup> × 46 = 0,0552 g.<br>%m = (0,0552 / 45) × 100% = 0,12267% ≈ <strong>0,123%</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q27",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Thép thường (thép carbon) là hợp kim của Fe và C (≤ 2%). Để xác định hàm lượng Fe trong một mẫu thép chứa Fe, C và Si, người ta cân 10,00 gam mẫu thép cho vào 200 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M đến khi phản ứng hoàn toàn thu được 200,0 mL dung dịch X. Lấy 10,0 mL dung dịch X vào cốc thủy tinh, thêm tiếp H<sub>2</sub>SO<sub>4</sub> 1 M (dư) rồi chuẩn độ bằng KMnO<sub>4</sub> 0,1 M qua 3 lần thu được:</p><table class='data-table'><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO4</sub> (mL)</td><td>17,6</td><td>17,4</td><td>17,5</td></tr></table>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Vai trò của C trong thép là bảo vệ Fe không bị ăn mòn điện hóa.",
+        "ans": false,
+        "trap": "C đóng vai trò cực dương (cathode), làm tăng tốc độ ăn mòn điện hóa Fe"
+      },
+      {
+        "label": "b",
+        "text": "Hàm lượng Fe trong mẫu thép là 98,0%.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong phản ứng chuẩn độ, chất khử là KMnO<sub>4</sub>.",
+        "ans": false,
+        "trap": "KMnO₄ là chất oxi hóa; FeSO₄ là chất khử"
+      },
+      {
+        "label": "d",
+        "text": "Điểm tương đương (kết thúc chuẩn độ) là khi dung dịch trong cốc bắt đầu chuyển sang màu tím.",
+        "ans": false,
+        "trap": "Điểm kết thúc là xuất hiện màu hồng nhạt bền khoảng 20 giây; chuyển màu tím là đã dư nhiều KMnO₄"
+      }
+    ],
+    "hints": [
+      "C trong thép làm cực dương nên thúc đẩy ăn mòn điện hóa sắt.",
+      "V_tb = 17,5 mL; nhân hệ số 200/10 = 20 để ra tổng mol Fe."
+    ],
+    "solution": "<p>• <strong>a) Sai:</strong> Trong không khí ẩm, Fe–C tạo pin điện hóa với Fe là cực âm (anode) bị oxi hóa nhanh hơn, nên C không bảo vệ Fe.<br>• <strong>b) Đúng:</strong> V<sub>tb</sub> = (17,6 + 17,4 + 17,5)/3 = 17,5 mL. n(Fe trong 200 mL) = 20 × 5 × 0,0175 × 0,1 = 0,175 mol ⇒ m(Fe) = 0,175 × 56 = 9,80 g ⇒ %Fe = <strong>98,0%</strong>.<br>• <strong>c) Sai:</strong> KMnO<sub>4</sub> là chất oxi hóa (Mn<sup>+7</sup> → Mn<sup>+2</sup>), còn Fe<sup>2+</sup> là chất khử.<br>• <strong>d) Sai:</strong> Điểm kết thúc chuẩn độ là khi dung dịch xuất hiện <strong>màu hồng nhạt</strong> bền trong khoảng 20 giây (không phải màu tím đậm).</p>"
+  },
+  {
+    "id": "vdc11_q28",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Tiến hành thí nghiệm phân tích hàm lượng Cu có trong đồng xu (nặng 4,5 gam) làm từ hợp kim Cu – Zn theo các bước sau:</p><p><strong>Bước 1:</strong> Hòa tan hoàn toàn đồng xu trong dung dịch HNO<sub>3</sub> dư, thu được 200 mL dung dịch X và khí NO (sản phẩm khử duy nhất).</p><p><strong>Bước 2:</strong> Lấy 10,0 mL dung dịch X cho vào bình tam giác, trung hòa acid dư bằng KOH, rồi thêm dung dịch KI dư:<br>2Cu(NO<sub>3</sub>)<sub>2</sub>(aq) + 4KI(aq) → 2CuI(s) + I<sub>2</sub>(aq) + 4KNO<sub>3</sub>(aq)</p><p><strong>Bước 3:</strong> Chuẩn độ I<sub>2</sub> tạo thành cần vừa đủ 16,70 mL dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,2 M (chỉ thị hồ tinh bột):<br>2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>(aq) + I<sub>2</sub>(aq) → Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub>(aq) + 2NaI(aq)</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dung dịch X chứa hai muối nitrate và HNO<sub>3</sub> còn dư.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Ở bước 2, ion Cu<sup>2+</sup> đã bị oxi hóa bởi ion I<sup>−</sup>.",
+        "ans": false,
+        "trap": "Cu²⁺ giảm số oxi hóa từ +2 xuống +1 nên bị khử, không phải bị oxi hóa"
+      },
+      {
+        "label": "c",
+        "text": "Ở bước 3, khi dung dịch mất màu xanh thì dừng chuẩn độ.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phần trăm khối lượng của đồng có trong hợp kim là 95%.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Theo hai PTHH: n(Cu²⁺) = 2·n(I₂) = n(Na₂S₂O₃).",
+      "Nhớ nhân hệ số pha loãng 200/10 = 20."
+    ],
+    "solution": "<p>• <strong>a) Đúng:</strong> Cu và Zn tan hết trong HNO<sub>3</sub> dư tạo Cu(NO<sub>3</sub>)<sub>2</sub>, Zn(NO<sub>3</sub>)<sub>2</sub> và còn HNO<sub>3</sub> dư.<br>• <strong>b) Sai:</strong> Cu<sup>+2</sup> → Cu<sup>+1</sup> (trong CuI) là quá trình <strong>khử</strong> (Cu<sup>2+</sup> bị khử bởi I<sup>−</sup>).<br>• <strong>c) Đúng:</strong> Phức màu xanh của I<sub>2</sub> với hồ tinh bột biến mất hoàn toàn khi I<sub>2</sub> vừa phản ứng hết.<br>• <strong>d) Đúng:</strong> n(Cu trong 200 mL) = 20 × n(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = 20 × 0,01670 × 0,2 = 0,0668 mol ⇒ m(Cu) = 0,0668 × 64 = 4,2752 g ⇒ %Cu = (4,2752 / 4,5) × 100% = 95,00%.</p>"
+  },
+  {
+    "id": "vdc11_q29",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Để xác định hàm lượng Fe<sup>2+</sup> trong một lọ muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O, người ta cân 5,00 gam muối hòa tan vào nước, thêm tiếp 5 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 20% rồi thêm nước cất đến 100 mL (dung dịch X). Lấy 10 mL dung dịch X đem chuẩn độ bằng dung dịch chuẩn KMnO<sub>4</sub> 0,02 M thì thấy hết 10 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phương trình phản ứng chuẩn độ là: 6FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 4H<sub>2</sub>SO<sub>4</sub> → 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnO<sub>4</sub> + 4H<sub>2</sub>O.",
+        "ans": false,
+        "trap": "PTHH đúng phải là 10FeSO₄ + 2KMnO₄ + 8H₂SO₄ → 5Fe₂(SO₄)₃ + K₂SO₄ + 2MnSO₄ + 8H₂O"
+      },
+      {
+        "label": "b",
+        "text": "Thời điểm kết thúc chuẩn độ là lúc dung dịch xuất hiện màu hồng và tồn tại khoảng 20 giây.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Khi để trong không khí lâu ngày thì hàm lượng FeSO<sub>4</sub> trong muối Mohr sẽ thay đổi.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Hàm lượng Fe<sup>2+</sup> trong mẫu muối Mohr đem phân tích ở trên là 1,12%.",
+        "ans": false,
+        "trap": "Bẫy quên nhân hệ số pha loãng 100/10 = 10 lần; kết quả đúng là 11,2%"
+      }
+    ],
+    "hints": [
+      "Kiểm tra tỉ lệ FeSO₄ : KMnO₄ phải là 10 : 2 (tức 5 : 1) và sản phẩm là MnSO₄.",
+      "Tính m(Fe²⁺) trong cả 100 mL dung dịch X (nhân 10)."
+    ],
+    "solution": "<p>• <strong>a) Sai:</strong> Phương trình đúng là 10FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 8H<sub>2</sub>SO<sub>4</sub> → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 8H<sub>2</sub>O.<br>• <strong>b) Đúng:</strong> Dấu hiệu kết thúc chuẩn độ permanganate là màu hồng nhạt bền khoảng 20 giây.<br>• <strong>c) Đúng:</strong> Muối Mohr dễ hút ẩm và Fe<sup>2+</sup> bị oxi hóa dần bởi O<sub>2</sub> không khí.<br>• <strong>d) Sai:</strong> n(Fe<sup>2+</sup> trong 100 mL X) = 10 × 5 × (0,010 × 0,02) = 0,01 mol ⇒ m(Fe<sup>2+</sup>) = 0,56 g ⇒ %Fe<sup>2+</sup> = (0,56 / 5,00) × 100% = <strong>11,2%</strong> (không phải 1,12%).</p>",
+    "image": "images/vdc11_q29_chuan_do.webp"
+  },
+  {
+    "id": "vdc11_q30",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Trong phòng thí nghiệm, một nhóm học sinh xác định thành phần của chiếc đinh sắt (hợp kim của Fe với C và một số nguyên tố trơ khác) đã bị oxi hóa một phần thành gỉ sắt (Fe<sub>2</sub>O<sub>3</sub>·<em>n</em>H<sub>2</sub>O) theo các bước:</p><p><strong>Bước 1:</strong> Hòa tan hoàn toàn đinh sắt vào dung dịch H<sub>2</sub>SO<sub>4</sub> loãng, nóng (dùng gấp đôi lượng phản ứng), thu được 200 mL dung dịch X và 0,2225 mol H<sub>2</sub>.</p><p><strong>Bước 2:</strong> Cho dung dịch Ba(OH)<sub>2</sub> dư vào 20 mL dung dịch X, thu được 14,4 gam kết tủa.</p><p><strong>Bước 3:</strong> Nhỏ từ từ dung dịch KMnO<sub>4</sub> 0,1 M vào 20 mL dung dịch X đến khi phản ứng vừa đủ thì hết 46 mL.</p><p>Giả thiết toàn bộ gỉ sắt tạo ra bám trên đinh sắt; C và các nguyên tố khác không phản ứng trong các bước trên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở bước 1 và bước 3 đều xảy ra phản ứng oxi hóa – khử.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Đinh sắt bị gỉ chủ yếu do ăn mòn điện hóa học.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phần trăm khối lượng sắt đã bị oxi hóa thành gỉ sắt là 20% (làm tròn đến hàng đơn vị).",
+        "ans": false,
+        "trap": "Kết quả đúng là 10% (n(Fe trong gỉ) = 0,025 mol trên tổng 0,25 mol Fe)"
+      },
+      {
+        "label": "d",
+        "text": "Sau bước 1, trong dung dịch X chỉ chứa hai muối tan.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Từ Bước 3 tìm n(Fe²⁺) trong 200 mL X = 0,23 mol. Đặt n(Fe³⁺) trong 200 mL X = z mol.",
+      "Do H₂SO₄ dùng gấp đôi lượng phản ứng ⇒ n(SO₄²⁻ tổng trong X) = 2·(0,23 + 1,5z). Lập phương trình khối lượng kết tủa (BaSO₄ + Fe(OH)₂ + Fe(OH)₃) ở Bước 2 để tìm z."
+    ],
+    "solution": "<p>• <strong>a) Đúng:</strong> Bước 1 có Fe + H<sub>2</sub>SO<sub>4</sub> → FeSO<sub>4</sub> + H<sub>2</sub> và Fe + Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → 3FeSO<sub>4</sub>; Bước 3 có chuẩn độ Fe<sup>2+</sup> bằng MnO<sub>4</sub><sup>−</sup>.<br>• <strong>b) Đúng:</strong> Đinh sắt là hợp kim Fe–C nên trong không khí ẩm chủ yếu bị ăn mòn điện hóa.<br>• <strong>c) Sai:</strong> Quy về 200 mL dung dịch X:<br>– Từ Bước 3: n(Fe<sup>2+</sup>) = 10 × 5 × (0,046 × 0,1) = 0,23 mol.<br>– Đặt n(Fe<sup>3+</sup>) trong 200 mL X = z mol. Tổng n(SO<sub>4</sub><sup>2−</sup> trong muối) = 0,23 + 1,5z. Vì H<sub>2</sub>SO<sub>4</sub> dùng gấp đôi lượng phản ứng ⇒ n(SO<sub>4</sub><sup>2−</sup> tổng trong X) = 2(0,23 + 1,5z) = 0,46 + 3z.<br>– Ở Bước 2 (20 mL = 1/10 X): m<sub>kết tủa</sub> = 233(0,046 + 0,3z) + 90×0,023 + 107×0,1z = 14,4 ⇒ 12,788 + 80,6z = 14,4 ⇒ z = 0,02 mol.<br>– Bảo toàn electron Bước 1 (đặt n(Fe<sub>kim loại</sub>) = x, n(Fe<sub>trong gỉ</sub>) = 2y): x + 2y = 0,23 + 0,02 = 0,25 và 2·(0,23) + 3·(0,02) − 3·(2y) = 2×0,2225 ⇒ 2y = 0,025 mol.<br>⇒ %Fe bị oxi hóa = (0,025 / 0,25) × 100% = <strong>10%</strong> (không phải 20%).<br>• <strong>d) Đúng:</strong> Dung dịch X chỉ chứa 2 muối tan là FeSO<sub>4</sub> (0,23 mol) và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> (0,01 mol) (cùng H<sub>2</sub>SO<sub>4</sub> dư là acid).</p>"
+  },
+  {
+    "id": "vdc11_q31",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Chuẩn độ V<sub>1</sub> mL dung dịch chứa muối Fe<sup>2+</sup>, nồng độ C<sub>1</sub> (M) và dung dịch H<sub>2</sub>SO<sub>4</sub> loãng đựng trong bình tam giác bằng dung dịch KMnO<sub>4</sub> nồng độ C<sub>2</sub> (M) đặt trên burette (ở vạch 0). Khi vạch thể tích dung dịch KMnO<sub>4</sub> trên burette là V<sub>2</sub> mL thì trong bình tam giác xuất hiện màu hồng tồn tại bền trong khoảng 20 giây.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dung dịch H<sub>2</sub>SO<sub>4</sub> được thêm vào để tạo môi trường acid, không tham gia phản ứng.",
+        "ans": false,
+        "trap": "H⁺ tham gia trực tiếp vào phản ứng oxi hóa – khử (hệ số 8H⁺)"
+      },
+      {
+        "label": "b",
+        "text": "Khi kết thúc chuẩn độ, dung dịch trong bình tam giác có màu hồng tồn tại bền trong khoảng 20 giây là của lượng rất nhỏ KMnO<sub>4</sub> dư.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phương trình ion chuẩn độ là: MnO<sub>4</sub><sup>−</sup>(aq) + 5Fe<sup>2+</sup>(aq) + 8H<sup>+</sup>(aq) → Mn<sup>2+</sup>(aq) + 5Fe<sup>3+</sup>(aq) + 4H<sub>2</sub>O(l).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Dung dịch muối Fe<sup>2+</sup> được cho vào burette khi chuẩn độ.",
+        "ans": false,
+        "trap": "Burette chứa dung dịch chuẩn KMnO₄; bình tam giác chứa Fe²⁺"
+      }
+    ],
+    "hints": [
+      "Xem kĩ phương trình ion ở ý c để kiểm tra xem H⁺ có tham gia phản ứng không.",
+      "Đọc lại đề bài: dung dịch nào để ở burette, dung dịch nào trong bình tam giác."
+    ],
+    "solution": "<p>• <strong>a) Sai:</strong> H<sub>2</sub>SO<sub>4</sub> vừa tạo môi trường acid vừa cung cấp ion H<sup>+</sup> <strong>tham gia trực tiếp</strong> vào phản ứng tạo H<sub>2</sub>O.<br>• <strong>b) Đúng:</strong> KMnO<sub>4</sub> tự làm chất chỉ thị; giọt KMnO<sub>4</sub> dư đầu tiên tạo màu hồng nhạt bền ~20 giây.<br>• <strong>c) Đúng:</strong> Phương trình ion thu gọn đã cân bằng chính xác điện tích và nguyên tố.<br>• <strong>d) Sai:</strong> Dung dịch KMnO<sub>4</sub> đặt trên burette, còn dung dịch Fe<sup>2+</sup> đặt trong bình tam giác.</p>"
+  },
+  {
+    "id": "vdc11_q32",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Cân 3,2005 gam quặng sắt chứa Fe<sub>2</sub>O<sub>3</sub> và các tạp chất trơ đem hòa tan trong dung dịch H<sub>2</sub>SO<sub>4</sub> loãng dư, sau đó khử hoàn toàn hết Fe<sup>3+</sup> trong dung dịch bằng Zn thành Fe<sup>2+</sup>, định mức thành 100,0 mL dung dịch X. Lấy chính xác 10,00 mL dung dịch X thêm H<sub>2</sub>SO<sub>4</sub> loãng dư rồi chuẩn độ bằng KMnO<sub>4</sub> 9,147×10<sup>−3</sup> M đến khi xuất hiện màu hồng nhạt bền khoảng 20 giây. Thể tích KMnO<sub>4</sub> tiêu tốn cho 3 lần thí nghiệm lần lượt là 8,24 mL; 8,28 mL và 8,20 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng hòa tan Fe<sub>2</sub>O<sub>3</sub> trong quặng: Fe<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub>SO<sub>4</sub> → Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 3H<sub>2</sub>O.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Phương trình ion rút gọn của phản ứng chuẩn độ là: MnO<sub>4</sub><sup>−</sup> + 5Fe<sup>2+</sup> + 8H<sup>+</sup> → Mn<sup>2+</sup> + 5Fe<sup>3+</sup> + 4H<sub>2</sub>O.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Khi màu hồng nhạt trong bình tam giác bền trong khoảng 20 giây thì có thể coi như phản ứng vừa đủ.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Từ kết quả chuẩn độ, xác định được phần trăm khối lượng của Fe<sub>2</sub>O<sub>3</sub> trong quặng là 18,8%.",
+        "ans": false,
+        "trap": "Bẫy quên chia 2 khi quy đổi từ n(Fe²⁺) sang n(Fe₂O₃); kết quả đúng là 9,42%"
+      }
+    ],
+    "hints": [
+      "V_tb = (8,24 + 8,28 + 8,20) / 3 = 8,24 mL.",
+      "Chú ý 1 mol Fe₂O₃ chứa 2 mol Fe ⇒ n(Fe₂O₃) = n(Fe²⁺) / 2."
+    ],
+    "solution": "<p>• <strong>a) Đúng:</strong> Fe<sub>2</sub>O<sub>3</sub> tan trong H<sub>2</sub>SO<sub>4</sub> loãng tạo muối sắt(III) sulfate.<br>• <strong>b) Đúng:</strong> Phương trình ion chuẩn độ permanganate chính xác.<br>• <strong>c) Đúng:</strong> Đây là dấu hiệu nhận biết điểm kết thúc chuẩn độ.<br>• <strong>d) Sai:</strong> V<sub>tb</sub> = 8,24 mL.<br>n(Fe<sup>2+</sup> trong 100 mL X) = 10 × 5 × (8,24×10<sup>−3</sup> × 9,147×10<sup>−3</sup>) = 3,7686×10<sup>−3</sup> mol.<br>⇒ n(Fe<sub>2</sub>O<sub>3</sub>) = n(Fe<sup>2+</sup>) / 2 = 1,8843×10<sup>−3</sup> mol.<br>⇒ %Fe<sub>2</sub>O<sub>3</sub> = (1,8843×10<sup>−3</sup> × 160 / 3,2005) × 100% = <strong>9,42%</strong> (không phải 18,8%).</p>"
+  },
+  {
+    "id": "vdc11_q33",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Một nhóm học sinh tra cứu thế điện cực chuẩn: E°(Cu<sup>2+</sup>/CuI) = 0,86 V; E°(I<sub>2</sub>/2I<sup>−</sup>) = 0,54 V; E°(S<sub>4</sub>O<sub>6</sub><sup>2−</sup>/2S<sub>2</sub>O<sub>3</sub><sup>2−</sup>) = 0,09 V. Nhóm đưa ra giả thuyết: <em>“Trong dung dịch, ion Cu<sup>2+</sup> phản ứng với ion I<sup>−</sup> tạo kết tủa CuI và I<sub>2</sub>. Chuẩn độ I<sub>2</sub> sinh ra bằng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> cho phép xác định nồng độ Cu<sup>2+</sup> ban đầu với sai số không quá 5%”</em>.</p><p><strong>Thí nghiệm:</strong> Lấy 10 mL dung dịch chuẩn CuSO<sub>4</sub> 0,1 M vào bình tam giác, thêm 5 mL KI 10% (xuất hiện kết tủa và dung dịch màu nâu). Lắc đều rồi chuẩn độ ngay bằng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,1 M (chỉ thị hồ tinh bột thêm vào khi dung dịch vàng nhạt) đến khi mất màu xanh thì hết 10,1 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở bước thêm KI xảy ra phản ứng: 2Cu<sup>2+</sup> + 4I<sup>−</sup> → 2CuI + I<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Từ kết quả thí nghiệm tính được nồng độ Cu<sup>2+</sup> là 0,101 M.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Biết E°(Fe<sup>3+</sup>/Fe<sup>2+</sup>) = 0,77 V, nếu dung dịch Cu<sup>2+</sup> ban đầu có lẫn Fe<sup>3+</sup> mà vẫn tính theo quy trình trên thì kết quả thu được bé hơn thực tế.",
+        "ans": false,
+        "trap": "Fe³⁺ cũng oxi hóa I⁻ tạo thêm I₂ nên tốn nhiều Na₂S₂O₃ hơn → kết quả tính được LỚN hơn thực tế"
+      },
+      {
+        "label": "d",
+        "text": "Từ kết quả thí nghiệm, khẳng định giả thuyết của nhóm học sinh là đúng.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "So sánh E°(Fe³⁺/Fe²⁺) = 0,77 V > E°(I₂/2I⁻) = 0,54 V để xét ảnh hưởng của tạp chất Fe³⁺.",
+      "Tính sai số phần trăm giữa 0,101 M và 0,100 M."
+    ],
+    "solution": "<p>• <strong>a) Đúng:</strong> Cu<sup>2+</sup> oxi hóa I<sup>−</sup> tạo kết tủa trắng CuI và I<sub>2</sub> (màu nâu).<br>• <strong>b) Đúng:</strong> n(Cu<sup>2+</sup>) = n(Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) = 0,0101 × 0,1 = 1,01×10<sup>−3</sup> mol ⇒ C<sub>M</sub>(Cu<sup>2+</sup>) = 1,01×10<sup>−3</sup> / 0,010 = <strong>0,101 M</strong>.<br>• <strong>c) Sai:</strong> Do E°(Fe<sup>3+</sup>/Fe<sup>2+</sup>) = 0,77 V &gt; E°(I<sub>2</sub>/2I<sup>−</sup>) = 0,54 V nên Fe<sup>3+</sup> cũng phản ứng với I<sup>−</sup> tạo thêm I<sub>2</sub> (2Fe<sup>3+</sup> + 2I<sup>−</sup> → 2Fe<sup>2+</sup> + I<sub>2</sub>), làm lượng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> tiêu tốn tăng lên ⇒ kết quả nồng độ Cu<sup>2+</sup> tính được <strong>lớn hơn</strong> thực tế.<br>• <strong>d) Đúng:</strong> Sai số = |0,101 − 0,1| / 0,1 × 100% = 1% ≤ 5%, giả thuyết đúng.</p>"
+  },
+  {
+    "id": "vdc11_q34",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Trong dung dịch, ion Fe<sup>2+</sup> có thể bị oxi hóa bởi ion Ag<sup>+</sup> theo cân bằng ở 25 °C:<br>Fe<sup>2+</sup>(aq) + Ag<sup>+</sup>(aq) ⇌ Fe<sup>3+</sup>(aq) + Ag(s) (*)</p><p><strong>Bước 1:</strong> Trộn 100,0 mL AgNO<sub>3</sub> 0,20 M với 100,0 mL Fe(NO<sub>3</sub>)<sub>2</sub> 0,20 M, lắc nhẹ và để đạt cân bằng trong 1 giờ.</p><p><strong>Bước 2:</strong> Hút 20,0 mL dung dịch sau phản ứng vào bình tam giác, thêm 5,0 mL NaCl 1,0 M (thấy kết tủa trắng), thêm tiếp 20,0 mL H<sub>2</sub>SO<sub>4</sub> 1,0 M.</p><p><strong>Bước 3:</strong> Chuẩn độ dung dịch trong bình tam giác bằng KMnO<sub>4</sub> 0,020 M. Thể tích KMnO<sub>4</sub> qua 3 lần đo lần lượt là 16,70 mL; 16,80 mL và 16,90 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng (*) chứng tỏ Ag<sup>+</sup> có tính oxi hóa mạnh hơn Fe<sup>3+</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Ở bước 3, dung dịch KMnO<sub>4</sub> phải để ở trên burette.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong bước 3 cần dùng thêm chất chỉ thị để kết quả chuẩn độ chính xác hơn.",
+        "ans": false,
+        "trap": "KMnO₄ tự làm chất chỉ thị"
+      },
+      {
+        "label": "d",
+        "text": "Giá trị hằng số cân bằng K<sub>C</sub> của phản ứng (*) ở 25 °C xấp xỉ 2,27.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Khi trộn hai dung dịch thể tích bằng nhau (100 mL + 100 mL), nồng độ ban đầu giảm một nửa: [Ag⁺]₀ = [Fe²⁺]₀ = 0,10 M.",
+      "Từ V_tb = 16,80 mL tính [Fe²⁺]cb, suy ra [Ag⁺]cb và [Fe³⁺]cb, rồi tính K_C = [Fe³⁺] / ([Fe²⁺]·[Ag⁺])."
+    ],
+    "solution": "<p>• <strong>a) Đúng:</strong> E°(Ag<sup>+</sup>/Ag) = +0,80 V &gt; E°(Fe<sup>3+</sup>/Fe<sup>2+</sup>) = +0,77 V nên Ag<sup>+</sup> oxi hóa được Fe<sup>2+</sup> thành Fe<sup>3+</sup>.<br>• <strong>b) Đúng:</strong> Dung dịch chuẩn KMnO<sub>4</sub> luôn đặt trên burette.<br>• <strong>c) Sai:</strong> KMnO<sub>4</sub> tự làm chất chỉ thị nhờ màu tím đặc trưng.<br>• <strong>d) Đúng:</strong> Sau khi trộn 200 mL: [Fe<sup>2+</sup>]<sub>0</sub> = [Ag<sup>+</sup>]<sub>0</sub> = 0,10 M.<br>V<sub>tb</sub>(KMnO<sub>4</sub>) = (16,70 + 16,80 + 16,90)/3 = 16,80 mL.<br>[Fe<sup>2+</sup>]<sub>cb</sub> = (5 × 16,80 × 0,020) / 20,0 = 0,084 M ⇒ [Ag<sup>+</sup>]<sub>cb</sub> = 0,084 M; [Fe<sup>3+</sup>]<sub>cb</sub> = 0,10 − 0,084 = 0,016 M.<br>⇒ K<sub>C</sub> = 0,016 / (0,084 × 0,084) ≈ <strong>2,27</strong> (Ag rắn không có mặt trong biểu thức K<sub>C</sub>).</p>"
+  },
+  {
+    "id": "vdc11_q35",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Hàm lượng cho phép của tạp chất sulfur trong nhiên liệu là 0,30% theo khối lượng. Người ta đốt cháy hoàn toàn 100,0 gam một loại nhiên liệu và dẫn sản phẩm cháy (giả thiết chỉ có CO<sub>2</sub>, SO<sub>2</sub> và hơi nước) qua dung dịch KMnO<sub>4</sub> 5,0×10<sup>−3</sup> M trong H<sub>2</sub>SO<sub>4</sub> thì thể tích dung dịch KMnO<sub>4</sub> đã phản ứng vừa hết với lượng sản phẩm cháy trên là 625 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nhiên liệu trên có hàm lượng sulfur trong mức cho phép.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Lượng KMnO<sub>4</sub> đã tham gia phản ứng là 3,125 mol.",
+        "ans": false,
+        "trap": "Bẫy quên đổi 625 mL sang 0,625 L; đúng là 3,125×10⁻³ mol (3,125 mmol)"
+      },
+      {
+        "label": "c",
+        "text": "Trong phản ứng giữa SO<sub>2</sub> với dung dịch KMnO<sub>4</sub> thì SO<sub>2</sub> đóng vai trò là chất khử.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tổng hệ số nguyên tối giản của SO<sub>2</sub> và KMnO<sub>4</sub> trong phản ứng là 7.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "5SO₂ + 2KMnO₄ + 2H₂O → K₂SO₄ + 2MnSO₄ + 2H₂SO₄.",
+      "Chú ý đơn vị mL → L khi tính n(KMnO₄)."
+    ],
+    "solution": "<p>Phương trình phản ứng: 5SO<sub>2</sub> + 2KMnO<sub>4</sub> + 2H<sub>2</sub>O → K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 2H<sub>2</sub>SO<sub>4</sub>.<br>• <strong>a) Đúng:</strong> n(KMnO<sub>4</sub>) = 0,625 × 5,0×10<sup>−3</sup> = 3,125×10<sup>−3</sup> mol ⇒ n(S) = n(SO<sub>2</sub>) = (5/2) × 3,125×10<sup>−3</sup> = 7,8125×10<sup>−3</sup> mol ⇒ m(S) = 0,25 g ⇒ %S = 0,25% ≤ 0,30%.<br>• <strong>b) Sai:</strong> Lượng KMnO<sub>4</sub> phản ứng là <strong>3,125×10<sup>−3</sup> mol</strong> (3,125 mmol), không phải 3,125 mol.<br>• <strong>c) Đúng:</strong> S<sup>+4</sup> trong SO<sub>2</sub> bị oxi hóa lên S<sup>+6</sup> trong SO<sub>4</sub><sup>2−</sup> nên SO<sub>2</sub> là chất khử.<br>• <strong>d) Đúng:</strong> Hệ số tối giản của SO<sub>2</sub> là 5, KMnO<sub>4</sub> là 2 ⇒ tổng = <strong>7</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q36",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
+    "stem": "<p>Để xác định hàm lượng Fe<sup>2+</sup> trong một lọ muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O, người ta tiến hành:</p><p>• Cân 5,00 gam muối hòa tan vào nước, thêm tiếp 5 mL H<sub>2</sub>SO<sub>4</sub> 20%, thêm nước cất định mức thành 200 mL (dung dịch X).</p><p>• Lấy 10 mL dung dịch X đem chuẩn độ bằng dung dịch chuẩn KMnO<sub>4</sub> 0,02 M thì thấy hết 5 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phương trình phản ứng chuẩn độ: 6FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 4H<sub>2</sub>SO<sub>4</sub> → 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnO<sub>2</sub> + 4H<sub>2</sub>O.",
+        "ans": false,
+        "trap": "Trong môi trường acid, MnO₄⁻ bị khử về MnSO₄ (tỉ lệ 10FeSO₄ : 2KMnO₄), không tạo MnO₂"
+      },
+      {
+        "label": "b",
+        "text": "Thời điểm kết thúc chuẩn độ là lúc dung dịch xuất hiện màu hồng ổn định khoảng 20 giây.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Khi hòa tan muối Mohr trong nước sẽ cho môi trường acid.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Hàm lượng Fe trong mẫu muối Mohr đem phân tích ở trên là 1,12%.",
+        "ans": false,
+        "trap": "Bẫy quên nhân đủ hệ số pha loãng 200/10 = 20; kết quả đúng là 11,2%"
+      }
+    ],
+    "hints": [
+      "Cả NH₄⁺ và Fe²⁺ đều bị thủy phân tạo H⁺ trong nước nên dung dịch muối Mohr có môi trường acid.",
+      "n(Fe trong 200 mL) = 20 × 5·n(KMnO₄)."
+    ],
+    "solution": "<p>• <strong>a) Sai:</strong> Phản ứng chuẩn độ trong môi trường H<sub>2</sub>SO<sub>4</sub> tạo MnSO<sub>4</sub> theo tỉ lệ 10FeSO<sub>4</sub> : 2KMnO<sub>4</sub>.<br>• <strong>b) Đúng:</strong> Điểm kết thúc khi xuất hiện màu hồng nhạt bền khoảng 20 giây.<br>• <strong>c) Đúng:</strong> Cả ion NH<sub>4</sub><sup>+</sup> và Fe<sup>2+</sup> đều bị thủy phân nhẹ tạo môi trường acid (pH &lt; 7).<br>• <strong>d) Sai:</strong> n(Fe trong 200 mL) = 20 × 5 × (0,005 × 0,02) = 0,01 mol ⇒ m(Fe) = 0,56 g ⇒ %Fe = (0,56 / 5,00) × 100% = <strong>11,2%</strong> (không phải 1,12%).</p>"
+  },
+  {
+    "id": "vdc11_q37",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
+    "stem": "<p>Hòa tan 5,6 gam Fe bằng dung dịch H<sub>2</sub>SO<sub>4</sub> loãng (dư), thu được dung dịch X. Dung dịch X phản ứng vừa đủ với <em>V</em> mL dung dịch KMnO<sub>4</sub> 0,5 M. Giá trị của <em>V</em> là bao nhiêu?</p>",
+    "answer": "40",
+    "tolerance": 0.1,
+    "unit": "mL",
+    "traps": [
+      "Quên chia 5 theo tỉ lệ n(KMnO₄) = n(Fe²⁺)/5",
+      "Quên đổi L sang mL"
+    ],
+    "hints": [
+      "Fe + H₂SO₄ loãng → FeSO₄ + H₂ (n(Fe²⁺) = 0,1 mol).",
+      "n(KMnO₄) = n(Fe²⁺) / 5 = 0,02 mol."
+    ],
+    "solution": "<p>n(Fe) = 5,6 / 56 = 0,1 mol ⇒ n(Fe<sup>2+</sup>) = 0,1 mol.<br>Bảo toàn electron: n(KMnO<sub>4</sub>) = n(Fe<sup>2+</sup>) / 5 = 0,02 mol.<br>⇒ V = 0,02 / 0,5 = 0,04 L = <strong>40 mL</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q38",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
+    "stem": "<p>Cần dùng 22,5 mL dung dịch KMnO<sub>4</sub> 0,04 M để phản ứng vừa đủ với 20 mL dung dịch A gồm Fe<sup>2+</sup>, H<sup>+</sup> và SO<sub>4</sub><sup>2−</sup>. Giá trị nồng độ mol của Fe<sup>2+</sup> trong dung dịch A là bao nhiêu M? <em>(Làm tròn kết quả đến hàng phần nghìn)</em></p>",
+    "answer": "0,225",
+    "tolerance": 0.002,
+    "unit": "M",
+    "traps": [
+      "Quên nhân hệ số 5 cho n(Fe²⁺)"
+    ],
+    "hints": [
+      "C(Fe²⁺)·V(A) = 5·C(KMnO₄)·V(KMnO₄)."
+    ],
+    "solution": "<p>n(KMnO<sub>4</sub>) = 0,0225 × 0,04 = 9×10<sup>−4</sup> mol.<br>n(Fe<sup>2+</sup>) = 5 × 9×10<sup>−4</sup> = 4,5×10<sup>−3</sup> mol.<br>C<sub>M</sub>(Fe<sup>2+</sup>) = 4,5×10<sup>−3</sup> / 0,020 = <strong>0,225 M</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q39",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
+    "stem": "<p>Cho 50 mL dung dịch FeSO<sub>4</sub> chưa rõ nồng độ vào bình tam giác, tiến hành chuẩn độ với dung dịch KMnO<sub>4</sub> 0,02 M trong môi trường acid. Kết thúc chuẩn độ tiêu tốn hết 12,0 mL dung dịch KMnO<sub>4</sub> 0,02 M. Nồng độ mol của dung dịch FeSO<sub>4</sub> là bao nhiêu M? <em>(Làm tròn kết quả đến hàng phần nghìn)</em></p>",
+    "answer": "0,024",
+    "tolerance": 0.001,
+    "unit": "M",
+    "traps": [
+      "Quên nhân hệ số 5"
+    ],
+    "hints": [
+      "C(FeSO₄) = 5 × 12,0 × 0,02 / 50."
+    ],
+    "solution": "<p>n(FeSO<sub>4</sub>) = 5 × 0,0120 × 0,02 = 1,2×10<sup>−3</sup> mol.<br>C<sub>M</sub>(FeSO<sub>4</sub>) = 1,2×10<sup>−3</sup> / 0,050 = <strong>0,024 M</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q40",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
+    "stem": "<p>Hòa tan 0,422 g mẫu khoáng vật của sắt trong dung dịch sulfuric acid dư, sao cho tất cả lượng sắt có trong quặng đều chuyển thành Fe<sup>2+</sup>, thu được dung dịch A. Chuẩn độ Fe<sup>2+</sup> trong dung dịch A bằng dung dịch chuẩn KMnO<sub>4</sub> 0,040 M. Khi đã sử dụng 23,50 mL thì phản ứng vừa qua điểm tương đương.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu chỉ có Fe<sup>2+</sup> trong dung dịch A tác dụng với thuốc tím thì tính được % khối lượng nguyên tố sắt trong mẫu khoáng vật là 60,26%.",
+        "ans": false,
+        "trap": "Kết quả tính đúng là 62,37%"
+      },
+      {
+        "label": "b",
+        "text": "Trong quá trình chuẩn độ trên, cần nhỏ từ từ dung dịch thuốc tím từ burette vào bình tam giác chứa dung dịch A.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Cần thêm chất chỉ thị phù hợp vào bình tam giác chứa dung dịch A để xác định thời điểm kết thúc chuẩn độ.",
+        "ans": false,
+        "trap": "KMnO₄ tự làm chất chỉ thị nhờ màu tím đặc trưng"
+      },
+      {
+        "label": "d",
+        "text": "Cần lặp lại thí nghiệm chuẩn độ 2 lần nữa (tổng 3 lần) để bảo đảm tính chính xác của kết quả.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Tính n(Fe²⁺) = 5 × 0,02350 × 0,040 rồi nhân 56 và chia cho 0,422.",
+      "Chuẩn độ KMnO₄ không cần thêm chất chỉ thị ngoài."
+    ],
+    "solution": "<p>• <strong>a) Sai:</strong> n(Fe) = 5 × 0,02350 × 0,040 = 4,7×10<sup>−3</sup> mol ⇒ m(Fe) = 4,7×10<sup>−3</sup> × 56 = 0,2632 g ⇒ %Fe = (0,2632 / 0,422) × 100% = <strong>62,37%</strong> (không phải 60,26%).<br>• <strong>b) Đúng:</strong> Dung dịch chuẩn KMnO<sub>4</sub> đặt trên burette và nhỏ từ từ vào bình tam giác chứa Fe<sup>2+</sup>.<br>• <strong>c) Sai:</strong> Thuốc tím KMnO<sub>4</sub> tự đóng vai trò chất chỉ thị.<br>• <strong>d) Đúng:</strong> Trong thực hành chuẩn độ luôn lặp lại thí nghiệm (thường 3 lần đo) rồi lấy giá trị trung bình.</p>"
+  },
+  {
+    "id": "vdc11_q41",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
+    "stem": "<p>Hòa tan <em>m</em> gam hỗn hợp FeO, Fe<sub>2</sub>O<sub>3</sub> và Fe<sub>3</sub>O<sub>4</sub> bằng dung dịch H<sub>2</sub>SO<sub>4</sub> loãng dư thu được dung dịch X. Chia dung dịch X thành 2 phần bằng nhau:</p><p>• <strong>Phần 1:</strong> Đem cô cạn thu được 67,48 gam muối khan.</p><p>• <strong>Phần 2:</strong> Làm mất màu vừa hết 46 mL dung dịch KMnO<sub>4</sub> 0,5 M.</p><p>Giá trị của <em>m</em> là bao nhiêu gam? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "56,56",
+    "tolerance": 0.05,
+    "unit": "gam",
+    "traps": [
+      "Quên nhân 2 vì dung dịch X được chia thành 2 phần bằng nhau",
+      "Không quy đổi Fe₃O₄ thành FeO·Fe₂O₃"
+    ],
+    "hints": [
+      "Quy đổi hỗn hợp oxide trong mỗi phần thành FeO (x mol) và Fe₂O₃ (y mol).",
+      "Phần 2 cho x = n(Fe²⁺) = 5·n(KMnO₄); Phần 1 cho 152x + 400y = 67,48."
+    ],
+    "solution": "<p>Quy đổi hỗn hợp oxide ứng với <strong>mỗi phần</strong> thành FeO (x mol) và Fe<sub>2</sub>O<sub>3</sub> (y mol).<br><strong>Phần 2:</strong> x = n(FeSO<sub>4</sub>) = 5 × 0,046 × 0,5 = 0,115 mol.<br><strong>Phần 1:</strong> m<sub>muối khan</sub> = 152x + 400y = 67,48<br>⇒ 152 × 0,115 + 400y = 67,48 ⇒ 400y = 50,00 ⇒ y = 0,125 mol.<br><strong>Tổng khối lượng m (cả 2 phần):</strong><br>m = 2 × (72 × 0,115 + 160 × 0,125) = 2 × 28,28 = <strong>56,56 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc11_q42",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuẩn độ Muối Sắt (II) – Bổ sung 1",
+    "stem": "<p>Chuẩn độ hàm lượng ion Fe<sup>2+</sup> trong môi trường acid bằng dung dịch KMnO<sub>4</sub>. Nếu nhỏ dung dịch trên burette quá nhanh sẽ xuất hiện kết tủa nâu MnO<sub>2</sub>:<br>MnO<sub>4</sub><sup>−</sup>(aq) + 4H<sup>+</sup>(aq) + 3Fe<sup>2+</sup>(aq) → MnO<sub>2</sub>(s) + 3Fe<sup>3+</sup>(aq) + 2H<sub>2</sub>O(l)</p><p>Giả sử một học sinh thao tác sai, làm 60% lượng MnO<sub>4</sub><sup>−</sup> chuẩn độ chuyển thành MnO<sub>2</sub> (phần còn lại vẫn phản ứng tạo Mn<sup>2+</sup>), tổng lượng Fe<sup>2+</sup> bị oxi hóa là 2,2 mmol. Thể tích dung dịch KMnO<sub>4</sub> 0,020 M đã dùng tăng bao nhiêu mL so với khi chuẩn độ với thao tác phù hợp? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "6,95",
+    "tolerance": 0.02,
+    "unit": "mL",
+    "traps": [
+      "Nhầm tỉ lệ phần trăm 60% / 40% giữa hai quá trình nhận 3e và 5e",
+      "Quên trừ thể tích chuẩn độ đúng (22 mL)"
+    ],
+    "hints": [
+      "Khi đúng: V_đúng = (2,2 / 5) / 0,020 = 22 mL.",
+      "Khi sai: n(KMnO₄)·(0,60×3 + 0,40×5) = 2,2 mmol."
+    ],
+    "solution": "<p><strong>1. Khi chuẩn độ đúng:</strong> n(KMnO<sub>4</sub>) = 2,2 / 5 = 0,44 mmol ⇒ V<sub>đúng</sub> = 0,44 / 0,020 = 22,00 mL.<br><strong>2. Khi chuẩn độ sai:</strong><br>Bảo toàn electron: n(KMnO<sub>4</sub>)<sub>sai</sub> × (0,60 × 3 + 0,40 × 5) = 2,2<br>⇒ 3,8 · n(KMnO<sub>4</sub>)<sub>sai</sub> = 2,2 ⇒ n(KMnO<sub>4</sub>)<sub>sai</sub> = 0,57895 mmol<br>⇒ V<sub>sai</sub> = 0,57895 / 0,020 = 28,9474 mL.<br><strong>3. Độ tăng thể tích:</strong> ΔV = 28,9474 − 22,00 = <strong>6,95 mL</strong>.</p>"
+  }
+]

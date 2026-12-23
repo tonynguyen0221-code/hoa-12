@@ -1,500 +1,495 @@
-{
-  "id": "vdc-22-do-thi-thuc-te-03",
-  "title": "VDC 22: Đồ thị – Bảng biểu – Thực tế (Phần 3)",
-  "group": "Chuyên đề VDC",
-  "questions": [
-    {
-      "id": "vdc22_q1",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 1)",
-      "stem": "<p>Dịch vị dạ dày chứa HCl với pH dao động khoảng 1,5–3,5. Để điều trị bệnh đau dạ dày do dư acid, ta có thể dùng chất nào sau đây?</p>",
-      "options": [
-        "H<sub>2</sub>SO<sub>4</sub>.",
-        "NaHCO<sub>3</sub>.",
-        "MgSO<sub>4</sub>.",
-        "NaCl."
-      ],
-      "answer": "B",
-      "hints": [
-        "Cần muối có môi trường kiềm nhẹ để trung hòa bớt HCl dư."
-      ],
-      "solution": "<p>NaHCO<sub>3</sub> phản ứng trung hòa bớt HCl dư (NaHCO<sub>3</sub> + HCl → NaCl + CO<sub>2</sub> + H<sub>2</sub>O). Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc22_q2",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 2)",
-      "stem": "<p>Trong phòng thí nghiệm, ethyl acetate được điều chế từ acetic acid và ethanol (xúc tác H<sub>2</sub>SO<sub>4</sub> đặc) theo mô hình bên (bình cầu (4) giữ ở 65–70 °C, ống sinh hàn (3) ở 25 °C). Phổ IR đặc trưng: O–H (alcohol) 3650–3200 cm<sup>−1</sup>; O–H (carboxylic acid) 3300–2500 cm<sup>−1</sup>; C=O 1780–1650 cm<sup>−1</sup>. Phát biểu nào sau đây <b>không</b> đúng?</p>",
-      "options": [
-        "Chất lỏng trong bình hứng (5) có ethyl acetate.",
-        "Dựa vào phổ hồng ngoại có thể phân biệt acetic acid, ethanol và ethyl acetate.",
-        "Ống sinh hàn (3) dùng ngưng tụ hơi, nước lạnh vào ở (1) và ra ở (2).",
-        "Nhiệt độ ở bình cầu (4) càng cao thì phản ứng điều chế ethyl acetate xảy ra càng nhanh và thu được càng nhiều ester tinh khiết."
-      ],
-      "answer": "D",
-      "hints": [
-        "Nhiệt độ quá cao (> 78 °C) làm bay hơi cả ethanol và nước, thậm chí gây phản ứng phụ tạo ether/alkene."
-      ],
-      "solution": "<p>Phải duy trì 65–70 °C để ưu tiên chưng cất ethyl acetate (t<sub>s</sub> ≈ 77 °C) và tránh làm bay hơi mạnh ethanol/acid hoặc gây phản ứng phụ tách nước. Vậy <b>D</b> không đúng. Chọn <b>D</b>.</p>",
-      "image": "images/vdc22_q2_ester_apparatus.webp"
-    },
-    {
-      "id": "vdc22_q3",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 3)",
-      "stem": "<p>Đun sôi 20 quả bồ kết với 1 lít nước khoảng 30 phút thu được dung dịch màu nâu sẫm chứa saponin. Cho các phát biểu:<br>(1) Dung dịch thu được là chất giặt rửa tự nhiên.<br>(2) Khi tiếp xúc với nước, saponin tạo lớp bọt nhẹ tương tự xà phòng.<br>(3) Thành phần chính của chất giặt rửa tự nhiên tương tự chất giặt rửa tổng hợp.<br>(4) Các chất giặt rửa đều có phần ưa nước và phần kị nước.<br>(5) Quy trình chế tạo nước bồ kết là phương pháp chiết lỏng–lỏng.<br>Số phát biểu đúng là</p>",
-      "options": [
-        "2.",
-        "5.",
-        "4.",
-        "3."
-      ],
-      "answer": "D",
-      "hints": [
-        "(3) sai về thành phần hóa học; (5) sai vì bồ kết là chất rắn nên đây là chiết lỏng–rắn."
-      ],
-      "solution": "<p>Các phát biểu đúng: (1), (2), (4). Sai: (3) và (5) (chiết lỏng–rắn). Có <b>3</b> phát biểu đúng. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc22_q4",
-      "grade": "12",
-      "chapter": "Polymer",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 6)",
-      "stem": "<p>Một đơn hàng áo len nam gồm 3 size S, M, L (mỗi size 20 000 chiếc). Mỗi áo size S cần 500 gam sợi nitron (polyacrylonitrile), mỗi size lớn hơn tăng thêm 10% khối lượng sợi so với size liền trước. Biết hiệu suất cả quá trình điều chế từ vinyl cyanide là 50%, khối lượng vinyl cyanide cần dùng là bao nhiêu tấn? (Làm tròn đến hàng phần mười)</p>",
-      "options": [
-        "88,2.",
-        "44,1.",
-        "33,1.",
-        "66,2."
-      ],
-      "answer": "D",
-      "hints": [
-        "Size S: 0,5 kg; M: 0,55 kg; L: 0,605 kg. Chia tổng khối lượng tơ cho hiệu suất 50%."
-      ],
-      "solution": "<p>Tổng khối lượng tơ nitron = 20 000 × (0,5 + 0,55 + 0,605) = 33 100 kg = 33,1 tấn.</p><p>Với H = 50% ⇒ m<sub>vinyl cyanide</sub> = 33,1 / 0,50 = <b>66,2 tấn</b>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc22_q5",
-      "grade": "12",
-      "chapter": "Ăn mòn kim loại",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 7)",
-      "stem": "<p>Một thanh Mg nặng 6,00 kg gắn vào đường ống thép chôn dưới đất ẩm tạo dòng điện bảo vệ không đổi I = 0,03 A. Khi thanh Mg bị ăn mòn hết 50% thì cần thay thế. Thời gian (năm) sử dụng của thanh Mg trên là (1 năm = 365 ngày; F = 96 500 C/mol)</p>",
-      "options": [
-        "14,4.",
-        "25,5.",
-        "36,4.",
-        "28,5."
-      ],
-      "answer": "B",
-      "hints": [
-        "n(Mg tan) = 3000/24 = 125 mol ⇒ ne = 250 mol ⇒ t = ne·F / I."
-      ],
-      "solution": "<p>n<sub>Mg</sub> = 3 000 / 24 = 125 mol ⇒ n<sub>e</sub> = 250 mol ⇒ t = (250 × 96 500) / (0,03 × 365 × 86 400) ≈ <b>25,5 năm</b>. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc22_q6",
-      "grade": "12",
-      "chapter": "Amine – Amino acid – Protein",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 9)",
-      "stem": "<p>Một vận động viên nặng 80 kg cần 2,5 g protein/(kg·ngày). Khẩu phần hằng ngày gồm x gam ức gà (31 g protein/100 g), 40 g cá ngừ (29 g/100 g), 12 quả trứng (6,3 g/quả) và 2 muỗng whey protein (27 g/muỗng). Giá trị của x là</p>",
-      "options": [
-        "276,8.",
-        "200.",
-        "191,7.",
-        "189,7."
-      ],
-      "answer": "D",
-      "hints": [
-        "Tổng protein cần = 200 g; trừ đi protein từ cá ngừ, trứng và whey rồi chia 0,31."
-      ],
-      "solution": "<p>Protein từ các nguồn khác = 0,4×29 + 12×6,3 + 2×27 = 141,2 g ⇒ cần thêm 200 − 141,2 = 58,8 g từ ức gà.</p><p>x = 58,8 / 0,31 = <b>189,7 g</b>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc22_q7",
-      "grade": "11",
-      "chapter": "Môi trường & Dung dịch",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 10)",
-      "stem": "<p>Theo QCVN 08-MT:2015/BTNMT, giới hạn nồng độ PO<sub>4</sub><sup>3−</sup> (tính theo P, mg/L): A1 (0–0,1); A2 (0,1–0,2); B1 (0,2–0,3); B2 (0,3–0,5). Mẫu nước 4,0 lít chứa 3,5×10<sup>−3</sup> gam ion PO<sub>4</sub><sup>3−</sup> được xếp vào hạng nào?</p>",
-      "options": [
-        "A1.",
-        "B2.",
-        "B1.",
-        "A2."
-      ],
-      "answer": "C",
-      "hints": [
-        "Quy đổi 3,5 mg PO4^3− (M = 95) sang mg P (M = 31) rồi chia cho 4 L."
-      ],
-      "solution": "<p>C<sub>P</sub> = [3,5 × (31/95)] / 4 = 0,2855 mg/L ∈ (0,2–0,3) ⇒ hạng <b>B1</b>. Chọn <b>C</b>.</p>"
-    },
-    {
-      "id": "vdc22_q8",
-      "grade": "11",
-      "chapter": "Nitrogen – Sulfur",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 11)",
-      "stem": "<p>Một gian phòng kích thước 4,0 m × 2,8 m × 5,0 m bị nhiễm 8,5 gam khí H<sub>2</sub>S (ở 25 °C, 1 bar, V<sub>m</sub> = 24,79 L/mol). Biết ngưỡng ~100 ppm gây kích thích màng phổi; 400–700 ppm nguy hiểm tính mạng; &gt; 800 ppm tử vong. Nồng độ H<sub>2</sub>S (ppm thể tích) và mức độ độc hại là</p>",
-      "options": [
-        "110,67 ppm; có nguy cơ gây kích thích màng phổi.",
-        "123,95 ppm; có nguy cơ gây kích thích màng phổi.",
-        "1239,5 ppm; gây mất ý thức và tử vong ngay lập tức.",
-        "495,80 ppm; có nguy cơ gây hại đến tính mạng."
-      ],
-      "answer": "A",
-      "hints": [
-        "V(phòng) = 56 000 L; V(H2S) = (8,5/34) × 24,79 = 6,1975 L."
-      ],
-      "solution": "<p>V<sub>phòng</sub> = 4 × 2,8 × 5 = 56 m<sup>3</sup> = 56 000 L; V<sub>H<sub>2</sub>S</sub> = (8,5/34) × 24,79 = 6,1975 L.</p><p>Nồng độ = (6,1975 / 56 000) × 10<sup>6</sup> = <b>110,67 ppm</b> (kích thích màng phổi). Chọn <b>A</b>.</p>"
-    },
-    {
-      "id": "vdc22_q9",
-      "grade": "11",
-      "chapter": "Cân bằng trong dung dịch nước",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 12)",
-      "stem": "<p>Khối lượng vôi sống (CaO) cần dùng cho 1 m<sup>3</sup> nước thải có pH = 4 để nâng pH lên 7 là (bỏ qua thủy phân muối)</p>",
-      "options": [
-        "4,20 gam.",
-        "0,56 gam.",
-        "2,80 gam.",
-        "0,28 gam."
-      ],
-      "answer": "C",
-      "hints": [
-        "1 m3 = 1000 L; n(H+) = 1000 × 10^(−4) = 0,1 mol ⇒ n(CaO) = 0,05 mol."
-      ],
-      "solution": "<p>n<sub>H<sup>+</sup></sub> = 1 000 × 10<sup>−4</sup> = 0,1 mol ⇒ n<sub>CaO</sub> = 0,05 mol ⇒ m<sub>CaO</sub> = 0,05 × 56 = <b>2,80 gam</b>. Chọn <b>C</b>.</p>"
-    },
-    {
-      "id": "vdc22_q10",
-      "grade": "12",
-      "chapter": "Ăn mòn kim loại",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 13)",
-      "stem": "<p>Nhúng thanh Fe (0,28 g) và thanh Cu nối dây dẫn vào dung dịch H<sub>2</sub>SO<sub>4</sub> 0,5 M. Sau một thời gian, khối lượng thanh sắt còn 0,168 g. Thể tích khí H<sub>2</sub> thoát ra (mL, đkc 25 °C, 1 bar) là</p>",
-      "options": [
-        "24,8.",
-        "49,6.",
-        "74,4.",
-        "37,2."
-      ],
-      "answer": "B",
-      "hints": [
-        "n(Fe tan) = (0,28 − 0,168)/56 = 0,002 mol = n(H2)."
-      ],
-      "solution": "<p>n<sub>Fe tan</sub> = (0,28 − 0,168) / 56 = 0,002 mol ⇒ V<sub>H<sub>2</sub></sub> = 0,002 × 24 790 = <b>49,6 mL</b>. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc22_q11",
-      "grade": "11",
-      "chapter": "Carboxylic acid",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 14)",
-      "stem": "<p>Ibuprofen có công thức phân tử C<sub>13</sub>H<sub>18</sub>O<sub>2</sub> (M = 206). Nếu mỗi viên thuốc chứa 300 mg ibuprofen thì từ 1 mol ibuprofen có thể sản xuất được bao nhiêu viên thuốc?</p>",
-      "options": [
-        "6,73×10<sup>2</sup>.",
-        "6,86×10<sup>2</sup>.",
-        "6,73×10<sup>−1</sup>.",
-        "6,87×10<sup>−1</sup>."
-      ],
-      "answer": "B",
-      "hints": [
-        "1 mol ibuprofen = 206 g = 206 000 mg; chia cho 300 mg/viên."
-      ],
-      "solution": "<p>Số viên = 206 000 / 300 = 686,67 ≈ <b>6,86×10<sup>2</sup></b> viên. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc22_q12",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "tf",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 15)",
-      "stem": "<p>Aspirin (acetylsalicylic acid, CH<sub>3</sub>COOC<sub>6</sub>H<sub>4</sub>COOH) được điều chế từ salicylic acid (HOC<sub>6</sub>H<sub>4</sub>COOH) và acetic anhydride ((CH<sub>3</sub>CO)<sub>2</sub>O).</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Trong phản ứng điều chế aspirin, nhóm carboxylic acid (–COOH) của salicylic acid bị acetyl hóa.",
-          "ans": false,
-          "trap": "Nhóm bị acetyl hóa là nhóm –OH phenol, không phải nhóm –COOH."
-        },
-        {
-          "label": "b",
-          "text": "Phân tử aspirin có chứa tổng cộng 6 liên kết π (4 từ vòng benzene và 2 từ nhóm carboxyl).",
-          "ans": false,
-          "trap": "Vòng benzene có 3 liên kết π, thêm 1 π ở nhóm ester và 1 π ở nhóm –COOH ⇒ tổng cộng 5 liên kết π."
-        },
-        {
-          "label": "c",
-          "text": "Khi thủy phân aspirin trong môi trường kiềm dư, sản phẩm thu được gồm ion salicylate và ion acetate đều có tính acid yếu.",
-          "ans": false,
-          "trap": "Các anion gốc acid yếu (CH3COO−, −OC6H4COO−) có tính BASE yếu trong nước."
-        },
-        {
-          "label": "d",
-          "text": "Sử dụng aspirin trong thời gian dài có thể gây kích ứng niêm mạc dạ dày.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "Kiểm tra nhóm chức phản ứng với (CH3CO)2O (nhóm –OH phenol) và tổng số liên kết π (3 + 1 + 1 = 5)."
-      ],
-      "solution": "<p><b>a) Sai:</b> Nhóm –OH phenol bị acetyl hóa.<br><b>b) Sai:</b> Tổng số liên kết π là 5 (3 ở vòng benzene + 1 ở C=O ester + 1 ở C=O acid).<br><b>c) Sai:</b> Các ion này bị thủy phân cho môi trường base yếu.<br><b>d) Đúng.</b></p>"
-    },
-    {
-      "id": "vdc22_q13",
-      "grade": "11",
-      "chapter": "Alcohol",
-      "type": "tf",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 16)",
-      "stem": "<p>Thiết bị breathalyzer đo nồng độ cồn khí thở dựa trên phản ứng (*): C<sub>2</sub>H<sub>5</sub>OH + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>SO<sub>4</sub> →<sup>Ag<sup>+</sup></sup> CH<sub>3</sub>COOH + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O. Theo Nghị định 100/2019 (sửa đổi 123/2021), người đi xe máy có nồng độ cồn &gt; 0,4 mg/L khí thở bị phạt 6–8 triệu đồng và tước GPLX 22–24 tháng.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Sau khi uống đồ uống có cồn, ethanol được hấp thụ vào cơ thể qua hệ tiêu hóa.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Tổng hệ số tối giản của tất cả các chất tham gia và sản phẩm trong phản ứng (*) bằng 30.",
-          "ans": false,
-          "trap": "3C2H5OH + 2K2Cr2O7 + 8H2SO4 → 3CH3COOH + 2Cr2(SO4)3 + 2K2SO4 + 11H2O ⇒ tổng hệ số = 3+2+8+3+2+2+11 = 31."
-        },
-        {
-          "label": "c",
-          "text": "Một mẫu khí thở 26,25 mL làm phản ứng hết 0,056 mg K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> thì người đi xe máy bị phạt mức 6–8 triệu đồng và tước GPLX 22–24 tháng.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Phương pháp sản xuất đồ uống có cồn phổ biến là hydrate hóa alkene.",
-          "ans": false,
-          "trap": "Đồ uống có cồn được sản xuất bằng phương pháp lên men sinh học từ tinh bột/đường."
-        }
-      ],
-      "hints": [
-        "Cân bằng tỉ lệ 3 C2H5OH : 2 K2Cr2O7; tính mg C2H5OH / L khí thở."
-      ],
-      "solution": "<p><b>a) Đúng.</b><br><b>b) Sai:</b> 3 + 2 + 8 + 3 + 2 + 2 + 11 = 31.<br><b>c) Đúng:</b> n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = (3/2) × (0,056/294) = 2,857×10<sup>−4</sup> mmol ⇒ m = 0,01314 mg trong 0,02625 L ⇒ nồng độ = <b>0,50 mg/L</b> &gt; 0,4 mg/L.<br><b>d) Sai:</b> Sản xuất đồ uống có cồn bằng phương pháp lên men.</p>"
-    },
-    {
-      "id": "vdc22_q14",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "tf",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 17)",
-      "stem": "<p>Chất béo là triester của glycerol và acid béo. Dầu ăn thường ở thể lỏng còn mỡ động vật thường ở thể rắn tại nhiệt độ phòng.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Thành phần chính của dầu ăn là chất béo chứa nhiều gốc acid béo không no, còn mỡ chứa chủ yếu gốc acid béo no.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Dầu ăn và mỡ chứa các triglyceride là phân tử phân cực mạnh nên ít tan trong nước.",
-          "ans": false,
-          "trap": "Triglyceride là phân tử kém phân cực (hoặc hầu như không phân cực) nên không tan trong nước (dung môi phân cực)."
-        },
-        {
-          "label": "c",
-          "text": "Xà phòng rửa sạch dầu mỡ do phân tử có đầu ưa nước (nhóm carboxylate) và đuôi kị nước (gốc hydrocarbon dài) nhũ hóa vết dầu mỡ.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Lớp mỡ dày của gấu Bắc Cực vừa là nguồn dự trữ năng lượng khi ngủ đông, vừa là lớp cách nhiệt chống lạnh.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "Kiểm tra tính phân cực của triglyceride (kém phân cực, không tan trong nước)."
-      ],
-      "solution": "<p><b>a) Đúng.</b> <b>b) Sai</b> (triglyceride hầu như không phân cực). <b>c) Đúng.</b> <b>d) Đúng.</b></p>"
-    },
-    {
-      "id": "vdc22_q15",
-      "grade": "11",
-      "chapter": "Cân bằng & Tách chất",
-      "type": "tf",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 18)",
-      "stem": "<p>Nước hoa đậu biếc chứa sắc tố anthocyanin (màu xanh biếc trung tính), chuyển sang đỏ tím ở pH &lt; 7 và xanh thẫm ở pH &gt; 7.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Vắt nước cốt chanh vào cốc nước hoa đậu biếc làm màu chuyển từ xanh biếc sang đỏ tím.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Cho nước vôi trong vào cốc nước hoa đậu biếc làm màu chuyển từ xanh biếc sang xanh thẫm.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "Cho dung dịch K<sub>2</sub>CO<sub>3</sub> vào cốc nước hoa đậu biếc thì màu không thay đổi.",
-          "ans": false,
-          "trap": "K2CO3 thủy phân cho môi trường kiềm (pH > 7) nên dung dịch chuyển xanh thẫm."
-        },
-        {
-          "label": "d",
-          "text": "Việc ngâm hoa đậu biếc trong nước sôi để lấy màu là áp dụng phương pháp chưng cất.",
-          "ans": false,
-          "trap": "Đây là phương pháp chiết lỏng–rắn."
-        }
-      ],
-      "hints": [
-        "K2CO3 có môi trường kiềm (pH > 7); ngâm trích li bằng nước sôi là chiết lỏng–rắn."
-      ],
-      "solution": "<p><b>a) Đúng</b> (chanh có pH &lt; 7). <b>b) Đúng</b> (Ca(OH)<sub>2</sub> có pH &gt; 7). <b>c) Sai</b> (K<sub>2</sub>CO<sub>3</sub> có pH &gt; 7). <b>d) Sai</b> (phương pháp chiết).</p>"
-    },
-    {
-      "id": "vdc22_q16",
-      "grade": "12",
-      "chapter": "Hợp chất tự nhiên",
-      "type": "tf",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 19)",
-      "stem": "<p>Rutin có nhiều trong hoa hòe, thủy phân 1 phân tử rutin với 2 phân tử H<sub>2</sub>O thu được quercetin, glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) và rhamnose (C<sub>6</sub>H<sub>12</sub>O<sub>5</sub>). Độ tan của rutin trong nước ở 100 °C là 5,2 g/L và ở 25 °C là 0,125 g/L.</p>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Không nên uống trà hoa hòe vì hoa hòe chứa các chất gây hại cho sức khỏe.",
-          "ans": false,
-          "trap": "Trà hoa hòe chứa rutin có lợi cho thành mạch và tim mạch."
-        },
-        {
-          "label": "b",
-          "text": "Công thức phân tử của rutin là C<sub>26</sub>H<sub>28</sub>O<sub>16</sub>.",
-          "ans": false,
-          "trap": "Rutin là C27H30O16 (bằng C15H10O7 + C6H12O6 + C6H12O5 − 2H2O)."
-        },
-        {
-          "label": "c",
-          "text": "Để tách rutin từ hoa hòe có thể dùng phương pháp chiết bằng nước nóng rồi kết tinh khi làm lạnh.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "d",
-          "text": "Công thức phân tử của quercetin là C<sub>15</sub>H<sub>10</sub>O<sub>7</sub>.",
-          "ans": true,
-          "trap": ""
-        }
-      ],
-      "hints": [
-        "Bảo toàn nguyên tử: C15H10O7 + C6H12O6 + C6H12O5 − 2H2O = C27H30O16."
-      ],
-      "solution": "<p><b>a) Sai.</b> <b>b) Sai</b> (C<sub>27</sub>H<sub>30</sub>O<sub>16</sub>). <b>c) Đúng</b> (độ tan giảm mạnh từ 5,2 xuống 0,125 g/L). <b>d) Đúng.</b></p>"
-    },
-    {
-      "id": "vdc22_q17",
-      "grade": "12",
-      "chapter": "Amine – Amino acid – Protein",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 21)",
-      "stem": "<p>Nồng độ đạm (độ đạm) là % khối lượng nitrogen trong thực phẩm. Một cơ sở lấy 500 lít sữa có độ đạm 17% (D = 1,1 g/mL), pha thêm 10 lít nước (D = 1,0 g/mL), rồi thêm m kg melamine (C<sub>3</sub>H<sub>6</sub>N<sub>6</sub>, M = 126) để hỗn hợp sau cùng vẫn đạt độ đạm 17%. Tính giá trị của m. (Làm tròn đến hàng phần trăm)</p>",
-      "answer": "3,42",
-      "tolerance": 0.02,
-      "unit": "kg",
-      "traps": [
-        "Quên cộng thêm m kg melamine vào mẫu số tổng khối lượng hỗn hợp sau pha."
-      ],
-      "hints": [
-        "m(sữa) = 550 kg (93,5 kg N); thêm 10 kg nước thành 560 kg. (93,5 + (84/126)m) / (560 + m) = 0,17."
-      ],
-      "solution": "<p>m<sub>sữa</sub> = 500 × 1,1 = 550 kg (chứa 550 × 17% = 93,5 kg N). Thêm 10 kg nước và m kg melamine (%N = 84/126 = 2/3):</p><p>(93,5 + 2m/3) / (560 + m) = 0,17 ⇒ (2/3 − 0,17)m = 1,7 ⇒ m = 3,4228 kg ≈ <b>3,42 kg</b>.</p>"
-    },
-    {
-      "id": "vdc22_q18",
-      "grade": "11",
-      "chapter": "Alcohol",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 22)",
-      "stem": "<p>Máy đo nồng độ cồn chứa bột CrO<sub>3</sub> oxi hóa hoàn toàn hơi rượu C<sub>2</sub>H<sub>5</sub>OH thành CO<sub>2</sub> và Cr<sub>2</sub>O<sub>3</sub> màu xanh lục. WHO quy định 1 đơn vị uống chuẩn tương ứng 0,23 mg C<sub>2</sub>H<sub>5</sub>OH/L khí thở. Nếu máy đo ghi nhận 16 mg CrO<sub>3</sub> đã phản ứng trên 1 lít khí thở thì người đó đo được bao nhiêu đơn vị uống chuẩn? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "8",
-      "tolerance": 0.1,
-      "unit": "đơn vị",
-      "traps": [
-        "Cân bằng sai tỉ lệ electron: 1 C2H5OH nhường 12e (C từ −2 lên +4), 1 CrO3 nhận 3e ⇒ tỉ lệ 1 C2H5OH : 4 CrO3."
-      ],
-      "hints": [
-        "C2H5OH + 4CrO3 → 2Cr2O3 + 2CO2 + 3H2O ⇒ n(C2H5OH) = 0,25·n(CrO3)."
-      ],
-      "solution": "<p>PTHH: C<sub>2</sub>H<sub>5</sub>OH + 4CrO<sub>3</sub> → 2Cr<sub>2</sub>O<sub>3</sub> + 2CO<sub>2</sub> + 3H<sub>2</sub>O.</p><p>n<sub>CrO<sub>3</sub></sub> = 16 / 100 = 0,16 mmol ⇒ n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 0,04 mmol ⇒ m = 0,04 × 46 = 1,84 mg/L.</p><p>Số đơn vị chuẩn = 1,84 / 0,23 = <b>8</b>.</p>"
-    },
-    {
-      "id": "vdc22_q19",
-      "grade": "12",
-      "chapter": "Ester – Hợp chất tự nhiên",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 3 (Câu 25)",
-      "stem": "<p>Salicin (C<sub>13</sub>H<sub>18</sub>O<sub>7</sub>, M = 286) từ vỏ cây liễu được chuyển hóa thành salicylic acid (C<sub>7</sub>H<sub>6</sub>O<sub>3</sub>, M = 138) qua 2 giai đoạn (thủy phân rồi oxi hóa) như sơ đồ bên, hiệu suất mỗi giai đoạn đều đạt 70%. Từ 1,0 tấn salicin (chứa 25% tạp chất trơ) điều chế được bao nhiêu kg salicylic acid? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "177",
-      "tolerance": 1,
-      "unit": "kg",
-      "traps": [
-        "Chỉ nhân 70% một lần thay vì 0,70 × 0,70 = 49% cho cả 2 giai đoạn."
-      ],
-      "hints": [
-        "m(salicin nguyên chất) = 750 kg ⇒ m(salicylic acid) = (750/286) × 138 × 0,70 × 0,70."
-      ],
-      "solution": "<p>m<sub>salicin nguyên chất</sub> = 1 000 × 75% = 750 kg ⇒ m<sub>salicylic acid</sub> = (750 / 286) × 138 × 0,7 × 0,7 = 177,33 kg ≈ <b>177 kg</b>.</p>",
-      "image": "images/vdc22_q19_salicin.webp"
-    }
-  ]
-}
+[
+  {
+    "id": "vdc22_q1",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 1)",
+    "stem": "<p>Dịch vị dạ dày chứa HCl với pH dao động khoảng 1,5–3,5. Để điều trị bệnh đau dạ dày do dư acid, ta có thể dùng chất nào sau đây?</p>",
+    "options": [
+      "H<sub>2</sub>SO<sub>4</sub>.",
+      "NaHCO<sub>3</sub>.",
+      "MgSO<sub>4</sub>.",
+      "NaCl."
+    ],
+    "answer": "B",
+    "hints": [
+      "Cần muối có môi trường kiềm nhẹ để trung hòa bớt HCl dư."
+    ],
+    "solution": "<p>NaHCO<sub>3</sub> phản ứng trung hòa bớt HCl dư (NaHCO<sub>3</sub> + HCl → NaCl + CO<sub>2</sub> + H<sub>2</sub>O). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc22_q2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 2)",
+    "stem": "<p>Trong phòng thí nghiệm, ethyl acetate được điều chế từ acetic acid và ethanol (xúc tác H<sub>2</sub>SO<sub>4</sub> đặc) theo mô hình bên (bình cầu (4) giữ ở 65–70 °C, ống sinh hàn (3) ở 25 °C). Phổ IR đặc trưng: O–H (alcohol) 3650–3200 cm<sup>−1</sup>; O–H (carboxylic acid) 3300–2500 cm<sup>−1</sup>; C=O 1780–1650 cm<sup>−1</sup>. Phát biểu nào sau đây <b>không</b> đúng?</p>",
+    "options": [
+      "Chất lỏng trong bình hứng (5) có ethyl acetate.",
+      "Dựa vào phổ hồng ngoại có thể phân biệt acetic acid, ethanol và ethyl acetate.",
+      "Ống sinh hàn (3) dùng ngưng tụ hơi, nước lạnh vào ở (1) và ra ở (2).",
+      "Nhiệt độ ở bình cầu (4) càng cao thì phản ứng điều chế ethyl acetate xảy ra càng nhanh và thu được càng nhiều ester tinh khiết."
+    ],
+    "answer": "D",
+    "hints": [
+      "Nhiệt độ quá cao (> 78 °C) làm bay hơi cả ethanol và nước, thậm chí gây phản ứng phụ tạo ether/alkene."
+    ],
+    "solution": "<p>Phải duy trì 65–70 °C để ưu tiên chưng cất ethyl acetate (t<sub>s</sub> ≈ 77 °C) và tránh làm bay hơi mạnh ethanol/acid hoặc gây phản ứng phụ tách nước. Vậy <b>D</b> không đúng. Chọn <b>D</b>.</p>",
+    "image": "images/vdc22_q2_ester_apparatus.webp"
+  },
+  {
+    "id": "vdc22_q3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 3)",
+    "stem": "<p>Đun sôi 20 quả bồ kết với 1 lít nước khoảng 30 phút thu được dung dịch màu nâu sẫm chứa saponin. Cho các phát biểu:<br>(1) Dung dịch thu được là chất giặt rửa tự nhiên.<br>(2) Khi tiếp xúc với nước, saponin tạo lớp bọt nhẹ tương tự xà phòng.<br>(3) Thành phần chính của chất giặt rửa tự nhiên tương tự chất giặt rửa tổng hợp.<br>(4) Các chất giặt rửa đều có phần ưa nước và phần kị nước.<br>(5) Quy trình chế tạo nước bồ kết là phương pháp chiết lỏng–lỏng.<br>Số phát biểu đúng là</p>",
+    "options": [
+      "2.",
+      "5.",
+      "4.",
+      "3."
+    ],
+    "answer": "D",
+    "hints": [
+      "(3) sai về thành phần hóa học; (5) sai vì bồ kết là chất rắn nên đây là chiết lỏng–rắn."
+    ],
+    "solution": "<p>Các phát biểu đúng: (1), (2), (4). Sai: (3) và (5) (chiết lỏng–rắn). Có <b>3</b> phát biểu đúng. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc22_q4",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 6)",
+    "stem": "<p>Một đơn hàng áo len nam gồm 3 size S, M, L (mỗi size 20 000 chiếc). Mỗi áo size S cần 500 gam sợi nitron (polyacrylonitrile), mỗi size lớn hơn tăng thêm 10% khối lượng sợi so với size liền trước. Biết hiệu suất cả quá trình điều chế từ vinyl cyanide là 50%, khối lượng vinyl cyanide cần dùng là bao nhiêu tấn? (Làm tròn đến hàng phần mười)</p>",
+    "options": [
+      "88,2.",
+      "44,1.",
+      "33,1.",
+      "66,2."
+    ],
+    "answer": "D",
+    "hints": [
+      "Size S: 0,5 kg; M: 0,55 kg; L: 0,605 kg. Chia tổng khối lượng tơ cho hiệu suất 50%."
+    ],
+    "solution": "<p>Tổng khối lượng tơ nitron = 20 000 × (0,5 + 0,55 + 0,605) = 33 100 kg = 33,1 tấn.</p><p>Với H = 50% ⇒ m<sub>vinyl cyanide</sub> = 33,1 / 0,50 = <b>66,2 tấn</b>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc22_q5",
+    "grade": "12",
+    "chapter": "Ăn mòn kim loại",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 7)",
+    "stem": "<p>Một thanh Mg nặng 6,00 kg gắn vào đường ống thép chôn dưới đất ẩm tạo dòng điện bảo vệ không đổi I = 0,03 A. Khi thanh Mg bị ăn mòn hết 50% thì cần thay thế. Thời gian (năm) sử dụng của thanh Mg trên là (1 năm = 365 ngày; F = 96 500 C/mol)</p>",
+    "options": [
+      "14,4.",
+      "25,5.",
+      "36,4.",
+      "28,5."
+    ],
+    "answer": "B",
+    "hints": [
+      "n(Mg tan) = 3000/24 = 125 mol ⇒ ne = 250 mol ⇒ t = ne·F / I."
+    ],
+    "solution": "<p>n<sub>Mg</sub> = 3 000 / 24 = 125 mol ⇒ n<sub>e</sub> = 250 mol ⇒ t = (250 × 96 500) / (0,03 × 365 × 86 400) ≈ <b>25,5 năm</b>. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc22_q6",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 9)",
+    "stem": "<p>Một vận động viên nặng 80 kg cần 2,5 g protein/(kg·ngày). Khẩu phần hằng ngày gồm x gam ức gà (31 g protein/100 g), 40 g cá ngừ (29 g/100 g), 12 quả trứng (6,3 g/quả) và 2 muỗng whey protein (27 g/muỗng). Giá trị của x là</p>",
+    "options": [
+      "276,8.",
+      "200.",
+      "191,7.",
+      "189,7."
+    ],
+    "answer": "D",
+    "hints": [
+      "Tổng protein cần = 200 g; trừ đi protein từ cá ngừ, trứng và whey rồi chia 0,31."
+    ],
+    "solution": "<p>Protein từ các nguồn khác = 0,4×29 + 12×6,3 + 2×27 = 141,2 g ⇒ cần thêm 200 − 141,2 = 58,8 g từ ức gà.</p><p>x = 58,8 / 0,31 = <b>189,7 g</b>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc22_q7",
+    "grade": "11",
+    "chapter": "Môi trường & Dung dịch",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 10)",
+    "stem": "<p>Theo QCVN 08-MT:2015/BTNMT, giới hạn nồng độ PO<sub>4</sub><sup>3−</sup> (tính theo P, mg/L): A1 (0–0,1); A2 (0,1–0,2); B1 (0,2–0,3); B2 (0,3–0,5). Mẫu nước 4,0 lít chứa 3,5×10<sup>−3</sup> gam ion PO<sub>4</sub><sup>3−</sup> được xếp vào hạng nào?</p>",
+    "options": [
+      "A1.",
+      "B2.",
+      "B1.",
+      "A2."
+    ],
+    "answer": "C",
+    "hints": [
+      "Quy đổi 3,5 mg PO4^3− (M = 95) sang mg P (M = 31) rồi chia cho 4 L."
+    ],
+    "solution": "<p>C<sub>P</sub> = [3,5 × (31/95)] / 4 = 0,2855 mg/L ∈ (0,2–0,3) ⇒ hạng <b>B1</b>. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "vdc22_q8",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 11)",
+    "stem": "<p>Một gian phòng kích thước 4,0 m × 2,8 m × 5,0 m bị nhiễm 8,5 gam khí H<sub>2</sub>S (ở 25 °C, 1 bar, V<sub>m</sub> = 24,79 L/mol). Biết ngưỡng ~100 ppm gây kích thích màng phổi; 400–700 ppm nguy hiểm tính mạng; &gt; 800 ppm tử vong. Nồng độ H<sub>2</sub>S (ppm thể tích) và mức độ độc hại là</p>",
+    "options": [
+      "110,67 ppm; có nguy cơ gây kích thích màng phổi.",
+      "123,95 ppm; có nguy cơ gây kích thích màng phổi.",
+      "1239,5 ppm; gây mất ý thức và tử vong ngay lập tức.",
+      "495,80 ppm; có nguy cơ gây hại đến tính mạng."
+    ],
+    "answer": "A",
+    "hints": [
+      "V(phòng) = 56 000 L; V(H2S) = (8,5/34) × 24,79 = 6,1975 L."
+    ],
+    "solution": "<p>V<sub>phòng</sub> = 4 × 2,8 × 5 = 56 m<sup>3</sup> = 56 000 L; V<sub>H<sub>2</sub>S</sub> = (8,5/34) × 24,79 = 6,1975 L.</p><p>Nồng độ = (6,1975 / 56 000) × 10<sup>6</sup> = <b>110,67 ppm</b> (kích thích màng phổi). Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "vdc22_q9",
+    "grade": "11",
+    "chapter": "Cân bằng trong dung dịch nước",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 12)",
+    "stem": "<p>Khối lượng vôi sống (CaO) cần dùng cho 1 m<sup>3</sup> nước thải có pH = 4 để nâng pH lên 7 là (bỏ qua thủy phân muối)</p>",
+    "options": [
+      "4,20 gam.",
+      "0,56 gam.",
+      "2,80 gam.",
+      "0,28 gam."
+    ],
+    "answer": "C",
+    "hints": [
+      "1 m3 = 1000 L; n(H+) = 1000 × 10^(−4) = 0,1 mol ⇒ n(CaO) = 0,05 mol."
+    ],
+    "solution": "<p>n<sub>H<sup>+</sup></sub> = 1 000 × 10<sup>−4</sup> = 0,1 mol ⇒ n<sub>CaO</sub> = 0,05 mol ⇒ m<sub>CaO</sub> = 0,05 × 56 = <b>2,80 gam</b>. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "vdc22_q10",
+    "grade": "12",
+    "chapter": "Ăn mòn kim loại",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 13)",
+    "stem": "<p>Nhúng thanh Fe (0,28 g) và thanh Cu nối dây dẫn vào dung dịch H<sub>2</sub>SO<sub>4</sub> 0,5 M. Sau một thời gian, khối lượng thanh sắt còn 0,168 g. Thể tích khí H<sub>2</sub> thoát ra (mL, đkc 25 °C, 1 bar) là</p>",
+    "options": [
+      "24,8.",
+      "49,6.",
+      "74,4.",
+      "37,2."
+    ],
+    "answer": "B",
+    "hints": [
+      "n(Fe tan) = (0,28 − 0,168)/56 = 0,002 mol = n(H2)."
+    ],
+    "solution": "<p>n<sub>Fe tan</sub> = (0,28 − 0,168) / 56 = 0,002 mol ⇒ V<sub>H<sub>2</sub></sub> = 0,002 × 24 790 = <b>49,6 mL</b>. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc22_q11",
+    "grade": "11",
+    "chapter": "Carboxylic acid",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 14)",
+    "stem": "<p>Ibuprofen có công thức phân tử C<sub>13</sub>H<sub>18</sub>O<sub>2</sub> (M = 206). Nếu mỗi viên thuốc chứa 300 mg ibuprofen thì từ 1 mol ibuprofen có thể sản xuất được bao nhiêu viên thuốc?</p>",
+    "options": [
+      "6,73×10<sup>2</sup>.",
+      "6,86×10<sup>2</sup>.",
+      "6,73×10<sup>−1</sup>.",
+      "6,87×10<sup>−1</sup>."
+    ],
+    "answer": "B",
+    "hints": [
+      "1 mol ibuprofen = 206 g = 206 000 mg; chia cho 300 mg/viên."
+    ],
+    "solution": "<p>Số viên = 206 000 / 300 = 686,67 ≈ <b>6,86×10<sup>2</sup></b> viên. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc22_q12",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 15)",
+    "stem": "<p>Aspirin (acetylsalicylic acid, CH<sub>3</sub>COOC<sub>6</sub>H<sub>4</sub>COOH) được điều chế từ salicylic acid (HOC<sub>6</sub>H<sub>4</sub>COOH) và acetic anhydride ((CH<sub>3</sub>CO)<sub>2</sub>O).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong phản ứng điều chế aspirin, nhóm carboxylic acid (–COOH) của salicylic acid bị acetyl hóa.",
+        "ans": false,
+        "trap": "Nhóm bị acetyl hóa là nhóm –OH phenol, không phải nhóm –COOH."
+      },
+      {
+        "label": "b",
+        "text": "Phân tử aspirin có chứa tổng cộng 6 liên kết π (4 từ vòng benzene và 2 từ nhóm carboxyl).",
+        "ans": false,
+        "trap": "Vòng benzene có 3 liên kết π, thêm 1 π ở nhóm ester và 1 π ở nhóm –COOH ⇒ tổng cộng 5 liên kết π."
+      },
+      {
+        "label": "c",
+        "text": "Khi thủy phân aspirin trong môi trường kiềm dư, sản phẩm thu được gồm ion salicylate và ion acetate đều có tính acid yếu.",
+        "ans": false,
+        "trap": "Các anion gốc acid yếu (CH3COO−, −OC6H4COO−) có tính BASE yếu trong nước."
+      },
+      {
+        "label": "d",
+        "text": "Sử dụng aspirin trong thời gian dài có thể gây kích ứng niêm mạc dạ dày.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Kiểm tra nhóm chức phản ứng với (CH3CO)2O (nhóm –OH phenol) và tổng số liên kết π (3 + 1 + 1 = 5)."
+    ],
+    "solution": "<p><b>a) Sai:</b> Nhóm –OH phenol bị acetyl hóa.<br><b>b) Sai:</b> Tổng số liên kết π là 5 (3 ở vòng benzene + 1 ở C=O ester + 1 ở C=O acid).<br><b>c) Sai:</b> Các ion này bị thủy phân cho môi trường base yếu.<br><b>d) Đúng.</b></p>"
+  },
+  {
+    "id": "vdc22_q13",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 16)",
+    "stem": "<p>Thiết bị breathalyzer đo nồng độ cồn khí thở dựa trên phản ứng (*): C<sub>2</sub>H<sub>5</sub>OH + K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>SO<sub>4</sub> →<sup>Ag<sup>+</sup></sup> CH<sub>3</sub>COOH + Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O. Theo Nghị định 100/2019 (sửa đổi 123/2021), người đi xe máy có nồng độ cồn &gt; 0,4 mg/L khí thở bị phạt 6–8 triệu đồng và tước GPLX 22–24 tháng.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sau khi uống đồ uống có cồn, ethanol được hấp thụ vào cơ thể qua hệ tiêu hóa.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Tổng hệ số tối giản của tất cả các chất tham gia và sản phẩm trong phản ứng (*) bằng 30.",
+        "ans": false,
+        "trap": "3C2H5OH + 2K2Cr2O7 + 8H2SO4 → 3CH3COOH + 2Cr2(SO4)3 + 2K2SO4 + 11H2O ⇒ tổng hệ số = 3+2+8+3+2+2+11 = 31."
+      },
+      {
+        "label": "c",
+        "text": "Một mẫu khí thở 26,25 mL làm phản ứng hết 0,056 mg K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> thì người đi xe máy bị phạt mức 6–8 triệu đồng và tước GPLX 22–24 tháng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phương pháp sản xuất đồ uống có cồn phổ biến là hydrate hóa alkene.",
+        "ans": false,
+        "trap": "Đồ uống có cồn được sản xuất bằng phương pháp lên men sinh học từ tinh bột/đường."
+      }
+    ],
+    "hints": [
+      "Cân bằng tỉ lệ 3 C2H5OH : 2 K2Cr2O7; tính mg C2H5OH / L khí thở."
+    ],
+    "solution": "<p><b>a) Đúng.</b><br><b>b) Sai:</b> 3 + 2 + 8 + 3 + 2 + 2 + 11 = 31.<br><b>c) Đúng:</b> n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = (3/2) × (0,056/294) = 2,857×10<sup>−4</sup> mmol ⇒ m = 0,01314 mg trong 0,02625 L ⇒ nồng độ = <b>0,50 mg/L</b> &gt; 0,4 mg/L.<br><b>d) Sai:</b> Sản xuất đồ uống có cồn bằng phương pháp lên men.</p>"
+  },
+  {
+    "id": "vdc22_q14",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 17)",
+    "stem": "<p>Chất béo là triester của glycerol và acid béo. Dầu ăn thường ở thể lỏng còn mỡ động vật thường ở thể rắn tại nhiệt độ phòng.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thành phần chính của dầu ăn là chất béo chứa nhiều gốc acid béo không no, còn mỡ chứa chủ yếu gốc acid béo no.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Dầu ăn và mỡ chứa các triglyceride là phân tử phân cực mạnh nên ít tan trong nước.",
+        "ans": false,
+        "trap": "Triglyceride là phân tử kém phân cực (hoặc hầu như không phân cực) nên không tan trong nước (dung môi phân cực)."
+      },
+      {
+        "label": "c",
+        "text": "Xà phòng rửa sạch dầu mỡ do phân tử có đầu ưa nước (nhóm carboxylate) và đuôi kị nước (gốc hydrocarbon dài) nhũ hóa vết dầu mỡ.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Lớp mỡ dày của gấu Bắc Cực vừa là nguồn dự trữ năng lượng khi ngủ đông, vừa là lớp cách nhiệt chống lạnh.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Kiểm tra tính phân cực của triglyceride (kém phân cực, không tan trong nước)."
+    ],
+    "solution": "<p><b>a) Đúng.</b> <b>b) Sai</b> (triglyceride hầu như không phân cực). <b>c) Đúng.</b> <b>d) Đúng.</b></p>"
+  },
+  {
+    "id": "vdc22_q15",
+    "grade": "11",
+    "chapter": "Cân bằng & Tách chất",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 18)",
+    "stem": "<p>Nước hoa đậu biếc chứa sắc tố anthocyanin (màu xanh biếc trung tính), chuyển sang đỏ tím ở pH &lt; 7 và xanh thẫm ở pH &gt; 7.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Vắt nước cốt chanh vào cốc nước hoa đậu biếc làm màu chuyển từ xanh biếc sang đỏ tím.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Cho nước vôi trong vào cốc nước hoa đậu biếc làm màu chuyển từ xanh biếc sang xanh thẫm.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Cho dung dịch K<sub>2</sub>CO<sub>3</sub> vào cốc nước hoa đậu biếc thì màu không thay đổi.",
+        "ans": false,
+        "trap": "K2CO3 thủy phân cho môi trường kiềm (pH > 7) nên dung dịch chuyển xanh thẫm."
+      },
+      {
+        "label": "d",
+        "text": "Việc ngâm hoa đậu biếc trong nước sôi để lấy màu là áp dụng phương pháp chưng cất.",
+        "ans": false,
+        "trap": "Đây là phương pháp chiết lỏng–rắn."
+      }
+    ],
+    "hints": [
+      "K2CO3 có môi trường kiềm (pH > 7); ngâm trích li bằng nước sôi là chiết lỏng–rắn."
+    ],
+    "solution": "<p><b>a) Đúng</b> (chanh có pH &lt; 7). <b>b) Đúng</b> (Ca(OH)<sub>2</sub> có pH &gt; 7). <b>c) Sai</b> (K<sub>2</sub>CO<sub>3</sub> có pH &gt; 7). <b>d) Sai</b> (phương pháp chiết).</p>"
+  },
+  {
+    "id": "vdc22_q16",
+    "grade": "12",
+    "chapter": "Hợp chất tự nhiên",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 19)",
+    "stem": "<p>Rutin có nhiều trong hoa hòe, thủy phân 1 phân tử rutin với 2 phân tử H<sub>2</sub>O thu được quercetin, glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) và rhamnose (C<sub>6</sub>H<sub>12</sub>O<sub>5</sub>). Độ tan của rutin trong nước ở 100 °C là 5,2 g/L và ở 25 °C là 0,125 g/L.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Không nên uống trà hoa hòe vì hoa hòe chứa các chất gây hại cho sức khỏe.",
+        "ans": false,
+        "trap": "Trà hoa hòe chứa rutin có lợi cho thành mạch và tim mạch."
+      },
+      {
+        "label": "b",
+        "text": "Công thức phân tử của rutin là C<sub>26</sub>H<sub>28</sub>O<sub>16</sub>.",
+        "ans": false,
+        "trap": "Rutin là C27H30O16 (bằng C15H10O7 + C6H12O6 + C6H12O5 − 2H2O)."
+      },
+      {
+        "label": "c",
+        "text": "Để tách rutin từ hoa hòe có thể dùng phương pháp chiết bằng nước nóng rồi kết tinh khi làm lạnh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Công thức phân tử của quercetin là C<sub>15</sub>H<sub>10</sub>O<sub>7</sub>.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Bảo toàn nguyên tử: C15H10O7 + C6H12O6 + C6H12O5 − 2H2O = C27H30O16."
+    ],
+    "solution": "<p><b>a) Sai.</b> <b>b) Sai</b> (C<sub>27</sub>H<sub>30</sub>O<sub>16</sub>). <b>c) Đúng</b> (độ tan giảm mạnh từ 5,2 xuống 0,125 g/L). <b>d) Đúng.</b></p>"
+  },
+  {
+    "id": "vdc22_q17",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 21)",
+    "stem": "<p>Nồng độ đạm (độ đạm) là % khối lượng nitrogen trong thực phẩm. Một cơ sở lấy 500 lít sữa có độ đạm 17% (D = 1,1 g/mL), pha thêm 10 lít nước (D = 1,0 g/mL), rồi thêm m kg melamine (C<sub>3</sub>H<sub>6</sub>N<sub>6</sub>, M = 126) để hỗn hợp sau cùng vẫn đạt độ đạm 17%. Tính giá trị của m. (Làm tròn đến hàng phần trăm)</p>",
+    "answer": "3,42",
+    "tolerance": 0.02,
+    "unit": "kg",
+    "traps": [
+      "Quên cộng thêm m kg melamine vào mẫu số tổng khối lượng hỗn hợp sau pha."
+    ],
+    "hints": [
+      "m(sữa) = 550 kg (93,5 kg N); thêm 10 kg nước thành 560 kg. (93,5 + (84/126)m) / (560 + m) = 0,17."
+    ],
+    "solution": "<p>m<sub>sữa</sub> = 500 × 1,1 = 550 kg (chứa 550 × 17% = 93,5 kg N). Thêm 10 kg nước và m kg melamine (%N = 84/126 = 2/3):</p><p>(93,5 + 2m/3) / (560 + m) = 0,17 ⇒ (2/3 − 0,17)m = 1,7 ⇒ m = 3,4228 kg ≈ <b>3,42 kg</b>.</p>"
+  },
+  {
+    "id": "vdc22_q18",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 22)",
+    "stem": "<p>Máy đo nồng độ cồn chứa bột CrO<sub>3</sub> oxi hóa hoàn toàn hơi rượu C<sub>2</sub>H<sub>5</sub>OH thành CO<sub>2</sub> và Cr<sub>2</sub>O<sub>3</sub> màu xanh lục. WHO quy định 1 đơn vị uống chuẩn tương ứng 0,23 mg C<sub>2</sub>H<sub>5</sub>OH/L khí thở. Nếu máy đo ghi nhận 16 mg CrO<sub>3</sub> đã phản ứng trên 1 lít khí thở thì người đó đo được bao nhiêu đơn vị uống chuẩn? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "8",
+    "tolerance": 0.1,
+    "unit": "đơn vị",
+    "traps": [
+      "Cân bằng sai tỉ lệ electron: 1 C2H5OH nhường 12e (C từ −2 lên +4), 1 CrO3 nhận 3e ⇒ tỉ lệ 1 C2H5OH : 4 CrO3."
+    ],
+    "hints": [
+      "C2H5OH + 4CrO3 → 2Cr2O3 + 2CO2 + 3H2O ⇒ n(C2H5OH) = 0,25·n(CrO3)."
+    ],
+    "solution": "<p>PTHH: C<sub>2</sub>H<sub>5</sub>OH + 4CrO<sub>3</sub> → 2Cr<sub>2</sub>O<sub>3</sub> + 2CO<sub>2</sub> + 3H<sub>2</sub>O.</p><p>n<sub>CrO<sub>3</sub></sub> = 16 / 100 = 0,16 mmol ⇒ n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 0,04 mmol ⇒ m = 0,04 × 46 = 1,84 mg/L.</p><p>Số đơn vị chuẩn = 1,84 / 0,23 = <b>8</b>.</p>"
+  },
+  {
+    "id": "vdc22_q19",
+    "grade": "12",
+    "chapter": "Ester – Hợp chất tự nhiên",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 3 (Câu 25)",
+    "stem": "<p>Salicin (C<sub>13</sub>H<sub>18</sub>O<sub>7</sub>, M = 286) từ vỏ cây liễu được chuyển hóa thành salicylic acid (C<sub>7</sub>H<sub>6</sub>O<sub>3</sub>, M = 138) qua 2 giai đoạn (thủy phân rồi oxi hóa) như sơ đồ bên, hiệu suất mỗi giai đoạn đều đạt 70%. Từ 1,0 tấn salicin (chứa 25% tạp chất trơ) điều chế được bao nhiêu kg salicylic acid? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "177",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Chỉ nhân 70% một lần thay vì 0,70 × 0,70 = 49% cho cả 2 giai đoạn."
+    ],
+    "hints": [
+      "m(salicin nguyên chất) = 750 kg ⇒ m(salicylic acid) = (750/286) × 138 × 0,70 × 0,70."
+    ],
+    "solution": "<p>m<sub>salicin nguyên chất</sub> = 1 000 × 75% = 750 kg ⇒ m<sub>salicylic acid</sub> = (750 / 286) × 138 × 0,7 × 0,7 = 177,33 kg ≈ <b>177 kg</b>.</p>",
+    "image": "images/vdc22_q19_salicin.webp"
+  }
+]

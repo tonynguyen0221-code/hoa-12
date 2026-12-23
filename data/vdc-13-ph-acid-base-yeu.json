@@ -1,137 +1,132 @@
-{
-  "id": "vdc-13-ph-acid-base-yeu",
-  "title": "VDC 13 — Bài toán pH Acid – Base Yếu (6 câu)",
-  "group": "Chuyên đề VDC",
-  "questions": [
-    {
-      "id": "vdc13_q1",
-      "grade": "11",
-      "chapter": "Cân bằng hóa học",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài tập pH của Acid – Base Yếu",
-      "stem": "<p>Cho dung dịch đơn acid yếu HA 0,2 M có hằng số acid K<sub>a</sub> = 2,8×10<sup>−6</sup>. Tính pH của dung dịch acid đó (bỏ qua sự phân li của nước). <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "3,13",
-      "tolerance": 0.02,
-      "unit": "",
-      "traps": [
-        "Quên lấy căn bậc hai khi tính [H⁺] = √(Ka·C)",
-        "Tính nhầm pOH thay vì pH"
-      ],
-      "hints": [
-        "Giải phương trình cân bằng x² / (0,2 − x) = 2,8×10⁻⁶ (hoặc gần đúng x ≈ √(Ka·C) do Ka ≪ C).",
-        "pH = −lg[H⁺]."
-      ],
-      "solution": "<p>Cân bằng phân li: HA ⇌ H<sup>+</sup> + A<sup>−</sup>.<br>Đặt [H<sup>+</sup>] = x (M): x<sup>2</sup> / (0,2 − x) = 2,8×10<sup>−6</sup>.<br>Vì K<sub>a</sub> ≪ C nên x ≈ √(2,8×10<sup>−6</sup> × 0,2) = 7,483×10<sup>−4</sup> M (giải chính xác: x = 7,469×10<sup>−4</sup> M).<br>⇒ pH = −lg(7,469×10<sup>−4</sup>) = <strong>3,13</strong>.</p>"
-    },
-    {
-      "id": "vdc13_q2",
-      "grade": "11",
-      "chapter": "Cân bằng hóa học",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài tập pH của Acid – Base Yếu",
-      "stem": "<p>Cho dung dịch CH<sub>3</sub>COOH 0,2 M. Biết hằng số cân bằng của sự phân li CH<sub>3</sub>COOH là K<sub>a</sub> = 1,8×10<sup>−5</sup> (bỏ qua sự phân li của nước). Tính pH của dung dịch trên. <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "2,72",
-      "tolerance": 0.02,
-      "unit": "",
-      "traps": [
-        "Coi CH₃COOH là acid mạnh và tính −lg(0,2) = 0,70",
-        "Quên lấy căn bậc hai"
-      ],
-      "hints": [
-        "x² / (0,2 − x) = 1,8×10⁻⁵ ⇒ x ≈ 1,89×10⁻³ M.",
-        "pH = −lg(x)."
-      ],
-      "solution": "<p>CH<sub>3</sub>COOH ⇌ CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup>.<br>x<sup>2</sup> / (0,2 − x) = 1,8×10<sup>−5</sup> ⇒ x = 1,888×10<sup>−3</sup> M (gần đúng √(0,2 × 1,8×10<sup>−5</sup>) = 1,897×10<sup>−3</sup> M).<br>⇒ pH = −lg(1,888×10<sup>−3</sup>) = <strong>2,72</strong>.</p>"
-    },
-    {
-      "id": "vdc13_q3",
-      "grade": "11",
-      "chapter": "Cân bằng hóa học",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài tập pH của Acid – Base Yếu",
-      "stem": "<p>Cho dung dịch NH<sub>3</sub> 0,1 M, biết hằng số base K<sub>b</sub> = 1,86×10<sup>−5</sup> (bỏ qua sự phân li của nước). Tính pH của dung dịch trên. <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "11,13",
-      "tolerance": 0.02,
-      "unit": "",
-      "traps": [
-        "Nhập pOH = 2,87 thay vì pH = 14 − pOH"
-      ],
-      "hints": [
-        "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ ⇒ [OH⁻]² / (0,1 − [OH⁻]) = 1,86×10⁻⁵.",
-        "Tính pOH = −lg[OH⁻] rồi lấy pH = 14 − pOH."
-      ],
-      "solution": "<p>NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup>.<br>x<sup>2</sup> / (0,1 − x) = 1,86×10<sup>−5</sup> ⇒ x = [OH<sup>−</sup>] = 1,355×10<sup>−3</sup> M.<br>pOH = −lg(1,355×10<sup>−3</sup>) = 2,868.<br>⇒ pH = 14 − 2,868 = <strong>11,13</strong>.</p>"
-    },
-    {
-      "id": "vdc13_q4",
-      "grade": "11",
-      "chapter": "Cân bằng hóa học",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài tập pH của Acid – Base Yếu",
-      "stem": "<p>Ascorbic acid (vitamin C) là một acid hữu cơ được kí hiệu đơn giản là HAsc, phân tử khối là 176. Một học sinh hòa tan 5,0 g ascorbic acid vào 250 mL nước. Tính pH của dung dịch thu được, biết cân bằng phân li:<br>HAsc ⇌ H<sup>+</sup> + Asc<sup>−</sup> có K<sub>a</sub> = 8×10<sup>−5</sup>. <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "2,53",
-      "tolerance": 0.02,
-      "unit": "",
-      "traps": [
-        "Quên đổi 250 mL sang 0,25 L khi tính nồng độ C_M",
-        "Dùng công thức gần đúng √(Ka·C) mà bỏ qua sai số nhỏ (vẫn nằm trong dung sai ±0,02)"
-      ],
-      "hints": [
-        "Tính C_M = (5,0 / 176) / 0,25 = 0,11364 M.",
-        "Giải phương trình bậc hai x² + 8×10⁻⁵·x − 8×10⁻⁵·C_M = 0."
-      ],
-      "solution": "<p>Nồng độ ban đầu: C<sub>M</sub>(HAsc) = (5,0 / 176) / 0,25 = 0,11364 M.<br>Giải phương trình cân bằng: x<sup>2</sup> / (0,11364 − x) = 8×10<sup>−5</sup><br>⇒ x<sup>2</sup> + 8×10<sup>−5</sup>x − 9,0909×10<sup>−6</sup> = 0 ⇒ x = [H<sup>+</sup>] = 2,975×10<sup>−3</sup> M.<br>⇒ pH = −lg(2,975×10<sup>−3</sup>) = <strong>2,53</strong>.</p>"
-    },
-    {
-      "id": "vdc13_q5",
-      "grade": "11",
-      "chapter": "Cân bằng hóa học",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài tập pH của Acid – Base Yếu",
-      "stem": "<p>Cho dung dịch đệm X gồm NH<sub>4</sub>Cl 0,1 M và NH<sub>3</sub> 0,1 M. Biết NH<sub>3</sub> có hằng số base K<sub>b</sub> = 1,86×10<sup>−5</sup>. Tính pH của dung dịch X (bỏ qua sự phân li của nước). <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "9,27",
-      "tolerance": 0.02,
-      "unit": "",
-      "traps": [
-        "Lấy −lg(Kb) = 4,73 làm pH (đó là pOH!)",
-        "Quên hiệu ứng ion chung của NH₄⁺ từ NH₄Cl"
-      ],
-      "hints": [
-        "Đây là hệ đệm base yếu NH₃ / NH₄⁺ với C_base = C_acid = 0,1 M.",
-        "pOH = pK_b + lg(C_acid / C_base) = pK_b = −lg(1,86×10⁻⁵) ⇒ pH = 14 − pOH."
-      ],
-      "solution": "<p>Trong dung dịch đệm NH<sub>3</sub> / NH<sub>4</sub><sup>+</sup>:<br>NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup> (K<sub>b</sub> = 1,86×10<sup>−5</sup>).<br>Do [NH<sub>4</sub><sup>+</sup>] ≈ [NH<sub>3</sub>] = 0,1 M nên [OH<sup>−</sup>] ≈ K<sub>b</sub> = 1,86×10<sup>−5</sup> M.<br>pOH = −lg(1,86×10<sup>−5</sup>) = 4,7305.<br>⇒ pH = 14 − 4,7305 = <strong>9,27</strong>.</p>"
-    },
-    {
-      "id": "vdc13_q6",
-      "grade": "11",
-      "chapter": "Cân bằng hóa học",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài tập pH của Acid – Base Yếu",
-      "stem": "<p>Cho dung dịch đệm X gồm CH<sub>3</sub>COONa 0,1 M và CH<sub>3</sub>COOH 0,1 M. Biết acetic acid có hằng số acid K<sub>a</sub> = 1,75×10<sup>−5</sup>. Tính pH của dung dịch X (bỏ qua sự phân li của nước). <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
-      "answer": "4,76",
-      "tolerance": 0.02,
-      "unit": "",
-      "traps": [
-        "Tính như dung dịch CH₃COOH đơn lẻ mà quên hiệu ứng ion chung CH₃COO⁻"
-      ],
-      "hints": [
-        "Hệ đệm acid yếu CH₃COOH / CH₃COO⁻ có C_acid = C_base = 0,1 M.",
-        "pH = pK_a + lg(C_muối / C_acid) = −lg(1,75×10⁻⁵)."
-      ],
-      "solution": "<p>Trong dung dịch đệm CH<sub>3</sub>COOH / CH<sub>3</sub>COO<sup>−</sup>:<br>CH<sub>3</sub>COOH ⇌ CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup> (K<sub>a</sub> = 1,75×10<sup>−5</sup>).<br>Do [CH<sub>3</sub>COO<sup>−</sup>] ≈ [CH<sub>3</sub>COOH] = 0,1 M nên [H<sup>+</sup>] ≈ K<sub>a</sub> = 1,75×10<sup>−5</sup> M.<br>⇒ pH = −lg(1,75×10<sup>−5</sup>) = <strong>4,76</strong>.</p>"
-    }
-  ]
-}
+[
+  {
+    "id": "vdc13_q1",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài tập pH của Acid – Base Yếu",
+    "stem": "<p>Cho dung dịch đơn acid yếu HA 0,2 M có hằng số acid K<sub>a</sub> = 2,8×10<sup>−6</sup>. Tính pH của dung dịch acid đó (bỏ qua sự phân li của nước). <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "3,13",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "Quên lấy căn bậc hai khi tính [H⁺] = √(Ka·C)",
+      "Tính nhầm pOH thay vì pH"
+    ],
+    "hints": [
+      "Giải phương trình cân bằng x² / (0,2 − x) = 2,8×10⁻⁶ (hoặc gần đúng x ≈ √(Ka·C) do Ka ≪ C).",
+      "pH = −lg[H⁺]."
+    ],
+    "solution": "<p>Cân bằng phân li: HA ⇌ H<sup>+</sup> + A<sup>−</sup>.<br>Đặt [H<sup>+</sup>] = x (M): x<sup>2</sup> / (0,2 − x) = 2,8×10<sup>−6</sup>.<br>Vì K<sub>a</sub> ≪ C nên x ≈ √(2,8×10<sup>−6</sup> × 0,2) = 7,483×10<sup>−4</sup> M (giải chính xác: x = 7,469×10<sup>−4</sup> M).<br>⇒ pH = −lg(7,469×10<sup>−4</sup>) = <strong>3,13</strong>.</p>"
+  },
+  {
+    "id": "vdc13_q2",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài tập pH của Acid – Base Yếu",
+    "stem": "<p>Cho dung dịch CH<sub>3</sub>COOH 0,2 M. Biết hằng số cân bằng của sự phân li CH<sub>3</sub>COOH là K<sub>a</sub> = 1,8×10<sup>−5</sup> (bỏ qua sự phân li của nước). Tính pH của dung dịch trên. <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "2,72",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "Coi CH₃COOH là acid mạnh và tính −lg(0,2) = 0,70",
+      "Quên lấy căn bậc hai"
+    ],
+    "hints": [
+      "x² / (0,2 − x) = 1,8×10⁻⁵ ⇒ x ≈ 1,89×10⁻³ M.",
+      "pH = −lg(x)."
+    ],
+    "solution": "<p>CH<sub>3</sub>COOH ⇌ CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup>.<br>x<sup>2</sup> / (0,2 − x) = 1,8×10<sup>−5</sup> ⇒ x = 1,888×10<sup>−3</sup> M (gần đúng √(0,2 × 1,8×10<sup>−5</sup>) = 1,897×10<sup>−3</sup> M).<br>⇒ pH = −lg(1,888×10<sup>−3</sup>) = <strong>2,72</strong>.</p>"
+  },
+  {
+    "id": "vdc13_q3",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài tập pH của Acid – Base Yếu",
+    "stem": "<p>Cho dung dịch NH<sub>3</sub> 0,1 M, biết hằng số base K<sub>b</sub> = 1,86×10<sup>−5</sup> (bỏ qua sự phân li của nước). Tính pH của dung dịch trên. <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "11,13",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "Nhập pOH = 2,87 thay vì pH = 14 − pOH"
+    ],
+    "hints": [
+      "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻ ⇒ [OH⁻]² / (0,1 − [OH⁻]) = 1,86×10⁻⁵.",
+      "Tính pOH = −lg[OH⁻] rồi lấy pH = 14 − pOH."
+    ],
+    "solution": "<p>NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup>.<br>x<sup>2</sup> / (0,1 − x) = 1,86×10<sup>−5</sup> ⇒ x = [OH<sup>−</sup>] = 1,355×10<sup>−3</sup> M.<br>pOH = −lg(1,355×10<sup>−3</sup>) = 2,868.<br>⇒ pH = 14 − 2,868 = <strong>11,13</strong>.</p>"
+  },
+  {
+    "id": "vdc13_q4",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài tập pH của Acid – Base Yếu",
+    "stem": "<p>Ascorbic acid (vitamin C) là một acid hữu cơ được kí hiệu đơn giản là HAsc, phân tử khối là 176. Một học sinh hòa tan 5,0 g ascorbic acid vào 250 mL nước. Tính pH của dung dịch thu được, biết cân bằng phân li:<br>HAsc ⇌ H<sup>+</sup> + Asc<sup>−</sup> có K<sub>a</sub> = 8×10<sup>−5</sup>. <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "2,53",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "Quên đổi 250 mL sang 0,25 L khi tính nồng độ C_M",
+      "Dùng công thức gần đúng √(Ka·C) mà bỏ qua sai số nhỏ (vẫn nằm trong dung sai ±0,02)"
+    ],
+    "hints": [
+      "Tính C_M = (5,0 / 176) / 0,25 = 0,11364 M.",
+      "Giải phương trình bậc hai x² + 8×10⁻⁵·x − 8×10⁻⁵·C_M = 0."
+    ],
+    "solution": "<p>Nồng độ ban đầu: C<sub>M</sub>(HAsc) = (5,0 / 176) / 0,25 = 0,11364 M.<br>Giải phương trình cân bằng: x<sup>2</sup> / (0,11364 − x) = 8×10<sup>−5</sup><br>⇒ x<sup>2</sup> + 8×10<sup>−5</sup>x − 9,0909×10<sup>−6</sup> = 0 ⇒ x = [H<sup>+</sup>] = 2,975×10<sup>−3</sup> M.<br>⇒ pH = −lg(2,975×10<sup>−3</sup>) = <strong>2,53</strong>.</p>"
+  },
+  {
+    "id": "vdc13_q5",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài tập pH của Acid – Base Yếu",
+    "stem": "<p>Cho dung dịch đệm X gồm NH<sub>4</sub>Cl 0,1 M và NH<sub>3</sub> 0,1 M. Biết NH<sub>3</sub> có hằng số base K<sub>b</sub> = 1,86×10<sup>−5</sup>. Tính pH của dung dịch X (bỏ qua sự phân li của nước). <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "9,27",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "Lấy −lg(Kb) = 4,73 làm pH (đó là pOH!)",
+      "Quên hiệu ứng ion chung của NH₄⁺ từ NH₄Cl"
+    ],
+    "hints": [
+      "Đây là hệ đệm base yếu NH₃ / NH₄⁺ với C_base = C_acid = 0,1 M.",
+      "pOH = pK_b + lg(C_acid / C_base) = pK_b = −lg(1,86×10⁻⁵) ⇒ pH = 14 − pOH."
+    ],
+    "solution": "<p>Trong dung dịch đệm NH<sub>3</sub> / NH<sub>4</sub><sup>+</sup>:<br>NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup> (K<sub>b</sub> = 1,86×10<sup>−5</sup>).<br>Do [NH<sub>4</sub><sup>+</sup>] ≈ [NH<sub>3</sub>] = 0,1 M nên [OH<sup>−</sup>] ≈ K<sub>b</sub> = 1,86×10<sup>−5</sup> M.<br>pOH = −lg(1,86×10<sup>−5</sup>) = 4,7305.<br>⇒ pH = 14 − 4,7305 = <strong>9,27</strong>.</p>"
+  },
+  {
+    "id": "vdc13_q6",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài tập pH của Acid – Base Yếu",
+    "stem": "<p>Cho dung dịch đệm X gồm CH<sub>3</sub>COONa 0,1 M và CH<sub>3</sub>COOH 0,1 M. Biết acetic acid có hằng số acid K<sub>a</sub> = 1,75×10<sup>−5</sup>. Tính pH của dung dịch X (bỏ qua sự phân li của nước). <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+    "answer": "4,76",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "Tính như dung dịch CH₃COOH đơn lẻ mà quên hiệu ứng ion chung CH₃COO⁻"
+    ],
+    "hints": [
+      "Hệ đệm acid yếu CH₃COOH / CH₃COO⁻ có C_acid = C_base = 0,1 M.",
+      "pH = pK_a + lg(C_muối / C_acid) = −lg(1,75×10⁻⁵)."
+    ],
+    "solution": "<p>Trong dung dịch đệm CH<sub>3</sub>COOH / CH<sub>3</sub>COO<sup>−</sup>:<br>CH<sub>3</sub>COOH ⇌ CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup> (K<sub>a</sub> = 1,75×10<sup>−5</sup>).<br>Do [CH<sub>3</sub>COO<sup>−</sup>] ≈ [CH<sub>3</sub>COOH] = 0,1 M nên [H<sup>+</sup>] ≈ K<sub>a</sub> = 1,75×10<sup>−5</sup> M.<br>⇒ pH = −lg(1,75×10<sup>−5</sup>) = <strong>4,76</strong>.</p>"
+  }
+]

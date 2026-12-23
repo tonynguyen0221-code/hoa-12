@@ -1,1193 +1,1188 @@
-{
-  "id": "vdc-16-do-tan-muoi-ngam-nuoc",
-  "title": "VDC 16 — Độ tan & Muối ngậm nước (55 câu)",
-  "group": "Chuyên đề VDC",
-  "questions": [
-    {
-      "id": "vdc16_q1",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Hòa tan hoàn toàn 24,48 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 228 gam dung dịch X. Làm lạnh X đến 20 °C thì có <em>m</em> gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O tách ra. Biết ở 20 °C, độ tan của Al(NO<sub>3</sub>)<sub>3</sub> là 75,44 g/100 g H<sub>2</sub>O. Giá trị của <em>m</em> <strong>gần nhất</strong> với giá trị nào sau đây?</p>",
-      "options": [
-        "30.",
-        "13.",
-        "66.",
-        "17."
-      ],
-      "answer": "A",
-      "hints": [
-        "n(Al(NO₃)₃) = 2·n(Al₂O₃) = 0,48 mol (102,24 g) ⇒ m(H₂O trong X) = 228 − 102,24 = 125,76 g.",
-        "Đặt x mol tinh thể tách ra: (102,24 − 213x) / (125,76 − 162x) = 75,44 / 100."
-      ],
-      "solution": "<p>n(Al(NO<sub>3</sub>)<sub>3</sub>) = 2 × (24,48 / 102) = 0,48 mol ⇒ m<sub>muối</sub> = 102,24 g; m<sub>H2O</sub> = 228 − 102,24 = 125,76 g.<br>Đặt x là số mol Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 375) tách ra:<br>(102,24 − 213x) / (125,76 − 162x) = 0,7544 ⇒ x = 0,08114 mol ⇒ m = 0,08114 × 375 = 30,43 ≈ <strong>30 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q2",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Hòa tan hoàn toàn 25,5 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 252,5 gam dung dịch X. Làm lạnh X đến 10 °C thì có <em>m</em> gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O tách ra. Biết ở 10 °C, độ tan của Al(NO<sub>3</sub>)<sub>3</sub> là 67,25 g/100 g H<sub>2</sub>O. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "17.",
-        "30.",
-        "77.",
-        "15."
-      ],
-      "answer": "B",
-      "hints": [
-        "n(Al(NO₃)₃) = 0,50 mol (106,5 g); m(H₂O) = 146,0 g."
-      ],
-      "solution": "<p>m(Al(NO<sub>3</sub>)<sub>3</sub>) = 0,5 × 213 = 106,5 g; m(H<sub>2</sub>O) = 252,5 − 106,5 = 146,0 g.<br>(106,5 − 213x) / (146,0 − 162x) = 0,6725 ⇒ x = 0,07992 mol ⇒ m = 29,97 ≈ <strong>30 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q3",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Cho 13,28 gam hỗn hợp Fe và kim loại M tác dụng với dung dịch HNO<sub>3</sub> dư, thu được dung dịch X (không chứa muối ammonium) và 0,27 mol hỗn hợp khí B (NO, NO<sub>2</sub>) có tỉ khối so với H<sub>2</sub> bằng 19. Cô cạn X thu được <em>m</em> gam hỗn hợp muối tinh thể Y. Nung Y đến khối lượng không đổi thu được rắn Z và hỗn hợp E (khí và hơi). Cho toàn bộ E vào 500 gam nước không thấy khí thoát ra, thu được dung dịch chứa 1 chất tan nồng độ 6,165%. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "40,2.",
-        "56,1.",
-        "69,4.",
-        "102,8."
-      ],
-      "answer": "C",
-      "hints": [
-        "Từ M_tb(B) = 38 ⇒ n(NO) = n(NO₂) = 0,135 mol ⇒ n(e nhường) = n(NO₃⁻ trong muối) = 0,54 mol.",
-        "E gồm 0,54 mol NO₂, 0,135 mol O₂ và nước kết tinh trong Y. E + 500 g H₂O tạo 0,54 mol HNO₃ (6,165%) ⇒ tìm m(H₂O kết tinh)."
-      ],
-      "solution": "<p>n(NO) = n(NO<sub>2</sub>) = 0,135 mol ⇒ n(NO<sub>3</sub><sup>−</sup>) = 3×0,135 + 1×0,135 = 0,54 mol.<br>Nhiệt phân muối nitrate sinh 0,54 mol NO<sub>2</sub> + 0,135 mol O<sub>2</sub> (tổng 29,16 g) + m(H<sub>2</sub>O<sub>kt</sub>).<br>Hấp thụ E vào 500 g nước tạo 0,54 mol HNO<sub>3</sub> (34,02 g) có C% = 6,165% ⇒ m<sub>dd</sub> = 34,02 / 0,06165 = 551,82 g.<br>⇒ m(H<sub>2</sub>O<sub>kt</sub>) = 551,82 − 500 − 29,16 = 22,66 g.<br>⇒ m(Y) = 13,28 + 0,54×62 + 22,66 = <strong>69,42 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q4",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Cho 19,5 gam hỗn hợp Al và kim loại M tác dụng với dung dịch HNO<sub>3</sub> dư, thu được dung dịch X (không chứa muối ammonium) và 0,6 mol hỗn hợp B (NO, NO<sub>2</sub>) có tỉ khối so với H<sub>2</sub> bằng 19. Cô cạn X thu được <em>m</em> gam hỗn hợp muối Y. Nung Y đến khối lượng không đổi thu được rắn Z và hỗn hợp E gồm khí và hơi. Cho toàn bộ E vào 300 gam nước không thấy khí thoát ra, thu được dung dịch chứa 1 chất tan nồng độ 17,598%. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "95,1.",
-        "159,9.",
-        "158,7.",
-        "103,5."
-      ],
-      "answer": "C",
-      "hints": [
-        "n(NO) = n(NO₂) = 0,3 mol ⇒ n(NO₃⁻) = 1,2 mol.",
-        "Tính m_dd(HNO₃ 17,598%) = (1,2 × 63) / 0,17598 để suy ra m(H₂O kết tinh)."
-      ],
-      "solution": "<p>n(NO) = n(NO<sub>2</sub>) = 0,3 mol ⇒ n(NO<sub>3</sub><sup>−</sup>) = 1,2 mol.<br>m(NO<sub>2</sub> + O<sub>2</sub>) = 1,2×46 + 0,3×32 = 64,8 g.<br>m<sub>dd</sub> = (1,2 × 63) / 0,17598 = 429,59 g ⇒ m(H<sub>2</sub>O<sub>kt</sub>) = 429,59 − 300 − 64,8 = 64,79 g.<br>⇒ m(Y) = 19,5 + 1,2×62 + 64,79 = <strong>158,69 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q5",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Đun nóng 100 gam dung dịch Na<sub>2</sub>CO<sub>3</sub> bão hòa (dung dịch X) và hòa tan thêm 2 gam Na<sub>2</sub>CO<sub>3</sub> vào X. Sau khi làm lạnh đến t °C, tách ra 17,16 gam chất Y có dạng Na<sub>2</sub>CO<sub>3</sub>·<em>n</em>H<sub>2</sub>O. Biết trong Y, Na chiếm 16,084% khối lượng, dung dịch còn lại ở t °C có nồng độ 16,0773%. Nồng độ phần trăm của Na<sub>2</sub>CO<sub>3</sub> trong dung dịch X <strong>gần nhất</strong> với</p>",
-      "options": [
-        "20%.",
-        "18%.",
-        "16%.",
-        "14%."
-      ],
-      "answer": "B",
-      "hints": [
-        "M(Y) = 46 / 0,16084 = 286 ⇒ Na₂CO₃·10H₂O (0,06 mol).",
-        "Bảo toàn khối lượng Na₂CO₃: m(Na₂CO₃ trong X) + 2 = m(Na₂CO₃ trong Y) + m(Na₂CO₃ trong dd còn lại)."
-      ],
-      "solution": "<p>M(Y) = 46 / 0,16084 = 286 ⇒ Y là Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O ⇒ n(Y) = 17,16 / 286 = 0,06 mol (chứa 6,36 g Na<sub>2</sub>CO<sub>3</sub>).<br>Khối lượng dd còn lại = 100 + 2 − 17,16 = 84,84 g ⇒ m(Na<sub>2</sub>CO<sub>3</sub> còn lại) = 84,84 × 0,160773 = 13,64 g.<br>⇒ m(Na<sub>2</sub>CO<sub>3</sub> trong 100 g X) = 6,36 + 13,64 − 2 = 18,00 g ⇒ C%(X) = <strong>18%</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q6",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Khi thêm <em>m</em> gam MgSO<sub>4</sub> khan vào 120 gam dung dịch MgSO<sub>4</sub> bão hòa ở 20 °C, thấy tách ra 6,49 gam tinh thể MgSO<sub>4</sub>·7H<sub>2</sub>O. Biết độ tan của MgSO<sub>4</sub> ở 20 °C là 35,1 g/100 g nước. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "2,0.",
-        "1,5.",
-        "2,2.",
-        "1,8."
-      ],
-      "answer": "A",
-      "hints": [
-        "Ở cùng nhiệt độ 20 °C, lượng MgSO₄ khan trong tinh thể bằng m thêm vào cộng với lượng MgSO₄ vốn hòa tan trong phần nước bị tinh thể kéo ra."
-      ],
-      "solution": "<p>n(MgSO<sub>4</sub>·7H<sub>2</sub>O) = 6,49 / 246 = 0,026382 mol.<br>Lượng nước bị tách ra: m(H<sub>2</sub>O) = 0,026382 × 126 = 3,324 g (lượng nước này trước đó hòa tan 3,324 × 0,351 = 1,167 g MgSO<sub>4</sub>).<br>⇒ m = 0,026382 × 120 − 1,167 = <strong>2,00 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q7",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Cho 6,4 gam hỗn hợp X gồm Mg và MgO phản ứng vừa đủ với dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M thu được dung dịch Y và 2,24 lít khí Z (đktc). Cô cạn Y thu được 49,2 gam muối tinh thể T. Phần trăm khối lượng của nguyên tố oxygen trong T là</p>",
-      "options": [
-        "71,54%.",
-        "68,57%.",
-        "53,33%.",
-        "45,91%."
-      ],
-      "answer": "A",
-      "hints": [
-        "n(Mg) = n(H₂) = 0,1 mol (2,4 g) ⇒ n(MgO) = 4,0 / 40 = 0,1 mol ⇒ tổng n(MgSO₄) = 0,2 mol.",
-        "M(T) = 49,2 / 0,2 = 246 ⇒ MgSO₄·7H₂O."
-      ],
-      "solution": "<p>n(Mg) = 0,1 mol; n(MgO) = (6,4 − 2,4)/40 = 0,1 mol ⇒ n(MgSO<sub>4</sub>) = 0,2 mol.<br>M(T) = 49,2 / 0,2 = 246 ⇒ T là MgSO<sub>4</sub>·7H<sub>2</sub>O (chứa 11 nguyên tử O).<br>%m(O) = (11 × 16 / 246) × 100% = <strong>71,54%</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q8",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Hòa tan 3,2 gam oxide M<sub>2</sub>O<sub>n</sub> trong một lượng vừa đủ dung dịch H<sub>2</sub>SO<sub>4</sub> 10% thu được dung dịch muối có nồng độ 12,9%. Sau phản ứng đem cô cạn bớt dung dịch và làm lạnh thu được 7,868 gam tinh thể muối với hiệu suất 70%. Phần trăm khối lượng của S trong tinh thể đó là</p>",
-      "options": [
-        "20,51%.",
-        "18,89%.",
-        "17,08%.",
-        "19,50%."
-      ],
-      "answer": "C",
-      "hints": [
-        "Giả sử 1 mol M₂Oₙ + n mol H₂SO₄ (980n g dd) → 1 mol M₂(SO₄)ₙ có C% = 12,9% ⇒ thử n = 3 ra M = 56 (Fe₂O₃).",
-        "n(tinh thể) = 0,02 × 70% = 0,014 mol ⇒ M(tinh thể) = 7,868 / 0,014 = 562 (Fe₂(SO₄)₃·9H₂O)."
-      ],
-      "solution": "<p>Từ C% = 12,9%: (2M + 96n) / (2M + 16n + 980n) = 0,129 ⇒ với n = 3 tìm được M = 56 (Fe<sub>2</sub>O<sub>3</sub>).<br>n(Fe<sub>2</sub>O<sub>3</sub>) = 3,2 / 160 = 0,02 mol ⇒ n(tinh thể) = 0,02 × 0,7 = 0,014 mol.<br>M(tinh thể) = 7,868 / 0,014 = 562 ⇒ Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O.<br>%m(S) = (3 × 32 / 562) × 100% = <strong>17,08%</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q9",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Hòa tan hoàn toàn 14,6 gam hỗn hợp E gồm Fe và Fe(OH)<sub>2</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub> 98% đun nóng, thu được dung dịch X chỉ chứa một chất tan và 0,2 mol SO<sub>2</sub> (sản phẩm khử duy nhất). Làm lạnh X về 20 °C thu được dung dịch bão hòa và <em>m</em> gam muối Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O kết tinh. Biết độ tan của Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> ở 20 °C là 440 g/100 g nước. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "20.",
-        "21.",
-        "23.",
-        "22."
-      ],
-      "answer": "B",
-      "hints": [
-        "Giải hệ 56x + 90y = 14,6 và BTE: 3x + y = 0,4 ⇒ x = y = 0,1 mol ⇒ n(Fe₂(SO₄)₃) = 0,1 mol (40 g).",
-        "Tính m(H₂SO₄ 98%) = 50 g ⇒ m(dd X) = 14,6 + 50 − 0,2×64 = 51,8 g ⇒ m(H₂O trong X) = 11,8 g."
-      ],
-      "solution": "<p>x = n(Fe) = 0,1 mol; y = n(Fe(OH)<sub>2</sub>) = 0,1 mol ⇒ n(Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>) = 0,1 mol (40 g).<br>n(H<sub>2</sub>SO<sub>4</sub>) = 0,3 + 0,2 = 0,5 mol ⇒ m<sub>dd H2SO4 98%</sub> = 50 g ⇒ m<sub>dd X</sub> = 14,6 + 50 − 12,8 = 51,8 g ⇒ m<sub>H2O</sub> = 11,8 g.<br>Đặt a mol Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 562) tách ra:<br>(40 − 400a) / (11,8 − 162a) = 4,40 ⇒ a = 0,03811 mol ⇒ m = 21,42 ≈ <strong>21 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q10",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Có <em>m</em> gam phèn chua KAl(SO<sub>4</sub>)<sub>2</sub>·12H<sub>2</sub>O tách ra từ 400 gam dung dịch KAl(SO<sub>4</sub>)<sub>2</sub> bão hòa ở 20 °C khi làm bay hơi 200 gam H<sub>2</sub>O ở cùng nhiệt độ đó. Biết ở 20 °C, dung dịch KAl(SO<sub>4</sub>)<sub>2</sub> bão hòa có nồng độ 5,5%. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "18,5.",
-        "22,5.",
-        "20,5.",
-        "24,5."
-      ],
-      "answer": "B",
-      "hints": [
-        "Trong 400 g dd có 22 g KAl(SO₄)₂. Sau khi bay hơi 200 g H₂O và tách x mol phèn chua (M = 474, muối khan = 258), dd còn lại vẫn có C% = 5,5%."
-      ],
-      "solution": "<p>(22 − 258x) / (400 − 200 − 474x) = 0,055 ⇒ 22 − 258x = 11 − 26,07x ⇒ x = 0,04743 mol.<br>⇒ m = 0,04743 × 474 = <strong>22,48 g</strong> (gần nhất 22,5).</p>"
-    },
-    {
-      "id": "vdc16_q11",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Hòa tan hoàn toàn 4,8 gam kim loại M (hóa trị không đổi) vào dung dịch HNO<sub>3</sub> thu được dung dịch X. Chia X thành 2 phần bằng nhau:<br>• Phần 1: xử lí thích hợp thu được 25,6 gam một muối Y duy nhất.<br>• Phần 2: cho tác dụng với NaOH dư, lọc kết tủa Z nung đến khối lượng không đổi thu được 4,0 gam chất rắn.<br>Công thức của Y là</p>",
-      "options": [
-        "Mg(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O.",
-        "Cu(NO<sub>3</sub>)<sub>2</sub>·5H<sub>2</sub>O.",
-        "Mg(NO<sub>3</sub>)<sub>2</sub>.",
-        "Mg(NO<sub>3</sub>)<sub>2</sub>·3H<sub>2</sub>O."
-      ],
-      "answer": "A",
-      "hints": [
-        "Mỗi phần chứa 2,4 g M tạo 4,0 g oxide ⇒ m(O) = 1,6 g (0,1 mol O) ⇒ M = 24 (Mg, 0,1 mol/phần).",
-        "M(Y) = 25,6 / 0,1 = 256."
-      ],
-      "solution": "<p>Mỗi phần có 2,4 g M tạo 4,0 g oxide ⇒ n(O) = 0,1 mol ⇒ M = 24 (Mg), n(Mg/phần) = 0,1 mol.<br>M(Y) = 25,6 / 0,1 = 256 ⇒ Y là <strong>Mg(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O</strong> (148 + 108 = 256).</p>"
-    },
-    {
-      "id": "vdc16_q12",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Khi nung nóng CuSO<sub>4</sub>·5H<sub>2</sub>O, khối lượng chất rắn giảm dần theo đồ thị bên dưới. Thành phần <strong>gần nhất</strong> của chất rắn khi nhiệt độ đạt đến 190 °C là</p>",
-      "options": [
-        "CuO.",
-        "CuSO<sub>4</sub>·H<sub>2</sub>O.",
-        "CuSO<sub>4</sub>·2H<sub>2</sub>O.",
-        "CuSO<sub>4</sub>."
-      ],
-      "answer": "B",
-      "hints": [
-        "Tại 190 °C, % khối lượng còn lại là 71,2%. Nhân với M(CuSO₄·5H₂O) = 250 để tìm M chất rắn."
-      ],
-      "solution": "<p>Tại 190 °C: M<sub>rắn</sub> = 250 × 71,2% = 178 g/mol = 160 + 18 ⇒ <strong>CuSO<sub>4</sub>·H<sub>2</sub>O</strong>.</p>",
-      "image": "images/vdc16_tga_cuso4_1.webp"
-    },
-    {
-      "id": "vdc16_q13",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Đồ thị bên dưới biểu diễn độ giảm khối lượng (%) của CuSO<sub>4</sub>·5H<sub>2</sub>O khi tăng nhiệt độ nung. Thành phần <strong>gần nhất</strong> của chất rắn sau khi nhiệt độ đạt đến 200 °C là</p>",
-      "options": [
-        "CuO.",
-        "CuSO<sub>4</sub>·4H<sub>2</sub>O.",
-        "CuSO<sub>4</sub>·2H<sub>2</sub>O.",
-        "CuSO<sub>4</sub>·H<sub>2</sub>O."
-      ],
-      "answer": "D",
-      "hints": [
-        "Tại 200 °C, độ giảm khối lượng là 28,89% ⇒ phần trăm còn lại là 71,11%."
-      ],
-      "solution": "<p>Tại 200 °C, M<sub>rắn</sub> = 250 × (1 − 0,2889) = 177,8 ≈ 178 g/mol ⇒ <strong>CuSO<sub>4</sub>·H<sub>2</sub>O</strong>.</p>",
-      "image": "images/vdc16_tga_cuso4_2.webp"
-    },
-    {
-      "id": "vdc16_q14",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Giản đồ phân tích nhiệt của CaC<sub>2</sub>O<sub>4</sub>·H<sub>2</sub>O trong khí trơ cho thấy 3 giai đoạn biến đổi khối lượng:<br>• 226 °C: còn 87,7% → CaC<sub>2</sub>O<sub>4</sub>·H<sub>2</sub>O → R<sub>1</sub> + K<sub>1</sub><br>• 420 °C: còn 68,5% → R<sub>1</sub> → R<sub>2</sub> + K<sub>2</sub><br>• 840 °C: còn 38,4% → R<sub>2</sub> → R<sub>3</sub> + K<sub>3</sub><br>Phát biểu nào sau đây <strong>đúng</strong>?</p>",
-      "options": [
-        "K<sub>2</sub> là oxide acid.",
-        "R<sub>2</sub> không tan trong acid.",
-        "R<sub>3</sub> tan trong nước tạo môi trường trung tính.",
-        "K<sub>3</sub> là chất khí nặng hơn không khí."
-      ],
-      "answer": "D",
-      "hints": [
-        "M(CaC₂O₄·H₂O) = 146. Tính M(R₁) = 128 (CaC₂O₄), M(R₂) = 100 (CaCO₃), M(R₃) = 56 (CaO) ⇒ K₁ = H₂O, K₂ = CO, K₃ = CO₂."
-      ],
-      "solution": "<p>M(R<sub>1</sub>) = 146×87,7% = 128 (CaC<sub>2</sub>O<sub>4</sub>, K<sub>1</sub> = H<sub>2</sub>O); M(R<sub>2</sub>) = 100 (CaCO<sub>3</sub>, K<sub>2</sub> = CO — oxide trung tính); M(R<sub>3</sub>) = 56 (CaO — tan tạo môi trường base, K<sub>3</sub> = CO<sub>2</sub> nặng hơn không khí, M = 44 &gt; 29) ⇒ Chọn <strong>D</strong>.</p>",
-      "image": "images/vdc16_tga_cac2o4_1.webp"
-    },
-    {
-      "id": "vdc16_q15",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Giản đồ phân tích nhiệt của CaC<sub>2</sub>O<sub>4</sub>·H<sub>2</sub>O trong khí trơ gồm 3 giai đoạn (tỉ lệ mol 1:1:1): (1) CaC<sub>2</sub>O<sub>4</sub>·H<sub>2</sub>O → R<sub>1</sub> + K<sub>1</sub>; (2) R<sub>1</sub> → R<sub>2</sub> + K<sub>2</sub>; (3) R<sub>2</sub> → R<sub>3</sub> + K<sub>3</sub>.<br>Cho các phát biểu: (1) R<sub>1</sub> là CaC<sub>2</sub>O<sub>4</sub>; (2) R<sub>2</sub> là CaCO<sub>3</sub>; (3) K<sub>2</sub> là CO<sub>2</sub>; (4) R<sub>3</sub> là CaO.<br>Số phát biểu <strong>đúng</strong> là</p>",
-      "options": [
-        "3.",
-        "1.",
-        "4.",
-        "2."
-      ],
-      "answer": "A",
-      "hints": [
-        "Kiểm tra khí K₂ tách ra ở giai đoạn 2: CaC₂O₄ (128) → CaCO₃ (100) + CO (28)."
-      ],
-      "solution": "<p>Các phát biểu đúng là (1), (2), (4); phát biểu (3) sai vì K<sub>2</sub> là <strong>CO</strong> (không phải CO<sub>2</sub>) ⇒ Có <strong>3</strong> phát biểu đúng.</p>",
-      "image": "images/vdc16_tga_cac2o4_2.webp"
-    },
-    {
-      "id": "vdc16_q16",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Khi gia nhiệt 17,20 gam tinh thể thạch cao sống (CaSO<sub>4</sub>·2H<sub>2</sub>O) thu được các chất rắn ở các mốc nhiệt độ tăng dần t<sub>1</sub> &lt; t<sub>2</sub> &lt; t<sub>3</sub> lần lượt là: 16,30 g (F); 15,76 g (G); 13,60 g (H). Phần trăm khối lượng nguyên tố oxygen trong chất G là</p>",
-      "options": [
-        "65,11%.",
-        "47,1%.",
-        "53,9%.",
-        "52,8%."
-      ],
-      "answer": "D",
-      "hints": [
-        "n(CaSO₄·2H₂O) = 17,20 / 172 = 0,1 mol ⇒ M(G) = 157,6 = 136 + 1,2×18 ⇒ G có công thức CaSO₄·1,2H₂O."
-      ],
-      "solution": "<p>n(CaSO<sub>4</sub>) = 0,1 mol ⇒ M(G) = 15,76 / 0,1 = 157,6 g/mol.<br>Số mol nước còn lại trong 1 mol G = (157,6 − 136) / 18 = 1,2 ⇒ G là CaSO<sub>4</sub>·1,2H<sub>2</sub>O.<br>%m(O) = [(4 + 1,2) × 16 / 157,6] × 100% = <strong>52,8%</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q17",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Hòa tan hoàn toàn 27,54 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 267,5 gam dung dịch X. Làm lạnh X đến 10 °C thì có <em>m</em> gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O tách ra. Biết ở 10 °C, độ tan của Al(NO<sub>3</sub>)<sub>3</sub> là 67,25 g/100 g H<sub>2</sub>O. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "26.",
-        "84.",
-        "22.",
-        "45."
-      ],
-      "answer": "D",
-      "hints": [
-        "n(Al(NO₃)₃) = 0,54 mol (115,02 g); m(H₂O) = 152,48 g."
-      ],
-      "solution": "<p>(115,02 − 213x) / (152,48 − 162x) = 0,6725 ⇒ x = 0,1199 mol ⇒ m = 0,1199 × 375 = 44,97 ≈ <strong>45 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q18",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Hòa tan hoàn toàn 26,52 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 247 gam dung dịch X. Làm lạnh X đến 20 °C thì có <em>m</em> gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O tách ra. Biết ở 20 °C, độ tan của Al(NO<sub>3</sub>)<sub>3</sub> là 75,44 g/100 g H<sub>2</sub>O. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "90.",
-        "14.",
-        "19.",
-        "33."
-      ],
-      "answer": "D",
-      "hints": [
-        "n(Al(NO₃)₃) = 0,52 mol (110,76 g); m(H₂O) = 136,24 g."
-      ],
-      "solution": "<p>(110,76 − 213x) / (136,24 − 162x) = 0,7544 ⇒ x = 0,0879 mol ⇒ m = 0,0879 × 375 = 32,96 ≈ <strong>33 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q19",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-      "stem": "<p>Để tách KCl khỏi quặng sylvinite (NaCl, KCl), người ta dựa vào bảng độ tan (g/100 g nước):</p><table class='data-table'><tr><th>t (°C)</th><th>0</th><th>10</th><th>20</th><th>30</th><th>50</th><th>70</th><th>90</th><th>100</th></tr><tr><td>S(NaCl)</td><td>35,6</td><td>35,7</td><td>35,8</td><td>36,7</td><td>37,5</td><td>37,5</td><td>38,5</td><td>39,1</td></tr><tr><td>S(KCl)</td><td>28,5</td><td>32,0</td><td>34,7</td><td>42,8</td><td>48,3</td><td>48,3</td><td>53,8</td><td>56,6</td></tr></table><p><strong>Bước 1:</strong> Hòa tan quặng vào 1000 g nước ở 100 °C thu được dung dịch bão hòa.<br><strong>Bước 2:</strong> Làm lạnh về 0 °C thấy tách ra m<sub>1</sub> gam chất rắn.<br><strong>Bước 3:</strong> Cho m<sub>1</sub> gam rắn vào 100 g H<sub>2</sub>O ở 10 °C, khuấy đều tách ra m<sub>2</sub> gam rắn không tan.<br>Nhận định nào sau đây <strong>đúng</strong>?</p>",
-      "options": [
-        "Giá trị m<sub>1</sub> = 281 gam.",
-        "Trong chất rắn m<sub>2</sub> vẫn còn một lượng nhỏ muối NaCl.",
-        "Sau bước 2 đã tách được hoàn toàn KCl ra khỏi hỗn hợp.",
-        "Giá trị m<sub>2</sub> = 249 gam."
-      ],
-      "answer": "D",
-      "hints": [
-        "Bước 2 (1000 g H₂O): NaCl tách 391 − 356 = 35 g; KCl tách 566 − 285 = 281 g ⇒ m₁ = 316 g.",
-        "Bước 3 (100 g H₂O ở 10 °C): 35 g NaCl < 35,7 g nên tan hết; KCl chỉ tan 32 g ⇒ còn lại 281 − 32 = 249 g."
-      ],
-      "solution": "<p>Bước 2: m(NaCl tách) = 391 − 356 = 35 g; m(KCl tách) = 566 − 285 = 281 g ⇒ m<sub>1</sub> = 316 g.<br>Bước 3 (100 g H<sub>2</sub>O ở 10 °C): toàn bộ 35 g NaCl tan hết (35 &lt; 35,7); KCl tan tối đa 32 g ⇒ m<sub>2</sub> = 281 − 32 = <strong>249 gam</strong> KCl tinh khiết (chọn <strong>D</strong>).</p>"
-    },
-    {
-      "id": "vdc16_q20",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Độ tan của NaHCO<sub>3</sub> ở 20 °C và 60 °C lần lượt là 9,6 và 16,5 g/100 g H<sub>2</sub>O. Làm nguội 1 tấn dung dịch NaHCO<sub>3</sub> bão hòa ở 60 °C về 20 °C (không bay hơi nước), thu được dung dịch X và <em>a</em> kg chất rắn khan. Giá trị của <em>a</em> là</p>",
-      "options": [
-        "59,23.",
-        "69,00.",
-        "54,04.",
-        "96,00."
-      ],
-      "answer": "A",
-      "hints": [
-        "a = 1000 × (16,5 − 9,6) / (100 + 16,5)."
-      ],
-      "solution": "<p>a = 1000 × (16,5 − 9,6) / 116,5 = <strong>59,23 kg</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q21",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Làm lạnh 100 gam dung dịch Na<sub>2</sub>CO<sub>3</sub> bão hòa ở 20 °C xuống 10 °C thì tách ra <em>m</em> gam tinh thể Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O. Biết độ tan của Na<sub>2</sub>CO<sub>3</sub> ở 20 °C và 10 °C lần lượt là 21,5 g và 12,5 g. Giá trị của <em>m</em> là</p>",
-      "options": [
-        "7,41.",
-        "9,00.",
-        "28,60.",
-        "25,37."
-      ],
-      "answer": "D",
-      "hints": [
-        "Trong 100 g dd ở 20 °C có m(Na₂CO₃) = 100×21,5/121,5 = 17,695 g; m(H₂O) = 82,305 g."
-      ],
-      "solution": "<p>(17,695 − 106x) / (82,305 − 180x) = 0,125 ⇒ x = 0,08871 mol ⇒ m = 0,08871 × 286 = <strong>25,37 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q22",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Khi thêm <em>m</em> gam MgSO<sub>4</sub> khan vào 120 gam dung dịch MgSO<sub>4</sub> bão hòa ở 20 °C, thấy tách ra 7,38 gam tinh thể MgSO<sub>4</sub>·7H<sub>2</sub>O. Biết độ tan của MgSO<sub>4</sub> ở 20 °C là 35,1 g. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
-      "options": [
-        "2,27.",
-        "1,54.",
-        "2,32.",
-        "1,86."
-      ],
-      "answer": "A",
-      "hints": [
-        "n(MgSO₄·7H₂O) = 7,38 / 246 = 0,03 mol ⇒ m = 0,03 × (120 − 0,351 × 126)."
-      ],
-      "solution": "<p>n(tinh thể) = 7,38 / 246 = 0,03 mol.<br>m = 0,03 × (120 − 0,351 × 126) = <strong>2,27 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q23",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Hòa tan hết 53 g Na<sub>2</sub>CO<sub>3</sub> trong 250 g nước thì được dung dịch bão hòa ở 18 °C. Độ tan của muối Na<sub>2</sub>CO<sub>3</sub> ở 18 °C là</p>",
-      "options": [
-        "53,0 g.",
-        "21,2 g.",
-        "42,4 g.",
-        "18,0 g."
-      ],
-      "answer": "B",
-      "hints": [
-        "S = (m_ct / m_H2O) × 100."
-      ],
-      "solution": "<p>S = (53 / 250) × 100 = <strong>21,2 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q24",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Ở 25 °C, khi hòa tan 20 gam NaCl vào 40 gam nước thì thấy có 5,6 gam NaCl không tan được nữa. Độ tan của NaCl ở nhiệt độ trên là</p>",
-      "options": [
-        "14,0 g.",
-        "22 g.",
-        "42 g.",
-        "36 g."
-      ],
-      "answer": "D",
-      "hints": [
-        "Khối lượng NaCl thực tế tan là 20 − 5,6 = 14,4 g."
-      ],
-      "solution": "<p>S = [(20 − 5,6) / 40] × 100 = <strong>36 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q25",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Biết độ tan của AgNO<sub>3</sub> ở 25 °C là 222 gam. Khối lượng muối AgNO<sub>3</sub> tối đa có thể tan trong 250 gam nước ở 25 °C là</p>",
-      "options": [
-        "222 g.",
-        "333 g.",
-        "555 g.",
-        "444 g."
-      ],
-      "answer": "C",
-      "hints": [
-        "m = 222 × 250 / 100."
-      ],
-      "solution": "<p>m(AgNO<sub>3</sub>) = 222 × 2,5 = <strong>555 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q26",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Độ tan của NaCl ở 20 °C bằng 36 gam. Khối lượng NaCl chứa trong 340 gam dung dịch bão hòa NaCl ở 20 °C là</p>",
-      "options": [
-        "20 g.",
-        "60 g.",
-        "90 g.",
-        "120 g."
-      ],
-      "answer": "C",
-      "hints": [
-        "m(NaCl) = 340 × 36 / (100 + 36)."
-      ],
-      "solution": "<p>m(NaCl) = 340 × 36 / 136 = <strong>90 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q27",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Độ tan của Na<sub>2</sub>CO<sub>3</sub> ở 20 °C bằng 21,5 gam. Khối lượng Na<sub>2</sub>CO<sub>3</sub> chứa trong 500 gam dung dịch bão hòa Na<sub>2</sub>CO<sub>3</sub> ở 20 °C <strong>gần nhất</strong> với</p>",
-      "options": [
-        "90 g.",
-        "86 g.",
-        "43 g.",
-        "76 g."
-      ],
-      "answer": "A",
-      "hints": [
-        "m = 500 × 21,5 / (100 + 21,5)."
-      ],
-      "solution": "<p>m(Na<sub>2</sub>CO<sub>3</sub>) = 500 × 21,5 / 121,5 = 88,48 g (gần nhất với <strong>90 g</strong>).</p>"
-    },
-    {
-      "id": "vdc16_q28",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Độ tan của barium chloride (BaCl<sub>2</sub>) trong nước ở 20 °C là 35,8 gam. Khối lượng nước và khối lượng BaCl<sub>2</sub> có trong 67,9 gam dung dịch bão hòa ở 20 °C lần lượt là</p>",
-      "options": [
-        "17,9 g và 50 g.",
-        "27,9 g và 40 g.",
-        "50 g và 17,9 g.",
-        "37,9 g và 30 g."
-      ],
-      "answer": "C",
-      "hints": [
-        "Chú ý thứ tự đề hỏi: khối lượng NƯỚC trước, khối lượng muối sau!"
-      ],
-      "solution": "<p>m(H<sub>2</sub>O) = 67,9 × 100 / 135,8 = <strong>50 g</strong>; m(BaCl<sub>2</sub>) = 67,9 − 50 = <strong>17,9 g</strong> (chọn <strong>C</strong>).</p>"
-    },
-    {
-      "id": "vdc16_q29",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "tf",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Cho độ tan của CaSO<sub>4</sub>·2H<sub>2</sub>O trong nước ở các nhiệt độ như sau:</p><table class='data-table'><tr><th>Nhiệt độ (°C)</th><td>0</td><td>10</td><td>20</td><td>40</td><td>60</td><td>80</td></tr><tr><td>Độ tan (g/100 g nước)</td><td>0,223</td><td>0,244</td><td>0,255</td><td>0,265</td><td>0,244</td><td>0,234</td></tr></table>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Độ tan của CaSO<sub>4</sub>·2H<sub>2</sub>O trong nước tăng dần theo nhiệt độ từ 0 °C đến 80 °C.",
-          "ans": false,
-          "trap": "Tăng từ 0 °C đến 40 °C (đạt cực đại 0,265 g), sau đó giảm từ 40 °C đến 80 °C"
-        },
-        {
-          "label": "b",
-          "text": "Ở 20 °C, dung dịch CaSO<sub>4</sub> bão hòa pha chế từ CaSO<sub>4</sub>·2H<sub>2</sub>O có nồng độ xấp xỉ 0,25%.",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "c",
-          "text": "CaSO<sub>4</sub>·2H<sub>2</sub>O là hợp chất dễ tan ở nhiệt độ 80 °C.",
-          "ans": false,
-          "trap": "S = 0,234 g/100 g H₂O (< 1 g) là chất ít tan"
-        },
-        {
-          "label": "d",
-          "text": "Calcium sulfate dễ tan nhất trong các muối sulfate của kim loại nhóm IIA.",
-          "ans": false,
-          "trap": "MgSO₄ dễ tan nhất trong nhóm IIA (S ≈ 33,7 g/100 g nước ở 20 °C)"
-        }
-      ],
-      "hints": [
-        "Chất ít tan có độ tan 0,01 < S < 1 g/100 g nước; chất tan có S > 1 g/100 g nước."
-      ],
-      "solution": "<p>• <strong>a) Sai:</strong> Tăng đến 40 °C rồi giảm.<br>• <strong>b) Đúng:</strong> C% = 0,255 / 100,255 ≈ 0,254% ≈ 0,25%.<br>• <strong>c) Sai:</strong> S = 0,234 &lt; 1 g nên là chất ít tan.<br>• <strong>d) Sai:</strong> MgSO<sub>4</sub> mới tan tốt nhất trong các muối sulfate nhóm IIA.</p>"
-    },
-    {
-      "id": "vdc16_q30",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "tf",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Độ tan (g/100 g nước) của các muối carbonate, sulfate và nitrate của kim loại nhóm IIA ở 20 °C cho trong bảng sau:</p><table class='data-table'><tr><th>Anion \\ Cation</th><th>Mg<sup>2+</sup></th><th>Ca<sup>2+</sup></th><th>Sr<sup>2+</sup></th><th>Ba<sup>2+</sup></th></tr><tr><td>CO<sub>3</sub><sup>2−</sup></td><td>0,01</td><td>0,0013</td><td>0,0011</td><td>0,0024</td></tr><tr><td>SO<sub>4</sub><sup>2−</sup></td><td>33,7</td><td>0,2</td><td>0,0132</td><td>0,0028</td></tr><tr><td>NO<sub>3</sub><sup>−</sup></td><td>69,5</td><td>152</td><td>69,5</td><td>9,02</td></tr></table>",
-      "statements": [
-        {
-          "label": "a",
-          "text": "Các muối carbonate và sulfate đều ít tan hoặc không tan (trừ MgSO<sub>4</sub>).",
-          "ans": true,
-          "trap": ""
-        },
-        {
-          "label": "b",
-          "text": "Các muối nitrate đều không tan.",
-          "ans": false,
-          "trap": "Tất cả các muối nitrate đều có S > 9 g/100 g nước nên đều dễ tan"
-        },
-        {
-          "label": "c",
-          "text": "Các chất có độ tan lớn hơn 1 g/100 g nước là các chất không tan.",
-          "ans": false,
-          "trap": "S > 1 g là chất tan; chất không tan có S < 0,01 g"
-        },
-        {
-          "label": "d",
-          "text": "Độ tan của calcium sulfate bé hơn barium sulfate.",
-          "ans": false,
-          "trap": "S(CaSO₄) = 0,2 > S(BaSO₄) = 0,0028"
-        }
-      ],
-      "hints": [
-        "Đọc trực tiếp số liệu từ bảng để so sánh độ tan."
-      ],
-      "solution": "<p>• <strong>a) Đúng</strong>. • <strong>b) Sai</strong> (tất cả muối nitrate đều tan tốt). • <strong>c) Sai</strong> (S &gt; 1 là chất tan). • <strong>d) Sai</strong> (0,2 &gt; 0,0028).</p>"
-    },
-    {
-      "id": "vdc16_q31",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Tính độ tan của muối NaNO<sub>3</sub> ở 0 °C (theo g/100 g nước), biết để tạo dung dịch NaNO<sub>3</sub> bão hòa cần hòa tan 14,2 gam muối trong 20 gam nước.</p>",
-      "answer": "71",
-      "tolerance": 0.1,
-      "unit": "g",
-      "traps": [
-        "Quên nhân 100"
-      ],
-      "hints": [
-        "S = (14,2 / 20) × 100."
-      ],
-      "solution": "<p>S = (14,2 / 20) × 100 = <strong>71 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q32",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Tính độ tan của muối Na<sub>2</sub>CO<sub>3</sub> trong nước ở 25 °C, biết ở nhiệt độ này khi hòa tan hết 76,75 gam Na<sub>2</sub>CO<sub>3</sub> trong 250 gam nước thì được dung dịch bão hòa.</p>",
-      "answer": "30,7",
-      "tolerance": 0.1,
-      "unit": "g",
-      "traps": [
-        "Chia nhầm cho tổng khối lượng dung dịch thay vì khối lượng nước"
-      ],
-      "hints": [
-        "S = (76,75 / 250) × 100."
-      ],
-      "solution": "<p>S = (76,75 / 250) × 100 = <strong>30,7 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q33",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Ở 20 °C, độ tan trong nước của Ca(OH)<sub>2</sub> là 0,173 g trong 100 g nước. Ở nhiệt độ này, nước vôi trong bão hòa (coi D = 1 g/mL) có nồng độ mol là <em>a</em>·10<sup>−2</sup> mol/L. Giá trị của <em>a</em> là bao nhiêu? <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "2,33",
-      "tolerance": 0.02,
-      "unit": "",
-      "traps": [
-        "Quên nhân 100 để lấy hệ số a của a·10⁻²"
-      ],
-      "hints": [
-        "V_dd ≈ 100,173 mL = 0,100173 L; n(Ca(OH)₂) = 0,173 / 74."
-      ],
-      "solution": "<p>n(Ca(OH)<sub>2</sub>) = 0,173 / 74 = 2,3378×10<sup>−3</sup> mol; V<sub>dd</sub> = 100,173 mL = 0,100173 L.<br>C<sub>M</sub> = 0,02334 M = <strong>2,33</strong>·10<sup>−2</sup> M ⇒ a = <strong>2,33</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q34",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Độ tan của NaHCO<sub>3</sub> ở 20 °C và 40 °C lần lượt là 9,6 g/100 g nước và 12,7 g/100 g nước. Khi giảm nhiệt độ của 112,7 g dung dịch NaHCO<sub>3</sub> bão hòa từ 40 °C về 20 °C thì khối lượng NaHCO<sub>3</sub> kết tinh là bao nhiêu gam?</p>",
-      "answer": "3,1",
-      "tolerance": 0.05,
-      "unit": "gam",
-      "traps": [
-        "Quên rằng 112,7 g dung dịch ở 40 °C chứa đúng 100 g nước và 12,7 g NaHCO₃"
-      ],
-      "hints": [
-        "m_kết tinh = 12,7 − 9,6."
-      ],
-      "solution": "<p>Trong 112,7 g dd bão hòa ở 40 °C có đúng 100 g H<sub>2</sub>O và 12,7 g NaHCO<sub>3</sub>.<br>Khi hạ về 20 °C, 100 g H<sub>2</sub>O chỉ hòa tan tối đa 9,6 g ⇒ m<sub>kết tinh</sub> = 12,7 − 9,6 = <strong>3,1 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q35",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Muối Epsom có công thức MgSO<sub>4</sub>·<em>n</em>H<sub>2</sub>O. Khi làm lạnh 110,0 gam dung dịch MgSO<sub>4</sub> 27,27% thì có 12,3 gam muối Epsom tách ra, phần dung dịch bão hòa còn lại có nồng độ 24,56%. Tính khối lượng muối Epsom tách ra khi làm lạnh 1857,6 gam dung dịch bão hòa MgSO<sub>4</sub> từ 80 °C xuống 20 °C, biết độ tan của MgSO<sub>4</sub> tại 80 °C và 20 °C lần lượt là 54,8 và 35,1. <em>(Làm tròn đến hàng đơn vị)</em></p>",
-      "answer": "767",
-      "tolerance": 1,
-      "unit": "gam",
-      "traps": [
-        "Quên trừ phần nước kết tinh đi theo muối Epsom khi lập tỉ số độ tan ở 20 °C"
-      ],
-      "hints": [
-        "Từ TN1: m(MgSO₄ tách) = 110×27,27% − (110 − 12,3)×24,56% = 6,0 g (0,05 mol) ⇒ M(Epsom) = 12,3 / 0,05 = 246 ⇒ n = 7.",
-        "TN2: 1857,6 g dd ở 80 °C có 1200 g H₂O và 657,6 g MgSO₄."
-      ],
-      "solution": "<p><strong>Bước 1 (tìm n):</strong> m(MgSO<sub>4</sub> tách) = 30,0 − 97,7×24,56% = 6,0 g (0,05 mol) ⇒ M = 12,3 / 0,05 = 246 ⇒ MgSO<sub>4</sub>·7H<sub>2</sub>O.<br><strong>Bước 2:</strong> Trong 1857,6 g dd ở 80 °C: m(H<sub>2</sub>O) = 1200 g; m(MgSO<sub>4</sub>) = 657,6 g.<br>Đặt x mol MgSO<sub>4</sub>·7H<sub>2</sub>O tách ra: (657,6 − 120x)/(1200 − 126x) = 0,351 ⇒ x = 3,1198 mol ⇒ m = 3,1198 × 246 = 767,5 ≈ <strong>767 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q36",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Biết độ tan của KNO<sub>3</sub> ở 60 °C và 20 °C lần lượt bằng 50 gam và 20 gam. Khi hạ nhiệt độ 600 gam dung dịch KNO<sub>3</sub> bão hòa từ 60 °C xuống 20 °C thì có bao nhiêu gam KNO<sub>3</sub> kết tinh?</p>",
-      "answer": "120",
-      "tolerance": 0.5,
-      "unit": "gam",
-      "traps": [
-        "Chia nhầm cho 100 thay vì 150"
-      ],
-      "hints": [
-        "600 g dd ở 60 °C chứa 400 g H₂O và 200 g KNO₃."
-      ],
-      "solution": "<p>Trong 600 g dd ở 60 °C có 400 g H<sub>2</sub>O và 200 g KNO<sub>3</sub>.<br>Ở 20 °C, 400 g H<sub>2</sub>O hòa tan tối đa 80 g KNO<sub>3</sub> ⇒ m<sub>kết tinh</sub> = 200 − 80 = <strong>120 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q37",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Độ tan trong nước của CuSO<sub>4</sub> ở 20 °C và 80 °C lần lượt là 32 gam và 84 gam. Làm lạnh 147,2 gam dung dịch bão hòa CuSO<sub>4</sub> từ 80 °C xuống 20 °C thì có bao nhiêu gam tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O tách ra? <em>(Làm tròn đến hàng đơn vị)</em></p>",
-      "answer": "79",
-      "tolerance": 1,
-      "unit": "gam",
-      "traps": [
-        "Tính khối lượng CuSO₄ khan thay vì CuSO₄·5H₂O (M = 250)"
-      ],
-      "hints": [
-        "147,2 g dd ở 80 °C có 80 g H₂O và 67,2 g CuSO₄.",
-        "(67,2 − 160x)/(80 − 90x) = 0,32."
-      ],
-      "solution": "<p>Trong 147,2 g dd ở 80 °C có 80 g H<sub>2</sub>O và 67,2 g CuSO<sub>4</sub>.<br>(67,2 − 160x)/(80 − 90x) = 0,32 ⇒ x = 0,3171 mol ⇒ m = 0,3171 × 250 = 79,27 ≈ <strong>79 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q38",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Hạ nhiệt độ 1026,4 gam dung dịch Na<sub>2</sub>SO<sub>4</sub> bão hòa ở 80 °C xuống 10 °C thấy có <em>m</em> gam tinh thể Na<sub>2</sub>SO<sub>4</sub>·10H<sub>2</sub>O tách ra. Biết độ tan của Na<sub>2</sub>SO<sub>4</sub> ở 80 °C là 28,3 gam và ở 10 °C là 9,0 gam. Giá trị của <em>m</em> là bao nhiêu? <em>(Làm tròn đến hàng đơn vị)</em></p>",
-      "answer": "395",
-      "tolerance": 1,
-      "unit": "gam",
-      "traps": [
-        "Quên trừ 180x khối lượng nước trong tinh thể Na₂SO₄·10H₂O"
-      ],
-      "hints": [
-        "1026,4 g dd ở 80 °C chứa 800 g H₂O và 226,4 g Na₂SO₄.",
-        "(226,4 − 142x)/(800 − 180x) = 0,09."
-      ],
-      "solution": "<p>Trong 1026,4 g dd ở 80 °C: m(H<sub>2</sub>O) = 800 g; m(Na<sub>2</sub>SO<sub>4</sub>) = 226,4 g.<br>(226,4 − 142x)/(800 − 180x) = 0,09 ⇒ x = 1,2274 mol ⇒ m = 1,2274 × 322 = 395,2 ≈ <strong>395 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q39",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-      "stem": "<p>Độ tan trong nước của MgSO<sub>4</sub> ở 20 °C và 80 °C lần lượt là 33,7 gam và 55,8 gam. Làm lạnh 779 gam dung dịch bão hòa MgSO<sub>4</sub> từ 80 °C xuống 20 °C thì thấy có 350,55 gam chất rắn MgSO<sub>4</sub>·<em>n</em>H<sub>2</sub>O kết tinh. Giá trị của <em>n</em> là bao nhiêu?</p>",
-      "answer": "7",
-      "tolerance": 0,
-      "unit": "",
-      "traps": [
-        "Tính sai khối lượng MgSO₄ còn lại trong dung dịch bão hòa sau kết tinh"
-      ],
-      "hints": [
-        "779 g dd ở 80 °C có 500 g H₂O và 279 g MgSO₄.",
-        "Dung dịch còn lại nặng 779 − 350,55 = 428,45 g (bão hòa ở 20 °C) ⇒ tính m(MgSO₄ còn lại) ⇒ m(MgSO₄ trong tinh thể) và m(H₂O trong tinh thể)."
-      ],
-      "solution": "<p>Trong 779 g dd ban đầu: m(MgSO<sub>4</sub>) = 279 g.<br>Dung dịch còn lại (428,45 g, bão hòa ở 20 °C) chứa: m(MgSO<sub>4</sub>) = 428,45 × 33,7 / 133,7 = 108,0 g.<br>Trong 350,55 g tinh thể có: m(MgSO<sub>4</sub>) = 279 − 108 = 171 g (1,425 mol); m(H<sub>2</sub>O) = 350,55 − 171 = 179,55 g (9,975 mol).<br>⇒ n = 9,975 / 1,425 = <strong>7</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q40",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Ở 20 °C hòa tan 7,18 gam muối ăn (NaCl) vào 20 gam nước thì thu được dung dịch bão hòa. Tính độ tan của muối ăn ở nhiệt độ đó (g/100 g nước).</p>",
-      "answer": "35,9",
-      "tolerance": 0.1,
-      "unit": "g",
-      "traps": [
-        "Chia nhầm cho 27,18 g dung dịch thay vì 20 g nước"
-      ],
-      "hints": [
-        "S = (7,18 / 20) × 100."
-      ],
-      "solution": "<p>S = (7,18 / 20) × 100 = <strong>35,9 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q41",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Dung dịch bão hòa NaNO<sub>3</sub> ở 10 °C có nồng độ 44,44%. Tính độ tan của NaNO<sub>3</sub> ở 10 °C. <em>(Làm tròn đến hàng đơn vị)</em></p>",
-      "answer": "80",
-      "tolerance": 0.5,
-      "unit": "g",
-      "traps": [
-        "Nhầm công thức S = C% / (100 − C%) × 100"
-      ],
-      "hints": [
-        "S = 44,44 / (100 − 44,44) × 100."
-      ],
-      "solution": "<p>S = [44,44 / (100 − 44,44)] × 100 = 79,99 ≈ <strong>80 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q42",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Ở 20 °C, hòa tan 80 gam KNO<sub>3</sub> vào 190 g nước thì được dung dịch bão hòa. Độ tan của KNO<sub>3</sub> ở 20 °C là bao nhiêu? <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "42,11",
-      "tolerance": 0.02,
-      "unit": "g",
-      "traps": [
-        "Chia nhầm cho 270 g"
-      ],
-      "hints": [
-        "S = (80 / 190) × 100."
-      ],
-      "solution": "<p>S = (80 / 190) × 100 = <strong>42,11 g</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q43",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Độ tan của muối CuSO<sub>4</sub> ở 25 °C là 40 gam. Tính số gam CuSO<sub>4</sub> có trong 280 gam dung dịch CuSO<sub>4</sub> bão hòa ở nhiệt độ trên.</p>",
-      "answer": "80",
-      "tolerance": 0.1,
-      "unit": "gam",
-      "traps": [
-        "Lấy 280 × 40 / 100 thay vì 280 × 40 / 140"
-      ],
-      "hints": [
-        "m = 280 × 40 / (100 + 40)."
-      ],
-      "solution": "<p>m(CuSO<sub>4</sub>) = 280 × 40 / 140 = <strong>80 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q44",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Độ tan của muối KCl ở 100 °C là 40 gam. Nồng độ % của dung dịch KCl bão hòa ở nhiệt độ này là bao nhiêu %? <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "28,57",
-      "tolerance": 0.02,
-      "unit": "%",
-      "traps": [
-        "Nhầm C% = S = 40%"
-      ],
-      "hints": [
-        "C% = S / (100 + S) × 100%."
-      ],
-      "solution": "<p>C% = (40 / 140) × 100% = <strong>28,57%</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q45",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Tính khối lượng tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O cần dùng để điều chế 500 mL dung dịch CuSO<sub>4</sub> 8% (d = 1,1 g/mL). <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "68,75",
-      "tolerance": 0.05,
-      "unit": "gam",
-      "traps": [
-        "Tính khối lượng CuSO₄ khan (44 g) thay vì tinh thể CuSO₄·5H₂O"
-      ],
-      "hints": [
-        "m(CuSO₄) = 500 × 1,1 × 8% = 44 g ⇒ m(tinh thể) = 44 × 250 / 160."
-      ],
-      "solution": "<p>m(CuSO<sub>4</sub>) = 500 × 1,1 × 0,08 = 44 g (0,275 mol).<br>m(CuSO<sub>4</sub>·5H<sub>2</sub>O) = 0,275 × 250 = <strong>68,75 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q46",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Xác định lượng muối KCl kết tinh khi làm lạnh 604 gam dung dịch muối KCl bão hòa ở 80 °C xuống còn 10 °C. Biết độ tan của KCl ở 80 °C là 51 gam và ở 10 °C là 34 gam.</p>",
-      "answer": "68",
-      "tolerance": 0.1,
-      "unit": "gam",
-      "traps": [
-        "Quên tỉ lệ 604 / 151 = 4"
-      ],
-      "hints": [
-        "m = 604 × (51 − 34) / 151."
-      ],
-      "solution": "<p>Trong 604 g dd có 400 g H<sub>2</sub>O và 204 g KCl.<br>Lượng kết tinh = 4 × (51 − 34) = <strong>68 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q47",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Ở 12 °C có 1335 g dung dịch CuSO<sub>4</sub> bão hòa. Đun nóng dung dịch lên 90 °C, hỏi phải thêm vào dung dịch bao nhiêu gam CuSO<sub>4</sub> để được dung dịch bão hòa ở 90 °C? Biết độ tan của CuSO<sub>4</sub> ở 12 °C là 33,5 g và ở 90 °C là 80 g.</p>",
-      "answer": "465",
-      "tolerance": 0.5,
-      "unit": "gam",
-      "traps": [
-        "Tính sai lượng nước (1000 g H₂O)"
-      ],
-      "hints": [
-        "1335 g dd ở 12 °C chứa đúng 1000 g H₂O và 335 g CuSO₄."
-      ],
-      "solution": "<p>Trong 1335 g dd có 1000 g H<sub>2</sub>O và 335 g CuSO<sub>4</sub>.<br>Ở 90 °C cần 800 g CuSO<sub>4</sub> ⇒ cần thêm 800 − 335 = <strong>465 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q48",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Độ tan của CuSO<sub>4</sub> ở 85 °C và 12 °C lần lượt là 87,7 g và 35,5 g. Khi làm lạnh 1877 gam dung dịch bão hòa CuSO<sub>4</sub> từ 85 °C xuống 12 °C thì có bao nhiêu gam tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O tách ra khỏi dung dịch? <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "1019,13",
-      "tolerance": 0.1,
-      "unit": "gam",
-      "traps": [
-        "Quên trừ 90x lượng nước đi theo tinh thể"
-      ],
-      "hints": [
-        "1877 g dd ở 85 °C chứa 1000 g H₂O và 877 g CuSO₄."
-      ],
-      "solution": "<p>(877 − 160x)/(1000 − 90x) = 0,355 ⇒ x = 4,0765 mol ⇒ m = 4,0765 × 250 = <strong>1019,13 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q49",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Xác định khối lượng tinh thể MgSO<sub>4</sub>·6H<sub>2</sub>O tách khỏi dung dịch khi hạ nhiệt độ 1642 gam dung dịch bão hòa MgSO<sub>4</sub> ở 80 °C xuống 20 °C. Biết độ tan của MgSO<sub>4</sub> ở 80 °C là 64,2 g và ở 20 °C là 44,5 g. <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "624,35",
-      "tolerance": 0.1,
-      "unit": "gam",
-      "traps": [
-        "Dùng nhầm MgSO₄·7H₂O (246) thay vì MgSO₄·6H₂O (228)"
-      ],
-      "hints": [
-        "1642 g dd ở 80 °C có 1000 g H₂O và 642 g MgSO₄.",
-        "(642 − 120x)/(1000 − 108x) = 0,445."
-      ],
-      "solution": "<p>(642 − 120x)/(1000 − 108x) = 0,445 ⇒ x = 2,7384 mol ⇒ m = 2,7384 × 228 = <strong>624,35 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q50",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Tính khối lượng AgNO<sub>3</sub> kết tinh khỏi dung dịch khi làm lạnh 450 g dung dịch bão hòa AgNO<sub>3</sub> ở 80 °C xuống 20 °C. Biết độ tan của AgNO<sub>3</sub> ở 80 °C là 668 g, ở 20 °C là 222 g. <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "261,33",
-      "tolerance": 0.1,
-      "unit": "gam",
-      "traps": [
-        "Chia nhầm cho 668 thay vì 768"
-      ],
-      "hints": [
-        "m = 450 × (668 − 222) / (100 + 668)."
-      ],
-      "solution": "<p>m = 450 × (668 − 222) / 768 = <strong>261,33 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q51",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Xác định lượng AgNO<sub>3</sub> tách ra khi làm lạnh 2500 g dung dịch AgNO<sub>3</sub> bão hòa ở 60 °C xuống 10 °C. Biết độ tan của AgNO<sub>3</sub> ở 60 °C là 525 g và ở 10 °C là 170 g.</p>",
-      "answer": "1420",
-      "tolerance": 1,
-      "unit": "gam",
-      "traps": [
-        "Chia nhầm cho 525 thay vì 625"
-      ],
-      "hints": [
-        "m = 2500 × (525 − 170) / 625."
-      ],
-      "solution": "<p>m = 2500 × (525 − 170) / 625 = <strong>1420 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q52",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Độ tan của NaNO<sub>3</sub> ở 100 °C là 180 g, còn ở 20 °C là 88 g. Có bao nhiêu gam NaNO<sub>3</sub> kết tinh lại khi hạ nhiệt độ 84 g dung dịch bão hòa NaNO<sub>3</sub> từ 100 °C xuống 20 °C?</p>",
-      "answer": "27,6",
-      "tolerance": 0.1,
-      "unit": "gam",
-      "traps": [
-        "Chia nhầm cho 180 thay vì 280"
-      ],
-      "hints": [
-        "m = 84 × (180 − 88) / 280."
-      ],
-      "solution": "<p>m = 84 × (180 − 88) / 280 = <strong>27,6 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q53",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Tính khối lượng NaCl kết tinh khi hạ nhiệt độ của 1800 g dung dịch NaCl 30% ở 40 °C xuống 20 °C. Biết độ tan của NaCl ở 20 °C là 36 g.</p>",
-      "answer": "86,4",
-      "tolerance": 0.1,
-      "unit": "gam",
-      "traps": [
-        "Không tính đúng lượng nước ban đầu (1260 g H₂O)"
-      ],
-      "hints": [
-        "m(NaCl ban đầu) = 540 g; m(H₂O) = 1260 g. Ở 20 °C, 1260 g nước hòa tan tối đa 12,6 × 36 = 453,6 g."
-      ],
-      "solution": "<p>m(NaCl)<sub>đầu</sub> = 540 g; m(H<sub>2</sub>O) = 1260 g.<br>Ở 20 °C hòa tan tối đa: 12,6 × 36 = 453,6 g ⇒ m<sub>kết tinh</sub> = 540 − 453,6 = <strong>86,4 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q54",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Biết độ tan của MgSO<sub>4</sub> ở 20 °C là 35,5 g; ở 50 °C là 50,4 g. Có 400 gam dung dịch MgSO<sub>4</sub> bão hòa ở 20 °C, nếu đun nóng dung dịch này đến 50 °C thì khối lượng muối MgSO<sub>4</sub> cần hòa tan thêm để tạo dung dịch bão hòa ở 50 °C là bao nhiêu gam? <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "43,99",
-      "tolerance": 0.05,
-      "unit": "gam",
-      "traps": [
-        "Chia nhầm cho 100 thay vì 135,5"
-      ],
-      "hints": [
-        "m = 400 × (50,4 − 35,5) / 135,5."
-      ],
-      "solution": "<p>m = 400 × (50,4 − 35,5) / 135,5 = <strong>43,99 gam</strong>.</p>"
-    },
-    {
-      "id": "vdc16_q55",
-      "grade": "12",
-      "chapter": "Nguyên tố nhóm IA và nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
-      "stem": "<p>Cho 0,2 mol CuO tan hoàn toàn trong lượng vừa đủ dung dịch H<sub>2</sub>SO<sub>4</sub> 20% đun nóng, sau đó làm nguội dung dịch đến 10 °C. Tính khối lượng tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O tách ra khỏi dung dịch, biết độ tan của CuSO<sub>4</sub> ở 10 °C là 17,4 g/100 g H<sub>2</sub>O. <em>(Làm tròn đến hàng phần trăm)</em></p>",
-      "answer": "30,71",
-      "tolerance": 0.05,
-      "unit": "gam",
-      "traps": [
-        "Quên tính lượng nước sinh ra từ phản ứng CuO + H₂SO₄ → CuSO₄ + H₂O (0,2 mol = 3,6 g)"
-      ],
-      "hints": [
-        "m(dd H₂SO₄ 20%) = 98 g ⇒ m(dd sau pư) = 16 + 98 = 114 g, chứa 32 g CuSO₄ và 82 g H₂O."
-      ],
-      "solution": "<p>m(CuSO<sub>4</sub>) = 32 g; m(dd) = 16 + 98 = 114 g ⇒ m(H<sub>2</sub>O) = 82 g.<br>(32 − 160x)/(82 − 90x) = 0,174 ⇒ x = 0,12286 mol ⇒ m = 0,12286 × 250 = <strong>30,71 gam</strong>.</p>"
-    }
-  ]
-}
+[
+  {
+    "id": "vdc16_q1",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Hòa tan hoàn toàn 24,48 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 228 gam dung dịch X. Làm lạnh X đến 20 °C thì có <em>m</em> gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O tách ra. Biết ở 20 °C, độ tan của Al(NO<sub>3</sub>)<sub>3</sub> là 75,44 g/100 g H<sub>2</sub>O. Giá trị của <em>m</em> <strong>gần nhất</strong> với giá trị nào sau đây?</p>",
+    "options": [
+      "30.",
+      "13.",
+      "66.",
+      "17."
+    ],
+    "answer": "A",
+    "hints": [
+      "n(Al(NO₃)₃) = 2·n(Al₂O₃) = 0,48 mol (102,24 g) ⇒ m(H₂O trong X) = 228 − 102,24 = 125,76 g.",
+      "Đặt x mol tinh thể tách ra: (102,24 − 213x) / (125,76 − 162x) = 75,44 / 100."
+    ],
+    "solution": "<p>n(Al(NO<sub>3</sub>)<sub>3</sub>) = 2 × (24,48 / 102) = 0,48 mol ⇒ m<sub>muối</sub> = 102,24 g; m<sub>H2O</sub> = 228 − 102,24 = 125,76 g.<br>Đặt x là số mol Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 375) tách ra:<br>(102,24 − 213x) / (125,76 − 162x) = 0,7544 ⇒ x = 0,08114 mol ⇒ m = 0,08114 × 375 = 30,43 ≈ <strong>30 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q2",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Hòa tan hoàn toàn 25,5 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 252,5 gam dung dịch X. Làm lạnh X đến 10 °C thì có <em>m</em> gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O tách ra. Biết ở 10 °C, độ tan của Al(NO<sub>3</sub>)<sub>3</sub> là 67,25 g/100 g H<sub>2</sub>O. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "17.",
+      "30.",
+      "77.",
+      "15."
+    ],
+    "answer": "B",
+    "hints": [
+      "n(Al(NO₃)₃) = 0,50 mol (106,5 g); m(H₂O) = 146,0 g."
+    ],
+    "solution": "<p>m(Al(NO<sub>3</sub>)<sub>3</sub>) = 0,5 × 213 = 106,5 g; m(H<sub>2</sub>O) = 252,5 − 106,5 = 146,0 g.<br>(106,5 − 213x) / (146,0 − 162x) = 0,6725 ⇒ x = 0,07992 mol ⇒ m = 29,97 ≈ <strong>30 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q3",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Cho 13,28 gam hỗn hợp Fe và kim loại M tác dụng với dung dịch HNO<sub>3</sub> dư, thu được dung dịch X (không chứa muối ammonium) và 0,27 mol hỗn hợp khí B (NO, NO<sub>2</sub>) có tỉ khối so với H<sub>2</sub> bằng 19. Cô cạn X thu được <em>m</em> gam hỗn hợp muối tinh thể Y. Nung Y đến khối lượng không đổi thu được rắn Z và hỗn hợp E (khí và hơi). Cho toàn bộ E vào 500 gam nước không thấy khí thoát ra, thu được dung dịch chứa 1 chất tan nồng độ 6,165%. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "40,2.",
+      "56,1.",
+      "69,4.",
+      "102,8."
+    ],
+    "answer": "C",
+    "hints": [
+      "Từ M_tb(B) = 38 ⇒ n(NO) = n(NO₂) = 0,135 mol ⇒ n(e nhường) = n(NO₃⁻ trong muối) = 0,54 mol.",
+      "E gồm 0,54 mol NO₂, 0,135 mol O₂ và nước kết tinh trong Y. E + 500 g H₂O tạo 0,54 mol HNO₃ (6,165%) ⇒ tìm m(H₂O kết tinh)."
+    ],
+    "solution": "<p>n(NO) = n(NO<sub>2</sub>) = 0,135 mol ⇒ n(NO<sub>3</sub><sup>−</sup>) = 3×0,135 + 1×0,135 = 0,54 mol.<br>Nhiệt phân muối nitrate sinh 0,54 mol NO<sub>2</sub> + 0,135 mol O<sub>2</sub> (tổng 29,16 g) + m(H<sub>2</sub>O<sub>kt</sub>).<br>Hấp thụ E vào 500 g nước tạo 0,54 mol HNO<sub>3</sub> (34,02 g) có C% = 6,165% ⇒ m<sub>dd</sub> = 34,02 / 0,06165 = 551,82 g.<br>⇒ m(H<sub>2</sub>O<sub>kt</sub>) = 551,82 − 500 − 29,16 = 22,66 g.<br>⇒ m(Y) = 13,28 + 0,54×62 + 22,66 = <strong>69,42 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q4",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Cho 19,5 gam hỗn hợp Al và kim loại M tác dụng với dung dịch HNO<sub>3</sub> dư, thu được dung dịch X (không chứa muối ammonium) và 0,6 mol hỗn hợp B (NO, NO<sub>2</sub>) có tỉ khối so với H<sub>2</sub> bằng 19. Cô cạn X thu được <em>m</em> gam hỗn hợp muối Y. Nung Y đến khối lượng không đổi thu được rắn Z và hỗn hợp E gồm khí và hơi. Cho toàn bộ E vào 300 gam nước không thấy khí thoát ra, thu được dung dịch chứa 1 chất tan nồng độ 17,598%. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "95,1.",
+      "159,9.",
+      "158,7.",
+      "103,5."
+    ],
+    "answer": "C",
+    "hints": [
+      "n(NO) = n(NO₂) = 0,3 mol ⇒ n(NO₃⁻) = 1,2 mol.",
+      "Tính m_dd(HNO₃ 17,598%) = (1,2 × 63) / 0,17598 để suy ra m(H₂O kết tinh)."
+    ],
+    "solution": "<p>n(NO) = n(NO<sub>2</sub>) = 0,3 mol ⇒ n(NO<sub>3</sub><sup>−</sup>) = 1,2 mol.<br>m(NO<sub>2</sub> + O<sub>2</sub>) = 1,2×46 + 0,3×32 = 64,8 g.<br>m<sub>dd</sub> = (1,2 × 63) / 0,17598 = 429,59 g ⇒ m(H<sub>2</sub>O<sub>kt</sub>) = 429,59 − 300 − 64,8 = 64,79 g.<br>⇒ m(Y) = 19,5 + 1,2×62 + 64,79 = <strong>158,69 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q5",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Đun nóng 100 gam dung dịch Na<sub>2</sub>CO<sub>3</sub> bão hòa (dung dịch X) và hòa tan thêm 2 gam Na<sub>2</sub>CO<sub>3</sub> vào X. Sau khi làm lạnh đến t °C, tách ra 17,16 gam chất Y có dạng Na<sub>2</sub>CO<sub>3</sub>·<em>n</em>H<sub>2</sub>O. Biết trong Y, Na chiếm 16,084% khối lượng, dung dịch còn lại ở t °C có nồng độ 16,0773%. Nồng độ phần trăm của Na<sub>2</sub>CO<sub>3</sub> trong dung dịch X <strong>gần nhất</strong> với</p>",
+    "options": [
+      "20%.",
+      "18%.",
+      "16%.",
+      "14%."
+    ],
+    "answer": "B",
+    "hints": [
+      "M(Y) = 46 / 0,16084 = 286 ⇒ Na₂CO₃·10H₂O (0,06 mol).",
+      "Bảo toàn khối lượng Na₂CO₃: m(Na₂CO₃ trong X) + 2 = m(Na₂CO₃ trong Y) + m(Na₂CO₃ trong dd còn lại)."
+    ],
+    "solution": "<p>M(Y) = 46 / 0,16084 = 286 ⇒ Y là Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O ⇒ n(Y) = 17,16 / 286 = 0,06 mol (chứa 6,36 g Na<sub>2</sub>CO<sub>3</sub>).<br>Khối lượng dd còn lại = 100 + 2 − 17,16 = 84,84 g ⇒ m(Na<sub>2</sub>CO<sub>3</sub> còn lại) = 84,84 × 0,160773 = 13,64 g.<br>⇒ m(Na<sub>2</sub>CO<sub>3</sub> trong 100 g X) = 6,36 + 13,64 − 2 = 18,00 g ⇒ C%(X) = <strong>18%</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q6",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Khi thêm <em>m</em> gam MgSO<sub>4</sub> khan vào 120 gam dung dịch MgSO<sub>4</sub> bão hòa ở 20 °C, thấy tách ra 6,49 gam tinh thể MgSO<sub>4</sub>·7H<sub>2</sub>O. Biết độ tan của MgSO<sub>4</sub> ở 20 °C là 35,1 g/100 g nước. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "2,0.",
+      "1,5.",
+      "2,2.",
+      "1,8."
+    ],
+    "answer": "A",
+    "hints": [
+      "Ở cùng nhiệt độ 20 °C, lượng MgSO₄ khan trong tinh thể bằng m thêm vào cộng với lượng MgSO₄ vốn hòa tan trong phần nước bị tinh thể kéo ra."
+    ],
+    "solution": "<p>n(MgSO<sub>4</sub>·7H<sub>2</sub>O) = 6,49 / 246 = 0,026382 mol.<br>Lượng nước bị tách ra: m(H<sub>2</sub>O) = 0,026382 × 126 = 3,324 g (lượng nước này trước đó hòa tan 3,324 × 0,351 = 1,167 g MgSO<sub>4</sub>).<br>⇒ m = 0,026382 × 120 − 1,167 = <strong>2,00 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q7",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Cho 6,4 gam hỗn hợp X gồm Mg và MgO phản ứng vừa đủ với dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M thu được dung dịch Y và 2,24 lít khí Z (đktc). Cô cạn Y thu được 49,2 gam muối tinh thể T. Phần trăm khối lượng của nguyên tố oxygen trong T là</p>",
+    "options": [
+      "71,54%.",
+      "68,57%.",
+      "53,33%.",
+      "45,91%."
+    ],
+    "answer": "A",
+    "hints": [
+      "n(Mg) = n(H₂) = 0,1 mol (2,4 g) ⇒ n(MgO) = 4,0 / 40 = 0,1 mol ⇒ tổng n(MgSO₄) = 0,2 mol.",
+      "M(T) = 49,2 / 0,2 = 246 ⇒ MgSO₄·7H₂O."
+    ],
+    "solution": "<p>n(Mg) = 0,1 mol; n(MgO) = (6,4 − 2,4)/40 = 0,1 mol ⇒ n(MgSO<sub>4</sub>) = 0,2 mol.<br>M(T) = 49,2 / 0,2 = 246 ⇒ T là MgSO<sub>4</sub>·7H<sub>2</sub>O (chứa 11 nguyên tử O).<br>%m(O) = (11 × 16 / 246) × 100% = <strong>71,54%</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q8",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Hòa tan 3,2 gam oxide M<sub>2</sub>O<sub>n</sub> trong một lượng vừa đủ dung dịch H<sub>2</sub>SO<sub>4</sub> 10% thu được dung dịch muối có nồng độ 12,9%. Sau phản ứng đem cô cạn bớt dung dịch và làm lạnh thu được 7,868 gam tinh thể muối với hiệu suất 70%. Phần trăm khối lượng của S trong tinh thể đó là</p>",
+    "options": [
+      "20,51%.",
+      "18,89%.",
+      "17,08%.",
+      "19,50%."
+    ],
+    "answer": "C",
+    "hints": [
+      "Giả sử 1 mol M₂Oₙ + n mol H₂SO₄ (980n g dd) → 1 mol M₂(SO₄)ₙ có C% = 12,9% ⇒ thử n = 3 ra M = 56 (Fe₂O₃).",
+      "n(tinh thể) = 0,02 × 70% = 0,014 mol ⇒ M(tinh thể) = 7,868 / 0,014 = 562 (Fe₂(SO₄)₃·9H₂O)."
+    ],
+    "solution": "<p>Từ C% = 12,9%: (2M + 96n) / (2M + 16n + 980n) = 0,129 ⇒ với n = 3 tìm được M = 56 (Fe<sub>2</sub>O<sub>3</sub>).<br>n(Fe<sub>2</sub>O<sub>3</sub>) = 3,2 / 160 = 0,02 mol ⇒ n(tinh thể) = 0,02 × 0,7 = 0,014 mol.<br>M(tinh thể) = 7,868 / 0,014 = 562 ⇒ Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O.<br>%m(S) = (3 × 32 / 562) × 100% = <strong>17,08%</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q9",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Hòa tan hoàn toàn 14,6 gam hỗn hợp E gồm Fe và Fe(OH)<sub>2</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub> 98% đun nóng, thu được dung dịch X chỉ chứa một chất tan và 0,2 mol SO<sub>2</sub> (sản phẩm khử duy nhất). Làm lạnh X về 20 °C thu được dung dịch bão hòa và <em>m</em> gam muối Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O kết tinh. Biết độ tan của Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> ở 20 °C là 440 g/100 g nước. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "20.",
+      "21.",
+      "23.",
+      "22."
+    ],
+    "answer": "B",
+    "hints": [
+      "Giải hệ 56x + 90y = 14,6 và BTE: 3x + y = 0,4 ⇒ x = y = 0,1 mol ⇒ n(Fe₂(SO₄)₃) = 0,1 mol (40 g).",
+      "Tính m(H₂SO₄ 98%) = 50 g ⇒ m(dd X) = 14,6 + 50 − 0,2×64 = 51,8 g ⇒ m(H₂O trong X) = 11,8 g."
+    ],
+    "solution": "<p>x = n(Fe) = 0,1 mol; y = n(Fe(OH)<sub>2</sub>) = 0,1 mol ⇒ n(Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>) = 0,1 mol (40 g).<br>n(H<sub>2</sub>SO<sub>4</sub>) = 0,3 + 0,2 = 0,5 mol ⇒ m<sub>dd H2SO4 98%</sub> = 50 g ⇒ m<sub>dd X</sub> = 14,6 + 50 − 12,8 = 51,8 g ⇒ m<sub>H2O</sub> = 11,8 g.<br>Đặt a mol Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 562) tách ra:<br>(40 − 400a) / (11,8 − 162a) = 4,40 ⇒ a = 0,03811 mol ⇒ m = 21,42 ≈ <strong>21 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q10",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Có <em>m</em> gam phèn chua KAl(SO<sub>4</sub>)<sub>2</sub>·12H<sub>2</sub>O tách ra từ 400 gam dung dịch KAl(SO<sub>4</sub>)<sub>2</sub> bão hòa ở 20 °C khi làm bay hơi 200 gam H<sub>2</sub>O ở cùng nhiệt độ đó. Biết ở 20 °C, dung dịch KAl(SO<sub>4</sub>)<sub>2</sub> bão hòa có nồng độ 5,5%. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "18,5.",
+      "22,5.",
+      "20,5.",
+      "24,5."
+    ],
+    "answer": "B",
+    "hints": [
+      "Trong 400 g dd có 22 g KAl(SO₄)₂. Sau khi bay hơi 200 g H₂O và tách x mol phèn chua (M = 474, muối khan = 258), dd còn lại vẫn có C% = 5,5%."
+    ],
+    "solution": "<p>(22 − 258x) / (400 − 200 − 474x) = 0,055 ⇒ 22 − 258x = 11 − 26,07x ⇒ x = 0,04743 mol.<br>⇒ m = 0,04743 × 474 = <strong>22,48 g</strong> (gần nhất 22,5).</p>"
+  },
+  {
+    "id": "vdc16_q11",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Hòa tan hoàn toàn 4,8 gam kim loại M (hóa trị không đổi) vào dung dịch HNO<sub>3</sub> thu được dung dịch X. Chia X thành 2 phần bằng nhau:<br>• Phần 1: xử lí thích hợp thu được 25,6 gam một muối Y duy nhất.<br>• Phần 2: cho tác dụng với NaOH dư, lọc kết tủa Z nung đến khối lượng không đổi thu được 4,0 gam chất rắn.<br>Công thức của Y là</p>",
+    "options": [
+      "Mg(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O.",
+      "Cu(NO<sub>3</sub>)<sub>2</sub>·5H<sub>2</sub>O.",
+      "Mg(NO<sub>3</sub>)<sub>2</sub>.",
+      "Mg(NO<sub>3</sub>)<sub>2</sub>·3H<sub>2</sub>O."
+    ],
+    "answer": "A",
+    "hints": [
+      "Mỗi phần chứa 2,4 g M tạo 4,0 g oxide ⇒ m(O) = 1,6 g (0,1 mol O) ⇒ M = 24 (Mg, 0,1 mol/phần).",
+      "M(Y) = 25,6 / 0,1 = 256."
+    ],
+    "solution": "<p>Mỗi phần có 2,4 g M tạo 4,0 g oxide ⇒ n(O) = 0,1 mol ⇒ M = 24 (Mg), n(Mg/phần) = 0,1 mol.<br>M(Y) = 25,6 / 0,1 = 256 ⇒ Y là <strong>Mg(NO<sub>3</sub>)<sub>2</sub>·6H<sub>2</sub>O</strong> (148 + 108 = 256).</p>"
+  },
+  {
+    "id": "vdc16_q12",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Khi nung nóng CuSO<sub>4</sub>·5H<sub>2</sub>O, khối lượng chất rắn giảm dần theo đồ thị bên dưới. Thành phần <strong>gần nhất</strong> của chất rắn khi nhiệt độ đạt đến 190 °C là</p>",
+    "options": [
+      "CuO.",
+      "CuSO<sub>4</sub>·H<sub>2</sub>O.",
+      "CuSO<sub>4</sub>·2H<sub>2</sub>O.",
+      "CuSO<sub>4</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tại 190 °C, % khối lượng còn lại là 71,2%. Nhân với M(CuSO₄·5H₂O) = 250 để tìm M chất rắn."
+    ],
+    "solution": "<p>Tại 190 °C: M<sub>rắn</sub> = 250 × 71,2% = 178 g/mol = 160 + 18 ⇒ <strong>CuSO<sub>4</sub>·H<sub>2</sub>O</strong>.</p>",
+    "image": "images/vdc16_tga_cuso4_1.webp"
+  },
+  {
+    "id": "vdc16_q13",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Đồ thị bên dưới biểu diễn độ giảm khối lượng (%) của CuSO<sub>4</sub>·5H<sub>2</sub>O khi tăng nhiệt độ nung. Thành phần <strong>gần nhất</strong> của chất rắn sau khi nhiệt độ đạt đến 200 °C là</p>",
+    "options": [
+      "CuO.",
+      "CuSO<sub>4</sub>·4H<sub>2</sub>O.",
+      "CuSO<sub>4</sub>·2H<sub>2</sub>O.",
+      "CuSO<sub>4</sub>·H<sub>2</sub>O."
+    ],
+    "answer": "D",
+    "hints": [
+      "Tại 200 °C, độ giảm khối lượng là 28,89% ⇒ phần trăm còn lại là 71,11%."
+    ],
+    "solution": "<p>Tại 200 °C, M<sub>rắn</sub> = 250 × (1 − 0,2889) = 177,8 ≈ 178 g/mol ⇒ <strong>CuSO<sub>4</sub>·H<sub>2</sub>O</strong>.</p>",
+    "image": "images/vdc16_tga_cuso4_2.webp"
+  },
+  {
+    "id": "vdc16_q14",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Giản đồ phân tích nhiệt của CaC<sub>2</sub>O<sub>4</sub>·H<sub>2</sub>O trong khí trơ cho thấy 3 giai đoạn biến đổi khối lượng:<br>• 226 °C: còn 87,7% → CaC<sub>2</sub>O<sub>4</sub>·H<sub>2</sub>O → R<sub>1</sub> + K<sub>1</sub><br>• 420 °C: còn 68,5% → R<sub>1</sub> → R<sub>2</sub> + K<sub>2</sub><br>• 840 °C: còn 38,4% → R<sub>2</sub> → R<sub>3</sub> + K<sub>3</sub><br>Phát biểu nào sau đây <strong>đúng</strong>?</p>",
+    "options": [
+      "K<sub>2</sub> là oxide acid.",
+      "R<sub>2</sub> không tan trong acid.",
+      "R<sub>3</sub> tan trong nước tạo môi trường trung tính.",
+      "K<sub>3</sub> là chất khí nặng hơn không khí."
+    ],
+    "answer": "D",
+    "hints": [
+      "M(CaC₂O₄·H₂O) = 146. Tính M(R₁) = 128 (CaC₂O₄), M(R₂) = 100 (CaCO₃), M(R₃) = 56 (CaO) ⇒ K₁ = H₂O, K₂ = CO, K₃ = CO₂."
+    ],
+    "solution": "<p>M(R<sub>1</sub>) = 146×87,7% = 128 (CaC<sub>2</sub>O<sub>4</sub>, K<sub>1</sub> = H<sub>2</sub>O); M(R<sub>2</sub>) = 100 (CaCO<sub>3</sub>, K<sub>2</sub> = CO — oxide trung tính); M(R<sub>3</sub>) = 56 (CaO — tan tạo môi trường base, K<sub>3</sub> = CO<sub>2</sub> nặng hơn không khí, M = 44 &gt; 29) ⇒ Chọn <strong>D</strong>.</p>",
+    "image": "images/vdc16_tga_cac2o4_1.webp"
+  },
+  {
+    "id": "vdc16_q15",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Giản đồ phân tích nhiệt của CaC<sub>2</sub>O<sub>4</sub>·H<sub>2</sub>O trong khí trơ gồm 3 giai đoạn (tỉ lệ mol 1:1:1): (1) CaC<sub>2</sub>O<sub>4</sub>·H<sub>2</sub>O → R<sub>1</sub> + K<sub>1</sub>; (2) R<sub>1</sub> → R<sub>2</sub> + K<sub>2</sub>; (3) R<sub>2</sub> → R<sub>3</sub> + K<sub>3</sub>.<br>Cho các phát biểu: (1) R<sub>1</sub> là CaC<sub>2</sub>O<sub>4</sub>; (2) R<sub>2</sub> là CaCO<sub>3</sub>; (3) K<sub>2</sub> là CO<sub>2</sub>; (4) R<sub>3</sub> là CaO.<br>Số phát biểu <strong>đúng</strong> là</p>",
+    "options": [
+      "3.",
+      "1.",
+      "4.",
+      "2."
+    ],
+    "answer": "A",
+    "hints": [
+      "Kiểm tra khí K₂ tách ra ở giai đoạn 2: CaC₂O₄ (128) → CaCO₃ (100) + CO (28)."
+    ],
+    "solution": "<p>Các phát biểu đúng là (1), (2), (4); phát biểu (3) sai vì K<sub>2</sub> là <strong>CO</strong> (không phải CO<sub>2</sub>) ⇒ Có <strong>3</strong> phát biểu đúng.</p>",
+    "image": "images/vdc16_tga_cac2o4_2.webp"
+  },
+  {
+    "id": "vdc16_q16",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Khi gia nhiệt 17,20 gam tinh thể thạch cao sống (CaSO<sub>4</sub>·2H<sub>2</sub>O) thu được các chất rắn ở các mốc nhiệt độ tăng dần t<sub>1</sub> &lt; t<sub>2</sub> &lt; t<sub>3</sub> lần lượt là: 16,30 g (F); 15,76 g (G); 13,60 g (H). Phần trăm khối lượng nguyên tố oxygen trong chất G là</p>",
+    "options": [
+      "65,11%.",
+      "47,1%.",
+      "53,9%.",
+      "52,8%."
+    ],
+    "answer": "D",
+    "hints": [
+      "n(CaSO₄·2H₂O) = 17,20 / 172 = 0,1 mol ⇒ M(G) = 157,6 = 136 + 1,2×18 ⇒ G có công thức CaSO₄·1,2H₂O."
+    ],
+    "solution": "<p>n(CaSO<sub>4</sub>) = 0,1 mol ⇒ M(G) = 15,76 / 0,1 = 157,6 g/mol.<br>Số mol nước còn lại trong 1 mol G = (157,6 − 136) / 18 = 1,2 ⇒ G là CaSO<sub>4</sub>·1,2H<sub>2</sub>O.<br>%m(O) = [(4 + 1,2) × 16 / 157,6] × 100% = <strong>52,8%</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q17",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Hòa tan hoàn toàn 27,54 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 267,5 gam dung dịch X. Làm lạnh X đến 10 °C thì có <em>m</em> gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O tách ra. Biết ở 10 °C, độ tan của Al(NO<sub>3</sub>)<sub>3</sub> là 67,25 g/100 g H<sub>2</sub>O. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "26.",
+      "84.",
+      "22.",
+      "45."
+    ],
+    "answer": "D",
+    "hints": [
+      "n(Al(NO₃)₃) = 0,54 mol (115,02 g); m(H₂O) = 152,48 g."
+    ],
+    "solution": "<p>(115,02 − 213x) / (152,48 − 162x) = 0,6725 ⇒ x = 0,1199 mol ⇒ m = 0,1199 × 375 = 44,97 ≈ <strong>45 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q18",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Hòa tan hoàn toàn 26,52 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 247 gam dung dịch X. Làm lạnh X đến 20 °C thì có <em>m</em> gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O tách ra. Biết ở 20 °C, độ tan của Al(NO<sub>3</sub>)<sub>3</sub> là 75,44 g/100 g H<sub>2</sub>O. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "90.",
+      "14.",
+      "19.",
+      "33."
+    ],
+    "answer": "D",
+    "hints": [
+      "n(Al(NO₃)₃) = 0,52 mol (110,76 g); m(H₂O) = 136,24 g."
+    ],
+    "solution": "<p>(110,76 − 213x) / (136,24 − 162x) = 0,7544 ⇒ x = 0,0879 mol ⇒ m = 0,0879 × 375 = 32,96 ≈ <strong>33 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q19",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước VDC",
+    "stem": "<p>Để tách KCl khỏi quặng sylvinite (NaCl, KCl), người ta dựa vào bảng độ tan (g/100 g nước):</p><table class='data-table'><tr><th>t (°C)</th><th>0</th><th>10</th><th>20</th><th>30</th><th>50</th><th>70</th><th>90</th><th>100</th></tr><tr><td>S(NaCl)</td><td>35,6</td><td>35,7</td><td>35,8</td><td>36,7</td><td>37,5</td><td>37,5</td><td>38,5</td><td>39,1</td></tr><tr><td>S(KCl)</td><td>28,5</td><td>32,0</td><td>34,7</td><td>42,8</td><td>48,3</td><td>48,3</td><td>53,8</td><td>56,6</td></tr></table><p><strong>Bước 1:</strong> Hòa tan quặng vào 1000 g nước ở 100 °C thu được dung dịch bão hòa.<br><strong>Bước 2:</strong> Làm lạnh về 0 °C thấy tách ra m<sub>1</sub> gam chất rắn.<br><strong>Bước 3:</strong> Cho m<sub>1</sub> gam rắn vào 100 g H<sub>2</sub>O ở 10 °C, khuấy đều tách ra m<sub>2</sub> gam rắn không tan.<br>Nhận định nào sau đây <strong>đúng</strong>?</p>",
+    "options": [
+      "Giá trị m<sub>1</sub> = 281 gam.",
+      "Trong chất rắn m<sub>2</sub> vẫn còn một lượng nhỏ muối NaCl.",
+      "Sau bước 2 đã tách được hoàn toàn KCl ra khỏi hỗn hợp.",
+      "Giá trị m<sub>2</sub> = 249 gam."
+    ],
+    "answer": "D",
+    "hints": [
+      "Bước 2 (1000 g H₂O): NaCl tách 391 − 356 = 35 g; KCl tách 566 − 285 = 281 g ⇒ m₁ = 316 g.",
+      "Bước 3 (100 g H₂O ở 10 °C): 35 g NaCl < 35,7 g nên tan hết; KCl chỉ tan 32 g ⇒ còn lại 281 − 32 = 249 g."
+    ],
+    "solution": "<p>Bước 2: m(NaCl tách) = 391 − 356 = 35 g; m(KCl tách) = 566 − 285 = 281 g ⇒ m<sub>1</sub> = 316 g.<br>Bước 3 (100 g H<sub>2</sub>O ở 10 °C): toàn bộ 35 g NaCl tan hết (35 &lt; 35,7); KCl tan tối đa 32 g ⇒ m<sub>2</sub> = 281 − 32 = <strong>249 gam</strong> KCl tinh khiết (chọn <strong>D</strong>).</p>"
+  },
+  {
+    "id": "vdc16_q20",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Độ tan của NaHCO<sub>3</sub> ở 20 °C và 60 °C lần lượt là 9,6 và 16,5 g/100 g H<sub>2</sub>O. Làm nguội 1 tấn dung dịch NaHCO<sub>3</sub> bão hòa ở 60 °C về 20 °C (không bay hơi nước), thu được dung dịch X và <em>a</em> kg chất rắn khan. Giá trị của <em>a</em> là</p>",
+    "options": [
+      "59,23.",
+      "69,00.",
+      "54,04.",
+      "96,00."
+    ],
+    "answer": "A",
+    "hints": [
+      "a = 1000 × (16,5 − 9,6) / (100 + 16,5)."
+    ],
+    "solution": "<p>a = 1000 × (16,5 − 9,6) / 116,5 = <strong>59,23 kg</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q21",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Làm lạnh 100 gam dung dịch Na<sub>2</sub>CO<sub>3</sub> bão hòa ở 20 °C xuống 10 °C thì tách ra <em>m</em> gam tinh thể Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O. Biết độ tan của Na<sub>2</sub>CO<sub>3</sub> ở 20 °C và 10 °C lần lượt là 21,5 g và 12,5 g. Giá trị của <em>m</em> là</p>",
+    "options": [
+      "7,41.",
+      "9,00.",
+      "28,60.",
+      "25,37."
+    ],
+    "answer": "D",
+    "hints": [
+      "Trong 100 g dd ở 20 °C có m(Na₂CO₃) = 100×21,5/121,5 = 17,695 g; m(H₂O) = 82,305 g."
+    ],
+    "solution": "<p>(17,695 − 106x) / (82,305 − 180x) = 0,125 ⇒ x = 0,08871 mol ⇒ m = 0,08871 × 286 = <strong>25,37 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q22",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Khi thêm <em>m</em> gam MgSO<sub>4</sub> khan vào 120 gam dung dịch MgSO<sub>4</sub> bão hòa ở 20 °C, thấy tách ra 7,38 gam tinh thể MgSO<sub>4</sub>·7H<sub>2</sub>O. Biết độ tan của MgSO<sub>4</sub> ở 20 °C là 35,1 g. Giá trị của <em>m</em> <strong>gần nhất</strong> với</p>",
+    "options": [
+      "2,27.",
+      "1,54.",
+      "2,32.",
+      "1,86."
+    ],
+    "answer": "A",
+    "hints": [
+      "n(MgSO₄·7H₂O) = 7,38 / 246 = 0,03 mol ⇒ m = 0,03 × (120 − 0,351 × 126)."
+    ],
+    "solution": "<p>n(tinh thể) = 7,38 / 246 = 0,03 mol.<br>m = 0,03 × (120 − 0,351 × 126) = <strong>2,27 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q23",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Hòa tan hết 53 g Na<sub>2</sub>CO<sub>3</sub> trong 250 g nước thì được dung dịch bão hòa ở 18 °C. Độ tan của muối Na<sub>2</sub>CO<sub>3</sub> ở 18 °C là</p>",
+    "options": [
+      "53,0 g.",
+      "21,2 g.",
+      "42,4 g.",
+      "18,0 g."
+    ],
+    "answer": "B",
+    "hints": [
+      "S = (m_ct / m_H2O) × 100."
+    ],
+    "solution": "<p>S = (53 / 250) × 100 = <strong>21,2 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q24",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Ở 25 °C, khi hòa tan 20 gam NaCl vào 40 gam nước thì thấy có 5,6 gam NaCl không tan được nữa. Độ tan của NaCl ở nhiệt độ trên là</p>",
+    "options": [
+      "14,0 g.",
+      "22 g.",
+      "42 g.",
+      "36 g."
+    ],
+    "answer": "D",
+    "hints": [
+      "Khối lượng NaCl thực tế tan là 20 − 5,6 = 14,4 g."
+    ],
+    "solution": "<p>S = [(20 − 5,6) / 40] × 100 = <strong>36 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q25",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Biết độ tan của AgNO<sub>3</sub> ở 25 °C là 222 gam. Khối lượng muối AgNO<sub>3</sub> tối đa có thể tan trong 250 gam nước ở 25 °C là</p>",
+    "options": [
+      "222 g.",
+      "333 g.",
+      "555 g.",
+      "444 g."
+    ],
+    "answer": "C",
+    "hints": [
+      "m = 222 × 250 / 100."
+    ],
+    "solution": "<p>m(AgNO<sub>3</sub>) = 222 × 2,5 = <strong>555 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q26",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Độ tan của NaCl ở 20 °C bằng 36 gam. Khối lượng NaCl chứa trong 340 gam dung dịch bão hòa NaCl ở 20 °C là</p>",
+    "options": [
+      "20 g.",
+      "60 g.",
+      "90 g.",
+      "120 g."
+    ],
+    "answer": "C",
+    "hints": [
+      "m(NaCl) = 340 × 36 / (100 + 36)."
+    ],
+    "solution": "<p>m(NaCl) = 340 × 36 / 136 = <strong>90 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q27",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Độ tan của Na<sub>2</sub>CO<sub>3</sub> ở 20 °C bằng 21,5 gam. Khối lượng Na<sub>2</sub>CO<sub>3</sub> chứa trong 500 gam dung dịch bão hòa Na<sub>2</sub>CO<sub>3</sub> ở 20 °C <strong>gần nhất</strong> với</p>",
+    "options": [
+      "90 g.",
+      "86 g.",
+      "43 g.",
+      "76 g."
+    ],
+    "answer": "A",
+    "hints": [
+      "m = 500 × 21,5 / (100 + 21,5)."
+    ],
+    "solution": "<p>m(Na<sub>2</sub>CO<sub>3</sub>) = 500 × 21,5 / 121,5 = 88,48 g (gần nhất với <strong>90 g</strong>).</p>"
+  },
+  {
+    "id": "vdc16_q28",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Độ tan của barium chloride (BaCl<sub>2</sub>) trong nước ở 20 °C là 35,8 gam. Khối lượng nước và khối lượng BaCl<sub>2</sub> có trong 67,9 gam dung dịch bão hòa ở 20 °C lần lượt là</p>",
+    "options": [
+      "17,9 g và 50 g.",
+      "27,9 g và 40 g.",
+      "50 g và 17,9 g.",
+      "37,9 g và 30 g."
+    ],
+    "answer": "C",
+    "hints": [
+      "Chú ý thứ tự đề hỏi: khối lượng NƯỚC trước, khối lượng muối sau!"
+    ],
+    "solution": "<p>m(H<sub>2</sub>O) = 67,9 × 100 / 135,8 = <strong>50 g</strong>; m(BaCl<sub>2</sub>) = 67,9 − 50 = <strong>17,9 g</strong> (chọn <strong>C</strong>).</p>"
+  },
+  {
+    "id": "vdc16_q29",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Cho độ tan của CaSO<sub>4</sub>·2H<sub>2</sub>O trong nước ở các nhiệt độ như sau:</p><table class='data-table'><tr><th>Nhiệt độ (°C)</th><td>0</td><td>10</td><td>20</td><td>40</td><td>60</td><td>80</td></tr><tr><td>Độ tan (g/100 g nước)</td><td>0,223</td><td>0,244</td><td>0,255</td><td>0,265</td><td>0,244</td><td>0,234</td></tr></table>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Độ tan của CaSO<sub>4</sub>·2H<sub>2</sub>O trong nước tăng dần theo nhiệt độ từ 0 °C đến 80 °C.",
+        "ans": false,
+        "trap": "Tăng từ 0 °C đến 40 °C (đạt cực đại 0,265 g), sau đó giảm từ 40 °C đến 80 °C"
+      },
+      {
+        "label": "b",
+        "text": "Ở 20 °C, dung dịch CaSO<sub>4</sub> bão hòa pha chế từ CaSO<sub>4</sub>·2H<sub>2</sub>O có nồng độ xấp xỉ 0,25%.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "CaSO<sub>4</sub>·2H<sub>2</sub>O là hợp chất dễ tan ở nhiệt độ 80 °C.",
+        "ans": false,
+        "trap": "S = 0,234 g/100 g H₂O (< 1 g) là chất ít tan"
+      },
+      {
+        "label": "d",
+        "text": "Calcium sulfate dễ tan nhất trong các muối sulfate của kim loại nhóm IIA.",
+        "ans": false,
+        "trap": "MgSO₄ dễ tan nhất trong nhóm IIA (S ≈ 33,7 g/100 g nước ở 20 °C)"
+      }
+    ],
+    "hints": [
+      "Chất ít tan có độ tan 0,01 < S < 1 g/100 g nước; chất tan có S > 1 g/100 g nước."
+    ],
+    "solution": "<p>• <strong>a) Sai:</strong> Tăng đến 40 °C rồi giảm.<br>• <strong>b) Đúng:</strong> C% = 0,255 / 100,255 ≈ 0,254% ≈ 0,25%.<br>• <strong>c) Sai:</strong> S = 0,234 &lt; 1 g nên là chất ít tan.<br>• <strong>d) Sai:</strong> MgSO<sub>4</sub> mới tan tốt nhất trong các muối sulfate nhóm IIA.</p>"
+  },
+  {
+    "id": "vdc16_q30",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Độ tan (g/100 g nước) của các muối carbonate, sulfate và nitrate của kim loại nhóm IIA ở 20 °C cho trong bảng sau:</p><table class='data-table'><tr><th>Anion \\ Cation</th><th>Mg<sup>2+</sup></th><th>Ca<sup>2+</sup></th><th>Sr<sup>2+</sup></th><th>Ba<sup>2+</sup></th></tr><tr><td>CO<sub>3</sub><sup>2−</sup></td><td>0,01</td><td>0,0013</td><td>0,0011</td><td>0,0024</td></tr><tr><td>SO<sub>4</sub><sup>2−</sup></td><td>33,7</td><td>0,2</td><td>0,0132</td><td>0,0028</td></tr><tr><td>NO<sub>3</sub><sup>−</sup></td><td>69,5</td><td>152</td><td>69,5</td><td>9,02</td></tr></table>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Các muối carbonate và sulfate đều ít tan hoặc không tan (trừ MgSO<sub>4</sub>).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Các muối nitrate đều không tan.",
+        "ans": false,
+        "trap": "Tất cả các muối nitrate đều có S > 9 g/100 g nước nên đều dễ tan"
+      },
+      {
+        "label": "c",
+        "text": "Các chất có độ tan lớn hơn 1 g/100 g nước là các chất không tan.",
+        "ans": false,
+        "trap": "S > 1 g là chất tan; chất không tan có S < 0,01 g"
+      },
+      {
+        "label": "d",
+        "text": "Độ tan của calcium sulfate bé hơn barium sulfate.",
+        "ans": false,
+        "trap": "S(CaSO₄) = 0,2 > S(BaSO₄) = 0,0028"
+      }
+    ],
+    "hints": [
+      "Đọc trực tiếp số liệu từ bảng để so sánh độ tan."
+    ],
+    "solution": "<p>• <strong>a) Đúng</strong>. • <strong>b) Sai</strong> (tất cả muối nitrate đều tan tốt). • <strong>c) Sai</strong> (S &gt; 1 là chất tan). • <strong>d) Sai</strong> (0,2 &gt; 0,0028).</p>"
+  },
+  {
+    "id": "vdc16_q31",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Tính độ tan của muối NaNO<sub>3</sub> ở 0 °C (theo g/100 g nước), biết để tạo dung dịch NaNO<sub>3</sub> bão hòa cần hòa tan 14,2 gam muối trong 20 gam nước.</p>",
+    "answer": "71",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Quên nhân 100"
+    ],
+    "hints": [
+      "S = (14,2 / 20) × 100."
+    ],
+    "solution": "<p>S = (14,2 / 20) × 100 = <strong>71 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q32",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Tính độ tan của muối Na<sub>2</sub>CO<sub>3</sub> trong nước ở 25 °C, biết ở nhiệt độ này khi hòa tan hết 76,75 gam Na<sub>2</sub>CO<sub>3</sub> trong 250 gam nước thì được dung dịch bão hòa.</p>",
+    "answer": "30,7",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Chia nhầm cho tổng khối lượng dung dịch thay vì khối lượng nước"
+    ],
+    "hints": [
+      "S = (76,75 / 250) × 100."
+    ],
+    "solution": "<p>S = (76,75 / 250) × 100 = <strong>30,7 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q33",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Ở 20 °C, độ tan trong nước của Ca(OH)<sub>2</sub> là 0,173 g trong 100 g nước. Ở nhiệt độ này, nước vôi trong bão hòa (coi D = 1 g/mL) có nồng độ mol là <em>a</em>·10<sup>−2</sup> mol/L. Giá trị của <em>a</em> là bao nhiêu? <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "2,33",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "Quên nhân 100 để lấy hệ số a của a·10⁻²"
+    ],
+    "hints": [
+      "V_dd ≈ 100,173 mL = 0,100173 L; n(Ca(OH)₂) = 0,173 / 74."
+    ],
+    "solution": "<p>n(Ca(OH)<sub>2</sub>) = 0,173 / 74 = 2,3378×10<sup>−3</sup> mol; V<sub>dd</sub> = 100,173 mL = 0,100173 L.<br>C<sub>M</sub> = 0,02334 M = <strong>2,33</strong>·10<sup>−2</sup> M ⇒ a = <strong>2,33</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q34",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Độ tan của NaHCO<sub>3</sub> ở 20 °C và 40 °C lần lượt là 9,6 g/100 g nước và 12,7 g/100 g nước. Khi giảm nhiệt độ của 112,7 g dung dịch NaHCO<sub>3</sub> bão hòa từ 40 °C về 20 °C thì khối lượng NaHCO<sub>3</sub> kết tinh là bao nhiêu gam?</p>",
+    "answer": "3,1",
+    "tolerance": 0.05,
+    "unit": "gam",
+    "traps": [
+      "Quên rằng 112,7 g dung dịch ở 40 °C chứa đúng 100 g nước và 12,7 g NaHCO₃"
+    ],
+    "hints": [
+      "m_kết tinh = 12,7 − 9,6."
+    ],
+    "solution": "<p>Trong 112,7 g dd bão hòa ở 40 °C có đúng 100 g H<sub>2</sub>O và 12,7 g NaHCO<sub>3</sub>.<br>Khi hạ về 20 °C, 100 g H<sub>2</sub>O chỉ hòa tan tối đa 9,6 g ⇒ m<sub>kết tinh</sub> = 12,7 − 9,6 = <strong>3,1 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q35",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Muối Epsom có công thức MgSO<sub>4</sub>·<em>n</em>H<sub>2</sub>O. Khi làm lạnh 110,0 gam dung dịch MgSO<sub>4</sub> 27,27% thì có 12,3 gam muối Epsom tách ra, phần dung dịch bão hòa còn lại có nồng độ 24,56%. Tính khối lượng muối Epsom tách ra khi làm lạnh 1857,6 gam dung dịch bão hòa MgSO<sub>4</sub> từ 80 °C xuống 20 °C, biết độ tan của MgSO<sub>4</sub> tại 80 °C và 20 °C lần lượt là 54,8 và 35,1. <em>(Làm tròn đến hàng đơn vị)</em></p>",
+    "answer": "767",
+    "tolerance": 1,
+    "unit": "gam",
+    "traps": [
+      "Quên trừ phần nước kết tinh đi theo muối Epsom khi lập tỉ số độ tan ở 20 °C"
+    ],
+    "hints": [
+      "Từ TN1: m(MgSO₄ tách) = 110×27,27% − (110 − 12,3)×24,56% = 6,0 g (0,05 mol) ⇒ M(Epsom) = 12,3 / 0,05 = 246 ⇒ n = 7.",
+      "TN2: 1857,6 g dd ở 80 °C có 1200 g H₂O và 657,6 g MgSO₄."
+    ],
+    "solution": "<p><strong>Bước 1 (tìm n):</strong> m(MgSO<sub>4</sub> tách) = 30,0 − 97,7×24,56% = 6,0 g (0,05 mol) ⇒ M = 12,3 / 0,05 = 246 ⇒ MgSO<sub>4</sub>·7H<sub>2</sub>O.<br><strong>Bước 2:</strong> Trong 1857,6 g dd ở 80 °C: m(H<sub>2</sub>O) = 1200 g; m(MgSO<sub>4</sub>) = 657,6 g.<br>Đặt x mol MgSO<sub>4</sub>·7H<sub>2</sub>O tách ra: (657,6 − 120x)/(1200 − 126x) = 0,351 ⇒ x = 3,1198 mol ⇒ m = 3,1198 × 246 = 767,5 ≈ <strong>767 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q36",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Biết độ tan của KNO<sub>3</sub> ở 60 °C và 20 °C lần lượt bằng 50 gam và 20 gam. Khi hạ nhiệt độ 600 gam dung dịch KNO<sub>3</sub> bão hòa từ 60 °C xuống 20 °C thì có bao nhiêu gam KNO<sub>3</sub> kết tinh?</p>",
+    "answer": "120",
+    "tolerance": 0.5,
+    "unit": "gam",
+    "traps": [
+      "Chia nhầm cho 100 thay vì 150"
+    ],
+    "hints": [
+      "600 g dd ở 60 °C chứa 400 g H₂O và 200 g KNO₃."
+    ],
+    "solution": "<p>Trong 600 g dd ở 60 °C có 400 g H<sub>2</sub>O và 200 g KNO<sub>3</sub>.<br>Ở 20 °C, 400 g H<sub>2</sub>O hòa tan tối đa 80 g KNO<sub>3</sub> ⇒ m<sub>kết tinh</sub> = 200 − 80 = <strong>120 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q37",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Độ tan trong nước của CuSO<sub>4</sub> ở 20 °C và 80 °C lần lượt là 32 gam và 84 gam. Làm lạnh 147,2 gam dung dịch bão hòa CuSO<sub>4</sub> từ 80 °C xuống 20 °C thì có bao nhiêu gam tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O tách ra? <em>(Làm tròn đến hàng đơn vị)</em></p>",
+    "answer": "79",
+    "tolerance": 1,
+    "unit": "gam",
+    "traps": [
+      "Tính khối lượng CuSO₄ khan thay vì CuSO₄·5H₂O (M = 250)"
+    ],
+    "hints": [
+      "147,2 g dd ở 80 °C có 80 g H₂O và 67,2 g CuSO₄.",
+      "(67,2 − 160x)/(80 − 90x) = 0,32."
+    ],
+    "solution": "<p>Trong 147,2 g dd ở 80 °C có 80 g H<sub>2</sub>O và 67,2 g CuSO<sub>4</sub>.<br>(67,2 − 160x)/(80 − 90x) = 0,32 ⇒ x = 0,3171 mol ⇒ m = 0,3171 × 250 = 79,27 ≈ <strong>79 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q38",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Hạ nhiệt độ 1026,4 gam dung dịch Na<sub>2</sub>SO<sub>4</sub> bão hòa ở 80 °C xuống 10 °C thấy có <em>m</em> gam tinh thể Na<sub>2</sub>SO<sub>4</sub>·10H<sub>2</sub>O tách ra. Biết độ tan của Na<sub>2</sub>SO<sub>4</sub> ở 80 °C là 28,3 gam và ở 10 °C là 9,0 gam. Giá trị của <em>m</em> là bao nhiêu? <em>(Làm tròn đến hàng đơn vị)</em></p>",
+    "answer": "395",
+    "tolerance": 1,
+    "unit": "gam",
+    "traps": [
+      "Quên trừ 180x khối lượng nước trong tinh thể Na₂SO₄·10H₂O"
+    ],
+    "hints": [
+      "1026,4 g dd ở 80 °C chứa 800 g H₂O và 226,4 g Na₂SO₄.",
+      "(226,4 − 142x)/(800 − 180x) = 0,09."
+    ],
+    "solution": "<p>Trong 1026,4 g dd ở 80 °C: m(H<sub>2</sub>O) = 800 g; m(Na<sub>2</sub>SO<sub>4</sub>) = 226,4 g.<br>(226,4 − 142x)/(800 − 180x) = 0,09 ⇒ x = 1,2274 mol ⇒ m = 1,2274 × 322 = 395,2 ≈ <strong>395 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q39",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
+    "stem": "<p>Độ tan trong nước của MgSO<sub>4</sub> ở 20 °C và 80 °C lần lượt là 33,7 gam và 55,8 gam. Làm lạnh 779 gam dung dịch bão hòa MgSO<sub>4</sub> từ 80 °C xuống 20 °C thì thấy có 350,55 gam chất rắn MgSO<sub>4</sub>·<em>n</em>H<sub>2</sub>O kết tinh. Giá trị của <em>n</em> là bao nhiêu?</p>",
+    "answer": "7",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Tính sai khối lượng MgSO₄ còn lại trong dung dịch bão hòa sau kết tinh"
+    ],
+    "hints": [
+      "779 g dd ở 80 °C có 500 g H₂O và 279 g MgSO₄.",
+      "Dung dịch còn lại nặng 779 − 350,55 = 428,45 g (bão hòa ở 20 °C) ⇒ tính m(MgSO₄ còn lại) ⇒ m(MgSO₄ trong tinh thể) và m(H₂O trong tinh thể)."
+    ],
+    "solution": "<p>Trong 779 g dd ban đầu: m(MgSO<sub>4</sub>) = 279 g.<br>Dung dịch còn lại (428,45 g, bão hòa ở 20 °C) chứa: m(MgSO<sub>4</sub>) = 428,45 × 33,7 / 133,7 = 108,0 g.<br>Trong 350,55 g tinh thể có: m(MgSO<sub>4</sub>) = 279 − 108 = 171 g (1,425 mol); m(H<sub>2</sub>O) = 350,55 − 171 = 179,55 g (9,975 mol).<br>⇒ n = 9,975 / 1,425 = <strong>7</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q40",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Ở 20 °C hòa tan 7,18 gam muối ăn (NaCl) vào 20 gam nước thì thu được dung dịch bão hòa. Tính độ tan của muối ăn ở nhiệt độ đó (g/100 g nước).</p>",
+    "answer": "35,9",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Chia nhầm cho 27,18 g dung dịch thay vì 20 g nước"
+    ],
+    "hints": [
+      "S = (7,18 / 20) × 100."
+    ],
+    "solution": "<p>S = (7,18 / 20) × 100 = <strong>35,9 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q41",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Dung dịch bão hòa NaNO<sub>3</sub> ở 10 °C có nồng độ 44,44%. Tính độ tan của NaNO<sub>3</sub> ở 10 °C. <em>(Làm tròn đến hàng đơn vị)</em></p>",
+    "answer": "80",
+    "tolerance": 0.5,
+    "unit": "g",
+    "traps": [
+      "Nhầm công thức S = C% / (100 − C%) × 100"
+    ],
+    "hints": [
+      "S = 44,44 / (100 − 44,44) × 100."
+    ],
+    "solution": "<p>S = [44,44 / (100 − 44,44)] × 100 = 79,99 ≈ <strong>80 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q42",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Ở 20 °C, hòa tan 80 gam KNO<sub>3</sub> vào 190 g nước thì được dung dịch bão hòa. Độ tan của KNO<sub>3</sub> ở 20 °C là bao nhiêu? <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "42,11",
+    "tolerance": 0.02,
+    "unit": "g",
+    "traps": [
+      "Chia nhầm cho 270 g"
+    ],
+    "hints": [
+      "S = (80 / 190) × 100."
+    ],
+    "solution": "<p>S = (80 / 190) × 100 = <strong>42,11 g</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q43",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Độ tan của muối CuSO<sub>4</sub> ở 25 °C là 40 gam. Tính số gam CuSO<sub>4</sub> có trong 280 gam dung dịch CuSO<sub>4</sub> bão hòa ở nhiệt độ trên.</p>",
+    "answer": "80",
+    "tolerance": 0.1,
+    "unit": "gam",
+    "traps": [
+      "Lấy 280 × 40 / 100 thay vì 280 × 40 / 140"
+    ],
+    "hints": [
+      "m = 280 × 40 / (100 + 40)."
+    ],
+    "solution": "<p>m(CuSO<sub>4</sub>) = 280 × 40 / 140 = <strong>80 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q44",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Độ tan của muối KCl ở 100 °C là 40 gam. Nồng độ % của dung dịch KCl bão hòa ở nhiệt độ này là bao nhiêu %? <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "28,57",
+    "tolerance": 0.02,
+    "unit": "%",
+    "traps": [
+      "Nhầm C% = S = 40%"
+    ],
+    "hints": [
+      "C% = S / (100 + S) × 100%."
+    ],
+    "solution": "<p>C% = (40 / 140) × 100% = <strong>28,57%</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q45",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Tính khối lượng tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O cần dùng để điều chế 500 mL dung dịch CuSO<sub>4</sub> 8% (d = 1,1 g/mL). <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "68,75",
+    "tolerance": 0.05,
+    "unit": "gam",
+    "traps": [
+      "Tính khối lượng CuSO₄ khan (44 g) thay vì tinh thể CuSO₄·5H₂O"
+    ],
+    "hints": [
+      "m(CuSO₄) = 500 × 1,1 × 8% = 44 g ⇒ m(tinh thể) = 44 × 250 / 160."
+    ],
+    "solution": "<p>m(CuSO<sub>4</sub>) = 500 × 1,1 × 0,08 = 44 g (0,275 mol).<br>m(CuSO<sub>4</sub>·5H<sub>2</sub>O) = 0,275 × 250 = <strong>68,75 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q46",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Xác định lượng muối KCl kết tinh khi làm lạnh 604 gam dung dịch muối KCl bão hòa ở 80 °C xuống còn 10 °C. Biết độ tan của KCl ở 80 °C là 51 gam và ở 10 °C là 34 gam.</p>",
+    "answer": "68",
+    "tolerance": 0.1,
+    "unit": "gam",
+    "traps": [
+      "Quên tỉ lệ 604 / 151 = 4"
+    ],
+    "hints": [
+      "m = 604 × (51 − 34) / 151."
+    ],
+    "solution": "<p>Trong 604 g dd có 400 g H<sub>2</sub>O và 204 g KCl.<br>Lượng kết tinh = 4 × (51 − 34) = <strong>68 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q47",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Ở 12 °C có 1335 g dung dịch CuSO<sub>4</sub> bão hòa. Đun nóng dung dịch lên 90 °C, hỏi phải thêm vào dung dịch bao nhiêu gam CuSO<sub>4</sub> để được dung dịch bão hòa ở 90 °C? Biết độ tan của CuSO<sub>4</sub> ở 12 °C là 33,5 g và ở 90 °C là 80 g.</p>",
+    "answer": "465",
+    "tolerance": 0.5,
+    "unit": "gam",
+    "traps": [
+      "Tính sai lượng nước (1000 g H₂O)"
+    ],
+    "hints": [
+      "1335 g dd ở 12 °C chứa đúng 1000 g H₂O và 335 g CuSO₄."
+    ],
+    "solution": "<p>Trong 1335 g dd có 1000 g H<sub>2</sub>O và 335 g CuSO<sub>4</sub>.<br>Ở 90 °C cần 800 g CuSO<sub>4</sub> ⇒ cần thêm 800 − 335 = <strong>465 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q48",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Độ tan của CuSO<sub>4</sub> ở 85 °C và 12 °C lần lượt là 87,7 g và 35,5 g. Khi làm lạnh 1877 gam dung dịch bão hòa CuSO<sub>4</sub> từ 85 °C xuống 12 °C thì có bao nhiêu gam tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O tách ra khỏi dung dịch? <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "1019,13",
+    "tolerance": 0.1,
+    "unit": "gam",
+    "traps": [
+      "Quên trừ 90x lượng nước đi theo tinh thể"
+    ],
+    "hints": [
+      "1877 g dd ở 85 °C chứa 1000 g H₂O và 877 g CuSO₄."
+    ],
+    "solution": "<p>(877 − 160x)/(1000 − 90x) = 0,355 ⇒ x = 4,0765 mol ⇒ m = 4,0765 × 250 = <strong>1019,13 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q49",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Xác định khối lượng tinh thể MgSO<sub>4</sub>·6H<sub>2</sub>O tách khỏi dung dịch khi hạ nhiệt độ 1642 gam dung dịch bão hòa MgSO<sub>4</sub> ở 80 °C xuống 20 °C. Biết độ tan của MgSO<sub>4</sub> ở 80 °C là 64,2 g và ở 20 °C là 44,5 g. <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "624,35",
+    "tolerance": 0.1,
+    "unit": "gam",
+    "traps": [
+      "Dùng nhầm MgSO₄·7H₂O (246) thay vì MgSO₄·6H₂O (228)"
+    ],
+    "hints": [
+      "1642 g dd ở 80 °C có 1000 g H₂O và 642 g MgSO₄.",
+      "(642 − 120x)/(1000 − 108x) = 0,445."
+    ],
+    "solution": "<p>(642 − 120x)/(1000 − 108x) = 0,445 ⇒ x = 2,7384 mol ⇒ m = 2,7384 × 228 = <strong>624,35 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q50",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Tính khối lượng AgNO<sub>3</sub> kết tinh khỏi dung dịch khi làm lạnh 450 g dung dịch bão hòa AgNO<sub>3</sub> ở 80 °C xuống 20 °C. Biết độ tan của AgNO<sub>3</sub> ở 80 °C là 668 g, ở 20 °C là 222 g. <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "261,33",
+    "tolerance": 0.1,
+    "unit": "gam",
+    "traps": [
+      "Chia nhầm cho 668 thay vì 768"
+    ],
+    "hints": [
+      "m = 450 × (668 − 222) / (100 + 668)."
+    ],
+    "solution": "<p>m = 450 × (668 − 222) / 768 = <strong>261,33 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q51",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Xác định lượng AgNO<sub>3</sub> tách ra khi làm lạnh 2500 g dung dịch AgNO<sub>3</sub> bão hòa ở 60 °C xuống 10 °C. Biết độ tan của AgNO<sub>3</sub> ở 60 °C là 525 g và ở 10 °C là 170 g.</p>",
+    "answer": "1420",
+    "tolerance": 1,
+    "unit": "gam",
+    "traps": [
+      "Chia nhầm cho 525 thay vì 625"
+    ],
+    "hints": [
+      "m = 2500 × (525 − 170) / 625."
+    ],
+    "solution": "<p>m = 2500 × (525 − 170) / 625 = <strong>1420 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q52",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Độ tan của NaNO<sub>3</sub> ở 100 °C là 180 g, còn ở 20 °C là 88 g. Có bao nhiêu gam NaNO<sub>3</sub> kết tinh lại khi hạ nhiệt độ 84 g dung dịch bão hòa NaNO<sub>3</sub> từ 100 °C xuống 20 °C?</p>",
+    "answer": "27,6",
+    "tolerance": 0.1,
+    "unit": "gam",
+    "traps": [
+      "Chia nhầm cho 180 thay vì 280"
+    ],
+    "hints": [
+      "m = 84 × (180 − 88) / 280."
+    ],
+    "solution": "<p>m = 84 × (180 − 88) / 280 = <strong>27,6 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q53",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Tính khối lượng NaCl kết tinh khi hạ nhiệt độ của 1800 g dung dịch NaCl 30% ở 40 °C xuống 20 °C. Biết độ tan của NaCl ở 20 °C là 36 g.</p>",
+    "answer": "86,4",
+    "tolerance": 0.1,
+    "unit": "gam",
+    "traps": [
+      "Không tính đúng lượng nước ban đầu (1260 g H₂O)"
+    ],
+    "hints": [
+      "m(NaCl ban đầu) = 540 g; m(H₂O) = 1260 g. Ở 20 °C, 1260 g nước hòa tan tối đa 12,6 × 36 = 453,6 g."
+    ],
+    "solution": "<p>m(NaCl)<sub>đầu</sub> = 540 g; m(H<sub>2</sub>O) = 1260 g.<br>Ở 20 °C hòa tan tối đa: 12,6 × 36 = 453,6 g ⇒ m<sub>kết tinh</sub> = 540 − 453,6 = <strong>86,4 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q54",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Biết độ tan của MgSO<sub>4</sub> ở 20 °C là 35,5 g; ở 50 °C là 50,4 g. Có 400 gam dung dịch MgSO<sub>4</sub> bão hòa ở 20 °C, nếu đun nóng dung dịch này đến 50 °C thì khối lượng muối MgSO<sub>4</sub> cần hòa tan thêm để tạo dung dịch bão hòa ở 50 °C là bao nhiêu gam? <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "43,99",
+    "tolerance": 0.05,
+    "unit": "gam",
+    "traps": [
+      "Chia nhầm cho 100 thay vì 135,5"
+    ],
+    "hints": [
+      "m = 400 × (50,4 − 35,5) / 135,5."
+    ],
+    "solution": "<p>m = 400 × (50,4 − 35,5) / 135,5 = <strong>43,99 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc16_q55",
+    "grade": "12",
+    "chapter": "Nguyên tố nhóm IA và nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bài toán Độ tan – Muối ngậm nước (Đề 02)",
+    "stem": "<p>Cho 0,2 mol CuO tan hoàn toàn trong lượng vừa đủ dung dịch H<sub>2</sub>SO<sub>4</sub> 20% đun nóng, sau đó làm nguội dung dịch đến 10 °C. Tính khối lượng tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O tách ra khỏi dung dịch, biết độ tan của CuSO<sub>4</sub> ở 10 °C là 17,4 g/100 g H<sub>2</sub>O. <em>(Làm tròn đến hàng phần trăm)</em></p>",
+    "answer": "30,71",
+    "tolerance": 0.05,
+    "unit": "gam",
+    "traps": [
+      "Quên tính lượng nước sinh ra từ phản ứng CuO + H₂SO₄ → CuSO₄ + H₂O (0,2 mol = 3,6 g)"
+    ],
+    "hints": [
+      "m(dd H₂SO₄ 20%) = 98 g ⇒ m(dd sau pư) = 16 + 98 = 114 g, chứa 32 g CuSO₄ và 82 g H₂O."
+    ],
+    "solution": "<p>m(CuSO<sub>4</sub>) = 32 g; m(dd) = 16 + 98 = 114 g ⇒ m(H<sub>2</sub>O) = 82 g.<br>(32 − 160x)/(82 − 90x) = 0,174 ⇒ x = 0,12286 mol ⇒ m = 0,12286 × 250 = <strong>30,71 gam</strong>.</p>"
+  }
+]

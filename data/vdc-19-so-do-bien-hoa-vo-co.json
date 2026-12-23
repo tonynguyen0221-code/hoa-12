@@ -1,805 +1,800 @@
-{
-  "id": "vdc-19-so-do-bien-hoa-vo-co",
-  "title": "VDC 19: Sơ đồ Biến hóa Vô cơ (Tổng hợp 1 & 2)",
-  "group": "Chuyên đề VDC",
-  "questions": [
-    {
-      "id": "vdc19_q1",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 1)",
-      "stem": "<p>Cho phản ứng sau: X + Y → BaCO<sub>3</sub>↓ + CaCO<sub>3</sub>↓ + H<sub>2</sub>O. Cặp chất X, Y có thể là</p>",
-      "options": [
-        "BaCO<sub>3</sub> và Ca(HCO<sub>3</sub>)<sub>2</sub>.",
-        "Ba(OH)<sub>2</sub> và Ca(HCO<sub>3</sub>)<sub>2</sub>.",
-        "Ba(HCO<sub>3</sub>)<sub>2</sub> và Ca(HCO<sub>3</sub>)<sub>2</sub>.",
-        "Ba(OH)<sub>2</sub> và CaCO<sub>3</sub>."
-      ],
-      "answer": "B",
-      "hints": [
-        "OH− trung hòa HCO3− tạo CO3^2− kết tủa với cả Ba2+ và Ca2+."
-      ],
-      "solution": "<p>Ba(OH)<sub>2</sub> + Ca(HCO<sub>3</sub>)<sub>2</sub> → BaCO<sub>3</sub>↓ + CaCO<sub>3</sub>↓ + 2H<sub>2</sub>O. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q2",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 2)",
-      "stem": "<p>Cho dãy chuyển hóa: X + CO<sub>2</sub> + H<sub>2</sub>O → Y; Y + NaOH → X. Công thức của X là</p>",
-      "options": [
-        "NaHCO<sub>3</sub>.",
-        "Na<sub>2</sub>CO<sub>3</sub>.",
-        "Na<sub>2</sub>O.",
-        "NaOH."
-      ],
-      "answer": "B",
-      "hints": [
-        "Muối trung hòa carbonate hấp thụ CO2 + H2O tạo muối hydrogencarbonate, rồi tác dụng NaOH quay lại muối trung hòa."
-      ],
-      "solution": "<p>Na<sub>2</sub>CO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O → 2NaHCO<sub>3</sub> (Y); NaHCO<sub>3</sub> + NaOH → Na<sub>2</sub>CO<sub>3</sub> (X) + H<sub>2</sub>O. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q3",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 3)",
-      "stem": "<p>Cho sơ đồ phản ứng: NaCl →<sup>(+H<sub>2</sub>O, đpdd cmn)</sup> X →<sup>(+CO<sub>2</sub> dư)</sup> Y →<sup>(+Ca(OH)<sub>2</sub>)</sup> Z↓. Các chất X, Y, Z lần lượt là</p>",
-      "options": [
-        "NaOH, Na<sub>2</sub>CO<sub>3</sub>, CaCO<sub>3</sub>.",
-        "NaOH, Na<sub>2</sub>CO<sub>3</sub>, Ca(HCO<sub>3</sub>)<sub>2</sub>.",
-        "NaOH, NaHCO<sub>3</sub>, CaCO<sub>3</sub>.",
-        "NaOH, NaHCO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>."
-      ],
-      "answer": "C",
-      "hints": [
-        "Điện phân dd NaCl có màng ngăn tạo NaOH; NaOH + CO2 dư tạo muối acid NaHCO3."
-      ],
-      "solution": "<p>X là NaOH; NaOH + CO<sub>2</sub> (dư) → NaHCO<sub>3</sub> (Y); NaHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub>↓ (Z) + NaOH + H<sub>2</sub>O. Chọn <b>C</b>.</p>"
-    },
-    {
-      "id": "vdc19_q4",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 4)",
-      "stem": "<p>X, Y, Z là 3 hợp chất của một kim loại hóa trị I, khi đốt nóng cho ngọn lửa màu vàng. Biết X tác dụng với Y tạo thành Z; nung nóng Y thu được Z và một khí làm đục nước vôi trong nhưng không làm mất màu nước Br<sub>2</sub>. Các chất X, Y, Z lần lượt là</p>",
-      "options": [
-        "K<sub>2</sub>CO<sub>3</sub>, KOH, KHCO<sub>3</sub>.",
-        "NaHCO<sub>3</sub>, NaOH, Na<sub>2</sub>CO<sub>3</sub>.",
-        "Na<sub>2</sub>CO<sub>3</sub>, NaHCO<sub>3</sub>, NaOH.",
-        "NaOH, NaHCO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Ngọn lửa màu vàng là hợp chất của Na; Y bị nhiệt phân sinh CO2 nên Y là NaHCO3."
-      ],
-      "solution": "<p>Ngọn lửa màu vàng → hợp chất của Na. 2NaHCO<sub>3</sub> (Y) →<sup>t°</sup> Na<sub>2</sub>CO<sub>3</sub> (Z) + CO<sub>2</sub> + H<sub>2</sub>O; NaOH (X) + NaHCO<sub>3</sub> (Y) → Na<sub>2</sub>CO<sub>3</sub> (Z) + H<sub>2</sub>O. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q5",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 5)",
-      "stem": "<p>Cho sơ đồ chuyển hóa: CaO →<sup>(+X)</sup> CaCl<sub>2</sub> →<sup>(+Y)</sup> Ca(NO<sub>3</sub>)<sub>2</sub> →<sup>(+Z)</sup> CaCO<sub>3</sub>. Công thức của X, Y, Z lần lượt là</p>",
-      "options": [
-        "HCl, HNO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>.",
-        "Cl<sub>2</sub>, AgNO<sub>3</sub>, MgCO<sub>3</sub>.",
-        "HCl, AgNO<sub>3</sub>, (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub>.",
-        "Cl<sub>2</sub>, HNO<sub>3</sub>, CO<sub>2</sub>."
-      ],
-      "answer": "C",
-      "hints": [
-        "CaCl2 không tác dụng với HNO3; cần muối tan chứa Ag+ để kết tủa AgCl."
-      ],
-      "solution": "<p>CaO + 2HCl → CaCl<sub>2</sub> + H<sub>2</sub>O; CaCl<sub>2</sub> + 2AgNO<sub>3</sub> → Ca(NO<sub>3</sub>)<sub>2</sub> + 2AgCl↓; Ca(NO<sub>3</sub>)<sub>2</sub> + (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub> → CaCO<sub>3</sub>↓ + 2NH<sub>4</sub>NO<sub>3</sub>. Chọn <b>C</b>.</p>"
-    },
-    {
-      "id": "vdc19_q6",
-      "grade": "12",
-      "chapter": "Đại cương kim loại",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 6)",
-      "stem": "<p>Cho sơ đồ phản ứng (mỗi mũi tên là một phản ứng): Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → X → Y → Al. Các chất X, Y lần lượt là</p>",
-      "options": [
-        "NaAlO<sub>2</sub> và Al(OH)<sub>3</sub>.",
-        "Al(OH)<sub>3</sub> và Al<sub>2</sub>O<sub>3</sub>.",
-        "Al(OH)<sub>3</sub> và NaAlO<sub>2</sub>.",
-        "Al<sub>2</sub>O<sub>3</sub> và Al(OH)<sub>3</sub>."
-      ],
-      "answer": "B",
-      "hints": [
-        "Điều chế Al trong công nghiệp bằng điện phân nóng chảy Al2O3."
-      ],
-      "solution": "<p>Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 6NH<sub>3</sub> + 6H<sub>2</sub>O → 2Al(OH)<sub>3</sub>↓ (X) + 3(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>; 2Al(OH)<sub>3</sub> →<sup>t°</sup> Al<sub>2</sub>O<sub>3</sub> (Y) + 3H<sub>2</sub>O; Al<sub>2</sub>O<sub>3</sub> →<sup>đpnc</sup> Al. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q7",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 7)",
-      "stem": "<p>Cho dãy chuyển hóa: X →<sup>(+CO<sub>2</sub> dư + H<sub>2</sub>O)</sup> Y →<sup>(+KOH dư)</sup> X. Công thức của X là</p>",
-      "options": [
-        "KHCO<sub>3</sub>.",
-        "NaAlO<sub>2</sub>.",
-        "NaOH.",
-        "K<sub>2</sub>CO<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Chú ý tác nhân bước 2 là KOH dư nên X phải là hợp chất của K."
-      ],
-      "solution": "<p>K<sub>2</sub>CO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O → 2KHCO<sub>3</sub> (Y); KHCO<sub>3</sub> + KOH → K<sub>2</sub>CO<sub>3</sub> (X) + H<sub>2</sub>O. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q8",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 9)",
-      "stem": "<p>Cho sơ đồ chuyển hóa: NaOH + X → Z; Z + Y → NaOH; NaOH + X → E; E + Y → BaCO<sub>3</sub>. Biết X, Y, Z, E là các hợp chất khác nhau và khác BaCO<sub>3</sub>. Các chất X, Y thỏa mãn lần lượt là</p>",
-      "options": [
-        "Ba(HCO<sub>3</sub>)<sub>2</sub>, Ba(OH)<sub>2</sub>.",
-        "NaHCO<sub>3</sub>, BaCl<sub>2</sub>.",
-        "NaHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
-        "CO<sub>2</sub>, BaCl<sub>2</sub>."
-      ],
-      "answer": "A",
-      "hints": [
-        "NaOH + X phải tạo được 2 chất khác nhau Z và E (tùy tỉ lệ), đồng thời Z + Y phải tái tạo NaOH."
-      ],
-      "solution": "<p>Với X = Ba(HCO<sub>3</sub>)<sub>2</sub>, Y = Ba(OH)<sub>2</sub>: NaOH + Ba(HCO<sub>3</sub>)<sub>2</sub> (1:1) → BaCO<sub>3</sub> + NaHCO<sub>3</sub> (E) + H<sub>2</sub>O; 2NaOH + Ba(HCO<sub>3</sub>)<sub>2</sub> (2:1) → BaCO<sub>3</sub> + Na<sub>2</sub>CO<sub>3</sub> (Z) + 2H<sub>2</sub>O. Sau đó Z + Ba(OH)<sub>2</sub> → BaCO<sub>3</sub> + 2NaOH; E + Ba(OH)<sub>2</sub> → BaCO<sub>3</sub> + NaOH + H<sub>2</sub>O. Chọn <b>A</b>.</p>"
-    },
-    {
-      "id": "vdc19_q9",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 10)",
-      "stem": "<p>Cho các phản ứng xảy ra theo sơ đồ:<br>(1) X + H<sub>2</sub>O →<sup>đpdd cmn</sup> X<sub>2</sub> + Y + Z<br>(2) CO<sub>2</sub> + X<sub>2</sub> → X<sub>3</sub><br>(3) CO<sub>2</sub> + 2X<sub>2</sub> → X<sub>4</sub> + H<sub>2</sub>O<br>(4) X<sub>3</sub> + X<sub>5</sub> → T + X<sub>2</sub> + H<sub>2</sub>O<br>(5) 2X<sub>3</sub> + X<sub>5</sub> → T + X<sub>4</sub> + 2H<sub>2</sub>O<br>Hai chất X<sub>2</sub> và X<sub>5</sub> lần lượt là</p>",
-      "options": [
-        "KHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
-        "KOH và Ba(OH)<sub>2</sub>.",
-        "KOH và Ba(HCO<sub>3</sub>)<sub>2</sub>.",
-        "K<sub>2</sub>CO<sub>3</sub> và BaCl<sub>2</sub>."
-      ],
-      "answer": "B",
-      "hints": [
-        "X2 là kiềm (KOH), X3 là KHCO3, X4 là K2CO3, X5 là Ba(OH)2."
-      ],
-      "solution": "<p>X là KCl ⇒ X<sub>2</sub> là KOH, X<sub>3</sub> là KHCO<sub>3</sub>, X<sub>4</sub> là K<sub>2</sub>CO<sub>3</sub>, X<sub>5</sub> là Ba(OH)<sub>2</sub>, T là BaCO<sub>3</sub>. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q10",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 13)",
-      "stem": "<p>Cho sơ đồ: Na → X → Y → Z → T → Na (mỗi mũi tên là một phản ứng). Thứ tự đúng của các chất X, Y, Z, T là</p>",
-      "options": [
-        "Na<sub>2</sub>SO<sub>4</sub>; Na<sub>2</sub>CO<sub>3</sub>; NaOH; NaCl.",
-        "NaOH; Na<sub>2</sub>CO<sub>3</sub>; Na<sub>2</sub>SO<sub>4</sub>; NaCl.",
-        "NaOH; Na<sub>2</sub>SO<sub>4</sub>; Na<sub>2</sub>CO<sub>3</sub>; NaCl.",
-        "Na<sub>2</sub>CO<sub>3</sub>; NaOH; Na<sub>2</sub>SO<sub>4</sub>; NaCl."
-      ],
-      "answer": "B",
-      "hints": [
-        "Na2SO4 không chuyển trực tiếp thành Na2CO3 được; T phải là NaCl (hoặc NaOH) để điện phân nóng chảy ra Na."
-      ],
-      "solution": "<p>Na →<sup>+H<sub>2</sub>O</sup> NaOH (X) →<sup>+CO<sub>2</sub></sup> Na<sub>2</sub>CO<sub>3</sub> (Y) →<sup>+H<sub>2</sub>SO<sub>4</sub></sup> Na<sub>2</sub>SO<sub>4</sub> (Z) →<sup>+BaCl<sub>2</sub></sup> NaCl (T) →<sup>đpnc</sup> Na. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q11",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp (Fe)",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 14)",
-      "stem": "<p>Cho sơ đồ chuyển hóa: Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> →<sup>+X</sup> E →<sup>+Y</sup> Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> →<sup>+X</sup> F →<sup>+Y</sup> Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>. Biết X, Y, E, F là các chất khác nhau (M<sub>E</sub> &lt; M<sub>F</sub>). Các chất E, Y thỏa mãn lần lượt là</p>",
-      "options": [
-        "FeSO<sub>4</sub>, H<sub>2</sub>SO<sub>4</sub> đặc, nóng.",
-        "Fe(OH)<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub> đặc, nóng.",
-        "FeSO<sub>4</sub>, H<sub>2</sub>SO<sub>4</sub> loãng.",
-        "Fe, H<sub>2</sub>SO<sub>4</sub> đặc, nóng."
-      ],
-      "answer": "D",
-      "hints": [
-        "X có thể là Zn (hoặc Mg) khử Fe3+ về Fe2+ (F = FeSO4, M = 152) hoặc về Fe (E = Fe, M = 56)."
-      ],
-      "solution": "<p>Chọn X là Zn (hoặc Mg), Y là H<sub>2</sub>SO<sub>4</sub> đặc, nóng: Zn dư khử Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> thành Fe (E, M = 56); Zn vừa đủ khử thành FeSO<sub>4</sub> (F, M = 152 &gt; M<sub>E</sub>). Cả Fe và FeSO<sub>4</sub> tác dụng với H<sub>2</sub>SO<sub>4</sub> đặc, nóng đều tạo lại Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q12",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 15)",
-      "stem": "<p>Cho sơ đồ: NaHCO<sub>3</sub> + X → Na<sub>2</sub>SO<sub>4</sub> + ...; Na<sub>2</sub>SO<sub>4</sub> + Y → NaCl + ...; NaCl + Z → NaNO<sub>3</sub> + ... Các chất X, Y, Z lần lượt là</p>",
-      "options": [
-        "(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, HCl, HNO<sub>3</sub>.",
-        "H<sub>2</sub>SO<sub>4</sub>, BaCl<sub>2</sub>, HNO<sub>3</sub>.",
-        "K<sub>2</sub>SO<sub>4</sub>, HCl, AgNO<sub>3</sub>.",
-        "NaHSO<sub>4</sub>, BaCl<sub>2</sub>, AgNO<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "NaCl không tác dụng với HNO3; cần AgNO3 để kết tủa AgCl."
-      ],
-      "solution": "<p>2NaHCO<sub>3</sub> + 2NaHSO<sub>4</sub> → 2Na<sub>2</sub>SO<sub>4</sub> + 2CO<sub>2</sub> + 2H<sub>2</sub>O; Na<sub>2</sub>SO<sub>4</sub> + BaCl<sub>2</sub> → 2NaCl + BaSO<sub>4</sub>↓; NaCl + AgNO<sub>3</sub> → NaNO<sub>3</sub> + AgCl↓. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q13",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 16)",
-      "stem": "<p>Cho phản ứng hóa học: X + Y → Na<sub>2</sub>SO<sub>4</sub> + CO<sub>2</sub>↑ + H<sub>2</sub>O. Có bao nhiêu cặp chất (X, Y) thỏa mãn phản ứng trên?</p>",
-      "options": [
-        "5.",
-        "2.",
-        "3.",
-        "4."
-      ],
-      "answer": "D",
-      "hints": [
-        "Ghép 2 nguồn gốc carbonate (Na2CO3, NaHCO3) với 2 nguồn acid/muối acid (H2SO4, NaHSO4)."
-      ],
-      "solution": "<p>Có 4 cặp thỏa mãn: (1) Na<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub>; (2) NaHCO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub>; (3) Na<sub>2</sub>CO<sub>3</sub> + NaHSO<sub>4</sub>; (4) NaHCO<sub>3</sub> + NaHSO<sub>4</sub>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q14",
-      "grade": "12",
-      "chapter": "Nhôm & Hợp chất",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 17)",
-      "stem": "<p>Cho các phương trình hóa học:<br>X + Y + 2H<sub>2</sub>O → Z + T; &nbsp; T + NaOH → X + 2H<sub>2</sub>O<br>Y + 2NaOH → E + H<sub>2</sub>O; &nbsp; Y + E + H<sub>2</sub>O → 2Z<br>2AlCl<sub>3</sub> + 3E + 3H<sub>2</sub>O → 2T + 3Y + 6NaCl<br>Các chất Z, T, E lần lượt là</p>",
-      "options": [
-        "NaAlO<sub>2</sub>, Al(OH)<sub>3</sub>, NaHCO<sub>3</sub>.",
-        "NaAlO<sub>2</sub>, CO<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>.",
-        "CO<sub>2</sub>, Al(OH)<sub>3</sub>, NaHCO<sub>3</sub>.",
-        "NaHCO<sub>3</sub>, Al(OH)<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Từ phương trình cuối: AlCl3 + Na2CO3 + H2O → Al(OH)3↓ + CO2↑ + NaCl."
-      ],
-      "solution": "<p>X là NaAlO<sub>2</sub>, Y là CO<sub>2</sub>, Z là NaHCO<sub>3</sub>, T là Al(OH)<sub>3</sub>, E là Na<sub>2</sub>CO<sub>3</sub>. Vậy (Z, T, E) = (NaHCO<sub>3</sub>, Al(OH)<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>). Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q15",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp & Kiềm",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 18)",
-      "stem": "<p>Từ các sơ đồ phản ứng (đúng tỉ lệ mol):<br>(1) 2X<sub>1</sub> + 2X<sub>2</sub> → 2X<sub>3</sub> + H<sub>2</sub>; &nbsp; (2) X<sub>3</sub> + CO<sub>2</sub> → X<sub>4</sub><br>(3) X<sub>3</sub> + X<sub>4</sub> → X<sub>5</sub> + X<sub>2</sub>; &nbsp; (4) 2X<sub>6</sub> + 3X<sub>5</sub> + 3X<sub>2</sub> → 2Fe(OH)<sub>3</sub> + 3CO<sub>2</sub> + 6KCl<br>Các chất X<sub>3</sub>, X<sub>5</sub>, X<sub>6</sub> lần lượt là</p>",
-      "options": [
-        "KOH, K<sub>2</sub>CO<sub>3</sub>, Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>.",
-        "KHCO<sub>3</sub>, K<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>.",
-        "NaOH, Na<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>.",
-        "KOH, K<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Từ (4) có sản phẩm KCl và Fe(OH)3 nên X5 chứa K+ và X6 chứa Fe3+, Cl−."
-      ],
-      "solution": "<p>X<sub>1</sub> là K, X<sub>2</sub> là H<sub>2</sub>O, X<sub>3</sub> là KOH, X<sub>4</sub> là KHCO<sub>3</sub>, X<sub>5</sub> là K<sub>2</sub>CO<sub>3</sub>, X<sub>6</sub> là FeCl<sub>3</sub>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q16",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp (Fe)",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 19)",
-      "stem": "<p>X là kim loại; Y, Z, T, L, M, G, R là các hợp chất vô cơ thỏa mãn: X + O<sub>2</sub> → Y; Y + H<sub>2</sub>SO<sub>4</sub> loãng → Z + T + L; Z + NaOH → M↓ + G; T + NaOH → R↓ + G; M + O<sub>2</sub> + H<sub>2</sub>O → R. Kim loại X là</p>",
-      "options": [
-        "Zn.",
-        "Al.",
-        "Mg.",
-        "Fe."
-      ],
-      "answer": "D",
-      "hints": [
-        "Oxide Y tác dụng với H2SO4 loãng tạo hai muối Z và T (hóa trị II và III)."
-      ],
-      "solution": "<p>X là Fe, Y là Fe<sub>3</sub>O<sub>4</sub>, Z là FeSO<sub>4</sub>, T là Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, M là Fe(OH)<sub>2</sub>, R là Fe(OH)<sub>3</sub>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q17",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 20)",
-      "stem": "<p>Cho sơ đồ phản ứng theo đúng tỉ lệ mol:<br>X →<sup>t°</sup> Y + CO<sub>2</sub>; &nbsp; Y + H<sub>2</sub>O → Z<br>T + Z → R + X + H<sub>2</sub>O; &nbsp; 2R + P → Q + X + 2H<sub>2</sub>O<br>Các chất T, Q thỏa mãn lần lượt là</p>",
-      "options": [
-        "NaHCO<sub>3</sub>, Ba(HCO<sub>3</sub>)<sub>2</sub>.",
-        "NaHCO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>.",
-        "NaOH, Ba(HCO<sub>3</sub>)<sub>2</sub>.",
-        "NaOH, Na<sub>2</sub>CO<sub>3</sub>."
-      ],
-      "answer": "B",
-      "hints": [
-        "X = CaCO3, Y = CaO, Z = Ca(OH)2, R = NaOH, P = Ca(HCO3)2."
-      ],
-      "solution": "<p>X là CaCO<sub>3</sub>, Y là CaO, Z là Ca(OH)<sub>2</sub>. NaHCO<sub>3</sub> (T) + Ca(OH)<sub>2</sub> → NaOH (R) + CaCO<sub>3</sub> + H<sub>2</sub>O; 2NaOH + Ca(HCO<sub>3</sub>)<sub>2</sub> (P) → Na<sub>2</sub>CO<sub>3</sub> (Q) + CaCO<sub>3</sub> + 2H<sub>2</sub>O. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q18",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 21)",
-      "stem": "<p>Cho sơ đồ chuyển hóa: NaOH →<sup>+X</sup> Z →<sup>+Y</sup> NaOH →<sup>+X</sup> E →<sup>+Y</sup> CaCO<sub>3</sub>. Biết X, Y, Z, E là các hợp chất khác nhau và khác CaCO<sub>3</sub>. Các chất X, Y thỏa mãn lần lượt là</p>",
-      "options": [
-        "CO<sub>2</sub>, Ca(NO<sub>3</sub>)<sub>2</sub>.",
-        "CO<sub>2</sub>, Ca(OH)<sub>2</sub>.",
-        "NaHCO<sub>3</sub>, Ca(NO<sub>3</sub>)<sub>2</sub>.",
-        "NaHCO<sub>3</sub>, Ca(OH)<sub>2</sub>."
-      ],
-      "answer": "B",
-      "hints": [
-        "NaOH + CO2 tạo được hai muối khác nhau là Na2CO3 (Z) và NaHCO3 (E)."
-      ],
-      "solution": "<p>X là CO<sub>2</sub>, Y là Ca(OH)<sub>2</sub>, Z là Na<sub>2</sub>CO<sub>3</sub>, E là NaHCO<sub>3</sub>. Na<sub>2</sub>CO<sub>3</sub> + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub> + 2NaOH; NaHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub> + NaOH + H<sub>2</sub>O. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q19",
-      "grade": "12",
-      "chapter": "Đại cương kim loại",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 22)",
-      "stem": "<p>Trong công nghiệp, nhôm được sản xuất theo sơ đồ: Quặng X →<sup>+NaOH</sup> Y → Z →<sup>t°</sup> T → Al. Trong các nhận định sau: (a) Y là sodium aluminate; (b) T là aluminium chloride; (c) Z là aluminium hydroxide; (d) X là quặng bauxite. Số nhận định đúng là</p>",
-      "options": [
-        "4.",
-        "1.",
-        "2.",
-        "3."
-      ],
-      "answer": "D",
-      "hints": [
-        "Nhiệt phân Al(OH)3 thu được Al2O3, không phải AlCl3."
-      ],
-      "solution": "<p>X là bauxite (đúng), Y là NaAlO<sub>2</sub> / Na[Al(OH)<sub>4</sub>] (đúng), Z là Al(OH)<sub>3</sub> (đúng), T là Al<sub>2</sub>O<sub>3</sub> nên (b) sai. Có <b>3</b> nhận định đúng. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q20",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 26)",
-      "stem": "<p>X, Y, Z là các hợp chất vô cơ của một kim loại kiềm, đốt nóng cho ngọn lửa màu vàng. Biết: (1) X + Y → Z + H<sub>2</sub>O; (2) X + HCl → T + F + H<sub>2</sub>O; (3) Y + Ca(HCO<sub>3</sub>)<sub>2</sub> → G↓ + X + H<sub>2</sub>O; (4) F + Z + H<sub>2</sub>O → X. Cho các phát biểu:<br>(a) Chất Y và Z làm mềm được nước có tính cứng tạm thời.<br>(b) Chất X và Y đều bị phân hủy ở nhiệt độ cao.<br>(c) Chất F có thể dập các đám cháy nhỏ.<br>(d) Trong y học, chất X dùng bào chế thuốc chữa đau dạ dày.<br>(e) Có thể dùng dung dịch BaCl<sub>2</sub> để phân biệt X và Z.<br>(f) Chất Y được sử dụng nhiều trong công nghiệp sản xuất thủy tinh.<br>Số phát biểu đúng là</p>",
-      "options": [
-        "3.",
-        "5.",
-        "4.",
-        "6."
-      ],
-      "answer": "C",
-      "hints": [
-        "X = NaHCO3, Y = NaOH, Z = Na2CO3, F = CO2. Chú ý NaOH bền với nhiệt và không dùng làm nguyên liệu nấu thủy tinh (dùng Na2CO3)."
-      ],
-      "solution": "<p>X là NaHCO<sub>3</sub>, Y là NaOH, Z là Na<sub>2</sub>CO<sub>3</sub>, T là NaCl, F là CO<sub>2</sub>. Các phát biểu đúng: (a), (c), (d), (e). Sai: (b) NaOH không bị nhiệt phân; (f) nấu thủy tinh dùng Na<sub>2</sub>CO<sub>3</sub>. Có <b>4</b> phát biểu đúng. Chọn <b>C</b>.</p>"
-    },
-    {
-      "id": "vdc19_q21",
-      "grade": "12",
-      "chapter": "Đại cương kim loại",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 27)",
-      "stem": "<p>Quặng A trong tự nhiên chứa kim loại B; C là muối nitrate của B. Thực hiện chuỗi: C →<sup>t°</sup> D →<sup>+NaOH</sup> E →<sup>+CO<sub>2</sub>+H<sub>2</sub>O</sup> F →<sup>t°</sup> D →<sup>đpnc</sup> B. Các chất A, E, F lần lượt là</p>",
-      "options": [
-        "Bauxite, Al(OH)<sub>3</sub>, Al<sub>2</sub>O<sub>3</sub>.",
-        "Sylvinite, NaAlO<sub>2</sub>, Al(OH)<sub>3</sub>.",
-        "Apatite, AlCl<sub>3</sub>, Al<sub>2</sub>O<sub>3</sub>.",
-        "Bauxite, NaAlO<sub>2</sub>, Al(OH)<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "D là Al2O3 lưỡng tính tan trong NaOH tạo E = NaAlO2."
-      ],
-      "solution": "<p>A là quặng bauxite, B là Al, C là Al(NO<sub>3</sub>)<sub>3</sub>, D là Al<sub>2</sub>O<sub>3</sub>, E là NaAlO<sub>2</sub>, F là Al(OH)<sub>3</sub>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q22",
-      "grade": "12",
-      "chapter": "Phi kim & Hợp chất",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 28)",
-      "stem": "<p>Cho dãy chuyển hóa: Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> + SiO<sub>2</sub> + C (than hoạt tính) →<sup>t°</sup> Y; Y + O<sub>2</sub> → Z (chất khí ở điều kiện thường). Chất Z phản ứng với dung dịch NaOH có thể tạo thành tối đa bao nhiêu muối?</p>",
-      "options": [
-        "3.",
-        "2.",
-        "4.",
-        "1."
-      ],
-      "answer": "B",
-      "hints": [
-        "Chú ý Z là CHẤT KHÍ ở điều kiện thường (CO2, không phải P2O5 là chất rắn)."
-      ],
-      "solution": "<p>2Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> + 6SiO<sub>2</sub> + 10C →<sup>t°</sup> 6CaSiO<sub>3</sub> + P<sub>4</sub> + 10CO. Vì Z là chất khí nên Y là CO và Z là CO<sub>2</sub>. CO<sub>2</sub> + NaOH tạo tối đa <b>2</b> muối (NaHCO<sub>3</sub> và Na<sub>2</sub>CO<sub>3</sub>). Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q23",
-      "grade": "12",
-      "chapter": "Nitrogen – Sulfur",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 29)",
-      "stem": "<p>Cho sơ đồ chuyển hóa: CH<sub>4</sub>N<sub>2</sub>O + H<sub>2</sub>O → X →<sup>+NaOH</sup> Y →<sup>+O<sub>2</sub>, Pt</sup> Z →<sup>+O<sub>2</sub></sup> T →<sup>+O<sub>2</sub>+H<sub>2</sub>O</sup> E. Biết X, Y, Z, T, E đều là hợp chất của nitrogen; Z là khí không màu, nặng hơn không khí. Phát biểu nào sau đây <b>sai</b>?</p>",
-      "options": [
-        "Chất Z tác dụng với dung dịch NaOH thu được 2 muối.",
-        "Chất E có tính oxi hóa mạnh.",
-        "Chất X vừa tác dụng với dung dịch HCl, vừa tác dụng với dung dịch NaOH.",
-        "Dung dịch chất Y làm quỳ tím hóa xanh."
-      ],
-      "answer": "A",
-      "hints": [
-        "X = (NH4)2CO3, Y = NH3, Z = NO (M = 30 > 29), T = NO2, E = HNO3."
-      ],
-      "solution": "<p>Z là khí NO (oxide trung tính), <b>không</b> tác dụng với dung dịch NaOH. Do đó phát biểu <b>A</b> sai. Chọn <b>A</b>.</p>"
-    },
-    {
-      "id": "vdc19_q24",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 1 (Câu 30)",
-      "stem": "<p>Cho a mol CO<sub>2</sub> hấp thụ hết vào dung dịch chứa b mol NaOH: nếu b = 2a thu được dung dịch A; nếu b = a thu được dung dịch B; nếu b = 1,4a thu được dung dịch C. Xét 3 thí nghiệm:<br>• TN1: Cho CaCl<sub>2</sub> dư vào A, B, C.<br>• TN2: Cho Ca(OH)<sub>2</sub> dư vào A, B, C.<br>• TN3: Cho CaCl<sub>2</sub> dư vào A, B, C rồi đun nóng.<br>Cho các phát biểu: (1) TN1 có kết tủa trắng ở A và C; (2) TN2 có kết tủa trắng ở A và B (không có ở C); (3) TN3 có kết tủa trắng ở cả A, B, C; (4) Cả ba dung dịch A, B, C đều có pH &gt; 7. Số phát biểu đúng là</p>",
-      "options": [
-        "1.",
-        "4.",
-        "2.",
-        "3."
-      ],
-      "answer": "D",
-      "hints": [
-        "A: Na2CO3; B: NaHCO3; C: Na2CO3 + NaHCO3. Ca(OH)2 dư tạo kết tủa với cả 3 dung dịch."
-      ],
-      "solution": "<p>A là Na<sub>2</sub>CO<sub>3</sub>, B là NaHCO<sub>3</sub>, C gồm Na<sub>2</sub>CO<sub>3</sub> và NaHCO<sub>3</sub>. (1) Đúng; (2) Sai vì C cũng tạo kết tủa CaCO<sub>3</sub>; (3) Đúng vì NaHCO<sub>3</sub> bị nhiệt phân tạo CO<sub>3</sub><sup>2−</sup>; (4) Đúng. Có <b>3</b> phát biểu đúng. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q25",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp & Kiềm",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 1)",
-      "stem": "<p>Cho các phản ứng: X<sub>1</sub> + H<sub>2</sub>SO<sub>4</sub> → X<sub>2</sub>↑ + X<sub>3</sub> + X<sub>4</sub>; 3X<sub>1</sub> + 2Y<sub>1</sub> + 3X<sub>3</sub> → 3X<sub>2</sub>↑ + 2Fe(OH)<sub>3</sub>↓ + 6T; X<sub>1</sub> + CaCl<sub>2</sub> → Z↓ + 2T. Đốt cháy X<sub>1</sub> trên ngọn lửa không màu thấy xuất hiện màu tím. Hai chất X<sub>1</sub>, Y<sub>1</sub> là</p>",
-      "options": [
-        "NaHCO<sub>3</sub>, MgCl<sub>2</sub>.",
-        "KHCO<sub>3</sub>, MgCl<sub>2</sub>.",
-        "Na<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>.",
-        "K<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Ngọn lửa màu tím là hợp chất của K; phản ứng thứ hai tạo kết tủa Fe(OH)3."
-      ],
-      "solution": "<p>Ngọn lửa màu tím ⇒ hợp chất của K. 3K<sub>2</sub>CO<sub>3</sub> + 2FeCl<sub>3</sub> + 3H<sub>2</sub>O → 3CO<sub>2</sub>↑ + 2Fe(OH)<sub>3</sub>↓ + 6KCl. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q26",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 2)",
-      "stem": "<p>Cho sơ đồ phản ứng theo đúng tỉ lệ mol: (a) X →<sup>t°</sup> Y + CO<sub>2</sub>; (b) Y + H<sub>2</sub>O → Z; (c) T + Z → R + X + H<sub>2</sub>O; (d) 2T + Z → Q + X + 2H<sub>2</sub>O. Các chất R, Q thỏa mãn lần lượt là</p>",
-      "options": [
-        "KHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
-        "Ba(OH)<sub>2</sub>, KHCO<sub>3</sub>.",
-        "K<sub>2</sub>CO<sub>3</sub>, KOH.",
-        "KOH, K<sub>2</sub>CO<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Tỉ lệ 1:1 (c) tạo kiềm R = KOH; tỉ lệ 2:1 (d) tạo muối trung hòa Q = K2CO3."
-      ],
-      "solution": "<p>X = CaCO<sub>3</sub>, Y = CaO, Z = Ca(OH)<sub>2</sub>, T = KHCO<sub>3</sub>. (c) KHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → KOH (R) + CaCO<sub>3</sub> + H<sub>2</sub>O; (d) 2KHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → K<sub>2</sub>CO<sub>3</sub> (Q) + CaCO<sub>3</sub> + 2H<sub>2</sub>O. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q27",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 5)",
-      "stem": "<p>Cho sơ đồ phản ứng: (a) X<sub>1</sub> →<sup>đpnc</sup> X<sub>2</sub> + Cl<sub>2</sub>; (b) X<sub>2</sub> + H<sub>2</sub>O → X<sub>3</sub> + H<sub>2</sub>; (c) X<sub>3</sub> + X<sub>4</sub> → BaCO<sub>3</sub> + K<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O. Hai chất X<sub>3</sub>, X<sub>4</sub> lần lượt là</p>",
-      "options": [
-        "NaHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
-        "KHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
-        "NaOH, Ba(HCO<sub>3</sub>)<sub>2</sub>.",
-        "KOH, Ba(HCO<sub>3</sub>)<sub>2</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Sản phẩm (c) có K2CO3 và BaCO3 nên X3 là KOH và X4 là Ba(HCO3)2."
-      ],
-      "solution": "<p>X<sub>1</sub> = KCl, X<sub>2</sub> = K, X<sub>3</sub> = KOH, X<sub>4</sub> = Ba(HCO<sub>3</sub>)<sub>2</sub>: 2KOH + Ba(HCO<sub>3</sub>)<sub>2</sub> → BaCO<sub>3</sub>↓ + K<sub>2</sub>CO<sub>3</sub> + 2H<sub>2</sub>O. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q28",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 6)",
-      "stem": "<p>Cho các sơ đồ phản ứng:<br>X<sub>1</sub> + H<sub>2</sub>O →<sup>đpdd cmn</sup> X<sub>2</sub> + X<sub>3</sub>↑ + H<sub>2</sub>↑<br>X<sub>2</sub> + X<sub>4</sub> → BaCO<sub>3</sub> + K<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O<br>X<sub>4</sub> + X<sub>5</sub> → BaSO<sub>4</sub> + X<sub>6</sub> + CO<sub>2</sub> + H<sub>2</sub>O (tỉ lệ mol 1 : 1)<br>Kết luận nào sau đây <b>không</b> đúng?</p>",
-      "options": [
-        "X<sub>6</sub> tác dụng được với dung dịch BaCl<sub>2</sub>.",
-        "X<sub>2</sub> là KOH.",
-        "Đun nóng dung dịch X<sub>4</sub> thu được kết tủa trắng.",
-        "X<sub>5</sub> là muối acid."
-      ],
-      "answer": "A",
-      "hints": [
-        "X4 = Ba(HCO3)2, X5 = KHSO4 (tỉ lệ 1:1) → BaSO4 + KHCO3 (X6) + CO2 + H2O."
-      ],
-      "solution": "<p>X<sub>2</sub> = KOH, X<sub>4</sub> = Ba(HCO<sub>3</sub>)<sub>2</sub>, X<sub>5</sub> = KHSO<sub>4</sub>, X<sub>6</sub> = KHCO<sub>3</sub>. Dung dịch KHCO<sub>3</sub> không phản ứng với BaCl<sub>2</sub> nên <b>A</b> không đúng. Chọn <b>A</b>.</p>"
-    },
-    {
-      "id": "vdc19_q29",
-      "grade": "12",
-      "chapter": "Kim loại chuyển tiếp (Fe)",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 8)",
-      "stem": "<p>Cho các chất X, Y, Z, T đều tác dụng được với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng tạo FeSO<sub>4</sub> và thỏa mãn sơ đồ (mỗi mũi tên là một phản ứng): Fe(NO<sub>3</sub>)<sub>2</sub> → X → Y → Z → T. Các chất X, Y, Z, T lần lượt là</p>",
-      "options": [
-        "FeCl<sub>2</sub>, Fe(OH)<sub>2</sub>, FeO, Fe.",
-        "FeS, Fe<sub>2</sub>O<sub>3</sub>, Fe, FeCl<sub>2</sub>.",
-        "FeCO<sub>3</sub>, FeO, Fe, FeS.",
-        "FeS, Fe(OH)<sub>2</sub>, FeO, Fe."
-      ],
-      "answer": "C",
-      "hints": [
-        "Fe(NO3)2 không thể phản ứng trao đổi ra FeCl2; Fe2O3 không tạo FeSO4 với H2SO4 loãng; FeS không tạo Fe(OH)2 bằng 1 phản ứng."
-      ],
-      "solution": "<p>Fe(NO<sub>3</sub>)<sub>2</sub> →<sup>+Na<sub>2</sub>CO<sub>3</sub></sup> FeCO<sub>3</sub> (X) →<sup>t° (chân không)</sup> FeO (Y) →<sup>+CO, t°</sup> Fe (Z) →<sup>+S, t°</sup> FeS (T). Cả 4 chất đều phản ứng với H<sub>2</sub>SO<sub>4</sub> loãng tạo FeSO<sub>4</sub>. Chọn <b>C</b>.</p>"
-    },
-    {
-      "id": "vdc19_q30",
-      "grade": "12",
-      "chapter": "Nhôm & Hợp chất",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 9)",
-      "stem": "<p>Cho hỗn hợp K<sub>2</sub>O, FeO, Al<sub>2</sub>O<sub>3</sub> vào nước dư thu được dung dịch X và phần không tan Y. Cho khí CO dư qua Y nung nóng thu được chất rắn Z. Cho Z tác dụng với dung dịch NaOH dư thấy tan một phần, còn lại chất rắn G. Biết các phản ứng xảy ra hoàn toàn. Các chất có trong X, Y, Z lần lượt là</p>",
-      "options": [
-        "KAlO<sub>2</sub> và KOH; FeO và Al<sub>2</sub>O<sub>3</sub>; Al<sub>2</sub>O<sub>3</sub> và Fe.",
-        "KAlO<sub>2</sub> và KOH; FeO; Fe.",
-        "KOH; FeO và Al<sub>2</sub>O<sub>3</sub>; Al và Fe.",
-        "KAlO<sub>2</sub>; FeO và Al<sub>2</sub>O<sub>3</sub>; Fe và Al<sub>2</sub>O<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Z tan một phần trong NaOH chứng tỏ Al2O3 vẫn còn dư trong Y (không bị CO khử), do đó KOH đã phản ứng hết."
-      ],
-      "solution": "<p>Vì Z tan một phần trong NaOH nên Z chứa Al<sub>2</sub>O<sub>3</sub> (còn dư trong Y, không bị CO khử) và Fe (từ FeO + CO). Do Al<sub>2</sub>O<sub>3</sub> dư nên KOH đã hết, dung dịch X chỉ chứa KAlO<sub>2</sub>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q31",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 10)",
-      "stem": "<p>Cho X, Y, Z là các hợp chất vô cơ của một kim loại. Biết X là hóa chất cơ bản quan trọng đứng thứ hai sau H<sub>2</sub>SO<sub>4</sub>, dùng nấu xà phòng, tơ nhân tạo và thỏa mãn: (a) X + Y → Z + H<sub>2</sub>O; (b) Y →<sup>t°</sup> Z + H<sub>2</sub>O + E; (c) E + X → Y hoặc Z + H<sub>2</sub>O (E là hợp chất của carbon). Các chất X, Y, Z, E lần lượt là</p>",
-      "options": [
-        "KOH, KHCO<sub>3</sub>, K<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub>.",
-        "NaOH, NaHCO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub>.",
-        "NaOH, NaHCO<sub>3</sub>, CO<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>.",
-        "NaOH, Na<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub>, NaHCO<sub>3</sub>."
-      ],
-      "answer": "B",
-      "hints": [
-        "Hóa chất cơ bản đứng thứ hai sau H2SO4 dùng nấu xà phòng là NaOH."
-      ],
-      "solution": "<p>X là NaOH, Y là NaHCO<sub>3</sub>, Z là Na<sub>2</sub>CO<sub>3</sub>, E là CO<sub>2</sub>. Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q32",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 11)",
-      "stem": "<p>Cho sơ đồ chuyển hóa: X →<sup>+CO<sub>2</sub>+H<sub>2</sub>O</sup> Y →<sup>+NaHSO<sub>4</sub></sup> Z →<sup>+Ba(OH)<sub>2</sub></sup> T →<sup>+Y</sup> X. Biết X, Y, Z, T đều là hợp chất của sodium. Các chất X và T tương ứng là</p>",
-      "options": [
-        "Na<sub>2</sub>CO<sub>3</sub> và Na<sub>2</sub>SO<sub>4</sub>.",
-        "NaOH và Na<sub>2</sub>SO<sub>4</sub>.",
-        "Na<sub>2</sub>CO<sub>3</sub> và NaOH.",
-        "Na<sub>2</sub>SO<sub>3</sub> và Na<sub>2</sub>SO<sub>4</sub>."
-      ],
-      "answer": "C",
-      "hints": [
-        "Na2SO4 (Z) + Ba(OH)2 → BaSO4↓ + NaOH (T)."
-      ],
-      "solution": "<p>Na<sub>2</sub>CO<sub>3</sub> (X) → NaHCO<sub>3</sub> (Y) → Na<sub>2</sub>SO<sub>4</sub> (Z) → NaOH (T); NaOH + NaHCO<sub>3</sub> → Na<sub>2</sub>CO<sub>3</sub> (X) + H<sub>2</sub>O. Chọn <b>C</b>.</p>"
-    },
-    {
-      "id": "vdc19_q33",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 14)",
-      "stem": "<p>Thực hiện các phản ứng đúng tỉ lệ mol:<br>(a) X<sub>1</sub> + X<sub>2</sub> (dư) → X<sub>3</sub> + X<sub>4</sub>↓ + H<sub>2</sub>O<br>(b) X<sub>1</sub> + X<sub>3</sub> → X<sub>5</sub> + H<sub>2</sub>O<br>(c) X<sub>2</sub> + X<sub>5</sub> → X<sub>4</sub> + 2X<sub>3</sub><br>(d) X<sub>4</sub> + X<sub>6</sub> → BaSO<sub>4</sub> + CO<sub>2</sub> + H<sub>2</sub>O<br>Hai chất X<sub>2</sub> và X<sub>6</sub> thỏa mãn lần lượt là</p>",
-      "options": [
-        "KOH và H<sub>2</sub>SO<sub>4</sub>.",
-        "Ba(OH)<sub>2</sub> và HCl.",
-        "Ca(HCO<sub>3</sub>)<sub>2</sub> và Na<sub>2</sub>SO<sub>4</sub>.",
-        "Ba(HCO<sub>3</sub>)<sub>2</sub> và H<sub>2</sub>SO<sub>4</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "Từ (d): X4 = BaCO3 và X6 = H2SO4."
-      ],
-      "solution": "<p>X<sub>4</sub> là BaCO<sub>3</sub>, X<sub>6</sub> là H<sub>2</sub>SO<sub>4</sub>; X<sub>1</sub> là KOH, X<sub>2</sub> là Ba(HCO<sub>3</sub>)<sub>2</sub>, X<sub>3</sub> là KHCO<sub>3</sub>, X<sub>5</sub> là K<sub>2</sub>CO<sub>3</sub>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q34",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 19)",
-      "stem": "<p>Cho sơ đồ phản ứng (đúng tỉ lệ mol): (a) 2X<sub>1</sub> + 2H<sub>2</sub>O →<sup>đpdd cmn</sup> 2X<sub>2</sub> + X<sub>3</sub>↑ + H<sub>2</sub>↑; (b) X<sub>2</sub> + CO<sub>2</sub> → X<sub>5</sub>; (c) 2X<sub>2</sub> + X<sub>3</sub> → X<sub>1</sub> + X<sub>4</sub> + H<sub>2</sub>O; (d) X<sub>2</sub> + X<sub>5</sub> → X<sub>6</sub> + H<sub>2</sub>O. Biết X<sub>1</sub>, X<sub>2</sub>, X<sub>4</sub>, X<sub>5</sub>, X<sub>6</sub> đều là hợp chất khác nhau của potassium. Hai chất X<sub>4</sub> và X<sub>6</sub> lần lượt là</p>",
-      "options": [
-        "KCl, KHCO<sub>3</sub>.",
-        "KCl, K<sub>2</sub>CO<sub>3</sub>.",
-        "KClO, KHCO<sub>3</sub>.",
-        "KClO, K<sub>2</sub>CO<sub>3</sub>."
-      ],
-      "answer": "D",
-      "hints": [
-        "(c) ở nhiệt độ thường tạo KCl + KClO; (d) KOH + KHCO3 → K2CO3 + H2O."
-      ],
-      "solution": "<p>X<sub>1</sub> = KCl, X<sub>2</sub> = KOH, X<sub>3</sub> = Cl<sub>2</sub>, X<sub>4</sub> = KClO, X<sub>5</sub> = KHCO<sub>3</sub>, X<sub>6</sub> = K<sub>2</sub>CO<sub>3</sub>. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q35",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 20 & 27)",
-      "stem": "<p>Cho các phản ứng theo đúng tỉ lệ mol:<br>2X<sub>1</sub> + 2H<sub>2</sub>O →<sup>đpdd cmn</sup> 2X<sub>2</sub> + X<sub>3</sub> + H<sub>2</sub><br>X<sub>2</sub> + Y<sub>1</sub> → X<sub>4</sub> + CaCO<sub>3</sub> + H<sub>2</sub>O<br>2X<sub>2</sub> + Y<sub>1</sub> → X<sub>5</sub> + CaCO<sub>3</sub> + 2H<sub>2</sub>O<br>Biết X<sub>1</sub> có nhiều trong nước biển. Nhận định nào sau đây <b>không</b> đúng?</p>",
-      "options": [
-        "Y<sub>1</sub> gây ra tính cứng tạm thời của nước.",
-        "X<sub>4</sub> là muối acid.",
-        "X<sub>1</sub> là NaCl.",
-        "Phân tử khối của X<sub>5</sub> bằng 84."
-      ],
-      "answer": "D",
-      "hints": [
-        "X1 = NaCl, X2 = NaOH, Y1 = Ca(HCO3)2, X4 = NaHCO3 (M = 84), X5 = Na2CO3 (M = 106)."
-      ],
-      "solution": "<p>X<sub>1</sub> = NaCl, X<sub>2</sub> = NaOH, Y<sub>1</sub> = Ca(HCO<sub>3</sub>)<sub>2</sub>, X<sub>4</sub> = NaHCO<sub>3</sub>, X<sub>5</sub> = Na<sub>2</sub>CO<sub>3</sub> (M = 106 ≠ 84). Vậy <b>D</b> không đúng. Chọn <b>D</b>.</p>"
-    },
-    {
-      "id": "vdc19_q36",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 24)",
-      "stem": "<p>Cho sơ đồ biến hóa: E + H<sub>2</sub>O →<sup>đpdd cmn</sup> X + Y↑ + Z↑; Y + X →<sup>t°</sup> E + F + H<sub>2</sub>O; Y + Z →<sup>t°</sup> T. Đốt cháy E trên ngọn lửa đèn cồn thấy ngọn lửa màu vàng. Các chất X, Y, Z, T, E, F lần lượt là</p>",
-      "options": [
-        "NaOH, H<sub>2</sub>, Cl<sub>2</sub>, HCl, NaCl, NaClO.",
-        "NaOH, Cl<sub>2</sub>, H<sub>2</sub>, HCl, NaCl, NaClO<sub>3</sub>.",
-        "NaOH, Cl<sub>2</sub>, H<sub>2</sub>, HCl, NaCl, NaClO.",
-        "NaOH, H<sub>2</sub>, Cl<sub>2</sub>, HCl, NaCl, NaClO<sub>3</sub>."
-      ],
-      "answer": "B",
-      "hints": [
-        "Chú ý điều kiện đun nóng (t°): 3Cl2 + 6NaOH → 5NaCl + NaClO3 + 3H2O."
-      ],
-      "solution": "<p>E là NaCl, X là NaOH, Y là Cl<sub>2</sub>, Z là H<sub>2</sub>, T là HCl. Do phản ứng Y + X có đun nóng nên tạo F là NaClO<sub>3</sub> (không phải NaClO). Chọn <b>B</b>.</p>"
-    },
-    {
-      "id": "vdc19_q37",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IA – IIA",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 25)",
-      "stem": "<p>Cho các sơ đồ phản ứng trong dung dịch với X là NaHCO<sub>3</sub>:<br>(1) X (dư) + Ba(OH)<sub>2</sub> → Y↓ + Z + H<sub>2</sub>O<br>(2) X + Ba(OH)<sub>2</sub> (dư) → Y↓ + T + H<sub>2</sub>O<br>Cho các nhận định: (a) Y là BaCO<sub>3</sub>; (b) Z là NaOH, T là Na<sub>2</sub>CO<sub>3</sub>; (c) T làm mềm được nước cứng vĩnh cửu; (d) X + Z → T + H<sub>2</sub>O. Số nhận định đúng là</p>",
-      "options": [
-        "2.",
-        "3.",
-        "1.",
-        "4."
-      ],
-      "answer": "C",
-      "hints": [
-        "Khi NaHCO3 dư thu được Na2CO3 (Z); khi Ba(OH)2 dư thu được NaOH (T)."
-      ],
-      "solution": "<p>Y = BaCO<sub>3</sub>, Z = Na<sub>2</sub>CO<sub>3</sub>, T = NaOH. Chỉ có (a) đúng; (b), (c), (d) đều sai. Chọn <b>C</b>.</p>"
-    },
-    {
-      "id": "vdc19_q38",
-      "grade": "12",
-      "chapter": "Nhôm – Sắt – Kiềm",
-      "type": "mcq",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Sơ đồ vô cơ 2 (Câu 30)",
-      "stem": "<p>Cho sơ đồ chuyển hóa theo đúng tỉ lệ mol:<br>(1) 2X + 6H<sub>2</sub>O → 2X<sub>1</sub> + 3H<sub>2</sub>↑; &nbsp; (2) X<sub>1</sub> + X<sub>3</sub> → X<sub>4</sub> + 2H<sub>2</sub>O<br>(3) 2X + 2X<sub>3</sub> + 2H<sub>2</sub>O → 2X<sub>4</sub> + 3H<sub>2</sub>↑; &nbsp; (4) 2X + X<sub>5</sub> →<sup>t°</sup> X<sub>6</sub> + 2X<sub>7</sub><br>(5) 8X + 30HNO<sub>3</sub> → 8X<sub>8</sub> + 3X<sub>9</sub> + 9H<sub>2</sub>O; &nbsp; (6) X<sub>4</sub> + X<sub>10</sub> + 2H<sub>2</sub>O → X<sub>1</sub> + X<sub>11</sub><br>Biết X là kim loại phổ biến nhất trong vỏ Trái Đất; X<sub>9</sub> không phải chất khí; X<sub>5</sub> có nhiều trong quặng hematite đỏ; M<sub>X10</sub> &lt; 60; đốt X<sub>3</sub> cho ngọn lửa màu vàng. Cho các phát biểu:<br>(a) X<sub>1</sub> và X<sub>11</sub> đều là hợp chất lưỡng tính.<br>(b) X<sub>3</sub> là chất rắn màu trắng, hút ẩm mạnh, gọi là xút ăn da.<br>(c) Phản ứng (4) tỏa nhiều nhiệt, dùng hàn đường ray.<br>(d) X<sub>7</sub> đứng thứ hai trong các kim loại về độ phổ biến trong vỏ Trái Đất.<br>(e) X<sub>3</sub> tác dụng với X<sub>9</sub> tạo khí mùi khai, ít tan trong nước.<br>(g) X<sub>11</sub> được dùng làm bột nở trong thực phẩm.<br>Số phát biểu đúng là</p>",
-      "options": [
-        "3.",
-        "4.",
-        "5.",
-        "6."
-      ],
-      "answer": "C",
-      "hints": [
-        "X = Al, X1 = Al(OH)3, X3 = NaOH, X4 = NaAlO2, X5 = Fe2O3, X7 = Fe, X9 = NH4NO3, X10 = CO2, X11 = NaHCO3."
-      ],
-      "solution": "<p>Xác định: X = Al, X<sub>1</sub> = Al(OH)<sub>3</sub>, X<sub>3</sub> = NaOH, X<sub>4</sub> = NaAlO<sub>2</sub>, X<sub>5</sub> = Fe<sub>2</sub>O<sub>3</sub>, X<sub>6</sub> = Al<sub>2</sub>O<sub>3</sub>, X<sub>7</sub> = Fe, X<sub>8</sub> = Al(NO<sub>3</sub>)<sub>3</sub>, X<sub>9</sub> = NH<sub>4</sub>NO<sub>3</sub>, X<sub>10</sub> = CO<sub>2</sub>, X<sub>11</sub> = NaHCO<sub>3</sub>. Chỉ có (e) sai vì khí NH<sub>3</sub> tan rất tốt trong nước. Có <b>5</b> phát biểu đúng: (a), (b), (c), (d), (g). Chọn <b>C</b>.</p>"
-    }
-  ]
-}
+[
+  {
+    "id": "vdc19_q1",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 1)",
+    "stem": "<p>Cho phản ứng sau: X + Y → BaCO<sub>3</sub>↓ + CaCO<sub>3</sub>↓ + H<sub>2</sub>O. Cặp chất X, Y có thể là</p>",
+    "options": [
+      "BaCO<sub>3</sub> và Ca(HCO<sub>3</sub>)<sub>2</sub>.",
+      "Ba(OH)<sub>2</sub> và Ca(HCO<sub>3</sub>)<sub>2</sub>.",
+      "Ba(HCO<sub>3</sub>)<sub>2</sub> và Ca(HCO<sub>3</sub>)<sub>2</sub>.",
+      "Ba(OH)<sub>2</sub> và CaCO<sub>3</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "OH− trung hòa HCO3− tạo CO3^2− kết tủa với cả Ba2+ và Ca2+."
+    ],
+    "solution": "<p>Ba(OH)<sub>2</sub> + Ca(HCO<sub>3</sub>)<sub>2</sub> → BaCO<sub>3</sub>↓ + CaCO<sub>3</sub>↓ + 2H<sub>2</sub>O. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q2",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 2)",
+    "stem": "<p>Cho dãy chuyển hóa: X + CO<sub>2</sub> + H<sub>2</sub>O → Y; Y + NaOH → X. Công thức của X là</p>",
+    "options": [
+      "NaHCO<sub>3</sub>.",
+      "Na<sub>2</sub>CO<sub>3</sub>.",
+      "Na<sub>2</sub>O.",
+      "NaOH."
+    ],
+    "answer": "B",
+    "hints": [
+      "Muối trung hòa carbonate hấp thụ CO2 + H2O tạo muối hydrogencarbonate, rồi tác dụng NaOH quay lại muối trung hòa."
+    ],
+    "solution": "<p>Na<sub>2</sub>CO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O → 2NaHCO<sub>3</sub> (Y); NaHCO<sub>3</sub> + NaOH → Na<sub>2</sub>CO<sub>3</sub> (X) + H<sub>2</sub>O. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q3",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 3)",
+    "stem": "<p>Cho sơ đồ phản ứng: NaCl →<sup>(+H<sub>2</sub>O, đpdd cmn)</sup> X →<sup>(+CO<sub>2</sub> dư)</sup> Y →<sup>(+Ca(OH)<sub>2</sub>)</sup> Z↓. Các chất X, Y, Z lần lượt là</p>",
+    "options": [
+      "NaOH, Na<sub>2</sub>CO<sub>3</sub>, CaCO<sub>3</sub>.",
+      "NaOH, Na<sub>2</sub>CO<sub>3</sub>, Ca(HCO<sub>3</sub>)<sub>2</sub>.",
+      "NaOH, NaHCO<sub>3</sub>, CaCO<sub>3</sub>.",
+      "NaOH, NaHCO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "answer": "C",
+    "hints": [
+      "Điện phân dd NaCl có màng ngăn tạo NaOH; NaOH + CO2 dư tạo muối acid NaHCO3."
+    ],
+    "solution": "<p>X là NaOH; NaOH + CO<sub>2</sub> (dư) → NaHCO<sub>3</sub> (Y); NaHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub>↓ (Z) + NaOH + H<sub>2</sub>O. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "vdc19_q4",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 4)",
+    "stem": "<p>X, Y, Z là 3 hợp chất của một kim loại hóa trị I, khi đốt nóng cho ngọn lửa màu vàng. Biết X tác dụng với Y tạo thành Z; nung nóng Y thu được Z và một khí làm đục nước vôi trong nhưng không làm mất màu nước Br<sub>2</sub>. Các chất X, Y, Z lần lượt là</p>",
+    "options": [
+      "K<sub>2</sub>CO<sub>3</sub>, KOH, KHCO<sub>3</sub>.",
+      "NaHCO<sub>3</sub>, NaOH, Na<sub>2</sub>CO<sub>3</sub>.",
+      "Na<sub>2</sub>CO<sub>3</sub>, NaHCO<sub>3</sub>, NaOH.",
+      "NaOH, NaHCO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ngọn lửa màu vàng là hợp chất của Na; Y bị nhiệt phân sinh CO2 nên Y là NaHCO3."
+    ],
+    "solution": "<p>Ngọn lửa màu vàng → hợp chất của Na. 2NaHCO<sub>3</sub> (Y) →<sup>t°</sup> Na<sub>2</sub>CO<sub>3</sub> (Z) + CO<sub>2</sub> + H<sub>2</sub>O; NaOH (X) + NaHCO<sub>3</sub> (Y) → Na<sub>2</sub>CO<sub>3</sub> (Z) + H<sub>2</sub>O. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q5",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 5)",
+    "stem": "<p>Cho sơ đồ chuyển hóa: CaO →<sup>(+X)</sup> CaCl<sub>2</sub> →<sup>(+Y)</sup> Ca(NO<sub>3</sub>)<sub>2</sub> →<sup>(+Z)</sup> CaCO<sub>3</sub>. Công thức của X, Y, Z lần lượt là</p>",
+    "options": [
+      "HCl, HNO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>.",
+      "Cl<sub>2</sub>, AgNO<sub>3</sub>, MgCO<sub>3</sub>.",
+      "HCl, AgNO<sub>3</sub>, (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub>.",
+      "Cl<sub>2</sub>, HNO<sub>3</sub>, CO<sub>2</sub>."
+    ],
+    "answer": "C",
+    "hints": [
+      "CaCl2 không tác dụng với HNO3; cần muối tan chứa Ag+ để kết tủa AgCl."
+    ],
+    "solution": "<p>CaO + 2HCl → CaCl<sub>2</sub> + H<sub>2</sub>O; CaCl<sub>2</sub> + 2AgNO<sub>3</sub> → Ca(NO<sub>3</sub>)<sub>2</sub> + 2AgCl↓; Ca(NO<sub>3</sub>)<sub>2</sub> + (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub> → CaCO<sub>3</sub>↓ + 2NH<sub>4</sub>NO<sub>3</sub>. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "vdc19_q6",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 6)",
+    "stem": "<p>Cho sơ đồ phản ứng (mỗi mũi tên là một phản ứng): Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → X → Y → Al. Các chất X, Y lần lượt là</p>",
+    "options": [
+      "NaAlO<sub>2</sub> và Al(OH)<sub>3</sub>.",
+      "Al(OH)<sub>3</sub> và Al<sub>2</sub>O<sub>3</sub>.",
+      "Al(OH)<sub>3</sub> và NaAlO<sub>2</sub>.",
+      "Al<sub>2</sub>O<sub>3</sub> và Al(OH)<sub>3</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Điều chế Al trong công nghiệp bằng điện phân nóng chảy Al2O3."
+    ],
+    "solution": "<p>Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 6NH<sub>3</sub> + 6H<sub>2</sub>O → 2Al(OH)<sub>3</sub>↓ (X) + 3(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>; 2Al(OH)<sub>3</sub> →<sup>t°</sup> Al<sub>2</sub>O<sub>3</sub> (Y) + 3H<sub>2</sub>O; Al<sub>2</sub>O<sub>3</sub> →<sup>đpnc</sup> Al. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q7",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 7)",
+    "stem": "<p>Cho dãy chuyển hóa: X →<sup>(+CO<sub>2</sub> dư + H<sub>2</sub>O)</sup> Y →<sup>(+KOH dư)</sup> X. Công thức của X là</p>",
+    "options": [
+      "KHCO<sub>3</sub>.",
+      "NaAlO<sub>2</sub>.",
+      "NaOH.",
+      "K<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Chú ý tác nhân bước 2 là KOH dư nên X phải là hợp chất của K."
+    ],
+    "solution": "<p>K<sub>2</sub>CO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O → 2KHCO<sub>3</sub> (Y); KHCO<sub>3</sub> + KOH → K<sub>2</sub>CO<sub>3</sub> (X) + H<sub>2</sub>O. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q8",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 9)",
+    "stem": "<p>Cho sơ đồ chuyển hóa: NaOH + X → Z; Z + Y → NaOH; NaOH + X → E; E + Y → BaCO<sub>3</sub>. Biết X, Y, Z, E là các hợp chất khác nhau và khác BaCO<sub>3</sub>. Các chất X, Y thỏa mãn lần lượt là</p>",
+    "options": [
+      "Ba(HCO<sub>3</sub>)<sub>2</sub>, Ba(OH)<sub>2</sub>.",
+      "NaHCO<sub>3</sub>, BaCl<sub>2</sub>.",
+      "NaHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
+      "CO<sub>2</sub>, BaCl<sub>2</sub>."
+    ],
+    "answer": "A",
+    "hints": [
+      "NaOH + X phải tạo được 2 chất khác nhau Z và E (tùy tỉ lệ), đồng thời Z + Y phải tái tạo NaOH."
+    ],
+    "solution": "<p>Với X = Ba(HCO<sub>3</sub>)<sub>2</sub>, Y = Ba(OH)<sub>2</sub>: NaOH + Ba(HCO<sub>3</sub>)<sub>2</sub> (1:1) → BaCO<sub>3</sub> + NaHCO<sub>3</sub> (E) + H<sub>2</sub>O; 2NaOH + Ba(HCO<sub>3</sub>)<sub>2</sub> (2:1) → BaCO<sub>3</sub> + Na<sub>2</sub>CO<sub>3</sub> (Z) + 2H<sub>2</sub>O. Sau đó Z + Ba(OH)<sub>2</sub> → BaCO<sub>3</sub> + 2NaOH; E + Ba(OH)<sub>2</sub> → BaCO<sub>3</sub> + NaOH + H<sub>2</sub>O. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "vdc19_q9",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 10)",
+    "stem": "<p>Cho các phản ứng xảy ra theo sơ đồ:<br>(1) X + H<sub>2</sub>O →<sup>đpdd cmn</sup> X<sub>2</sub> + Y + Z<br>(2) CO<sub>2</sub> + X<sub>2</sub> → X<sub>3</sub><br>(3) CO<sub>2</sub> + 2X<sub>2</sub> → X<sub>4</sub> + H<sub>2</sub>O<br>(4) X<sub>3</sub> + X<sub>5</sub> → T + X<sub>2</sub> + H<sub>2</sub>O<br>(5) 2X<sub>3</sub> + X<sub>5</sub> → T + X<sub>4</sub> + 2H<sub>2</sub>O<br>Hai chất X<sub>2</sub> và X<sub>5</sub> lần lượt là</p>",
+    "options": [
+      "KHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
+      "KOH và Ba(OH)<sub>2</sub>.",
+      "KOH và Ba(HCO<sub>3</sub>)<sub>2</sub>.",
+      "K<sub>2</sub>CO<sub>3</sub> và BaCl<sub>2</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "X2 là kiềm (KOH), X3 là KHCO3, X4 là K2CO3, X5 là Ba(OH)2."
+    ],
+    "solution": "<p>X là KCl ⇒ X<sub>2</sub> là KOH, X<sub>3</sub> là KHCO<sub>3</sub>, X<sub>4</sub> là K<sub>2</sub>CO<sub>3</sub>, X<sub>5</sub> là Ba(OH)<sub>2</sub>, T là BaCO<sub>3</sub>. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q10",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 13)",
+    "stem": "<p>Cho sơ đồ: Na → X → Y → Z → T → Na (mỗi mũi tên là một phản ứng). Thứ tự đúng của các chất X, Y, Z, T là</p>",
+    "options": [
+      "Na<sub>2</sub>SO<sub>4</sub>; Na<sub>2</sub>CO<sub>3</sub>; NaOH; NaCl.",
+      "NaOH; Na<sub>2</sub>CO<sub>3</sub>; Na<sub>2</sub>SO<sub>4</sub>; NaCl.",
+      "NaOH; Na<sub>2</sub>SO<sub>4</sub>; Na<sub>2</sub>CO<sub>3</sub>; NaCl.",
+      "Na<sub>2</sub>CO<sub>3</sub>; NaOH; Na<sub>2</sub>SO<sub>4</sub>; NaCl."
+    ],
+    "answer": "B",
+    "hints": [
+      "Na2SO4 không chuyển trực tiếp thành Na2CO3 được; T phải là NaCl (hoặc NaOH) để điện phân nóng chảy ra Na."
+    ],
+    "solution": "<p>Na →<sup>+H<sub>2</sub>O</sup> NaOH (X) →<sup>+CO<sub>2</sub></sup> Na<sub>2</sub>CO<sub>3</sub> (Y) →<sup>+H<sub>2</sub>SO<sub>4</sub></sup> Na<sub>2</sub>SO<sub>4</sub> (Z) →<sup>+BaCl<sub>2</sub></sup> NaCl (T) →<sup>đpnc</sup> Na. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q11",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp (Fe)",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 14)",
+    "stem": "<p>Cho sơ đồ chuyển hóa: Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> →<sup>+X</sup> E →<sup>+Y</sup> Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> →<sup>+X</sup> F →<sup>+Y</sup> Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>. Biết X, Y, E, F là các chất khác nhau (M<sub>E</sub> &lt; M<sub>F</sub>). Các chất E, Y thỏa mãn lần lượt là</p>",
+    "options": [
+      "FeSO<sub>4</sub>, H<sub>2</sub>SO<sub>4</sub> đặc, nóng.",
+      "Fe(OH)<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub> đặc, nóng.",
+      "FeSO<sub>4</sub>, H<sub>2</sub>SO<sub>4</sub> loãng.",
+      "Fe, H<sub>2</sub>SO<sub>4</sub> đặc, nóng."
+    ],
+    "answer": "D",
+    "hints": [
+      "X có thể là Zn (hoặc Mg) khử Fe3+ về Fe2+ (F = FeSO4, M = 152) hoặc về Fe (E = Fe, M = 56)."
+    ],
+    "solution": "<p>Chọn X là Zn (hoặc Mg), Y là H<sub>2</sub>SO<sub>4</sub> đặc, nóng: Zn dư khử Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> thành Fe (E, M = 56); Zn vừa đủ khử thành FeSO<sub>4</sub> (F, M = 152 &gt; M<sub>E</sub>). Cả Fe và FeSO<sub>4</sub> tác dụng với H<sub>2</sub>SO<sub>4</sub> đặc, nóng đều tạo lại Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q12",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 15)",
+    "stem": "<p>Cho sơ đồ: NaHCO<sub>3</sub> + X → Na<sub>2</sub>SO<sub>4</sub> + ...; Na<sub>2</sub>SO<sub>4</sub> + Y → NaCl + ...; NaCl + Z → NaNO<sub>3</sub> + ... Các chất X, Y, Z lần lượt là</p>",
+    "options": [
+      "(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, HCl, HNO<sub>3</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>, BaCl<sub>2</sub>, HNO<sub>3</sub>.",
+      "K<sub>2</sub>SO<sub>4</sub>, HCl, AgNO<sub>3</sub>.",
+      "NaHSO<sub>4</sub>, BaCl<sub>2</sub>, AgNO<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "NaCl không tác dụng với HNO3; cần AgNO3 để kết tủa AgCl."
+    ],
+    "solution": "<p>2NaHCO<sub>3</sub> + 2NaHSO<sub>4</sub> → 2Na<sub>2</sub>SO<sub>4</sub> + 2CO<sub>2</sub> + 2H<sub>2</sub>O; Na<sub>2</sub>SO<sub>4</sub> + BaCl<sub>2</sub> → 2NaCl + BaSO<sub>4</sub>↓; NaCl + AgNO<sub>3</sub> → NaNO<sub>3</sub> + AgCl↓. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q13",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 16)",
+    "stem": "<p>Cho phản ứng hóa học: X + Y → Na<sub>2</sub>SO<sub>4</sub> + CO<sub>2</sub>↑ + H<sub>2</sub>O. Có bao nhiêu cặp chất (X, Y) thỏa mãn phản ứng trên?</p>",
+    "options": [
+      "5.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ghép 2 nguồn gốc carbonate (Na2CO3, NaHCO3) với 2 nguồn acid/muối acid (H2SO4, NaHSO4)."
+    ],
+    "solution": "<p>Có 4 cặp thỏa mãn: (1) Na<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub>; (2) NaHCO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub>; (3) Na<sub>2</sub>CO<sub>3</sub> + NaHSO<sub>4</sub>; (4) NaHCO<sub>3</sub> + NaHSO<sub>4</sub>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q14",
+    "grade": "12",
+    "chapter": "Nhôm & Hợp chất",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 17)",
+    "stem": "<p>Cho các phương trình hóa học:<br>X + Y + 2H<sub>2</sub>O → Z + T; &nbsp; T + NaOH → X + 2H<sub>2</sub>O<br>Y + 2NaOH → E + H<sub>2</sub>O; &nbsp; Y + E + H<sub>2</sub>O → 2Z<br>2AlCl<sub>3</sub> + 3E + 3H<sub>2</sub>O → 2T + 3Y + 6NaCl<br>Các chất Z, T, E lần lượt là</p>",
+    "options": [
+      "NaAlO<sub>2</sub>, Al(OH)<sub>3</sub>, NaHCO<sub>3</sub>.",
+      "NaAlO<sub>2</sub>, CO<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>.",
+      "CO<sub>2</sub>, Al(OH)<sub>3</sub>, NaHCO<sub>3</sub>.",
+      "NaHCO<sub>3</sub>, Al(OH)<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Từ phương trình cuối: AlCl3 + Na2CO3 + H2O → Al(OH)3↓ + CO2↑ + NaCl."
+    ],
+    "solution": "<p>X là NaAlO<sub>2</sub>, Y là CO<sub>2</sub>, Z là NaHCO<sub>3</sub>, T là Al(OH)<sub>3</sub>, E là Na<sub>2</sub>CO<sub>3</sub>. Vậy (Z, T, E) = (NaHCO<sub>3</sub>, Al(OH)<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>). Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q15",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Kiềm",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 18)",
+    "stem": "<p>Từ các sơ đồ phản ứng (đúng tỉ lệ mol):<br>(1) 2X<sub>1</sub> + 2X<sub>2</sub> → 2X<sub>3</sub> + H<sub>2</sub>; &nbsp; (2) X<sub>3</sub> + CO<sub>2</sub> → X<sub>4</sub><br>(3) X<sub>3</sub> + X<sub>4</sub> → X<sub>5</sub> + X<sub>2</sub>; &nbsp; (4) 2X<sub>6</sub> + 3X<sub>5</sub> + 3X<sub>2</sub> → 2Fe(OH)<sub>3</sub> + 3CO<sub>2</sub> + 6KCl<br>Các chất X<sub>3</sub>, X<sub>5</sub>, X<sub>6</sub> lần lượt là</p>",
+    "options": [
+      "KOH, K<sub>2</sub>CO<sub>3</sub>, Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>.",
+      "KHCO<sub>3</sub>, K<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>.",
+      "NaOH, Na<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>.",
+      "KOH, K<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Từ (4) có sản phẩm KCl và Fe(OH)3 nên X5 chứa K+ và X6 chứa Fe3+, Cl−."
+    ],
+    "solution": "<p>X<sub>1</sub> là K, X<sub>2</sub> là H<sub>2</sub>O, X<sub>3</sub> là KOH, X<sub>4</sub> là KHCO<sub>3</sub>, X<sub>5</sub> là K<sub>2</sub>CO<sub>3</sub>, X<sub>6</sub> là FeCl<sub>3</sub>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q16",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp (Fe)",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 19)",
+    "stem": "<p>X là kim loại; Y, Z, T, L, M, G, R là các hợp chất vô cơ thỏa mãn: X + O<sub>2</sub> → Y; Y + H<sub>2</sub>SO<sub>4</sub> loãng → Z + T + L; Z + NaOH → M↓ + G; T + NaOH → R↓ + G; M + O<sub>2</sub> + H<sub>2</sub>O → R. Kim loại X là</p>",
+    "options": [
+      "Zn.",
+      "Al.",
+      "Mg.",
+      "Fe."
+    ],
+    "answer": "D",
+    "hints": [
+      "Oxide Y tác dụng với H2SO4 loãng tạo hai muối Z và T (hóa trị II và III)."
+    ],
+    "solution": "<p>X là Fe, Y là Fe<sub>3</sub>O<sub>4</sub>, Z là FeSO<sub>4</sub>, T là Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, M là Fe(OH)<sub>2</sub>, R là Fe(OH)<sub>3</sub>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q17",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 20)",
+    "stem": "<p>Cho sơ đồ phản ứng theo đúng tỉ lệ mol:<br>X →<sup>t°</sup> Y + CO<sub>2</sub>; &nbsp; Y + H<sub>2</sub>O → Z<br>T + Z → R + X + H<sub>2</sub>O; &nbsp; 2R + P → Q + X + 2H<sub>2</sub>O<br>Các chất T, Q thỏa mãn lần lượt là</p>",
+    "options": [
+      "NaHCO<sub>3</sub>, Ba(HCO<sub>3</sub>)<sub>2</sub>.",
+      "NaHCO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>.",
+      "NaOH, Ba(HCO<sub>3</sub>)<sub>2</sub>.",
+      "NaOH, Na<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "X = CaCO3, Y = CaO, Z = Ca(OH)2, R = NaOH, P = Ca(HCO3)2."
+    ],
+    "solution": "<p>X là CaCO<sub>3</sub>, Y là CaO, Z là Ca(OH)<sub>2</sub>. NaHCO<sub>3</sub> (T) + Ca(OH)<sub>2</sub> → NaOH (R) + CaCO<sub>3</sub> + H<sub>2</sub>O; 2NaOH + Ca(HCO<sub>3</sub>)<sub>2</sub> (P) → Na<sub>2</sub>CO<sub>3</sub> (Q) + CaCO<sub>3</sub> + 2H<sub>2</sub>O. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q18",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 21)",
+    "stem": "<p>Cho sơ đồ chuyển hóa: NaOH →<sup>+X</sup> Z →<sup>+Y</sup> NaOH →<sup>+X</sup> E →<sup>+Y</sup> CaCO<sub>3</sub>. Biết X, Y, Z, E là các hợp chất khác nhau và khác CaCO<sub>3</sub>. Các chất X, Y thỏa mãn lần lượt là</p>",
+    "options": [
+      "CO<sub>2</sub>, Ca(NO<sub>3</sub>)<sub>2</sub>.",
+      "CO<sub>2</sub>, Ca(OH)<sub>2</sub>.",
+      "NaHCO<sub>3</sub>, Ca(NO<sub>3</sub>)<sub>2</sub>.",
+      "NaHCO<sub>3</sub>, Ca(OH)<sub>2</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "NaOH + CO2 tạo được hai muối khác nhau là Na2CO3 (Z) và NaHCO3 (E)."
+    ],
+    "solution": "<p>X là CO<sub>2</sub>, Y là Ca(OH)<sub>2</sub>, Z là Na<sub>2</sub>CO<sub>3</sub>, E là NaHCO<sub>3</sub>. Na<sub>2</sub>CO<sub>3</sub> + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub> + 2NaOH; NaHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub> + NaOH + H<sub>2</sub>O. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q19",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 22)",
+    "stem": "<p>Trong công nghiệp, nhôm được sản xuất theo sơ đồ: Quặng X →<sup>+NaOH</sup> Y → Z →<sup>t°</sup> T → Al. Trong các nhận định sau: (a) Y là sodium aluminate; (b) T là aluminium chloride; (c) Z là aluminium hydroxide; (d) X là quặng bauxite. Số nhận định đúng là</p>",
+    "options": [
+      "4.",
+      "1.",
+      "2.",
+      "3."
+    ],
+    "answer": "D",
+    "hints": [
+      "Nhiệt phân Al(OH)3 thu được Al2O3, không phải AlCl3."
+    ],
+    "solution": "<p>X là bauxite (đúng), Y là NaAlO<sub>2</sub> / Na[Al(OH)<sub>4</sub>] (đúng), Z là Al(OH)<sub>3</sub> (đúng), T là Al<sub>2</sub>O<sub>3</sub> nên (b) sai. Có <b>3</b> nhận định đúng. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q20",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 26)",
+    "stem": "<p>X, Y, Z là các hợp chất vô cơ của một kim loại kiềm, đốt nóng cho ngọn lửa màu vàng. Biết: (1) X + Y → Z + H<sub>2</sub>O; (2) X + HCl → T + F + H<sub>2</sub>O; (3) Y + Ca(HCO<sub>3</sub>)<sub>2</sub> → G↓ + X + H<sub>2</sub>O; (4) F + Z + H<sub>2</sub>O → X. Cho các phát biểu:<br>(a) Chất Y và Z làm mềm được nước có tính cứng tạm thời.<br>(b) Chất X và Y đều bị phân hủy ở nhiệt độ cao.<br>(c) Chất F có thể dập các đám cháy nhỏ.<br>(d) Trong y học, chất X dùng bào chế thuốc chữa đau dạ dày.<br>(e) Có thể dùng dung dịch BaCl<sub>2</sub> để phân biệt X và Z.<br>(f) Chất Y được sử dụng nhiều trong công nghiệp sản xuất thủy tinh.<br>Số phát biểu đúng là</p>",
+    "options": [
+      "3.",
+      "5.",
+      "4.",
+      "6."
+    ],
+    "answer": "C",
+    "hints": [
+      "X = NaHCO3, Y = NaOH, Z = Na2CO3, F = CO2. Chú ý NaOH bền với nhiệt và không dùng làm nguyên liệu nấu thủy tinh (dùng Na2CO3)."
+    ],
+    "solution": "<p>X là NaHCO<sub>3</sub>, Y là NaOH, Z là Na<sub>2</sub>CO<sub>3</sub>, T là NaCl, F là CO<sub>2</sub>. Các phát biểu đúng: (a), (c), (d), (e). Sai: (b) NaOH không bị nhiệt phân; (f) nấu thủy tinh dùng Na<sub>2</sub>CO<sub>3</sub>. Có <b>4</b> phát biểu đúng. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "vdc19_q21",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 27)",
+    "stem": "<p>Quặng A trong tự nhiên chứa kim loại B; C là muối nitrate của B. Thực hiện chuỗi: C →<sup>t°</sup> D →<sup>+NaOH</sup> E →<sup>+CO<sub>2</sub>+H<sub>2</sub>O</sup> F →<sup>t°</sup> D →<sup>đpnc</sup> B. Các chất A, E, F lần lượt là</p>",
+    "options": [
+      "Bauxite, Al(OH)<sub>3</sub>, Al<sub>2</sub>O<sub>3</sub>.",
+      "Sylvinite, NaAlO<sub>2</sub>, Al(OH)<sub>3</sub>.",
+      "Apatite, AlCl<sub>3</sub>, Al<sub>2</sub>O<sub>3</sub>.",
+      "Bauxite, NaAlO<sub>2</sub>, Al(OH)<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "D là Al2O3 lưỡng tính tan trong NaOH tạo E = NaAlO2."
+    ],
+    "solution": "<p>A là quặng bauxite, B là Al, C là Al(NO<sub>3</sub>)<sub>3</sub>, D là Al<sub>2</sub>O<sub>3</sub>, E là NaAlO<sub>2</sub>, F là Al(OH)<sub>3</sub>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q22",
+    "grade": "12",
+    "chapter": "Phi kim & Hợp chất",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 28)",
+    "stem": "<p>Cho dãy chuyển hóa: Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> + SiO<sub>2</sub> + C (than hoạt tính) →<sup>t°</sup> Y; Y + O<sub>2</sub> → Z (chất khí ở điều kiện thường). Chất Z phản ứng với dung dịch NaOH có thể tạo thành tối đa bao nhiêu muối?</p>",
+    "options": [
+      "3.",
+      "2.",
+      "4.",
+      "1."
+    ],
+    "answer": "B",
+    "hints": [
+      "Chú ý Z là CHẤT KHÍ ở điều kiện thường (CO2, không phải P2O5 là chất rắn)."
+    ],
+    "solution": "<p>2Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> + 6SiO<sub>2</sub> + 10C →<sup>t°</sup> 6CaSiO<sub>3</sub> + P<sub>4</sub> + 10CO. Vì Z là chất khí nên Y là CO và Z là CO<sub>2</sub>. CO<sub>2</sub> + NaOH tạo tối đa <b>2</b> muối (NaHCO<sub>3</sub> và Na<sub>2</sub>CO<sub>3</sub>). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q23",
+    "grade": "12",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 29)",
+    "stem": "<p>Cho sơ đồ chuyển hóa: CH<sub>4</sub>N<sub>2</sub>O + H<sub>2</sub>O → X →<sup>+NaOH</sup> Y →<sup>+O<sub>2</sub>, Pt</sup> Z →<sup>+O<sub>2</sub></sup> T →<sup>+O<sub>2</sub>+H<sub>2</sub>O</sup> E. Biết X, Y, Z, T, E đều là hợp chất của nitrogen; Z là khí không màu, nặng hơn không khí. Phát biểu nào sau đây <b>sai</b>?</p>",
+    "options": [
+      "Chất Z tác dụng với dung dịch NaOH thu được 2 muối.",
+      "Chất E có tính oxi hóa mạnh.",
+      "Chất X vừa tác dụng với dung dịch HCl, vừa tác dụng với dung dịch NaOH.",
+      "Dung dịch chất Y làm quỳ tím hóa xanh."
+    ],
+    "answer": "A",
+    "hints": [
+      "X = (NH4)2CO3, Y = NH3, Z = NO (M = 30 > 29), T = NO2, E = HNO3."
+    ],
+    "solution": "<p>Z là khí NO (oxide trung tính), <b>không</b> tác dụng với dung dịch NaOH. Do đó phát biểu <b>A</b> sai. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "vdc19_q24",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 1 (Câu 30)",
+    "stem": "<p>Cho a mol CO<sub>2</sub> hấp thụ hết vào dung dịch chứa b mol NaOH: nếu b = 2a thu được dung dịch A; nếu b = a thu được dung dịch B; nếu b = 1,4a thu được dung dịch C. Xét 3 thí nghiệm:<br>• TN1: Cho CaCl<sub>2</sub> dư vào A, B, C.<br>• TN2: Cho Ca(OH)<sub>2</sub> dư vào A, B, C.<br>• TN3: Cho CaCl<sub>2</sub> dư vào A, B, C rồi đun nóng.<br>Cho các phát biểu: (1) TN1 có kết tủa trắng ở A và C; (2) TN2 có kết tủa trắng ở A và B (không có ở C); (3) TN3 có kết tủa trắng ở cả A, B, C; (4) Cả ba dung dịch A, B, C đều có pH &gt; 7. Số phát biểu đúng là</p>",
+    "options": [
+      "1.",
+      "4.",
+      "2.",
+      "3."
+    ],
+    "answer": "D",
+    "hints": [
+      "A: Na2CO3; B: NaHCO3; C: Na2CO3 + NaHCO3. Ca(OH)2 dư tạo kết tủa với cả 3 dung dịch."
+    ],
+    "solution": "<p>A là Na<sub>2</sub>CO<sub>3</sub>, B là NaHCO<sub>3</sub>, C gồm Na<sub>2</sub>CO<sub>3</sub> và NaHCO<sub>3</sub>. (1) Đúng; (2) Sai vì C cũng tạo kết tủa CaCO<sub>3</sub>; (3) Đúng vì NaHCO<sub>3</sub> bị nhiệt phân tạo CO<sub>3</sub><sup>2−</sup>; (4) Đúng. Có <b>3</b> phát biểu đúng. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q25",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Kiềm",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 1)",
+    "stem": "<p>Cho các phản ứng: X<sub>1</sub> + H<sub>2</sub>SO<sub>4</sub> → X<sub>2</sub>↑ + X<sub>3</sub> + X<sub>4</sub>; 3X<sub>1</sub> + 2Y<sub>1</sub> + 3X<sub>3</sub> → 3X<sub>2</sub>↑ + 2Fe(OH)<sub>3</sub>↓ + 6T; X<sub>1</sub> + CaCl<sub>2</sub> → Z↓ + 2T. Đốt cháy X<sub>1</sub> trên ngọn lửa không màu thấy xuất hiện màu tím. Hai chất X<sub>1</sub>, Y<sub>1</sub> là</p>",
+    "options": [
+      "NaHCO<sub>3</sub>, MgCl<sub>2</sub>.",
+      "KHCO<sub>3</sub>, MgCl<sub>2</sub>.",
+      "Na<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>.",
+      "K<sub>2</sub>CO<sub>3</sub>, FeCl<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ngọn lửa màu tím là hợp chất của K; phản ứng thứ hai tạo kết tủa Fe(OH)3."
+    ],
+    "solution": "<p>Ngọn lửa màu tím ⇒ hợp chất của K. 3K<sub>2</sub>CO<sub>3</sub> + 2FeCl<sub>3</sub> + 3H<sub>2</sub>O → 3CO<sub>2</sub>↑ + 2Fe(OH)<sub>3</sub>↓ + 6KCl. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q26",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 2)",
+    "stem": "<p>Cho sơ đồ phản ứng theo đúng tỉ lệ mol: (a) X →<sup>t°</sup> Y + CO<sub>2</sub>; (b) Y + H<sub>2</sub>O → Z; (c) T + Z → R + X + H<sub>2</sub>O; (d) 2T + Z → Q + X + 2H<sub>2</sub>O. Các chất R, Q thỏa mãn lần lượt là</p>",
+    "options": [
+      "KHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
+      "Ba(OH)<sub>2</sub>, KHCO<sub>3</sub>.",
+      "K<sub>2</sub>CO<sub>3</sub>, KOH.",
+      "KOH, K<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Tỉ lệ 1:1 (c) tạo kiềm R = KOH; tỉ lệ 2:1 (d) tạo muối trung hòa Q = K2CO3."
+    ],
+    "solution": "<p>X = CaCO<sub>3</sub>, Y = CaO, Z = Ca(OH)<sub>2</sub>, T = KHCO<sub>3</sub>. (c) KHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → KOH (R) + CaCO<sub>3</sub> + H<sub>2</sub>O; (d) 2KHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → K<sub>2</sub>CO<sub>3</sub> (Q) + CaCO<sub>3</sub> + 2H<sub>2</sub>O. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q27",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 5)",
+    "stem": "<p>Cho sơ đồ phản ứng: (a) X<sub>1</sub> →<sup>đpnc</sup> X<sub>2</sub> + Cl<sub>2</sub>; (b) X<sub>2</sub> + H<sub>2</sub>O → X<sub>3</sub> + H<sub>2</sub>; (c) X<sub>3</sub> + X<sub>4</sub> → BaCO<sub>3</sub> + K<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O. Hai chất X<sub>3</sub>, X<sub>4</sub> lần lượt là</p>",
+    "options": [
+      "NaHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
+      "KHCO<sub>3</sub>, Ba(OH)<sub>2</sub>.",
+      "NaOH, Ba(HCO<sub>3</sub>)<sub>2</sub>.",
+      "KOH, Ba(HCO<sub>3</sub>)<sub>2</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Sản phẩm (c) có K2CO3 và BaCO3 nên X3 là KOH và X4 là Ba(HCO3)2."
+    ],
+    "solution": "<p>X<sub>1</sub> = KCl, X<sub>2</sub> = K, X<sub>3</sub> = KOH, X<sub>4</sub> = Ba(HCO<sub>3</sub>)<sub>2</sub>: 2KOH + Ba(HCO<sub>3</sub>)<sub>2</sub> → BaCO<sub>3</sub>↓ + K<sub>2</sub>CO<sub>3</sub> + 2H<sub>2</sub>O. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q28",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 6)",
+    "stem": "<p>Cho các sơ đồ phản ứng:<br>X<sub>1</sub> + H<sub>2</sub>O →<sup>đpdd cmn</sup> X<sub>2</sub> + X<sub>3</sub>↑ + H<sub>2</sub>↑<br>X<sub>2</sub> + X<sub>4</sub> → BaCO<sub>3</sub> + K<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O<br>X<sub>4</sub> + X<sub>5</sub> → BaSO<sub>4</sub> + X<sub>6</sub> + CO<sub>2</sub> + H<sub>2</sub>O (tỉ lệ mol 1 : 1)<br>Kết luận nào sau đây <b>không</b> đúng?</p>",
+    "options": [
+      "X<sub>6</sub> tác dụng được với dung dịch BaCl<sub>2</sub>.",
+      "X<sub>2</sub> là KOH.",
+      "Đun nóng dung dịch X<sub>4</sub> thu được kết tủa trắng.",
+      "X<sub>5</sub> là muối acid."
+    ],
+    "answer": "A",
+    "hints": [
+      "X4 = Ba(HCO3)2, X5 = KHSO4 (tỉ lệ 1:1) → BaSO4 + KHCO3 (X6) + CO2 + H2O."
+    ],
+    "solution": "<p>X<sub>2</sub> = KOH, X<sub>4</sub> = Ba(HCO<sub>3</sub>)<sub>2</sub>, X<sub>5</sub> = KHSO<sub>4</sub>, X<sub>6</sub> = KHCO<sub>3</sub>. Dung dịch KHCO<sub>3</sub> không phản ứng với BaCl<sub>2</sub> nên <b>A</b> không đúng. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "vdc19_q29",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp (Fe)",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 8)",
+    "stem": "<p>Cho các chất X, Y, Z, T đều tác dụng được với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng tạo FeSO<sub>4</sub> và thỏa mãn sơ đồ (mỗi mũi tên là một phản ứng): Fe(NO<sub>3</sub>)<sub>2</sub> → X → Y → Z → T. Các chất X, Y, Z, T lần lượt là</p>",
+    "options": [
+      "FeCl<sub>2</sub>, Fe(OH)<sub>2</sub>, FeO, Fe.",
+      "FeS, Fe<sub>2</sub>O<sub>3</sub>, Fe, FeCl<sub>2</sub>.",
+      "FeCO<sub>3</sub>, FeO, Fe, FeS.",
+      "FeS, Fe(OH)<sub>2</sub>, FeO, Fe."
+    ],
+    "answer": "C",
+    "hints": [
+      "Fe(NO3)2 không thể phản ứng trao đổi ra FeCl2; Fe2O3 không tạo FeSO4 với H2SO4 loãng; FeS không tạo Fe(OH)2 bằng 1 phản ứng."
+    ],
+    "solution": "<p>Fe(NO<sub>3</sub>)<sub>2</sub> →<sup>+Na<sub>2</sub>CO<sub>3</sub></sup> FeCO<sub>3</sub> (X) →<sup>t° (chân không)</sup> FeO (Y) →<sup>+CO, t°</sup> Fe (Z) →<sup>+S, t°</sup> FeS (T). Cả 4 chất đều phản ứng với H<sub>2</sub>SO<sub>4</sub> loãng tạo FeSO<sub>4</sub>. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "vdc19_q30",
+    "grade": "12",
+    "chapter": "Nhôm & Hợp chất",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 9)",
+    "stem": "<p>Cho hỗn hợp K<sub>2</sub>O, FeO, Al<sub>2</sub>O<sub>3</sub> vào nước dư thu được dung dịch X và phần không tan Y. Cho khí CO dư qua Y nung nóng thu được chất rắn Z. Cho Z tác dụng với dung dịch NaOH dư thấy tan một phần, còn lại chất rắn G. Biết các phản ứng xảy ra hoàn toàn. Các chất có trong X, Y, Z lần lượt là</p>",
+    "options": [
+      "KAlO<sub>2</sub> và KOH; FeO và Al<sub>2</sub>O<sub>3</sub>; Al<sub>2</sub>O<sub>3</sub> và Fe.",
+      "KAlO<sub>2</sub> và KOH; FeO; Fe.",
+      "KOH; FeO và Al<sub>2</sub>O<sub>3</sub>; Al và Fe.",
+      "KAlO<sub>2</sub>; FeO và Al<sub>2</sub>O<sub>3</sub>; Fe và Al<sub>2</sub>O<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Z tan một phần trong NaOH chứng tỏ Al2O3 vẫn còn dư trong Y (không bị CO khử), do đó KOH đã phản ứng hết."
+    ],
+    "solution": "<p>Vì Z tan một phần trong NaOH nên Z chứa Al<sub>2</sub>O<sub>3</sub> (còn dư trong Y, không bị CO khử) và Fe (từ FeO + CO). Do Al<sub>2</sub>O<sub>3</sub> dư nên KOH đã hết, dung dịch X chỉ chứa KAlO<sub>2</sub>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q31",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 10)",
+    "stem": "<p>Cho X, Y, Z là các hợp chất vô cơ của một kim loại. Biết X là hóa chất cơ bản quan trọng đứng thứ hai sau H<sub>2</sub>SO<sub>4</sub>, dùng nấu xà phòng, tơ nhân tạo và thỏa mãn: (a) X + Y → Z + H<sub>2</sub>O; (b) Y →<sup>t°</sup> Z + H<sub>2</sub>O + E; (c) E + X → Y hoặc Z + H<sub>2</sub>O (E là hợp chất của carbon). Các chất X, Y, Z, E lần lượt là</p>",
+    "options": [
+      "KOH, KHCO<sub>3</sub>, K<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub>.",
+      "NaOH, NaHCO<sub>3</sub>, Na<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub>.",
+      "NaOH, NaHCO<sub>3</sub>, CO<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>.",
+      "NaOH, Na<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub>, NaHCO<sub>3</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Hóa chất cơ bản đứng thứ hai sau H2SO4 dùng nấu xà phòng là NaOH."
+    ],
+    "solution": "<p>X là NaOH, Y là NaHCO<sub>3</sub>, Z là Na<sub>2</sub>CO<sub>3</sub>, E là CO<sub>2</sub>. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q32",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 11)",
+    "stem": "<p>Cho sơ đồ chuyển hóa: X →<sup>+CO<sub>2</sub>+H<sub>2</sub>O</sup> Y →<sup>+NaHSO<sub>4</sub></sup> Z →<sup>+Ba(OH)<sub>2</sub></sup> T →<sup>+Y</sup> X. Biết X, Y, Z, T đều là hợp chất của sodium. Các chất X và T tương ứng là</p>",
+    "options": [
+      "Na<sub>2</sub>CO<sub>3</sub> và Na<sub>2</sub>SO<sub>4</sub>.",
+      "NaOH và Na<sub>2</sub>SO<sub>4</sub>.",
+      "Na<sub>2</sub>CO<sub>3</sub> và NaOH.",
+      "Na<sub>2</sub>SO<sub>3</sub> và Na<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "answer": "C",
+    "hints": [
+      "Na2SO4 (Z) + Ba(OH)2 → BaSO4↓ + NaOH (T)."
+    ],
+    "solution": "<p>Na<sub>2</sub>CO<sub>3</sub> (X) → NaHCO<sub>3</sub> (Y) → Na<sub>2</sub>SO<sub>4</sub> (Z) → NaOH (T); NaOH + NaHCO<sub>3</sub> → Na<sub>2</sub>CO<sub>3</sub> (X) + H<sub>2</sub>O. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "vdc19_q33",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 14)",
+    "stem": "<p>Thực hiện các phản ứng đúng tỉ lệ mol:<br>(a) X<sub>1</sub> + X<sub>2</sub> (dư) → X<sub>3</sub> + X<sub>4</sub>↓ + H<sub>2</sub>O<br>(b) X<sub>1</sub> + X<sub>3</sub> → X<sub>5</sub> + H<sub>2</sub>O<br>(c) X<sub>2</sub> + X<sub>5</sub> → X<sub>4</sub> + 2X<sub>3</sub><br>(d) X<sub>4</sub> + X<sub>6</sub> → BaSO<sub>4</sub> + CO<sub>2</sub> + H<sub>2</sub>O<br>Hai chất X<sub>2</sub> và X<sub>6</sub> thỏa mãn lần lượt là</p>",
+    "options": [
+      "KOH và H<sub>2</sub>SO<sub>4</sub>.",
+      "Ba(OH)<sub>2</sub> và HCl.",
+      "Ca(HCO<sub>3</sub>)<sub>2</sub> và Na<sub>2</sub>SO<sub>4</sub>.",
+      "Ba(HCO<sub>3</sub>)<sub>2</sub> và H<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Từ (d): X4 = BaCO3 và X6 = H2SO4."
+    ],
+    "solution": "<p>X<sub>4</sub> là BaCO<sub>3</sub>, X<sub>6</sub> là H<sub>2</sub>SO<sub>4</sub>; X<sub>1</sub> là KOH, X<sub>2</sub> là Ba(HCO<sub>3</sub>)<sub>2</sub>, X<sub>3</sub> là KHCO<sub>3</sub>, X<sub>5</sub> là K<sub>2</sub>CO<sub>3</sub>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q34",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 19)",
+    "stem": "<p>Cho sơ đồ phản ứng (đúng tỉ lệ mol): (a) 2X<sub>1</sub> + 2H<sub>2</sub>O →<sup>đpdd cmn</sup> 2X<sub>2</sub> + X<sub>3</sub>↑ + H<sub>2</sub>↑; (b) X<sub>2</sub> + CO<sub>2</sub> → X<sub>5</sub>; (c) 2X<sub>2</sub> + X<sub>3</sub> → X<sub>1</sub> + X<sub>4</sub> + H<sub>2</sub>O; (d) X<sub>2</sub> + X<sub>5</sub> → X<sub>6</sub> + H<sub>2</sub>O. Biết X<sub>1</sub>, X<sub>2</sub>, X<sub>4</sub>, X<sub>5</sub>, X<sub>6</sub> đều là hợp chất khác nhau của potassium. Hai chất X<sub>4</sub> và X<sub>6</sub> lần lượt là</p>",
+    "options": [
+      "KCl, KHCO<sub>3</sub>.",
+      "KCl, K<sub>2</sub>CO<sub>3</sub>.",
+      "KClO, KHCO<sub>3</sub>.",
+      "KClO, K<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "(c) ở nhiệt độ thường tạo KCl + KClO; (d) KOH + KHCO3 → K2CO3 + H2O."
+    ],
+    "solution": "<p>X<sub>1</sub> = KCl, X<sub>2</sub> = KOH, X<sub>3</sub> = Cl<sub>2</sub>, X<sub>4</sub> = KClO, X<sub>5</sub> = KHCO<sub>3</sub>, X<sub>6</sub> = K<sub>2</sub>CO<sub>3</sub>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q35",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 20 & 27)",
+    "stem": "<p>Cho các phản ứng theo đúng tỉ lệ mol:<br>2X<sub>1</sub> + 2H<sub>2</sub>O →<sup>đpdd cmn</sup> 2X<sub>2</sub> + X<sub>3</sub> + H<sub>2</sub><br>X<sub>2</sub> + Y<sub>1</sub> → X<sub>4</sub> + CaCO<sub>3</sub> + H<sub>2</sub>O<br>2X<sub>2</sub> + Y<sub>1</sub> → X<sub>5</sub> + CaCO<sub>3</sub> + 2H<sub>2</sub>O<br>Biết X<sub>1</sub> có nhiều trong nước biển. Nhận định nào sau đây <b>không</b> đúng?</p>",
+    "options": [
+      "Y<sub>1</sub> gây ra tính cứng tạm thời của nước.",
+      "X<sub>4</sub> là muối acid.",
+      "X<sub>1</sub> là NaCl.",
+      "Phân tử khối của X<sub>5</sub> bằng 84."
+    ],
+    "answer": "D",
+    "hints": [
+      "X1 = NaCl, X2 = NaOH, Y1 = Ca(HCO3)2, X4 = NaHCO3 (M = 84), X5 = Na2CO3 (M = 106)."
+    ],
+    "solution": "<p>X<sub>1</sub> = NaCl, X<sub>2</sub> = NaOH, Y<sub>1</sub> = Ca(HCO<sub>3</sub>)<sub>2</sub>, X<sub>4</sub> = NaHCO<sub>3</sub>, X<sub>5</sub> = Na<sub>2</sub>CO<sub>3</sub> (M = 106 ≠ 84). Vậy <b>D</b> không đúng. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "vdc19_q36",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 24)",
+    "stem": "<p>Cho sơ đồ biến hóa: E + H<sub>2</sub>O →<sup>đpdd cmn</sup> X + Y↑ + Z↑; Y + X →<sup>t°</sup> E + F + H<sub>2</sub>O; Y + Z →<sup>t°</sup> T. Đốt cháy E trên ngọn lửa đèn cồn thấy ngọn lửa màu vàng. Các chất X, Y, Z, T, E, F lần lượt là</p>",
+    "options": [
+      "NaOH, H<sub>2</sub>, Cl<sub>2</sub>, HCl, NaCl, NaClO.",
+      "NaOH, Cl<sub>2</sub>, H<sub>2</sub>, HCl, NaCl, NaClO<sub>3</sub>.",
+      "NaOH, Cl<sub>2</sub>, H<sub>2</sub>, HCl, NaCl, NaClO.",
+      "NaOH, H<sub>2</sub>, Cl<sub>2</sub>, HCl, NaCl, NaClO<sub>3</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Chú ý điều kiện đun nóng (t°): 3Cl2 + 6NaOH → 5NaCl + NaClO3 + 3H2O."
+    ],
+    "solution": "<p>E là NaCl, X là NaOH, Y là Cl<sub>2</sub>, Z là H<sub>2</sub>, T là HCl. Do phản ứng Y + X có đun nóng nên tạo F là NaClO<sub>3</sub> (không phải NaClO). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "vdc19_q37",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 25)",
+    "stem": "<p>Cho các sơ đồ phản ứng trong dung dịch với X là NaHCO<sub>3</sub>:<br>(1) X (dư) + Ba(OH)<sub>2</sub> → Y↓ + Z + H<sub>2</sub>O<br>(2) X + Ba(OH)<sub>2</sub> (dư) → Y↓ + T + H<sub>2</sub>O<br>Cho các nhận định: (a) Y là BaCO<sub>3</sub>; (b) Z là NaOH, T là Na<sub>2</sub>CO<sub>3</sub>; (c) T làm mềm được nước cứng vĩnh cửu; (d) X + Z → T + H<sub>2</sub>O. Số nhận định đúng là</p>",
+    "options": [
+      "2.",
+      "3.",
+      "1.",
+      "4."
+    ],
+    "answer": "C",
+    "hints": [
+      "Khi NaHCO3 dư thu được Na2CO3 (Z); khi Ba(OH)2 dư thu được NaOH (T)."
+    ],
+    "solution": "<p>Y = BaCO<sub>3</sub>, Z = Na<sub>2</sub>CO<sub>3</sub>, T = NaOH. Chỉ có (a) đúng; (b), (c), (d) đều sai. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "vdc19_q38",
+    "grade": "12",
+    "chapter": "Nhôm – Sắt – Kiềm",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Sơ đồ vô cơ 2 (Câu 30)",
+    "stem": "<p>Cho sơ đồ chuyển hóa theo đúng tỉ lệ mol:<br>(1) 2X + 6H<sub>2</sub>O → 2X<sub>1</sub> + 3H<sub>2</sub>↑; &nbsp; (2) X<sub>1</sub> + X<sub>3</sub> → X<sub>4</sub> + 2H<sub>2</sub>O<br>(3) 2X + 2X<sub>3</sub> + 2H<sub>2</sub>O → 2X<sub>4</sub> + 3H<sub>2</sub>↑; &nbsp; (4) 2X + X<sub>5</sub> →<sup>t°</sup> X<sub>6</sub> + 2X<sub>7</sub><br>(5) 8X + 30HNO<sub>3</sub> → 8X<sub>8</sub> + 3X<sub>9</sub> + 9H<sub>2</sub>O; &nbsp; (6) X<sub>4</sub> + X<sub>10</sub> + 2H<sub>2</sub>O → X<sub>1</sub> + X<sub>11</sub><br>Biết X là kim loại phổ biến nhất trong vỏ Trái Đất; X<sub>9</sub> không phải chất khí; X<sub>5</sub> có nhiều trong quặng hematite đỏ; M<sub>X10</sub> &lt; 60; đốt X<sub>3</sub> cho ngọn lửa màu vàng. Cho các phát biểu:<br>(a) X<sub>1</sub> và X<sub>11</sub> đều là hợp chất lưỡng tính.<br>(b) X<sub>3</sub> là chất rắn màu trắng, hút ẩm mạnh, gọi là xút ăn da.<br>(c) Phản ứng (4) tỏa nhiều nhiệt, dùng hàn đường ray.<br>(d) X<sub>7</sub> đứng thứ hai trong các kim loại về độ phổ biến trong vỏ Trái Đất.<br>(e) X<sub>3</sub> tác dụng với X<sub>9</sub> tạo khí mùi khai, ít tan trong nước.<br>(g) X<sub>11</sub> được dùng làm bột nở trong thực phẩm.<br>Số phát biểu đúng là</p>",
+    "options": [
+      "3.",
+      "4.",
+      "5.",
+      "6."
+    ],
+    "answer": "C",
+    "hints": [
+      "X = Al, X1 = Al(OH)3, X3 = NaOH, X4 = NaAlO2, X5 = Fe2O3, X7 = Fe, X9 = NH4NO3, X10 = CO2, X11 = NaHCO3."
+    ],
+    "solution": "<p>Xác định: X = Al, X<sub>1</sub> = Al(OH)<sub>3</sub>, X<sub>3</sub> = NaOH, X<sub>4</sub> = NaAlO<sub>2</sub>, X<sub>5</sub> = Fe<sub>2</sub>O<sub>3</sub>, X<sub>6</sub> = Al<sub>2</sub>O<sub>3</sub>, X<sub>7</sub> = Fe, X<sub>8</sub> = Al(NO<sub>3</sub>)<sub>3</sub>, X<sub>9</sub> = NH<sub>4</sub>NO<sub>3</sub>, X<sub>10</sub> = CO<sub>2</sub>, X<sub>11</sub> = NaHCO<sub>3</sub>. Chỉ có (e) sai vì khí NH<sub>3</sub> tan rất tốt trong nước. Có <b>5</b> phát biểu đúng: (a), (b), (c), (d), (g). Chọn <b>C</b>.</p>"
+  }
+]

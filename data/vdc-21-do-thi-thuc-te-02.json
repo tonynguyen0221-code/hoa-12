@@ -1,550 +1,545 @@
-{
-  "id": "vdc-21-do-thi-thuc-te-02",
-  "title": "VDC 21: Đồ thị – Bảng biểu – Thực tế (Phần 2)",
-  "group": "Chuyên đề VDC",
-  "questions": [
-    {
-      "id": "vdc21_q1",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 1)",
-      "stem": "<p>Một bạn học sinh làm kem dưỡng da chứa 30% dầu dừa về khối lượng, đủ dùng trong 120 ngày (mỗi ngày dùng 50 gam kem). Tính khối lượng dầu dừa (gam) cần sử dụng. (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "1800",
-      "tolerance": 1,
-      "unit": "g",
-      "traps": [
-        "Quên nhân 30%."
-      ],
-      "hints": [
-        "m = 120 × 50 × 0,30."
-      ],
-      "solution": "<p>Tổng khối lượng kem = 120 × 50 = 6 000 g ⇒ m<sub>dầu dừa</sub> = 6 000 × 30% = <b>1800 g</b>.</p>"
-    },
-    {
-      "id": "vdc21_q2",
-      "grade": "12",
-      "chapter": "Carbohydrate",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 2)",
-      "stem": "<p>Một chai dịch truyền tĩnh mạch G-5 chứa 600 gam dung dịch glucose 5%. Biết 1 g glucose cung cấp 10 kJ năng lượng, chai dịch truyền trên cung cấp tối đa bao nhiêu kJ năng lượng? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "300",
-      "tolerance": 1,
-      "unit": "kJ",
-      "traps": [
-        "Lấy 600 g nhân thẳng 10 kJ mà quên nhân 5%."
-      ],
-      "hints": [
-        "m(glucose) = 600 × 5% = 30 g."
-      ],
-      "solution": "<p>m<sub>glucose</sub> = 600 × 5% = 30 g ⇒ E = 30 × 10 = <b>300 kJ</b>.</p>"
-    },
-    {
-      "id": "vdc21_q3",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 3)",
-      "stem": "<p>Tính lượng calcium (gam) hấp thụ vào cơ thể khi uống 200 g sữa bò, biết nồng độ calcium trong loại sữa này là 2% về khối lượng. (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "4",
-      "tolerance": 0.1,
-      "unit": "g",
-      "traps": [
-        "Nhầm đơn vị gam sang miligam."
-      ],
-      "hints": [
-        "m(Ca) = 200 × 2%."
-      ],
-      "solution": "<p>m<sub>Ca</sub> = 200 × 2% = <b>4 g</b>.</p>"
-    },
-    {
-      "id": "vdc21_q4",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 4)",
-      "stem": "<p>Mỗi viên dầu cá “Now Ultra Omega-3 Fish Oil” (hộp 180 viên) chứa 500 mg EPA + 250 mg DHA. Một nghiên cứu theo dõi 1 100 người dùng liều 750 mg (EPA + DHA) mỗi ngày trong 4 năm (1 năm = 365 ngày). Biết cửa hàng không bán lẻ từng viên và mỗi người dùng riêng từng lọ, tổng số lọ tối thiểu cần mua là bao nhiêu?</p>",
-      "answer": "9900",
-      "tolerance": 1,
-      "unit": "lọ",
-      "traps": [
-        "Chia tổng số viên của 1100 người cho 180 rồi làm tròn một lần thay vì làm tròn lên số lọ cho TỪNG người (8,11 lọ → 9 lọ/người)."
-      ],
-      "hints": [
-        "Mỗi người cần 4 × 365 = 1 460 viên ⇒ 1460/180 = 8,11 ⇒ phải mua 9 lọ/người."
-      ],
-      "solution": "<p>Mỗi người uống 1 viên/ngày trong 4 × 365 = 1 460 ngày ⇒ số lọ mỗi người cần = ⌈1 460 / 180⌉ = 9 lọ.</p><p>Tổng số lọ cho 1 100 người = 9 × 1 100 = <b>9900 lọ</b>.</p>"
-    },
-    {
-      "id": "vdc21_q5",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 5)",
-      "stem": "<p>Một loại dầu cá có hàm lượng 180 mg EPA mỗi viên. Hỏi 1 000 lọ dầu cá (loại 60 viên/lọ) chứa bao nhiêu kg EPA? (Làm tròn đến hàng phần mười)</p>",
-      "answer": "10,8",
-      "tolerance": 0.1,
-      "unit": "kg",
-      "traps": [
-        "Đổi sai từ mg sang kg (1 kg = 10^6 mg)."
-      ],
-      "hints": [
-        "1000 × 60 × 180 mg = 10,8×10^6 mg."
-      ],
-      "solution": "<p>m<sub>EPA</sub> = 1 000 × 60 × 180 × 10<sup>−6</sup> = <b>10,8 kg</b>.</p>"
-    },
-    {
-      "id": "vdc21_q6",
-      "grade": "11",
-      "chapter": "Alcohol",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 6)",
-      "stem": "<p>Một đơn vị cồn (WHO) bằng 10 gam C<sub>2</sub>H<sub>5</sub>OH nguyên chất (D = 0,8 g/mL). Thể tích (mL) của loại bia 5° chứa đúng hai đơn vị cồn là bao nhiêu? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "500",
-      "tolerance": 1,
-      "unit": "mL",
-      "traps": [
-        "Nhân 0,8 thay vì chia 0,8 khi đổi gam sang mL."
-      ],
-      "hints": [
-        "2 đơn vị = 20 g ⇒ V(cồn) = 20/0,8 = 25 mL ⇒ V(bia) = 25 / 0,05."
-      ],
-      "solution": "<p>V<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 20 / 0,8 = 25 mL ⇒ V<sub>bia 5°</sub> = 25 / 5% = <b>500 mL</b>.</p>"
-    },
-    {
-      "id": "vdc21_q7",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 7)",
-      "stem": "<p>Trong 1 lít nước biển có 1 350 mg Mg. Từ 1 000 m<sup>3</sup> nước biển có thể điều chế được bao nhiêu kg Mg kim loại, biết hiệu suất cả quá trình là 70%? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "945",
-      "tolerance": 1,
-      "unit": "kg",
-      "traps": [
-        "Đổi sai 1 m3 = 1000 lít."
-      ],
-      "hints": [
-        "1000 m3 = 10^6 lít ⇒ m(Mg lý thuyết) = 1350 kg ⇒ × 0,70."
-      ],
-      "solution": "<p>1 000 m<sup>3</sup> = 10<sup>6</sup> L ⇒ m<sub>Mg</sub> = 10<sup>6</sup> × 1 350 × 10<sup>−6</sup> × 70% = <b>945 kg</b>.</p>"
-    },
-    {
-      "id": "vdc21_q8",
-      "grade": "11",
-      "chapter": "Nitrogen – Sulfur",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 8)",
-      "stem": "<p>Hàm lượng ion NO<sub>3</sub><sup>−</sup> trong nước mưa là 62 mg/L. Trong 1 giờ có 5 m<sup>3</sup> nước mưa rơi xuống một thửa ruộng. Khối lượng nguyên tố nitrogen (kg) mà thửa ruộng nhận được sau cơn mưa kéo dài 12 giờ là bao nhiêu? (Làm tròn đến hàng phần trăm)</p>",
-      "answer": "0,84",
-      "tolerance": 0.01,
-      "unit": "kg",
-      "traps": [
-        "Quên quy đổi từ khối lượng NO3− (M = 62) sang khối lượng nguyên tố N (M = 14)."
-      ],
-      "hints": [
-        "62 mg NO3−/L tương ứng 14 mg N/L; tổng V = 60 000 L."
-      ],
-      "solution": "<p>Tổng thể tích mưa = 5 × 12 × 1000 = 60 000 L. Trong 1 L nước mưa có 62 × (14/62) = 14 mg N.</p><p>m<sub>N</sub> = 60 000 × 14 × 10<sup>−6</sup> = <b>0,84 kg</b>.</p>"
-    },
-    {
-      "id": "vdc21_q9",
-      "grade": "12",
-      "chapter": "Amine – Amino acid – Protein",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 9)",
-      "stem": "<p>Biết hemoglobin chứa 0,33% iron theo khối lượng và có phân tử khối là 67 878 amu. Số nguyên tử iron có trong một phân tử hemoglobin là bao nhiêu? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "4",
-      "tolerance": 0.1,
-      "unit": "nguyên tử",
-      "traps": [
-        "Chia cho 55,85 hay 56 đều ra đúng 4 nguyên tử."
-      ],
-      "hints": [
-        "Số nguyên tử Fe = (67878 × 0,33%) / 56."
-      ],
-      "solution": "<p>Số nguyên tử Fe = (67 878 × 0,33%) / 56 = 4,00 ≈ <b>4</b>.</p>"
-    },
-    {
-      "id": "vdc21_q10",
-      "grade": "10",
-      "chapter": "Tốc độ phản ứng",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 10)",
-      "stem": "<p>Khi hàm lượng oxygen trong xe ô tô đóng kín giảm từ 21% xuống còn 16% thể tích không khí, tốc độ hô hấp (v = k·C<sub>O<sub>2</sub></sub>) giảm đi bao nhiêu lần so với bình thường? (Làm tròn đến hàng phần trăm)</p>",
-      "answer": "1,31",
-      "tolerance": 0.01,
-      "unit": "lần",
-      "traps": [
-        "Lấy 16/21 thay vì 21/16."
-      ],
-      "hints": [
-        "v0 / v = 21 / 16."
-      ],
-      "solution": "<p>Tỉ số tốc độ: v<sub>0</sub> / v = 21 / 16 = 1,3125 ≈ <b>1,31 lần</b>.</p>"
-    },
-    {
-      "id": "vdc21_q11",
-      "grade": "11",
-      "chapter": "Alcohol",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 11)",
-      "stem": "<p>Trung bình một điếu thuốc lá chứa 82,8 mg methanol. Nếu hiệu suất hấp thụ của cơ thể là 85%, khối lượng methanol (mg) cơ thể hấp thụ từ một điếu thuốc là bao nhiêu? (Làm tròn đến hàng phần mười)</p>",
-      "answer": "70,4",
-      "tolerance": 0.1,
-      "unit": "mg",
-      "traps": [
-        "Chia 0,85 thay vì nhân 0,85."
-      ],
-      "hints": [
-        "82,8 × 0,85 = 70,38 mg."
-      ],
-      "solution": "<p>m<sub>hấp thụ</sub> = 82,8 × 85% = 70,38 mg ≈ <b>70,4 mg</b>.</p>"
-    },
-    {
-      "id": "vdc21_q12",
-      "grade": "11",
-      "chapter": "Hydrocarbon không no",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 12)",
-      "stem": "<p>Tính khối lượng khí ethylene (C<sub>2</sub>H<sub>4</sub>, gam) cần nạp vào phòng ủ chín trái cây có diện tích 50 m<sup>2</sup>, chiều cao 3 m để đạt nồng độ 120 ppm (theo thể tích) ở 25 °C, 1 bar (V<sub>m</sub> = 24,79 L/mol). (Làm tròn đến hàng phần mười)</p>",
-      "answer": "20,3",
-      "tolerance": 0.1,
-      "unit": "g",
-      "traps": [
-        "Dùng Vm = 22,4 L/mol thay vì 24,79 L/mol ở đkc 25 °C, 1 bar."
-      ],
-      "hints": [
-        "V(phòng) = 150 m3 = 150 000 L ⇒ V(C2H4) = 18 L ⇒ n = 18/24,79."
-      ],
-      "solution": "<p>V<sub>phòng</sub> = 50 × 3 = 150 m<sup>3</sup> = 150 000 L ⇒ V<sub>C<sub>2</sub>H<sub>4</sub></sub> = 150 000 × 120×10<sup>−6</sup> = 18 L.</p><p>m<sub>C<sub>2</sub>H<sub>4</sub></sub> = (18 / 24,79) × 28 = 20,33 g ≈ <b>20,3 g</b>.</p>"
-    },
-    {
-      "id": "vdc21_q13",
-      "grade": "12",
-      "chapter": "Amine – Amino acid – Protein",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 13)",
-      "stem": "<p>Mỗi viên thuốc Ritalin chứa 10 mg muối methylphenidate hydrochloride. Để sản xuất 2 000 hộp thuốc (loại 40 viên/hộp) cần tối thiểu bao nhiêu gam muối trên? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "800",
-      "tolerance": 1,
-      "unit": "g",
-      "traps": [
-        "Quên đổi mg sang gam."
-      ],
-      "hints": [
-        "2000 × 40 × 10 mg = 800 000 mg."
-      ],
-      "solution": "<p>m = 2 000 × 40 × 10×10<sup>−3</sup> = <b>800 g</b>.</p>"
-    },
-    {
-      "id": "vdc21_q14",
-      "grade": "12",
-      "chapter": "Kim loại nhóm IIA",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 14)",
-      "stem": "<p>Một hộ gia đình mua vôi sống khử chua cho thửa ruộng diện tích 720 m<sup>2</sup> với liều lượng 2 kg/100 m<sup>2</sup>, giá 20 nghìn đồng/kg. Hộ gia đình cần chi bao nhiêu nghìn đồng? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "288",
-      "tolerance": 1,
-      "unit": "nghìn đồng",
-      "traps": [
-        "Tính nhầm 720/100."
-      ],
-      "hints": [
-        "m(vôi) = 7,2 × 2 = 14,4 kg; tiền = 14,4 × 20."
-      ],
-      "solution": "<p>Khối lượng vôi = (720/100) × 2 = 14,4 kg ⇒ Chi phí = 14,4 × 20 = <b>288 nghìn đồng</b>.</p>"
-    },
-    {
-      "id": "vdc21_q15",
-      "grade": "11",
-      "chapter": "Alcohol – Aldehyde",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 15)",
-      "stem": "<p>Khi uống rượu bia, 90% lượng ethanol được hấp thụ và chuyển hóa thành acetaldehyde (CH<sub>3</sub>CHO) tại gan. Nếu một người uống 2 lon bia (mỗi lon 330 mL, độ cồn 5°, D<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 0,789 g/mL) thì khối lượng CH<sub>3</sub>CHO sinh ra tại gan là bao nhiêu gam? (Làm tròn đến hàng phần mười)</p>",
-      "answer": "22,4",
-      "tolerance": 0.1,
-      "unit": "g",
-      "traps": [
-        "Quên tỉ lệ M(CH3CHO)/M(C2H5OH) = 44/46."
-      ],
-      "hints": [
-        "m(ethanol) = 2 × 330 × 0,05 × 0,789 = 26,037 g; nhân 0,90 × (44/46)."
-      ],
-      "solution": "<p>m<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 2 × 330 × 5% × 0,789 = 26,037 g.</p><p>m<sub>CH<sub>3</sub>CHO</sub> = 26,037 × 90% × (44 / 46) = 22,41 g ≈ <b>22,4 g</b>.</p>"
-    },
-    {
-      "id": "vdc21_q16",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 16)",
-      "stem": "<p>Thuốc chữa ghẻ DEP (diethyl phthalate, C<sub>6</sub>H<sub>4</sub>(COOC<sub>2</sub>H<sub>5</sub>)<sub>2</sub>, M = 222) được điều chế từ naphthalene (C<sub>10</sub>H<sub>8</sub>, M = 128) qua 2 giai đoạn với hiệu suất lần lượt 75% và 85% như sơ đồ bên. Biết mỗi lọ chứa 10 gam DEP, tính số lọ thuốc DEP tối đa sản xuất được từ 1 kg naphthalene. (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "110",
-      "tolerance": 1,
-      "unit": "lọ",
-      "traps": [
-        "Quên nhân cả hai hiệu suất 0,75 × 0,85."
-      ],
-      "hints": [
-        "n(DEP) = (1000/128) × 0,75 × 0,85 mol ⇒ m(DEP) = n × 222 g ⇒ chia 10."
-      ],
-      "solution": "<p>m<sub>DEP</sub> = (1 000 / 128) × 75% × 85% × 222 = 1 105,66 g ⇒ Số lọ tối đa = ⌊1 105,66 / 10⌋ = <b>110 lọ</b> (hoặc làm tròn 111).</p>",
-      "image": "images/vdc21_q16_dep.webp"
-    },
-    {
-      "id": "vdc21_q17",
-      "grade": "12",
-      "chapter": "Amine – Phenol",
-      "type": "sa",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 18)",
-      "stem": "<p>Cho sơ đồ tách hỗn hợp amine béo (RNH<sub>2</sub>) và phenol (ArOH) (đều không tan trong nước, tan trong diethyl ether) thành phần A và B như hình bên. Cho các phát biểu:<br>(1) Chất A là phenol.<br>(2) Diethyl ether được thêm vào cùng nước nhằm mục đích hòa tan HCl và NaOH.<br>(3) Quy trình tách trên dựa trên cơ sở của phương pháp kết tinh.<br>(4) Có thể áp dụng nguyên quy trình này để tách hỗn hợp tristearin và phenol.<br>Liệt kê các phát biểu <b>sai</b> theo thứ tự tăng dần.</p>",
-      "answer": "234",
-      "tolerance": 0.01,
-      "unit": "",
-      "traps": [
-        "Nhầm (4) đúng: cả tristearin và phenol đều không tan trong HCl nên cùng ở lại lớp ether, không tách được bằng bước thêm HCl."
-      ],
-      "hints": [
-        "Thêm HCl chuyển RNH2 thành muối RNH3+Cl− tan vào lớp nước, còn ArOH ở lớp ether ⇒ A là phenol."
-      ],
-      "solution": "<p>(1) Đúng; (2) Sai (ether hòa tan chất hữu cơ, nước hòa tan HCl/NaOH và muối); (3) Sai (phương pháp chiết lỏng–lỏng); (4) Sai (tristearin và phenol đều không phản ứng với HCl nên không tách được). Các phát biểu sai: <b>234</b>.</p>",
-      "image": "images/vdc21_q17_extract_amine.webp"
-    },
-    {
-      "id": "vdc21_q18",
-      "grade": "12",
-      "chapter": "Amine – Amino acid – Protein",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 19)",
-      "stem": "<p>Thủy phân hoàn toàn 500 mg một loại protein chỉ thu được các amino acid: Ala (178 mg), Glu (44 mg), Cys (48 mg), Ser (105 mg), Asp (131 mg), Val (47 mg), Lys (44 mg). Xét các phát biểu:<br>(1) Có thể dựa vào tính chất điện di để tách riêng từng amino acid trên.<br>(2) Ở pH = 6, Lysine tồn tại chủ yếu ở dạng cation.<br>(3) Tỉ lệ số mol Ala : Ser trong hỗn hợp là 2 : 1.<br>(4) Nếu M<sub>protein</sub> = 50 000 amu thì 1 phân tử protein chứa 200 Ala, 30 Glu, 40 Cys, 100 Ser, 100 Asp, 40 Val và 20 Lys.<br>Liệt kê các phát biểu <b>sai</b> theo thứ tự tăng dần.</p>",
-      "answer": "4",
-      "tolerance": 0.01,
-      "unit": "",
-      "traps": [
-        "Không tính lại số mol Lys: 44 / 146 = 0,30 mmol ⇒ phải là 30 mắt xích Lys, không phải 20."
-      ],
-      "hints": [
-        "n(protein) = 500/50000 = 0,01 mmol; n(Lys) = 44/146 = 0,30 mmol ⇒ 30 mắt xích Lys."
-      ],
-      "solution": "<p>n<sub>protein</sub> = 0,01 mmol; n<sub>Ala</sub> = 2,0 mmol (200); n<sub>Ser</sub> = 1,0 mmol (100) ⇒ (3) đúng; n<sub>Lys</sub> = 44/146 ≈ 0,30 mmol ⇒ phải có <b>30</b> mắt xích Lys, nên (4) sai. Đáp số: <b>4</b>.</p>"
-    },
-    {
-      "id": "vdc21_q19",
-      "grade": "12",
-      "chapter": "Ester – Lipid",
-      "type": "sa",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 20)",
-      "stem": "<p>Bảng thành phần dinh dưỡng trong 100 g bột sữa Ensure Gold: Năng lượng 432 kcal; Chất đạm 17,33 g; Acid α-linolenic (omega-3) 0,30 g; Acid linoleic (omega-6) 2,60 g; Acid oleic (omega-9) 8,55 g; Carbohydrate 56,42 g. Biết omega-3 và omega-6 là acid béo thiết yếu, omega-9 là không thiết yếu. Cho các nhận định:<br>(1) Các acid béo trên đều không chứa liên kết C=C.<br>(2) Các acid béo trên đều có mạch carbon không phân nhánh.<br>(3) Omega-3 và omega-6 là acid béo thiết yếu nên không cần bổ sung qua ăn uống.<br>(4) Phân tử omega-9 có ít hơn một liên kết π so với phân tử omega-6.<br>(5) Năng lượng từ carbohydrate chiếm tỉ lệ lớn nhất trong sữa.<br>(6) Tổng năng lượng từ các acid béo chiếm tỉ lệ nhỏ nhất trong sữa.<br>Số nhận định đúng là bao nhiêu?</p>",
-      "answer": "3",
-      "tolerance": 0.01,
-      "unit": "nhận định",
-      "traps": [
-        "Quên tính năng lượng đạm (17,33×4 ≈ 69 kcal) < năng lượng chất béo (11,45×9 ≈ 103 kcal) nên (6) sai!"
-      ],
-      "hints": [
-        "(2) Đúng; (4) Đúng (oleic 1 C=C, linoleic 2 C=C); (5) Đúng (56,42×4 = 225,7 kcal > 50%)."
-      ],
-      "solution": "<p>Các nhận định đúng là (2), (4), (5). Sai: (1) đều không no; (3) thiết yếu là BẮT BUỘC phải bổ sung; (6) năng lượng từ chất béo (~103 kcal) lớn hơn từ chất đạm (~69 kcal). Có <b>3</b> nhận định đúng.</p>"
-    },
-    {
-      "id": "vdc21_q20",
-      "grade": "11",
-      "chapter": "Cân bằng trong dung dịch nước",
-      "type": "sa",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 21)",
-      "stem": "<p>Bảng pH đất thích hợp: Bắp (5,7–7,5); Cà chua (6,0–7,0); Cải thảo (6,5–7,0); Hành tây (6,4–7,9); Cây chè (4,5–5,5); Thanh long (4,0–6,0); Lúa (5,5–6,5); Mía (5,0–8,0). Một vùng đất đo được pH = 4,52. Cho các phát biểu:<br>(1) Vùng đất trên phù hợp trồng cây chè và thanh long.<br>(2) Đất bị nhiễm chua, để trồng hành tây, cà chua, mía cần khử chua bằng vôi bột (CaO) hoặc tro thực vật.<br>(3) Để trồng cải thảo và hành tây tốt, cần bón nhiều NH<sub>4</sub>NO<sub>3</sub> qua nhiều vụ liên tiếp.<br>(4) Cải tạo đất cằn cỗi hiệu quả bằng phân hữu cơ (phân chuồng, phân trùn quế).<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.</p>",
-      "answer": "124",
-      "tolerance": 0.01,
-      "unit": "",
-      "traps": [
-        "Quên rằng NH4NO3 thủy phân tạo môi trường acid (làm đất càng chua hơn!)."
-      ],
-      "hints": [
-        "pH = 4,52 nằm trong khoảng của chè (4,5–5,5) và thanh long (4,0–6,0)."
-      ],
-      "solution": "<p>(1), (2), (4) đúng; (3) sai vì NH<sub>4</sub><sup>+</sup> thủy phân làm tăng độ chua của đất. Đáp số: <b>124</b>.</p>"
-    },
-    {
-      "id": "vdc21_q21",
-      "grade": "12",
-      "chapter": "Đại cương kim loại",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 22)",
-      "stem": "<p>Một mẫu vật liệu làm huy chương vàng (gồm Au, Ag, Cu) nặng 5,000 gam cho vào dung dịch HNO<sub>3</sub> đặc, nóng dư, lọc rửa làm khô phần chất rắn không tan cân được 0,067 gam. Thêm HCl dư vào nước lọc thu được tối đa 6,144 gam kết tủa. Khối lượng đồng (gam) trong mẫu trên là bao nhiêu? (Làm tròn đến hàng phần trăm)</p>",
-      "answer": "0,31",
-      "tolerance": 0.01,
-      "unit": "g",
-      "traps": [
-        "Nhầm chất rắn không tan 0,067 g là Ag thay vì Au."
-      ],
-      "hints": [
-        "Rắn không tan là Au (0,067 g); kết tủa với HCl là AgCl (6,144 g ⇒ nAg = 6,144/143,5)."
-      ],
-      "solution": "<p>m<sub>Au</sub> = 0,067 g; n<sub>Ag</sub> = n<sub>AgCl</sub> = 6,144 / 143,5 = 0,042815 mol ⇒ m<sub>Ag</sub> = 4,624 g.</p><p>m<sub>Cu</sub> = 5,000 − 0,067 − 4,624 = 0,309 g ≈ <b>0,31 g</b>.</p>"
-    },
-    {
-      "id": "vdc21_q22",
-      "grade": "12",
-      "chapter": "Ăn mòn kim loại",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 23)",
-      "stem": "<p>Ngâm một tấm kim loại hình hộp chữ nhật kích thước 10 × 10 × 1 cm (nặng 50,0 gam, kê cao để ngập toàn bộ 6 mặt) trong dung dịch CH<sub>3</sub>COOH 1,00 M. Sau 30 ngày, khối lượng tấm kim loại còn 49,5 gam. Tính tốc độ ăn mòn theo đơn vị mg·m<sup>−2</sup>·ngày<sup>−1</sup>. (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "694",
-      "tolerance": 1,
-      "unit": "mg/(m²·ngày)",
-      "traps": [
-        "Chỉ tính diện tích 2 mặt lớn (200 cm2) mà quên 4 mặt cạnh bên (tổng S = 240 cm2 = 0,024 m2)."
-      ],
-      "hints": [
-        "S = 2(10×10 + 10×1 + 10×1) = 240 cm2 = 0,024 m2; Δm = 500 mg; t = 30 ngày."
-      ],
-      "solution": "<p>S<sub>toàn phần</sub> = 2×(10×10 + 10×1 + 10×1) = 240 cm<sup>2</sup> = 0,024 m<sup>2</sup>.</p><p>Tốc độ ăn mòn = 500 / (0,024 × 30) = 694,44 ≈ <b>694 mg·m<sup>−2</sup>·ngày<sup>−1</sup></b>.</p>"
-    },
-    {
-      "id": "vdc21_q23",
-      "grade": "12",
-      "chapter": "Amine – Amino acid – Protein",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 24)",
-      "stem": "<p>Sản xuất bột ngọt (monosodium glutamate, C<sub>5</sub>H<sub>8</sub>NO<sub>4</sub>Na, M = 169, độ tinh khiết 99,5%) bằng cách trung hòa tinh thể glutamic acid (M = 147, chứa 80,33% acid) với NaOH, hiệu suất cả quá trình 90%. Để thu được 1 tấn bột ngọt cần m tấn tinh thể glutamic acid. Tính m. (Làm tròn đến hàng phần mười)</p>",
-      "answer": "1,2",
-      "tolerance": 0.05,
-      "unit": "tấn",
-      "traps": [
-        "Quên chia cho độ tinh khiết 80,33% của tinh thể glutamic acid."
-      ],
-      "hints": [
-        "n(MSG) = 0,995 / 169 Mmol ⇒ m = (0,995/169) × 147 / (0,90 × 0,8033)."
-      ],
-      "solution": "<p>n<sub>MSG</sub> = 0,995 / 169 Mmol ⇒ m<sub>tinh thể Glu</sub> = (0,995 / 169) × 147 / (0,90 × 0,8033) = 1,197 tấn ≈ <b>1,2 tấn</b>.</p>"
-    },
-    {
-      "id": "vdc21_q24",
-      "grade": "11",
-      "chapter": "Nitrogen – Sulfur",
-      "type": "sa",
-      "level": "VDC",
-      "category": "theory",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 25)",
-      "stem": "<p>Đồ thị bên đo nồng độ khí SO<sub>2</sub> trong 10 ngày tại hai vùng A và B (đều không có nhà máy công nghiệp đốt nhiên liệu hóa thạch). Cho các phát biểu:<br>(1) Vùng A có nhiều phương tiện giao thông hơn vùng B.<br>(2) Ngày thứ 6 tại vùng B có thể đã xảy ra cháy rừng.<br>(3) Trong suốt thời gian khảo sát, vùng A có nồng độ SO<sub>2</sub> trung bình cao hơn vùng B.<br>(4) Nguy cơ xuất hiện mưa acid ở vùng B lớn hơn vùng A.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.</p>",
-      "answer": "123",
-      "tolerance": 0.01,
-      "unit": "",
-      "traps": [
-        "Nhìn nhầm đường nét liền (Vùng A) với đường nét đứt (Vùng B)."
-      ],
-      "hints": [
-        "Đường vùng A luôn nằm cao hơn hẳn vùng B (100–250 µg/m³ so với ~50 µg/m³)."
-      ],
-      "solution": "<p>(1), (2), (3) đúng; (4) sai vì vùng A có nồng độ SO<sub>2</sub> cao hơn nên nguy cơ mưa acid lớn hơn. Đáp số: <b>123</b>.</p>",
-      "image": "images/vdc21_q24_so2_graph.webp"
-    },
-    {
-      "id": "vdc21_q25",
-      "grade": "12",
-      "chapter": "Ăn mòn kim loại",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 27)",
-      "stem": "<p>Nhúng miếng nhôm hình lập phương cạnh 0,2 cm vào dung dịch HNO<sub>3</sub> 3 M (25 °C) trong 360 giờ thấy khối lượng giảm 20,8 mg. Tốc độ ăn mòn CR (mm/năm) tính theo công thức CR = 87,6·m / (D·A·t) (m tính bằng mg, D = 2,7 g/cm<sup>3</sup>, A là diện tích toàn phần tính bằng cm<sup>2</sup>, t = 360 giờ). Cho các phát biểu:<br>(a) Tốc độ ăn mòn CR của nhôm trong HNO<sub>3</sub> 3 M là 7,81 mm/năm.<br>(b) Trong cùng điều kiện, CR của kẽm là 17,7 mm/năm nên kết luận được kẽm có tính khử mạnh hơn nhôm.<br>(c) Tốc độ ăn mòn của nhôm tăng nếu đun nóng dung dịch.<br>(d) Tốc độ ăn mòn của nhôm giảm nếu giảm nồng độ HNO<sub>3</sub> xuống 2 M.<br>Số phát biểu đúng là bao nhiêu?</p>",
-      "answer": "3",
-      "tolerance": 0.01,
-      "unit": "phát biểu",
-      "traps": [
-        "Tưởng (b) đúng: thực tế Al có tính khử mạnh hơn Zn nhưng có lớp màng oxide bảo vệ nên tốc độ ăn mòn chậm hơn."
-      ],
-      "hints": [
-        "A = 6 × 0,2^2 = 0,24 cm2 ⇒ CR = 87,6 × 20,8 / (2,7 × 0,24 × 360) = 7,81 mm/năm."
-      ],
-      "solution": "<p>(a) Đúng (CR = 7,81 mm/năm); (b) Sai (Al khử mạnh hơn Zn); (c) Đúng; (d) Đúng. Có <b>3</b> phát biểu đúng.</p>"
-    },
-    {
-      "id": "vdc21_q26",
-      "grade": "12",
-      "chapter": "Đại cương kim loại",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 29)",
-      "stem": "<p>Một nhà máy luyện thép từ 450 tấn quặng pyrite (96% FeS<sub>2</sub>) với hiệu suất cả quá trình 90% thu được thép thành phẩm chứa 98% Fe (D = 7,9 tấn/m<sup>3</sup>). Toàn bộ thép đúc được k tấm thép đặc kích thước 12 m × 2 m × 10 mm. Giá trị của k là bao nhiêu? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "98",
-      "tolerance": 1,
-      "unit": "tấm",
-      "traps": [
-        "Đổi sai chiều dày 10 mm = 0,01 m."
-      ],
-      "hints": [
-        "n(Fe) = (450×0,96/120) × 0,90 = 3,24 Mmol ⇒ m(thép) = 3,24×56/0,98 = 185,14 tấn; V(1 tấm) = 0,24 m3."
-      ],
-      "solution": "<p>n<sub>Fe</sub> = (450 × 0,96 / 120) × 90% = 3,24 Mmol ⇒ m<sub>thép</sub> = 3,24 × 56 / 0,98 = 185,143 tấn.</p><p>V<sub>thép</sub> = 185,143 / 7,9 = 23,436 m<sup>3</sup>; V<sub>1 tấm</sub> = 12 × 2 × 0,01 = 0,24 m<sup>3</sup> ⇒ k = 23,436 / 0,24 = 97,65 ≈ <b>98 tấm</b>.</p>"
-    },
-    {
-      "id": "vdc21_q27",
-      "grade": "12",
-      "chapter": "Carbohydrate & Hợp chất tự nhiên",
-      "type": "sa",
-      "level": "VDC",
-      "category": "calc",
-      "source": "Đồ thị – Thực tế Phần 2 (Câu 30)",
-      "stem": "<p>Thủy phân 1 phân tử rutin (C<sub>27</sub>H<sub>30</sub>O<sub>16</sub>, M = 610) với 2 phân tử nước thu được quercetin (C<sub>15</sub>H<sub>10</sub>O<sub>7</sub>, M = 302), glucose và rhamnose. Mỗi viên thuốc nặng 500 mg chứa 96,64% quercetin. Để sản xuất 1 triệu viên thuốc cần bao nhiêu kg bột hoa hòe (chứa 30,20% rutin, hiệu suất cả quá trình 80%)? (Làm tròn đến hàng đơn vị)</p>",
-      "answer": "4040",
-      "tolerance": 1,
-      "unit": "kg",
-      "traps": [
-        "Quên chia cho hàm lượng 30,20% rutin trong bột hoa hòe và hiệu suất 80%."
-      ],
-      "hints": [
-        "m(quercetin) = 483,2 kg ⇒ n = 1,6 kmol ⇒ n(rutin) = 2,0 kmol ⇒ m(rutin) = 1220 kg ⇒ chia 0,302."
-      ],
-      "solution": "<p>m<sub>quercetin</sub> = 10<sup>6</sup> × 0,5×10<sup>−3</sup> × 96,64% = 483,2 kg ⇒ n<sub>quercetin</sub> = 483,2 / 302 = 1,6 kmol.</p><p>n<sub>rutin cần</sub> = 1,6 / 0,80 = 2,0 kmol ⇒ m<sub>bột hoa hòe</sub> = (2,0 × 610) / 0,302 = 4 039,74 kg ≈ <b>4040 kg</b>.</p>"
-    }
-  ]
-}
+[
+  {
+    "id": "vdc21_q1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 1)",
+    "stem": "<p>Một bạn học sinh làm kem dưỡng da chứa 30% dầu dừa về khối lượng, đủ dùng trong 120 ngày (mỗi ngày dùng 50 gam kem). Tính khối lượng dầu dừa (gam) cần sử dụng. (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "1800",
+    "tolerance": 1,
+    "unit": "g",
+    "traps": [
+      "Quên nhân 30%."
+    ],
+    "hints": [
+      "m = 120 × 50 × 0,30."
+    ],
+    "solution": "<p>Tổng khối lượng kem = 120 × 50 = 6 000 g ⇒ m<sub>dầu dừa</sub> = 6 000 × 30% = <b>1800 g</b>.</p>"
+  },
+  {
+    "id": "vdc21_q2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 2)",
+    "stem": "<p>Một chai dịch truyền tĩnh mạch G-5 chứa 600 gam dung dịch glucose 5%. Biết 1 g glucose cung cấp 10 kJ năng lượng, chai dịch truyền trên cung cấp tối đa bao nhiêu kJ năng lượng? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "300",
+    "tolerance": 1,
+    "unit": "kJ",
+    "traps": [
+      "Lấy 600 g nhân thẳng 10 kJ mà quên nhân 5%."
+    ],
+    "hints": [
+      "m(glucose) = 600 × 5% = 30 g."
+    ],
+    "solution": "<p>m<sub>glucose</sub> = 600 × 5% = 30 g ⇒ E = 30 × 10 = <b>300 kJ</b>.</p>"
+  },
+  {
+    "id": "vdc21_q3",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 3)",
+    "stem": "<p>Tính lượng calcium (gam) hấp thụ vào cơ thể khi uống 200 g sữa bò, biết nồng độ calcium trong loại sữa này là 2% về khối lượng. (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "4",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Nhầm đơn vị gam sang miligam."
+    ],
+    "hints": [
+      "m(Ca) = 200 × 2%."
+    ],
+    "solution": "<p>m<sub>Ca</sub> = 200 × 2% = <b>4 g</b>.</p>"
+  },
+  {
+    "id": "vdc21_q4",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 4)",
+    "stem": "<p>Mỗi viên dầu cá “Now Ultra Omega-3 Fish Oil” (hộp 180 viên) chứa 500 mg EPA + 250 mg DHA. Một nghiên cứu theo dõi 1 100 người dùng liều 750 mg (EPA + DHA) mỗi ngày trong 4 năm (1 năm = 365 ngày). Biết cửa hàng không bán lẻ từng viên và mỗi người dùng riêng từng lọ, tổng số lọ tối thiểu cần mua là bao nhiêu?</p>",
+    "answer": "9900",
+    "tolerance": 1,
+    "unit": "lọ",
+    "traps": [
+      "Chia tổng số viên của 1100 người cho 180 rồi làm tròn một lần thay vì làm tròn lên số lọ cho TỪNG người (8,11 lọ → 9 lọ/người)."
+    ],
+    "hints": [
+      "Mỗi người cần 4 × 365 = 1 460 viên ⇒ 1460/180 = 8,11 ⇒ phải mua 9 lọ/người."
+    ],
+    "solution": "<p>Mỗi người uống 1 viên/ngày trong 4 × 365 = 1 460 ngày ⇒ số lọ mỗi người cần = ⌈1 460 / 180⌉ = 9 lọ.</p><p>Tổng số lọ cho 1 100 người = 9 × 1 100 = <b>9900 lọ</b>.</p>"
+  },
+  {
+    "id": "vdc21_q5",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 5)",
+    "stem": "<p>Một loại dầu cá có hàm lượng 180 mg EPA mỗi viên. Hỏi 1 000 lọ dầu cá (loại 60 viên/lọ) chứa bao nhiêu kg EPA? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "10,8",
+    "tolerance": 0.1,
+    "unit": "kg",
+    "traps": [
+      "Đổi sai từ mg sang kg (1 kg = 10^6 mg)."
+    ],
+    "hints": [
+      "1000 × 60 × 180 mg = 10,8×10^6 mg."
+    ],
+    "solution": "<p>m<sub>EPA</sub> = 1 000 × 60 × 180 × 10<sup>−6</sup> = <b>10,8 kg</b>.</p>"
+  },
+  {
+    "id": "vdc21_q6",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 6)",
+    "stem": "<p>Một đơn vị cồn (WHO) bằng 10 gam C<sub>2</sub>H<sub>5</sub>OH nguyên chất (D = 0,8 g/mL). Thể tích (mL) của loại bia 5° chứa đúng hai đơn vị cồn là bao nhiêu? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "500",
+    "tolerance": 1,
+    "unit": "mL",
+    "traps": [
+      "Nhân 0,8 thay vì chia 0,8 khi đổi gam sang mL."
+    ],
+    "hints": [
+      "2 đơn vị = 20 g ⇒ V(cồn) = 20/0,8 = 25 mL ⇒ V(bia) = 25 / 0,05."
+    ],
+    "solution": "<p>V<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 20 / 0,8 = 25 mL ⇒ V<sub>bia 5°</sub> = 25 / 5% = <b>500 mL</b>.</p>"
+  },
+  {
+    "id": "vdc21_q7",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 7)",
+    "stem": "<p>Trong 1 lít nước biển có 1 350 mg Mg. Từ 1 000 m<sup>3</sup> nước biển có thể điều chế được bao nhiêu kg Mg kim loại, biết hiệu suất cả quá trình là 70%? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "945",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Đổi sai 1 m3 = 1000 lít."
+    ],
+    "hints": [
+      "1000 m3 = 10^6 lít ⇒ m(Mg lý thuyết) = 1350 kg ⇒ × 0,70."
+    ],
+    "solution": "<p>1 000 m<sup>3</sup> = 10<sup>6</sup> L ⇒ m<sub>Mg</sub> = 10<sup>6</sup> × 1 350 × 10<sup>−6</sup> × 70% = <b>945 kg</b>.</p>"
+  },
+  {
+    "id": "vdc21_q8",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 8)",
+    "stem": "<p>Hàm lượng ion NO<sub>3</sub><sup>−</sup> trong nước mưa là 62 mg/L. Trong 1 giờ có 5 m<sup>3</sup> nước mưa rơi xuống một thửa ruộng. Khối lượng nguyên tố nitrogen (kg) mà thửa ruộng nhận được sau cơn mưa kéo dài 12 giờ là bao nhiêu? (Làm tròn đến hàng phần trăm)</p>",
+    "answer": "0,84",
+    "tolerance": 0.01,
+    "unit": "kg",
+    "traps": [
+      "Quên quy đổi từ khối lượng NO3− (M = 62) sang khối lượng nguyên tố N (M = 14)."
+    ],
+    "hints": [
+      "62 mg NO3−/L tương ứng 14 mg N/L; tổng V = 60 000 L."
+    ],
+    "solution": "<p>Tổng thể tích mưa = 5 × 12 × 1000 = 60 000 L. Trong 1 L nước mưa có 62 × (14/62) = 14 mg N.</p><p>m<sub>N</sub> = 60 000 × 14 × 10<sup>−6</sup> = <b>0,84 kg</b>.</p>"
+  },
+  {
+    "id": "vdc21_q9",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 9)",
+    "stem": "<p>Biết hemoglobin chứa 0,33% iron theo khối lượng và có phân tử khối là 67 878 amu. Số nguyên tử iron có trong một phân tử hemoglobin là bao nhiêu? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "4",
+    "tolerance": 0.1,
+    "unit": "nguyên tử",
+    "traps": [
+      "Chia cho 55,85 hay 56 đều ra đúng 4 nguyên tử."
+    ],
+    "hints": [
+      "Số nguyên tử Fe = (67878 × 0,33%) / 56."
+    ],
+    "solution": "<p>Số nguyên tử Fe = (67 878 × 0,33%) / 56 = 4,00 ≈ <b>4</b>.</p>"
+  },
+  {
+    "id": "vdc21_q10",
+    "grade": "10",
+    "chapter": "Tốc độ phản ứng",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 10)",
+    "stem": "<p>Khi hàm lượng oxygen trong xe ô tô đóng kín giảm từ 21% xuống còn 16% thể tích không khí, tốc độ hô hấp (v = k·C<sub>O<sub>2</sub></sub>) giảm đi bao nhiêu lần so với bình thường? (Làm tròn đến hàng phần trăm)</p>",
+    "answer": "1,31",
+    "tolerance": 0.01,
+    "unit": "lần",
+    "traps": [
+      "Lấy 16/21 thay vì 21/16."
+    ],
+    "hints": [
+      "v0 / v = 21 / 16."
+    ],
+    "solution": "<p>Tỉ số tốc độ: v<sub>0</sub> / v = 21 / 16 = 1,3125 ≈ <b>1,31 lần</b>.</p>"
+  },
+  {
+    "id": "vdc21_q11",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 11)",
+    "stem": "<p>Trung bình một điếu thuốc lá chứa 82,8 mg methanol. Nếu hiệu suất hấp thụ của cơ thể là 85%, khối lượng methanol (mg) cơ thể hấp thụ từ một điếu thuốc là bao nhiêu? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "70,4",
+    "tolerance": 0.1,
+    "unit": "mg",
+    "traps": [
+      "Chia 0,85 thay vì nhân 0,85."
+    ],
+    "hints": [
+      "82,8 × 0,85 = 70,38 mg."
+    ],
+    "solution": "<p>m<sub>hấp thụ</sub> = 82,8 × 85% = 70,38 mg ≈ <b>70,4 mg</b>.</p>"
+  },
+  {
+    "id": "vdc21_q12",
+    "grade": "11",
+    "chapter": "Hydrocarbon không no",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 12)",
+    "stem": "<p>Tính khối lượng khí ethylene (C<sub>2</sub>H<sub>4</sub>, gam) cần nạp vào phòng ủ chín trái cây có diện tích 50 m<sup>2</sup>, chiều cao 3 m để đạt nồng độ 120 ppm (theo thể tích) ở 25 °C, 1 bar (V<sub>m</sub> = 24,79 L/mol). (Làm tròn đến hàng phần mười)</p>",
+    "answer": "20,3",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Dùng Vm = 22,4 L/mol thay vì 24,79 L/mol ở đkc 25 °C, 1 bar."
+    ],
+    "hints": [
+      "V(phòng) = 150 m3 = 150 000 L ⇒ V(C2H4) = 18 L ⇒ n = 18/24,79."
+    ],
+    "solution": "<p>V<sub>phòng</sub> = 50 × 3 = 150 m<sup>3</sup> = 150 000 L ⇒ V<sub>C<sub>2</sub>H<sub>4</sub></sub> = 150 000 × 120×10<sup>−6</sup> = 18 L.</p><p>m<sub>C<sub>2</sub>H<sub>4</sub></sub> = (18 / 24,79) × 28 = 20,33 g ≈ <b>20,3 g</b>.</p>"
+  },
+  {
+    "id": "vdc21_q13",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 13)",
+    "stem": "<p>Mỗi viên thuốc Ritalin chứa 10 mg muối methylphenidate hydrochloride. Để sản xuất 2 000 hộp thuốc (loại 40 viên/hộp) cần tối thiểu bao nhiêu gam muối trên? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "800",
+    "tolerance": 1,
+    "unit": "g",
+    "traps": [
+      "Quên đổi mg sang gam."
+    ],
+    "hints": [
+      "2000 × 40 × 10 mg = 800 000 mg."
+    ],
+    "solution": "<p>m = 2 000 × 40 × 10×10<sup>−3</sup> = <b>800 g</b>.</p>"
+  },
+  {
+    "id": "vdc21_q14",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 14)",
+    "stem": "<p>Một hộ gia đình mua vôi sống khử chua cho thửa ruộng diện tích 720 m<sup>2</sup> với liều lượng 2 kg/100 m<sup>2</sup>, giá 20 nghìn đồng/kg. Hộ gia đình cần chi bao nhiêu nghìn đồng? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "288",
+    "tolerance": 1,
+    "unit": "nghìn đồng",
+    "traps": [
+      "Tính nhầm 720/100."
+    ],
+    "hints": [
+      "m(vôi) = 7,2 × 2 = 14,4 kg; tiền = 14,4 × 20."
+    ],
+    "solution": "<p>Khối lượng vôi = (720/100) × 2 = 14,4 kg ⇒ Chi phí = 14,4 × 20 = <b>288 nghìn đồng</b>.</p>"
+  },
+  {
+    "id": "vdc21_q15",
+    "grade": "11",
+    "chapter": "Alcohol – Aldehyde",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 15)",
+    "stem": "<p>Khi uống rượu bia, 90% lượng ethanol được hấp thụ và chuyển hóa thành acetaldehyde (CH<sub>3</sub>CHO) tại gan. Nếu một người uống 2 lon bia (mỗi lon 330 mL, độ cồn 5°, D<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 0,789 g/mL) thì khối lượng CH<sub>3</sub>CHO sinh ra tại gan là bao nhiêu gam? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "22,4",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Quên tỉ lệ M(CH3CHO)/M(C2H5OH) = 44/46."
+    ],
+    "hints": [
+      "m(ethanol) = 2 × 330 × 0,05 × 0,789 = 26,037 g; nhân 0,90 × (44/46)."
+    ],
+    "solution": "<p>m<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 2 × 330 × 5% × 0,789 = 26,037 g.</p><p>m<sub>CH<sub>3</sub>CHO</sub> = 26,037 × 90% × (44 / 46) = 22,41 g ≈ <b>22,4 g</b>.</p>"
+  },
+  {
+    "id": "vdc21_q16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 16)",
+    "stem": "<p>Thuốc chữa ghẻ DEP (diethyl phthalate, C<sub>6</sub>H<sub>4</sub>(COOC<sub>2</sub>H<sub>5</sub>)<sub>2</sub>, M = 222) được điều chế từ naphthalene (C<sub>10</sub>H<sub>8</sub>, M = 128) qua 2 giai đoạn với hiệu suất lần lượt 75% và 85% như sơ đồ bên. Biết mỗi lọ chứa 10 gam DEP, tính số lọ thuốc DEP tối đa sản xuất được từ 1 kg naphthalene. (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "110",
+    "tolerance": 1,
+    "unit": "lọ",
+    "traps": [
+      "Quên nhân cả hai hiệu suất 0,75 × 0,85."
+    ],
+    "hints": [
+      "n(DEP) = (1000/128) × 0,75 × 0,85 mol ⇒ m(DEP) = n × 222 g ⇒ chia 10."
+    ],
+    "solution": "<p>m<sub>DEP</sub> = (1 000 / 128) × 75% × 85% × 222 = 1 105,66 g ⇒ Số lọ tối đa = ⌊1 105,66 / 10⌋ = <b>110 lọ</b> (hoặc làm tròn 111).</p>",
+    "image": "images/vdc21_q16_dep.webp"
+  },
+  {
+    "id": "vdc21_q17",
+    "grade": "12",
+    "chapter": "Amine – Phenol",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 18)",
+    "stem": "<p>Cho sơ đồ tách hỗn hợp amine béo (RNH<sub>2</sub>) và phenol (ArOH) (đều không tan trong nước, tan trong diethyl ether) thành phần A và B như hình bên. Cho các phát biểu:<br>(1) Chất A là phenol.<br>(2) Diethyl ether được thêm vào cùng nước nhằm mục đích hòa tan HCl và NaOH.<br>(3) Quy trình tách trên dựa trên cơ sở của phương pháp kết tinh.<br>(4) Có thể áp dụng nguyên quy trình này để tách hỗn hợp tristearin và phenol.<br>Liệt kê các phát biểu <b>sai</b> theo thứ tự tăng dần.</p>",
+    "answer": "234",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Nhầm (4) đúng: cả tristearin và phenol đều không tan trong HCl nên cùng ở lại lớp ether, không tách được bằng bước thêm HCl."
+    ],
+    "hints": [
+      "Thêm HCl chuyển RNH2 thành muối RNH3+Cl− tan vào lớp nước, còn ArOH ở lớp ether ⇒ A là phenol."
+    ],
+    "solution": "<p>(1) Đúng; (2) Sai (ether hòa tan chất hữu cơ, nước hòa tan HCl/NaOH và muối); (3) Sai (phương pháp chiết lỏng–lỏng); (4) Sai (tristearin và phenol đều không phản ứng với HCl nên không tách được). Các phát biểu sai: <b>234</b>.</p>",
+    "image": "images/vdc21_q17_extract_amine.webp"
+  },
+  {
+    "id": "vdc21_q18",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 19)",
+    "stem": "<p>Thủy phân hoàn toàn 500 mg một loại protein chỉ thu được các amino acid: Ala (178 mg), Glu (44 mg), Cys (48 mg), Ser (105 mg), Asp (131 mg), Val (47 mg), Lys (44 mg). Xét các phát biểu:<br>(1) Có thể dựa vào tính chất điện di để tách riêng từng amino acid trên.<br>(2) Ở pH = 6, Lysine tồn tại chủ yếu ở dạng cation.<br>(3) Tỉ lệ số mol Ala : Ser trong hỗn hợp là 2 : 1.<br>(4) Nếu M<sub>protein</sub> = 50 000 amu thì 1 phân tử protein chứa 200 Ala, 30 Glu, 40 Cys, 100 Ser, 100 Asp, 40 Val và 20 Lys.<br>Liệt kê các phát biểu <b>sai</b> theo thứ tự tăng dần.</p>",
+    "answer": "4",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Không tính lại số mol Lys: 44 / 146 = 0,30 mmol ⇒ phải là 30 mắt xích Lys, không phải 20."
+    ],
+    "hints": [
+      "n(protein) = 500/50000 = 0,01 mmol; n(Lys) = 44/146 = 0,30 mmol ⇒ 30 mắt xích Lys."
+    ],
+    "solution": "<p>n<sub>protein</sub> = 0,01 mmol; n<sub>Ala</sub> = 2,0 mmol (200); n<sub>Ser</sub> = 1,0 mmol (100) ⇒ (3) đúng; n<sub>Lys</sub> = 44/146 ≈ 0,30 mmol ⇒ phải có <b>30</b> mắt xích Lys, nên (4) sai. Đáp số: <b>4</b>.</p>"
+  },
+  {
+    "id": "vdc21_q19",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 20)",
+    "stem": "<p>Bảng thành phần dinh dưỡng trong 100 g bột sữa Ensure Gold: Năng lượng 432 kcal; Chất đạm 17,33 g; Acid α-linolenic (omega-3) 0,30 g; Acid linoleic (omega-6) 2,60 g; Acid oleic (omega-9) 8,55 g; Carbohydrate 56,42 g. Biết omega-3 và omega-6 là acid béo thiết yếu, omega-9 là không thiết yếu. Cho các nhận định:<br>(1) Các acid béo trên đều không chứa liên kết C=C.<br>(2) Các acid béo trên đều có mạch carbon không phân nhánh.<br>(3) Omega-3 và omega-6 là acid béo thiết yếu nên không cần bổ sung qua ăn uống.<br>(4) Phân tử omega-9 có ít hơn một liên kết π so với phân tử omega-6.<br>(5) Năng lượng từ carbohydrate chiếm tỉ lệ lớn nhất trong sữa.<br>(6) Tổng năng lượng từ các acid béo chiếm tỉ lệ nhỏ nhất trong sữa.<br>Số nhận định đúng là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0.01,
+    "unit": "nhận định",
+    "traps": [
+      "Quên tính năng lượng đạm (17,33×4 ≈ 69 kcal) < năng lượng chất béo (11,45×9 ≈ 103 kcal) nên (6) sai!"
+    ],
+    "hints": [
+      "(2) Đúng; (4) Đúng (oleic 1 C=C, linoleic 2 C=C); (5) Đúng (56,42×4 = 225,7 kcal > 50%)."
+    ],
+    "solution": "<p>Các nhận định đúng là (2), (4), (5). Sai: (1) đều không no; (3) thiết yếu là BẮT BUỘC phải bổ sung; (6) năng lượng từ chất béo (~103 kcal) lớn hơn từ chất đạm (~69 kcal). Có <b>3</b> nhận định đúng.</p>"
+  },
+  {
+    "id": "vdc21_q20",
+    "grade": "11",
+    "chapter": "Cân bằng trong dung dịch nước",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 21)",
+    "stem": "<p>Bảng pH đất thích hợp: Bắp (5,7–7,5); Cà chua (6,0–7,0); Cải thảo (6,5–7,0); Hành tây (6,4–7,9); Cây chè (4,5–5,5); Thanh long (4,0–6,0); Lúa (5,5–6,5); Mía (5,0–8,0). Một vùng đất đo được pH = 4,52. Cho các phát biểu:<br>(1) Vùng đất trên phù hợp trồng cây chè và thanh long.<br>(2) Đất bị nhiễm chua, để trồng hành tây, cà chua, mía cần khử chua bằng vôi bột (CaO) hoặc tro thực vật.<br>(3) Để trồng cải thảo và hành tây tốt, cần bón nhiều NH<sub>4</sub>NO<sub>3</sub> qua nhiều vụ liên tiếp.<br>(4) Cải tạo đất cằn cỗi hiệu quả bằng phân hữu cơ (phân chuồng, phân trùn quế).<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.</p>",
+    "answer": "124",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Quên rằng NH4NO3 thủy phân tạo môi trường acid (làm đất càng chua hơn!)."
+    ],
+    "hints": [
+      "pH = 4,52 nằm trong khoảng của chè (4,5–5,5) và thanh long (4,0–6,0)."
+    ],
+    "solution": "<p>(1), (2), (4) đúng; (3) sai vì NH<sub>4</sub><sup>+</sup> thủy phân làm tăng độ chua của đất. Đáp số: <b>124</b>.</p>"
+  },
+  {
+    "id": "vdc21_q21",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 22)",
+    "stem": "<p>Một mẫu vật liệu làm huy chương vàng (gồm Au, Ag, Cu) nặng 5,000 gam cho vào dung dịch HNO<sub>3</sub> đặc, nóng dư, lọc rửa làm khô phần chất rắn không tan cân được 0,067 gam. Thêm HCl dư vào nước lọc thu được tối đa 6,144 gam kết tủa. Khối lượng đồng (gam) trong mẫu trên là bao nhiêu? (Làm tròn đến hàng phần trăm)</p>",
+    "answer": "0,31",
+    "tolerance": 0.01,
+    "unit": "g",
+    "traps": [
+      "Nhầm chất rắn không tan 0,067 g là Ag thay vì Au."
+    ],
+    "hints": [
+      "Rắn không tan là Au (0,067 g); kết tủa với HCl là AgCl (6,144 g ⇒ nAg = 6,144/143,5)."
+    ],
+    "solution": "<p>m<sub>Au</sub> = 0,067 g; n<sub>Ag</sub> = n<sub>AgCl</sub> = 6,144 / 143,5 = 0,042815 mol ⇒ m<sub>Ag</sub> = 4,624 g.</p><p>m<sub>Cu</sub> = 5,000 − 0,067 − 4,624 = 0,309 g ≈ <b>0,31 g</b>.</p>"
+  },
+  {
+    "id": "vdc21_q22",
+    "grade": "12",
+    "chapter": "Ăn mòn kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 23)",
+    "stem": "<p>Ngâm một tấm kim loại hình hộp chữ nhật kích thước 10 × 10 × 1 cm (nặng 50,0 gam, kê cao để ngập toàn bộ 6 mặt) trong dung dịch CH<sub>3</sub>COOH 1,00 M. Sau 30 ngày, khối lượng tấm kim loại còn 49,5 gam. Tính tốc độ ăn mòn theo đơn vị mg·m<sup>−2</sup>·ngày<sup>−1</sup>. (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "694",
+    "tolerance": 1,
+    "unit": "mg/(m²·ngày)",
+    "traps": [
+      "Chỉ tính diện tích 2 mặt lớn (200 cm2) mà quên 4 mặt cạnh bên (tổng S = 240 cm2 = 0,024 m2)."
+    ],
+    "hints": [
+      "S = 2(10×10 + 10×1 + 10×1) = 240 cm2 = 0,024 m2; Δm = 500 mg; t = 30 ngày."
+    ],
+    "solution": "<p>S<sub>toàn phần</sub> = 2×(10×10 + 10×1 + 10×1) = 240 cm<sup>2</sup> = 0,024 m<sup>2</sup>.</p><p>Tốc độ ăn mòn = 500 / (0,024 × 30) = 694,44 ≈ <b>694 mg·m<sup>−2</sup>·ngày<sup>−1</sup></b>.</p>"
+  },
+  {
+    "id": "vdc21_q23",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 24)",
+    "stem": "<p>Sản xuất bột ngọt (monosodium glutamate, C<sub>5</sub>H<sub>8</sub>NO<sub>4</sub>Na, M = 169, độ tinh khiết 99,5%) bằng cách trung hòa tinh thể glutamic acid (M = 147, chứa 80,33% acid) với NaOH, hiệu suất cả quá trình 90%. Để thu được 1 tấn bột ngọt cần m tấn tinh thể glutamic acid. Tính m. (Làm tròn đến hàng phần mười)</p>",
+    "answer": "1,2",
+    "tolerance": 0.05,
+    "unit": "tấn",
+    "traps": [
+      "Quên chia cho độ tinh khiết 80,33% của tinh thể glutamic acid."
+    ],
+    "hints": [
+      "n(MSG) = 0,995 / 169 Mmol ⇒ m = (0,995/169) × 147 / (0,90 × 0,8033)."
+    ],
+    "solution": "<p>n<sub>MSG</sub> = 0,995 / 169 Mmol ⇒ m<sub>tinh thể Glu</sub> = (0,995 / 169) × 147 / (0,90 × 0,8033) = 1,197 tấn ≈ <b>1,2 tấn</b>.</p>"
+  },
+  {
+    "id": "vdc21_q24",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 25)",
+    "stem": "<p>Đồ thị bên đo nồng độ khí SO<sub>2</sub> trong 10 ngày tại hai vùng A và B (đều không có nhà máy công nghiệp đốt nhiên liệu hóa thạch). Cho các phát biểu:<br>(1) Vùng A có nhiều phương tiện giao thông hơn vùng B.<br>(2) Ngày thứ 6 tại vùng B có thể đã xảy ra cháy rừng.<br>(3) Trong suốt thời gian khảo sát, vùng A có nồng độ SO<sub>2</sub> trung bình cao hơn vùng B.<br>(4) Nguy cơ xuất hiện mưa acid ở vùng B lớn hơn vùng A.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.</p>",
+    "answer": "123",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Nhìn nhầm đường nét liền (Vùng A) với đường nét đứt (Vùng B)."
+    ],
+    "hints": [
+      "Đường vùng A luôn nằm cao hơn hẳn vùng B (100–250 µg/m³ so với ~50 µg/m³)."
+    ],
+    "solution": "<p>(1), (2), (3) đúng; (4) sai vì vùng A có nồng độ SO<sub>2</sub> cao hơn nên nguy cơ mưa acid lớn hơn. Đáp số: <b>123</b>.</p>",
+    "image": "images/vdc21_q24_so2_graph.webp"
+  },
+  {
+    "id": "vdc21_q25",
+    "grade": "12",
+    "chapter": "Ăn mòn kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 27)",
+    "stem": "<p>Nhúng miếng nhôm hình lập phương cạnh 0,2 cm vào dung dịch HNO<sub>3</sub> 3 M (25 °C) trong 360 giờ thấy khối lượng giảm 20,8 mg. Tốc độ ăn mòn CR (mm/năm) tính theo công thức CR = 87,6·m / (D·A·t) (m tính bằng mg, D = 2,7 g/cm<sup>3</sup>, A là diện tích toàn phần tính bằng cm<sup>2</sup>, t = 360 giờ). Cho các phát biểu:<br>(a) Tốc độ ăn mòn CR của nhôm trong HNO<sub>3</sub> 3 M là 7,81 mm/năm.<br>(b) Trong cùng điều kiện, CR của kẽm là 17,7 mm/năm nên kết luận được kẽm có tính khử mạnh hơn nhôm.<br>(c) Tốc độ ăn mòn của nhôm tăng nếu đun nóng dung dịch.<br>(d) Tốc độ ăn mòn của nhôm giảm nếu giảm nồng độ HNO<sub>3</sub> xuống 2 M.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0.01,
+    "unit": "phát biểu",
+    "traps": [
+      "Tưởng (b) đúng: thực tế Al có tính khử mạnh hơn Zn nhưng có lớp màng oxide bảo vệ nên tốc độ ăn mòn chậm hơn."
+    ],
+    "hints": [
+      "A = 6 × 0,2^2 = 0,24 cm2 ⇒ CR = 87,6 × 20,8 / (2,7 × 0,24 × 360) = 7,81 mm/năm."
+    ],
+    "solution": "<p>(a) Đúng (CR = 7,81 mm/năm); (b) Sai (Al khử mạnh hơn Zn); (c) Đúng; (d) Đúng. Có <b>3</b> phát biểu đúng.</p>"
+  },
+  {
+    "id": "vdc21_q26",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 29)",
+    "stem": "<p>Một nhà máy luyện thép từ 450 tấn quặng pyrite (96% FeS<sub>2</sub>) với hiệu suất cả quá trình 90% thu được thép thành phẩm chứa 98% Fe (D = 7,9 tấn/m<sup>3</sup>). Toàn bộ thép đúc được k tấm thép đặc kích thước 12 m × 2 m × 10 mm. Giá trị của k là bao nhiêu? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "98",
+    "tolerance": 1,
+    "unit": "tấm",
+    "traps": [
+      "Đổi sai chiều dày 10 mm = 0,01 m."
+    ],
+    "hints": [
+      "n(Fe) = (450×0,96/120) × 0,90 = 3,24 Mmol ⇒ m(thép) = 3,24×56/0,98 = 185,14 tấn; V(1 tấm) = 0,24 m3."
+    ],
+    "solution": "<p>n<sub>Fe</sub> = (450 × 0,96 / 120) × 90% = 3,24 Mmol ⇒ m<sub>thép</sub> = 3,24 × 56 / 0,98 = 185,143 tấn.</p><p>V<sub>thép</sub> = 185,143 / 7,9 = 23,436 m<sup>3</sup>; V<sub>1 tấm</sub> = 12 × 2 × 0,01 = 0,24 m<sup>3</sup> ⇒ k = 23,436 / 0,24 = 97,65 ≈ <b>98 tấm</b>.</p>"
+  },
+  {
+    "id": "vdc21_q27",
+    "grade": "12",
+    "chapter": "Carbohydrate & Hợp chất tự nhiên",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 2 (Câu 30)",
+    "stem": "<p>Thủy phân 1 phân tử rutin (C<sub>27</sub>H<sub>30</sub>O<sub>16</sub>, M = 610) với 2 phân tử nước thu được quercetin (C<sub>15</sub>H<sub>10</sub>O<sub>7</sub>, M = 302), glucose và rhamnose. Mỗi viên thuốc nặng 500 mg chứa 96,64% quercetin. Để sản xuất 1 triệu viên thuốc cần bao nhiêu kg bột hoa hòe (chứa 30,20% rutin, hiệu suất cả quá trình 80%)? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "4040",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Quên chia cho hàm lượng 30,20% rutin trong bột hoa hòe và hiệu suất 80%."
+    ],
+    "hints": [
+      "m(quercetin) = 483,2 kg ⇒ n = 1,6 kmol ⇒ n(rutin) = 2,0 kmol ⇒ m(rutin) = 1220 kg ⇒ chia 0,302."
+    ],
+    "solution": "<p>m<sub>quercetin</sub> = 10<sup>6</sup> × 0,5×10<sup>−3</sup> × 96,64% = 483,2 kg ⇒ n<sub>quercetin</sub> = 483,2 / 302 = 1,6 kmol.</p><p>n<sub>rutin cần</sub> = 1,6 / 0,80 = 2,0 kmol ⇒ m<sub>bột hoa hòe</sub> = (2,0 × 610) / 0,302 = 4 039,74 kg ≈ <b>4040 kg</b>.</p>"
+  }
+]
