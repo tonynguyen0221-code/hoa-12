@@ -1,0 +1,37 @@
+name: Hoa12 Data & Syntax Check
+
+on:
+  push:
+    paths:
+      - 'data/**'
+      - 'app.js'
+      - 'exam-formatter.js'
+      - 'tools/hoa12_autofix.py'
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check JavaScript syntax
+        run: |
+          node --check exam-formatter.js
+          node --check app.js
+      - name: Run 26-rule Chemistry & Exam Layout Audit
+        run: python3 tools/hoa12_autofix.py --check --report
+      - name: Upload Audit Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hoa12-audit-report
+          path: tools/audit-report.html
