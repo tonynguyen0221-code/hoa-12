@@ -112,13 +112,14 @@
     async loadBank(bankMeta) {
       if (this.bankCache.has(bankMeta.id)) return this.bankCache.get(bankMeta.id);
       if (this.inFlight.has(bankMeta.id)) return this.inFlight.get(bankMeta.id);
-      const p = fetch(bankMeta.path)
+      const p = fetch(bankMeta.path, { cache: 'no-cache' })
         .then(res => {
           if (!res.ok) throw new Error(`Lỗi tải ${bankMeta.path} (${res.status})`);
           return res.json();
         })
-        .then(arr => {
-          if (!Array.isArray(arr)) throw new Error(`Dữ liệu ${bankMeta.id} không phải mảng`);
+        .then(raw => {
+          const arr = Array.isArray(raw) ? raw : (raw && Array.isArray(raw.questions) ? raw.questions : null);
+          if (!arr) throw new Error(`Dữ liệu ${bankMeta.id} không phải mảng`);
           this.bankCache.set(bankMeta.id, arr);
           this.inFlight.delete(bankMeta.id);
           return arr;

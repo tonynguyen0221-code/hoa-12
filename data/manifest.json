@@ -1,21 +1,21 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 1568,
-  "totalImages": 306,
+  "totalQuestions": 1690,
+  "totalImages": 366,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
       "title": "Nhiệt hóa học & Hydrocarbon",
       "group": "Chuyên đề Nhiệt & Hydrocarbon",
-      "count": 42,
+      "count": 45,
       "byType": {
         "sa": 20,
-        "mcq": 22
+        "mcq": 25
       },
       "byLevel": {
-        "Cơ bản": 22,
-        "Vận dụng": 16,
+        "Cơ bản": 23,
+        "Vận dụng": 18,
         "VDC": 4
       },
       "grades": [
@@ -31,7 +31,7 @@
         "Nhiệt hóa học – Bình gas"
       ],
       "path": "data/chuyen-de-nhiet-hydrocarbon.json",
-      "sizeKB": 52.3
+      "sizeKB": 63.4
     },
     {
       "id": "chuyen-de-pin-dien-hoa",
@@ -1574,7 +1574,83 @@
       ],
       "path": "data/vdc-23-do-thi-thuc-te-04.json",
       "sizeKB": 23.2
+    },
+    {
+      "id": "vdc-24-nitrogen-sulfur-oleum",
+      "title": "VDC 24: Nitrogen – Sulfur – Ammonia – Oleum",
+      "group": "Chuyên đề VDC",
+      "count": 42,
+      "byType": {
+        "mcq": 28,
+        "sa": 14
+      },
+      "byLevel": {
+        "Vận dụng": 28,
+        "Cơ bản": 13,
+        "VDC": 1
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng hóa học & pH",
+        "Nitrogen – Sulfur"
+      ],
+      "path": "data/vdc-24-nitrogen-sulfur-oleum.json",
+      "sizeKB": 56.4
+    },
+    {
+      "id": "vdc-25-tach-tinh-che-huu-co",
+      "title": "VDC 25: Tách và Tinh chế Chất hữu cơ",
+      "group": "Chuyên đề VDC",
+      "count": 29,
+      "byType": {
+        "mcq": 14,
+        "tf": 12,
+        "sa": 3
+      },
+      "byLevel": {
+        "Vận dụng": 17,
+        "Cơ bản": 11,
+        "VDC": 1
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Ester – Lipid",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/vdc-25-tach-tinh-che-huu-co.json",
+      "sizeKB": 51.1
+    },
+    {
+      "id": "vdc-26-pccc-phan-bon-co-che",
+      "title": "VDC 26: PCCC – Phân bón – Cơ chế phản ứng",
+      "group": "Chuyên đề VDC",
+      "count": 48,
+      "byType": {
+        "mcq": 48
+      },
+      "byLevel": {
+        "Vận dụng": 17,
+        "Cơ bản": 30,
+        "VDC": 1
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Cháy nổ & An toàn hóa học",
+        "Cơ chế phản ứng hữu cơ",
+        "Phân bón hóa học"
+      ],
+      "path": "data/vdc-26-pccc-phan-bon-co-che.json",
+      "sizeKB": 66.3
     }
   ],
-  "totalBanks": 52
+  "totalBanks": 55
 }
