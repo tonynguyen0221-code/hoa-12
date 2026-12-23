@@ -37,7 +37,7 @@
     ],
     "hints": [
       "Δ<sub>r</sub>H° = −985 − (−635 − 286) = −64 kJ/mol.",
-      "Q<sub>cần</sub> = 210 × 4,18 × 30 / 10⁰⁰ = 26,334 kJ."
+      "Q<sub>cần</sub> = 210 × 4,18 × 30 / 1000 = 26,334 kJ."
     ],
     "solution": "• Nhiệt lượng cần làm nóng cà phê: Q<sub>ích</sub> = 210 × 4,18 × (40 − 10) = 26 334 J = 26,334 kJ.<br>• Nhiệt lượng phản ứng phải tỏa ra (H = 80%): Q<sub>tỏa</sub> = 26,334 / 0,80 = 32,9175 kJ.<br>• Δ<sub>r</sub>H° = −985 − (−635 − 286) = −64 kJ/mol ⇒ n<sub>CaO</sub> = 32,9175 / 64 = 0,5143 mol.<br>• m<sub>CaO</sub> = 0,5143 × 56 = 28,80 ≈ <b>29 g</b>."
   },
@@ -71,7 +71,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Methane hydrate hay còn được gọi là methane clathrate, có công thức (CH₄)x(H₂O)y. Đây là hợp chất kết tinh, có khả năng cung cấp nhu cầu khi đốt có giá trị và được tìm thấy với trữ lượng lớn ở đây hồ Baikal, Nga. Đốt cháy hoàn toàn một mẫu methane hydrate đã nêu trong bình kín với lượng dư oxygen. Sau khi làm nguội thu được 27,9 gam nước và khi lắc với nước vôi dư, tạo ra 20 gam kết tủa CaCO₃. Cho các phát biểu sau:\n1. Methane hydrate thuộc nhóm carbohydrate. 2. Giá trị của tỉ lệ x: y trong mẫu methane hydrate đã nếu là xấp xỉ 0,17. 3. Với ước tính 6,67·10¹¹ kg methane hydrate ở đáy hồ Baikal thì thể tích methane thu được nếu chúng thoát ra hết ở điều kiện chuẩn là khoảng 8·10¹³ m3. 4. Nếu mẫu methane hydrate trên có khối lượng mol là 956 g/mol và khối lượng riêng là 0,95 g/cm3 thì thể tích của khối tinh thể methane hydrate dưới đáy hồ Baikal là khoảng 2·10¹¹ m3. Liệt kê phát biểu sai theo thứ tự tăng dần",
+    "stem": "Methane hydrate hay còn được gọi là methane clathrate, có công thức (CH₄)x(H₂O)y. Đây là hợp chất kết tinh, có khả năng cung cấp nhu cầu khi đốt có giá trị và được tìm thấy với trữ lượng lớn ở đây hồ Baikal, Nga. Đốt cháy hoàn toàn một mẫu methane hydrate đã nêu trong bình kín với lượng dư oxygen. Sau khi làm nguội thu được 27,9 gam nước và khi lắc với nước vôi dư, tạo ra 20 gam kết tủa CaCO₃. Cho các phát biểu sau:\n1. Methane hydrate thuộc nhóm carbohydrate. 2. Giá trị của tỉ lệ x: y trong mẫu methane hydrate đã nếu là xấp xỉ 0,17. 3. Với ước tính 6,67·10¹¹ kg methane hydrate ở đáy hồ Baikal thì thể tích methane thu được nếu chúng thoát ra hết ở điều kiện chuẩn là khoảng 8·10¹³ m³. 4. Nếu mẫu methane hydrate trên có khối lượng mol là 956 g/mol và khối lượng riêng là 0,95 g/cm³ thì thể tích của khối tinh thể methane hydrate dưới đáy hồ Baikal là khoảng 2·10¹¹ m³. Liệt kê phát biểu sai theo thứ tự tăng dần",
     "answer": "134",
     "tolerance": 0,
     "unit": "",
@@ -92,7 +92,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Cho rằng sự hòa tan của muối NH₄NO₃ vào trong nước gồm hai giai đoạn:\n– Giai đoạn 1: Tinh thể NH₄NO₃ bị phá vỡ thành các ion, các ion được khuếch tán trong dung môi nước. – Giai đoạn 2: Sự kết hợp giữa các ion và nước để tạo thành dung dịch đồng nhất (quá trình hydrate hóa). Quá trình hòa tan này làm cho nước thay đổi nhiệt độ. Cho 56,56 gam muối NH₄NO₃ vào 1 000 gam nước ở 25 °C. Biết năng lượng phân li thành các ion của NH₄NO₃ là +646 kJ/mol, tổng năng lượng hydration của hai ion N H +4 và N O −3 là -621 kJ/mol, nhiệt dung riêng của dung dịch (nhiệt lượng cần cung cấp để tăng nhiệt độ của 1 gam dung dịch lên 1 °C) là 4,184 J/g.K. Sau quá trình hòa tan, nhiệt độ của dung dịch là a oC. Giá trị của a là bao nhiêu (làm tròn kết quả đến hàng đơn vị)?",
+    "stem": "Cho rằng sự hòa tan của muối NH₄NO₃ vào trong nước gồm hai giai đoạn:\n– Giai đoạn 1: Tinh thể NH₄NO₃ bị phá vỡ thành các ion, các ion được khuếch tán trong dung môi nước. – Giai đoạn 2: Sự kết hợp giữa các ion và nước để tạo thành dung dịch đồng nhất (quá trình hydrate hóa). Quá trình hòa tan này làm cho nước thay đổi nhiệt độ. Cho 56,56 gam muối NH₄NO₃ vào 1 000 gam nước ở 25 °C. Biết năng lượng phân li thành các ion của NH₄NO₃ là +646 kJ/mol, tổng năng lượng hydration của hai ion NH₄⁺ và NO₃⁻ là -621 kJ/mol, nhiệt dung riêng của dung dịch (nhiệt lượng cần cung cấp để tăng nhiệt độ của 1 gam dung dịch lên 1 °C) là 4,184 J/g.K. Sau quá trình hòa tan, nhiệt độ của dung dịch là a °C. Giá trị của a là bao nhiêu (làm tròn kết quả đến hàng đơn vị)?",
     "answer": "21",
     "tolerance": 0,
     "unit": "°C",
@@ -144,7 +144,7 @@
     ],
     "hints": [
       "Δ<sub>r</sub>H° = −1366,8 kJ/mol; n<sub>ethanol pư</sub> = 5 × 0,60 = 3 mol.",
-      "t = (3 × 1366,8·10⁰⁰) / (15 × 3600)."
+      "t = (3 × 1366,8·1000) / (15 × 3600)."
     ],
     "solution": "• Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−285,8) − (−277,6) = −1366,8 kJ/mol.<br>• n<sub>ethanol pư</sub> = (230 / 46) × 60% = 3,0 mol ⇒ A = 3,0 × 1366,8·1000 = 4 100 400 J.<br>• Tổng công suất P = 5 × 3 = 15 W ⇒ t = 4 100 400 / (15 × 3600) = 75,93 ≈ <b>76 giờ</b>."
   },
@@ -207,7 +207,7 @@
     ],
     "hints": [
       "Q = m·c·ΔT = 20 × 4,184 × 9,6 = 803,33 J.",
-      "a = Q / (n<sub>NaOH</sub> × 10⁰⁰)."
+      "a = Q / (n<sub>NaOH</sub> × 1000)."
     ],
     "solution": "• n<sub>NaOH</sub> = 0,750 / 40 = 0,01875 mol; ΔT = 34,6 − 25,0 = 9,6 °C.<br>• Nhiệt lượng nước thu vào: Q = 20,0 × 4,184 × 9,6 = 803,33 J = 0,80333 kJ.<br>• a = 0,80333 / 0,01875 = 42,84 ≈ <b>43 kJ/mol</b> (nếu tính theo m<sub>dd</sub> = 20,75 g thì a ≈ 44 kJ/mol)."
   },

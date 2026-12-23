@@ -545,7 +545,7 @@
         "label": "c",
         "text": "Lên men 250 L dung dịch A 12° (d của A nguyên chất = 0,80 g/mL) thu được dung dịch chứa D 5,04% thì hiệu suất quá trình lên men là 41%.",
         "ans": false,
-        "trap": "n(EtOH) = 250×0,12·10⁰⁰×0,8/46 = 521,74 mol. Nếu m_dd ≈ 250 kg ⇒ n(CH₃COOH) = 210 mol ⇒ H = 40,25% (nếu m_dd = 244 kg ⇒ H = 39,28%), KHÔNG phải 41%!"
+        "trap": "n(EtOH) = 250×0,12·1000×0,8/46 = 521,74 mol. Nếu m_dd ≈ 250 kg ⇒ n(CH₃COOH) = 210 mol ⇒ H = 40,25% (nếu m_dd = 244 kg ⇒ H = 39,28%), KHÔNG phải 41%!"
       },
       {
         "label": "d",

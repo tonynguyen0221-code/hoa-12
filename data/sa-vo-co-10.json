@@ -115,7 +115,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Thủy tinh loại thông thường được dùng làm cửa kính, chai,.. ,. Thủy tinh loại này được sản xuất bằng cách nấu chảy một hỗn hợp có thành phần chính gồm cát trắng (chứa SiO ), đá vôi (CaCO ) và soda khan 2 3 (Na CO )ở 1400 °C, Khi đó, sẽ tạo ra một hỗn hợp các muối nóng chảy có công thức 2 3 N a O × C a O × 6 S i O , để nguội sẽ được thủy tinh rắn theo phương trình phản ứng:\n6 S i O\n+ C a C O\n+ N a C O —(t°)→ N a O .C a O . 6 S i O\n+ 2 C O Từ 1,06 tấn soda khan, cát và đá vôi được lấy theo đúng tỉ lệ thích hợp thì sản xuất được bao nhiêu tấn thủy tinh trên, biết hiệu suất của quá trình phản ứng là 90% (Không làm tròn khi tính toán và kết quả cuối cùng làm tròn đến hàng phần mười).",
+    "stem": "Thủy tinh loại thông thường được dùng làm cửa kính, chai, lọ,... Thủy tinh loại này được sản xuất bằng cách nấu chảy một hỗn hợp có thành phần chính gồm cát trắng (chứa SiO₂), đá vôi (CaCO₃) và soda khan (Na₂CO₃) ở 1400 °C. Khi đó, sẽ tạo ra một hỗn hợp các muối nóng chảy có công thức Na₂O·CaO·6SiO₂, để nguội sẽ được thủy tinh rắn theo phương trình phản ứng:\n6SiO₂ + CaCO₃ + Na₂CO₃ —(t°)→ Na₂O·CaO·6SiO₂ + 2CO₂\nTừ 1,06 tấn soda khan, cát và đá vôi được lấy theo đúng tỉ lệ thích hợp thì sản xuất được bao nhiêu tấn thủy tinh trên, biết hiệu suất của quá trình phản ứng là 90%? (Không làm tròn khi tính toán và kết quả cuối cùng làm tròn đến hàng phần mười).",
     "answer": "4.3",
     "tolerance": 0.1,
     "unit": "tấn",
@@ -170,7 +170,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Trong nông nghiệp, ammonium sulfate được sử dụng làm phân bón gọi là đạm một lá. Để sản xuất ammonium sulfate trong công nghiệp người ta tiến hành quy trình từ nguyên liệu NH₃, CO₂ và CaSO₄·2H₂O theo 2 giai đoạn như sau:\n- Giai đoạn 1: Hấp thụ khí NH₃ vào bể chứa nước và sục khí CO₂ ở áp suất cao, thu được (NH₄)₂CO₃ với hiệu suất chuyển hóa của NH₃ là 95% theo phương trình sau: 2NH₃ + CO₂ + H₂O → (NH₄)₂CO₃\n- Giai đoạn 2: Cho thạch cao CaSO₄·2H₂O dư vào dung dịch (NH₄)₂CO₃ thu được (NH₄)₂CO₃ với hiệu suất 93% theo phản ứng: (NH₄)₂CO₃ + CaSO₄·2H₂O → (NH₄)₂SO₄ + CaCO₃ + 2H₂O Tách lấy phần dung dịch, làm bay hơi nước thu được tinh thể (NH₄)₂SO₄. Muốn điều chế được 7 tấn (NH₄)₂SO₄ thì cần dùng x m3 khí NH₃ (đkc). Giá trị của x là bao nhiêu (làm tròn đến hàng đơn vị)",
+    "stem": "Trong nông nghiệp, ammonium sulfate được sử dụng làm phân bón gọi là đạm một lá. Để sản xuất ammonium sulfate trong công nghiệp người ta tiến hành quy trình từ nguyên liệu NH₃, CO₂ và CaSO₄·2H₂O theo 2 giai đoạn như sau:\n- Giai đoạn 1: Hấp thụ khí NH₃ vào bể chứa nước và sục khí CO₂ ở áp suất cao, thu được (NH₄)₂CO₃ với hiệu suất chuyển hóa của NH₃ là 95% theo phương trình sau: 2NH₃ + CO₂ + H₂O → (NH₄)₂CO₃\n- Giai đoạn 2: Cho thạch cao CaSO₄·2H₂O dư vào dung dịch (NH₄)₂CO₃ thu được (NH₄)₂CO₃ với hiệu suất 93% theo phản ứng: (NH₄)₂CO₃ + CaSO₄·2H₂O → (NH₄)₂SO₄ + CaCO₃ + 2H₂O Tách lấy phần dung dịch, làm bay hơi nước thu được tinh thể (NH₄)₂SO₄. Muốn điều chế được 7 tấn (NH₄)₂SO₄ thì cần dùng x m³ khí NH₃ (đkc). Giá trị của x là bao nhiêu (làm tròn đến hàng đơn vị)",
     "answer": "2976",
     "tolerance": 1,
     "unit": "m³",
@@ -552,7 +552,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U: hiệu điện thế (V), I: cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm3.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
+    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U: hiệu điện thế (V), I: cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm³.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
     "answer": "5.35",
     "tolerance": 0.01,
     "unit": "tấn",
@@ -774,7 +774,7 @@
     "unit": "mg/L",
     "traps": [],
     "hints": [
-      "1 km² = 10⁶ m²; lượng mưa 600 mm = 0,6 m; 1 m³ = 10⁰⁰ L."
+      "1 km² = 10⁶ m²; lượng mưa 600 mm = 0,6 m; 1 m³ = 1000 L."
     ],
     "solution": "<p>Thể tích nước mưa: V = (65 300 × 10<sup>6</sup> m<sup>2</sup>) × 0,6 m = 3,918 × 10<sup>10</sup> m<sup>3</sup> = 3,918 × 10<sup>13</sup> L.</p><p>m<sub>H₂SO₄</sub> = (96 000 / 64) × 98 = 147 000 tấn = 1,47 × 10<sup>14</sup> mg.</p><p>x = (1,47 × 10<sup>14</sup>) / (3,918 × 10<sup>13</sup>) = 3,7519 ≈ <b>3,75 mg/L</b>.</p><p><b>Đáp số: 3.75</b></p>"
   },
@@ -804,7 +804,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Mạ chromium được sử dụng nhiều trong công nghiệp nhằm mục đích bảo vệ kim loại. Để mạ chromium người ta chuyển vật cần mạ vào dung dịch K₂Cr₂O₇ và gắn vật cần mạ với cực âm của dòng điện một chiều có hiệu điện thế 110V. Nếu vật cần mạ có diện tích bề mặt là 10 m² và muốn lớp mạ chromium có độ dày là 10 μm thì điện năng mà bình điện phân tiêu thụ bằng bao nhiêu kWh? (kết quả lấy số nguyên đến hàng đơn vị). Biết rằng:\n– MCr = 52; khối lượng riêng của Cr là 7,2 g/cm3 và hiệu suất điện phân là 100%; 1 kWh = 3,6.106J; 1 μm = 10 – 6m. – q = It = n .F ; F = 96500 C/mol. e – Công của dòng điện là: A = UIt.",
+    "stem": "Mạ chromium được sử dụng nhiều trong công nghiệp nhằm mục đích bảo vệ kim loại. Để mạ chromium người ta chuyển vật cần mạ vào dung dịch K₂Cr₂O₇ và gắn vật cần mạ với cực âm của dòng điện một chiều có hiệu điện thế 110 V. Nếu vật cần mạ có diện tích bề mặt là 10 m² và muốn lớp mạ chromium có độ dày là 10 μm thì điện năng mà bình điện phân tiêu thụ bằng bao nhiêu kWh? (kết quả lấy số nguyên đến hàng đơn vị). Biết rằng:\n– M(Cr) = 52; khối lượng riêng của Cr là 7,2 g/cm³ và hiệu suất điện phân là 100%; 1 kWh = 3,6·10⁶ J; 1 μm = 10⁻⁶ m.\n– q = It = n<sub>e</sub>·F; F = 96500 C/mol.\n– Công của dòng điện là: A = UIt.",
     "answer": "245",
     "tolerance": 1,
     "unit": "kWh",

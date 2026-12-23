@@ -18,9 +18,9 @@
       },
       {
         "label": "b",
-        "text": "Biểu thức tính toán hàm lượng vaniline là: %m<sub>vaniline</sub> = [0,200 × (V<sub>tb2</sub> − V<sub>tb1</sub>) / 20] × (500 / 10⁰⁰) × (152 / 5,0500) × 100%.",
+        "text": "Biểu thức tính toán hàm lượng vaniline là: %m<sub>vaniline</sub> = [0,200 × (V<sub>tb2</sub> − V<sub>tb1</sub>) / 20] × (500 / 1000) × (152 / 5,0500) × 100%.",
         "ans": true,
-        "trap": "Công thức chuẩn xác: đổi mL sang L (chia 10⁰⁰), nhân tỉ lệ bình định mức (500/20), nhân M<sub>vaniline</sub> = 152 (C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>) rồi chia khối lượng mẫu 5,0500 g."
+        "trap": "Công thức chuẩn xác: đổi mL sang L (chia 1000), nhân tỉ lệ bình định mức (500/20), nhân M<sub>vaniline</sub> = 152 (C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>) rồi chia khối lượng mẫu 5,0500 g."
       },
       {
         "label": "c",
@@ -315,7 +315,7 @@
         "label": "d",
         "text": "Khi cho từ từ dung dịch KSCN vào dung dịch ở quá trình (3) thì dung dịch này sẽ có màu đỏ.",
         "ans": false,
-        "trap": "Phức [Fe(OH<sub>2</sub>)<sub>5</sub>F]<sup>2+</sup> bền hơn rất nhiều (K<sub>C</sub> lớn hơn >10⁰⁰ lần) nên SCN<sup>-</sup> không đẩy được F<sup>-</sup> ra khỏi phức để tạo màu đỏ (ngược lại, thêm KF vào phức đỏ sẽ làm mất màu đỏ)."
+        "trap": "Phức [Fe(OH<sub>2</sub>)<sub>5</sub>F]<sup>2+</sup> bền hơn rất nhiều (K<sub>C</sub> lớn hơn >1000 lần) nên SCN<sup>-</sup> không đẩy được F<sup>-</sup> ra khỏi phức để tạo màu đỏ (ngược lại, thêm KF vào phức đỏ sẽ làm mất màu đỏ)."
       }
     ],
     "hints": [
@@ -1126,7 +1126,7 @@
         "label": "d",
         "text": "Để sản xuất 10 nghìn hộp thuốc, mỗi hộp chứa 325 viên Tylenol 500 mg (hiệu suất cả quá trình 75%) cần 1564 kg p-aminophenol (làm tròn đến hàng đơn vị).",
         "ans": true,
-        "trap": "m<sub>Tylenol</sub> = 10⁰⁰⁰ × 325 × 0,5 g = 1625 kg; M<sub>Tylenol</sub> = 151; M<sub>p-aminophenol</sub> = 109 ⇒ m = (1625/151) × 109 / 0,75 = 1564,02 ≈ 1564 kg."
+        "trap": "m<sub>Tylenol</sub> = 10000 × 325 × 0,5 g = 1625 kg; M<sub>Tylenol</sub> = 151; M<sub>p-aminophenol</sub> = 109 ⇒ m = (1625/151) × 109 / 0,75 = 1564,02 ≈ 1564 kg."
       }
     ],
     "hints": [
@@ -1425,7 +1425,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 03",
-    "stem": "Thuốc mỡ xoa bóp Salymet hỗ trợ điều trị các triệu chứng như nhức mỏi do vận động, sưng đau, tê thấp. Thành phần trong Salymet có chứa một hợp chất hữu cơ X. Bằng phương pháp phân tích nguyên tố, xác định được thành phần các nguyên tố của hợp chất X chứa 63,16% carbon, 5,26% hydrogen về khối lượng, còn lại là ôxygen. Phổ IR của X ngoài vùng hấp thụ với peak đặc trưng của liên kết C=O (số sóng 1750 - 1735 cm-1), liên kết C-O (số sóng 1300 - 1000 cm-1) còn có peak đặc trưng của liên kết O-H (số sóng 3600 - 3200 cm-1). Dựa vào phổ khối (MS), xác định được phân tử khối của X là 152 amu. Hợp chất X được điều chế bằng phản ứng giữa một alcohol Y và một hợp chất hữu cơ Z. (biết rằng Z là hợp chất tạp chức có chứa vòng benzene). Có các phát biểu sau:",
+    "stem": "Thuốc mỡ xoa bóp Salymet hỗ trợ điều trị các triệu chứng như nhức mỏi do vận động, sưng đau, tê thấp. Thành phần trong Salymet có chứa một hợp chất hữu cơ X. Bằng phương pháp phân tích nguyên tố, xác định được thành phần các nguyên tố của hợp chất X chứa 63,16% carbon, 5,26% hydrogen về khối lượng, còn lại là ôxygen. Phổ IR của X ngoài vùng hấp thụ với peak đặc trưng của liên kết C=O (số sóng 1750 - 1735 cm⁻¹), liên kết C-O (số sóng 1300 - 1000 cm⁻¹) còn có peak đặc trưng của liên kết O-H (số sóng 3600 - 3200 cm⁻¹). Dựa vào phổ khối (MS), xác định được phân tử khối của X là 152 amu. Hợp chất X được điều chế bằng phản ứng giữa một alcohol Y và một hợp chất hữu cơ Z. (biết rằng Z là hợp chất tạp chức có chứa vòng benzene). Có các phát biểu sau:",
     "statements": [
       {
         "label": "a",
@@ -1483,7 +1483,7 @@
         "label": "c",
         "text": "Liều tiêu chuẩn giảm đau thắt ngực là 0,60 mg; nếu toàn bộ lượng thuốc này phân hủy ở điều kiện chuẩn thì năng lượng giải phóng là 4,1 J (làm tròn đến hàng phần mười).",
         "ans": true,
-        "trap": "Q = (0,60×10<sup>-3</sup> / 227) × 1541,4·10⁰⁰ = 4,074 J ≈ 4,1 J."
+        "trap": "Q = (0,60×10<sup>-3</sup> / 227) × 1541,4·1000 = 4,074 J ≈ 4,1 J."
       },
       {
         "label": "d",

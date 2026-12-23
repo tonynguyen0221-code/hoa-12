@@ -659,7 +659,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Bài tập trắc nghiệm bổ sung về Kim loại chuyển tiếp",
-    "stem": "<p>Đồ thị khối lượng riêng của các nguyên tố kim loại chu kì 4 (từ nhóm IA đến IB) Khối lượng riêng (g/cm³) (g/cm3) K Ca Sc Ti V Cr Mn Fe Co Ni Cu 0.89 1.54 4.5 7.2 7.3 7.9 8.9 8.9 Dựa vào đồ thị, nhận định nào đúng trong các nhận định sau:</p>",
+    "stem": "<p>Đồ thị khối lượng riêng của các nguyên tố kim loại chu kì 4 (từ nhóm IA đến IB) Khối lượng riêng (g/cm³) (g/cm³) K Ca Sc Ti V Cr Mn Fe Co Ni Cu 0.89 1.54 4.5 7.2 7.3 7.9 8.9 8.9 Dựa vào đồ thị, nhận định nào đúng trong các nhận định sau:</p>",
     "options": [
       "A. Kim loại họ s có khối lượng riêng gần bằng kim loại chuyển tiếp.",
       "B. Kim loại họ s có khối lượng riêng lớn hơn kim loại chuyển tiếp.",
@@ -871,7 +871,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Bài tập trắc nghiệm bổ sung về Kim loại chuyển tiếp",
-    "stem": "<p>Kim loại nào sau đây thể hiện hai hóa trị khi tác dụng với dung dịch HCl và khí Cl<sub>2</sub> (toC)</p>",
+    "stem": "<p>Kim loại nào sau đây thể hiện hai hóa trị khi tác dụng với dung dịch HCl và khí Cl<sub>2</sub> (t °C)</p>",
     "options": [
       "A. Nhôm",
       "B. Sắt",
@@ -1042,25 +1042,25 @@
     "stem": "<p>Xét các phát biểu về đặc điểm của nguyên tố kim loại chuyển tiếp dãy thứ nhất:</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Có các electron hoá trị phân bố cả trên phân lớp 3 d và phân lớp 4 s .",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Từ 21Sc đến 29 Cu , số electron trong phân lớp d có xu hướng tăng dần (trừ trường hợp ngoại lệ).",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Thể hiện nhiều số oxi hoá dương hoặc âm trong các hợp chất.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Tạo nên nhiều cation và anion có điện tích khác nhau.",
         "ans": true,
         "trap": ""
@@ -1082,25 +1082,25 @@
     "stem": "<p>Ở trạng thái cơ bản, nguyên tử Cr có cấu hình electron là [Ar]₃d54s1</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Nguyên tố chromium thuộc chu kì 4, nhóm VIB trong bảng tuần hoàn.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Chromium là kim loại nhẹ, có nhiệt độ nóng chảy thấp.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Chromium là kim loại chuyển tiếp dãy thứ nhất.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Nguyên tử chromium có số oxi hóa cao nhất là +3 trong các hợp chất.",
         "ans": false,
         "trap": ""
@@ -1122,25 +1122,25 @@
     "stem": "<p>Copper là nguyên tố thứ 29 trong bảng tuần hoàn hóa học. Copper là một kim loại có tính dẻo, khả năng dẫn nhiệt và dẫn điện tốt.</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Nguyên tử Cu có cấu hình electron là [Ar]₃d94s2.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Copper có khả năng dẫn điện tốt nên được sử dụng làm dây dẫn điện trong gia đình.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Nguyên tử copper thường có số oxi hoá là +1 và +2.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Cation Cu<sup>2+</sup> có màu nâu đỏ",
         "ans": false,
         "trap": ""
@@ -1162,25 +1162,25 @@
     "stem": "<p>Xét các phát biểu về tính chất vật lí của kim loại chuyển tiếp thứ nhất.</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Các kim loại chuyển tiếp thường có khối lượng riêng lớn, cứng và khó nóng chảy.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Tất cả các kim loại chuyển tiếp dãy thứ nhất có khả năng dẫn điện cao.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Hợp chất của các kim loại chuyển tiếp dãy thứ nhất thường không có màu.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Kim loại chuyển tiếp dãy thứ nhất có nhiệt độ nóng chảy cao hơn so với potassium",
         "ans": true,
         "trap": ""
@@ -1202,25 +1202,25 @@
     "stem": "<p>Ở điều kiện thường, tinh thể K và tinh thể Cr đều có cấu trúc lập phương tâm khối. Một số thông số của K và Cr:</p><table><thead><tr><th>Tính chất</th><th>K</th><th>Cr</th></tr></thead><tbody><tr><td>Bán kính nguyên tử (pm)</td><td>227</td><td>128</td></tr><tr><td>Nhiệt độ nóng chảy (°C)</td><td>63,3</td><td>1900</td></tr><tr><td>Khối lượng riêng (g/cm³)</td><td>0,862</td><td>7,19</td></tr><tr><td>Độ cứng (kim cương = 10)</td><td>0,5</td><td>8,5</td></tr></tbody></table>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Tinh thể Cr có liên kết kim loại mạnh hơn tinh thể K.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Trong cùng một đơn vị thể tích thì khối lượng kim loại trong tinh thể Cr và K bằng nhau.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Nguyên tử Cr có bán kính nhỏ hơn nguyên tử K vì nguyên tử Cr có số lớp electron ít hơn.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "K là kim loại nhẹ và Cr là kim loại nặng.",
         "ans": true,
         "trap": ""
@@ -1242,25 +1242,25 @@
     "stem": "<p>Từ kết quả phân tích phổ phát xạ nguyên tử của chromium (Z = 24) dẫn đến nhận định rằng nguyên từ này phải có 6 electron độc thân.</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Nếu nguyên tử chromium có 6 electron độc thân thì nguyên tử này chứa 6 ô orbital nguyên từ mà trong mỗi ô này chỉ có 1 electron.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Theo các quy ước về viết cấu hình electron thì cấu hình electron của nguyên tử chromium là [Ar]₃ d 3 4 s1 4p1 .",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Cấu hình electron của nguyên tử là [Ar]₃ d5 4 s1 sẽ phù hợp với nhận định từ phổ phát xạ của nguyên tử chromium.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Cấu hình electron của nguyên tử phải luôn phù hợp với các quy ước về viết cấu hình electron.",
         "ans": false,
         "trap": ""
@@ -1282,25 +1282,25 @@
     "stem": "<p>Theo IUPAC, nguyên tố chuyển tiếp là những nguyên tố có phân lớp d chưa được xếp (hoặc điền) đầy electron ở trạng thái nguyên tử hoặc ở trạng thái ion.</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Calcium không phải là nguyên tố chuyển tiếp do không có phân lớp d trong cấu hình electron của nguyên tử.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Nguyên tố có Z = 30 là nguyên tố chuyển tiếp.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Nguyên tố có Z = 29 không phải là nguyên tố chuyển tiếp.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Nguyên tố chuyển tiếp có tính kim loại nên còn được gọi là nguyên tố kim loại chuyển tiếp.",
         "ans": true,
         "trap": ""
@@ -1322,25 +1322,25 @@
     "stem": "<p>Cho các thông tin sau (biết Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) màu cam, Cr<sup>3+</sup>(aq) màu xanh lá cây):</p><table><thead><tr><th>Cặp oxi hóa – khử</th><th>Thế điện cực chuẩn (V)</th></tr></thead><tbody><tr><td>Fe<sup>3+</sup>/Fe<sup>2+</sup></td><td>+0,77</td></tr><tr><td>Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14H<sup>+</sup> / 2Cr<sup>3+</sup> + 7H<sub>2</sub>O</td><td>+1,33</td></tr><tr><td>MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> / Mn<sup>2+</sup> + 4H<sub>2</sub>O</td><td>+1,53</td></tr></tbody></table>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Trong môi trường acid, anion Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> (từ sự phân li của muối potassium dichromate, K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) có tính oxi hoá mạnh hơn anion MnO<sub>4</sub><sup>−</sup> (từ sự phân li của muối KMnO<sub>4</sub>).",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Chuẩn độ được Fe<sup>2+</sup> trong dung dịch gồm Fe<sup>2+</sup>, SO<sub>4</sub><sup>2−</sup> và H<sup>+</sup> bằng dung dịch chứa chất chuẩn là KMnO<sub>4</sub>.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Không chuẩn độ được Fe<sup>2+</sup> trong dung dịch gồm Fe<sup>2+</sup>, SO<sub>4</sub><sup>2−</sup> và H<sup>+</sup> bằng dung dịch chứa chất chuẩn là K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Có diễn ra phản ứng oxi hoá - khử theo phương trình hoá học sau: 6Fe<sup>3+</sup>(aq) + 2Cr<sup>3+</sup>(aq) + 7H<sub>2</sub>O(l) → 6Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> (aq) + 14H<sup>+</sup>(aq)",
         "ans": false,
         "trap": ""
@@ -1362,25 +1362,25 @@
     "stem": "<p>Hoà tan 0, 422 g mẫu khoáng vật của sắt trong dung dịch sulfuric acid dư, sao cho tất cả lượng sắt có trong quặng đều chuyển thành Fe<sup>2+</sup> , thu được dung dịch A . Chuẩn độ Fe<sup>2+</sup> trong dung dịch A bằng chất chuẩn là dung dịch thuốc tím KMnO<sub>4</sub> 0,04 M. Khi đã sử dụng 23,50 mL thì phản ứng vừa qua điểm tương đương.</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Nếu chỉ có Fe<sup>2+</sup> trong dung dịch A tác dụng được với thuốc tím thì việc chuẩn độ dung dịch A sẽ giúp xác định được lượng nguyên tố sắt trong mẫu khoáng vật. Từ đó tính được % (theo khối lượng) của nguyên tố sắt có trong mẫu khoáng vật là 60,26 %.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Trong quá trình chuẩn độ trên, cần nhỏ từ từ dung dịch thuốc tím từ burette vào bình tam giác chứa dung dịch A .",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Cần thêm chất chỉ thị phù hợp vào bình tam giác chứa dung dịch A để xác định được thời điểm kết thúc quá trình chuẩn độ.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Cần lặp lại thí nghiệm chuẩn độ 2 lần để bảo đảm tính chính xác của kết quả.",
         "ans": true,
         "trap": ""
@@ -1402,25 +1402,25 @@
     "stem": "<p>Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ FeSO₄ trong dung dịch. Giả thuyết của nhóm học sinh là: “Khi để lâu, nồng độ FeSO<sub>4</sub> trong dung dịch giảm.” Nhóm học sinh chuẩn bị 250,0 mL dung dịch FeSO<sub>4</sub> (nồng độ khoảng 0,1 M) đựng trong bình kín (dán nhãn bình là Y) và tiến hành các thí nghiệm ở hai thời điểm khác nhau như sau: - Ngày thứ nhất: Bước 1: Lấy 10,00 mL dung dịch trong bình Y cho vào bình tam giác rồi thêm tiếp 5 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M. Bước 2: Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO<sub>4</sub> 2,20·10⁻² M đến khi xuất hiện màu hồng nhạt (bền trong khoảng 20 giây) thì dừng. Ghi lại thể tích dung dịch KMnO<sub>4</sub> đã dùng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 10,70 mL. Nồng độ của Fe(II) xác định được là C₁ M. - Ngày thứ tám: Xác định lại hàm lượng Fe(II) của dung dịch chứa trong bình Y theo các bước tương tự như ngày thứ nhất. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 9,92 mL. Nồng độ của Fe(II) xác định được là C₂ M. Nồng độ dung dịch KMnO<sub>4</sub> như nhau trong các thí nghiệm chuẩn độ. Sự thay đổi nồng độ của Fe(II) (q%) được tính theo công thức: q% = [(C₁ − C₂) / C₁] × 100%</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Khi chuẩn độ, dung dịch KMnO₄ được nhỏ trực tiếp vào bình tam giác từ dụng cụ kí hiệu là (B) được minh họa ở Hình 1.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Giá trị của q là 7,9. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười.)",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Giá trị của C₂ là 0,109. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần nghìn.)",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Kết quả thu được từ các thí nghiệm phù hợp với giả thuyết ban đầu của nhóm học sinh.",
         "ans": true,
         "trap": ""
@@ -1443,25 +1443,25 @@
     "stem": "<p>Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ FeSO<sub>4</sub> trong dung dịch. Giả thuyết của nhóm học sinh là: “Khi để lâu, nồng độ FeSO<sub>4</sub> trong dung dịch giảm”. Nhóm học sinh chuẩn bị 250,0 mL dung dịch FeSO<sub>4</sub> (nồng độ khoảng 0,1 M) dựng trong bình kín (dán nhãn bình là Y) và tiến hành các thí nghiệm ở hai thời điểm khác nhau như sau: - Ngày thứ nhất: + Bước 1: Lấy 10,00 mL dung dịch trong bình Y cho vào bình tam giác rồi thêm tiếp 5 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M. + Bước 2: Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO<sub>4</sub> 2,20·10⁻² M đến khi xuất hiện màu hồng nhạt (bền trong khoảng 20 giây) thì dừng. Ghi lại thể tích dung dịch KMnO<sub>4</sub> đã dùng. + Lặp lại thí nghiệm chuẩn độ thêm 2 lần. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 10,70 mL. Nồng độ của Fe(II) xác định được là C₁ M. - Ngày thứ tám: +Xác định lại hàm lượng Fe(II) của dung dịch chứa trong bình Y theo các bước tương tự như ngày thứ nhất. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 9,92 mL. Nồng độ của Fe(II) xác định được là C₂ M. + Nồng độ dung dịch KMnO<sub>4</sub> như nhau trong các thí nghiệm chuẩn độ. Sự thay đổi nồng độ của Fe(II) được tính theo công thức: q% = [(C₁ − C₂) / C₁] × 100%</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Giá trị của q là 0,7. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười).",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Giá trị của C₁ là 0,118. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười).",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Kết quả thu được từ các thí nghiệm phù hợp với giả thuyết ban đầu của nhóm học sinh.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Khi chuẩn độ, dung dịch KMnO<sub>4</sub> được nhỏ trực tiếp vào bình tam giác từ dụng cụ kí hiệu là (B) được minh họa ở Hình 1.",
         "ans": false,
         "trap": ""
@@ -1484,25 +1484,25 @@
     "stem": "<p>Tinh thể Cu có cấu trúc lập phương tâm mặt với cạnh của hình lập phương là 361 pm như mô tả trong hình vẽ bên ( biết Cu = 63,54amu, 1amu=1,66·10⁻²⁴ g)</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Bán kính của nguyên tử Cu là 128pm",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Tổng số nguyên tử Cu có trong một hình lập phương trên bằng 6",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
-        "text": "Khối lượng riêng của tinh thể Cu là 8,96g/cm3",
+        "label": "c",
+        "text": "Khối lượng riêng của tinh thể Cu là 8,96g/cm³",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Các quả cầu Cu chiếm 74% thể tích trong tinh thể.",
         "ans": true,
         "trap": ""

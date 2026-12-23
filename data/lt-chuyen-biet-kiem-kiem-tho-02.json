@@ -952,7 +952,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Kim Loại Kiềm – Kiềm Thổ (Số 02)",
-    "stem": "<p>Cho các phản ứng sau theo đúng tỉ lệ mol: t (1) X ⎯⎯ → Y + CO<sub>2</sub> o (2) Y + H<sub>2</sub>O (3) T + Z Z R + X + H<sub>2</sub>O. (4) 2T + Z Q + X + 2H<sub>2</sub>O Các chất R, Q thỏa mãn sơ đồ trên lần lượt là</p>",
+    "stem": "Cho các phản ứng sau theo đúng tỉ lệ mol:\n(1) X —(t°)→ Y + CO₂\n(2) Y + H₂O → Z\n(3) T + Z → R + X + H₂O\n(4) 2T + Z → Q + X + 2H₂O\nCác chất R, Q thỏa mãn sơ đồ trên lần lượt là",
     "options": [
       "A. KOH, K<sub>2</sub>CO<sub>3</sub>.",
       "B. Ba(OH)<sub>2</sub>, KHCO<sub>3</sub>.",
@@ -976,25 +976,25 @@
     "stem": "<p>Trong bảng hệ thống tuần hoàn, sodium (IA) và magnesium (IIA) đứng kề nhau trong một chu kỳ. Thế điện cực chuẩn của cặp Mg<sup>2+</sup>/Mg bằng –2,356 V, của cặp Na<sup>+</sup>/Na bằng –2,710 V.</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Mg và Na là các kim loại có tính khử mạnh.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Mg có tính khử mạnh hơn Na.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Mg và Na đều phản ứng mãnh liệt với nước ở điều kiện thường.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Ion Mg<sup>2+</sup> có tính oxi hóa mạnh hơn ion Na<sup>+</sup>.",
         "ans": true,
         "trap": ""
@@ -1016,25 +1016,25 @@
     "stem": "<p>Nhóm IIA gồm các nguyên tố: beryllium (Be), magnesium (Mg), calcium (Ca), strontium (Sr), barium (Ba) và radium (Ra). Nhận định khi nói về kim loại nhóm IIA:</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Tính khử của kim loại tăng khi bán kính nguyên tử tăng.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Tính oxi hóa của ion kim loại tăng khi bán kính nguyên tử tăng.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Nhiệt độ nóng chảy của kim loại giảm khi bán kính nguyên tử tăng.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Độ tan của các hydroxide kim loại nhóm IIA tăng dần từ Be(OH)<sub>2</sub> đến Ba(OH)<sub>2</sub>.",
         "ans": true,
         "trap": ""
@@ -1056,25 +1056,25 @@
     "stem": "<p>Các muối carbonate của kim loại nhóm IIA đều bị phân hủy bởi nhiệt. Xét phản ứng nhiệt phân: MCO<sub>3</sub> → MO + CO<sub>2</sub> + H<sub>2</sub>O ∆rH<sub>2</sub>98. Cho biết: Muối MgCO<sub>3</sub>(s) CaCO<sub>3</sub>(s) SrCO<sub>3</sub>(s) BaCO<sub>3</sub>(s) ∆rH<sub>2</sub>98 (KJ) 100,7 179,2 234,6 271,5 Nhiệt độ bắt đầu xảy ra phản ứng nhiệt phân (sắp xếp ngẫu nhiên) các muối carbonate là 882°C; 1360°C; 542°C; 1155°C.</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Độ bền nhiệt của các muối tăng dần từ MgCO<sub>3</sub> đến BaCO<sub>3</sub>.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Các phản ứng nhiệt phân ở trên đều là phản ứng toả nhiệt.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Ở nhiệt độ 1155°C, phản ứng nhiệt phân SrCO<sub>3</sub> bắt đầu xảy ra.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Trong quá trình nung vôi xảy ra phản ứng nhiệt phân CaCO<sub>3</sub>.",
         "ans": true,
         "trap": ""
@@ -1096,25 +1096,25 @@
     "stem": "Một học sinh khi về quê, đã sử dụng nước giếng khoan chưa qua xử lý để rửa mặt thì có cảm giác xà phòng tạo ít bọt, da có cảm giác nhớt,... bạn học sinh dự đoán nước có độ cứng cao, nên đã tiến hành phân tích theo các bước như sau:\n- Bước 1: Lấy mẫu nước từ giếng khoan, đong chính xác 50 mL mẫu nước cho vào bình tam giác, thêm tiếp 1 mL dung dịch đệm (để duy trì pH =10) và 3 giọt chất chỉ thị “Eriochrome Black T”.\n- Bước 2: Cho dung dịch chứa muối của EDTA nồng độ 0,01 M (được ký hiệu là H Y 2 − , là một chất có thể tạo hợp chất bền với ion Ca²⁺,Mg²⁺) vào burette. Phản ứng trong chuẩn độ trên như sau: (M là ký hiệu cho Ca, Mg) M²⁺ (aq) + H₂Y₂- (aq) → MY2- (aq) + 2H⁺ (aq) (không màu) (không màu) (không màu)\n- Bước 3: tiến hành chuẩn độ mẫu, khi màu của dung dịch đòi mẫu (bến) thì ghi nhận thể tích. Lặp lại thí nghiệm 3 lần thì có kết quả như sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 Thể tích dung dịch EDTA 17,5 17,6 17,5 (mL) Biết: – Chất chỉ thị “Eriochrome Black T” ở trạng thái tự do có màu xanh da trời, còn khi cho vào dung dịch có chứa ion Ca²⁺ hoặc Mg²⁺ thì sẽ tạo một phức có màu đỏ rượu vang. – Độ cứng của nước theo Cơ quan Khảo sát Địa chất Hoa Kỳ được đo bằng mg CaCO₃/L (đây là hàm lượng CaCO₃ quy đổi, ví dụ: nước có tổng nồng độ ion Ca²⁺ , Mg²⁺ là 2 mmol/L thì có độ cứng là 200 mgCaCO3/L) và được chia thành các mức như sau:\nMức độ Mềm Hơi cứng Cứng Rất cứng cứng mg 0 – 60 61 – 120 121– 180 > 180 CaCO₃/L",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Nước cứng vĩnh cửu có chứa các ion: Ca<sup>2+</sup>, Mg<sup>2+</sup>, HCO<sub>3</sub><sup>−</sup>, Cl<sup>−</sup>, SO<sub>4</sub><sup>2−</sup>.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Nước cứng được phân làm ba loại: nước có tính cứng tạm thời, nước có tính cứng vĩnh cửu và nước có tính cứng toàn phần.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Na<sub>2</sub>CO<sub>3</sub> có khả năng làm mềm được nước có tính cứng vĩnh cửu.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Đun nước cứng lâu ngày trong ấm nước xuất hiện một lớp cặn. Để loại bỏ lớp cặn lâu ngày người ta có thể dùng dung dịch muối ăn.",
         "ans": false,
         "trap": ""
@@ -1136,25 +1136,25 @@
     "stem": "<p>Trong công nghiệp, kim loại magnesium (Mg) được sản xuất từ carnalite (công thức hóa học là KCl.MgCl<sub>2</sub>.6H<sub>2</sub>O) bằng phương pháp điện phân nóng chảy. Trước khi điện phân, carnalite được nung nóng để loại bỏ bớt hơi nước. Khi điện phân nóng chảy, KCl có tác dụng hạ nhiệt độ nóng chảy của MgCl<sub>2</sub> giúp giảm chi phí sản xuất. Sơ đồ thiết bị mô tả quá trình điện phân như sau:</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Bằng phương pháp trên, từ 1,0 tấn carnalite (chỉ chứa KCl.MgCl<sub>2</sub>.6H<sub>2</sub>O) thu được 82 kg kim loại magnesium khi hiệu suất của quá trình sản xuất đạt 95% (kết quả làm tròn đến hàng đơn vị).",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Khối lượng riêng của kim loại Mg nóng chảy thấp hơn so với hỗn hợp MgCl<sub>2</sub>, KCl nóng chảy.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Khí trơ được sử dụng trong quá trình điện phân trên là khí oxygen.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Nếu sử dụng điện cực dương bằng sắt, điện cực đó sẽ bị phá hủy do hiện tượng ăn mòn hóa học.",
         "ans": true,
         "trap": ""
@@ -1177,25 +1177,25 @@
     "stem": "<p>Các dung dịch không màu: sodium carbonate, nước vôi trong và ammonium sulfate được kí hiệu ngẫu nhiên là X, Y, Z. Một số kết quả thí nghiệm được ghi ở bảng sau: Mẫu thử Thuốc thử Hiện tượng X Dung dịch Ba(OH)<sub>2</sub> dư Có kết tủa trắng và có khí mùi khai Z Sục khí CO<sub>2</sub> tới dư Có kết tủa trắng rồi tan hoàn toàn</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Trộn Y với Z tạo thành kết tủa trắng.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Cho dung dịch Ba(OH)<sub>2</sub> vào X hoặc Y đều thu được kết tủa trắng.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "X và Y đều có môi trường trung tính.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Sục khí CO<sub>2</sub> dư vào Y hoặc Z đều thu được muối hydrogencarbonate.",
         "ans": true,
         "trap": ""
@@ -1217,25 +1217,25 @@
     "stem": "<p>Một nhóm học sinh tiến hành thí nghiệm với giả thuyết: \"Độ tan của CaSO<sub>4</sub> tăng khi tăng nhiệt độ\" như sau: Bước 1: Lấy vào 4 bình riêng biệt mỗi bình 100 mL nước cất, đặt mỗi bình ờ Nhiệt độ Độ tan của ° ° ° ° (°C) CaSO<sub>4</sub> các mức nhiệt độ khác nhau (cụ thể: 20 C, 40 C,60 C,80 C ). Thêm vào mỗi (g/100mL bình lượng dư CaSO<sub>4</sub> .2H 2O(3gam) , khuấy đều trong 15-20 phút để đạt cân nước) bằng (đảm bảo vẫn còn chất rắn dư). Duy trì nhiệt độ ổn định ít nhất 10 phút 0,285 trước khi lọc. Bước 2: Lọc nhanh dung dịch bão hòa trong khi vẫn giữ ở nhiệt độ ổn định như 0,168 ban đầu. Thu lấy phần dung dịch lọc. Bước 3: Lấy 25 mL dung dịch đã lọc và làm bay hơi hết nước rồi cân phần chất 0,162 khan rắn còn lại. Tính độ tan theo đơn vị gam chất tan trong 100 mL nước (xem 0,155 thể tích thay đổi không đáng kể trong quá trình hòa tan). Kết quả như bảng bên:</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Học sinh lọc dung dịch bão hòa trong điều kiện giữ nhiệt độ ổn định với mục đích tránh kết tinh muối làm sai lệch kết quả.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Từ kết quả cho thấy giả thuyết ban đầu của học sinh là đúng.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "c)",
-        "text": "Ở 40oC, khối lượng chất rắn thu được ở bước 3 là 0,168 gam.",
+        "label": "c",
+        "text": "Ở 40 °C, khối lượng chất rắn thu được ở bước 3 là 0,168 gam.",
         "ans": false,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Mục đích của thí nghiệm là khảo sát sự thay đổi độ tan của CaSO<sub>4</sub> theo nhiệt độ.",
         "ans": true,
         "trap": ""
@@ -1257,25 +1257,25 @@
     "stem": "<p>Hình bên dưới mô tả cấu tạo của hệ thống làm mềm nước cứng theo nguyên lý trao đổi ion. Trong đó, hạt nhựa trong bình chứa hạt làm mềm có nhóm chức –SO<sub>3</sub>Na.</p>",
     "statements": [
       {
-        "label": "a)",
+        "label": "a",
         "text": "Trong quá trình xử lý, ion Ca²⁺ và Mg²⁺ được giữ lại trong bồn làm mềm, còn Na⁺ từ hạt nhựa sẽ đi ra ngoài cùng nước mềm.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "b)",
+        "label": "b",
         "text": "Sau một thời gian hoạt động, cột lọc chứa nhựa trao đổi ion cần được tái sinh bằng dung dịch NaCl để thay thế các ion Ca²⁺, Mg²⁺ đã bám vào nhựa.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "c)",
+        "label": "c",
         "text": "Hệ thống làm mềm nước cứng hoạt động nhờ vào quá trình trao đổi ion giữa Na⁺ trong hạt nhựa và Ca²⁺, Mg²⁺ trong nước.",
         "ans": true,
         "trap": ""
       },
       {
-        "label": "d)",
+        "label": "d",
         "text": "Quá trình trao đổi ion chỉ loại bỏ tính cứng tạm thời của nước.",
         "ans": false,
         "trap": ""

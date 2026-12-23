@@ -388,7 +388,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 28",
-    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U: hiệu điện thế (V), I: cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm3.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
+    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U: hiệu điện thế (V), I: cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm³.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
     "statements": [
       {
         "label": "a",
@@ -410,7 +410,7 @@
       },
       {
         "label": "d",
-        "text": "Một cuộn giấy tráng nhôm 2 bề mặt (25 cm × 5 m, dày 10⁻³ mm). Sản xuất 10⁰⁰⁰ cuộn (H = 80%, D(Al) = 2,7 g/cm³) cần 0,26 tấn quặng bauxite chứa 63,75% Al₂O₃.",
+        "text": "Một cuộn giấy tráng nhôm 2 bề mặt (25 cm × 5 m, dày 10⁻³ mm). Sản xuất 10000 cuộn (H = 80%, D(Al) = 2,7 g/cm³) cần 0,26 tấn quặng bauxite chứa 63,75% Al₂O₃.",
         "ans": false,
         "trap": "Tính chính xác ra đúng 0,25 tấn, không phải 0,26 tấn."
       }
@@ -581,7 +581,7 @@
       "Xác định đúng 2 monomer: glutaric acid HOOC-(CH₂)₃-COOH (M = 132) và neopentyl glycol HO-CH₂-C(CH₃)₂-CH₂-OH (M = 104)."
     ],
     "hints": [
-      "M(mắt xích) = 132 + 104 - 36 = 200 ⇒ m(acid) = (10⁰⁰ / 200) × 132 / 0,80."
+      "M(mắt xích) = 132 + 104 - 36 = 200 ⇒ m(acid) = (1000 / 200) × 132 / 0,80."
     ],
     "solution": "Hai monomer là HOOC-(CH₂)₃-COOH (M = 132) và HO-CH₂-C(CH₃)₂-CH₂-OH (M = 104).\nM(mắt xích X) = 132 + 104 - 2×18 = 200.\nKhối lượng monomer có M lớn hơn (132): m = (1000 / 200) × 132 / 0,80 = 825 kg.",
     "image": "images/b12_th28_sa2.webp"

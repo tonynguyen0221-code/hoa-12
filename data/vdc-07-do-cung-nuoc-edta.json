@@ -117,7 +117,7 @@
       "Quên nhân 2 L ở nhận định (4) (243,8 mg chỉ là lượng cho 1 L nước X)"
     ],
     "hints": [
-      "Trong Y: [Ca<sup>2+</sup>] = 0,88 mmol/L; [Mg<sup>2+</sup>] = (10,⁸ − 8,8)×0,01/0,1 = 0,20 mmol/L.",
+      "Trong Y: [Ca<sup>2+</sup>] = 0,88 mmol/L; [Mg<sup>2+</sup>] = (10,8 − 8,8)×0,01/0,1 = 0,20 mmol/L.",
       "Lượng Ca<sup>2+</sup> giảm = (2,2 − 0,88)/2,2 = 60% (&lt; 80%)."
     ],
     "solution": "• (1) <b>Đúng</b>: [Ca<sup>2+</sup>]<sub>Y</sub> = (8,8 × 0,01) / 100·1000 = 0,88 mmol/L.<br>• (2) <b>Sai</b>: [Mg<sup>2+</sup>]<sub>Y</sub> = (10,8 − 8,8) × 0,01 / 0,1 = 0,20 mmol/L (bằng 0,20, không lớn hơn).<br>• (3) <b>Đúng</b>: Chỉ thay thế 60% Ca<sup>2+</sup> và Mg<sup>2+</sup> chỉ tăng 0,10 mmol/L (không đúng quảng cáo 80%).<br>• (4) <b>Sai</b>: 2 L nước X có 4,6 mmol M<sup>2+</sup> ⇒ cần 4,6 × 106 = 487,6 mg Na<sub>2</sub>CO<sub>3</sub> (≠ 243,8 mg).<br>⇒ Có <b>2</b> nhận định đúng (1 và 3).",
@@ -131,7 +131,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 07",
-    "stem": "Một hồ chứa nước thải sinh hoạt có thể tích 4000 m³ bị nhiễm ammonium (NH+)với nồng độ 3 0 m g / L gây hiện tượng phú dưỡng. Theo quy chuẩn về nước thải sinh hoạt hàm lượng. N H +4 không được vượt quá 5 m g / L , thì nước trong hồ trên không đủ điều kiện cho phép. Để giảm hàm lượng N H +4 trong hồ, người ta thực hiện 2 bước sau:\nBước 1: Dùng nước vôi trong để chuyển hóa N H +4 thành khí NH₃ ; hiệu suất quá trình theo N H +4 là 86,2%.\nBước 2: Sử dụng khí chlorine để oxi hóa NH₃ thành N₂; hiệu suất quá trình theo NH₃ là 85%. Cho các phát biểu sau:\n(1) Có thể quan sát được hiện tượng phú dưỡng thông qua sự xuất hiện dày đặc của tảo xanh trong nước.\n(2) Khối lượng khí chlorine đã dùng trong bước (2) xấp xỉ 520,2kg.\n(3) Nước từ hồ trên, sau xử lý có nồng độ N H +4 vẫn không đạt quy chuẩn về nước thải sinh hoạt.\n(4) Ở bước 1, khi tác dụng với nước vôi trong, ammonium ( N H +4 ) thể hiện tính khử. Liệt kê các phát biểu đúng theo thứ tự tăng dần.(Ví dụ: 123, 134, 23,…)",
+    "stem": "Một hồ chứa nước thải sinh hoạt có thể tích 4000 m³ bị nhiễm ammonium (NH+)với nồng độ 3 0 m g / L gây hiện tượng phú dưỡng. Theo quy chuẩn về nước thải sinh hoạt hàm lượng. NH₄⁺ không được vượt quá 5 mg/L , thì nước trong hồ trên không đủ điều kiện cho phép. Để giảm hàm lượng NH₄⁺ trong hồ, người ta thực hiện 2 bước sau:\nBước 1: Dùng nước vôi trong để chuyển hóa NH₄⁺ thành khí NH₃ ; hiệu suất quá trình theo NH₄⁺ là 86,2%.\nBước 2: Sử dụng khí chlorine để oxi hóa NH₃ thành N₂; hiệu suất quá trình theo NH₃ là 85%. Cho các phát biểu sau:\n(1) Có thể quan sát được hiện tượng phú dưỡng thông qua sự xuất hiện dày đặc của tảo xanh trong nước.\n(2) Khối lượng khí chlorine đã dùng trong bước (2) xấp xỉ 520,2kg.\n(3) Nước từ hồ trên, sau xử lý có nồng độ NH₄⁺ vẫn không đạt quy chuẩn về nước thải sinh hoạt.\n(4) Ở bước 1, khi tác dụng với nước vôi trong, ammonium ( NH₄⁺ ) thể hiện tính khử. Liệt kê các phát biểu đúng theo thứ tự tăng dần.(Ví dụ: 123, 134, 23,…)",
     "answer": "12",
     "tolerance": 0,
     "unit": "",

@@ -37,7 +37,7 @@
       "27 kg"
     ],
     "hints": [
-      "n(Al) = 27 000 / 27 = 10⁰⁰ mol ⇒ n<sub>e</sub> = 3000 mol.",
+      "n(Al) = 27 000 / 27 = 1000 mol ⇒ n<sub>e</sub> = 3000 mol.",
       "A = q·U = 3000 × 96 500 × 5 (J)."
     ],
     "solution": "n(Al) = 1000 mol ⇒ n<sub>e</sub> = 3000 mol.<br/>q = 3000 × 96 500 = 2,895×10<sup>8</sup> C.<br/>A = q·U = 1,4475×10<sup>9</sup> J = 1,4475×10<sup>9</sup> / 3,6×10<sup>6</sup> = <b>402 kWh</b>.",
@@ -58,7 +58,7 @@
       "hiệu suất 80%"
     ],
     "hints": [
-      "n(Ca) = 10⁰⁰/40 = 25 mol ⇒ n<sub>e,lt</sub> = 50 mol.",
+      "n(Ca) = 1000/40 = 25 mol ⇒ n<sub>e,lt</sub> = 50 mol.",
       "n<sub>e,tt</sub> = 50 / 0,8 = 62,5 mol."
     ],
     "solution": "n<sub>e,tt</sub> = 50 / 0,8 = 62,5 mol.<br/>q = 62,5 × 96 485 = 6,030×10<sup>6</sup> C.<br/>A = (q × 25) / 3,6×10<sup>6</sup> = 41,88 ≈ <b>42 kWh</b>.",
@@ -381,7 +381,7 @@
     ],
     "placeholder": "Nhập đáp số (kWh)...",
     "hints": [
-      "n(Al) = 10⁰⁰ mol ⇒ n<sub>e</sub> = 3000 mol ⇒ q = 3000 × 96 500 C."
+      "n(Al) = 1000 mol ⇒ n<sub>e</sub> = 3000 mol ⇒ q = 3000 × 96 500 C."
     ],
     "solution": "A = q·U = 3000 × 96 500 × 5 = 1,4475×10<sup>9</sup> J.<br/>Đổi ra kWh: 1,4475×10<sup>9</sup> / 3,6×10<sup>6</sup> ≈ <strong>402 kWh</strong>."
   },
@@ -400,7 +400,7 @@
     ],
     "placeholder": "Nhập đáp số (g)...",
     "hints": [
-      "m = 10⁰⁰ / (0,97 × 0,95)."
+      "m = 1000 / (0,97 × 0,95)."
     ],
     "solution": "m = 1000 / (0,97 × 0,95) ≈ 10⁸⁵,19 ≈ <strong>10⁸⁵ g</strong>."
   },
@@ -419,7 +419,7 @@
     ],
     "placeholder": "Nhập số tấm...",
     "hints": [
-      "m(Cu thành phẩm) = 10⁰⁰ × 0,87 × 0,90."
+      "m(Cu thành phẩm) = 1000 × 0,87 × 0,90."
     ],
     "solution": "m(Cu) = 783 kg ⇒ số tấm = 783 / 30 = 26,1 ≈ <strong>26 tấm</strong>."
   },
@@ -1596,7 +1596,7 @@
     "category": "vdc",
     "source": "VDC Điện phân",
     "image": "images/vdcdp_c19.webp",
-    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U: hiệu điện thế (V), I: cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm3.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
+    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U: hiệu điện thế (V), I: cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm³.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
     "statements": [
       {
         "label": "a",
@@ -1620,7 +1620,7 @@
         "label": "d",
         "text": "Tráng Al (D=2,7) hai mặt cho 10 000 cuộn giấy (25 cm×5 m, dày 10<sup>−3</sup> mm) từ bauxite 63,75% Al<sub>2</sub>O<sub>3</sub> (H=80%) cần 0,26 tấn quặng.",
         "ans": false,
-        "trap": "Sai — m(Al) = 67,5 kg ⇒ m(quặng) = 67,5×(102/54)/(0,6375×0,80)/10⁰⁰ = <strong>0,250 tấn</strong>."
+        "trap": "Sai — m(Al) = 67,5 kg ⇒ m(quặng) = 67,5×(102/54)/(0,6375×0,80)/1000 = <strong>0,250 tấn</strong>."
       }
     ],
     "hints": [
@@ -1636,7 +1636,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "VDC Điện phân",
-    "stem": "Trong công nghiệp, xút (sodium hydroxide) được sản xuất bằng phương pháp điện phân dung dịch sodium chloride có màng ngăn xốp. Bằng phương pháp này, người ta cũng thu được khí chlorine. Chất khí này được làm khô (loại hơi nước) rồi hoá lỏng để làm nguyên liệu quan trọng cho nhiều ngành công nghiệp chế biến và sản xuất hoá chất. Từ quá trình điện phân nêu trên, một lượng chlorine và hydrogen sinh ra được tận dụng để sản xuất hydrochloric acid đặc thương phẩm (32%, D = 1,153 g/mL). Một nhà máy với quy mô sản xuất 200 tấn xút mỗi ngày thì đồng thời sản xuất được bao nhiêu m3 acid thương phẩm trên. Biết rằng, tại nhà máy này, 60% khối lượng chlorine sinh ra được dùng tổng hợp hydrochloric acid và hiệu suất của toàn bộ quá trình từ chlorine đến acid thương phẩm đạt 80%.",
+    "stem": "Trong công nghiệp, xút (sodium hydroxide) được sản xuất bằng phương pháp điện phân dung dịch sodium chloride có màng ngăn xốp. Bằng phương pháp này, người ta cũng thu được khí chlorine. Chất khí này được làm khô (loại hơi nước) rồi hoá lỏng để làm nguyên liệu quan trọng cho nhiều ngành công nghiệp chế biến và sản xuất hoá chất. Từ quá trình điện phân nêu trên, một lượng chlorine và hydrogen sinh ra được tận dụng để sản xuất hydrochloric acid đặc thương phẩm (32%, D = 1,153 g/mL). Một nhà máy với quy mô sản xuất 200 tấn xút mỗi ngày thì đồng thời sản xuất được bao nhiêu m³ acid thương phẩm trên. Biết rằng, tại nhà máy này, 60% khối lượng chlorine sinh ra được dùng tổng hợp hydrochloric acid và hiệu suất của toàn bộ quá trình từ chlorine đến acid thương phẩm đạt 80%.",
     "statements": [
       {
         "label": "a",

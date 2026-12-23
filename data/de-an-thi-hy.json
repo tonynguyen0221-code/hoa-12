@@ -11,7 +11,7 @@
     "tolerance": 0.05,
     "unit": "mg",
     "hints": [
-      "m(HCOOH) = 3,75×10<sup>−3</sup> × 1,22 × 0,80·10⁰⁰ mg."
+      "m(HCOOH) = 3,75×10<sup>−3</sup> × 1,22 × 0,80·1000 mg."
     ],
     "solution": "n(HCOOH) = (3,75×10<sup>−3</sup> × 1,22 × 0,80) / 46 = 7,9565×10<sup>−5</sup> mol.<br/>m(NaHCO<sub>3</sub>) = 7,9565×10<sup>−5</sup> × 84·1000 = <b>6,68 mg</b>.",
     "source": "Ân Thi – Hưng Yên"
@@ -431,11 +431,11 @@
         "label": "d",
         "text": "Phân tích m gam mẫu A (gồm X và acid béo tự do) có chỉ số acid = 7, chỉ số xà phòng hóa = 196. Đun m gam A với KOH dư thu được 67,62 g muối của một acid béo duy nhất. Giá trị của m là 58,25.",
         "ans": false,
-        "trap": "n(muối) = n(KOH tổng) = 67,62 / 322 = 0,21 mol ⇒ m = (0,21 × 56·10⁰⁰) / 196 = 60,0 g (KHÔNG phải 58,25 g)!"
+        "trap": "n(muối) = n(KOH tổng) = 67,62 / 322 = 0,21 mol ⇒ m = (0,21 × 56·1000) / 196 = 60,0 g (KHÔNG phải 58,25 g)!"
       }
     ],
     "hints": [
-      "Nhớ công thức chỉ số xà phòng hóa: n(KOH tổng) = m × CSXPH / (10⁰⁰ × 56)."
+      "Nhớ công thức chỉ số xà phòng hóa: n(KOH tổng) = m × CSXPH / (1000 × 56)."
     ],
     "solution": "<div class=\"eq-box\">n<sub>KOH(tổng)</sub> = n<sub>C<sub>17</sub>H<sub>35</sub>COOK</sub> = 67,62 / 322 = 0,21 mol<br>m<sub>A</sub> = (0,21 × 56·1000) / 196 = <strong>60,0 g</strong> (khác 58,25 g)</div>Đáp án: <strong>a) S — b) S — c) Đ — d) S</strong>."
   },
@@ -459,7 +459,7 @@
         "label": "b",
         "text": "Phổ IR của ethanol có peak hấp thụ đặc trưng của liên kết O–H.",
         "ans": true,
-        "trap": "Peak tù, rộng đặc trưng vùng ~3200–3550 cm−1."
+        "trap": "Peak tù, rộng đặc trưng vùng ~3200–3550 cm⁻¹."
       },
       {
         "label": "c",

@@ -702,7 +702,7 @@
     ],
     "placeholder": "Nhập đáp số (giờ)...",
     "hints": [
-      "So sánh 2×n(Cd) = 2×(500/112,4) và n(NiO(OH)) = 10⁰⁰/91,7 để tìm số mol e tối đa."
+      "So sánh 2×n(Cd) = 2×(500/112,4) và n(NiO(OH)) = 1000/91,7 để tìm số mol e tối đa."
     ],
     "solution": "n(Cd) = 500/112,4 = 4,448 mol ⇒ 2n(Cd) = 8,897 mol e.<br/>n(NiO(OH)) = 1000/91,7 = 10,905 mol e.<br/>⇒ n<sub>e</sub> = 8,897 mol ⇒ t = (8,897 × 96 485) / (30 × 3600) = 7,95 giờ ≈ <strong>8 giờ</strong>."
   },
@@ -1217,7 +1217,7 @@
         "label": "c",
         "text": "Cell pin nặng 40 g (nhiệt dung 1 J/g·°C, hấp thụ 20% nhiệt) khi cháy 4 g EC thì nhiệt độ tăng thêm 250 °C.",
         "ans": true,
-        "trap": "Đúng — Q<sub>hấp thụ</sub> = (4/88)×1100·10⁰⁰×0,20 = 10 000 J ⇒ ΔT = 10 000 / 40 = <strong>250 °C</strong>."
+        "trap": "Đúng — Q<sub>hấp thụ</sub> = (4/88)×1100·1000×0,20 = 10 000 J ⇒ ΔT = 10 000 / 40 = <strong>250 °C</strong>."
       },
       {
         "label": "d",

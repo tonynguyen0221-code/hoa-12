@@ -104,7 +104,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>X là dipeptide Glu-Ala (C₈H₁₄O₅N₂, M = 218). (a) Đúng; (b) Sai (dipeptide không có phản ứng màu biuret); (c) Sai (M=218); (d) Sai (2 loại: Glu và Ala); (e) Sai (tác dụng tối đa 3 mol NaOH); (f) Đúng (nX = 0,02 \\Rightarrow mₘuối = 4,36 + 0,02× 18 + 0,04× 36,5 = 6,18 g). Có 2 phát biểu đúng. Chọn <b>D</b>.</p>",
+    "solution": "<p>X là dipeptide Glu-Ala (C<sub>8</sub>H<sub>14</sub>O<sub>5</sub>N<sub>2</sub>, M = 218). (a) Đúng; (b) Sai (dipeptide không có phản ứng màu biuret); (c) Sai (M=218); (d) Sai (2 loại: Glu và Ala); (e) Sai (tác dụng tối đa 3 mol NaOH); (f) Đúng (n<sub>X</sub> = 0,02 ⇒ m<sub>muối</sub> = 4,36 + 0,02× 18 + 0,04× 36,5 = 6,18 g). Có 2 phát biểu đúng. Chọn <b>D</b>.</p>",
     "image": "images/hsg_lvt_q5.webp"
   },
   {
@@ -255,7 +255,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>(a) Đúng (C₁₃H₁₈NO₂Cl, M = 255,5). (b) Đúng. (c) Sai: 1 mol methylphenidate hydrochloride tác dụng tối đa <b>2 mol NaOH</b> (1 mol trung hòa muối -NH₂Cl và 1 mol thủy phân nhóm ester -COOCH₃). (d) Sai: mₛₚ = 10⁷× 30× 10 mg = 3,0 tấn \\Rightarrow mₐcid = \\dfrac3,0269,5× 255,5 \\div 0,75 = 3,79 tấn. Có 2 phát biểu đúng. Chọn <b>A</b>.</p>",
+    "solution": "<p>(a) Đúng (C<sub>13</sub>H<sub>18</sub>NO<sub>2</sub>Cl, M = 255,5). (b) Đúng. (c) Sai: 1 mol methylphenidate hydrochloride tác dụng tối đa <b>2 mol NaOH</b> (1 mol trung hòa muối -NH<sub>2</sub>Cl và 1 mol thủy phân nhóm ester -COOCH<sub>3</sub>). (d) Sai: m<sub>sp</sub> = 10<sup>7</sup>× 30× 10 mg = 3,0 tấn ⇒ m<sub>acid</sub> = 3,0/269,5× 255,5 ÷ 0,75 = 3,79 tấn. Có 2 phát biểu đúng. Chọn <b>A</b>.</p>",
     "image": "images/hsg_lvt_q12.webp"
   },
   {
@@ -385,7 +385,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Cả 5 phát biểu đều đúng. Kiểm tra (d): nH⁺ giảₘ = 0,01× (0,1 - 0,01) = 9· 10⁻⁴ mol \\Rightarrow mNₐHCO_₃ = 9· 10⁻⁴× 84 = 0,0756 g. Chọn <b>A</b>.</p>"
+    "solution": "<p>Cả 5 phát biểu đều đúng. Kiểm tra (d): n<sub>H<sup>+</sup> giảm</sub> = 0,01× (0,1 - 0,01) = 9· 10<sup>-4</sup> mol ⇒ m<sub>NaHCO<sub>3</sub></sub> = 9· 10<sup>-4</sup>× 84 = 0,0756 g. Chọn <b>A</b>.</p>"
   },
   {
     "id": "lvt-q19",
@@ -427,7 +427,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Ở 60°C: mMgSO_₄ = 200×\\dfrac54,6154,6 = 70,634 g; mH_₂O = 129,366 g. Đặt X là MgSO₄· nH₂O: thử n = 7 (M = 246) \\Rightarrow \\dfrac70,634 - 85,8× 120/246129,366 - 85,8× 126/246× 100 = 33,69 ≈ 33,7. Vậy X là MgSO₄· 7H₂O, có 1+1+4+21 = 27 nguyên tử. Chọn <b>C</b>.</p>"
+    "solution": "<p>Ở 60°C: m<sub>MgSO<sub>4</sub></sub> = 200×54,6/154,6 = 70,634 g; m<sub>H<sub>2</sub>O</sub> = 129,366 g. Đặt X là MgSO<sub>4</sub>· nH<sub>2</sub>O: thử n = 7 (M = 246) ⇒ (70,634 - 85,8× 120/246)/(129,366 - 85,8× 126/246)× 100 = 33,69 ≈ 33,7. Vậy X là MgSO<sub>4</sub>· 7H<sub>2</sub>O, có 1+1+4+21 = 27 nguyên tử. Chọn <b>C</b>.</p>"
   },
   {
     "id": "lvt-q21",
@@ -577,7 +577,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Từ P: 0,16x·\\dfrac62142 = 3,5 \\Rightarrow x = 50,10 kg. Từ N: 0,16x + 0,46y = 17,2 \\Rightarrow y = 19,96 kg. Từ K: (0,08x + 0,60z)·\\dfrac7894 = 8,3 \\Rightarrow z = 9,99 kg. Tổng x+y+z = 80,05 ≈ 80,0. Chọn <b>C</b>.</p>"
+    "solution": "<p>Từ P: 0,16x·62/142 = 3,5 ⇒ x = 50,10 kg. Từ N: 0,16x + 0,46y = 17,2 ⇒ y = 19,96 kg. Từ K: (0,08x + 0,60z)·78/94 = 8,3 ⇒ z = 9,99 kg. Tổng x+y+z = 80,05 ≈ 80,0. Chọn <b>C</b>.</p>"
   },
   {
     "id": "lvt-q28",
@@ -680,7 +680,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a), b) Đúng.</b> <b>c) Sai</b> (làm mềm được mọi loại nước cứng). <b>d) Đúng:</b> nS = 500× 0,0805/32 = 1,2578 mol \\Rightarrow x = 1,2578/2 = 0,6289 ≈ 0,63 mol.</p>"
+    "solution": "<p><b>a), b) Đúng.</b> <b>c) Sai</b> (làm mềm được mọi loại nước cứng). <b>d) Đúng:</b> n<sub>S</sub> = 500× 0,0805/32 = 1,2578 mol ⇒ x = 1,2578/2 = 0,6289 ≈ 0,63 mol.</p>"
   },
   {
     "id": "lvt-tf02",
@@ -720,7 +720,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Sai</b> (chất khử). <b>b) Đúng:</b> nₜₒₗuₑₙₑ = \\dfrac2,0× 0,86792 = 0,01885 mol \\Rightarrow h = \\dfrac1,400,01885× 122× 100% = 60,88% ≈ 60,9%. <b>c) Sai</b> (đặc trưng cho C=O). <b>d) Đúng</b> (nhận H⁺).</p>"
+    "solution": "<p><b>a) Sai</b> (chất khử). <b>b) Đúng:</b> n<sub>toluene</sub> = (2,0× 0,867)/92 = 0,01885 mol ⇒ h = 1,40/(0,01885× 122)× 100% = 60,88% ≈ 60,9%. <b>c) Sai</b> (đặc trưng cho C=O). <b>d) Đúng</b> (nhận H<sup>+</sup>).</p>"
   },
   {
     "id": "lvt-tf03",
@@ -760,7 +760,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Đúng</b> (Zn tan trong HCl, Au không tan). <b>b) Sai:</b> mKCN = \\dfrac37,5197× 2× 65 \\div 0,95 = 26,05 g. <b>c) Sai</b> (cyanide rất độc). <b>d) Sai</b> (thủy luyện).</p>"
+    "solution": "<p><b>a) Đúng</b> (Zn tan trong HCl, Au không tan). <b>b) Sai:</b> m<sub>KCN</sub> = 37,5/197× 2× 65 ÷ 0,95 = 26,05 g. <b>c) Sai</b> (cyanide rất độc). <b>d) Sai</b> (thủy luyện).</p>"
   },
   {
     "id": "lvt-tf04",
@@ -840,7 +840,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Sai:</b> nₘắₜ ₓícₕ = 193/203 = 0,9507 mol; mỗi nhóm -NHCOCH₃ chuyển thành -NH₂ giảm 42 g/mol \\Rightarrow nₚư = (193 - 167,4)/42 = 0,6095 mol \\Rightarrow % = 64,1%. <b>b) Sai</b> (giữ nguyên mạch). <b>c), d) Đúng.</b></p>",
+    "solution": "<p><b>a) Sai:</b> n<sub>mắt xích</sub> = 193/203 = 0,9507 mol; mỗi nhóm -NHCOCH<sub>3</sub> chuyển thành -NH<sub>2</sub> giảm 42 g/mol ⇒ n<sub>pư</sub> = (193 - 167,4)/42 = 0,6095 mol ⇒ % = 64,1%. <b>b) Sai</b> (giữ nguyên mạch). <b>c), d) Đúng.</b></p>",
     "image": "images/hsg_lvt_tf5.webp"
   },
   {
@@ -881,7 +881,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Sai</b> (-229,1 kJ/mol). <b>b) Sai</b> (tỏa nhiệt). <b>c) Đúng:</b> KC = \\dfrac3× 24× 0,5 = 3. Sau thêm [NO₂] = 2 M, giải \\dfrac(3+x)(2+x)(4-x)(2-x) = 3 \\Rightarrow x = 0,8446 \\Rightarrow [NO] = 2,84 M. <b>d) Sai</b> (NO là oxide trung tính).</p>"
+    "solution": "<p><b>a) Sai</b> (-229,1 kJ/mol). <b>b) Sai</b> (tỏa nhiệt). <b>c) Đúng:</b> K<sub>C</sub> = (3× 2)/(4× 0,5) = 3. Sau thêm [NO<sub>2</sub>] = 2 M, giải (3+x)(2+x)/(4-x)(2-x) = 3 ⇒ x = 0,8446 ⇒ [NO] = 2,84 M. <b>d) Sai</b> (NO là oxide trung tính).</p>"
   },
   {
     "id": "lvt-tf07",
@@ -962,7 +962,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a), b) Đúng.</b> <b>c) Đúng:</b> isopentane có 9 H(I), 2 H(II), 1 H(III) \\Rightarrow % = \\dfrac1× 4,49× 1 + 2× 3,3 + 1× 4,4× 100% = 22%. <b>d) Sai</b> (chỉ 2 sản phẩm).</p>"
+    "solution": "<p><b>a), b) Đúng.</b> <b>c) Đúng:</b> isopentane có 9 H(I), 2 H(II), 1 H(III) ⇒ % = (1× 4,4)/(9× 1 + 2× 3,3 + 1× 4,4)× 100% = 22%. <b>d) Sai</b> (chỉ 2 sản phẩm).</p>"
   },
   {
     "id": "lvt-sa01",
@@ -980,7 +980,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
     ],
     "traps": [],
-    "solution": "<p>(1) Sai (vẫn bị phạt 2–3 triệu). (2) Đúng. (3) Sai: 3C₂H₅OH + 2K₂Cr₂O₇ + 8H₂SO₄ → 3CH₃COOH + 2Cr₂(SO₄)₃ + 2K₂SO₄ + 11H₂O có tổng hệ số là <b>31</b>. (4) Đúng: C = \\dfrac1,5× 0,056/294× 460,02625 = 0,501 mg/L > 0,4. (5) Sai (là chất khử). Đáp số: <b>24</b>.</p>"
+    "solution": "<p>(1) Sai (vẫn bị phạt 2–3 triệu). (2) Đúng. (3) Sai: 3C<sub>2</sub>H<sub>5</sub>OH + 2K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + 8H<sub>2</sub>SO<sub>4</sub> → 3CH<sub>3</sub>COOH + 2Cr<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 2K<sub>2</sub>SO<sub>4</sub> + 11H<sub>2</sub>O có tổng hệ số là <b>31</b>. (4) Đúng: C = (1,5× 0,056/294× 46)/0,02625 = 0,501 mg/L > 0,4. (5) Sai (là chất khử). Đáp số: <b>24</b>.</p>"
   },
   {
     "id": "lvt-sa02",
@@ -998,7 +998,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
     ],
     "traps": [],
-    "solution": "<p>Đặt nₘₐₗₐcₕiₜₑ = x \\Rightarrow nCuSO_₄ = 2x (320x g); mdd H_₂SO_₄ ₂₀% = 980x \\Rightarrow tổng mH_₂O = 784x + 36x = 820x g.</p><p>Tinh thể tách ra: n = 24,6/250 = 0,0984 mol (15,744 g CuSO₄ và 8,856 g H₂O).</p><p>\\dfrac320x - 15,744820x - 8,856 = \\dfrac17,4100 \\Rightarrow x = 0,0801 mol \\Rightarrow % = \\dfrac0,0801× 22220× 100% = \\mathbf88,9%.</p>"
+    "solution": "<p>Đặt n<sub>malachite</sub> = x ⇒ n<sub>CuSO<sub>4</sub></sub> = 2x (320x g); m<sub>dd H<sub>2</sub>SO<sub>4</sub>\\ 20%</sub> = 980x ⇒ tổng m<sub>H<sub>2</sub>O</sub> = 784x + 36x = 820x g.</p><p>Tinh thể tách ra: n = 24,6/250 = 0,0984 mol (15,744 g CuSO<sub>4</sub> và 8,856 g H<sub>2</sub>O).</p><p>(320x - 15,744)/(820x - 8,856) = 17,4/100 ⇒ x = 0,0801 mol ⇒ % = (0,0801× 222)/20× 100% = <b>88,9%</b>.</p>"
   },
   {
     "id": "lvt-sa03",
@@ -1016,7 +1016,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
     ],
     "traps": [],
-    "solution": "<p>nFₑ²⁺ ₍₁₀₀ ₘL₎ = 10× 5× 0,01006× 0,015 = 7,545· 10⁻³ mol \\Rightarrow %Fe = \\dfrac7,545· 10⁻³× 561,095× 100% = \\mathbf38,6%.</p>"
+    "solution": "<p>n<sub>Fe<sup>2+</sup> (100 mL)</sub> = 10× 5× 0,01006× 0,015 = 7,545· 10<sup>-3</sup> mol ⇒ %Fe = (7,545· 10<sup>-3</sup>× 56)/1,095× 100% = <b>38,6%</b>.</p>"
   },
   {
     "id": "lvt-sa04",
@@ -1034,7 +1034,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
     ],
     "traps": [],
-    "solution": "<p>(1) Sai (chỉ gồm C, H, N). (2) Đúng (C₃H₆N₆, M=126). (3) Đúng. (4) Sai (tạo phức kết tủa với cyanuric acid/acid uric, không phải với base). (5) Sai: murₑₐ = \\dfrac1126× 6× 60 \\div 0,5 = 5,71 tấn. Đáp số: <b>23</b>.</p>"
+    "solution": "<p>(1) Sai (chỉ gồm C, H, N). (2) Đúng (C<sub>3</sub>H<sub>6</sub>N<sub>6</sub>, M=126). (3) Đúng. (4) Sai (tạo phức kết tủa với cyanuric acid/acid uric, không phải với base). (5) Sai: m<sub>urea</sub> = 1/126× 6× 60 ÷ 0,5 = 5,71 tấn. Đáp số: <b>23</b>.</p>"
   },
   {
     "id": "lvt-sa05",
