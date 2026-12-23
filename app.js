@@ -297,7 +297,7 @@
         ${buildRichSolution(q)}
       </div>`;
 
-      return `<article class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border ${borderCls} shadow-sm transition">
+      return `<article class="q-card-perf min-w-0 max-w-full bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border ${borderCls} shadow-sm transition">
         <div class="flex items-start justify-between gap-2 mb-3">
           <div class="flex flex-wrap items-center gap-1.5 min-w-0">
             <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-blue-600 text-white whitespace-nowrap shadow-sm">Câu ${opts.displayNum ?? (state.questions.indexOf(q) + 1)}</span>
@@ -858,10 +858,16 @@
         state.exam.elapsedSec += 1;
         if (state.exam.remainingSec !== null) {
           state.exam.remainingSec -= 1;
-          document.getElementById('exam-timer').textContent = formatClock(state.exam.remainingSec);
+          const tStr = formatClock(state.exam.remainingSec);
+          document.getElementById('exam-timer').textContent = tStr;
+          const tm = document.getElementById('exam-timer-mobile');
+          if (tm) tm.textContent = tStr;
           if (state.exam.remainingSec <= 0) submitExam();
         } else {
-          document.getElementById('exam-timer').textContent = formatClock(state.exam.elapsedSec);
+          const tStr = formatClock(state.exam.elapsedSec);
+          document.getElementById('exam-timer').textContent = tStr;
+          const tm = document.getElementById('exam-timer-mobile');
+          if (tm) tm.textContent = tStr;
         }
       }, 1000);
     }
@@ -870,11 +876,18 @@
       const ex = state.exam;
       const item = ex.items[ex.idx];
       const { q, part, displayOptions } = item;
+      const timerText = ex.remainingSec !== null ? formatClock(ex.remainingSec) : formatClock(ex.elapsedSec);
       document.getElementById('exam-section-pill').textContent = `Câu ${ex.idx + 1}/${ex.items.length} • Phần ${part} • Lớp ${q.grade}`;
-      document.getElementById('exam-timer').textContent = ex.remainingSec !== null ? formatClock(ex.remainingSec) : formatClock(ex.elapsedSec);
+      document.getElementById('exam-timer').textContent = timerText;
+      const tm = document.getElementById('exam-timer-mobile');
+      if (tm) tm.textContent = timerText;
+      const pm = document.getElementById('exam-progress-mobile');
+      if (pm) pm.textContent = `Câu ${ex.idx + 1}/${ex.items.length} • Phần ${part}`;
 
       const ansCount = Object.values(ex.answers).filter(x => x !== undefined && x !== '' && (!Array.isArray(x) || x.some(v => v !== null))).length;
       document.getElementById('exam-answered-count').textContent = `${ansCount}/${ex.items.length}`;
+      const am = document.getElementById('exam-answered-mobile');
+      if (am) am.textContent = `Đã làm ${ansCount}/${ex.items.length}`;
 
       const palette = document.getElementById('exam-palette');
       palette.innerHTML = ex.items.map((it, i) => {
@@ -888,6 +901,10 @@
           recordExamTime();
           ex.idx = Number(b.dataset.exJump);
           renderExamQuestion();
+          if (window.innerWidth < 1024) {
+            const c = document.getElementById('exam-question-card');
+            if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
         });
       });
 
@@ -930,7 +947,7 @@
           <span class="text-xs text-slate-400">${q.chapter}</span>
         </div>
         <div class="q-stem text-[14px] sm:text-[15.5px] leading-relaxed chem">${q.stem}</div>
-        ${q.image ? `<img src="${q.image}" loading="lazy" decoding="async" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter)}" class="diagram-thumb mt-3 max-h-64 rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" alt="Sơ đồ" />` : ''}
+        ${q.image ? `<img src="${q.image}" loading="lazy" decoding="async" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter)}" class="diagram-thumb mt-3 max-h-64 w-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" alt="Sơ đồ" />` : ''}
         ${inputHtml}
       `;
 
@@ -957,8 +974,18 @@
           ex.answers[ex.idx] = saInp.value;
           const cnt = Object.values(ex.answers).filter(x => x !== undefined && x !== '' && (!Array.isArray(x) || x.some(v => v !== null))).length;
           document.getElementById('exam-answered-count').textContent = `${cnt}/${ex.items.length}`;
+          const am2 = document.getElementById('exam-answered-mobile');
+          if (am2) am2.textContent = `Đã làm ${cnt}/${ex.items.length}`;
         });
       }
+      card.querySelectorAll('table').forEach(tbl => {
+        if (!tbl.closest('.table-wrap')) {
+          const wrap = document.createElement('div');
+          wrap.className = 'table-wrap';
+          tbl.parentNode.insertBefore(wrap, tbl);
+          wrap.appendChild(tbl);
+        }
+      });
       document.getElementById('btn-exam-prev').disabled = ex.idx === 0;
       document.getElementById('btn-exam-next').disabled = ex.idx === ex.items.length - 1;
       if (window.lucide) lucide.createIcons({ nodes: [card] });
@@ -1552,14 +1579,27 @@
       if (btnClearSeenInline) btnClearSeenInline.addEventListener('click', handleClearSeen);
 
       document.getElementById('btn-start-exam').addEventListener('click', startExam);
+      const scrollExamCardTop = () => {
+        if (window.innerWidth < 1024) {
+          const c = document.getElementById('exam-question-card');
+          if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      };
       document.getElementById('btn-exam-prev').addEventListener('click', () => {
         if (!state.exam || state.exam.idx <= 0) return;
-        recordExamTime(); state.exam.idx--; renderExamQuestion();
+        recordExamTime(); state.exam.idx--; renderExamQuestion(); scrollExamCardTop();
       });
       document.getElementById('btn-exam-next').addEventListener('click', () => {
         if (!state.exam || state.exam.idx >= state.exam.items.length - 1) return;
-        recordExamTime(); state.exam.idx++; renderExamQuestion();
+        recordExamTime(); state.exam.idx++; renderExamQuestion(); scrollExamCardTop();
       });
+      const btnJumpPal = document.getElementById('btn-exam-jump-palette');
+      if (btnJumpPal) {
+        btnJumpPal.addEventListener('click', () => {
+          const aside = document.getElementById('exam-aside');
+          if (aside) aside.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
       document.getElementById('btn-submit-exam').addEventListener('click', () => {
         openConfirm('Nộp bài thi thử?', 'Bạn muốn kết thúc bài làm và xem điểm + thống kê tốc độ ngay bây giờ?', submitExam);
       });

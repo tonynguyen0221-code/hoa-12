@@ -445,3 +445,72 @@ body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
   border-color: #475569;
   color: #94a3b8;
 }
+
+/* === v2.3 Mobile / Tablet / Desktop Stability & Smooth Performance === */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+html, body {
+  max-width: 100%;
+  overflow-x: clip !important;
+}
+main {
+  padding-bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px)) !important;
+}
+button, a, select, input, label {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+#exam-active, #exam-active > *, #exam-question-card, #exam-result, #exam-result > *,
+#view-formulas > *, #hero-stats > *, article, .q-card, .q-stem, .chem {
+  min-width: 0;
+  max-width: 100%;
+}
+.q-stem, .chem {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+#exam-question-card img, article img, .q-stem img {
+  max-width: 100%;
+  height: auto;
+}
+.q-card-perf {
+  content-visibility: auto;
+  contain-intrinsic-size: 0 360px;
+}
+.table-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y;
+  overscroll-behavior-x: contain;
+  position: relative;
+}
+.table-wrap table {
+  width: 100%;
+  max-width: none;
+  border-collapse: collapse;
+}
+@media (max-width: 640px) {
+  .table-wrap table {
+    width: 100%;
+    min-width: 100%;
+    font-size: 0.78rem;
+  }
+  .table-wrap th, .table-wrap td,
+  .data-table th, .data-table td {
+    white-space: normal !important;
+    word-break: break-word;
+    padding: 0.42rem 0.5rem !important;
+    min-width: 64px;
+    line-height: 1.42;
+  }
+  #ex-sa-inp, [data-sa-input], #search-input, select {
+    font-size: 16px !important;
+  }
+  #exam-question-card {
+    padding: 1rem !important;
+  }
+}
