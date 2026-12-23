@@ -962,6 +962,291 @@
       return { q, part, displayOptions, displayAnswer: newAns };
     }
 
+    // ===== OFFICIAL MINISTRY OF EDUCATION MATRIX ENGINE (2025 MINH HỌA + 2026 CHÍNH THỨC) =====
+    function classifyMatrixDomain(q) {
+      const ch = (q.chapter || q.topic || '').toLowerCase();
+      const stem = (q.stem || '').toLowerCase();
+      const g = Number(q.grade) || 12;
+
+      if (/ester|lipid|xà phòng|chất béo|biodiesel|chương 1\b/.test(ch)) return 'G12_CH1_ESTER';
+      if (/carbohydrate|cacbohidrat|glucose|saccharose|tinh bột|cellulose|maltose|chương 2\b/.test(ch) && g === 12) return 'G12_CH2_CARB';
+      if (/amine|amino|peptide|protein|chứa nitrogen|chương 3\b/.test(ch) && g === 12) return 'G12_CH3_NITRO';
+      if (/polymer|polime|tơ |cao su|nhựa|chương 4\b/.test(ch) && g === 12) return 'G12_CH4_POLY';
+      if (/pin điện|điện phân|điện hóa|mạ điện|tinh chế|chương 5\b/.test(ch) && g === 12) return 'G12_CH5_DIEN';
+      if (/đại cương kim loại|ăn mòn|luyện kim|tách kim loại|chương 6\b/.test(ch) && g === 12) return 'G12_CH6_DCKL';
+      if (/nhóm ia|nhóm iia|ia – iia|ia & iia|kiềm|kiềm thổ|nước cứng|solvay|chương 7\b/.test(ch)) return 'G12_CH7_IA_IIA';
+      if (/chuyển tiếp|phức chất|chuẩn độ|mohr|chương 8\b/.test(ch)) return 'G12_CH8_PHUC';
+
+      if (g === 10 || /nhiệt hóa|năng lượng hóa|enthalpy|nguyên tử|bảng tuần hoàn|liên kết hóa|tốc độ phản ứng|halogen|oxi hóa.*khử/.test(ch)) {
+        if (/nhiệt|năng lượng|enthalpy/.test(ch) || /enthalpy|δ[rf]h|nhiệt tạo thành|nhiệt lượng/.test(stem)) return 'G10_NHIET';
+        return 'G10_COBAN';
+      }
+
+      if (g === 11 || /nitrogen\s*[–-]\s*sulfur|haber|cân bằng hóa học|\bph\b|hydrocarbon|đại cương.*hữu cơ|alcohol|phenol|carbonyl|aldehyde|ketone|carboxylic|dẫn xuất halogen|phân bón/.test(ch)) {
+        if (/nitrogen|sulfur|haber|cân bằng|\bph\b|phân bón|ammonia/.test(ch)) return 'G11_VOC';
+        return 'G11_HUUCO';
+      }
+
+      if (/phức chất|phối tử|mohr|kmno4|cr3\+|co2\+|cu\(oh2\)|fe2\+.*mno4/.test(stem)) return 'G12_CH8_PHUC';
+      if (/pin galvani|thế điện cực|điện phân|cathode|anode|cầu muối/.test(stem)) return 'G12_CH5_DIEN';
+      if (/ester|chất béo|xà phòng|triglyceride|glycerol|thủy phân.*naoh/.test(stem)) return 'G12_CH1_ESTER';
+      if (/glucose|fructose|saccharose|maltose|tinh bột|cellulose|amylase/.test(stem)) return 'G12_CH2_CARB';
+      if (/amine|amino acid|peptide|protein|gly|ala|val|lys|glu|biuret|điện di/.test(stem)) return 'G12_CH3_NITRO';
+      if (/polymer|trùng hợp|trùng ngưng|pvc|tơ |cao su|monomer/.test(stem)) return 'G12_CH4_POLY';
+      if (/nhóm ia|nhóm iia|nước cứng|solvay|baking soda|nahco3|caco3|xi măng|phèn/.test(stem)) return 'G12_CH7_IA_IIA';
+      if (/ăn mòn|quặng|gang|thép|hợp kim|dãy hoạt động/.test(stem)) return 'G12_CH6_DCKL';
+      if (/enthalpy|δ[rf]h|nhiệt tạo thành|nhiệt lượng/.test(stem)) return 'G10_NHIET';
+      if (/haber|ammonia|h2so4|so2|no2|\bph\s*=|cân bằng|ka\s*=/.test(stem)) return 'G11_VOC';
+      if (/hydrocarbon|alkane|alkene|alkyne|arene|alcohol|phenol|aldehyde|ketone|phổ hồng ngoại|phổ khối/.test(stem)) return 'G11_HUUCO';
+      return 'G12_TONGHOP';
+    }
+
+    const OFFICIAL_MATRICES = {
+      // Tổng hợp chuẩn cả Đề Minh họa 2025 & Đề Chính thức 2026
+      hybrid: {
+        label: 'Đề chuẩn Bộ GD — Ma trận 2025–2026 (50p)',
+        ratioBadge: 'Lớp 10: 5–7,5% • Lớp 11: 12,5–15% • Lớp 12: 77,5–80%',
+        previewHtml: `
+          <div><strong class="text-blue-700 dark:text-blue-300">P1 (18 TN):</strong> 8 Biết → 6 Hiểu → 4 VD (1–2 Hóa 10, 3 Hóa 11, 13–14 Hóa 12 phủ đủ 8 chương).</div>
+          <div><strong class="text-indigo-700 dark:text-indigo-300">P2 (4 Đ/S):</strong> 4 mảng tách biệt (Ester–Lipid • Carbohydrate/Polymer • Điện phân/IA–IIA • Phức chất).</div>
+          <div><strong class="text-violet-700 dark:text-violet-300">P3 (6 TLN):</strong> 2 câu Hiểu đầu → 4 bài toán thực tế/công nghiệp (Nhiệt/Haber, Ester, Carb/Amine, KL/Chuẩn độ).</div>
+        `,
+        p1: [
+          // 8 Nhận biết / Cơ bản
+          { domains: ['G12_CH1_ESTER'], tier: 'easy' },
+          { domains: ['G12_CH2_CARB'], tier: 'easy' },
+          { domains: ['G12_CH3_NITRO'], tier: 'easy' },
+          { domains: ['G12_CH4_POLY'], tier: 'easy' },
+          { domains: ['G12_CH6_DCKL'], tier: 'easy' },
+          { domains: ['G12_CH7_IA_IIA'], tier: 'easy' },
+          { domains: ['G10_COBAN', 'G10_NHIET'], tier: 'easy' },
+          { domains: ['G11_HUUCO'], tier: 'easy' },
+          // 6 Thông hiểu
+          { domains: ['G12_CH3_NITRO'], tier: 'mid' },
+          { domains: ['G12_CH5_DIEN'], tier: 'mid' },
+          { domains: ['G12_CH5_DIEN'], tier: 'mid' },
+          { domains: ['G12_CH6_DCKL', 'G12_CH7_IA_IIA'], tier: 'mid' },
+          { domains: ['G12_CH8_PHUC'], tier: 'mid' },
+          { domains: ['G11_HUUCO'], tier: 'mid' },
+          // 4 Vận dụng / Đọc hiểu thực tiễn
+          { domains: ['G11_VOC'], tier: 'hard' },
+          { domains: ['G12_CH1_ESTER', 'G12_CH3_NITRO'], tier: 'hard' },
+          { domains: ['G12_CH4_POLY', 'G12_CH7_IA_IIA'], tier: 'hard' },
+          { domains: ['G12_CH7_IA_IIA', 'G12_CH8_PHUC', 'G12_TONGHOP'], tier: 'hard' }
+        ],
+        p2: [
+          { domains: ['G12_CH1_ESTER'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH2_CARB', 'G12_CH4_POLY'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH5_DIEN', 'G12_CH7_IA_IIA'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH8_PHUC'], tier: 'any', preferPractical: true }
+        ],
+        p3: [
+          // 2 câu Hiểu đầu đề (dãy số / đếm / tính nhanh)
+          { domains: ['G12_CH2_CARB', 'G12_CH4_POLY', 'G12_CH1_ESTER'], tier: 'mid' },
+          { domains: ['G12_CH5_DIEN', 'G12_CH3_NITRO'], tier: 'mid' },
+          // 4 câu Vận dụng / VDC tính toán thực tế & công nghiệp
+          { domains: ['G10_NHIET', 'G11_VOC'], tier: 'hard', preferPractical: true },
+          { domains: ['G12_CH1_ESTER', 'G12_CH2_CARB'], tier: 'hard', preferPractical: true },
+          { domains: ['G12_CH6_DCKL', 'G12_CH7_IA_IIA'], tier: 'hard', preferPractical: true },
+          { domains: ['G12_CH8_PHUC', 'G12_CH3_NITRO'], tier: 'vdc', preferPractical: true }
+        ]
+      },
+
+      // Sát Đề Thi Chính Thức TN THPT 2026 (File GV Trần Thanh Bình)
+      official2026: {
+        label: 'Đề chuẩn Bộ GD — Sát Đề Chính thức 2026 (50p)',
+        ratioBadge: 'Đề Chính thức 2026 • 2 Hóa 10 • 4 Hóa 11 • 22 Hóa 12',
+        previewHtml: `
+          <div><strong class="text-blue-700 dark:text-blue-300">P1 (18 TN):</strong> 2 Hóa 10 (Nguyên tử/BTH), 3 Hóa 11 (ĐCHC, Hydrocarbon, Carbonyl), 1 Ester (TN), 3 Amine–Protein, 1 Polymer, 2 Pin/Điện phân, 2 ĐCKL, 1 IA–IIA, 1 Phức chất, 2 Vô cơ ứng dụng/Tổng hợp.</div>
+          <div><strong class="text-indigo-700 dark:text-indigo-300">P2 (4 Đ/S):</strong> Nhóm IA–IIA/Chuẩn độ thực nghiệm • Phức chất (Co/Cu) • Ester–Lipid (Chất béo/IR) • Carbohydrate &amp; Polymer thiên nhiên.</div>
+          <div><strong class="text-violet-700 dark:text-violet-300">P3 (6 TLN):</strong> Hữu cơ/Polymer (Hiểu) • Pin điện (Hiểu) • Ester (Hiểu/VD) • Nitrogen–Sulfur/Haber (Hóa 11 - VD) • Carbohydrate thực tế (VD) • Vô cơ/Xi măng/IA–IIA (VD).</div>
+        `,
+        p1: [
+          { domains: ['G10_COBAN'], tier: 'easy' },
+          { domains: ['G10_COBAN'], tier: 'easy' },
+          { domains: ['G11_HUUCO'], tier: 'easy' },
+          { domains: ['G11_HUUCO'], tier: 'easy' },
+          { domains: ['G12_CH3_NITRO'], tier: 'easy' },
+          { domains: ['G12_CH3_NITRO'], tier: 'easy' },
+          { domains: ['G12_CH4_POLY'], tier: 'easy' },
+          { domains: ['G12_CH6_DCKL'], tier: 'easy' },
+          { domains: ['G12_CH6_DCKL'], tier: 'mid' },
+          { domains: ['G12_CH8_PHUC'], tier: 'easy' },
+          { domains: ['G11_HUUCO'], tier: 'mid' },
+          { domains: ['G12_CH3_NITRO'], tier: 'mid' },
+          { domains: ['G12_CH5_DIEN'], tier: 'mid' },
+          { domains: ['G12_CH5_DIEN'], tier: 'mid' },
+          { domains: ['G12_CH1_ESTER'], tier: 'hard', preferPractical: true },
+          { domains: ['G12_CH7_IA_IIA'], tier: 'hard' },
+          { domains: ['G12_CH7_IA_IIA', 'G12_TONGHOP'], tier: 'hard' },
+          { domains: ['G12_TONGHOP', 'G12_CH6_DCKL', 'G12_CH8_PHUC'], tier: 'hard' }
+        ],
+        p2: [
+          { domains: ['G12_CH7_IA_IIA', 'G12_CH6_DCKL'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH8_PHUC'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH1_ESTER'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH2_CARB', 'G12_CH4_POLY'], tier: 'any', preferPractical: true }
+        ],
+        p3: [
+          { domains: ['G12_CH4_POLY', 'G12_CH3_NITRO'], tier: 'mid' },
+          { domains: ['G12_CH5_DIEN'], tier: 'mid' },
+          { domains: ['G12_CH1_ESTER'], tier: 'mid' },
+          { domains: ['G11_VOC'], tier: 'vdc', preferPractical: true },
+          { domains: ['G12_CH2_CARB'], tier: 'vdc', preferPractical: true },
+          { domains: ['G12_CH7_IA_IIA', 'G12_CH6_DCKL', 'G12_CH8_PHUC'], tier: 'vdc', preferPractical: true }
+        ]
+      },
+
+      // Sát Đề Tham khảo (Minh họa) Bộ GD&ĐT từ năm 2025 (File GV Phan Văn Nhân & Nguyễn Quốc Dũng)
+      sample2025: {
+        label: 'Đề chuẩn Bộ GD — Sát Đề Minh họa 2025 (50p)',
+        ratioBadge: 'Đề Minh họa 2025 • Biết 27,5% • Hiểu 40% • VD 32,5%',
+        previewHtml: `
+          <div><strong class="text-blue-700 dark:text-blue-300">P1 (18 TN — 8B/6H/4VD):</strong> 1 Hóa 10, 3 Hóa 11 (N–S/Phân bón, ĐCHC, Hydrocarbon), 2 Ester, 1 Carb, 3 Amine–Protein, 2 Polymer, 2 Pin điện, 2 ĐCKL, 2 IA–IIA.</div>
+          <div><strong class="text-indigo-700 dark:text-indigo-300">P2 (4 Đ/S):</strong> Điện phân (Ch5) • Carbohydrate thí nghiệm/đồ thị (Ch2) • Ester–Phổ IR (Ch1 + ĐCHC 11) • Kim loại chuyển tiếp &amp; Phức chất (Ch8).</div>
+          <div><strong class="text-violet-700 dark:text-violet-300">P3 (6 TLN — 2H/4VD):</strong> Carb (Hiểu) • Amine (Hiểu) • ĐCKL (VD) • Ester–Lipid (VD) • Năng lượng hóa học Hóa 10 (VD) • Chuẩn độ/Phức chất (VD).</div>
+        `,
+        p1: [
+          // 8 Biết
+          { domains: ['G12_CH6_DCKL'], tier: 'easy' },
+          { domains: ['G12_CH6_DCKL'], tier: 'easy' },
+          { domains: ['G12_CH7_IA_IIA'], tier: 'easy' },
+          { domains: ['G12_CH4_POLY'], tier: 'easy' },
+          { domains: ['G12_CH1_ESTER'], tier: 'easy' },
+          { domains: ['G12_CH1_ESTER'], tier: 'easy' },
+          { domains: ['G12_CH2_CARB'], tier: 'easy' },
+          { domains: ['G12_CH3_NITRO'], tier: 'easy' },
+          // 6 Hiểu
+          { domains: ['G10_COBAN'], tier: 'mid' },
+          { domains: ['G12_CH7_IA_IIA'], tier: 'mid' },
+          { domains: ['G11_HUUCO'], tier: 'mid' },
+          { domains: ['G12_CH3_NITRO'], tier: 'mid' },
+          { domains: ['G12_CH5_DIEN'], tier: 'mid' },
+          { domains: ['G12_CH5_DIEN'], tier: 'mid' },
+          // 4 Vận dụng
+          { domains: ['G12_CH4_POLY'], tier: 'hard' },
+          { domains: ['G11_VOC'], tier: 'hard' },
+          { domains: ['G11_HUUCO'], tier: 'hard' },
+          { domains: ['G12_CH3_NITRO'], tier: 'hard' }
+        ],
+        p2: [
+          { domains: ['G12_CH5_DIEN'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH2_CARB'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH1_ESTER', 'G11_HUUCO'], tier: 'any', preferPractical: true },
+          { domains: ['G12_CH8_PHUC'], tier: 'any', preferPractical: true }
+        ],
+        p3: [
+          { domains: ['G12_CH2_CARB'], tier: 'mid' },
+          { domains: ['G12_CH3_NITRO'], tier: 'mid' },
+          { domains: ['G12_CH6_DCKL'], tier: 'hard', preferPractical: true },
+          { domains: ['G12_CH1_ESTER'], tier: 'hard', preferPractical: true },
+          { domains: ['G10_NHIET'], tier: 'vdc', preferPractical: true },
+          { domains: ['G12_CH8_PHUC'], tier: 'vdc', preferPractical: true }
+        ]
+      }
+    };
+
+    function matchesMatrixTier(q, tier) {
+      if (!tier || tier === 'any') return true;
+      const lv = normLevel(q.level);
+      if (tier === 'easy') return lv === 'Nhận biết' || lv === 'Cơ bản';
+      if (tier === 'mid')  return lv === 'Thông hiểu' || lv === 'Cơ bản';
+      if (tier === 'hard') return lv === 'Vận dụng' || lv === 'VDC' || isVdc(q);
+      if (tier === 'vdc')  return isVdc(q) || lv === 'VDC' || lv === 'Vận dụng';
+      return true;
+    }
+
+    function pickMatrixSlot(pool, slot, used, usedDomainsInPart) {
+      const rankAndPick = (candidates) => {
+        const avail = candidates.filter(q => !used.has(q.id));
+        if (!avail.length) return null;
+        const scored = avail.map(q => {
+          let score = Math.random() * 1.6;
+          if (state.antiRepeat && state.seenMap[q.id]) score -= 5;
+          if (slot.preferPractical) {
+            if (q.image) score += 1.4;
+            if ((q.stem || '').length >= 220) score += 1.0;
+            if (/\|.*\|/.test(q.stem || '') || /bước 1|giai đoạn 1|thí nghiệm/i.test(q.stem || '')) score += 1.2;
+          }
+          if (slot.tier === 'vdc' && isVdc(q)) score += 1.2;
+          if (slot.tier === 'easy' && normLevel(q.level) === 'Nhận biết') score += 0.9;
+          if (slot.tier === 'mid' && normLevel(q.level) === 'Thông hiểu') score += 0.9;
+          return { q, score };
+        });
+        scored.sort((a, b) => b.score - a.score);
+        const chosen = scored[0].q;
+        used.add(chosen.id);
+        if (usedDomainsInPart) usedDomainsInPart.add(classifyMatrixDomain(chosen));
+        return chosen;
+      };
+
+      const doms = slot.domains || [];
+      const primaryDom = doms[0];
+      const notColliding = (q) => !usedDomainsInPart || !usedDomainsInPart.has(classifyMatrixDomain(q));
+
+      // 1. Khớp đúng chuyên đề chính + đúng mức độ
+      let hit = rankAndPick(pool.filter(q => classifyMatrixDomain(q) === primaryDom && matchesMatrixTier(q, slot.tier) && notColliding(q)));
+      if (hit) return hit;
+
+      // 2. Khớp nhóm chuyên đề kế cận + đúng mức độ
+      if (doms.length > 1) {
+        hit = rankAndPick(pool.filter(q => doms.includes(classifyMatrixDomain(q)) && matchesMatrixTier(q, slot.tier) && notColliding(q)));
+        if (hit) return hit;
+      }
+
+      // 3. Khớp đúng chuyên đề chính (mọi mức độ)
+      hit = rankAndPick(pool.filter(q => doms.includes(classifyMatrixDomain(q)) && notColliding(q)));
+      if (hit) return hit;
+
+      // 4. Bất kỳ câu chưa trùng chuyên đề (nếu cần) + đúng mức độ
+      hit = rankAndPick(pool.filter(q => matchesMatrixTier(q, slot.tier) && notColliding(q)));
+      if (hit) return hit;
+
+      // 5. Fallback cuối cùng
+      return rankAndPick(pool);
+    }
+
+    function buildOfficialMatrixExam(mcqs, tfs, sas, used, mode) {
+      const blueprint = OFFICIAL_MATRICES[mode] || OFFICIAL_MATRICES.hybrid;
+
+      const p1 = [];
+      for (const slot of blueprint.p1) {
+        const q = pickMatrixSlot(mcqs, slot, used, null);
+        if (q) p1.push(q);
+      }
+      if (p1.length < 18) p1.push(...pickDiverse(mcqs, 18 - p1.length, used));
+      // Sắp xếp tự nhiên từ Biết -> Hiểu -> Vận dụng như đề thi thật
+      p1.sort((a, b) => levelRank(a.level) - levelRank(b.level));
+
+      const p2 = [];
+      const p2Domains = new Set();
+      for (const slot of blueprint.p2) {
+        const q = pickMatrixSlot(tfs, slot, used, p2Domains);
+        if (q) p2.push(q);
+      }
+      if (p2.length < 4) p2.push(...pickDiverse(tfs, 4 - p2.length, used));
+
+      const p3 = [];
+      for (const slot of blueprint.p3) {
+        const q = pickMatrixSlot(sas, slot, used, null);
+        if (q) p3.push(q);
+      }
+      if (p3.length < 6) p3.push(...pickDiverse(sas, 6 - p3.length, used));
+      // 2 câu nhẹ đầu Phần III -> 4 câu tính toán/thực tế cuối Phần III
+      p3.sort((a, b) => levelRank(a.level) - levelRank(b.level));
+
+      return { p1, p2, p3, presetLabel: blueprint.label };
+    }
+
+    function updateStandardMatrixPreview() {
+      const mode = document.getElementById('std-matrix-mode')?.value || 'hybrid';
+      const bp = OFFICIAL_MATRICES[mode] || OFFICIAL_MATRICES.hybrid;
+      const ratioEl = document.getElementById('std-matrix-ratio');
+      const prevEl = document.getElementById('std-matrix-preview');
+      if (ratioEl) ratioEl.textContent = bp.ratioBadge;
+      if (prevEl) prevEl.innerHTML = bp.previewHtml;
+    }
+
     function buildExam(preset) {
       const doShuffle = document.getElementById('opt-shuffle-choices')?.checked !== false;
       const all = state.questions;
@@ -1098,45 +1383,13 @@
           presetLabel = `Đề tự chọn (${totalGot} câu)`;
         }
       } else {
-        // ĐỀ CHUẨN CẤU TRÚC & MA TRẬN ĐỘ KHÓ BỘ GD&ĐT (18 TN - 4 Đ/S - 6 TLN, 50 phút, 10đ)
-        const prefer12 = (arr, n) => {
-          const g12 = arr.filter(q => Number(q.grade) === 12);
-          const gOther = arr.filter(q => Number(q.grade) !== 12);
-          const n12 = Math.min(g12.length, Math.round(n * 0.8));
-          const partA = pickDiverse(g12, n12, used);
-          const partB = pickDiverse(gOther, n - partA.length, used);
-          const out = [...partA, ...partB];
-          if (out.length < n) out.push(...pickDiverse(arr, n - out.length, used));
-          return out;
-        };
-
-        const mcqEasy = mcqs.filter(q => ['Nhận biết', 'Cơ bản'].includes(normLevel(q.level)));
-        const mcqMid  = mcqs.filter(q => ['Thông hiểu', 'Cơ bản'].includes(normLevel(q.level)));
-        const mcqHard = mcqs.filter(q => ['Vận dụng', 'VDC'].includes(normLevel(q.level)));
-        p1 = [
-          ...prefer12(mcqEasy, 10),
-          ...prefer12(mcqMid, 4),
-          ...prefer12(mcqHard, 4)
-        ];
-        if (p1.length < 18) p1.push(...pickDiverse(mcqs, 18 - p1.length, used));
-
-        const tfEasy = tfs.filter(q => !isVdc(q));
-        const tfVdc  = tfs.filter(isVdc);
-        p2 = [
-          ...prefer12(tfEasy, 2),
-          ...prefer12(tfVdc, 2)
-        ];
-        if (p2.length < 4) p2.push(...pickDiverse(tfs, 4 - p2.length, used));
-
-        const saEasy = sas.filter(q => ['Nhận biết', 'Cơ bản', 'Thông hiểu'].includes(normLevel(q.level)) && !isVdc(q));
-        const saMid  = sas.filter(q => normLevel(q.level) === 'Vận dụng' && !isVdc(q));
-        const saHard = sas.filter(isVdc);
-        p3 = [
-          ...prefer12(saEasy, 2),
-          ...prefer12(saMid, 2),
-          ...prefer12(saHard, 2)
-        ];
-        if (p3.length < 6) p3.push(...pickDiverse(sas, 6 - p3.length, used));
+        // ĐỀ CHUẨN MA TRẬN BỘ GD&ĐT (Bám sát Đề Minh họa 2025 & Chính thức 2026: 18 TN - 4 Đ/S - 6 TLN, 50 phút)
+        const stdMode = document.getElementById('std-matrix-mode')?.value || 'hybrid';
+        const builtStd = buildOfficialMatrixExam(mcqs, tfs, sas, used, stdMode);
+        p1 = builtStd.p1;
+        p2 = builtStd.p2;
+        p3 = builtStd.p3;
+        presetLabel = builtStd.presetLabel;
         mins = 50;
       }
 
@@ -1979,6 +2232,14 @@
             activeBtn.classList.remove('border-slate-200', 'dark:border-slate-700');
           }
         }
+        const stdPanel = document.getElementById('standard-matrix-panel');
+        if (stdPanel) {
+          stdPanel.classList.toggle('hidden', presetName !== 'standard');
+          if (presetName === 'standard') {
+            updateStandardMatrixPreview();
+            if (window.lucide) lucide.createIcons({ nodes: [stdPanel] });
+          }
+        }
         const thPanel = document.getElementById('tinhhoa-options-panel');
         if (thPanel) {
           thPanel.classList.toggle('hidden', presetName !== 'tinhhoa');
@@ -2143,6 +2404,8 @@
       const btnClearSeenInline = document.getElementById('btn-clear-seen-inline');
       if (btnClearSeenInline) btnClearSeenInline.addEventListener('click', handleClearSeen);
 
+      document.getElementById('std-matrix-mode')?.addEventListener('change', updateStandardMatrixPreview);
+      updateStandardMatrixPreview();
       document.getElementById('btn-start-exam').addEventListener('click', startExam);
       const scrollExamCardTop = () => {
         if (window.innerWidth < 1024) {
