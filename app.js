@@ -245,16 +245,21 @@
 
     function formatExamStem(raw, traps, trapOn) {
       if (!raw) return '';
-      const str = String(raw).trim();
-      // Preserve existing block-HTML formatted stems verbatim
+      let str = String(raw).trim();
+      // Unwrap a single outer <p>...</p> wrapper (no tables/divs/lists/br) so multi-step stems still format cleanly
+      if (/^<p>[^]*<\/p>$/i.test(str) && !/<(?:div|table|ul|ol|br)\b/i.test(str) && (str.match(/<p\b/gi) || []).length === 1) {
+        str = str.slice(3, -4).trim();
+      }
+      // Preserve complex block-HTML formatted stems verbatim
       if (/<(?:p|div|table|ul|ol)\b/i.test(str)) {
         return highlightTraps(renderChemArrows(str), traps, trapOn);
       }
 
       let s = str.replace(/\r\n?/g, '\n');
 
-      // 1. Break before Stages / Steps / Experiments when inline after punctuation
-      s = s.replace(/([.:;?!])\s+((?:[-•–]\s*)?(?:Giai đoạn|Bước|Thí nghiệm|Trường hợp)\s*\d+\s*[:.])/g, '$1\n$2');
+      // 1. Break before Stages / Steps / Experiments / Day headings when inline after punctuation
+      s = s.replace(/([.:;?!])\s+((?:[-•–+]\s*)?(?:Giai đoạn|Bước|Thí nghiệm|Trường hợp)\s*\d+\s*[:.])/g, '$1\n$2');
+      s = s.replace(/([.:;?!])\s+([-•–]\s*(?:Ngày thứ [^\n:]{1,20}|Lần [^\n:]{1,15}|Mẫu [^\n:]{1,15}):)/g, '$1\n$2');
 
       // 2. Break "Cho các phát biểu sau:" / "Cho các nhận định sau:" onto its own line after a sentence
       s = s.replace(/([.?!])\s+((?:Cho các phát biểu|Cho các nhận định|Có các nhận định|Có các phát biểu)[^\n:]{0,60}:)/g, '$1\n$2');

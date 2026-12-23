@@ -18,7 +18,7 @@
       "Δ<sub>r</sub>H°(a) = +164,7 kJ; Δ<sub>r</sub>H°(b) = −802,5 kJ.",
       "n<sub>CH4(a)</sub> = 0,045 Mmol; n<sub>CH4(b)</sub> = (0,045×164,7)/(0,8×802,5) = 0,011544 Mmol."
     ],
-    "solution": "• (1) <b>Đúng</b>: Δ<sub>r</sub>H°(a) = −393,5 − [−74,6 + 2(−241,8)] = +164,7 kJ.<br>• (2) <b>Sai</b>: Phản ứng (a) thu nhiệt mạnh (Δ<sub>r</sub>H° &gt; 0), không thuận lợi về năng lượng.<br>• (3) <b>Đúng</b>: n<sub>H₂</sub> = 0,18 Mmol ⇒ n<sub>CH4(a)</sub> = 0,045 Mmol; Δ<sub>r</sub>H°(b) = −802,5 kJ ⇒ n<sub>CH4(b)</sub> = (0,045×164,7)/(0,8×802,5) = 0,011544 Mmol ⇒ m = (0,045 + 0,011544)×16 = 0,9047 ≈ 0,905 tấn.<br>• (4) <b>Đúng</b>: n<sub>CO₂</sub> = n<sub>CH4</sub> ≈ 0,905/16 = 0,05656 Mmol ⇒ V ≈ 1 402,2 m<sup>3</sup>.<br>• (5) <b>Sai</b>: Nhiệt độ phòng làm tốc độ phản ứng quá chậm (công nghiệp dùng 400–450 °C).<br>• (6) <b>Đúng</b>.<br>⇒ Đáp số: <b>1346</b>."
+    "solution": "• (1) <b>Đúng</b>: Δ<sub>r</sub>H°(a) = −393,5 − [−74,6 + 2(−241,8)] = +164,7 kJ.<br>• (2) <b>Sai</b>: Phản ứng (a) thu nhiệt mạnh (Δ<sub>r</sub>H° &gt; 0), không thuận lợi về năng lượng.<br>• (3) <b>Đúng</b>: n<sub>H₂</sub> = 0,18 Mmol ⇒ n<sub>CH₄(a)</sub> = 0,045 Mmol; Δ<sub>r</sub>H°(b) = −802,5 kJ ⇒ n<sub>CH₄(b)</sub> = (0,045×164,7)/(0,8×802,5) = 0,011544 Mmol ⇒ m = (0,045 + 0,011544)×16 = 0,9047 ≈ 0,905 tấn.<br>• (4) <b>Đúng</b>: n<sub>CO₂</sub> = n<sub>CH₄</sub> ≈ 0,905/16 = 0,05656 Mmol ⇒ V ≈ 1 402,2 m<sup>3</sup>.<br>• (5) <b>Sai</b>: Nhiệt độ phòng làm tốc độ phản ứng quá chậm (công nghiệp dùng 400–450 °C).<br>• (6) <b>Đúng</b>.<br>⇒ Đáp số: <b>1346</b>."
   },
   {
     "id": "vdc09_q2",
@@ -38,7 +38,7 @@
     "hints": [
       "V<sub>CH4(2)</sub> = 0,5·V<sub>O₂</sub>; V<sub>CH4(1)</sub> = ¾·V<sub>N₂</sub> (vì cần V<sub>H₂</sub> = 3·V<sub>N₂</sub>)."
     ],
-    "solution": "• V<sub>O₂</sub> = 420,85 × 21,03% = 88,505 m<sup>3</sup> ⇒ V<sub>CH4(2)</sub> = 0,5 × 88,505 = 44,252 m<sup>3</sup>.<br>• V<sub>N₂</sub> = 420,85 × 78,02% = 328,347 m<sup>3</sup> ⇒ cần V<sub>H₂</sub> = 3·V<sub>N₂</sub> ⇒ V<sub>CH4(1)</sub> = (3/4)·V<sub>N₂</sub> = 246,260 m<sup>3</sup>.<br>• Tổng x = 44,252 + 246,260 = 290,51 ≈ <b>291 m<sup>3</sup></b>."
+    "solution": "• V<sub>O₂</sub> = 420,85 × 21,03% = 88,505 m<sup>3</sup> ⇒ V<sub>CH₄(2)</sub> = 0,5 × 88,505 = 44,252 m<sup>3</sup>.<br>• V<sub>N₂</sub> = 420,85 × 78,02% = 328,347 m<sup>3</sup> ⇒ cần V<sub>H₂</sub> = 3·V<sub>N₂</sub> ⇒ V<sub>CH₄(1)</sub> = (3/4)·V<sub>N₂</sub> = 246,260 m<sup>3</sup>.<br>• Tổng x = 44,252 + 246,260 = 290,51 ≈ <b>291 m<sup>3</sup></b>."
   },
   {
     "id": "vdc09_q4",
@@ -79,7 +79,7 @@
     "hints": [
       "V<sub>CH4</sub> = 0,5·V<sub>O₂</sub> + 0,75·V<sub>N₂</sub>."
     ],
-    "solution": "• V<sub>O₂</sub> = 210 m<sup>3</sup> ⇒ V<sub>CH4(khử O₂)</sub> = 105 m<sup>3</sup>.<br>• V<sub>N₂</sub> = 780 m<sup>3</sup> ⇒ V<sub>H₂</sub> = 3×780 = 2 340 m<sup>3</sup> ⇒ V<sub>CH4(tạo H₂)</sub> = 2 340 / 4 = 585 m<sup>3</sup>.<br>• Tổng V = 105 + 585 = <b>690 m<sup>3</sup></b>.",
+    "solution": "• V<sub>O₂</sub> = 210 m<sup>3</sup> ⇒ V<sub>CH₄(khử O₂)</sub> = 105 m<sup>3</sup>.<br>• V<sub>N₂</sub> = 780 m<sup>3</sup> ⇒ V<sub>H₂</sub> = 3×780 = 2 340 m<sup>3</sup> ⇒ V<sub>CH₄(tạo H₂)</sub> = 2 340 / 4 = 585 m<sup>3</sup>.<br>• Tổng V = 105 + 585 = <b>690 m<sup>3</sup></b>.",
     "image": "images/vdc09_q5_haber_bosch.webp"
   },
   {

@@ -372,7 +372,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q10.webp",
-    "stem": "Pin lithium–ion đã trở thành nguồn năng lượng chủ yếu cho các thiết bị điện tử di động ngày nay. Hơn thế nữa, nhờ những ưu điểm nổi bật so với các loại pin khác – đơn cử như mật độ lưu trữ năng lượng vượt trội – chúng đã mở đường cho sự phát triển của hàng loạt ứng dụng, vượt xa khỏi phạm vi công nghệ cốt lõi ban đầu, nổi bật là ứng dụng cho xe hybrid và xe điện. Cấu tạo của pin: Điện cực iron phosphate (FePO₄), ở ngăn 1 có khối lượng mFePO₄ = 4,7 kg. Khi pin được sạc đầy, điện cực ở ngăn 2 được bao phủ bởi một lớp vật liệu carbon đã lithium hóa (công thức LiC₆) nặng 1,1 kg. Các điện cực này được nhúng trong chất điện li hữu cơ dạng ion có chứa ion lithium và hai ngăn được phân cách bởi một màng ngăn.\n- Để khởi động, chiếc xe ô tô cần điện lượng là qo = 45 Ah.\n- Trong quá trình phóng điện của pin, các phản ứng hóa học tại các điện cực được mô tả như sau:\nGiải phóng lithium tại ngăn 2:\nLiC₆(s) → 6C(s) + Li⁺(aq) + e Hình thành lithium iron phosphate có công thức LiFePO₄. Li⁺(aq) + e + FePO₄(s) → LiFePO₄(s) Một học sinh vẽ lại sơ đồ pin trong quá trình phóng điện như sau:\nCho biết: Điện lượng: q = ne.F. Trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, F = 96485 C/mol, 1 C = 1 As.",
+    "stem": "<p>Cho các hydrocarbon có công thức khung phân tử như hình vẽ:</p>",
     "statements": [
       {
         "label": "a",
@@ -857,7 +857,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q23.webp",
-    "stem": "Cho mô hình cấu tạo nguyên tử sodium (Na) và chlorine (Cl) như sau:\nMột cách đơn giản, xét trên mặt phẳng, hợp chất ion NaCl ở trên gồm các ion Na⁺ và ion Cl⁻ được sắp xếp theo trật tự như hình sau đây:\nCác ion cùng dấu không tiếp xúc nhau, ion ngược dấu tiếp xúc nhau. Sự sắp xếp tuần tự, lặp đi lặp lại như trên tạo thành khối tinh thể NaCl. Coi mỗi hình vuông ABCD là một ô đơn vị của tinh thể (trong đó các điểm A, B, C, D là tâm của các nguyên tử). Cho bán kính của ion Na⁺ và Cl⁻ là 0,095 nm và 0,181 nm. Cho số 𝜋= 3,14.",
+    "stem": "Cho mô hình cấu tạo nguyên tử sodium (Na) và chlorine (Cl) như sau:\nMột cách đơn giản, xét trên mặt phẳng, hợp chất ion NaCl ở trên gồm các ion Na⁺ và ion Cl⁻ được sắp xếp theo trật tự như hình sau đây:\nCác ion cùng dấu không tiếp xúc nhau, ion ngược dấu tiếp xúc nhau. Sự sắp xếp tuần tự, lặp đi lặp lại như trên tạo thành khối tinh thể NaCl. Coi mỗi hình vuông ABCD là một ô đơn vị của tinh thể (trong đó các điểm A, B, C, D là tâm của các nguyên tử). Cho bán kính của ion Na⁺ và Cl⁻ là 0,095 nm và 0,181 nm. Cho số π= 3,14.",
     "statements": [
       {
         "label": "a",
@@ -1060,7 +1060,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q28.webp",
-    "stem": "Nước là chất điện li yếu: H₂O ⇌ H⁺ +OH− Tích số nồng độ các ion H⁺ và OH− trong nước nguyên chất ở mỗi nhiệt độ là một hằng số, gọi là tích số ion của nước, kí hiệu 𝐾𝑤 (Kw = [H⁺][OH−]). Độ acid và độ kiềm của dung dịch có thể được đánh giá bằng nồng độ H⁺ hoặc quy về một giá trị gọi là pH với quy ước như sau: pH = −lg [H⁺]. Hình bên biểu diễn sự thay đổi pH của nước tinh khiệt theo nhiệt độ:",
+    "stem": "Nước là chất điện li yếu: H₂O ⇌ H⁺ +OH− Tích số nồng độ các ion H⁺ và OH− trong nước nguyên chất ở mỗi nhiệt độ là một hằng số, gọi là tích số ion của nước, kí hiệu Kw (Kw = [H⁺][OH−]). Độ acid và độ kiềm của dung dịch có thể được đánh giá bằng nồng độ H⁺ hoặc quy về một giá trị gọi là pH với quy ước như sau: pH = −lg [H⁺]. Hình bên biểu diễn sự thay đổi pH của nước tinh khiệt theo nhiệt độ:",
     "statements": [
       {
         "label": "a",
@@ -1303,7 +1303,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q35.webp",
-    "stem": "Kevlar là một polyamide có độ bền kéo rất cao. Loại vật liệu này được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Kevlar được điều chế bằng phản ứng trùng ngưng của hai chất sau:\nH O O C C O O H H 2 N N H 2 terephthalic acid 1,4- diaminebenzene",
+    "stem": "Kevlar là một polyamide có độ bền kéo rất cao. Loại vật liệu này được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Kevlar được điều chế bằng phản ứng trùng ngưng của hai chất sau:\nHOOC–C₆H₄–COOH và H₂N–C₆H₄–NH₂ terephthalic acid 1,4- diaminebenzene",
     "statements": [
       {
         "label": "a",

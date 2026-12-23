@@ -60,7 +60,7 @@
       "Giải (4x + 46)/(16x + 414) = 0,12971 ⇒ x = 4 (M = 478).",
       "Đốt 1 mol CH<sub>4</sub> tỏa 890,5 kJ; đổi kJ sang kWh bằng cách chia 3 600."
     ],
-    "solution": "• %H = (4x + 46) / (16x + 23×18) = 0,12971 ⇒ x = 4 ⇒ công thức (CH<sub>4</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>23</sub> (M = 478).<br>• Trong 1 tấn = 10<sup>6</sup> g tinh thể có n<sub>CH4</sub> = 4 × (10<sup>6</sup> / 478) = 8368,20 mol.<br>• CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(l) có Δ<sub>r</sub>H° = −393,5 + 2(−285,8) − (−74,6) = −890,5 kJ/mol.<br>• Năng lượng sinh ra: E = (8368,20 × 890,5) / 3600 = 2069,97 ≈ <b>2070 kWh</b>.",
+    "solution": "• %H = (4x + 46) / (16x + 23×18) = 0,12971 ⇒ x = 4 ⇒ công thức (CH<sub>4</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>23</sub> (M = 478).<br>• Trong 1 tấn = 10<sup>6</sup> g tinh thể có n<sub>CH₄</sub> = 4 × (10<sup>6</sup> / 478) = 8368,20 mol.<br>• CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(l) có Δ<sub>r</sub>H° = −393,5 + 2(−285,8) − (−74,6) = −890,5 kJ/mol.<br>• Năng lượng sinh ra: E = (8368,20 × 890,5) / 3600 = 2069,97 ≈ <b>2070 kWh</b>.",
     "image": "images/vdc04_q3_methane_hydrate.webp"
   },
   {
@@ -82,7 +82,7 @@
       "n<sub>CH4</sub> = n<sub>CO₂</sub> = 0,20 mol ⇒ n<sub>H₂O trong tinh thể</sub> = 1,55 − 2×0,20 = 1,15 mol ⇒ x: y = 4: 23 ≈ 0,174.",
       "Kiểm tra lại lũy thừa 10 ở phát biểu (3) và (4)."
     ],
-    "solution": "• n<sub>CH4</sub> = n<sub>CaCO₃</sub> = 0,20 mol; n<sub>H₂O tổng</sub> = 27,9/18 = 1,55 mol ⇒ n<sub>H₂O(hydrate)</sub> = 1,55 − 0,40 = 1,15 mol ⇒ x: y = 0,20: 1,15 = 4: 23 ≈ 0,174.<br>• (1) <b>Sai</b>: Methane hydrate là hợp chất bao (clathrate), không phải carbohydrate.<br>• (2) <b>Đúng</b> (x: y ≈ 0,17).<br>• (3) <b>Sai</b>: V<sub>CH4</sub> = (6,67×10<sup>14</sup> / 478) × 4 × 24,79 × 10<sup>−3</sup> ≈ 1,38×10<sup>11</sup> m<sup>3</sup> (≠ 8×10<sup>13</sup> m<sup>3</sup>).<br>• (4) <b>Sai</b>: V<sub>tinh thể</sub> = 6,67×10<sup>11</sup> kg / 950 kg/m<sup>3</sup> ≈ 7,02×10<sup>8</sup> m<sup>3</sup> (≠ 2×10<sup>11</sup> m<sup>3</sup>).<br>⇒ Các phát biểu sai: <b>134</b>."
+    "solution": "• n<sub>CH₄</sub> = n<sub>CaCO₃</sub> = 0,20 mol; n<sub>H₂O tổng</sub> = 27,9/18 = 1,55 mol ⇒ n<sub>H₂O(hydrate)</sub> = 1,55 − 0,40 = 1,15 mol ⇒ x: y = 0,20: 1,15 = 4: 23 ≈ 0,174.<br>• (1) <b>Sai</b>: Methane hydrate là hợp chất bao (clathrate), không phải carbohydrate.<br>• (2) <b>Đúng</b> (x: y ≈ 0,17).<br>• (3) <b>Sai</b>: V<sub>CH₄</sub> = (6,67×10<sup>14</sup> / 478) × 4 × 24,79 × 10<sup>−3</sup> ≈ 1,38×10<sup>11</sup> m<sup>3</sup> (≠ 8×10<sup>13</sup> m<sup>3</sup>).<br>• (4) <b>Sai</b>: V<sub>tinh thể</sub> = 6,67×10<sup>11</sup> kg / 950 kg/m<sup>3</sup> ≈ 7,02×10<sup>8</sup> m<sup>3</sup> (≠ 2×10<sup>11</sup> m<sup>3</sup>).<br>⇒ Các phát biểu sai: <b>134</b>."
   },
   {
     "id": "vdc04_q5",
