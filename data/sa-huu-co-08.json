@@ -22,7 +22,7 @@
     "type": "sa",
     "grade": "12",
     "chapter": "Chương 3: Hợp chất chứa nitrogen",
-    "stem": "Một nhóm học sinh tiến hành thí nghiệm đo pH để so sánh tính base của một số amine và ammonia trong dung môi nước với giả thuyết “Khi tăng số lượng carbon trong phân tử amine thì tính base của amine tăng làm cho\npH của dung dịch tăng”. Nhóm học sinh tiến hành như sau:\n• Bước 1: Chuẩn bị các cốc chứa dung dịch có nồng độ 0,1M của các chất NH₃, CH₃NH₂, CH₃CH₂NH₂, (CH₃)₂NH và CH₃CH₂CH₂NH₂ đều ở 25°C.\n• Bước 2: Dùng thiết bị đo pH để đo giá trị pH của các dung dịch.\n• Bước 3: Ghi kết quả đo được ở bảng sau:\nDung dịch NH₃ CH₃NH₂ CH₃CH₂NH₂ CH₃CH₂CH₂NH₂ (CH₃)₂NH Giá trị pH 11,1 11,3 11,4 11,5 11,7",
+    "stem": "Một nhóm học sinh tiến hành thí nghiệm đo pH để so sánh tính base của một số amine và ammonia trong dung môi nước với giả thuyết “Khi tăng số lượng carbon trong phân tử amine thì tính base của amine tăng làm cho\npH của dung dịch tăng”. Nhóm học sinh tiến hành như sau:\n• Bước 1: Chuẩn bị các cốc chứa dung dịch có nồng độ 0,1M của các chất NH₃, CH₃NH₂, CH₃CH₂NH₂, (CH₃)₂NH và CH₃CH₂CH₂NH₂ đều ở 25°C.\n• Bước 2: Dùng thiết bị đo pH để đo giá trị pH của các dung dịch.\n• Bước 3: Ghi kết quả đo được ở bảng sau:\n| Dung dịch | NH₃ | CH₃NH₂ | CH₃CH₂NH₂ | CH₃CH₂CH₂NH₂ | (CH₃)₂NH |\n| Giá trị pH | 11,1 | 11,3 | 11,4 | 11,5 | 11,7 |\n",
     "answer": "2",
     "tolerance": 0,
     "unit": "nhóm",
@@ -617,7 +617,7 @@
     "type": "sa",
     "grade": "12",
     "chapter": "Chương 1: Ester – Lipid",
-    "stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể. Trung bình 1 gam chất béo cung cấp 37,7 kJ. Mỗi ngày, một học sinh trung học phổ thông cần cung cấp 10⁰⁰⁰ kJ (trong đó năng lượng từ chất béo đóng góp 20%) thì học sinh đó phải ăn bao nhiêu gam chất béo cho phù hợp? (Kết quả làm tròn đến hàng đơn vị)",
+    "stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể. Trung bình 1 gam chất béo cung cấp 37,7 kJ. Mỗi ngày, một học sinh trung học phổ thông cần cung cấp 1000⁰ kJ (trong đó năng lượng từ chất béo đóng góp 20%) thì học sinh đó phải ăn bao nhiêu gam chất béo cho phù hợp? (Kết quả làm tròn đến hàng đơn vị)",
     "answer": "53",
     "tolerance": 0,
     "unit": "g",
@@ -678,7 +678,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
     ],
-    "solution": "m<sub>muối</sub> = 10⁰⁰ + 150 – (150/40/3)×92 = 10³⁵ kg ⇒ m = 10³⁵/0,75 = <b>1380</b> kg.",
+    "solution": "m<sub>muối</sub> = 1000 + 150 – (150/40/3)×92 = 10³⁵ kg ⇒ m = 10³⁵/0,75 = <b>1380</b> kg.",
     "traps": [
       "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
     ],
@@ -1114,7 +1114,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
     ],
-    "solution": "Hai monomer là glutaric acid HOOC–(CH<sub>2</sub>)<sub>3</sub>–COOH (M = 132) và neopentyl glycol HO–CH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>–OH (M = 104). Mắt xích có M = 132 + 104 – 36 = 200. Monomer lớn hơn là glutaric acid: m = (10⁰⁰/200)×132 / 0,8 = <b>825</b> kg.",
+    "solution": "Hai monomer là glutaric acid HOOC–(CH<sub>2</sub>)<sub>3</sub>–COOH (M = 132) và neopentyl glycol HO–CH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>–OH (M = 104). Mắt xích có M = 132 + 104 – 36 = 200. Monomer lớn hơn là glutaric acid: m = (1000/200)×132 / 0,8 = <b>825</b> kg.",
     "traps": [
       "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
     ],

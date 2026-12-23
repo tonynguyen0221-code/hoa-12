@@ -178,7 +178,7 @@
     "hints": [
       "Tỉ lệ 2 NH₃ → 1 (NH₄)₂SO₄; chia cho hiệu suất tổng 0,95 × 0,93."
     ],
-    "solution": "<p>n<sub>(NH₄)₂SO₄</sub> = 7 × 10<sup>6</sup> / 132 = 53 030,30 mol.</p><p>Hiệu suất chung H = 0,95 × 0,93 = 0,8835.</p><p>n<sub>NH₃ cần</sub> = 2 × 53 030,30 / 0,8835 = 120 045,96 mol.</p><p>V<sub>NH₃</sub> = 120 045,96 × 24,79 / 10⁰⁰ = 2975,94 m<sup>3</sup> ≈ <b>2976 m<sup>3</sup></b>.</p><p><b>Đáp số: 2976</b></p>"
+    "solution": "<p>n<sub>(NH₄)₂SO₄</sub> = 7 × 10<sup>6</sup> / 132 = 53 030,30 mol.</p><p>Hiệu suất chung H = 0,95 × 0,93 = 0,8835.</p><p>n<sub>NH₃ cần</sub> = 2 × 53 030,30 / 0,8835 = 120 045,96 mol.</p><p>V<sub>NH₃</sub> = 120 045,96 × 24,79 / 1000 = 2975,94 m<sup>3</sup> ≈ <b>2976 m<sup>3</sup></b>.</p><p><b>Đáp số: 2976</b></p>"
   },
   {
     "id": "vc10_q11",
@@ -286,7 +286,7 @@
     "hints": [
       "Tính n(NH₄⁺) trong 500 000 L nước, sau đó tính lần lượt O₂ và N₂ theo hiệu suất từng giai đoạn."
     ],
-    "solution": "<p>m<sub>NH₄⁺</sub> = 500 000 L × 56 mg/L = 28 000 g = 28 kg ⇒ n<sub>NH₄⁺</sub> = 28 000 / 18 = 1 555,56 mol.</p><p>Bước 1 (H = 95%): n<sub>NH₄⁺ phản ứng</sub> = 1 555,56 × 0,95 = 1 477,78 mol.</p><p>Lượng O<sub>2</sub> tối thiểu cho bước 1: n<sub>O₂</sub> = 2 × 1 477,78 = 2 955,56 mol ⇒ a = 2 955,56 × 32 / 10⁰⁰ = 94,58 kg (hoặc nếu tính O<sub>2</sub> theo toàn bộ NH<sub>4</sub><sup>+</sup> ban đầu: 99,56 kg; lưu ý theo công thức chuẩn bộ đề: n<sub>O₂</sub> = 2 × n<sub>NH₄⁺ ban đầu</sub> = 3111,11 mol ⇒ a = 99,56 kg).</p><p>Bước 2 (H = 90%): n<sub>N₂</sub> = (1/2) × 1 477,78 × 0,90 = 665,0 mol ⇒ b = 665,0 × 28 / 10⁰⁰ = 18,62 kg.</p><p>a + b = 99,56 + 18,62 = 118,18 ≈ <b>118</b>.</p><p><b>Đáp số: 118</b></p>"
+    "solution": "<p>m<sub>NH₄⁺</sub> = 500 000 L × 56 mg/L = 28 000 g = 28 kg ⇒ n<sub>NH₄⁺</sub> = 28 000 / 18 = 1 555,56 mol.</p><p>Bước 1 (H = 95%): n<sub>NH₄⁺ phản ứng</sub> = 1 555,56 × 0,95 = 1 477,78 mol.</p><p>Lượng O<sub>2</sub> tối thiểu cho bước 1: n<sub>O₂</sub> = 2 × 1 477,78 = 2 955,56 mol ⇒ a = 2 955,56 × 32 / 1000 = 94,58 kg (hoặc nếu tính O<sub>2</sub> theo toàn bộ NH<sub>4</sub><sup>+</sup> ban đầu: 99,56 kg; lưu ý theo công thức chuẩn bộ đề: n<sub>O₂</sub> = 2 × n<sub>NH₄⁺ ban đầu</sub> = 3111,11 mol ⇒ a = 99,56 kg).</p><p>Bước 2 (H = 90%): n<sub>N₂</sub> = (1/2) × 1 477,78 × 0,90 = 665,0 mol ⇒ b = 665,0 × 28 / 1000 = 18,62 kg.</p><p>a + b = 99,56 + 18,62 = 118,18 ≈ <b>118</b>.</p><p><b>Đáp số: 118</b></p>"
   },
   {
     "id": "vc10_q19",
@@ -902,7 +902,7 @@
     "hints": [
       "Mỗi mol Ca²⁺ hoặc Mg²⁺ cần 1 mol CO₃²⁻ để kết tủa hoàn toàn."
     ],
-    "solution": "<p>Trong 1 m<sup>3</sup> = 10⁰⁰ L: tổng n(Ca<sup>2+</sup> + Mg<sup>2+</sup>) = 10⁰⁰ × (3,0 × 10<sup>−3</sup> + 1,2 × 10<sup>−4</sup>) = 3,12 mol.</p><p>n<sub>Na₂CO₃</sub> = n<sub>CO₃ 2−</sub> = 3,12 mol ⇒ m<sub>Na₂CO₃</sub> = 3,12 × 106 = 330,72 ≈ <b>331 g</b>.</p><p><b>Đáp số: 331</b></p>"
+    "solution": "<p>Trong 1 m<sup>3</sup> = 1000 L: tổng n(Ca<sup>2+</sup> + Mg<sup>2+</sup>) = 1000 × (3,0 × 10<sup>−3</sup> + 1,2 × 10<sup>−4</sup>) = 3,12 mol.</p><p>n<sub>Na₂CO₃</sub> = n<sub>CO₃ 2−</sub> = 3,12 mol ⇒ m<sub>Na₂CO₃</sub> = 3,12 × 106 = 330,72 ≈ <b>331 g</b>.</p><p><b>Đáp số: 331</b></p>"
   },
   {
     "id": "vc10_q64",

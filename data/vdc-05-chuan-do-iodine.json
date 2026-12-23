@@ -38,7 +38,7 @@
     "hints": [
       "n<sub>Cl₂</sub> = n<sub>I₂</sub> = ½·n<sub>Na₂S₂O₃</sub>."
     ],
-    "solution": "• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½·n<sub>Na₂S₂O₃</sub> = ½ × 4,3·10<sup>−3</sup> × 0,01 = 2,15·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu: m<sub>Cl₂</sub> = 2,15·10<sup>−4</sup> × 71·10⁰⁰ = 15,265 ≈ <b>15,3 mg/L</b>."
+    "solution": "• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½·n<sub>Na₂S₂O₃</sub> = ½ × 4,3·10<sup>−3</sup> × 0,01 = 2,15·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu: m<sub>Cl₂</sub> = 2,15·10<sup>−4</sup> × 71·1000 = 15,265 ≈ <b>15,3 mg/L</b>."
   },
   {
     "id": "vdc05_q3",
@@ -99,7 +99,7 @@
     "hints": [
       "1 O<sub>2</sub> → 2 MnO(OH)<sub>2</sub> → 2 I<sub>2</sub> → 4 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>O₂</sub> = ¼·n<sub>S₂O₃</sub>."
     ],
-    "solution": "• Theo bảo toàn electron: O<sub>2</sub> + 4e → 2O<sup>2−</sup> và 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → S<sub>4</sub>O<sub>6</sub><sup>2−</sup> + 2e ⇒ n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub>.<br>• Trong 100,0 mL nước: n<sub>O₂</sub> = ¼ × 10,5·10<sup>−3</sup> × 0,01 = 2,625·10<sup>−5</sup> mol.<br>• Trong 1 L nước: m<sub>O₂</sub> = 2,625·10<sup>−4</sup> × 32·10⁰⁰ = <b>8,4 mg/L</b>."
+    "solution": "• Theo bảo toàn electron: O<sub>2</sub> + 4e → 2O<sup>2−</sup> và 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → S<sub>4</sub>O<sub>6</sub><sup>2−</sup> + 2e ⇒ n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub>.<br>• Trong 100,0 mL nước: n<sub>O₂</sub> = ¼ × 10,5·10<sup>−3</sup> × 0,01 = 2,625·10<sup>−5</sup> mol.<br>• Trong 1 L nước: m<sub>O₂</sub> = 2,625·10<sup>−4</sup> × 32·1000 = <b>8,4 mg/L</b>."
   },
   {
     "id": "vdc05_q6",
@@ -161,7 +161,7 @@
     "hints": [
       "n<sub>Cl₂</sub>(1 L) = 10 × ½ × 2,8·10<sup>−3</sup> × 0,01 mol."
     ],
-    "solution": "• Trong 100 mL mẫu A: n<sub>Cl₂</sub> = ½ × 2,8·10<sup>−3</sup> × 0,01 = 1,4·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu A: m<sub>Cl₂</sub> = 1,4·10<sup>−4</sup> × 71·10⁰⁰ = <b>9,94 mg/L</b>."
+    "solution": "• Trong 100 mL mẫu A: n<sub>Cl₂</sub> = ½ × 2,8·10<sup>−3</sup> × 0,01 = 1,4·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu A: m<sub>Cl₂</sub> = 1,4·10<sup>−4</sup> × 71·1000 = <b>9,94 mg/L</b>."
   },
   {
     "id": "vdc05_q9",
@@ -192,7 +192,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,08125 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H₂SO₄ 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na₂S₂O₃) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau:\nLần chuẩn độ Lần 1 Lần 2 Lần 3 Thể tích dung dịch Na₂S₂O₃ 0,1 M (mL) 17,9 18,1 18,0 Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau:\nI₂ + 2OH– → I– + IO– + H₂O CH₂OH[CHOH]₄–CHO + IO– → CH₂OH[CHOH]₄–COOH + I– I₂ + 2Na2S2O₃ → 2NaI + Na₂S₄O₆. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị).",
+    "stem": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,08125 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H₂SO₄ 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na₂S₂O₃) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau:\n| Lần chuẩn độ | Lần 1 | Lần 2 | Lần 3 |\n| Thể tích dd Na₂S₂O₃ 0,1 M (mL) | 17,9 | 18,1 | 18,0 |\n Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau:\nI₂ + 2OH– → I– + IO– + H₂O CH₂OH[CHOH]₄–CHO + IO– → CH₂OH[CHOH]₄–COOH + I– I₂ + 2Na2S2O₃ → 2NaI + Na₂S₄O₆. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị).",
     "answer": "96",
     "tolerance": 0,
     "unit": "%",
@@ -224,7 +224,7 @@
       "V<sub>tb</sub> = (12,65 + 12,6 + 12,6)/3 = 12,6167 mL.",
       "m<sub>Cl₂</sub>(mg/L) = 10 × ½ × V<sub>tb</sub> × 0,01 × 71."
     ],
-    "solution": "• V<sub>tb</sub> = (12,65 + 12,6 + 12,6) / 3 = 12,6167 mL.<br>• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½ × 12,6167·10<sup>−3</sup> × 0,01 = 6,3083·10<sup>−5</sup> mol.<br>• Dư lượng Cl<sub>2</sub> = 6,3083·10<sup>−4</sup> × 71·10⁰⁰ = 44,789 ≈ <b>44,8 mg/L</b>."
+    "solution": "• V<sub>tb</sub> = (12,65 + 12,6 + 12,6) / 3 = 12,6167 mL.<br>• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½ × 12,6167·10<sup>−3</sup> × 0,01 = 6,3083·10<sup>−5</sup> mol.<br>• Dư lượng Cl<sub>2</sub> = 6,3083·10<sup>−4</sup> × 71·1000 = 44,789 ≈ <b>44,8 mg/L</b>."
   },
   {
     "id": "vdc05_q12",
@@ -234,7 +234,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,103 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H₂SO₄ 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na₂S₂O₃) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau:\nLần chuẩn độ Lần 1 Lần 2 Lần 3 Thể tích dung dịch Na₂S₂O₃ 0,1 M (mL) 27,0 27,1 27,1 Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau:\nI₂ + 2OH– → I– + IO– + H₂O CH₂OH[CHOH]₄–CHO + IO– → CH₂OH[CHOH]₄–COOH +I– I₂ + 2Na2S2O₃ → 2NaI + Na₂S₄O₆. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị).",
+    "stem": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,103 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H₂SO₄ 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na₂S₂O₃) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau:\n| Lần chuẩn độ | Lần 1 | Lần 2 | Lần 3 |\n| Thể tích dd Na₂S₂O₃ 0,1 M (mL) | 27,0 | 27,1 | 27,1 |\n Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau:\nI₂ + 2OH– → I– + IO– + H₂O CH₂OH[CHOH]₄–CHO + IO– → CH₂OH[CHOH]₄–COOH +I– I₂ + 2Na2S2O₃ → 2NaI + Na₂S₄O₆. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị).",
     "answer": "91",
     "tolerance": 1,
     "unit": "%",
@@ -330,6 +330,6 @@
       "Theo phương trình, n(vitamin C trong 25 mL) = n(I₂) = 0,02925 × 0,00125 mol.",
       "Nhân với 176·10⁰⁰ để ra mg trong 25 mL, rồi nhân 350/25 = 14."
     ],
-    "solution": "<p><b>Bước 1:</b> Tính số mol vitamin C trong 25 mL mẫu:</p><p>n<sub>C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> (25 mL)</sub> = n<sub>I<sub>2</sub></sub> = 29,25×10<sup>−3</sup> × 0,00125 = 3,65625×10<sup>−5</sup> mol.</p><p><b>Bước 2:</b> Quy đổi sang chai 350 mL (gấp 350/25 = 14 lần):</p><p>m<sub>vitamin C (350 mL)</sub> = 3,65625×10<sup>−5</sup> × 14 × 176·10⁰⁰ = 90,09 mg ≈ <b>90 mg</b>.</p>"
+    "solution": "<p><b>Bước 1:</b> Tính số mol vitamin C trong 25 mL mẫu:</p><p>n<sub>C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> (25 mL)</sub> = n<sub>I<sub>2</sub></sub> = 29,25×10<sup>−3</sup> × 0,00125 = 3,65625×10<sup>−5</sup> mol.</p><p><b>Bước 2:</b> Quy đổi sang chai 350 mL (gấp 350/25 = 14 lần):</p><p>m<sub>vitamin C (350 mL)</sub> = 3,65625×10<sup>−5</sup> × 14 × 176·1000 = 90,09 mg ≈ <b>90 mg</b>.</p>"
   }
 ]

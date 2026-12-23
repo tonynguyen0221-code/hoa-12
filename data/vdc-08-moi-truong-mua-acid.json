@@ -59,7 +59,7 @@
     "hints": [
       "Kiểm tra từng phép tính ở (2), (3), (4)."
     ],
-    "solution": "• (1) <b>Sai</b>: CuSO<sub>4</sub>·5H<sub>2</sub>O màu xanh lam, còn CuSO<sub>4</sub> khan màu trắng.<br>• (2) <b>Đúng</b>: (2000×0,96/160)×2×250×0,85 = 5 100 kg.<br>• (3) <b>Đúng</b>: 3000 × 0,7 × 3 × 0,25 = 1 575 g = 1,575 kg.<br>• (4) <b>Đúng</b>: 1,0 × 10<sup>−4</sup> × 250·10⁰⁰ = 25,0 mg.<br>⇒ Đáp số: <b>234</b>."
+    "solution": "• (1) <b>Sai</b>: CuSO<sub>4</sub>·5H<sub>2</sub>O màu xanh lam, còn CuSO<sub>4</sub> khan màu trắng.<br>• (2) <b>Đúng</b>: (2000×0,96/160)×2×250×0,85 = 5 100 kg.<br>• (3) <b>Đúng</b>: 3000 × 0,7 × 3 × 0,25 = 1 575 g = 1,575 kg.<br>• (4) <b>Đúng</b>: 1,0 × 10<sup>−4</sup> × 250·1000 = 25,0 mg.<br>⇒ Đáp số: <b>234</b>."
   },
   {
     "id": "vdc08_q4",
@@ -131,7 +131,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 08",
-    "stem": "Sulfur dioxide (SO₂) là một chất khí không màu, mùi hắc, độc và là một trong những tác nhân hàng đầu gây mưa acid. Để tách SO₂ có trong một nguồn khí thải của nhà máy nhiệt điện, người ta dẫn khí thải đi qua thiết bị lọc bụi tĩnh điện rồi qua thiết bị khử lưu huỳnh ướt (sơ đồ hình bên). Cho biết lưu lượng khí thải của nhà máy đó là 10⁰⁰⁰ m³/giờ (đã hiệu chỉnh tới điều kiện chuẩn) và SO₂ chiếm 0,15% thể tích khí thải. Cho các phát biểu sau\n(1) Phương trình hóa học chứng minh SO₂ là tác nhân gây mưa acid:\nSO₂ + ½O₂ + H₂O → H₂SO₄\n(2) Mưa acid làm bào mòn núi đá vôi và phá hủy các vật dụng bằng kim loại sắt trong gang thép:\nCaCO₃ + H₂SO₄ → CaSO₄ + CO₂ + H₂O Fe + H₂SO₄ → FeSO₄ + H₂\n(3) Sữa đá vôi được máy khuấy trộn với O₂ thành hỗn hợp chứa các hạt rắn và khí. Hỗn hợp này được máy bơm bơm lên dàn vòi phun và hấp thụ SO₂ theo nguyên tắc ngược chiều:\nCaCO₃ + SO₂ + ½O₂ + 2H₂O → CaSO₄·2H₂O + CO₂\n(4) Khối lượng CaCO₃ (theo kilogam) tối thiểu tiêu thụ mỗi ngày đêm để loại bỏ 95% lượng SO₂ có trong khí thải của nhà máy trên là 1380 kg (làm tròn đến hàng đơn vị). Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "stem": "Sulfur dioxide (SO₂) là một chất khí không màu, mùi hắc, độc và là một trong những tác nhân hàng đầu gây mưa acid. Để tách SO₂ có trong một nguồn khí thải của nhà máy nhiệt điện, người ta dẫn khí thải đi qua thiết bị lọc bụi tĩnh điện rồi qua thiết bị khử lưu huỳnh ướt (sơ đồ hình bên). Cho biết lưu lượng khí thải của nhà máy đó là 1000⁰ m³/giờ (đã hiệu chỉnh tới điều kiện chuẩn) và SO₂ chiếm 0,15% thể tích khí thải. Cho các phát biểu sau\n(1) Phương trình hóa học chứng minh SO₂ là tác nhân gây mưa acid:\nSO₂ + ½O₂ + H₂O → H₂SO₄\n(2) Mưa acid làm bào mòn núi đá vôi và phá hủy các vật dụng bằng kim loại sắt trong gang thép:\nCaCO₃ + H₂SO₄ → CaSO₄ + CO₂ + H₂O Fe + H₂SO₄ → FeSO₄ + H₂\n(3) Sữa đá vôi được máy khuấy trộn với O₂ thành hỗn hợp chứa các hạt rắn và khí. Hỗn hợp này được máy bơm bơm lên dàn vòi phun và hấp thụ SO₂ theo nguyên tắc ngược chiều:\nCaCO₃ + SO₂ + ½O₂ + 2H₂O → CaSO₄·2H₂O + CO₂\n(4) Khối lượng CaCO₃ (theo kilogam) tối thiểu tiêu thụ mỗi ngày đêm để loại bỏ 95% lượng SO₂ có trong khí thải của nhà máy trên là 1380 kg (làm tròn đến hàng đơn vị). Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
     "answer": "1234",
     "tolerance": 0,
     "unit": "",
@@ -141,7 +141,7 @@
     "hints": [
       "V<sub>SO₂(1 ngày)</sub> = 10 000 × 24 × 0,15% = 360 m<sup>3</sup> = 360 000 L."
     ],
-    "solution": "• (1), (2), (3) đều <b>Đúng</b>.<br>• (4) <b>Đúng</b>: V<sub>SO₂/ngày</sub> = 10 000 × 24 × 0,15% = 360 m<sup>3</sup> ⇒ n<sub>SO₂</sub> = 360 000 / 24,79 = 14 521,98 mol.<br>m<sub>CaCO₃</sub> = 14 521,98 × 95% × 100 / 10⁰⁰ = 1379,59 ≈ 1 380 kg.<br>⇒ Đáp số: <b>1234</b>.",
+    "solution": "• (1), (2), (3) đều <b>Đúng</b>.<br>• (4) <b>Đúng</b>: V<sub>SO₂/ngày</sub> = 10 000 × 24 × 0,15% = 360 m<sup>3</sup> ⇒ n<sub>SO₂</sub> = 360 000 / 24,79 = 14 521,98 mol.<br>m<sub>CaCO₃</sub> = 14 521,98 × 95% × 100 / 1000 = 1379,59 ≈ 1 380 kg.<br>⇒ Đáp số: <b>1234</b>.",
     "image": "images/vdc08_q8_khu_so2_uot.webp"
   },
   {
@@ -162,7 +162,7 @@
     "hints": [
       "(5): C<sub>max</sub>(SO<sub>2</sub> than, loại 1) = 500 × 0,85 × 0,6 = 255 mg/m<sup>3</sup>; đo được = (1,875×10<sup>−4</sup>×64·10⁰⁰)/0,04 = 300 mg/m<sup>3</sup>."
     ],
-    "solution": "• (1) <b>Đúng</b>.<br>• (2) <b>Đúng</b>: 650 × 0,85 × 0,6 = 331,5 mg/m<sup>3</sup>.<br>• (3) <b>Đúng</b>: 650 × 0,85 × 0,8 = 442 mg/m<sup>3</sup>.<br>• (4) <b>Đúng</b>: 300 × 0,85 × 0,8 = 204 mg/m<sup>3</sup>.<br>• (5) <b>Sai</b>: C<sub>max</sub> = 500 × 0,85 × 0,6 = 255 mg/m<sup>3</sup>; nồng độ đo được = (1,875·10<sup>−4</sup> × 64·10⁰⁰) / 0,04 = 300 mg/m<sup>3</sup> (chỉ gấp 1,18 lần, không quá 2 lần).<br>⇒ Đáp số: <b>1234</b>."
+    "solution": "• (1) <b>Đúng</b>.<br>• (2) <b>Đúng</b>: 650 × 0,85 × 0,6 = 331,5 mg/m<sup>3</sup>.<br>• (3) <b>Đúng</b>: 650 × 0,85 × 0,8 = 442 mg/m<sup>3</sup>.<br>• (4) <b>Đúng</b>: 300 × 0,85 × 0,8 = 204 mg/m<sup>3</sup>.<br>• (5) <b>Sai</b>: C<sub>max</sub> = 500 × 0,85 × 0,6 = 255 mg/m<sup>3</sup>; nồng độ đo được = (1,875·10<sup>−4</sup> × 64·1000) / 0,04 = 300 mg/m<sup>3</sup> (chỉ gấp 1,18 lần, không quá 2 lần).<br>⇒ Đáp số: <b>1234</b>."
   },
   {
     "id": "vdc08_q10",

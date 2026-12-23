@@ -7,7 +7,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Lượng nhiệt tỏa ra khi đốt cháy hoàn toàn 1 gam nhiên liệu (kí hiệu là Q, tính theo kJ g⁻¹) được sử dụng để đánh giá mức độ “giàu năng lượng” của nhiên liệu đó. Ở điều kiện chuẩn, giá trị Q của ethanol lỏng và một loại khí đốt G lần lượt là QE và QG. Cho biết: G chỉ chứa propane và butane với tỉ lệ mol tương ứng là 1: 2; nhiệt tạo thành chuẩn ( Δ f H o2 9 8 ) của các chất được cho trong bảng:\nChất C₂H₅OH(l) C₃H₈(g) CH₃(CH₂)₂CH₃(g) CO₂(g) H₂O(l) O₂(g) Δ Ho (kJ mol⁻¹) –277,6 –105,0 –129,0 –393,5 –285,8 0 f 298 Đặt k = QQ G E , giá trị của k bằng bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.)",
+    "stem": "Lượng nhiệt tỏa ra khi đốt cháy hoàn toàn 1 gam nhiên liệu (kí hiệu là Q, tính theo kJ g⁻¹) được sử dụng để đánh giá mức độ “giàu năng lượng” của nhiên liệu đó. Ở điều kiện chuẩn, giá trị Q của ethanol lỏng và một loại khí đốt G lần lượt là QE và QG. Cho biết: G chỉ chứa propane và butane với tỉ lệ mol tương ứng là 1: 2; nhiệt tạo thành chuẩn ( Δ f H o2 9 8 ) của các chất được cho trong bảng:\nChất C₂H₅OH(l) C₃H₈(g) CH₃(CH₂)₂CH₃(g) CO₂(g) H₂O(l) O₂(g) ΔfH°₂₉₈ (kJ·mol⁻¹) –277,6 –105,0 –129,0 –393,5 –285,8 0 f 298 Đặt k = QQ G E , giá trị của k bằng bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.)",
     "answer": "0,60",
     "tolerance": 0.01,
     "unit": "",
@@ -104,7 +104,7 @@
       "ΔH<sub>hòa tan</sub> = +646 − 621 = +25 kJ/mol (thu nhiệt ⇒ nhiệt độ giảm).",
       "ΔT = (n × 25 000) / (10⁵⁶,56 × 4,184) = 4,00 °C."
     ],
-    "solution": "• ΔH<sub>hòa tan</sub> = +646 + (−621) = +25 kJ/mol &gt; 0 (quá trình thu nhiệt).<br>• n<sub>NH₄NO₃</sub> = 56,56 / 80 = 0,707 mol ⇒ Q<sub>thu</sub> = 0,707 × 25 000 = 17 675 J.<br>• m<sub>dd</sub> = 10⁰⁰ + 56,56 = 10⁵⁶,56 g ⇒ ΔT = 17 675 / (10⁵⁶,56 × 4,184) = 4,00 °C.<br>• Nhiệt độ sau hòa tan: a = 25 − 4 = <b>21 °C</b>."
+    "solution": "• ΔH<sub>hòa tan</sub> = +646 + (−621) = +25 kJ/mol &gt; 0 (quá trình thu nhiệt).<br>• n<sub>NH₄NO₃</sub> = 56,56 / 80 = 0,707 mol ⇒ Q<sub>thu</sub> = 0,707 × 25 000 = 17 675 J.<br>• m<sub>dd</sub> = 1000 + 56,56 = 10⁵⁶,56 g ⇒ ΔT = 17 675 / (10⁵⁶,56 × 4,184) = 4,00 °C.<br>• Nhiệt độ sau hòa tan: a = 25 − 4 = <b>21 °C</b>."
   },
   {
     "id": "vdc04_q6",
@@ -146,7 +146,7 @@
       "Δ<sub>r</sub>H° = −1366,8 kJ/mol; n<sub>ethanol pư</sub> = 5 × 0,60 = 3 mol.",
       "t = (3 × 1366,8·10⁰⁰) / (15 × 3600)."
     ],
-    "solution": "• Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−285,8) − (−277,6) = −1366,8 kJ/mol.<br>• n<sub>ethanol pư</sub> = (230 / 46) × 60% = 3,0 mol ⇒ A = 3,0 × 1366,8·10⁰⁰ = 4 100 400 J.<br>• Tổng công suất P = 5 × 3 = 15 W ⇒ t = 4 100 400 / (15 × 3600) = 75,93 ≈ <b>76 giờ</b>."
+    "solution": "• Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−285,8) − (−277,6) = −1366,8 kJ/mol.<br>• n<sub>ethanol pư</sub> = (230 / 46) × 60% = 3,0 mol ⇒ A = 3,0 × 1366,8·1000 = 4 100 400 J.<br>• Tổng công suất P = 5 × 3 = 15 W ⇒ t = 4 100 400 / (15 × 3600) = 75,93 ≈ <b>76 giờ</b>."
   },
   {
     "id": "vdc04_q8",
@@ -219,7 +219,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Lượng nhiệt tỏa ra khi đốt cháy hoàn toàn 1 gam nhiên liệu (kí hiệu là Q, tính theo kJ g⁻¹) được sử dụng để đánh giá mức độ “giàu năng lượng” của nhiên liệu đó. Ở điều kiện chuẩn, giá trị Q của ethanol lỏng và một loại khí đốt G lần lượt là QE và QG. Cho biết: G chỉ chứa propane và butane với tỉ lệ mol tương ứng là 1: 2; nhiệt tạo thành chuẩn ( Δ f H o2 9 8 ) của các chất được cho trong bảng:\nChất C₂H₅OH(l) C₃H₈(g) CH₃(CH₂)₂CH₃(g) CO₂(g) H₂O(l) O₂(g) Δ Ho (kJ mol⁻¹) –277,6 –105,0 –129,0 –393,5 –285,8 0 f 298 Đặt k = QQ G E , giá trị của k bằng bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.)",
+    "stem": "Lượng nhiệt tỏa ra khi đốt cháy hoàn toàn 1 gam nhiên liệu (kí hiệu là Q, tính theo kJ g⁻¹) được sử dụng để đánh giá mức độ “giàu năng lượng” của nhiên liệu đó. Ở điều kiện chuẩn, giá trị Q của ethanol lỏng và một loại khí đốt G lần lượt là QE và QG. Cho biết: G chỉ chứa propane và butane với tỉ lệ mol tương ứng là 1: 2; nhiệt tạo thành chuẩn ( Δ f H o2 9 8 ) của các chất được cho trong bảng:\nChất C₂H₅OH(l) C₃H₈(g) CH₃(CH₂)₂CH₃(g) CO₂(g) H₂O(l) O₂(g) ΔfH°₂₉₈ (kJ·mol⁻¹) –277,6 –105,0 –129,0 –393,5 –285,8 0 f 298 Đặt k = QQ G E , giá trị của k bằng bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.)",
     "answer": "1,67",
     "tolerance": 0.01,
     "unit": "",

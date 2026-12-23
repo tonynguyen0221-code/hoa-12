@@ -7,7 +7,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "VDC Năng lượng hóa học (Câu 1)",
-    "stem": "Ammonia được tạo ra bằng cách cho nitrogen phản ứng với hydrogen với sự có mặt của chất xúc tác là iron. Phương trình phản ứng tạo ammonia diễn ra như sau:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g) Biết năng lượng liên kết (Eb) ở 25 °C; 1 bar của một số loại liên kết được cho trong bảng sau:\nLiên kết N N N – H H – H Năng lượng liên kết Eb (kJ/mol) 946 389 436 Biến thiên enthalpy chuẩn của phản ứng (kJ) tính theo năng lượng liên kết ở điều kiện trên có giá trị là",
+    "stem": "Ammonia được tạo ra bằng cách cho nitrogen phản ứng với hydrogen với sự có mặt của chất xúc tác là iron. Phương trình phản ứng tạo ammonia diễn ra như sau:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g) Biết năng lượng liên kết (Eb) ở 25 °C; 1 bar của một số loại liên kết được cho trong bảng sau:\n| Liên kết | N≡N | N–H | H–H |\n| Năng lượng liên kết Eb (kJ/mol) | 946 | 389 | 436 |\n Biến thiên enthalpy chuẩn của phản ứng (kJ) tính theo năng lượng liên kết ở điều kiện trên có giá trị là",
     "options": [
       "993 kJ.",
       "−959 kJ.",
@@ -103,7 +103,7 @@
       "ΔrH° = −634,9 − 601,6 + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.",
       "n(dolomite) = 10⁰⁰ / 184 mol."
     ],
-    "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = (−634,9) + (−601,6) + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.</p><p>M<sub>dolomite</sub> = 100 + 84 = 184 g/mol ⇒ Q = (10⁰⁰ / 184) × 302,8 = 1645,65 kJ. Lấy phần số nguyên được <b>1645 kJ</b>.</p>"
+    "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = (−634,9) + (−601,6) + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.</p><p>M<sub>dolomite</sub> = 100 + 84 = 184 g/mol ⇒ Q = (1000 / 184) × 302,8 = 1645,65 kJ. Lấy phần số nguyên được <b>1645 kJ</b>.</p>"
   },
   {
     "id": "vdc18_q6",
@@ -198,7 +198,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "VDC Năng lượng hóa học (Câu 10)",
-    "stem": "Một bình gas (khí hóa lỏng) chứa hỗn hợp propane (C₃H₈) và butane (C₄H₁₀) với tỉ lệ mol 1:2. Năng lượng liên kết trong bảng sau:\nLoại liên kết C – C C – H O = O C = O O – H Năng lượng liên kết (kJ/mol) 347 414 498 736 469 Cho biết các phản ứng:\nC₃H₈ (g) + 5O₂ (g) → 3CO₂ (g) + 4H₂O (l) C₄H₁₀ (g) + 1 32 O₂ (g) → 4CO₂ (g) + 5H₂O (l) Biết rằng toàn bộ lượng nhiệt của quá trình đốt gas tỏa ra đều dùng để làm nóng nước với hiệu suất hấp thụ nhiệt khoảng 71%. Khối lượng gas trên cần phải đốt để làm nóng 2 lít nước từ 25 °C tới 100 °C là bao nhiêu gam? Biết để làm nóng 1,0 kg nước thêm 1 o C cần một nhiệt lượng là 4200J; khối lượng riêng của nước là 1 gam/mL (làm tròn đến hàng phần mười).",
+    "stem": "Một bình gas (khí hóa lỏng) chứa hỗn hợp propane (C₃H₈) và butane (C₄H₁₀) với tỉ lệ mol 1:2. Năng lượng liên kết trong bảng sau:\n| Loại liên kết | C–C | C–H | O=O | C=O | O–H |\n| Năng lượng liên kết (kJ/mol) | 347 | 414 | 498 | 736 | 469 |\n Cho biết các phản ứng:\nC₃H₈ (g) + 5O₂ (g) → 3CO₂ (g) + 4H₂O (l) C₄H₁₀ (g) + 1 32 O₂ (g) → 4CO₂ (g) + 5H₂O (l) Biết rằng toàn bộ lượng nhiệt của quá trình đốt gas tỏa ra đều dùng để làm nóng nước với hiệu suất hấp thụ nhiệt khoảng 71%. Khối lượng gas trên cần phải đốt để làm nóng 2 lít nước từ 25 °C tới 100 °C là bao nhiêu gam? Biết để làm nóng 1,0 kg nước thêm 1 o C cần một nhiệt lượng là 4200J; khối lượng riêng của nước là 1 gam/mL (làm tròn đến hàng phần mười).",
     "answer": "23,7",
     "tolerance": 0.2,
     "unit": "g",
@@ -221,7 +221,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "VDC Năng lượng hóa học (Câu 11)",
-    "stem": "Một hộ gia đình mua than đá làm nhiên liệu đun nấu và trung bình mỗi ngày dùng hết 2,0 kg than đá. Giả thiết loại than đá này chứa 90% carbon và 1,2% sulfur về khối lượng, còn lại là các tạp chất trơ không cháy. Cho các phản ứng:\nC( s)+O ( g)—(t°)→CO ( g) Δ Ho =−393,5 kJ/mol 2 2 r 298 S( s)+O ( g)—(t°)→SO ( g) Δ Ho =−296,8 kJ/mol 2 2 r 298 hiệu suất sử dụng nhiệt là 37,5%. Nhiệt lượng cung cấp cho hộ gia đình từ quá trình đốt than trong một ngày tương đương bao nhiêu số điện? (Biết cứ 1 số điện =1 kWh=3600 kJ)? (Kết quả làm tròn đến hàng đơn vị)",
+    "stem": "Một hộ gia đình mua than đá làm nhiên liệu đun nấu và trung bình mỗi ngày dùng hết 2,0 kg than đá. Giả thiết loại than đá này chứa 90% carbon và 1,2% sulfur về khối lượng, còn lại là các tạp chất trơ không cháy. Cho các phản ứng:\nC( s)+O ( g)—(t°)→CO ( g) ΔᵣH°₂₉₈ =−393,5 kJ/mol 2 2 r 298 S( s)+O ( g)—(t°)→SO ( g) ΔᵣH°₂₉₈ =−296,8 kJ/mol 2 2 r 298 hiệu suất sử dụng nhiệt là 37,5%. Nhiệt lượng cung cấp cho hộ gia đình từ quá trình đốt than trong một ngày tương đương bao nhiêu số điện? (Biết cứ 1 số điện =1 kWh=3600 kJ)? (Kết quả làm tròn đến hàng đơn vị)",
     "answer": "6",
     "tolerance": 0.2,
     "unit": "kWh",
@@ -243,7 +243,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "VDC Năng lượng hóa học (Câu 13)",
-    "stem": "Trong một nhà máy sản xuất ammonia theo quy trình Haber, giai đoạn sản xuất khí hydrogen bằng phản ứng của methane và nước được thực hiện theo phương trình hóa học (1) như sau:\n(1) C H ( g ) + H O ( g ) —(xt)→ C O ( g ) + 3 H ( g ) Phản ứng (1) là phản ứng thu nhiệt mạnh. Lượng nhiệt này được cung cấp từ quá trình đốt cháy hoàn toàn khí methane theo phương trình hóa học (2):\n(2) C H ( g ) + 2 O ( g ) → C O ( g ) + 2 H O ( g ) Xét các phản ứng ở điều kiện chuẩn và hiệu suất chuyển hóa của methane là 100%. Tính khối lượng khí methane (theo tấn, làm tròn đến hàng phần trăm) cần thiết để sản xuất 0,30 tấn H ( g) trong giai đoạn trên. Biết 9 0 % lượng nhiệt tỏa ra từ phản ứng (2) được cung cấp cho phản ứng (1) và các giá trị nhiệt tạo thành (Δ H° ) của các chất ở điều kiện chuẩn được cho trong bảng sau:\nf 298\nChất CH (g) C O ( g ) C O ( g ) H O(g) ΔfH°₂₉₈ (kJ mol-1 -74,6 -393,5 110,5 -241,8",
+    "stem": "Trong một nhà máy sản xuất ammonia theo quy trình Haber, giai đoạn sản xuất khí hydrogen bằng phản ứng của methane và nước được thực hiện theo phương trình hóa học (1) như sau:\n(1) C H ( g ) + H O ( g ) —(xt)→ C O ( g ) + 3 H ( g ) Phản ứng (1) là phản ứng thu nhiệt mạnh. Lượng nhiệt này được cung cấp từ quá trình đốt cháy hoàn toàn khí methane theo phương trình hóa học (2):\n(2) C H ( g ) + 2 O ( g ) → C O ( g ) + 2 H O ( g ) Xét các phản ứng ở điều kiện chuẩn và hiệu suất chuyển hóa của methane là 100%. Tính khối lượng khí methane (theo tấn, làm tròn đến hàng phần trăm) cần thiết để sản xuất 0,30 tấn H ( g) trong giai đoạn trên. Biết 9 0 % lượng nhiệt tỏa ra từ phản ứng (2) được cung cấp cho phản ứng (1) và các giá trị nhiệt tạo thành (Δ H° ) của các chất ở điều kiện chuẩn được cho trong bảng sau:\n| Chất | CH₄(g) | CO₂(g) | CO(g) | H₂O(g) |\n| ΔfH°₂₉₈ (kJ·mol⁻¹) | -74,6 | -393,5 | -110,5 | -241,8 |\n",
     "answer": "1,03",
     "tolerance": 0.02,
     "unit": "tấn",
@@ -265,7 +265,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "VDC Năng lượng hóa học (Câu 14)",
-    "stem": "Sản phẩm của quá trình nung vôi có nhiều ứng dụng trong thực tế, CaO sinh ra được sử dụng trong công nghiệp luyện kim và làm nguyên liệu cho công nghiệp hoá học, được dùng để khử chua đất trồng trọt, xử lí nước thải công nghiệp, khử độc môi trường. Còn CO₂ được dùng sản xuất CO₂ lỏng phục vụ cho nhu cầu công nghiệp và dân sinh. Quá trình nung vôi xảy ra theo phương trình hóa học (1) như sau:\nCaCO₃(s) —(t°)→ CaO(s) + CO₂(g) (1) Phản ứng (1) là phản ứng thu nhiệt mạnh. Lượng nhiệt này được cung cấp từ quá trình đốt cháy hoàn toàn khí thiên nhiên hóa lỏng (chứa 96% methane, 4% ethane về thể tích) theo phương trình hóa học (2) và (3):\nCH₄(g) + 2O₂(g) —(t°)→ CO₂(g) + 2H₂O(g) (2) C₂H₆(g) + 3,5O₂ (g) —(t°)→ 2CO₂(g) + 3H₂O(g) (3) Xét các phản ứng ở điều kiện chuẩn và hiệu suất chuyển hóa của CaCO₃ là 100%. Khối lượng khí thiên nhiên hóa lỏng là m tấn cần thiết để sản xuất 280 tấn CaO(s) trong giai đoạn trên. Biết 95% tổng lượng nhiệt tỏa ra từ phản ứng (2), (3) được cung cấp cho phản ứng (1) và các giá trị nhiệt tạo thành (∆fHo298) của các chất, năng lượng liên kết trung bình của một số liên hết hóa học ở điều kiện chuẩn được cho trong bảng sau:\nNhiệt tạo thành chuẩn của các chất:\nChất CaCO₃(s) CaO(s) CO₂(g) ∆fHo298 (kJ mol-1) -1207,6 -634,9 -393,5 Năng lượng liên kết trung bình của một số liên hết hóa học ở điều kiện chuẩn:\nLiên kết C–H C–C O=O C=O (CO₂) O–H Eb (kJ mol-1) 414 347 498 799 464 Giá trị của m (theo tấn) là bao nhiêu (làm tròn đến hàng phần mười)?",
+    "stem": "Sản phẩm của quá trình nung vôi có nhiều ứng dụng trong thực tế, CaO sinh ra được sử dụng trong công nghiệp luyện kim và làm nguyên liệu cho công nghiệp hoá học, được dùng để khử chua đất trồng trọt, xử lí nước thải công nghiệp, khử độc môi trường. Còn CO₂ được dùng sản xuất CO₂ lỏng phục vụ cho nhu cầu công nghiệp và dân sinh. Quá trình nung vôi xảy ra theo phương trình hóa học (1) như sau:\nCaCO₃(s) —(t°)→ CaO(s) + CO₂(g) (1) Phản ứng (1) là phản ứng thu nhiệt mạnh. Lượng nhiệt này được cung cấp từ quá trình đốt cháy hoàn toàn khí thiên nhiên hóa lỏng (chứa 96% methane, 4% ethane về thể tích) theo phương trình hóa học (2) và (3):\nCH₄(g) + 2O₂(g) —(t°)→ CO₂(g) + 2H₂O(g) (2) C₂H₆(g) + 3,5O₂ (g) —(t°)→ 2CO₂(g) + 3H₂O(g) (3) Xét các phản ứng ở điều kiện chuẩn và hiệu suất chuyển hóa của CaCO₃ là 100%. Khối lượng khí thiên nhiên hóa lỏng là m tấn cần thiết để sản xuất 280 tấn CaO(s) trong giai đoạn trên. Biết 95% tổng lượng nhiệt tỏa ra từ phản ứng (2), (3) được cung cấp cho phản ứng (1) và các giá trị nhiệt tạo thành (ΔfH°₂₉₈) của các chất, năng lượng liên kết trung bình của một số liên hết hóa học ở điều kiện chuẩn được cho trong bảng sau:\nNhiệt tạo thành chuẩn của các chất:\n| Chất | CaCO₃(s) | CaO(s) | CO₂(g) |\n| ΔfH°₂₉₈ (kJ·mol⁻¹) | -1207,6 | -634,9 | -393,5 |\n Năng lượng liên kết trung bình của một số liên hết hóa học ở điều kiện chuẩn:\nLiên kết C–H C–C O=O C=O (CO₂) O–H Eb (kJ·mol⁻¹) 414 347 498 799 464 Giá trị của m (theo tấn) là bao nhiêu (làm tròn đến hàng phần mười)?",
     "answer": "18,9",
     "tolerance": 0.2,
     "unit": "tấn",
@@ -297,7 +297,7 @@
       "ΔrH°(nung vôi) = +178,3 kJ/mol; đốt 1 mol C tỏa 393,5 kJ.",
       "n(C) = (10⁰⁰/56 × 178,3) / (0,50 × 393,5) kmol ⇒ m(than) = n(C) × 12 / 0,84."
     ],
-    "solution": "<p>Δ<sub>r</sub>H°(CaCO<sub>3</sub>) = −635,1 − 393,5 − (−1206,9) = +178,3 kJ/mol.</p><p>n<sub>CaO</sub> = 10⁰⁰ / 56 kmol ⇒ n<sub>C</sub> = (10⁰⁰/56 × 178,3) / (0,50 × 393,5) = 16,1826 kmol.</p><p>m<sub>than</sub> = 16,1826 × 12 / 0,84 = 231,18 kg ≈ <b>231 kg</b>.</p>"
+    "solution": "<p>Δ<sub>r</sub>H°(CaCO<sub>3</sub>) = −635,1 − 393,5 − (−1206,9) = +178,3 kJ/mol.</p><p>n<sub>CaO</sub> = 1000 / 56 kmol ⇒ n<sub>C</sub> = (1000/56 × 178,3) / (0,50 × 393,5) = 16,1826 kmol.</p><p>m<sub>than</sub> = 16,1826 × 12 / 0,84 = 231,18 kg ≈ <b>231 kg</b>.</p>"
   },
   {
     "id": "vdc18_q15",
