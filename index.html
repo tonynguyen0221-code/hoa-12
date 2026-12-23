@@ -22,7 +22,7 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=2.3" />
+  <link rel="stylesheet" href="styles.css?v=2.4" />
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
   <!-- Header -->
@@ -56,27 +56,18 @@
 
     <!-- Navigation Tabs -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 pb-2.5">
-      <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar" aria-label="Điều hướng chính">
-        <button type="button" data-tab="chapters" class="tab-btn active whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <i data-lucide="book-open" class="w-4 h-4"></i>Theo chương
+      <nav class="grid grid-cols-4 sm:flex sm:items-center gap-1.5" aria-label="Điều hướng chính">
+        <button type="button" data-tab="practice" class="tab-btn active whitespace-nowrap inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <i data-lucide="book-open" class="w-4 h-4 shrink-0"></i><span>Luyện tập</span>
         </button>
-        <button type="button" data-tab="basic" class="tab-btn whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <i data-lucide="graduation-cap" class="w-4 h-4"></i>Lý thuyết cơ bản
+        <button type="button" data-tab="exam" class="tab-btn whitespace-nowrap inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <i data-lucide="timer" class="w-4 h-4 shrink-0"></i><span>Thi thử</span>
         </button>
-        <button type="button" data-tab="theory" class="tab-btn whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <i data-lucide="eye" class="w-4 h-4"></i>Lý thuyết & Soi bẫy
+        <button type="button" data-tab="formulas" class="tab-btn whitespace-nowrap inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <i data-lucide="sigma" class="w-4 h-4 shrink-0"></i><span>Công thức</span>
         </button>
-        <button type="button" data-tab="vdc" class="tab-btn whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <i data-lucide="sparkles" class="w-4 h-4"></i>Khu chuyên VDC
-        </button>
-        <button type="button" data-tab="exam" class="tab-btn whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <i data-lucide="timer" class="w-4 h-4"></i>Phòng thi thử
-        </button>
-        <button type="button" data-tab="formulas" class="tab-btn whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <i data-lucide="sigma" class="w-4 h-4"></i>Ôn nhanh công thức
-        </button>
-        <button type="button" data-tab="notebook" class="tab-btn whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <i data-lucide="bookmark" class="w-4 h-4"></i>Sổ tay câu sai
+        <button type="button" data-tab="notebook" class="tab-btn whitespace-nowrap inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <i data-lucide="bookmark" class="w-4 h-4 shrink-0"></i><span class="truncate">Sổ tay</span>
           <span id="notebook-count-pill" class="px-1.5 py-0.5 text-[10px] rounded-full bg-rose-500 text-white hidden">0</span>
         </button>
       </nav>
@@ -96,79 +87,90 @@
       <span id="data-loading-pct" class="text-xs font-bold font-mono text-blue-600 dark:text-blue-300">0%</span>
     </div>
 
-    <!-- Quick Overview Bar -->
-    <section id="hero-stats" class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
-      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 flex items-center justify-center shrink-0">
-          <i data-lucide="layers" class="w-5 h-5"></i>
-        </div>
-        <div>
-          <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Kho bài tập</p>
-          <p class="text-lg font-bold" id="kpi-total">0 câu</p>
-        </div>
+    <!-- Compact Stats Bar -->
+    <section id="hero-stats" class="mb-4 bg-white dark:bg-slate-900 rounded-2xl px-3.5 py-2.5 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-wrap items-center justify-between gap-2.5">
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs sm:text-sm">
+        <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+          <i data-lucide="layers" class="w-3.5 h-3.5 text-blue-600 dark:text-blue-400"></i>
+          <strong id="kpi-total" class="text-slate-900 dark:text-white">0 câu</strong>
+        </span>
+        <span class="text-slate-300 dark:text-slate-700 hidden sm:inline">•</span>
+        <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+          <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400"></i>
+          <span>Đúng:</span> <strong id="kpi-correct" class="text-emerald-600 dark:text-emerald-400">0</strong>
+        </span>
+        <span class="text-slate-300 dark:text-slate-700 hidden sm:inline">•</span>
+        <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+          <i data-lucide="alert-triangle" class="w-3.5 h-3.5 text-rose-500"></i>
+          <span>Ôn lại:</span> <strong id="kpi-wrong" class="text-rose-600 dark:text-rose-400">0</strong>
+        </span>
+        <span class="text-slate-300 dark:text-slate-700 hidden sm:inline">•</span>
+        <span class="inline-flex items-center gap-1.5 text-slate-600 dark:text-slate-300">
+          <i data-lucide="image" class="w-3.5 h-3.5 text-amber-500"></i>
+          <span>Có hình:</span> <strong id="kpi-img" class="text-slate-900 dark:text-white">0</strong>
+        </span>
       </div>
-      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0">
-          <i data-lucide="check-circle-2" class="w-5 h-5"></i>
-        </div>
-        <div>
-          <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Đã làm đúng</p>
-          <p class="text-lg font-bold" id="kpi-correct">0</p>
-        </div>
-      </div>
-      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-rose-50 dark:bg-rose-900/30 text-rose-600 dark:text-rose-400 flex items-center justify-center shrink-0">
-          <i data-lucide="alert-triangle" class="w-5 h-5"></i>
-        </div>
-        <div>
-          <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Cần ôn lại</p>
-          <p class="text-lg font-bold" id="kpi-wrong">0</p>
-        </div>
-      </div>
-      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-amber-50 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
-          <i data-lucide="image" class="w-5 h-5"></i>
-        </div>
-        <div>
-          <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">Câu VDC có hình</p>
-          <p class="text-lg font-bold" id="kpi-img">0</p>
-        </div>
-      </div>
+      <button id="btn-quick-tinhhoa" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-gradient-to-r from-amber-500 to-purple-600 hover:from-amber-600 hover:to-purple-700 text-white shadow-sm transition shrink-0">
+        <i data-lucide="crown" class="w-3.5 h-3.5"></i><span>Thử sức Đề Tinh Hoa</span>
+      </button>
     </section>
 
+    <!-- Practice Mode Switcher (chỉ hiện trong tab Luyện tập) -->
+    <div id="practice-mode-bar" class="mb-4 flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+      <button type="button" data-practice-mode="chapters" class="practice-pill active whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">
+        <i data-lucide="book-open" class="w-3.5 h-3.5"></i>Theo chương
+      </button>
+      <button type="button" data-practice-mode="basic" class="practice-pill whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">
+        <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>Lý thuyết cơ bản
+      </button>
+      <button type="button" data-practice-mode="theory" class="practice-pill whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">
+        <i data-lucide="eye" class="w-3.5 h-3.5"></i>Lý thuyết &amp; Soi bẫy
+      </button>
+      <button type="button" data-practice-mode="vdc" class="practice-pill whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200">
+        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>Chuyên VDC
+      </button>
+    </div>
+
     <!-- VIEW 1: THEO CHƯƠNG -->
-    <section id="view-chapters" class="space-y-5">
-      <div class="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 flex flex-col lg:flex-row gap-3 lg:items-center lg:justify-between">
-        <div class="flex flex-wrap items-center gap-2">
-          <select id="filter-grade" class="text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500">
-            <option value="all">Tất cả khối lớp</option>
-            <option value="12">Lớp 12</option>
-            <option value="11">Lớp 11</option>
-            <option value="10">Lớp 10</option>
-          </select>
-          <select id="filter-chapter" class="text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500">
-            <option value="all">Tất cả chuyên đề</option>
-          </select>
-          <select id="filter-type" class="text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500">
-            <option value="all">Mọi dạng câu</option>
-            <option value="mcq">Phần I: Trắc nghiệm</option>
-            <option value="tf">Phần II: Đúng / Sai</option>
-            <option value="sa">Phần III: Trả lời ngắn</option>
-          </select>
-        </div>
+    <section id="view-chapters" class="space-y-4">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-800 space-y-3">
         <div class="flex items-center gap-2">
-          <div class="relative flex-1 lg:w-64">
+          <div class="relative flex-1 min-w-0">
             <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
-            <input id="filter-search" type="text" placeholder="Nhập mã câu (VD: 42, #42, lt2_p3c6) hoặc từ khóa..." class="w-full text-xs sm:text-sm pl-9 pr-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            <input id="filter-search" type="text" placeholder="Tìm mã câu (#42) hoặc từ khóa..." class="w-full text-xs sm:text-sm pl-9 pr-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-blue-500" />
           </div>
+          <button id="btn-toggle-filters" type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition shrink-0">
+            <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+            <span>Bộ lọc</span>
+            <span id="filter-active-badge" class="hidden px-1.5 py-0.5 text-[10px] rounded-full bg-blue-600 text-white font-bold">0</span>
+          </button>
           <label class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-xl border border-rose-200 dark:border-rose-900 bg-rose-50 dark:bg-rose-950/40 text-rose-700 dark:text-rose-300 cursor-pointer shrink-0 select-none">
             <input id="toggle-trap-chapters" type="checkbox" class="rounded accent-rose-600" />
             <span>Soi bẫy</span>
           </label>
         </div>
-      </div>
 
-      <div id="chapter-chips" class="flex flex-wrap gap-2"></div>
+        <div id="chapters-filter-drawer" class="hidden pt-3 border-t border-slate-100 dark:border-slate-800 space-y-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="filter-grade" class="text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="all">Tất cả khối lớp</option>
+              <option value="12">Lớp 12</option>
+              <option value="11">Lớp 11</option>
+              <option value="10">Lớp 10</option>
+            </select>
+            <select id="filter-chapter" class="text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500 max-w-full">
+              <option value="all">Tất cả chuyên đề</option>
+            </select>
+            <select id="filter-type" class="text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500">
+              <option value="all">Mọi dạng câu</option>
+              <option value="mcq">Phần I: Trắc nghiệm</option>
+              <option value="tf">Phần II: Đúng / Sai</option>
+              <option value="sa">Phần III: Trả lời ngắn</option>
+            </select>
+          </div>
+          <div id="chapter-chips" class="flex flex-wrap gap-1.5"></div>
+        </div>
+      </div>
       
       <div id="chapter-weakness-card" class="hidden bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
         <div class="flex flex-wrap items-center justify-between gap-2">
@@ -263,10 +265,19 @@
             </button>
           </div>
 
-          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 my-4">
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 my-4">
             <button type="button" data-preset="standard" class="exam-preset text-left p-4 rounded-2xl border-2 border-blue-500 bg-blue-50/70 dark:bg-blue-950/30 transition">
               <div class="font-bold text-sm text-blue-700 dark:text-blue-300">Đề chuẩn Bộ GD 50p</div>
-              <div class="text-xs text-slate-600 dark:text-slate-400 mt-1">18 TN • 4 Đ/S • 6 TLN (10 điểm, ma trận dễ→khó thật)</div>
+              <div class="text-xs text-slate-600 dark:text-slate-400 mt-1">18 TN • 4 Đ/S • 6 TLN (10đ, ma trận dễ→khó thật)</div>
+            </button>
+            <button type="button" data-preset="tinhhoa" class="exam-preset tinhhoa-card text-left p-4 rounded-2xl border-2 transition relative overflow-hidden">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-extrabold text-sm text-amber-800 dark:text-amber-300 inline-flex items-center gap-1.5">
+                  <i data-lucide="crown" class="w-4 h-4 text-amber-600 dark:text-amber-400"></i>Đề Tinh Hoa (Siêu khó)
+                </span>
+                <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-full bg-gradient-to-r from-amber-500 to-purple-600 text-white uppercase tracking-wide">HOT</span>
+              </div>
+              <div class="text-xs text-slate-700 dark:text-slate-300 mt-1">0 câu dễ • 18 TN (VD–VDC) • 4 Đ/S VDC • 6 TLN VDC</div>
             </button>
             <button type="button" data-preset="fast" class="exam-preset text-left p-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700 hover:border-blue-300 transition">
               <div class="font-bold text-sm">Luyện nhanh 20 phút</div>
@@ -276,10 +287,40 @@
               <div class="font-bold text-sm">Chuyên VDC Điện hóa</div>
               <div class="text-xs text-slate-600 dark:text-slate-400 mt-1">6 TLN VDC + 3 Đ/S kèm hình sơ đồ</div>
             </button>
-            <button type="button" data-preset="custom" class="exam-preset text-left p-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700 hover:border-blue-300 transition">
+            <button type="button" data-preset="custom" class="exam-preset sm:col-span-2 lg:col-span-2 text-left p-4 rounded-2xl border-2 border-slate-200 dark:border-slate-700 hover:border-blue-300 transition">
               <div class="font-bold text-sm text-indigo-600 dark:text-indigo-400">✨ Tạo đề tự chọn</div>
-              <div class="text-xs text-slate-600 dark:text-slate-400 mt-1">Tự chọn chương, mức độ, số câu, thời gian &amp; nguồn</div>
+              <div class="text-xs text-slate-600 dark:text-slate-400 mt-1">Tự chọn chuyên đề, mức độ, số câu, thời gian &amp; nguồn câu hỏi</div>
             </button>
+          </div>
+
+          <!-- Tinh Hoa Options Panel -->
+          <div id="tinhhoa-options-panel" class="hidden mt-3 p-4 rounded-2xl bg-gradient-to-r from-amber-50/90 to-purple-50/90 dark:from-amber-950/30 dark:to-purple-950/30 border border-amber-300/80 dark:border-amber-700/60 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="text-xs sm:text-sm font-bold text-amber-900 dark:text-amber-200 flex items-center gap-1.5">
+                <i data-lucide="flame" class="w-4 h-4 text-amber-600"></i>Cấu hình Đề Tinh Hoa — Vượt chuẩn THPT
+              </div>
+              <span id="tinhhoa-pool-badge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200">Đang tính kho VDC...</span>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+              <div>
+                <label class="block text-[11px] font-bold uppercase text-amber-800/80 dark:text-amber-300/80 mb-1">Áp lực thời gian</label>
+                <select id="th-time-mode" class="w-full px-3 py-2 rounded-xl border border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 text-xs sm:text-sm font-semibold">
+                  <option value="50">50 phút — Chuẩn thời gian thi THPT</option>
+                  <option value="45">45 phút — Áp lực tốc độ cao</option>
+                  <option value="60">60 phút — Suy luận chuyên sâu</option>
+                </select>
+              </div>
+              <div class="flex flex-col justify-center gap-2 pt-1">
+                <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium cursor-pointer text-slate-800 dark:text-slate-200">
+                  <input id="th-prefer-elite" type="checkbox" checked class="rounded accent-amber-600" />
+                  <span>Ưu tiên câu có đồ thị, thí nghiệm &amp; Đề Tinh Hoa</span>
+                </label>
+                <label class="inline-flex items-center gap-2 text-xs sm:text-sm font-medium cursor-pointer text-slate-800 dark:text-slate-200">
+                  <input id="th-max-vdc" type="checkbox" checked class="rounded accent-purple-600" />
+                  <span>Tối đa hóa tỉ lệ VDC (tối thiểu 20/28 câu VDC)</span>
+                </label>
+              </div>
+            </div>
           </div>
 
           <!-- Custom Exam Builder Panel -->
@@ -419,6 +460,32 @@
             <button id="btn-clear-history" type="button" class="text-[11px] text-rose-500 hover:underline font-semibold">Xóa lịch sử</button>
           </div>
           <div id="exam-history-list" class="space-y-2 max-h-64 overflow-y-auto"></div>
+        </div>
+
+        <!-- Compact Bank Library (96 bộ đề gốc) -->
+        <div id="bank-library-card" class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <i data-lucide="library" class="w-4 h-4 text-indigo-600 dark:text-indigo-400"></i>
+              <h3 class="font-bold text-sm sm:text-base">Kho bộ đề gốc</h3>
+              <span id="bank-library-count" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">0 bộ đề</span>
+            </div>
+            <div class="relative w-full sm:w-56">
+              <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+              <input id="bank-search" type="search" placeholder="Tìm tên đề (Tinh Hoa, Bắc Ninh...)" class="w-full text-xs pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+          </div>
+          <div id="bank-group-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+            <button type="button" data-bank-group="all" class="bank-group-pill active whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">Tất cả</button>
+            <button type="button" data-bank-group="exam" class="bank-group-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">Đề Tinh Hoa &amp; Thi thử</button>
+            <button type="button" data-bank-group="vdc" class="bank-group-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">Chuyên đề VDC</button>
+            <button type="button" data-bank-group="theory" class="bank-group-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">Lý thuyết &amp; Đếm</button>
+            <button type="button" data-bank-group="sa" class="bank-group-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">Trả lời ngắn</button>
+          </div>
+          <div id="bank-library-grid" class="grid sm:grid-cols-2 gap-2.5"></div>
+          <div id="bank-library-more-wrap" class="hidden text-center pt-1">
+            <button id="btn-bank-library-more" type="button" class="text-xs font-bold px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 transition">Xem thêm bộ đề</button>
+          </div>
         </div>
       </div>
 
@@ -618,6 +685,6 @@
 
   
   <script src="data-manager.js?v=2.3"></script>
-  <script src="app.js?v=2.3"></script>
+  <script src="app.js?v=2.4"></script>
 </body>
 </html>

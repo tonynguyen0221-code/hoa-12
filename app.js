@@ -695,6 +695,54 @@
         const vdcSas = sas.filter(isVdc);
         p3 = pickDiverse(vdcSas.length >= 6 ? vdcSas : sas, 6, used);
         mins = 35;
+      } else if (preset === 'tinhhoa') {
+        const thMins = Number(document.getElementById('th-time-mode')?.value || 50);
+        const preferElite = document.getElementById('th-prefer-elite')?.checked !== false;
+        const maxVdc = document.getElementById('th-max-vdc')?.checked !== false;
+        mins = thMins;
+        presetLabel = `Đề Tinh Hoa — Siêu khó (${thMins} phút)`;
+
+        const isHardOnly = q => ['VDC', 'Vận dụng', 'VD'].includes(normLevel(q.level)) || isVdc(q);
+        const eliteScore = q => {
+          let s = 0;
+          if (isVdc(q)) s += 4;
+          if (q.image) s += 2;
+          const src = (q.source || '').toLowerCase();
+          if (src.includes('tinh hoa') || src.includes('vdc') || src.includes('độ tan') || src.includes('chuẩn độ')) s += 3;
+          if ((q.stem || '').length > 260) s += 1;
+          return s;
+        };
+        const rankPool = arr => {
+          if (!preferElite) return arr;
+          return [...arr].sort((a, b) => (eliteScore(b) - eliteScore(a)) + (Math.random() - 0.5) * 2.2);
+        };
+
+        // Phần I (18 TN): 0 câu Cơ bản/Nhận biết — 100% VDC + Vận dụng
+        const mcqVdc = rankPool(mcqs.filter(isVdc));
+        const mcqVd  = rankPool(mcqs.filter(q => !isVdc(q) && isHardOnly(q)));
+        const needMcqVdc = maxVdc ? 12 : 8;
+        p1 = [
+          ...pickDiverse(mcqVdc, Math.min(needMcqVdc, mcqVdc.length), used),
+        ];
+        if (p1.length < 18) p1.push(...pickDiverse(mcqVd, 18 - p1.length, used));
+        if (p1.length < 18) p1.push(...pickDiverse(mcqVdc, 18 - p1.length, used));
+        if (p1.length < 18) p1.push(...pickDiverse(mcqs, 18 - p1.length, used));
+
+        // Phần II (4 Đ/S): 100% VDC (ưu tiên câu có hình sơ đồ / bảng số liệu)
+        const tfVdcImg = rankPool(tfs.filter(q => isVdc(q) && q.image));
+        const tfVdcAll = rankPool(tfs.filter(isVdc));
+        const tfVdAll  = rankPool(tfs.filter(isHardOnly));
+        p2 = [...pickDiverse(tfVdcImg, preferElite ? 2 : 1, used)];
+        if (p2.length < 4) p2.push(...pickDiverse(tfVdcAll, 4 - p2.length, used));
+        if (p2.length < 4) p2.push(...pickDiverse(tfVdAll, 4 - p2.length, used));
+        if (p2.length < 4) p2.push(...pickDiverse(tfs, 4 - p2.length, used));
+
+        // Phần III (6 TLN): 100% VDC tính toán / thực nghiệm chuyên sâu
+        const saVdcAll = rankPool(sas.filter(isVdc));
+        const saVdAll  = rankPool(sas.filter(isHardOnly));
+        p3 = [...pickDiverse(saVdcAll, 6, used)];
+        if (p3.length < 6) p3.push(...pickDiverse(saVdAll, 6 - p3.length, used));
+        if (p3.length < 6) p3.push(...pickDiverse(sas, 6 - p3.length, used));
       } else if (preset === 'custom') {
         const cP1 = Math.max(0, Math.min(40, Number(document.getElementById('cb-p1')?.value || 0)));
         const cP2 = Math.max(0, Math.min(12, Number(document.getElementById('cb-p2')?.value || 0)));
@@ -852,6 +900,7 @@
       document.getElementById('exam-lobby').classList.add('hidden');
       document.getElementById('exam-result').classList.add('hidden');
       document.getElementById('exam-active').classList.remove('hidden');
+      document.getElementById('hero-stats')?.classList.add('hidden');
       renderExamQuestion();
       examTimerId = setInterval(() => {
         if (!state.exam) return;
@@ -1050,13 +1099,20 @@
       renderWeaknessAnalytics();
 
       document.getElementById('exam-active').classList.add('hidden');
+      document.getElementById('hero-stats')?.classList.remove('hidden');
+      const thBadgeHtml = ex.preset === 'tinhhoa'
+        ? (scale10 >= 9 ? '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-extrabold bg-gradient-to-r from-amber-500 to-purple-600 text-white">🏆 Bậc Thầy Tinh Hoa</span>'
+          : scale10 >= 8 ? '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-extrabold bg-amber-500 text-white">⭐ Đạt Chuẩn Tinh Hoa</span>'
+          : scale10 >= 6.5 ? '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-extrabold bg-purple-600 text-white">🔥 Vượt Thử Thách Tinh Hoa</span>'
+          : '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">💪 Đang Rèn Bản Lĩnh Tinh Hoa</span>')
+        : '';
       const res = document.getElementById('exam-result');
       res.classList.remove('hidden');
       res.innerHTML = `
         <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 space-y-5">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-4">
             <div>
-              <h2 class="text-xl font-bold">Kết quả: ${escapeHtml(ex.presetLabel)}</h2>
+              <div class="flex flex-wrap items-center gap-2"><h2 class="text-xl font-bold">Kết quả: ${escapeHtml(ex.presetLabel)}</h2>${thBadgeHtml}</div>
               <p class="text-xs text-slate-500 mt-0.5">Các câu làm sai đã tự động lưu vào <strong>Sổ tay câu sai</strong>. Tổng thời gian: <strong>${formatClock(totalSpent)}</strong>.</p>
             </div>
             <div class="text-left sm:text-right">
@@ -1400,17 +1456,48 @@
       if (window.lucide) lucide.createIcons({ nodes: [el] });
     }
 
+    const PRACTICE_MODES = ['chapters', 'basic', 'theory', 'vdc'];
+    state.practiceMode = 'chapters';
+
     function switchTab(tab) {
-      state.activeTab = tab;
+      let targetView = tab;
+      let topTab = tab;
+      if (tab === 'practice') {
+        targetView = state.practiceMode || 'chapters';
+        topTab = 'practice';
+      } else if (PRACTICE_MODES.includes(tab)) {
+        state.practiceMode = tab;
+        targetView = tab;
+        topTab = 'practice';
+      }
+      state.activeTab = targetView;
+
       document.querySelectorAll('.tab-btn').forEach(b => {
-        const isAct = b.dataset.tab === tab;
+        const isAct = b.dataset.tab === topTab;
         b.classList.toggle('active', isAct);
         b.setAttribute('aria-selected', isAct ? 'true' : 'false');
       });
+
+      const pBar = document.getElementById('practice-mode-bar');
+      if (pBar) pBar.classList.toggle('hidden', topTab !== 'practice');
+      document.querySelectorAll('[data-practice-mode]').forEach(p => {
+        p.classList.toggle('active', p.dataset.practiceMode === state.practiceMode);
+      });
+
       ['chapters', 'basic', 'theory', 'vdc', 'exam', 'formulas', 'notebook'].forEach(t => {
         const sec = document.getElementById(`view-${t}`);
-        if (sec) sec.classList.toggle('hidden', t !== tab);
+        if (sec) sec.classList.toggle('hidden', t !== targetView);
       });
+
+      // Keep hero-stats visible outside active exam
+      const examAct = document.getElementById('exam-active');
+      const isDoingExam = targetView === 'exam' && examAct && !examAct.classList.contains('hidden');
+      document.getElementById('hero-stats')?.classList.toggle('hidden', isDoingExam);
+
+      if (targetView === 'exam') {
+        updateTinhHoaPoolBadge();
+        renderBankLibrary();
+      }
       // Let browser paint active blue highlight FIRST so tap feels instant!
       requestAnimationFrame(() => renderCurrentTab());
     }
@@ -1421,6 +1508,121 @@
       else if (state.activeTab === 'theory') renderTheory();
       else if (state.activeTab === 'vdc') renderVDC();
       else if (state.activeTab === 'notebook') renderNotebook();
+    }
+
+    let bankLibraryGroup = 'all';
+    let bankLibraryLimit = 6;
+
+    function updateTinhHoaPoolBadge() {
+      const el = document.getElementById('tinhhoa-pool-badge');
+      if (!el) return;
+      const vdcCount = state.questions.filter(isVdc).length;
+      const vdCount = state.questions.filter(q => !isVdc(q) && ['Vận dụng', 'VD'].includes(normLevel(q.level))).length;
+      el.textContent = `Kho sẵn sàng: ${vdcCount} VDC • ${vdCount} Vận dụng`;
+    }
+
+    function matchBankGroup(bank, groupKey) {
+      if (groupKey === 'all') return true;
+      const g = (bank.group || '').toLowerCase();
+      const id = (bank.id || '').toLowerCase();
+      if (groupKey === 'exam') return g.includes('thi thử') || g.includes('tổng hợp') || id.startsWith('de-');
+      if (groupKey === 'vdc') return g.includes('vdc') || g.includes('điện hóa') || g.includes('nhiệt') || id.startsWith('vdc-');
+      if (groupKey === 'theory') return g.includes('lý thuyết') || id.startsWith('lt-');
+      if (groupKey === 'sa') return g.includes('nâng cao') || id.startsWith('sa-');
+      return true;
+    }
+
+    async function startSpecificBankExam(bankMeta) {
+      try {
+        const qs = await window.DataManager.loadBank(bankMeta);
+        if (!qs || !qs.length) { toast('Bộ đề này chưa có câu hỏi.'); return; }
+        const doShuffle = document.getElementById('opt-shuffle-choices')?.checked !== false;
+        const p1 = qs.filter(q => q.type === 'mcq');
+        const p2 = qs.filter(q => q.type === 'tf');
+        const p3 = qs.filter(q => q.type === 'sa');
+        const items = [
+          ...p1.map(q => prepareExamItem(q, 'I', doShuffle)),
+          ...p2.map(q => prepareExamItem(q, 'II', doShuffle)),
+          ...p3.map(q => prepareExamItem(q, 'III', doShuffle))
+        ];
+        const mins = items.length >= 25 ? 50 : Math.max(15, Math.round(items.length * 1.8));
+        clearInterval(examTimerId);
+        state.exam = {
+          items,
+          idx: 0,
+          answers: {},
+          times: items.map(() => 0),
+          lastSwitch: Date.now(),
+          remainingSec: mins * 60,
+          totalSec: mins * 60,
+          elapsedSec: 0,
+          preset: bankMeta.id.includes('tinh-hoa') ? 'tinhhoa' : 'bank',
+          presetLabel: `${bankMeta.title} (${mins} phút)`
+        };
+        document.getElementById('exam-lobby').classList.add('hidden');
+        document.getElementById('exam-result').classList.add('hidden');
+        document.getElementById('exam-active').classList.remove('hidden');
+        document.getElementById('hero-stats')?.classList.add('hidden');
+        renderExamQuestion();
+        examTimerId = setInterval(() => {
+          if (!state.exam) return;
+          state.exam.elapsedSec += 1;
+          if (state.exam.remainingSec !== null) {
+            state.exam.remainingSec -= 1;
+            const tStr = formatClock(state.exam.remainingSec);
+            document.getElementById('exam-timer').textContent = tStr;
+            const tm = document.getElementById('exam-timer-mobile');
+            if (tm) tm.textContent = tStr;
+            if (state.exam.remainingSec <= 0) submitExam();
+          }
+        }, 1000);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } catch (e) {
+        toast('Không tải được bộ đề: ' + e.message);
+      }
+    }
+
+    function renderBankLibrary() {
+      const grid = document.getElementById('bank-library-grid');
+      const countEl = document.getElementById('bank-library-count');
+      const moreWrap = document.getElementById('bank-library-more-wrap');
+      const moreBtn = document.getElementById('btn-bank-library-more');
+      const banks = window.DataManager?.manifest?.banks || [];
+      if (!grid || !banks.length) return;
+
+      const kw = (document.getElementById('bank-search')?.value || '').trim().toLowerCase();
+      // Reverse order so newest banks (Đề Tinh Hoa, Đề Ôn Tập, SA Vô Cơ...) appear first
+      const filtered = [...banks].reverse().filter(b => {
+        if (!matchBankGroup(b, bankLibraryGroup)) return false;
+        if (kw && !(b.title || '').toLowerCase().includes(kw) && !(b.group || '').toLowerCase().includes(kw)) return false;
+        return true;
+      });
+
+      if (countEl) countEl.textContent = `${filtered.length} bộ đề`;
+      const shown = kw ? filtered : filtered.slice(0, bankLibraryLimit);
+      grid.innerHTML = shown.map(b => {
+        const isElite = (b.id || '').includes('tinh-hoa');
+        return `<div class="p-3 rounded-xl border ${isElite ? 'border-amber-300 dark:border-amber-700 bg-amber-50/40 dark:bg-amber-950/20' : 'border-slate-200 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-800/40'} flex items-center justify-between gap-2.5">
+          <div class="min-w-0">
+            <div class="text-xs sm:text-sm font-bold truncate ${isElite ? 'text-amber-800 dark:text-amber-300' : 'text-slate-800 dark:text-slate-100'}">${isElite ? '👑 ' : ''}${escapeHtml(b.title)}</div>
+            <div class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5 truncate">${escapeHtml(b.group)} • <strong>${b.count} câu</strong></div>
+          </div>
+          <button type="button" data-run-bank="${b.id}" class="px-2.5 py-1.5 rounded-lg text-[11px] font-bold bg-indigo-600 hover:bg-indigo-700 text-white shrink-0 transition">Làm đề</button>
+        </div>`;
+      }).join('') || '<p class="text-xs text-slate-500 col-span-2 text-center py-3">Không tìm thấy bộ đề phù hợp.</p>';
+
+      grid.querySelectorAll('[data-run-bank]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const b = banks.find(x => x.id === btn.dataset.runBank);
+          if (b) startSpecificBankExam(b);
+        });
+      });
+
+      if (moreWrap && moreBtn) {
+        const hasMore = !kw && filtered.length > bankLibraryLimit;
+        moreWrap.classList.toggle('hidden', !hasMore);
+        if (hasMore) moreBtn.textContent = `Xem thêm (${filtered.length - bankLibraryLimit} bộ đề còn lại)`;
+      }
     }
 
     async function init() {
@@ -1452,25 +1654,79 @@
 
       document.getElementById('filter-vdc-topic').addEventListener('change', renderVDC);
 
-      document.querySelectorAll('.exam-preset').forEach(b => {
-        b.addEventListener('click', () => {
-          state.examPreset = b.dataset.preset;
-          document.querySelectorAll('.exam-preset').forEach(x => {
-            x.classList.remove('border-blue-500', 'bg-blue-50/70', 'dark:bg-blue-950/30');
-            x.classList.add('border-slate-200', 'dark:border-slate-700');
-          });
-          b.classList.add('border-blue-500', 'bg-blue-50/70', 'dark:bg-blue-950/30');
-          b.classList.remove('border-slate-200', 'dark:border-slate-700');
-          const cbPanel = document.getElementById('custom-builder-panel');
-          if (cbPanel) {
-            cbPanel.classList.toggle('hidden', state.examPreset !== 'custom');
-            if (state.examPreset === 'custom') {
-              syncCustomTimeSuggestion(false);
-              updateCustomPreviewCount();
-              if (window.lucide) lucide.createIcons({ nodes: [cbPanel] });
-            }
-          }
+      function selectExamPreset(presetName) {
+        state.examPreset = presetName;
+        document.querySelectorAll('.exam-preset').forEach(x => {
+          const isTh = x.dataset.preset === 'tinhhoa';
+          x.classList.remove('border-blue-500', 'bg-blue-50/70', 'dark:bg-blue-950/30', 'preset-selected');
+          if (!isTh) x.classList.add('border-slate-200', 'dark:border-slate-700');
         });
+        const activeBtn = document.querySelector(`.exam-preset[data-preset="${presetName}"]`);
+        if (activeBtn) {
+          if (presetName === 'tinhhoa') {
+            activeBtn.classList.add('preset-selected');
+          } else {
+            activeBtn.classList.add('border-blue-500', 'bg-blue-50/70', 'dark:bg-blue-950/30');
+            activeBtn.classList.remove('border-slate-200', 'dark:border-slate-700');
+          }
+        }
+        const thPanel = document.getElementById('tinhhoa-options-panel');
+        if (thPanel) {
+          thPanel.classList.toggle('hidden', presetName !== 'tinhhoa');
+          if (presetName === 'tinhhoa') {
+            updateTinhHoaPoolBadge();
+            if (window.lucide) lucide.createIcons({ nodes: [thPanel] });
+          }
+        }
+        const cbPanel = document.getElementById('custom-builder-panel');
+        if (cbPanel) {
+          cbPanel.classList.toggle('hidden', presetName !== 'custom');
+          if (presetName === 'custom') {
+            syncCustomTimeSuggestion(false);
+            updateCustomPreviewCount();
+            if (window.lucide) lucide.createIcons({ nodes: [cbPanel] });
+          }
+        }
+      }
+
+      document.querySelectorAll('.exam-preset').forEach(b => {
+        b.addEventListener('click', () => selectExamPreset(b.dataset.preset));
+      });
+
+      // Quick Tinh Hoa shortcut button in compact stats bar
+      document.getElementById('btn-quick-tinhhoa')?.addEventListener('click', () => {
+        switchTab('exam');
+        document.getElementById('exam-active')?.classList.add('hidden');
+        document.getElementById('exam-result')?.classList.add('hidden');
+        document.getElementById('exam-lobby')?.classList.remove('hidden');
+        selectExamPreset('tinhhoa');
+        document.getElementById('tinhhoa-options-panel')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+
+      // Practice mode pills inside tab Luyện tập
+      document.querySelectorAll('[data-practice-mode]').forEach(p => {
+        p.addEventListener('click', () => switchTab(p.dataset.practiceMode));
+      });
+
+      // Collapsible filter drawer in Theo chương
+      document.getElementById('btn-toggle-filters')?.addEventListener('click', () => {
+        const dr = document.getElementById('chapters-filter-drawer');
+        if (dr) dr.classList.toggle('hidden');
+      });
+
+      function updateFilterActiveBadge() {
+        const g = document.getElementById('filter-grade')?.value || 'all';
+        const c = document.getElementById('filter-chapter')?.value || 'all';
+        const t = document.getElementById('filter-type')?.value || 'all';
+        const cnt = (g !== 'all' ? 1 : 0) + (c !== 'all' ? 1 : 0) + (t !== 'all' ? 1 : 0);
+        const badge = document.getElementById('filter-active-badge');
+        if (badge) {
+          badge.textContent = cnt;
+          badge.classList.toggle('hidden', cnt === 0);
+        }
+      }
+      ['filter-grade', 'filter-chapter', 'filter-type'].forEach(id => {
+        document.getElementById(id)?.addEventListener('change', updateFilterActiveBadge);
       });
 
       // Custom Builder controls
@@ -1703,6 +1959,21 @@
       updateAntiRepeatBadge();
       renderExamHistory();
       renderWeaknessAnalytics();
+      document.querySelectorAll('[data-bank-group]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          bankLibraryGroup = btn.dataset.bankGroup;
+          bankLibraryLimit = 6;
+          document.querySelectorAll('[data-bank-group]').forEach(x => x.classList.toggle('active', x === btn));
+          renderBankLibrary();
+        });
+      });
+      document.getElementById('bank-search')?.addEventListener('input', renderBankLibrary);
+      document.getElementById('btn-bank-library-more')?.addEventListener('click', () => {
+        bankLibraryLimit += 12;
+        renderBankLibrary();
+      });
+      updateTinhHoaPoolBadge();
+      renderBankLibrary();
       renderChapters();
       lucide.createIcons();
     }

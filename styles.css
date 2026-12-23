@@ -514,3 +514,45 @@ button, a, select, input, label {
     padding: 1rem !important;
   }
 }
+
+/* === V2.4 COMPACT UI & DE TINH HOA === */
+.practice-pill {
+  transition: all 0.16s ease;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.practice-pill.active {
+  background: #2563eb !important;
+  color: #ffffff !important;
+  border-color: #2563eb !important;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.28);
+}
+.dark .practice-pill.active {
+  background: #3b82f6 !important;
+  border-color: #3b82f6 !important;
+}
+.tinhhoa-card {
+  background: linear-gradient(135deg, rgba(254, 243, 199, 0.72), rgba(243, 232, 255, 0.72));
+  border-color: #f59e0b !important;
+}
+.dark .tinhhoa-card {
+  background: linear-gradient(135deg, rgba(120, 53, 15, 0.28), rgba(88, 28, 135, 0.32));
+  border-color: #d97706 !important;
+}
+.tinhhoa-card.preset-selected {
+  box-shadow: 0 8px 24px rgba(217, 119, 6, 0.24), 0 0 0 2px rgba(245, 158, 11, 0.45);
+}
+.bank-group-pill {
+  transition: all 0.15s ease;
+  cursor: pointer;
+}
+.bank-group-pill.active {
+  background: #1e293b !important;
+  color: #ffffff !important;
+  border-color: #1e293b !important;
+}
+.dark .bank-group-pill.active {
+  background: #f8fafc !important;
+  color: #0f172a !important;
+  border-color: #f8fafc !important;
+}
