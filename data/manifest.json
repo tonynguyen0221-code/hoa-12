@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 2372,
-  "totalImages": 411,
+  "totalQuestions": 2787,
+  "totalImages": 441,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -2085,7 +2085,189 @@
       ],
       "path": "data/lt-dien-phan-p2.json",
       "sizeKB": 91.7
+    },
+    {
+      "id": "lt-do-tan-muoi-ngam-nuoc",
+      "title": "Bài Toán Độ Tan – Muối Ngậm Nước (Trắc Nghiệm)",
+      "group": "Chuyên đề nâng cao",
+      "count": 12,
+      "byType": {
+        "mcq": 12
+      },
+      "byLevel": {
+        "Vận dụng": 6,
+        "VDC": 6
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Độ tan & Muối ngậm nước"
+      ],
+      "path": "data/lt-do-tan-muoi-ngam-nuoc.json",
+      "sizeKB": 17.9
+    },
+    {
+      "id": "lt-phuc-chat",
+      "title": "57 Câu Trắc Nghiệm & Đúng/Sai Bổ Sung Về Phức Chất",
+      "group": "Lý thuyết cơ bản",
+      "count": 57,
+      "byType": {
+        "mcq": 27,
+        "tf": 21,
+        "sa": 9
+      },
+      "byLevel": {
+        "Cơ bản": 43,
+        "Vận dụng": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp & Phức chất"
+      ],
+      "path": "data/lt-phuc-chat.json",
+      "sizeKB": 69.0
+    },
+    {
+      "id": "lt-kim-loai-chuyen-tiep",
+      "title": "68 Câu Trắc Nghiệm & Đúng/Sai Về Kim Loại Chuyển Tiếp",
+      "group": "Lý thuyết cơ bản",
+      "count": 68,
+      "byType": {
+        "mcq": 49,
+        "tf": 12,
+        "sa": 7
+      },
+      "byLevel": {
+        "Cơ bản": 51,
+        "Vận dụng": 14,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp & Phức chất"
+      ],
+      "path": "data/lt-kim-loai-chuyen-tiep.json",
+      "sizeKB": 73.0
+    },
+    {
+      "id": "lt-chuyen-biet-kiem-kiem-tho-01",
+      "title": "64 Câu Lý Thuyết Chuyên Biệt Kim Loại Kiềm – Kiềm Thổ (Số 01)",
+      "group": "Lý thuyết cơ bản",
+      "count": 64,
+      "byType": {
+        "mcq": 48,
+        "tf": 6,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 38,
+        "Vận dụng": 23,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại nhóm IA – IIA"
+      ],
+      "path": "data/lt-chuyen-biet-kiem-kiem-tho-01.json",
+      "sizeKB": 70.9
+    },
+    {
+      "id": "lt-chuyen-biet-kiem-kiem-tho-02",
+      "title": "64 Câu Lý Thuyết Chuyên Biệt Kim Loại Kiềm – Kiềm Thổ (Số 02)",
+      "group": "Lý thuyết cơ bản",
+      "count": 64,
+      "byType": {
+        "mcq": 46,
+        "tf": 8,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 35,
+        "Vận dụng": 26,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại nhóm IA – IIA"
+      ],
+      "path": "data/lt-chuyen-biet-kiem-kiem-tho-02.json",
+      "sizeKB": 74.0
+    },
+    {
+      "id": "ds-kiem-kiem-tho-01",
+      "title": "23 Câu Bài Tập Đúng/Sai Chủ Đề Kim Loại Kiềm – Kiềm Thổ",
+      "group": "Chuyên đề nâng cao",
+      "count": 23,
+      "byType": {
+        "tf": 23
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại nhóm IA – IIA"
+      ],
+      "path": "data/ds-kiem-kiem-tho-01.json",
+      "sizeKB": 34.2
+    },
+    {
+      "id": "lt-chuyen-biet-dai-cuong-kl-02",
+      "title": "60 Câu Lý Thuyết Chuyên Biệt Đại Cương Kim Loại (Số 02)",
+      "group": "Lý thuyết cơ bản",
+      "count": 60,
+      "byType": {
+        "mcq": 44,
+        "tf": 7,
+        "sa": 9
+      },
+      "byLevel": {
+        "Cơ bản": 31,
+        "Vận dụng": 26,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Đại cương kim loại"
+      ],
+      "path": "data/lt-chuyen-biet-dai-cuong-kl-02.json",
+      "sizeKB": 67.6
+    },
+    {
+      "id": "ds-dai-cuong-kl-01-02",
+      "title": "67 Câu Bài Tập Đúng/Sai Đại Cương Kim Loại (Số 01 & 02)",
+      "group": "Chuyên đề nâng cao",
+      "count": 67,
+      "byType": {
+        "tf": 67
+      },
+      "byLevel": {
+        "Cơ bản": 53,
+        "Vận dụng": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-dai-cuong-kl-01-02.json",
+      "sizeKB": 101.4
     }
   ],
-  "totalBanks": 70
+  "totalBanks": 78
 }

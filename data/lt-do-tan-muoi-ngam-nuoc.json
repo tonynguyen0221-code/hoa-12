@@ -1,0 +1,254 @@
+[
+  {
+    "id": "dt1_q1",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Chuyên đề Độ tan – Muối ngậm nước",
+    "stem": "<p>Hòa tan hoàn toàn 27,54 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 267,5 gam dung dịch X. Làm lạnh X đến 10°C thì có m gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>.9H<sub>2</sub>O tách ra. Biết ở 10°C, cứ 100 gam H<sub>2</sub>O hòa tan được tối đa 67,25 gam Al(NO<sub>3</sub>)<sub>3</sub>. Giá trị của m gần nhất với giá trị nào sau đây?</p>",
+    "options": [
+      "A. 26.",
+      "B. 84.",
+      "C. 22.",
+      "D. 45."
+    ],
+    "answer": "D",
+    "hints": [
+      "Tính n(Al2O3) = 0,27 mol → n(Al(NO3)3) = 0,54 mol; đặt x là mol tinh thể Al(NO3)3·9H2O tách ra."
+    ],
+    "solution": "<p>n<sub>Al2O3</sub> = 27,54/102 = 0,27 mol ⇒ n<sub>Al(NO3)3</sub> = 0,54 mol ⇒ m<sub>muối</sub> = 115,02 g; m<sub>H2O</sub> = 267,5 − 115,02 = 152,48 g.</p><p>Gọi x là số mol Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 375) tách ra: (115,02 − 213x)/(152,48 − 162x) = 67,25/100 ⇒ x ≈ 0,1199 mol ⇒ m ≈ <b>44,97 g</b> (gần nhất 45). Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "dt1_q2",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Chuyên đề Độ tan – Muối ngậm nước",
+    "stem": "<p>Hòa tan hoàn toàn 26,52 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 247 gam dung dịch X. Làm lạnh X đến 20°C thì có m gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>.9H<sub>2</sub>O tách ra. Biết ở 20°C, cứ 100 gam H<sub>2</sub>O hòa tan được tối đa 75,44 gam Al(NO<sub>3</sub>)<sub>3</sub>. Giá trị của m gần nhất với giá trị nào sau đây?</p>",
+    "options": [
+      "A. 90.",
+      "B. 14.",
+      "C. 19.",
+      "D. 33."
+    ],
+    "answer": "D",
+    "hints": [
+      "Tính n(Al(NO3)3) = 0,52 mol; lập tỉ lệ độ tan ở 20°C là 75,44/100."
+    ],
+    "solution": "<p>n<sub>Al2O3</sub> = 26,52/102 = 0,26 mol ⇒ n<sub>Al(NO3)3</sub> = 0,52 mol ⇒ m<sub>muối</sub> = 110,76 g; m<sub>H2O</sub> = 247 − 110,76 = 136,24 g.</p><p>(110,76 − 213x)/(136,24 − 162x) = 75,44/100 ⇒ x ≈ 0,0879 mol ⇒ m ≈ <b>32,96 g</b> (gần nhất 33). Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "dt1_q3",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Chuyên đề Độ tan – Muối ngậm nước",
+    "stem": "<p>Hòa tan hoàn toàn 24,48 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 228 gam dung dịch X. Làm lạnh X đến 20°C thì có m gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>.9H<sub>2</sub>O tách ra. Biết ở 20°C, cứ 100 gam H<sub>2</sub>O hòa tan được tối đa 75,44 gam Al(NO<sub>3</sub>)<sub>3</sub>. Giá trị của m gần nhất với giá trị nào sau đây?</p>",
+    "options": [
+      "A. 30.",
+      "B. 13.",
+      "C. 66.",
+      "D. 17."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tính n(Al(NO3)3) = 0,48 mol; giải phương trình độ tan 75,44/100."
+    ],
+    "solution": "<p>n<sub>Al2O3</sub> = 24,48/102 = 0,24 mol ⇒ n<sub>Al(NO3)3</sub> = 0,48 mol ⇒ m<sub>muối</sub> = 102,24 g; m<sub>H2O</sub> = 228 − 102,24 = 125,76 g.</p><p>(102,24 − 213x)/(125,76 − 162x) = 75,44/100 ⇒ x ≈ 0,0811 mol ⇒ m ≈ <b>30,43 g</b> (gần nhất 30). Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dt1_q4",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Chuyên đề Độ tan – Muối ngậm nước",
+    "stem": "<p>Hòa tan hoàn toàn 25,5 gam Al<sub>2</sub>O<sub>3</sub> bằng một lượng vừa đủ dung dịch HNO<sub>3</sub>, thu được 252,5 gam dung dịch X. Làm lạnh X đến 10°C thì có m gam tinh thể Al(NO<sub>3</sub>)<sub>3</sub>.9H<sub>2</sub>O tách ra. Biết ở 10°C, cứ 100 gam H<sub>2</sub>O hòa tan được tối đa 67,25 gam Al(NO<sub>3</sub>)<sub>3</sub>. Giá trị của m gần nhất với giá trị nào sau đây?</p>",
+    "options": [
+      "A. 17.",
+      "B. 30.",
+      "C. 77.",
+      "D. 15."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tính n(Al(NO3)3) = 0,50 mol; giải phương trình độ tan 67,25/100."
+    ],
+    "solution": "<p>n<sub>Al2O3</sub> = 25,5/102 = 0,25 mol ⇒ n<sub>Al(NO3)3</sub> = 0,50 mol ⇒ m<sub>muối</sub> = 106,5 g; m<sub>H2O</sub> = 252,5 − 106,5 = 146 g.</p><p>(106,5 − 213x)/(146 − 162x) = 67,25/100 ⇒ x ≈ 0,0799 mol ⇒ m ≈ <b>29,97 g</b> (gần nhất 30). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dt1_q5",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Chuyên đề Độ tan – Muối ngậm nước",
+    "stem": "<p>Đun nóng 100 gam dung dịch Na<sub>2</sub>CO<sub>3</sub> bão hòa (dung dịch X) và hòa tan thêm 2 gam Na<sub>2</sub>CO<sub>3</sub> vào X. Sau khi làm lạnh dung dịch đến t°C, thì thấy tách ra 17,16 gam chất Y có dạng Na<sub>2</sub>CO<sub>3</sub>.nH<sub>2</sub>O. Biết rằng trong Y, Na chiếm 16,084% theo khối lượng, dung dịch còn lại ở t°C có nồng độ phần trăm khối lượng là 16,0773%. Hỏi nồng độ phần trăm khối lượng của Na<sub>2</sub>CO<sub>3</sub> trong dung dịch X gần nhất với giá trị nào sau đây?</p>",
+    "options": [
+      "A. 20%.",
+      "B. 18%.",
+      "C. 16%.",
+      "D. 14%."
+    ],
+    "answer": "B",
+    "hints": [
+      "Từ %Na trong Y tìm n = 10 (Na2CO3·10H2O), sau đó bảo toàn khối lượng Na2CO3."
+    ],
+    "solution": "<p>M<sub>Y</sub> = 46/0,16084 ≈ 286 ⇒ 106 + 18n = 286 ⇒ n = 10 (Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O).</p><p>n<sub>Y</sub> = 17,16/286 = 0,06 mol. Dung dịch sau lọc có khối lượng 100 + 2 − 17,16 = 84,84 g chứa 84,84 × 16,0773% = 13,64 g Na<sub>2</sub>CO<sub>3</sub>.</p><p>m<sub>Na2CO3(X)</sub> = 13,64 + 0,06×106 − 2 = 18,00 g ⇒ C%<sub>X</sub> = <b>18%</b>. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dt1_q6",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Chuyên đề Độ tan – Muối ngậm nước",
+    "stem": "<p>Hòa tan hoàn toàn 14,6 gam hỗn hợp E gồm Fe, Fe(OH)<sub>2</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub> 98% đun nóng, thu được dung dịch X chỉ chứa một chất tan và 0,2 mol SO<sub>2</sub> (sản phẩm khử duy nhất của S+6). Làm lạnh dung dịch X về 20°C, thu được dung dịch bão hòa và có m gam muối Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>.9H<sub>2</sub>O kết tinh. Biết độ tan của Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> ở 20°C là 440 gam. Giá trị của m gần nhất với:</p>",
+    "options": [
+      "A. 20.",
+      "B. 21.",
+      "C. 23.",
+      "D. 22."
+    ],
+    "answer": "B",
+    "hints": [
+      "Giải hệ khối lượng + bảo toàn e tìm Fe và Fe(OH)2 đều 0,1 mol, suy ra Fe2(SO4)3 0,1 mol."
+    ],
+    "solution": "<p>Gọi x, y là mol Fe và Fe(OH)<sub>2</sub>: 56x + 90y = 14,6 và 3x + y = 2×0,2 = 0,4 ⇒ x = y = 0,1 mol.</p><p>n<sub>Fe2(SO4)3</sub> = 0,1 mol (40 g); n<sub>H2SO4</sub> = 3×0,1 + 0,2 = 0,5 mol ⇒ m<sub>dd H2SO4 98%</sub> = 50 g.</p><p>m<sub>dd X</sub> = 14,6 + 50 − 0,2×64 = 51,8 g ⇒ m<sub>H2O</sub> = 11,8 g. Đặt a là mol Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 562): (40 − 400a)/(11,8 − 162a) = 440/100 ⇒ a ≈ 0,0381 mol ⇒ m ≈ <b>21,42 g</b> (gần nhất 21). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dt1_q7",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Chuyên đề Độ tan – Muối ngậm nước",
+    "stem": "<p>Khi thêm m gam MgSO<sub>4</sub> khan vào 120 gam dung dịch MgSO<sub>4</sub> bão hoà ở 20°C, thấy tách ra một tinh thể muối kết tinh MgSO<sub>4</sub>.7H<sub>2</sub>O có khối lượng 6,49 gam. Biết độ tan của MgSO<sub>4</sub> ở 20°C là 35,1 gam trong 100 gam nước. Giá trị của m gần nhất với giá trị nào sau đây?</p>",
+    "options": [
+      "A. 2,0.",
+      "B. 1,5.",
+      "C. 2,2.",
+      "D. 1,8."
+    ],
+    "answer": "A",
+    "hints": [
+      "Dung dịch đầu đã bão hòa nên lượng MgSO4 khan thêm vào kết hợp với nước tách ra thành tinh thể sao cho phần còn lại vẫn bão hòa ở S = 35,1."
+    ],
+    "solution": "<p>n<sub>MgSO4·7H2O</sub> = 6,49/246 = 0,02638 mol (chứa 3,166 g MgSO<sub>4</sub> và 3,324 g H<sub>2</sub>O).</p><p>Lượng nước bị kéo vào tinh thể làm kết tinh thêm 3,324 × 35,1/100 = 1,167 g MgSO<sub>4</sub> từ dung dịch bão hòa ban đầu.</p><p>Do đó m = 3,166 − 1,167 = <b>2,00 g</b>. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dt1_q8",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Chuyên đề Độ tan – Muối ngậm nước",
+    "stem": "<p>Để tách lấy lượng phân bón Kali người ta thường tách KCl khỏi quặng sylvinite (thành phần chính là NaCl, KCl) dựa vào độ tan khác nhau theo nhiệt độ (g/100 g H<sub>2</sub>O):</p><table><thead><tr><th>Nhiệt độ (°C)</th><th>0</th><th>10</th><th>20</th><th>30</th><th>50</th><th>70</th><th>90</th><th>100</th></tr></thead><tbody><tr><td>S của NaCl</td><td>35,6</td><td>35,7</td><td>35,8</td><td>36,7</td><td>37,5</td><td>37,5</td><td>38,5</td><td>39,1</td></tr><tr><td>S của KCl</td><td>28,5</td><td>32,0</td><td>34,7</td><td>42,8</td><td>48,3</td><td>48,3</td><td>53,8</td><td>56,6</td></tr></tbody></table><p><b>Bước 1:</b> Hòa tan quặng sylvinite nghiền nhỏ vào 1000 gam nước ở 100°C, lọc bỏ phần không tan thu được dung dịch bão hòa.<br><b>Bước 2:</b> Làm lạnh dung dịch bão hòa đến 0°C (lượng nước không đổi) thấy tách ra m<sub>1</sub> gam chất rắn.<br><b>Bước 3:</b> Tiếp tục cho m<sub>1</sub> gam chất rắn này vào 100 gam H<sub>2</sub>O ở 10°C, khuấy đều thì tách ra m<sub>2</sub> gam chất rắn không tan.<br>Nhận định nào sau đây đúng?</p>",
+    "options": [
+      "A. Gia m1 = 281 gam.",
+      "B. Trong chất rắn m2 vẫn còn một lượng nhỏ muối NaCl.",
+      "C. Sau bước 2 đã tách được hoàn toàn KCl ra khỏi hỗn hợp.",
+      "D. Giá trị m2 = 249 gam."
+    ],
+    "answer": "D",
+    "hints": [
+      "Tính riêng lượng NaCl và KCl tách ra ở 0°C, rồi xét độ tan của từng muối trong 100 g nước ở 10°C."
+    ],
+    "solution": "<p>Ở 100°C trong 1000 g H<sub>2</sub>O hòa tan 391 g NaCl và 566 g KCl. Làm lạnh về 0°C tách ra: NaCl = 391 − 356 = 35 g; KCl = 566 − 285 = 281 g ⇒ m<sub>1</sub> = 316 g.</p><p>Cho vào 100 g H<sub>2</sub>O ở 10°C: NaCl có 35 g &lt; S = 35,7 g nên tan hết; KCl tan tối đa 32 g ⇒ còn rắn KCl tinh khiết m<sub>2</sub> = 281 − 32 = <b>249 g</b>. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "dt2_q1",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Bổ sung một số bài toán độ tan",
+    "stem": "<p>Nồng độ của chất tan trong dung dịch bão hòa được gọi là độ tan của chất trong dung môi ở điều kiện đang xét. Độ tan của chất rắn thường được biểu diễn bằng số gam chất tan trong 100 gam dung môi. Biết độ tan trong nước của mononatri glutamat (mì chính hay bột ngọt) ở 600C là 112 gam/100 gam H<sub>2</sub>O; ở 250C là 74 gam/ 100 gam H<sub>2</sub>O. Khi làm nguội 212 gam dung dịch mononatri glutamat bão hòa ở 600C xuống 250C thì tách ra x gam mononatri glutamat. Giá trị của x là?</p>",
+    "options": [
+      "A. 112 gam.",
+      "B. 38 gam.",
+      "C. 57 gam.",
+      "D. 74 gam."
+    ],
+    "answer": "B",
+    "hints": [
+      "212 g dung dịch bão hòa ở 60°C (S = 112) gồm đúng 100 g nước và 112 g chất tan."
+    ],
+    "solution": "<p>Trong 212 g dung dịch bão hòa ở 60°C có 100 g H<sub>2</sub>O và 112 g mononatri glutamat.</p><p>Hạ về 25°C (S = 74), 100 g H<sub>2</sub>O hòa tan tối đa 74 g ⇒ lượng tách ra x = 112 − 74 = <b>38 gam</b>. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dt2_q2",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Bổ sung một số bài toán độ tan",
+    "stem": "<p>CuSO<sub>4</sub> là hoá chất được sử dụng làm tăng sức đề kháng, chống chọi sâu bệnh cho cây trồng, làm thuốc kháng nấm, diệt sâu bệnh… Độ tan của CuSO<sub>4</sub> ở 85°C và 12°C lần lượt là 87,7 gam và 35,5 gam. Khi làm lạnh 2024 gam dung dịch bão hoà CuSO<sub>4</sub> từ 85°C xuống 12°C thì khối lượng tinh thể CuSO<sub>4</sub>.5H<sub>2</sub>O tách ra là ?</p>",
+    "options": [
+      "A. 1099 gam.",
+      "B. 1250 gam.",
+      "C. 1461 gam.",
+      "D. 925 gam."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tính khối lượng CuSO4 và H2O trong 2024 g dung dịch ở 85°C, rồi đặt x là mol CuSO4·5H2O tách ra."
+    ],
+    "solution": "<p>Ở 85°C (S = 87,7): m<sub>H2O</sub> = 2024×100/187,7 = 1078,32 g; m<sub>CuSO4</sub> = 945,68 g.</p><p>Gọi x là mol CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250) tách ra ở 12°C (S = 35,5): (945,68 − 160x)/(1078,32 − 90x) = 35,5/100 ⇒ x ≈ 4,3958 mol ⇒ m ≈ <b>1099 gam</b>. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dt2_q3",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Bổ sung một số bài toán độ tan",
+    "stem": "<p>Hỗn hợp A gồm M, MO, MCO<sub>3</sub> (M là kim loại). Cho 15,8 gam A tác dụng với dung dịch H<sub>2</sub>SO<sub>4</sub> đặc, nóng, dư, thu được 0,2 mol hỗn hợp gồm 2 khí (có tỉ khối so với H<sub>2</sub> bằng 29,5). Mặt khác, hòa tan hết 15,8 gam A trong 100 gam dung dịch H<sub>2</sub>SO<sub>4</sub> loãng thu được 0,1 mol hỗn hợp khí và dung dịch X chỉ chứa muối trung hòa E duy nhất. Làm lạnh X đến 100C thấy tách ra 27,244 gam tinh thể F. Biết ở 100C, 100 gam nước hòa tan tối đa 21,91 gam E, sản phẩm khử của H<sub>2</sub>SO<sub>4</sub> đặc là SO<sub>2</sub> (duy nhất), các phản ứng xảy ra hoàn toàn. Phần trăm khối lượng nguyên tố S trong F là</p>",
+    "options": [
+      "A. 10,19%.",
+      "B. 11,51%.",
+      "C. 12,31%.",
+      "D. 42,11%."
+    ],
+    "answer": "B",
+    "hints": [
+      "Từ 2 thí nghiệm khí tìm ra M là Fe (0,05 mol Fe, 0,10 mol FeO, 0,05 mol FeCO3) ⇒ E là FeSO4 (0,2 mol)."
+    ],
+    "solution": "<p>Hỗn hợp 2 khí với H<sub>2</sub>SO<sub>4</sub> đặc gồm CO<sub>2</sub> (0,05 mol) và SO<sub>2</sub> (0,15 mol). Với H<sub>2</sub>SO<sub>4</sub> loãng sinh 0,05 mol CO<sub>2</sub> và 0,05 mol H<sub>2</sub> ⇒ kim loại M là <b>Fe</b> (0,05 mol Fe, 0,10 mol FeO, 0,05 mol FeCO<sub>3</sub>; tổng 15,8 g).</p><p>E là FeSO<sub>4</sub> (0,2 mol = 30,4 g); m<sub>dd X</sub> = 15,8 + 100 − 0,05×44 − 0,05×2 = 113,5 g. Sau khi tách 27,244 g tinh thể F, dung dịch còn lại 86,256 g chứa 86,256×21,91/121,91 = 15,502 g FeSO<sub>4</sub>.</p><p>n<sub>FeSO4 trong F</sub> = (30,4 − 15,502)/152 = 0,098 mol ⇒ M<sub>F</sub> = 27,244/0,098 = 278 (FeSO<sub>4</sub>·7H<sub>2</sub>O) ⇒ %S = 32/278 = <b>11,51%</b>. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dt2_q4",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Bổ sung một số bài toán độ tan",
+    "stem": "<p>Muối Epsome (MgSO<sub>4</sub>.nH<sub>2</sub>O) có nhiều lợi ích cho sức khỏe, thường được dùng để pha chế thuốc nhuận tràng, chất làm vườn như một loại phân bón cho cây, hay dung dịch khử khuẩn. Khi làm lạnh 110,0 gam dung dịch MgSO<sub>4</sub> 27,27% thấy có 12,30 gam muối epsome tách ra, phần dung dịch bão hòa có nồng độ 24,56%. Biết độ tan của MgSO<sub>4</sub> tại 80°C và 20°C lần lượt là 54,8 và 35,1. Số gam epsome được tách ra khi làm lạnh 300,0 gam dung dịch bão hòa MgSO<sub>4</sub> từ 80°C xuống 20°C có giá trị gần nhất với giá trị nào sau đây?</p>",
+    "options": [
+      "A. 124,0.",
+      "B. 118,1.",
+      "C. 206,6.",
+      "D. 265,2."
+    ],
+    "answer": "A",
+    "hints": [
+      "Từ thí nghiệm 1 tìm công thức muối Epsom là MgSO4·7H2O (M = 246), sau đó tính cho 300 g dung dịch từ 80°C về 20°C."
+    ],
+    "solution": "<p>Thí nghiệm 1: m<sub>MgSO4 tách</sub> = 110×27,27% − (110 − 12,3)×24,56% = 6,00 g (0,05 mol) ⇒ M<sub>Epsom</sub> = 12,3/0,05 = 246 (MgSO<sub>4</sub>·7H<sub>2</sub>O).</p><p>Ở 80°C (S = 54,8): 300 g dung dịch gồm 193,80 g H<sub>2</sub>O và 106,20 g MgSO<sub>4</sub>. Gọi x là mol MgSO<sub>4</sub>·7H<sub>2</sub>O tách ra ở 20°C (S = 35,1): (106,20 − 120x)/(193,80 − 126x) = 35,1/100 ⇒ x ≈ 0,5039 mol ⇒ m ≈ <b>124,0 g</b>. Chọn <b>A</b>.</p>"
+  }
+]

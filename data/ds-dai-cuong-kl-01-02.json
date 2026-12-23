@@ -1,0 +1,2689 @@
+[
+  {
+    "id": "dsdckl1_q1",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Kim loại có tính dẫn điện tốt nhất là bạc (Ag).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Kim loại có nhiệt độ nóng chảy thấp nhất là lithium (Li).",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Kim loại có độ cứng lớn nhất là tungsten (W).",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Kim loại nhôm (Al) có thể kéo dài dát mỏng tốt.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), d) Đúng. b) Sai (Hg thấp nhất). c) Sai (Cr cứng nhất).</p>"
+  },
+  {
+    "id": "dsdckl1_q4",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Kim loại X được sử dụng trong nhiệt kế, áp kế và một số thiết bị khác. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "X là kim loại thủy ngân.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "X tồn tại ở thể rắn.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Nếu chẳng may nhiệt kế bị vỡ thì dùng lưu huỳnh để khử độc thủy ngân.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "X là kim loại có nhiệt độ nóng chảy lớn.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), c) Đúng. b) Sai (thể lỏng). d) Sai (nhiệt độ nóng chảy thấp nhất, −39°C).</p>"
+  },
+  {
+    "id": "dsdckl1_q5",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Các kim loại ở trạng thái rắn đều có tính dẻo, dẫn điện, dẫn nhiệt và có tính ánh kim. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Các tính chất vật lý trên chủ yếu do các electron hóa trị tự do trong tinh thể kim loại gây ra.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Kim loại dẻo nhất là Ag.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Các kim loại dẫn điện tốt thì thường dẫn nhiệt tốt.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Kim loại có tính ánh kim là do các electron tự do trong tinh thể kim loại phản xả hầu hết những tia sang mà mắt con người nhìn thấy được",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (dẻo nhất là Au).</p>"
+  },
+  {
+    "id": "dsdckl1_q6",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Một trong những chất liệu làm nên vẻ đẹp kì ảo của tranh sơn mài là những mảnh màu vàng lấp lánh cực mỏng. Đó chính là những lá vàng có chiều dày 1.10-4 mm. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Người ta đã ứng dụng tính ánh kim của vàng khi làm tranh sơn mài.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Vàng là kim loại dẻo nhất.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Vàng còn được sử dụng để chế tác thành đồ trang sức với nhiều kiểu dáng,vật liệu nha khoa, vật trang trí...",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Vàng dẫn điện kém hơn sắt.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), b), c) Đúng. d) Sai (Au dẫn điện tốt hơn Fe nhiều).</p>"
+  },
+  {
+    "id": "dsdckl1_q7",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Nhôm là kim loại có màu trắng bạc, được ứng dụng rộng rãi trong đời sống. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Nhôm là kim loại nặng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Nhôm có khả năng dẫn điện kém hơn sắt.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Nhôm được dùng làm vật liệu kim loại dễ gia công như khung cửa, lon, hộp… hoặc làm vật liệu tản nhiệt trong các thiết bị.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Các dụng cụ nhà bếp làm từ nhôm và hợp kim của nhôm an toàn với sức khỏe người sử dụng.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a) Sai (Al là kim loại nhẹ, D = 2,7 g/cm³). b) Sai (Al dẫn điện tốt hơn Fe). c), d) Đúng.</p>"
+  },
+  {
+    "id": "dsdckl1_q8",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Tiến hành thí nghiệm kim loại tác dụng với dung dịch muối: Chuẩn bị: - Hoá chất: Đinh sắt đã được đánh sạch bề mặt, dung dịch copper (II) sulfate 1M. - Dụng cụ: Cốc thủy tinh. Tiến hành: Cho đinh sắt vào cốc thủy tinh chứa dung dịch copper (II) sulfate 1M. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Thấy có bọt khí thoát ra.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Thấy xuất hiện kết tủa màu xanh.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Thấy có lớp kim loại đồng bám vào đinh sắt, dung dịch nhạt màu dần.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Thanh sắt tan dần, có lớp kim loại đồng bám vào, dung dịch nhạt màu dần.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), b) Sai. c), d) Đúng (Fe + CuSO<sub>4</sub> → FeSO<sub>4</sub> + Cu↓ đỏ).</p>"
+  },
+  {
+    "id": "dsdckl1_q9",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Những phát biểu nào sau đây là đúng khi nói về khả năng phản ứng của kim loại với sulfuric acid?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Chỉ các kim loại đứng trước H mới tham gia phản ứng với H<sub>2</sub>SO<sub>4</sub> loãng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Các kim loại sắt, nhôm, chromium phản ứng được với dung dịch sulfuric acid đặc ở nhiệt độ cao, không phản ứng với dung dịch sulfuric acid đặc, nguội do sulfuric acid đặc nguội đã oxi hóa bề mặt kim loại tạo thành màng oxide có tính trơ, làm cho các kim loại này bị thụ động.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Hiện tượng các kim loại sắt, nhôm, chromium không phản ứng với dung dịch sulfuric acid đặc, nguội được gọi là hiện tượng thụ động hóa, tương tự đối với nitric acid.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Có thể dùng dung dịch sulfuric acid loãng để phân biệt đoạn dây bạc và đoạn dây platium.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), b), c) Đúng. d) Sai (cả Ag và Pt đều không phản ứng với H<sub>2</sub>SO<sub>4</sub> loãng).</p>"
+  },
+  {
+    "id": "dsdckl1_q11",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Cho thanh Zn tác dụng với dung dịch CuSO<sub>4</sub>. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Zn bị khử còn Cu<sup>2+</sup> bị oxi hóa.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Zn bị oxi hóa còn Cu<sup>2+</sup> bị khử.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Zn và Cu đều bị oxi hóa.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Zn và Cu đều bị khử.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>Zn bị oxi hóa (Zn → Zn<sup>2+</sup> + 2e), Cu<sup>2+</sup> bị khử (Cu<sup>2+</sup> + 2e → Cu) ⇒ chỉ b đúng.</p>"
+  },
+  {
+    "id": "dsdckl1_q13",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Cho một mẩu sodium nhỏ vào cốc nước có chứa vài giọt dung dịch phenolphtalein. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Sodium bị hoà tan nhanh chóng và xuất hiện bọt khí không màu.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Cốc nước chuyển từ không màu sang màu xanh.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Khí thoát ra trong thí nghiệm là một chất khí nhẹ hơn không khí; không cháy.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Nếu thay mẩu sodium bằng mẩu potassium thì hiện tượng xảy ra tương tự.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), d) Đúng. b) Sai (chuyển màu hồng). c) Sai (H<sub>2</sub> dễ cháy).</p>"
+  },
+  {
+    "id": "dsdckl1_q15",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Cho 3 thí nghiệm sau: - Thí nghiệm 1: Cho mẩu sodium vào nước đã thêm vài giọt dung dịch phenolphtalein. - Thí nghiệm 2: Cho một mẩu Aluminium ( nhôm) vào dung dịch hydrochloric acid loãng. - Thí nghiệm 3: Cho một mẩu đồng vào dung dịch sulfuric acid đặc. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Các kim loại bị oxi hoá trong cả ba thí nghiệm trên.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Cả ba thí nghiệm trên đều thu được khí không màu, nhẹ hơn không khí.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Thí nghiệm 3 có sinh ra khí Z. Tỉ khối hơi của Z so với khí X thoát ra ở thí nghiệm 1 là 32.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tổng hệ số tối giản của các chất trong phương trình hoá học ở thí nghiệm 3 là 8.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), c) Đúng (SO<sub>2</sub>/H<sub>2</sub> = 64/2 = 32). b) Sai (SO<sub>2</sub> nặng hơn không khí). d) Sai (Cu + 2H<sub>2</sub>SO<sub>4</sub> → CuSO<sub>4</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O có tổng hệ số = 7).</p>"
+  },
+  {
+    "id": "dsdckl1_q18",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Xét trạng thái tự nhiên của kim loại. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Đa số các nguyên tố kim loại tồn tại ở dạng kim loại tự do và muối không tan.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Trong nước mặt và nước ngầm các nguyên tố kim loại tồn tại ở dạng cation, như Na<sup>+</sup>, Mg<sup>2+</sup>, Ca<sup>2+</sup>…",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Trong cơ thể sinh vật, nguyên tố calcium có trong xương và răng, các nguyên tố potassium, sắt, đồng…có trong máu.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Nhôm và sắt là những nguyên tố kim loại chiếm hàm lượng cao trong vỏ trái đất.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a) Sai (đa số tồn tại dạng hợp chất oxide và muối không tan). b), c), d) Đúng.</p>"
+  },
+  {
+    "id": "dsdckl1_q19",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Để tái chế nhôm, người ta có thể sử dụng phế liệu kim loại như vỏ của các lon, hộp chứa nước giải khát hay thực phẩm. Phế liệu này còn lẫn các tạp chất là các hợp chất hữu cơ và vô cơ (có trong nhãn, mác in hoặc sơn trên vỏ lon, hộp). Phế liệu được cắt, băm nhỏ rồi cho vào lò nung đến khi chảy lỏng. Phần lớn các tạp chất biến thành xỉ lỏng, nổi lên trên, được vớt ra khỏi lò. Phần còn lại trong lò là nhôm tái chế ở trạng thái nóng chảy. Lon nhôm phế liệu Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Quá trình tái chế nhôm thể hiện sự chuyển thể của nhôm lần lượt là sự nóng chảy, sự đông đặc.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Có thể sử dụng nhôm tái chế theo quy trình trên để tạo dụng cụ nhà bếp, y tế…",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Giai đoạn cắt, băm nhỏ phế liệu nhôm trước khi nung chảy: giúp giảm bớt thể tích và tiết kiệm nhiên liệu đốt nung nóng chảy.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tái chế nhôm ít gây ô nhiễm môi trường.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), c) Đúng. b) Sai (nhôm tái chế thủ công lẫn tạp chất độc hại). d) Sai (gây ô nhiễm nếu không xử lí khí thải/xỉ).</p>",
+    "image": "images/dsdckl1_q19.webp"
+  },
+  {
+    "id": "dsdckl1_q20",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Những phát biểu nào sau đây là đúng hay sai? Điện phân 200 mL dung dịch chứa hai muối Cu(NO<sub>3</sub>)<sub>2</sub> x M và AgNO<sub>3</sub> y M với cường độ dòng điện 0,804A. Sau thời gian điện phân là 2 giờ, khối lượng cathode tăng thêm 3,44 g và bắt đầu thoát khí.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Kim loại nào có nồng độ cao hơn sẽ được tạo thành trước.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Giá trị của x và y đều bằng 0,1.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Sau 2 giờ trong bình điện phân chỉ còn 1 chất tan.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Số mol khí thoát ra ở anode sau 2 giờ điện phân là 0,2.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>n<sub>e</sub> = 0,804×7200/96500 = 0,06 mol. Giải hệ 0,4x + 0,2y = 0,06 và 12,8x + 21,6y = 3,44 ⇒ x = y = <b>0,1</b>. Chỉ còn HNO<sub>3</sub>; n<sub>O2</sub> = 0,06/4 = 0,015 mol ≠ 0,2. Vậy b), c) Đúng; a), d) Sai.</p>"
+  },
+  {
+    "id": "dsdckl1_q22",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Xét các phát biểu sau về tái chế kim loại. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Tái chế kim loại là quá trình thu kim loại từ các phế liệu.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Phế liệu kim loại là các kim loại, hợp kim có trong thiết bị máy móc, vật dụng hỏng, cũ, không còn sử dụng được nữa.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Tái chế kim loại từ phế liệu kim loại góp phần bảo vệ tài nguyên và môi trường.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tái chế kim loại thường được thực hiện qua các công đoạn sau: Thu gom, phân loại phế liệu – Nghiền, băm nhỏ - Luyện kim – Tạo vật liệu – Vận chuyển.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>Cả 4 phát biểu về tái chế kim loại đều đúng.</p>"
+  },
+  {
+    "id": "dsdckl1_q23",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Xét các phát biểu sau về tách kim loại. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Phương pháp để tách kim loại ra khỏi hợp chất là khử cation kim loại thành nguyên tử.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Phương pháp thuỷ luyện dùng để tách các kim loại hoạt động trung bình và yếu.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Phương pháp thuỷ luyện cho sản phẩm có độ tinh khiết cao.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tách các kim loại nhóm IA, IIA và nhôm (aluminium) thường dùng phương pháp điện phân dung dịch.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), b) Đúng. c) Sai (điện phân mới cho độ tinh khiết cao nhất). d) Sai (điện phân nóng chảy).</p>"
+  },
+  {
+    "id": "dsdckl1_q24",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Lon đồ uống làm bằng nhôm (aluminium) thường được tái chế bằng phương pháp trên theo sơ đồ sau đây: Quy trình tái chế lon nhôm phế liệu Bước 1: Lon nhôm trước tiên được phân loại từ rác thải đô thị, và cắt thành mảnh nhỏ có kích thước bằng nhau để giảm bớt thể tích và làm cho nó dễ dàng hơn cho các máy phân loại. Bước 2: Mảnh nhôm được làm sạch và bị nén chặt thành khối. Bước 3: Khối nhôm được nạp vào lò, nung nóng đến khoảng 750°C để tạo ra nhôm nóng chảy. Bước 4: Cặn bã, tạp chất được loại bỏ và cả hydrogen sinh ra cũng được loại bỏ bằng việc khử khí. Bước 5: Các mẫu được lấy để phân tích quang phổ nhằm xác định thành phần nguyên tố. Tùy vào yêu cầu sản phẩm cuối cùng mong muốn, nhôm tinh khiết cao, đồng, kẽm, mangan, silic, magiê được thêm vào để thay đổi thành phần nhằm thay đổi các đặc điểm kỹ thuật của hợp kim. Bước 6: Lò được khởi động, nhôm nóng chảy đổ ra. Quá trình này được lặp lại một lần nữa cho các đợt tiếp theo. Tùy thuộc vào sản phẩm cuối cùng, nhôm nóng chảy có thể được đúc thành thỏi, phôi, thanh, hình thành tấm lớn cho quá trình cán, phun thành bột, được chuyển đến một máy đùn hoặc vận chuyển trong trạng thái nóng chảy đến các cơ sở sản xuất để chế biến tiếp. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Quy trình tái chế lon nhôm phế liệu được thực hiện qua các công đoạn chính theo sơ đồ sau: Thu gom, phân loại phế liệu – Nghiền, băm nhỏ - Luyện kim – Tạo vật liệu – Vận chuyển.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Mục đích ở bước 2 là để giảm thiểu thiệt hại do quá trình oxy hóa khi nấu nóng chảy bởi vì các bề mặt nhôm dễ bị khử trở lại thành aluminum oxide khi tiếp xúc với oxygen.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Việc tái chế nhôm phế liệu tạo ra nhiều việc làm cho người lao động, góp phần phát triển kinh tế địa phương.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tái chế nhôm phế liệu giúp tiết kiệm nguồn tài nguyên thiên nhiên, giảm thiểu sự khai thác quặng bauxite, làm giảm tác động tiêu cực đến môi trường.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (bề mặt nhôm dễ bị <b>oxi hóa</b> thành Al<sub>2</sub>O<sub>3</sub>, không phải bị khử).</p>",
+    "image": "images/dsdckl1_q24.webp"
+  },
+  {
+    "id": "dsdckl1_q25",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Một học sinh đã đưa ra các phương án để điều chế copper như sau. Phương án nào đúng, phương án nào sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Điện phân dung dịch CuSO<sub>4</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Dùng potassium cho vào dung dịch CuSO<sub>4</sub>.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Dùng thanh Fe cho vào dung dịch CuSO<sub>4</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Dùng CO khử CuO ở nhiệt độ cao.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (K tác dụng nước tạo Cu(OH)<sub>2</sub>).</p>"
+  },
+  {
+    "id": "dsdckl1_q27",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Khung xe đạp, xe máy, ô tô hay thân vỏ máy bay thường được làm bằng hợp kim. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Hợp kim là vật liệu kim loại chứa hai kim loại cơ bản và một số kim loại khác hoặc phi kim.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Gang là hợp kim của iron và carbon.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Nhìn chung hợp kim có tính chất hóa học khác tính chất của các đơn chất tham gia tạo thành hợp kim.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tính chất của hợp kim phụ thuộc vào thành phần của các đơn chất tham gia tạo hợp kim và cấu tạo mạng tinh thể của hợp kim.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a) Sai (chứa một kim loại cơ bản). c) Sai (tính chất hóa học tương tự đơn chất thành phần). b), d) Đúng.</p>"
+  },
+  {
+    "id": "dsdckl1_q28",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Từ thời cổ đại, con người đã biết sử dụng hợp kim để làm công cụ lao động và vũ khí</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Hợp kim là hỗn hợp rắn của nhiều nguyên tố kim loại.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Hợp kim của nhôm cứng, nhẹ và bền thường được sử dụng trong ngành công nghiệp chế tạo máy bay",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Hợp kim thường được điều chế bằng cách nung chảy các thành phần rồi để nguội",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tính chất của hợp kim phụ thuộc vào thành phần và cấu tạo của hợp kim.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a) Sai (có thể chứa phi kim như C trong gang, thép). b), c), d) Đúng.</p>"
+  },
+  {
+    "id": "dsdckl1_q29",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Từ thời cổ đại, con người đã biết sử dụng hợp kim để làm công cụ lao động và chế tạo vũ khí. Ngày nay, hợp kim được sử dụng rộng rãi trong đời sống và sản xuất. Trong lĩnh vực chế tạo máy bay, ô tô,... sử dụng những hợp kim nhẹ, bền, chịu nhiệt,... Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Hợp kim là vật liệu kim loại chứa một kim loại cơ bản và một số kim loại khác hoặc phi kim.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Vàng tây có thành phần chính là Au-Cu, vàng tây là một hợp kim.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Khi để trong không khí, bề mặt của lá nhôm bị oxygen hoá tạo lớp phủ oxide. Trong trường hợp này lá nhôm trở thành hợp kim.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Nếu thả một mẩu thép vào dung dịch HNO<sub>3</sub> loãng thì có thể thu được hỗn hợp khí chứa NO và CO<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), b), d) Đúng. c) Sai (lớp oxide là hợp chất phủ ngoài, không biến lá nhôm thành hợp kim).</p>"
+  },
+  {
+    "id": "dsdckl1_q31",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Hằng năm, sự ăn mòn kim loại làm tổn thất nhiều về kinh tế, thậm chí gây nguy hiểm cho người lao động khi vận hành các thiết bị máy móc tại các công trình dân dụng, công nghiệp, nông nghiệp,… Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Ăn mòn kim loại là sự phá hủy kim loại hoặc hợp kim do tác dụng của các chất trong môi trường.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Phản ứng xảy ra trong quá trình ăn mòn kim loại thuộc loại phản ứng oxi hóa – khử.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Trong hình ảnh trên, thép bị ăn mòn điện hoá, Fe là anode và bị khử.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Để lâu miếng gang trong không khí khô thì xảy ra ăn mòn điện hoá.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), b) Đúng. c) Sai (Fe là anode và bị oxi hóa). d) Sai (không khí khô không xảy ra ăn mòn điện hóa).</p>",
+    "image": "images/dsdckl1_q31.webp"
+  },
+  {
+    "id": "dsdckl1_q32",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Thực hiện thí nghiệm như hình vẽ bên dưới. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Thí nghiệm trên mô tả cho quá trình ăn mòn điện hóa học.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Thanh Zn bị tan dần và khí hydrogen chỉ thoát ra ở phía thanh Zn.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Thanh Zn là cực âm và thanh Cu là cực dương của pin điện.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Nếu thay dung dịch H<sub>2</sub>SO<sub>4</sub> loãng bằng dung dịch NaOH thì xảy ra ăn mòn hoá học.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), c) Đúng. b) Sai (H<sub>2</sub> thoát chủ yếu ở thanh Cu). d) Sai (trong NaOH vẫn xảy ra ăn mòn điện hóa cặp Zn–Cu).</p>",
+    "image": "images/dsdckl1_q32.webp"
+  },
+  {
+    "id": "dsdckl1_q33",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Vỏ tàu thép được gắn những khối Zn như hình ảnh dưới đây: Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Vỏ tàu biển được làm từ hợp kim của Fe.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Vỏ tàu thép được gắn Zn, nếu xảy ra ăn mòn kim loại thì Zn bị ăn mòn hoá học.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Gắn Zn vào vỏ tàu thép, người ta đã vận dụng phương pháp điện hoá để chống ăn mòn kim loại.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Có thể thay tấm Zn bằng tấm Ni hoặc tấm Cu.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), c) Đúng. b) Sai (Zn bị ăn mòn điện hóa). d) Sai (Ni, Cu yếu hơn Fe sẽ làm vỏ tàu bị ăn mòn nhanh hơn).</p>",
+    "image": "images/dsdckl1_q33.webp"
+  },
+  {
+    "id": "dsdckl1_q34",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 1)",
+    "stem": "<p>Tiến hành thí nghiệm theo các bước sau đây: - Bước 1: Nhỏ vào ba ống nghiệm, mỗi ống nghiệm 3 ml dung dịch HCl loãng cùng nồng độ. - Bước 2: Cho lần lượt mẫu Al, mẫu Fe, mẫu Cu có số mol bằng nhau vào 3 ống nghiệm. - Bước 3: Nhỏ tiếp vài giọt dung dịch CuSO<sub>4</sub> vào các ống nghiệm. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Khí H<sub>2</sub> thoát ở 2 ống nghiệm chứa Al và Fe; Al và Fe bị ăn mòn hoá học.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Mẫu Fe bị hòa tan nhanh hơn so với mẫu Al.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Ở bước 3, Al, Fe bị ăn mòn điện hoá, Cu bị ăn mòn hoá học.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Ở bước 3, khí thoát ra nhanh hơn so với ở bước 2.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đối chiếu tính chất vật lí, hóa học, ăn mòn và tách kim loại."
+    ],
+    "solution": "<p>a), d) Đúng. b) Sai (Al tan nhanh hơn Fe). c) Sai (Cu không phản ứng).</p>"
+  },
+  {
+    "id": "dsdckl2_q1",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Ở điều kiện thường, các kim loại đều ở trạng thái rắn (trừ Hg.) Kim loại có những tính chất vật lí chung .</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Kim loại có tính chất vật lí chung là do các electron tự do trong mạng tinh thể gây ra.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Những tính chất vật lí chung của kim loại là dẫn điện , dẫn nhiệt , tính dẻo, tính cứng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Những tính chất vật lí chung của kim loại là dẫn điện , dẫn nhiệt , tính dẻo, ánh kim.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Những tính chất vật lí chung của kim loại là dẫn điện, dẫn nhiệt , ánh kim, khối lượng riêng.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c) Đúng; b), d) Sai (tính cứng, khối lượng riêng là tính chất vật lí riêng).</p>"
+  },
+  {
+    "id": "dsdckl2_q2",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho các kim loại sau: Cu, Au, Cr, W. Ag, Hg.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Kim loại dẫn điện tốt nhất là đồng nên được dùng làm dây dẫn điện trong nhà.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Chromium (Cr) là kim loại cứng nhất có thể cắt được kính.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Kim loại có nhiệt độ nóng chảy cao nhất là tungsten (vonfram, W) nóng chảy ở 3410 °C dùng làm dây tóc bóng đèn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Kim loại có nhiệt độ nóng chảy thấp nhất là thủy ngân, kim loại dẻo nhất là Au.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a) Sai (Ag dẫn điện tốt nhất). b), c), d) Đúng.</p>"
+  },
+  {
+    "id": "dsdckl2_q3",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Tính chất hóa học chung của kim loại là tính khử</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Tất cả các kim loại đều tác dụng với oxygen tạo thành oxide.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Hg tác dụng với sulfur ngay ở nhiệt độ thường nên sulfur được sử dụng để khử độc thủy ngân khi vỡ nhiệt kế thủy ngân trong phòng thí nghiệm.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Kim loại Fe tác dụng với phi kim S, Cl<sub>2</sub> ra hợp chất sắt (II)",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Cu có tính khử mạnh hơn Ag nên tác dụng được với dung dịch HCl giải phóng H<sub>2</sub>.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b) Đúng. a) Sai (Au, Pt không tác dụng O<sub>2</sub>); c) Sai (Fe + Cl<sub>2</sub> → FeCl<sub>3</sub>); d) Sai (Cu không tác dụng HCl).</p>"
+  },
+  {
+    "id": "dsdckl2_q4",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Acid HNO<sub>3</sub> đặc nguội và H<sub>2</sub>SO<sub>4</sub> đặc nguội tác dụng được với kim loại nào sau đây?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Tác dụng được với tất cả kim loại đứng trước hydrogen trong dãy điện hóa.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Tác dụng được hầu hết kim loại trừ Au, Pt.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Kim loại Al, Fe, Cr bị thụ động trong HNO<sub>3</sub> đặc nguội và H<sub>2</sub>SO<sub>4</sub> đặc nguội",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tác dụng được với tất cả kim loại đứng sau hydrogen trong dãy điện hóa.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Chỉ c đúng (Al, Fe, Cr bị thụ động trong HNO<sub>3</sub> đặc nguội và H<sub>2</sub>SO<sub>4</sub> đặc nguội).</p>"
+  },
+  {
+    "id": "dsdckl2_q5",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho một đinh sắt mới (đã rửa sạch lớp dầu mỡ) vào cốc chứa khoảng 3 ml dung dịch CuSO<sub>4</sub> 1 M. Sau 5 phút dùng kẹp lấy đinh sắt ra khỏi dung dịch. Hiện tượng quan sát được là</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Màu xanh của dung dịch CuSO<sub>4</sub> đậm dần lên.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Màu xanh của dung dịch CuSO<sub>4</sub> nhạt dần.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Đinh sắt tan hết.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Có lớp đồng màu đỏ bám ngoài đinh sắt.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), d) Đúng (Cu<sup>2+</sup> giảm nên nhạt màu dần, Cu đỏ bám ngoài đinh sắt).</p>"
+  },
+  {
+    "id": "dsdckl2_q6",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Tính chất hoá học của kim loại</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Các kim loại từ Cu đến Au trong dãy điện hoá không đẩy được H<sub>2</sub> ra khỏi dung dịch của các acid như HCI, H<sub>2</sub>SO<sub>4</sub> loăng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Hầu hết kim loại tác dụng với dung dịch HCI, H<sub>2</sub>SO<sub>4</sub> loãng giải phóng H<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Hầu hết các kim loại nhóm IA và một số kim loại nhóm IIA tác dụng với nước ở nhiệt độ thường giải phóng H<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Kim loại hoạt động mạnh hơn như Na, Mg, Al....có thể đẩy kim loại hoạt động yếu hơn ra khỏi dung dịch muối của nó.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), b), c) Đúng. d) Sai (Na phản ứng nước trước, không đẩy kim loại khỏi dd muối).</p>"
+  },
+  {
+    "id": "dsdckl2_q7",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho vài hạt kẽm vào ống nghiệm,thêm tiếp khoảng 2 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 10% vào.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Viên kẽm tan dần và có xuất hiện bọt khí.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Dung dịch sau phản ứng có màu xanh.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Cần đun nóng thì phản ứng mới xảy ra.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Xảy ra phản ứng là Zn + H 2 SO4 → ZnSO<sub>4</sub> + H 2 .",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), d) Đúng. b) Sai (dd ZnSO<sub>4</sub> không màu). c) Sai (xảy ra ở nhiệt độ thường).</p>"
+  },
+  {
+    "id": "dsdckl2_q8",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho lần lượt từng kim loại sau: Na, Fe, Ag, Zn tác dụng với dung dịch CuSO<sub>4</sub> .</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Có 3 kim loại đẩy được Cu ra khỏi dung dịch muối là Na, Fe, Zn.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Chỉ có 2 kim loại đẩy được Cu ra khỏi dung dịch muối là Fe, Zn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Cả 4 kim loại đều tác dụng được với dung dịch CuSO<sub>4</sub> .",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "có 1 trường hợp xuất hiện bọt khí và kết tủa màu xanh.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), d) Đúng (Fe, Zn đẩy Cu; Na phản ứng H<sub>2</sub>O sủi bọt khí và kết tủa xanh Cu(OH)<sub>2</sub>).</p>"
+  },
+  {
+    "id": "dsdckl2_q9",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho Fe tác dụng với dung dịch HNO<sub>3</sub> đặc nóng thu được khí X có màu nâu đỏ theo phản ứng sau : aFe + bHNO<sub>3</sub> → cFe(NO<sub>3</sub>)<sub>3</sub> + dX+ eH<sub>2</sub>O. ( với a,b,c,d là các hệ số tối giản)</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Khí X là nitrogendioxide (NO<sub>2</sub>).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Khí X là nitrogenoxide (NO).",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Số phân tử HNO<sub>3</sub> đóng vai trò là chất oxi hóa là 6.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tỉ lệ a:d = 1:3.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Fe + 6HNO<sub>3</sub> → Fe(NO<sub>3</sub>)<sub>3</sub> + 3NO<sub>2</sub> + 3H<sub>2</sub>O ⇒ 3 phân tử HNO<sub>3</sub> làm chất oxi hóa; a:d = 1:3. Vậy a), d) Đúng.</p>"
+  },
+  {
+    "id": "dsdckl2_q10",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Một trong những chất liệu làm nên vẻ đẹp kì ảo của tranh sơn mài là những mảnh màu vàng lấp lánh cực mỏng. Đó chính là những lá vàng có chiều dày 1.10-4 mm. Người ta đã ứng dụng tính chất vật lí gì của vàng khi làm tranh sơn mài?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Nhiệt độ nóng chảy và tính cứng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Tính dẻo, tính dẫn nhiệt.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Tính dẻo và có ánh kim.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Mềm, có tỉ khối lớn.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Chỉ c đúng (tính dẻo để dát mỏng và ánh kim để lấp lánh).</p>"
+  },
+  {
+    "id": "dsdckl2_q11",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho các phát biểu sau:</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Kim loại Fe dẫn điện tốt hơn kim loại Ag.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Ở nhiệt độ thường, H<sub>2</sub> khử được MgO.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Cho Fe vào dung dịch CuSO<sub>4</sub> có xảy ra ăn mòn điện hoá học.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Kim loại Al không tác dụng với dung dịch HNO<sub>3</sub> đặc nóng.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Chỉ c đúng (tạo cặp pin Fe–Cu trong dung dịch điện li).</p>"
+  },
+  {
+    "id": "dsdckl2_q12",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho các nhận định sau</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Tính chất hóa học chung của kim loại chủ yếu do các electron tự do trong kim loại gây ra.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Các kim loại nhẹ đều có khối lượng riêng nhỏ hơn 5g/cm3.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Tính chất hóa học đặc trưng của kim loại là tính oxi hóa.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Gang cũng như thép đều là hợp kim của iron với carbon và một số nguyên tố khác.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), d) Đúng. a) Sai (tính chất vật lí chung); c) Sai (tính khử).</p>"
+  },
+  {
+    "id": "dsdckl2_q14",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho dãy điện hóa như sau:</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Giá trị thế điện cực chuẩn: ECu 2+ / Cu  EFe<sup>2+</sup> / Fe .",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Cu có thể khử Fe<sup>3+</sup> thành Fe.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Sắp xếp tính oxi hóa giảm dần: Ag<sup>+</sup> > Fe<sup>2+</sup> > H<sup>+</sup> > Zn<sup>2+</sup>.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Dãy điện hóa được sắp xếp dựa trên giá trị thế điện cực chuẩn của các cặp oxi hóa – khử.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Chỉ d đúng. a) E°(Cu<sup>2+</sup>/Cu) &gt; E°(Fe<sup>2+</sup>/Fe); b) Cu khử Fe<sup>3+</sup> về Fe<sup>2+</sup>; c) Ag<sup>+</sup> &gt; H<sup>+</sup> &gt; Fe<sup>2+</sup> &gt; Zn<sup>2+</sup>.</p>",
+    "image": "images/dsdckl2_q14.webp"
+  },
+  {
+    "id": "dsdckl2_q15",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho các cặp oxi hóa - khử được sắp xếp theo thứ tự tăng dần tính oxi hóa của các ion kim loại: Al<sup>3+</sup>/Al; Fe<sup>2+</sup>/Fe; Sn2+/Sn; Cu<sup>2+</sup>/Cu. Tiến hành các thí nghiệm sau, những thí nghiệm xảy ra phản ứng.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Cho lá sắt vào dung dịch copper (II) sulfate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Cho lá đồng vào dung dịch aluminium sulfate.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Cho thiếc vào dung dịch copper (II) sulfate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Cho thiếc vào dung dịch iron(II) sulfate.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c) Đúng (Fe và Sn đều đứng trước Cu nên đẩy được Cu<sup>2+</sup>).</p>"
+  },
+  {
+    "id": "dsdckl2_q17",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho các nhận định sau đây:</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Các kim loại đều chỉ có một số oxi hoá duy nhất trong các hợp chất.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Fe và Al tác dụng với HCl loãng dư đều thu được muối trong đó kim loại có hóa trị III.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Các kim loại đứng trước H mới có khả năng tác dụng với dung dịch HNO<sub>3</sub> loãng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Một số kim loại như Al, Zn có khả năng phản ứng với dung dịch NaOH giải phóng khí H<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Chỉ d đúng (Al, Zn tan trong NaOH giải phóng H<sub>2</sub>).</p>"
+  },
+  {
+    "id": "dsdckl2_q19",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Tiến hành các thí nghiệm, các phản ứng dưới đây tạo thành kim loại:</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Cho Zn vào dung dịch AgNO<sub>3</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Cho Fe Vào dung dịch Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Cho Na vào dung dịch CuSO<sub>4</sub>.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Dẫn khí CO (dư) qua bột CuO nóng.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a) tạo Ag; d) tạo Cu ⇒ a), d) Đúng.</p>"
+  },
+  {
+    "id": "dsdckl2_q20",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Khi điện phân dung dịch NaCl (cực âm bằng sắt, cực dương bằng than chì, có màng ngăn xốp) thì</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "ở cực âm xảy ra quá trình oxi hoá H<sub>2</sub>O và ở cực dương xảy ra quá trình khử ion Cl−.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "ở cực dương xảy ra quá trình oxi hoá ion Na<sup>+</sup> và ở cực âm xảy ra quá trình khử ion Cl−.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "ở cực âm xảy ra quá trình khử H<sub>2</sub>O và ở cực dương xảy ra quá trình oxi hoá ion Cl−.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "ở cực âm xảy ra quá trình khử ion Na<sup>+</sup> và ở cực dương xảy ra quá trình oxi hoá ion Cl−.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Chỉ c đúng: cathode (cực âm) khử H<sub>2</sub>O thành H<sub>2</sub>, anode (cực dương) oxi hóa Cl<sup>−</sup> thành Cl<sub>2</sub>.</p>"
+  },
+  {
+    "id": "dsdckl2_q21",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Nếu vật làm bằng hợp kim Fe - Zn bị ăn mòn điện hoá thì trong quá trình ăn mòn</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "sắt đóng vai trò anode và bị oxi hoá.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "kẽm đóng vai trò anode và bị oxi hoá.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "sắt đóng vai trò cathode và ion H<sup>+</sup> bị oxi hóa.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "kẽm đóng vai trò cathode và bị oxi hóa.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Zn mạnh hơn Fe nên Zn là anode và bị oxi hóa ⇒ chỉ b đúng.</p>"
+  },
+  {
+    "id": "dsdckl2_q22",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Trong các trường hợp sau, trường hợp xảy ra ăn mòn điện hoá học là</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Nhúng thanh Cu trong dd Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> có nhỏ một vài giọt dung dịch H<sub>2</sub>SO<sub>4</sub>.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Sự ăn mòn vỏ tàu trong nước biển.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Nhúng thanh Zn trong dung dịch H<sub>2</sub>SO<sub>4</sub> có nhỏ vài giọt CuSO<sub>4</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Sự gỉ của gang thép trong tự nhiên.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), c), d) Đúng; a) Sai (ăn mòn hóa học).</p>"
+  },
+  {
+    "id": "dsdckl2_q24",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Trong các trường hợp sau, trường hợp xảy ra ăn mòn hoá học</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Nhúng thanh Fe vào dung dịch FeCl<sub>3</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Nhúng thanh Fe vào dung dịch CuSO<sub>4</sub>.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Nhúng thanh Cu vào dd FeCl<sub>3</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Cho thanh Fe tiếp xúc với thanh Cu rồi nhúng vào dd HCl.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c) Đúng (không tạo ra kim loại thứ hai bám vào cực). b), d) là ăn mòn điện hóa.</p>"
+  },
+  {
+    "id": "dsdckl2_q25",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Tiến hành thí nghiệm theo các bước sau: Bước 1: Lấy vào ống nghiệm thứ nhất 0,5 ml dung dịch HNO<sub>3</sub> đặc (68%) và ống nghiệm thứ hai 0,5 ml dung dịch HNO<sub>3</sub> 15%. Bước 2: Cho vào mỗi ống nghiệm một mảnh nhỏ đồng kim loại. Nút các ống nghiệm bằng bông tẩm dung dịch NaOH. Đun nhẹ ống nghiệm thứ hai.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Ở hai ống nghiệm, mảnh đồng tan dần, dung dịch chuyển sang màu xanh",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Ở ống nghiệm thứ nhất, có khí màu nâu đỏ thoát ra khỏi dung dịch",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Ở ống nghiệm thứ hai, thấy có khí không màu, không hóa nâu thoát ra khỏi dung dịch",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Bông tẩm dung dịch NaOH có tác dụng hạn chế khí độc NO<sub>2</sub> thoát ra khỏi ống nghiệm",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), b), d) Đúng. c) Sai (NO không màu nhưng hóa nâu ngay trong không khí).</p>"
+  },
+  {
+    "id": "dsdckl2_q26",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Có 2 chiếc thìa sắt như nhau, một chiếc giữ nguyên còn một chiếc bị vặn cong cùng đặt trong điều kiện không khí ẩm như nhau. Hiện tượng xảy ra là</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Cả 2 chiếc thìa đều không bị ăn mòn.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Cả 2 chiếc thìa đều bị ăn mòn với tốc độ như nhau.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Chiếc thìa cong bị ăn mòn nhiều hơn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Chiếc thìa cong bị ăn mòn ít hơn.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>Chiếc thìa bị vặn cong có biến dạng cơ học nên bị ăn mòn nhanh hơn ⇒ chỉ c đúng.</p>"
+  },
+  {
+    "id": "dsdckl2_q27",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Thực hiện thí nghiệm theo các bước sau: - Bước 1: Lắp thiết bị thí nghiệm điện phân dung dịch NaCl với điện cực trơ như Hình 16.3. - Bước 2: Rót khoảng 80 mL dung dịch NaCl bão hoà vào cốc rồi nhúng hai điện cực than chì vào dung dịch. - Bước 3: Nối hai điện cực than chì với hai cực của nguồn điện và tiến hành điện phân trong khoảng 5 phút. - Bước 4: Cho một 1 giọt màu thực phẩm (màu đỏ) vào cốc chứa khoảng 10 mL dung dịch sau điện phân. Những phát biểu nào sau đây là đúng hay sai?</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Ở điện cực anode xảy ra quá trình oxi hóa.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Sau bước 3, dung dịch thu được chỉ chứa sodium hydroxide.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Sau bước 4, màu thực phẩm bị nhạt màu (hoặc mất màu).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Khí thoát ra ở cathode là khí H<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (không có màng ngăn nên tạo nước Javel gồm NaCl, NaClO, NaOH).</p>",
+    "image": "images/dsdckl2_q27.webp"
+  },
+  {
+    "id": "dsdckl2_q28",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Nhận xét các phát biểu sau về đặc điểm của ăn mòn hoá học</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "không làm phát sinh dòng điện.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "giữa kim loại và môi trường xảy ra phản ứng trao đổi ion.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "kim loại tinh khiết sẽ không bị ăn mòn hoá học.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "xảy ra phản ứng oxi hóa – khử giữa kim loại và môi trường oxi hóa.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), d) Đúng. b) Sai (phản ứng oxi hóa – khử); c) Sai (kim loại tinh khiết vẫn bị ăn mòn hóa học).</p>"
+  },
+  {
+    "id": "dsdckl2_q29",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Có thể bảo vệ kim loại không bị ăn mòn bằng cách là</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Giữ cho bề mặt kim loại luôn luôn sạch, không có bùn đất bám vào.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Sử dụng vật dụng bằng kim loại tinh khiết không sử dụng hợp kim.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Tráng lên bề mặt kim loại cần bảo vệ bằng các kim loại khó bị oxi hóa.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Gắn kim loại cần bảo vệ với một kim loại khác có tính khử mạnh hơn.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (vẫn dùng hợp kim chống gỉ như inox).</p>"
+  },
+  {
+    "id": "dsdckl2_q30",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Nhận định các phát biểu dưới đây</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Gỉ sắt có công thức hoá học là Fe<sub>2</sub>O<sub>3</sub>. xH<sub>2</sub>O.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Trong quá trình ăn mòn, kim loại bị khử thành ion của nó.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Các đồ dùng bằng sắt thường bị ăn mòn do không được chế tạo từ Fe tinh khiết mà thường có lẫn các tạp chất khác.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Trong quá trình tạo thành gỉ sắt, ở catot xảy ra quá trình : O<sub>2</sub> +2H<sub>2</sub>O + 4e → 4OH",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (kim loại bị <b>oxi hóa</b> thành ion).</p>"
+  },
+  {
+    "id": "dsdckl2_q32",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Có rất nhiều hợp kim khác nhau được chế tạo có hóa tính, cơ tính và lí tính chiếm ưu thế như: không gỉ, độ cứng cao, chịu nhiệt tốt, chịu ma sát tốt...</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Gang là hợp kim siêu cứng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Hợp kim Al – Cu – Mn – Mg nhẹ và cứng, dùng trong chế tạo tên lửa, tàu vũ trụ.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Hợp kim vàng tây (Au – Ag – Cu) cứng hơn vàng nguyên chất nên được dùng để chế tạo đồ trang sức.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Hợp kim Bi – Pb – Sn có nhiệt độ nóng chảy rất cao.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), c) Đúng. a) Sai (gang cứng và giòn, không phải siêu cứng); d) Sai (hợp kim Bi–Pb–Sn nóng chảy thấp).</p>"
+  },
+  {
+    "id": "dsdckl2_q33",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Hợp kim thường khó bị oxi hoá và có một số tính chất đáp ứng được nhiều mục đích sử dụng khác nhau.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Hợp kim được sử dụng phổ biến hơn kim loại.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Hợp kim thường được điều chế bằng cách nung chảy các thành phần rồi để nguội.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Thép inox hay thép không gỉ là hợp kim của sắt có chứa ít nhất 5% chromium theo khối lượng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Trong lĩnh vực chế tạo máy bay, ô tô,... sử dụng những hợp kim có tính bền hóa học và cơ học cao,...",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), b), d) Đúng. c) Sai (inox chứa ít nhất khoảng 10,5–12% Cr).</p>"
+  },
+  {
+    "id": "dsdckl2_q34",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Tính chất vật lí của kim loại tinh khiết bị thay đổi khi biến thành hợp kim.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Nhiệt độ nóng chảy của hợp kim thấp hơn nhiệt độ nóng chảy của kim loại cơ bản trong hợp kim.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Tính dẫn điện, dẫn nhiệt của hợp kim kém hơn kim loại cơ bản trong hợp kim.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Độ cứng của hợp kim thường nhỏ hơn của kim loại cơ bản trong hợp kim.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Tính dẻo của hợp kim thường lớn hơn so với của kim loại cơ bản trong hợp kim.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), b) Đúng. c) Sai (độ cứng hợp kim thường lớn hơn); d) Sai (tính dẻo thường kém hơn).</p>"
+  },
+  {
+    "id": "dsdckl2_q35",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Kim loại có độ dẫn nhiệt, dẫn điện tốt, ... nên được ứng dụng nhiều trong thực tế. Tuy nhiên, nhiều thiết bị, đồ dùng phục vụ cho đời sống và sản xuất được làm từ hợp kim.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Những hợp kim nhẹ, bền, chịu được nhiệt độ cao, áp suất cao được dùng để chế tạo tên lửa, tàu vũ trụ, máy bay.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Hợp kim có nhiều tính chất vật lí, tính chất cơ học vượt trội so với kim loại thành phần trong hợp kim.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Hợp kim hay bị gỉ, mềm, chịu nhiệu tốt, chịu ma sát tốt.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Hợp kim không có tính dẫn điện, dẫn nhiệt, tính dẻo và ánh kim",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), b) Đúng; c), d) Sai.</p>"
+  },
+  {
+    "id": "dsdckl2_q36",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Hợp kim có nhiều ứng dụng trong đời sống dựa vào tính chất vật lý, tính cơ học và tính chất hóa học.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Tính chất vật lí của kim loại tinh khiết bị thay đổi khi tạo thành hợp kim.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Hợp kim dẫn điện, dẫn nhiệt tốt hơn kim loại nguyên chất tạo thành hợp kim.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Hợp kim có tính cứng và bền dùng để xây nhà cửa, cầu cống.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Thép không gỉ chứa chromium dùng để chế tạo dụng cụ y tế, đồ dùng nhà bếp...",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (hợp kim dẫn điện, dẫn nhiệt kém hơn kim loại nguyên chất).</p>"
+  },
+  {
+    "id": "dsdckl2_q38",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Cho các phát biểu sau về các loại hợp kim:</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Vàng tây là hợp kim Au – Zn.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Vàng tây cứng hơn vàng nguyên chất, dùng để chế tạo đồ trang sức.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Duralumin là hợp kim chứa trên 90% nhôm về khối lượng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Hợp kim duralumin được sử dụng trong lĩnh vực hàng không do đặc tính nổi bật của hợp kim nhôm là nhẹ và bền.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), c), d) Đúng. a) Sai (vàng tây là hợp kim Au–Cu/Ag).</p>"
+  },
+  {
+    "id": "dsdckl2_q39",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Hầu hết các hợp kim của sắt là thép. Các loại thép có thành phần khác nhau nên có tính chất và ứng dụng khác nhau.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Thép là hợp kim của Fe và C, là vật liệu chủ yếu trong ngành chế tạo máy, xây dựng và nhiều lĩnh vực khác của đời sống và sản xuất.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Hợp kim thép (Fe – C) ít bị ăn mòn hơn sắt.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Fe – C – Mn tạo hợp kim thép không gỉ được dùng làm vật liệu chế tạo dao, kéo, dụng cụ phẫu thuật...",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Thép là hợp kim của sắt chứa ít hơn 2% carbon và một số nguyên tố chromium, manganese...làm cho thép có tính cứng, tính chịu nhiệt và các tính chất quý khác so với gang và sắt nguyên chất.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), d) Đúng. b) Sai (thép Fe–C dễ bị ăn mòn điện hóa hơn Fe tinh khiết); c) Sai (thép không gỉ chứa Cr, Ni).</p>"
+  },
+  {
+    "id": "dsdckl2_q40",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Sắt có độ tinh khiết cao ít được sử dụng trong thực tế nhưng các hợp kim của sắt được sử dụng rất phổ biến trong sản xuất và đời sống.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Gang và thép là hai hợp kim quan trọng nhất của sắt và được ứng dụng nhiều nhất trong đời sống.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Gang là hợp kim của Fe và C, trong đó C chiếm khoảng từ 0,01% - 2% về khối lượng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Gang có nhiệt độ nóng chảy thấp hơn nhiệt độ nóng chảy của sắt nguyên chất.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Gang cứng và giòn hơn thép.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (gang chứa 2–5% C).</p>"
+  },
+  {
+    "id": "dsdckl2_q41",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Phương pháp nhiệt luyện và thuỷ luyện dùng để tách các kim loại hoạt động hoá học trung bình và yếu.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Phản ứng xảy ra trong quá trình tách Cu bằng phương pháp thuỷ luyện là: t → Cu(s) + FeSO<sub>4</sub>(aq) Fe(s) + CuSO<sub>4</sub>(aq) ⎯⎯",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Phản ứng xảy ra trong quá trình tách Zn bằng phương pháp thuỷ luyện là: t → Zn(s) + CO(g) C(s) + ZnO(s) ⎯⎯",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Phản ứng xảy ra trong quá trình tách Fe bằng phương pháp nhiệt luyện là: t → 2Fe(l) + 3CO<sub>2</sub>(g) 3CO(g) + Fe<sub>2</sub>O<sub>3</sub>(s) ⎯⎯",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Phản ứng xảy ra trong quá trình tách Cu bằng phương pháp nhiệt luyện là: t → Cu(l) + CO<sub>2</sub>(g) CO(g) + CuO(s) ⎯⎯",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (C + ZnO là phương pháp nhiệt luyện).</p>"
+  },
+  {
+    "id": "dsdckl2_q43",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Điện phân là một trong ba phương pháp để tách kim loại.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Phương pháp điện phân được áp dụng để điều chế các kim loại hoạt động trung bình và yếu như Zn, Cu, Ag,... bằng cách điện phân hợp chất của chúng trong dung dịch.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Việc tách kim loại hoạt động hoá học mạnh ra khỏi hợp chất thường được thực hiện bằng phương pháp điện phân các hợp chất của chúng trong dung dịch.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Thực tế, để tách các kim loại thuộc nhóm IA, IIA và nhôm phải điện phân muối halide hoặc oxide của chúng ở trạng thái nóng chảy.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Dù tốn năng lượng nhưng phương pháp điện phân cho sản phẩm có độ tinh khiết cao, được dùng nhiều trong tinh chế kim loại.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (kim loại mạnh phải điện phân nóng chảy).</p>"
+  },
+  {
+    "id": "dsdckl2_q44",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Để tách magnesium ta có thể điện phân magnesium chloride nóng chảy với điện cực than chì (graphite).</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "MgCl<sub>2</sub> nóng chảy phân li thành các ion Mg<sup>2+</sup> và Cl−. Cation Mg<sup>2+</sup> di chuyển về anode và anion Cl− di chuyển về cathode của bình điện phân.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Tại anode xảy ra quá trình: 2Cl− → Cl<sub>2</sub> + 2e",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Tại cathode xảy ra quá trình: Mg<sup>2+</sup> + 2e → Mg → 2Mg(l) + Cl<sub>2</sub>(g)",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Phương trình hoá học của phản ứng là: 2MgCl<sub>2</sub>(l) ⎯⎯⎯",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), c) Đúng. a) Sai (Mg<sup>2+</sup> về cathode, Cl<sup>−</sup> về anode); d) Sai cân bằng (MgCl<sub>2</sub> → Mg + Cl<sub>2</sub>).</p>"
+  },
+  {
+    "id": "dsdckl2_q45",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Trong công nghiệp, Al được tách ra bằng cách điện phân nóng chảy Al<sub>2</sub>O<sub>3</sub>.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Ở cực âm xảy ra sự khử ion Al<sup>3+</sup>: Al<sup>3+</sup> + 3e → Al",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Ở cực dương xảy ra sự khử ion O<sub>2</sub>-: 2O<sub>2</sub>- → O<sub>2</sub> + 4e ®pnc ®pnc → 4Al(l) + 3O<sub>2</sub>(g).",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Phương trình hoá học của phản ứng điện phân là 2Al<sub>2</sub>O<sub>3</sub>(l) ⎯⎯⎯",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Trong thực tế, Al<sub>2</sub>O<sub>3</sub> nóng chảy ở nhiệt độ rất cao (2072 °C). Bằng cách thêm cryolite (Na<sub>3</sub>AlF<sub>6</sub>), nhiệt độ nóng chảy của hỗn hợp còn khoảng 1000 °C, từ đó tiết kiệm được nhiều năng lượng cũng như giảm giá thành chế tạo bể điện phân.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c), d) Đúng. b) Sai (cực dương xảy ra sự oxi hóa O<sup>2−</sup>).</p>"
+  },
+  {
+    "id": "dsdckl2_q46",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Trong công nghiệp, Na được tách ra bằng cách điện phân nóng chảy NaCl.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Ở cathode xảy ra sự oxi hoá kim loại Na: Na → Na<sup>+</sup> + 1e",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Ở anode xảy ra sự oxi hoá ion Cl−: 2Cl− → Cl<sub>2</sub> + 2e → 2Na(l) + Cl<sub>2</sub>(g).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Phương trình hoá học của phản ứng điện phân là: 2NaCl(l) ⎯⎯⎯ + −",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "NaCl nóng chảy điện li thành các ion Na và Cl chuyển động tự do, trong điện trường, các ion sẽ di chuyển về các điện cực cùng dấu",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), c) Đúng. a) Sai (cathode khử Na<sup>+</sup> thành Na); d) Sai (ion di chuyển về điện cực trái dấu).</p>"
+  },
+  {
+    "id": "dsdckl2_q47",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Trong vỏ Trái Đất, đa số các nguyên tố kim loại tồn tại ở dạng hợp chất oxide và muối không tan, một số kim loại quý tồn tại ở dạng đơn chất hoặc hợp kim.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Khoáng vật chứa nhôm trong tự nhiên phổ biến là quặng bauxite (Al<sub>2</sub>O<sub>3</sub>.2H<sub>2</sub>O)",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Khoáng vật chứa sắt trong tự nhiên phổ biến là quặng hematite (Fe<sub>3</sub>O<sub>4</sub>), pyrite (FeS<sub>2</sub>)",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Khoáng vật chứa calcium trong tự nhiên phổ biến là quặng calcite (CaO)",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Khoáng vật chứa sodium trong tự nhiên phổ biến là quặng halite (NaCl)",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), d) Đúng. b) Sai (hematite là Fe<sub>2</sub>O<sub>3</sub>); c) Sai (calcite là CaCO<sub>3</sub>).</p>"
+  },
+  {
+    "id": "dsdckl2_q48",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Các nguyên tố kim loại tồn tại trong vỏ Trái Đất, nước mặt, nước ngầm và cơ thể sinh vật.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Trong vỏ Trái Đất, đa số các nguyên tố kim loại tồn tại ở dạng hợp chất hydroxide và muối tan, một số kim loại quý tồn tại ở dạng đơn chất hoặc hợp kim.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Trong nước mặt và nước ngầm, các nguyên tố kim loại tồn tại ở dạng cation, như Na<sup>+</sup>, Mg<sup>2+</sup>, Ca<sup>2+</sup>,... ®pnc",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Trong cơ thể sinh vật, nguyên tố calcium có trong xương và răng; các nguyên tố như potassium, sắt, đồng,... có trong máu",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Quặng kim loại chứa các khoáng vật tạo bởi hợp chất của kim loại hoặc đơn chất kim loại và tạp chất. Ví dụ: Quặng chứa khoáng vật hematite (có thành phần chính là Fe<sub>2</sub>O<sub>3</sub>) hay quặng chứa khoáng vật pyrite (có thành phần chính là FeS<sub>2</sub>),... đều được gọi là quặng săt.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), c), d) Đúng. a) Sai (chủ yếu ở dạng oxide và muối không tan).</p>"
+  },
+  {
+    "id": "dsdckl2_q49",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Từ quặng kim loại, qua giai đoạn xử lí, ta thường thu được hợp chất của kim loại.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Trong hợp chất, nguyên tố kim loại tồn tại dạng cation kim loại (Mn+). Vì vậy, để tách được nguyên tố kim loại ra khỏi hợp chất cần thực hiện phản ứng oxi hoá cation kim loại thành nguyên tử: Mn+ + ne → M",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Tuỳ thuộc vào độ hoạt động hoá học của kim loại, cần áp dụng phương pháp phù hợp để tách chúng ra khỏi hợp chất.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Phương pháp thuỷ luyện thường được dùng để tách những kim loại hoạt động hoá học yếu như Cu, Ag, Au,... ra khỏi dung dịch muối của chúng bằng các kim loại có tính khử mạnh hơn như Zn, Fe,...",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Phương pháp nhiệt luyện thường được dùng để tách các kim loại hoạt động hoá học trung bình và yếu như Zn, Fe, Sn, Pb, Cu,... ra khỏi các hydroxide của chúng bằng các chất khử phù hợp và phổ biến như C, CO,... ở nhiệt độ cao.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>b), c) Đúng. a) Sai (phản ứng <b>khử</b> cation); d) Sai (tách từ oxide, không phải hydroxide).</p>"
+  },
+  {
+    "id": "dsdckl2_q50",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài tập Đúng/Sai Chủ đề Đại cương Kim loại (Phần 2)",
+    "stem": "<p>Tiến hành điện phân dung dịch gồm FeCl<sub>2</sub> 1M, CuCl<sub>2</sub> 1M và HCl 1M với hai điện cực trơ.</p>",
+    "statements": [
+      {
+        "label": "a)",
+        "text": "Kim loại thoát ra đầu tiên ở cathode là đồng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b)",
+        "text": "Kim loại thoát ra đầu tiên ở cathode là sắt.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c)",
+        "text": "Thứ tự điện phân các ion dương ở cathode lần lượt là Cu<sup>2+</sup>, H<sup>+</sup>, Fe<sup>2+</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d)",
+        "text": "Khi khí bắt đầu thoát ra ở cathode thì các cation Cu<sup>2+</sup> và Fe<sup>2+</sup> đã điện phân hết.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Xét từng nhận định theo dãy điện hóa, tính chất hợp kim và phương pháp điều chế."
+    ],
+    "solution": "<p>a), c) Đúng. b) Sai (Cu thoát trước); d) Sai (khi H<sub>2</sub> bắt đầu thoát thì Cu<sup>2+</sup> hết nhưng Fe<sup>2+</sup> chưa điện phân).</p>"
+  }
+]
