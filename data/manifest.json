@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 1315,
+  "totalQuestions": 1415,
   "totalImages": 306,
   "banks": [
     {
@@ -1302,7 +1302,71 @@
       ],
       "path": "data/vdc-13-ph-acid-base-yeu.json",
       "sizeKB": 7.9
+    },
+    {
+      "id": "vdc-14-hang-so-can-bang",
+      "title": "VDC 14 — Hằng số Cân bằng & Đồ thị (16 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 16,
+      "byType": {
+        "sa": 16
+      },
+      "byLevel": {
+        "VDC": 16
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng hóa học"
+      ],
+      "path": "data/vdc-14-hang-so-can-bang.json",
+      "sizeKB": 25.5
+    },
+    {
+      "id": "vdc-15-chuan-do-sat-ii-mo-rong",
+      "title": "VDC 15 — Chuẩn độ Sắt (II) Mở rộng (29 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 29,
+      "byType": {
+        "mcq": 16,
+        "sa": 7,
+        "tf": 6
+      },
+      "byLevel": {
+        "VDC": 29
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp dãy thứ nhất & Phức chất"
+      ],
+      "path": "data/vdc-15-chuan-do-sat-ii-mo-rong.json",
+      "sizeKB": 41.8
+    },
+    {
+      "id": "vdc-16-do-tan-muoi-ngam-nuoc",
+      "title": "VDC 16 — Độ tan & Muối ngậm nước (55 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 55,
+      "byType": {
+        "mcq": 28,
+        "tf": 2,
+        "sa": 25
+      },
+      "byLevel": {
+        "VDC": 55
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Nguyên tố nhóm IA và nhóm IIA"
+      ],
+      "path": "data/vdc-16-do-tan-muoi-ngam-nuoc.json",
+      "sizeKB": 62.1
     }
   ],
-  "totalBanks": 42
+  "totalBanks": 45
 }

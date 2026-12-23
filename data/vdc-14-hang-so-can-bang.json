@@ -1,0 +1,344 @@
+{
+  "id": "vdc-14-hang-so-can-bang",
+  "title": "VDC 14 — Hằng số Cân bằng & Đồ thị (16 câu)",
+  "group": "Chuyên đề VDC",
+  "questions": [
+    {
+      "id": "vdc14_q1",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Trong quy trình sản xuất sulfuric acid, sulfur trioxide được tạo thành theo phản ứng:<br>2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) (xúc tác V<sub>2</sub>O<sub>5</sub>, 450–500 °C, Δ<sub>r</sub>H°<sub>298</sub> = −198,4 kJ)</p><p>Nồng độ ban đầu của SO<sub>2</sub> và O<sub>2</sub> tương ứng là 3 M và 1,5 M. Tính hằng số cân bằng K<sub>C</sub> biết khi đạt trạng thái cân bằng đã có 75% SO<sub>2</sub> phản ứng. <em>(Làm tròn tới hàng đơn vị)</em></p>",
+      "answer": "24",
+      "tolerance": 0.5,
+      "unit": "",
+      "traps": [
+        "Quên bình phương nồng độ SO₂ và SO₃ trong biểu thức K_C"
+      ],
+      "hints": [
+        "Lập bảng Ban đầu – Phản ứng – Cân bằng với Δ[SO₂] = 3 × 75% = 2,25 M."
+      ],
+      "solution": "<p>Δ[SO<sub>2</sub>] = 3 × 0,75 = 2,25 M ⇒ Δ[O<sub>2</sub>] = 1,125 M; [SO<sub>3</sub>]<sub>cb</sub> = 2,25 M.<br>Tại cân bằng: [SO<sub>2</sub>] = 0,75 M; [O<sub>2</sub>] = 0,375 M; [SO<sub>3</sub>] = 2,25 M.<br>K<sub>C</sub> = 2,25<sup>2</sup> / (0,75<sup>2</sup> × 0,375) = <strong>24</strong>.</p>"
+    },
+    {
+      "id": "vdc14_q2",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Một bình kín chứa đồng thời hai khí N<sub>2</sub> và H<sub>2</sub> với nồng độ tương ứng là 0,375 M và 0,875 M. Thực hiện phản ứng tổng hợp NH<sub>3</sub> với xúc tác thích hợp đến khi đạt trạng thái cân bằng ở t °C thì thể tích khí H<sub>2</sub> chiếm 50% thể tích hỗn hợp khí thu được. Tính hằng số cân bằng K<sub>C</sub> ở t °C. <em>(Làm tròn tới hàng đơn vị)</em></p>",
+      "answer": "2",
+      "tolerance": 0.1,
+      "unit": "",
+      "traps": [
+        "Quên lập phương [H₂]³ trong biểu thức K_C"
+      ],
+      "hints": [
+        "N₂ + 3H₂ ⇌ 2NH₃. Đặt [N₂] phản ứng = x ⇒ tổng nồng độ cân bằng = 1,25 − 2x.",
+        "Giải (0,875 − 3x) / (1,25 − 2x) = 0,5 ⇒ x = 0,125 M."
+      ],
+      "solution": "<p>Đặt nồng độ N<sub>2</sub> phản ứng là x (M):<br>Cân bằng: [N<sub>2</sub>] = 0,375 − x; [H<sub>2</sub>] = 0,875 − 3x; [NH<sub>3</sub>] = 2x. Tổng = 1,25 − 2x.<br>Theo đề: (0,875 − 3x)/(1,25 − 2x) = 0,5 ⇒ x = 0,125 M.<br>⇒ [N<sub>2</sub>] = 0,25 M; [H<sub>2</sub>] = 0,50 M; [NH<sub>3</sub>] = 0,25 M.<br>K<sub>C</sub> = 0,25<sup>2</sup> / (0,25 × 0,50<sup>3</sup>) = <strong>2</strong>.</p>"
+    },
+    {
+      "id": "vdc14_q3",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Cho cân bằng hóa học: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H°<sub>298</sub> = −92 kJ.<br>Cho 3,0 mol H<sub>2</sub> và 1,0 mol N<sub>2</sub> vào bình kín dung tích 10 lít có bột sắt xúc tác ở 450 °C. Ở trạng thái cân bằng có 20% chất đầu chuyển hóa thành sản phẩm. Hằng số cân bằng K<sub>C</sub> ở nhiệt độ trên bằng bao nhiêu? <em>(Làm tròn đến hàng phần trăm)</em></p>",
+      "answer": "1,45",
+      "tolerance": 0.02,
+      "unit": "",
+      "traps": [
+        "Quên chia cho thể tích bình 10 L để đổi số mol sang nồng độ mol/L"
+      ],
+      "hints": [
+        "[N₂]₀ = 0,1 M; [H₂]₀ = 0,3 M. Phản ứng 20% ⇒ Δ[N₂] = 0,02 M."
+      ],
+      "solution": "<p>Nồng độ ban đầu: [N<sub>2</sub>]<sub>0</sub> = 0,1 M; [H<sub>2</sub>]<sub>0</sub> = 0,3 M.<br>H = 20% ⇒ [N<sub>2</sub>]<sub>cb</sub> = 0,08 M; [H<sub>2</sub>]<sub>cb</sub> = 0,24 M; [NH<sub>3</sub>]<sub>cb</sub> = 0,04 M.<br>K<sub>C</sub> = 0,04<sup>2</sup> / (0,08 × 0,24<sup>3</sup>) = 1,4468 ≈ <strong>1,45</strong>.</p>"
+    },
+    {
+      "id": "vdc14_q4",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Xét cân bằng: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) (450–500 °C, V<sub>2</sub>O<sub>5</sub>). Nếu nồng độ ban đầu của SO<sub>2</sub> và O<sub>2</sub> tương ứng là 4 M và 2 M thì hiệu suất phản ứng tổng hợp SO<sub>3</sub> đạt 80%. Để tăng hiệu suất lên 90% (ở cùng nhiệt độ) thì cần cho SO<sub>2</sub> nồng độ ban đầu 4 M phản ứng với O<sub>2</sub> nồng độ <em>x</em> M. Tính giá trị lớn nhất của <em>x</em>. <em>(Làm tròn đến hàng phần trăm)</em></p>",
+      "answer": "3,83",
+      "tolerance": 0.02,
+      "unit": "M",
+      "traps": [
+        "Quên xét trường hợp SO₂ là chất hết trước (x ≥ 2) cho giá trị x lớn nhất"
+      ],
+      "hints": [
+        "Từ thí nghiệm 1 tính K_C = 3,2² / (0,8² × 0,4) = 40.",
+        "Ở thí nghiệm 2 (x lớn nhất ⇒ tính hiệu suất theo SO₂): Δ[SO₂] = 3,6 M, Δ[O₂] = 1,8 M ⇒ [O₂]cb = x − 1,8."
+      ],
+      "solution": "<p><strong>Thí nghiệm 1:</strong> [SO<sub>2</sub>]<sub>cb</sub> = 0,8 M; [O<sub>2</sub>]<sub>cb</sub> = 0,4 M; [SO<sub>3</sub>]<sub>cb</sub> = 3,2 M ⇒ K<sub>C</sub> = 3,2<sup>2</sup> / (0,8<sup>2</sup> × 0,4) = 40.<br><strong>Thí nghiệm 2 (x lớn nhất ⇒ hiệu suất tính theo SO<sub>2</sub>):</strong><br>[SO<sub>3</sub>]<sub>cb</sub> = 3,6 M; [SO<sub>2</sub>]<sub>cb</sub> = 0,4 M; [O<sub>2</sub>]<sub>cb</sub> = x − 1,8.<br>K<sub>C</sub> = 3,6<sup>2</sup> / [0,4<sup>2</sup> × (x − 1,8)] = 40 ⇒ x − 1,8 = 2,025 ⇒ x = 3,825 ≈ <strong>3,83 M</strong>.</p>"
+    },
+    {
+      "id": "vdc14_q5",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Khi xăng cháy trong động cơ ô tô ở nhiệt độ cao xảy ra phản ứng: N<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2NO(g). Ở 2000 °C, hằng số cân bằng K<sub>C</sub> = 0,01. Nếu trong bình kín dung tích 1 lít có 4 mol N<sub>2</sub> và 0,1 mol O<sub>2</sub> thì ở 2000 °C lượng khí NO tạo thành là bao nhiêu mol? <em>(Làm tròn đến hàng phần trăm)</em></p>",
+      "answer": "0,05",
+      "tolerance": 0.01,
+      "unit": "mol",
+      "traps": [
+        "Nhập x = 0,027 thay vì n(NO) = 2x = 0,054"
+      ],
+      "hints": [
+        "Đặt n(N₂) phản ứng = x ⇒ n(NO) = 2x.",
+        "Giải (2x)² / [(4 − x)(0,1 − x)] = 0,01."
+      ],
+      "solution": "<p>Đặt x là số mol N<sub>2</sub> phản ứng (V = 1 L):<br>(2x)<sup>2</sup> / [(4 − x)(0,1 − x)] = 0,01 ⇒ 3,99x<sup>2</sup> + 0,041x − 0,004 = 0 ⇒ x = 0,02694 mol.<br>⇒ n(NO) = 2x = 0,0539 ≈ <strong>0,05 mol</strong>.</p>"
+    },
+    {
+      "id": "vdc14_q6",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Ethanol phản ứng với acetic acid trong H<sub>2</sub>SO<sub>4</sub> đặc theo cân bằng:<br>C<sub>2</sub>H<sub>5</sub>OH(l) + CH<sub>3</sub>COOH(l) ⇌ CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>(l) + H<sub>2</sub>O(l)<br>Ở nhiệt độ t °C, K<sub>C</sub> = 3,4. Nếu cho 46,0 g ethanol phản ứng với 60,0 g acetic acid ở t °C thì khối lượng ethyl acetate thu được ở trạng thái cân bằng là bao nhiêu gam? <em>(Coi tổng thể tích không đổi; làm tròn tới hàng đơn vị)</em></p>",
+      "answer": "57",
+      "tolerance": 1,
+      "unit": "gam",
+      "traps": [
+        "Quên nhân M(CH₃COOC₂H₅) = 88"
+      ],
+      "hints": [
+        "n(C₂H₅OH) = n(CH₃COOH) = 1,0 mol.",
+        "Giải x² / (1 − x)² = 3,4 ⇒ x / (1 − x) = √3,4."
+      ],
+      "solution": "<p>n(C<sub>2</sub>H<sub>5</sub>OH) = 46/46 = 1 mol; n(CH<sub>3</sub>COOH) = 60/60 = 1 mol.<br>x<sup>2</sup> / (1 − x)<sup>2</sup> = 3,4 ⇒ x / (1 − x) = √3,4 ≈ 1,8439 ⇒ x = 0,6484 mol.<br>m(CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>) = 0,6484 × 88 = 57,06 ≈ <strong>57 gam</strong>.</p>"
+    },
+    {
+      "id": "vdc14_q7",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Cho cân bằng: PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g) ⇌ PCl<sub>5</sub>(g). Cho 0,75 mol PCl<sub>3</sub> và 0,75 mol Cl<sub>2</sub> vào bình kín dung tích 8 lít ở 227 °C. Biết K<sub>C</sub> ở 227 °C là 49. Nồng độ PCl<sub>3</sub> ở trạng thái cân bằng là bao nhiêu mol/L? <em>(Làm tròn đến hàng phần trăm)</em></p>",
+      "answer": "0,03",
+      "tolerance": 0.01,
+      "unit": "mol/L",
+      "traps": [
+        "Quên chia 0,75 mol cho thể tích 8 L để ra nồng độ ban đầu 0,09375 M"
+      ],
+      "hints": [
+        "C₀ = 0,75 / 8 = 0,09375 M. Đặt [PCl₃]cb = c ⇒ [Cl₂]cb = c, [PCl₅]cb = C₀ − c.",
+        "Giải (0,09375 − c) / c² = 49."
+      ],
+      "solution": "<p>[PCl<sub>3</sub>]<sub>0</sub> = [Cl<sub>2</sub>]<sub>0</sub> = 0,75 / 8 = 0,09375 M.<br>Đặt [PCl<sub>3</sub>]<sub>cb</sub> = c ⇒ (0,09375 − c) / c<sup>2</sup> = 49 ⇒ 49c<sup>2</sup> + c − 0,09375 = 0.<br>⇒ c = 0,0347 ≈ <strong>0,03 mol/L</strong>.</p>"
+    },
+    {
+      "id": "vdc14_q8",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Trong bình dung tích không đổi 1 L ở 600 °C, ban đầu nạp 0,7 mol A và 0,6 mol B xảy ra cân bằng: aA(g) + bB(g) ⇌ cC(g) + dD(g) (a, b, c, d tối giản). Sau 6 phút hệ đạt cân bằng theo đồ thị bên dưới. Tính hằng số cân bằng K<sub>C</sub> ở 600 °C. <em>(Làm tròn đến hàng phần trăm)</em></p>",
+      "answer": "0,16",
+      "tolerance": 0.01,
+      "unit": "",
+      "traps": [
+        "Xác định sai hệ số tối giản a : b : c : d từ độ biến thiên nồng độ"
+      ],
+      "hints": [
+        "Từ đồ thị: Δ[A] = 0,7 − 0,5 = 0,2; Δ[B] = 0,6 − 0,4 = 0,2; Δ[C] = 0,4; Δ[D] = 0,2 ⇒ tỉ lệ 1 : 1 : 2 : 1."
+      ],
+      "solution": "<p>Độ biến thiên nồng độ: Δ[A] = 0,2; Δ[B] = 0,2; Δ[C] = 0,4; Δ[D] = 0,2 ⇒ phương trình: A + B ⇌ 2C + D.<br>Tại cân bằng: [A] = 0,5 M; [B] = 0,4 M; [C] = 0,4 M; [D] = 0,2 M.<br>K<sub>C</sub> = (0,4<sup>2</sup> × 0,2) / (0,5 × 0,4) = <strong>0,16</strong>.</p>",
+      "image": "images/vdc14_q8_graph.webp"
+    },
+    {
+      "id": "vdc14_q9",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Trong bình dung tích không đổi 1 L ở 600 °C, ban đầu nạp 0,7 mol A và 0,6 mol B xảy ra cân bằng: aA(g) + bB(g) ⇌ cC(g) + dD(g) (a, b, c, d tối giản). Sau 6 phút hệ đạt cân bằng theo đồ thị bên dưới. Tính hằng số cân bằng K<sub>C</sub> ở 600 °C. <em>(Làm tròn đến hàng phần trăm)</em></p>",
+      "answer": "0,89",
+      "tolerance": 0.01,
+      "unit": "",
+      "traps": [
+        "Nhầm đường A (từ 0,7 xuống 0,3) với đường B (từ 0,6 xuống 0,4)"
+      ],
+      "hints": [
+        "Δ[A] = 0,7 − 0,3 = 0,4; Δ[B] = 0,6 − 0,4 = 0,2; Δ[C] = 0,4; Δ[D] = 0,2 ⇒ 2A + B ⇌ 2C + D."
+      ],
+      "solution": "<p>Từ đồ thị: [A] giảm 0,7 → 0,3 (Δ = 0,4); [B] giảm 0,6 → 0,4 (Δ = 0,2); [C] tăng 0 → 0,4; [D] tăng 0 → 0,2.<br>Tỉ lệ a : b : c : d = 2 : 1 : 2 : 1 ⇒ 2A + B ⇌ 2C + D.<br>K<sub>C</sub> = (0,4<sup>2</sup> × 0,2) / (0,3<sup>2</sup> × 0,4) = 8/9 ≈ <strong>0,89</strong>.</p>",
+      "image": "images/vdc14_q9_graph.webp"
+    },
+    {
+      "id": "vdc14_q10",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Trong bình dung tích 1 L ở 760 °C, nạp 0,9 mol A và 0,6 mol B xảy ra cân bằng: aA(g) + bB(g) ⇌ cC(g) + dD(g) (hệ số tối giản), đạt cân bằng sau 6 phút như đồ thị bên dưới. Cho các phát biểu:<br>(1) Trước khi đạt tới trạng thái cân bằng, tốc độ phản ứng nghịch giảm dần theo thời gian.<br>(2) Ở trạng thái cân bằng, nếu tăng nhiệt độ thì số mol khí trong bình tăng lên, chứng tỏ phản ứng thuận là phản ứng tỏa nhiệt.<br>(3) Hằng số cân bằng của phản ứng ở 760 °C là 0,8192.<br>(4) Tốc độ trung bình của phản ứng thuận trong khoảng 0 đến 6 phút là 1/1800 mol/(L·s).</p><p>Liệt kê các phát biểu <strong>đúng</strong> theo thứ tự tăng dần.</p>",
+      "answer": "34",
+      "tolerance": 0,
+      "unit": "",
+      "traps": [
+        "Nhầm phát biểu (2) là đúng (tăng T làm tăng số mol khí ⇒ chiều thuận tăng mol khí là chiều thu nhiệt, không phải tỏa nhiệt)"
+      ],
+      "hints": [
+        "Δ[A]=0,4; Δ[B]=0,2; Δ[C]=0,2; Δ[D]=0,8 ⇒ 2A + B ⇌ C + 4D.",
+        "Đổi 6 phút = 360 giây khi tính v_tb."
+      ],
+      "solution": "<p>Phương trình: 2A + B ⇌ C + 4D.<br>• (1) Sai: Tốc độ phản ứng nghịch tăng dần từ 0 đến khi bằng tốc độ phản ứng thuận.<br>• (2) Sai: Tăng T làm tăng số mol khí ⇒ cân bằng dịch chuyển theo chiều thuận ⇒ phản ứng thuận là phản ứng <strong>thu nhiệt</strong>.<br>• (3) Đúng: K<sub>C</sub> = (0,2 × 0,8<sup>4</sup>) / (0,5<sup>2</sup> × 0,4) = <strong>0,8192</strong>.<br>• (4) Đúng: v<sub>tb</sub> = Δ[C] / (1 × 360) = 0,2 / 360 = <strong>1/1800</strong> mol/(L·s).<br>Đáp số: <strong>34</strong>.</p>",
+      "image": "images/vdc14_q10_graph.webp"
+    },
+    {
+      "id": "vdc14_q11",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Đồ thị biểu diễn nồng độ theo thời gian phân hủy N<sub>2</sub>O<sub>4</sub> ở 100 °C trong bình 1,0 L: N<sub>2</sub>O<sub>4</sub>(g, không màu) ⇌ 2NO<sub>2</sub>(g, nâu đỏ). Cho các phát biểu:<br>(1) Lúc cân bằng: [N<sub>2</sub>O<sub>4</sub>] = 0,03 M; [NO<sub>2</sub>] = 0,08 M.<br>(2) Nồng độ đầu của N<sub>2</sub>O<sub>4</sub> là 0,08 M, của NO<sub>2</sub> là 0,0 M.<br>(3) Khi đạt trạng thái cân bằng, có 0,04 mol N<sub>2</sub>O<sub>4</sub> đã bị phân hủy.<br>(4) Các vùng nằm ngang biểu thị hệ đã đạt cân bằng, nồng độ không đổi.<br>(5) Hệ đạt cân bằng sau khoảng 6 giây.<br>(6) Ban đầu không màu, khi phản ứng diễn ra màu sắc ngày càng đậm dần (đến khi cân bằng).</p><p>Liệt kê các phát biểu <strong>đúng</strong> theo thứ tự tăng dần.</p>",
+      "answer": "13456",
+      "tolerance": 0,
+      "unit": "",
+      "traps": [
+        "Đọc nhầm nồng độ đầu N₂O₄ là 0,08 M (đúng là 0,07 M vì 0,03 + 0,08/2 = 0,07 M)"
+      ],
+      "hints": [
+        "Kiểm tra bảo toàn: [N₂O₄]₀ = [N₂O₄]cb + [NO₂]cb/2 = 0,03 + 0,04 = 0,07 M."
+      ],
+      "solution": "<p>Từ đồ thị: [N<sub>2</sub>O<sub>4</sub>]<sub>0</sub> = 0,07 M (không phải 0,08 M ⇒ (2) sai); lúc cân bằng (sau ~6 s): [N<sub>2</sub>O<sub>4</sub>] = 0,03 M, [NO<sub>2</sub>] = 0,08 M ⇒ lượng N<sub>2</sub>O<sub>4</sub> phân hủy = 0,04 mol. Các phát biểu (1), (3), (4), (5), (6) đều đúng ⇒ Đáp số: <strong>13456</strong>.</p>",
+      "image": "images/vdc14_q11_graph.webp"
+    },
+    {
+      "id": "vdc14_q12",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Xét cân bằng: N<sub>2</sub>O<sub>4</sub>(g, không màu) ⇌ 2NO<sub>2</sub>(g, nâu đỏ) (1). Ban đầu trong bình 1 L có 0,6 mol N<sub>2</sub>O<sub>4</sub>. Kết quả ở hai nhiệt độ:</p><table class='data-table'><tr><th>Nhiệt độ</th><th>Thời gian đạt cân bằng (phút)</th><th>[N<sub>2</sub>O<sub>4</sub>]<sub>cb</sub> (mol/L)</th></tr><tr><td>100 °C</td><td>18</td><td>0,32</td></tr><tr><td>120 °C</td><td>8</td><td>0,25</td></tr></table><p>Cho các phát biểu:<br>(1) Phản ứng (1) là phản ứng tỏa nhiệt.<br>(2) Ở 100 °C, K<sub>C</sub> của phản ứng (1) là 0,98.<br>(3) Từ lúc bắt đầu đến cân bằng, tốc độ trung bình ở 120 °C gấp 45/16 lần ở 100 °C.<br>(4) Khi tăng nhiệt độ, màu sắc hỗn hợp khí đậm hơn.</p><p>Liệt kê các phát biểu <strong>đúng</strong> theo thứ tự tăng dần.</p>",
+      "answer": "234",
+      "tolerance": 0,
+      "unit": "",
+      "traps": [
+        "Nhầm chiều thuận là tỏa nhiệt (tăng T làm [N₂O₄] giảm ⇒ dịch chuyển thuận ⇒ thu nhiệt)"
+      ],
+      "hints": [
+        "So sánh [N₂O₄]cb ở 100 °C (0,32) và 120 °C (0,25) để xác định dấu ΔH.",
+        "v_tb(120) / v_tb(100) = [(0,6 − 0,25)/8] / [(0,6 − 0,32)/18]."
+      ],
+      "solution": "<p>• (1) Sai: Tăng nhiệt độ từ 100 lên 120 °C làm [N<sub>2</sub>O<sub>4</sub>] giảm (0,32 → 0,25) ⇒ cân bằng dịch chuyển thuận ⇒ phản ứng thuận <strong>thu nhiệt</strong>.<br>• (2) Đúng: Ở 100 °C, [NO<sub>2</sub>] = 2(0,6 − 0,32) = 0,56 M ⇒ K<sub>C</sub> = 0,56<sup>2</sup> / 0,32 = <strong>0,98</strong>.<br>• (3) Đúng: v<sub>120</sub>/v<sub>100</sub> = (0,35/8)/(0,28/18) = <strong>45/16</strong>.<br>• (4) Đúng: Tăng T tạo thêm NO<sub>2</sub> màu nâu đỏ nên màu đậm hơn.<br>Đáp số: <strong>234</strong>.</p>"
+    },
+    {
+      "id": "vdc14_q13",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Xét cân bằng: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) (Δ<sub>r</sub>H &lt; 0) có đồ thị biến thiên nồng độ theo thời gian bên dưới. Cho các phát biểu:<br>(1) Biểu thức hằng số K<sub>C</sub> = p(SO<sub>3</sub>)<sup>2</sup> / [p(SO<sub>2</sub>)<sup>2</sup>·p(O<sub>2</sub>)].<br>(2) Hệ đạt trạng thái cân bằng trong các khoảng thời gian: 15–20 phút, 25–30 phút, 35–40 phút.<br>(3) Tại thời điểm 18 phút, hệ đạt cân bằng với K<sub>C</sub> = 0,02<sup>2</sup> / (0,08<sup>2</sup> × 0,04) = 1,5625 (L/mol).<br>(4) Tại thời điểm 20 phút đã tăng áp suất bằng cách giảm thể tích hệ nên cân bằng chuyển dịch theo chiều thuận.</p><p>Liệt kê các phát biểu <strong>đúng</strong> theo thứ tự tăng dần.</p>",
+      "answer": "234",
+      "tolerance": 0,
+      "unit": "",
+      "traps": [
+        "Nhầm biểu thức K_C (dùng nồng độ []) với K_P (dùng áp suất riêng phần p)"
+      ],
+      "hints": [
+        "K_C viết theo nồng độ mol/L, không phải áp suất p.",
+        "Tại t = 20 phút cả 3 nồng độ đều tăng đột ngột cùng tỉ lệ ⇒ giảm thể tích (tăng áp suất)."
+      ],
+      "solution": "<p>• (1) Sai: K<sub>C</sub> biểu diễn theo nồng độ mol/L [SO<sub>3</sub>]<sup>2</sup>/([SO<sub>2</sub>]<sup>2</sup>[O<sub>2</sub>]), biểu thức áp suất là K<sub>P</sub>.<br>• (2) Đúng: Các đoạn nằm ngang ứng với 15–20, 25–30, 35–40 phút.<br>• (3) Đúng: Tại 18 phút: [SO<sub>2</sub>]=0,08; [O<sub>2</sub>]=0,04; [SO<sub>3</sub>]=0,02 ⇒ K<sub>C</sub> = 1,5625.<br>• (4) Đúng: Tại 20 phút cả 3 đường đều nhảy thẳng đứng lên cùng tỉ lệ (tăng áp suất/giảm V), sau đó SO<sub>3</sub> tăng còn SO<sub>2</sub>, O<sub>2</sub> giảm (chiều thuận).<br>Đáp số: <strong>234</strong>.</p>",
+      "image": "images/vdc14_q13_graph.webp"
+    },
+    {
+      "id": "vdc14_q14",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Xét cân bằng: 2NO<sub>2</sub>(g, nâu đỏ) ⇌ N<sub>2</sub>O<sub>4</sub>(g, không màu), Δ<sub>r</sub>H°<sub>298</sub> = −57 kJ có đồ thị nồng độ theo thời gian bên dưới. Cho các phát biểu:<br>(1) Tại thời điểm 5 phút, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.<br>(2) Thời điểm 10 phút, người ta tác động yếu tố làm giảm nồng độ NO<sub>2</sub>.<br>(3) Từ 10 phút đến 15 phút, cân bằng chuyển dịch sang chiều thuận.<br>(4) Từ 20 phút, người ta tác động yếu tố làm tăng nhiệt độ.</p><p>Liệt kê các phát biểu <strong>đúng</strong> theo thứ tự tăng dần.</p>",
+      "answer": "134",
+      "tolerance": 0,
+      "unit": "",
+      "traps": [
+        "Nhìn nhầm bước nhảy tăng đột ngột của [NO₂] ở phút 10 thành giảm"
+      ],
+      "hints": [
+        "Tại t = 10 phút: [NO₂] tăng thẳng đứng (thêm NO₂ vào hệ).",
+        "Tại t = 20 phút: không có bước nhảy đột ngột, [N₂O₄] giảm dần, [NO₂] tăng dần (chiều nghịch thu nhiệt)."
+      ],
+      "solution": "<p>• (1) Đúng: Tại t = 5 phút hai đường nằm ngang ⇒ hệ cân bằng (v<sub>t</sub> = v<sub>n</sub>).<br>• (2) Sai: Tại t = 10 phút [NO<sub>2</sub>] tăng đột ngột (thêm NO<sub>2</sub>).<br>• (3) Đúng: Từ 10–15 phút [NO<sub>2</sub>] giảm và [N<sub>2</sub>O<sub>4</sub>] tăng ⇒ dịch chuyển chiều thuận.<br>• (4) Đúng: Từ 20 phút đồ thị biến đổi liên tục theo chiều nghịch (thu nhiệt) ⇒ tăng nhiệt độ.<br>Đáp số: <strong>134</strong>.</p>",
+      "image": "images/vdc14_q14_graph.webp"
+    },
+    {
+      "id": "vdc14_q15",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Các sơ đồ sau biểu thị ba hệ thống ở trạng thái cân bằng trong các bình có cùng thể tích 1,0 L (mỗi quả cầu đại diện cho 0,10 mol). Tính tổng giá trị hằng số cân bằng K<sub>C</sub> của cả ba bình (1), (2), (3). <em>(Làm tròn đến hàng phần trăm)</em></p>",
+      "answer": "5,63",
+      "tolerance": 0.02,
+      "unit": "",
+      "traps": [
+        "Đếm sót 1 quả cầu trắng ở bình (3) (bình 3 có 8 quả trắng, 2 quả hồng)"
+      ],
+      "hints": [
+        "Với cân bằng A ⇌ B (tỉ lệ 1:1), K_C = số quả cầu sản phẩm / số quả cầu chất đầu."
+      ],
+      "solution": "<p>• Bình (1) (xanh dương ⇌ vàng): 4 xanh, 6 vàng ⇒ K<sub>C1</sub> = 0,6/0,4 = 1,50.<br>• Bình (2) (trắng ⇌ xanh lá): 8 trắng, 1 xanh lá ⇒ K<sub>C2</sub> = 0,1/0,8 = 0,125.<br>• Bình (3) (hồng ⇌ trắng): 2 hồng, 8 trắng ⇒ K<sub>C3</sub> = 0,8/0,2 = 4,00.<br>Tổng K<sub>C</sub> = 1,50 + 0,125 + 4,00 = 5,625 ≈ <strong>5,63</strong>.</p>",
+      "image": "images/vdc14_q15_spheres.webp"
+    },
+    {
+      "id": "vdc14_q16",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Bài tập VDC Hằng số Cân bằng",
+      "stem": "<p>Hằng số cân bằng của phản ứng N<sub>2</sub>O<sub>4</sub>(g) ⇌ 2NO<sub>2</sub>(g) ở 2 °C là K<sub>C</sub> = 2,0. Biết mỗi quả cầu màu vàng đại diện cho 1 mol N<sub>2</sub>O<sub>4</sub> và mỗi quả cầu màu nâu đại diện cho 1 mol NO<sub>2</sub>. Bình chứa 1,0 L số mấy (1, 2, 3 hay 4) đại diện cho hỗn hợp cân bằng ở 2 °C?</p>",
+      "answer": "2",
+      "tolerance": 0,
+      "unit": "",
+      "traps": [
+        "Quên bình phương [NO₂]² khi tính thương số phản ứng Q_C = [NO₂]² / [N₂O₄]"
+      ],
+      "hints": [
+        "Tính Q_C = (số cầu nâu)² / (số cầu vàng) cho từng bình và chọn bình có Q_C = 2,0."
+      ],
+      "solution": "<p>• Bình (1): 6 nâu, 4 vàng ⇒ Q<sub>C</sub> = 6<sup>2</sup>/4 = 9.<br>• Bình (2): 4 nâu, 8 vàng ⇒ Q<sub>C</sub> = 4<sup>2</sup>/8 = <strong>2,0</strong> = K<sub>C</sub>.<br>• Bình (3): 6 nâu, 6 vàng ⇒ Q<sub>C</sub> = 6<sup>2</sup>/6 = 6.<br>• Bình (4): 10 nâu, 2 vàng ⇒ Q<sub>C</sub> = 10<sup>2</sup>/2 = 50.<br>Vậy chọn bình số <strong>2</strong>.</p>",
+      "image": "images/vdc14_q16_spheres.webp"
+    }
+  ]
+}
