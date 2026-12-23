@@ -1,0 +1,1085 @@
+[
+  {
+    "id": "hsg-bn26-01",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Có thể sử dụng bột đá vôi để xử lí khí thải chứa sulfur dioxide theo phương trình (1): CaCO₃(s) + SO₂(g) → CaSO₃(s) + CO₂(g).\nNhiệt tạo thành chuẩn ΔfH°₂₉₈ (kJ/mol): CaCO₃(s) = -1207,6; SO₂(g) = -296,8; CaSO₃(s) = -1634,9; CO₂(g) = -393,5.\nCho các phát biểu sau:\n(a) Phản ứng chuyển hóa CaCO₃ thành CaSO₃ thuộc loại phản ứng oxi hóa - khử.\n(b) Biến thiên enthalpy chuẩn của phản ứng (1) là -524 kJ (làm tròn đến hàng đơn vị).\n(c) Khi hấp thụ 371,85 lít khí SO₂ (đkc) bởi lượng dư CaCO₃ sẽ giải phóng 786 kJ (làm tròn đến hàng đơn vị).\n(d) Trong phản ứng (1) đá vôi được dùng ở dạng bột để tăng diện tích tiếp xúc với SO₂ nhằm tăng tốc độ phản ứng.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 1.",
+      "D. 2."
+    ],
+    "answer": "D",
+    "hints": [
+      "Tính ΔrH° = ΣΔfH°(sp) - ΣΔfH°(cđ), chú ý n(SO₂) = 371,85 / 24,79 = 15 mol."
+    ],
+    "solution": "• (a) Sai: số oxi hóa của các nguyên tố (Ca +2, C +4, S +4, O -2) đều không đổi.\n• (b) Đúng: ΔrH°₂₉₈ = (-1634,9 - 393,5) - (-1207,6 - 296,8) = -524,0 kJ.\n• (c) Sai: n(SO₂) = 371,85 / 24,79 = 15 mol ⇒ Q = 15 × 524 = 7860 kJ (không phải 786 kJ).\n• (d) Đúng: dạng bột tăng diện tích bề mặt tiếp xúc.\n⇒ Có 2 phát biểu đúng (b, d). Chọn D."
+  },
+  {
+    "id": "hsg-bn26-02",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Ester X có công thức phân tử C₄H₈O₂. Số đồng phân cấu tạo của X là:",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 2.",
+      "D. 5."
+    ],
+    "answer": "A",
+    "hints": [
+      "Liệt kê các ester no, đơn chức, mạch hở có 4C: HCOOC₃H₇ (2 đồng phân), CH₃COOC₂H₅ (1), C₂H₅COOCH₃ (1)."
+    ],
+    "solution": "C₄H₈O₂ có 4 đồng phân cấu tạo ester: HCOOCH₂CH₂CH₃, HCOOCH(CH₃)₂, CH₃COOC₂H₅ và C₂H₅COOCH₃. Chọn A."
+  },
+  {
+    "id": "hsg-bn26-03",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Phát biểu nào sau đây không đúng?",
+    "options": [
+      "A. Tính cứng tạm thời là tính cứng gây nên bởi các muối sulfate, chloride của calcium và magnesium.",
+      "B. Thành phần chính của đá vôi là CaCO₃.",
+      "C. Có thể sử dụng vôi sống để khử chua đất trồng trọt trong canh tác nông nghiệp.",
+      "D. Sodium được bảo quản trong phòng thí nghiệm bằng cách ngâm chìm trong dầu hỏa khan."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân biệt tính cứng tạm thời (HCO₃⁻) và tính cứng vĩnh cửu (SO₄²⁻, Cl⁻)."
+    ],
+    "solution": "Tính cứng tạm thời gây nên bởi muối hydrogencarbonate Ca(HCO₃)₂ và Mg(HCO₃)₂; còn muối sulfate, chloride gây tính cứng vĩnh cửu ⇒ A sai. Chọn A."
+  },
+  {
+    "id": "hsg-bn26-04",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho peptide X có công thức Gly-Ala-Val-Glu-Gly-Phe. Số liên kết peptide trong X là:",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 5.",
+      "D. 2."
+    ],
+    "answer": "C",
+    "hints": [
+      "Peptide tạo từ n gốc α-amino acid có (n - 1) liên kết peptide."
+    ],
+    "solution": "X là hexapeptide (6 gốc α-amino acid) ⇒ số liên kết peptide = 6 - 1 = 5. Chọn C."
+  },
+  {
+    "id": "hsg-bn26-05",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Xét cân bằng hóa học: 2NO₂(g, nâu đỏ) ⇌ N₂O₄(g, không màu). Lấy 3 ống nghiệm chứa khí NO₂ có màu giống nhau, nút kín: (1) ở nhiệt độ thường, (2) ngâm vào nước đá, (3) ngâm vào nước nóng trong 2 phút. Sau 2 phút, ống (2) nhạt màu hơn ống (1).\nCho các phát biểu sau:\n(a) Thí nghiệm nhằm chứng minh ảnh hưởng của nhiệt độ tới cân bằng hóa học.\n(b) Chiều giảm dần độ đậm màu của các ống nghiệm là (1) > (2) > (3).\n(c) Tỉ khối của hỗn hợp khí so với H₂ sẽ tăng khi tăng nhiệt độ.\n(d) Ống (2) nhạt màu hơn ống (1) chứng tỏ phản ứng thuận tỏa nhiệt.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 1.",
+      "B. 4.",
+      "C. 2.",
+      "D. 3."
+    ],
+    "answer": "C",
+    "hints": [
+      "Khi hạ nhiệt độ, cân bằng chuyển dịch theo chiều tỏa nhiệt; ống (2) nhạt màu tức là chuyển dịch sang N₂O₄ (chiều thuận)."
+    ],
+    "solution": "• (a) Đúng.\n• (b) Sai: ống (3) nóng nên cân bằng chuyển dịch nghịch tạo thêm NO₂ đậm màu nhất ⇒ chiều giảm độ đậm màu là (3) > (1) > (2).\n• (c) Sai: tăng nhiệt độ tăng số mol khí (n tăng, m không đổi) ⇒ M trung bình giảm ⇒ tỉ khối so với H₂ giảm.\n• (d) Đúng: làm lạnh chuyển dịch thuận ⇒ chiều thuận tỏa nhiệt.\n⇒ Có 2 phát biểu đúng (a, d). Chọn C.",
+    "image": "images/hsg_bn_q5.webp"
+  },
+  {
+    "id": "hsg-bn26-06",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho 4 chất X, Y, Z, T (không theo thứ tự): acetic acid, methyl formate, ethyl alcohol, ethyl formate có nhiệt độ sôi lần lượt là: X (31,5°C), Y (78,3°C), Z (117,9°C), T (54,2°C).\nCho các phát biểu sau:\n(a) Y tan tốt trong nước.\n(b) X là ethyl formate.\n(c) Thủy phân T trong dung dịch NaOH đun nóng thu được muối sodium acetate.\n(d) Dung dịch Z (nồng độ 2% - 5%) được sử dụng làm giấm ăn.\n(e) Có thể dùng dung dịch Y để loại bỏ lớp cặn chứa CaCO₃ bám trong ấm đun nước.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 3.",
+      "B. 2.",
+      "C. 1.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [
+      "Xếp thứ tự nhiệt độ sôi: HCOOCH₃ (31,5°C) < HCOOC₂H₅ (54,2°C) < C₂H₅OH (78,3°C) < CH₃COOH (117,9°C)."
+    ],
+    "solution": "Xác định: X = HCOOCH₃ (31,5°C); T = HCOOC₂H₅ (54,2°C); Y = C₂H₅OH (78,3°C); Z = CH₃COOH (117,9°C).\n• (a) Đúng: ethanol tan vô hạn trong nước nhờ liên kết hydrogen.\n• (b) Sai: X là methyl formate.\n• (c) Sai: T là ethyl formate, thủy phân thu được HCOONa (sodium formate).\n• (d) Đúng: giấm ăn là dung dịch CH₃COOH 2% - 5%.\n• (e) Sai: phải dùng Z (acetic acid), không phải Y (ethanol).\n⇒ Có 2 phát biểu đúng (a, d). Chọn B."
+  },
+  {
+    "id": "hsg-bn26-07",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Trong công nghiệp, Mg được sản xuất từ quặng carnalite (KCl.MgCl₂.6H₂O) bằng phương pháp điện phân nóng chảy sau khi đã nung loại bỏ nước (KCl giúp hạ nhiệt độ nóng chảy).\nCho các phát biểu sau:\n(a) Tại cathode xảy ra quá trình: Mg²⁺ + 2e → Mg.\n(b) Tại anode xảy ra quá trình: 2H₂O → O₂ + 4H⁺ + 4e.\n(c) Khí trơ được sử dụng trong quá trình điện phân trên là khí nitrogen.\n(d) Khối lượng riêng của Mg nóng chảy nhỏ hơn hỗn hợp MgCl₂ và KCl nóng chảy.\n(e) Từ 1 tấn quặng carnalite (chứa 43% KCl.MgCl₂.6H₂O) với hiệu suất 75% thu được 27,9 kg Mg (làm tròn đến hàng phần mười).\nSố phát biểu đúng là:",
+    "options": [
+      "A. 5.",
+      "B. 3.",
+      "C. 4.",
+      "D. 2."
+    ],
+    "answer": "B",
+    "hints": [
+      "Kiểm tra phản ứng ở anode nóng chảy (2Cl⁻ → Cl₂ + 2e), khí trơ bảo vệ Mg (Mg tác dụng được với N₂ ở nhiệt độ cao!), và tính m(Mg)."
+    ],
+    "solution": "• (a) Đúng.\n• (b) Sai: điện phân muối khan nóng chảy nên ở anode là 2Cl⁻ → Cl₂ + 2e.\n• (c) Sai: ở nhiệt độ cao Mg phản ứng trực tiếp với N₂ (3Mg + N₂ → Mg₃N₂), không dùng N₂ làm khí trơ (phải dùng Ar/He hoặc khí bảo vệ không phản ứng với Mg).\n• (d) Đúng: theo sơ đồ, Mg lỏng nổi lên trên lớp muối nóng chảy.\n• (e) Đúng: M(KCl.MgCl₂.6H₂O) = 277,5 ⇒ m(Mg) = (1000 × 0,43 / 277,5) × 24 × 0,75 = 27,89 kg ≈ 27,9 kg.\n⇒ Có 3 phát biểu đúng (a, d, e). Chọn B.",
+    "image": "images/hsg_bn_q7.webp"
+  },
+  {
+    "id": "hsg-bn26-08",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho một số chất có công thức cấu tạo như hình dưới đây. Số chất có 5 nguyên tử carbon trong phân tử là:",
+    "options": [
+      "A. 4.",
+      "B. 1.",
+      "C. 3.",
+      "D. 2."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đếm số nguyên tử C trong từng công thức (1), (2), (3), (4)."
+    ],
+    "solution": "(1) Cyclopentane (C₅H₁₀, 5C); (2) Isoprene CH₂=C(CH₃)-CH=CH₂ (5C); (3) 2-methylbut-2-ene (CH₃)₂C=CH-CH₃ (5C); (4) 3-methylbut-1-yne (CH₃)₂CH-C≡CH (5C).\n⇒ Cả 4 chất đều có 5 nguyên tử carbon. Chọn A.",
+    "image": "images/hsg_bn_q8.webp"
+  },
+  {
+    "id": "hsg-bn26-09",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Biodiesel được sản xuất từ dầu ăn đã qua sử dụng theo phản ứng: (RCOO)₃C₃H₅ + 3CH₃OH (NaOH) → 3RCOOCH₃ + C₃H₅(OH)₃.\nCho các phát biểu sau:\n(a) Biodiesel có thành phần nguyên tố giống với diesel truyền thống.\n(b) Biodiesel thân thiện với môi trường vì khi cháy hoàn toàn không tạo ra khí gây hiệu ứng nhà kính.\n(c) Phương pháp trên giúp tận dụng dầu ăn đã qua sử dụng, góp phần giảm ô nhiễm môi trường.\n(d) Dùng 5 tấn dầu ăn chứa 86% chất béo (M = 860) với hiệu suất 90% thu được 3888 kg biodiesel (làm tròn đến hàng đơn vị).\nSố phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 1.",
+      "C. 2.",
+      "D. 3."
+    ],
+    "answer": "C",
+    "hints": [
+      "Biodiesel là ester (chứa C, H, O), còn diesel truyền thống là hydrocarbon (chứa C, H). Tính khối lượng 3RCOOCH₃ theo bảo toàn khối lượng: M(3 ester) = 860 + 3×32 - 92 = 864."
+    ],
+    "solution": "• (a) Sai: biodiesel chứa C, H, O; diesel truyền thống chủ yếu là hydrocarbon (C, H).\n• (b) Sai: khi cháy hoàn toàn biodiesel vẫn sinh ra CO₂ (khí nhà kính), chỉ là tuần hoàn carbon sinh học.\n• (c) Đúng.\n• (d) Đúng: n(chất béo) = 5000 × 0,86 / 860 = 5 kmol. Theo BTKL, 1 mol chất béo tạo 860 + 3×32 - 92 = 864 g biodiesel ⇒ m(biodiesel) = 5 × 864 × 0,9 = 3888 kg.\n⇒ Có 2 phát biểu đúng (c, d). Chọn C."
+  },
+  {
+    "id": "hsg-bn26-10",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho thế điện cực chuẩn E° (V): Na⁺/Na (-2,713); Al³⁺/Al (-1,676); Fe²⁺/Fe (-0,440); Ni²⁺/Ni (-0,257); Cu²⁺/Cu (+0,340); Ag⁺/Ag (+0,799).\nTrong các kim loại Na, Al, Fe, Ni, Ag, số kim loại khử được ion Cu²⁺ trong dung dịch là:",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 1.",
+      "D. 2."
+    ],
+    "answer": "B",
+    "hints": [
+      "Cẩn thận với kim loại kiềm Na! Trong dung dịch nước, Na khử H₂O trước thành NaOH + H₂ rồi tạo kết tủa Cu(OH)₂, không khử trực tiếp Cu²⁺ thành Cu."
+    ],
+    "solution": "Các kim loại có E° < E°(Cu²⁺/Cu) và không phản ứng mãnh liệt với nước ở điều kiện thường là Al, Fe, Ni (3 kim loại). Na phản ứng với H₂O trước tạo NaOH và Cu(OH)₂, không khử Cu²⁺ thành Cu; Ag có E° > E°(Cu²⁺/Cu). Chọn B."
+  },
+  {
+    "id": "hsg-bn26-11",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho các phản ứng:\n(a) 2NO₂ + 2NaOH → NaNO₃ + NaNO₂ + H₂O\n(b) Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O\n(c) 4S + 6NaOH (đặc, nóng) → 2Na₂S + Na₂S₂O₃ + 3H₂O\n(d) O₃ → O₂ + O\n(e) Fe₃O₄ + 4H₂SO₄ (loãng) → FeSO₄ + Fe₂(SO₄)₃ + 4H₂O\n(g) CH₂=CH₂ + Br₂ → BrCH₂-CH₂Br\nSố phản ứng không thuộc loại phản ứng oxi hóa - khử là:",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 4.",
+      "D. 3."
+    ],
+    "answer": "A",
+    "hints": [
+      "Kiểm tra sự thay đổi số oxi hóa trong từng phản ứng, đặc biệt chú ý (d) và (e)."
+    ],
+    "solution": "• (a), (b), (c) là phản ứng tự oxi hóa - khử (N, Cl, S đều đổi số oxi hóa).\n• (g) C đổi từ -2 lên -1, Br đổi từ 0 xuống -1 ⇒ oxi hóa - khử.\n• (d) O đều có số oxi hóa 0 ⇒ không phải oxi hóa - khử.\n• (e) Fe₃O₄ (gồm FeO.Fe₂O₃) tạo Fe²⁺ và Fe³⁺ không đổi số oxi hóa ⇒ không phải oxi hóa - khử.\n⇒ Có 2 phản ứng (d, e). Chọn A."
+  },
+  {
+    "id": "hsg-bn26-12",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Papain là enzyme thủy phân protein chiết xuất từ quả đu đủ xanh. Công thức cấu tạo mô tả như hình bên.\nCho các phát biểu sau:\n(a) Trong phân tử chứa nhóm amino và nhóm carboxyl.\n(b) Cho tác dụng với dung dịch NaOH đun nóng thu được hai muối của hai α-amino acid.\n(c) Những người bị dị ứng với nhựa đu đủ được khuyến cáo không nên sử dụng thuốc chứa papain.\n(d) Thủy phân hoàn toàn a mol chất trên trong dung dịch HCl dư thì có tối đa a mol HCl phản ứng.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 3.",
+      "D. 1."
+    ],
+    "answer": "A",
+    "hints": [
+      "Quan sát kỹ cấu trúc nhánh bên phải (-CO-CH₂-CH₂-NH₂ là gốc β-alanine, không phải α-amino acid) và đếm số nguyên tử N có tính base."
+    ],
+    "solution": "• (a) Đúng: có nhóm -NH₂ và -COOH.\n• (b) Sai: mạch bên phải là gốc H₂N-CH₂-CH₂-COOH (β-amino acid, không phải α-amino acid).\n• (c) Đúng.\n• (d) Sai: phân tử có 1 nhóm -NH₂, 1 liên kết amide -CONH- và 1 nguyên tử N có tính base trong vòng imidazole ⇒ phản ứng tối đa với 3a mol HCl.\n⇒ Có 2 phát biểu đúng (a, c). Chọn A.",
+    "image": "images/hsg_bn_q12.webp"
+  },
+  {
+    "id": "hsg-bn26-13",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Trong dung dịch nước, maltose tồn tại cân bằng giữa hai dạng cấu tạo: dạng mạch vòng (I) ⇌ dạng mở vòng có nhóm -CHO (II).\nCho các phát biểu sau:\n(a) Hai dạng cấu tạo (I) và (II) của maltose đều chứa 8 nhóm hydroxy (-OH) trong phân tử.\n(b) Dạng cấu tạo (I) có ít liên kết σ (xích ma) hơn dạng cấu tạo (II).\n(c) Liên kết giữa hai đơn vị monosaccharide trong phân tử maltose là liên kết α-1,2-glycoside.\n(d) Khi cho nước bromine vào dung dịch maltose thì cân bằng trên chuyển dịch theo chiều thuận.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 1.",
+      "B. 3.",
+      "C. 4.",
+      "D. 2."
+    ],
+    "answer": "A",
+    "hints": [
+      "Khi mở vòng (I) → (II), 1 nhóm -OH hemiacetal chuyển thành -CHO (giảm 1 nhóm -OH và giảm 1 liên kết σ do tạo 1 liên kết π C=O)."
+    ],
+    "solution": "• (a) Sai: dạng vòng (I) có 8 nhóm -OH, dạng mở vòng (II) chỉ có 7 nhóm -OH (và 1 nhóm -CHO).\n• (b) Sai: (I) và (II) là đồng phân C₁₂H₂₂O₁₁; (I) có 2 vòng, 0 liên kết π ⇒ nhiều liên kết σ hơn (II) (1 vòng, 1 liên kết π) 1 liên kết.\n• (c) Sai: maltose có liên kết α-1,4-glycoside.\n• (d) Đúng: Br₂ oxi hóa nhóm -CHO của dạng (II) làm giảm nồng độ (II) ⇒ cân bằng chuyển dịch theo chiều thuận.\n⇒ Có 1 phát biểu đúng (d). Chọn A."
+  },
+  {
+    "id": "hsg-bn26-14",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho các polymer sau: polypropylene, poly(vinyl chloride), polybuta-1,3-diene, poly(methyl methacrylate), nylon-6,6. Số polymer được điều chế bằng phản ứng trùng hợp là:",
+    "options": [
+      "A. 2.",
+      "B. 5.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "D",
+    "hints": [
+      "Nylon-6,6 được điều chế bằng phản ứng trùng ngưng; các polymer còn lại đều từ phản ứng trùng hợp."
+    ],
+    "solution": "Có 4 polymer điều chế bằng phản ứng trùng hợp: polypropylene, PVC, polybuta-1,3-diene, poly(methyl methacrylate). Riêng nylon-6,6 điều chế bằng trùng ngưng. Chọn D."
+  },
+  {
+    "id": "hsg-bn26-15",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Melamine (C₃H₆N₆) được tổng hợp công nghiệp bằng cách nhiệt phân urea dưới áp suất cao (400°C, 100 bar, hiệu suất 95%), sản phẩm chỉ gồm melamine, NH₃ và CO₂.\nCho các phát biểu sau:\n(a) Melamine có công thức đơn giản nhất là CH₂N₂.\n(b) Melamine có 12 liên kết σ (xích ma) trong phân tử.\n(c) Melamine thuộc loại arylamine.\n(d) Biết độ đạm bằng số gam N trong 1 lít sữa. Thêm 30 gam melamine vào 10 lít sữa sẽ tăng 3 độ đạm (làm tròn hàng đơn vị).\n(e) Để tổng hợp 1,5 tấn melamine cần dùng 4,5 tấn urea (làm tròn hàng phần mười).\nSố phát biểu đúng là:",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 4.",
+      "D. 3."
+    ],
+    "answer": "B",
+    "hints": [
+      "Viết PT: 6(NH₂)₂CO → C₃H₆N₆ + 6NH₃ + 3CO₂. Đếm liên kết σ của C₃H₆N₆: vòng 6 cạnh (6 C-N) + 3 nhóm -NH₂ (3 C-N + 6 N-H) = 15 σ."
+    ],
+    "solution": "• (a) Đúng: C₃H₆N₆ có CTĐGN là CH₂N₂.\n• (b) Sai: có 6 (trong vòng) + 3 (C-NH₂) + 6 (N-H) = 15 liên kết σ.\n• (c) Sai: melamine chứa vòng triazine dị vòng, không phải vòng benzene nên không phải arylamine.\n• (d) Sai: m(N) trong 30g melamine = 30 × (84/126) = 20 g ⇒ trong 10 L sữa tăng 20/10 = 2 độ đạm.\n• (e) Đúng: 6(NH₂)₂CO → C₃H₆N₆ + 6NH₃ + 3CO₂ ⇒ m(urea) = (1,5 / 126) × 6 × 60 / 0,95 = 4,51 tấn ≈ 4,5 tấn.\n⇒ Có 2 phát biểu đúng (a, e). Chọn B."
+  },
+  {
+    "id": "hsg-bn26-16",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Sản xuất ethyl alcohol từ hạt ngô khô theo sơ đồ: (C₆H₁₀O₅)n → C₆H₁₂O₆ → C₂H₅OH (hiệu suất lần lượt 92% và 81%). Từ 2 tấn hạt ngô (chứa 69% tinh bột) điều chế được V lít cồn 96° (D(C₂H₅OH) = 0,8 g/mL). Giá trị của V là (làm tròn đến hàng đơn vị):",
+    "options": [
+      "A. 1020.",
+      "B. 380.",
+      "C. 760.",
+      "D. 938."
+    ],
+    "answer": "C",
+    "hints": [
+      "Tính m(C₂H₅OH) theo sơ đồ 1 mắt xích tinh bột → 2 C₂H₅OH, rồi chia cho D và độ cồn 0,96."
+    ],
+    "solution": "n(tinh bột) = 2000 × 0,69 / 162 kmol.\nm(C₂H₅OH) = (2000 × 0,69 / 162) × 2 × 46 × 0,92 × 0,81 = 584,02 kg.\nV(C₂H₅OH nguyên chất) = 584,02 / 0,8 = 730,02 L ⇒ V(cồn 96°) = 730,02 / 0,96 = 760,44 L ≈ 760 L. Chọn C."
+  },
+  {
+    "id": "hsg-bn26-17",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho hỗn hợp X gồm Na₂O, NH₄NO₃, NaHCO₃ và Ca(NO₃)₂ (số mol mỗi chất bằng nhau) vào nước dư, đun nóng. Sau khi các phản ứng xảy ra hoàn toàn thu được dung dịch chứa:",
+    "options": [
+      "A. NaNO₃.",
+      "B. NaHCO₃, NaOH, Ca(NO₃)₂, NH₄NO₃.",
+      "C. NaNO₃, Na₂CO₃, NH₄NO₃.",
+      "D. NaNO₃, NaOH."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đặt mỗi chất 1 mol: Na₂O tạo 2 mol OH⁻ và 2 mol Na⁺; tính lượng OH⁻ phản ứng với NH₄⁺ và HCO₃⁻."
+    ],
+    "solution": "Đặt mỗi chất 1 mol ⇒ tổng ion ban đầu: 3 mol Na⁺, 2 mol OH⁻, 1 mol NH₄⁺, 1 mol HCO₃⁻, 1 mol Ca²⁺, 3 mol NO₃⁻.\nPhản ứng hoàn toàn khi đun nóng:\n• NH₄⁺ (1) + OH⁻ (1) → NH₃↑ + H₂O\n• HCO₃⁻ (1) + OH⁻ (1) → CO₃²⁻ (1) + H₂O\n• Ca²⁺ (1) + CO₃²⁻ (1) → CaCO₃↓\nDung dịch còn lại chỉ gồm 3 mol Na⁺ và 3 mol NO₃⁻ ⇒ chỉ chứa NaNO₃. Chọn A."
+  },
+  {
+    "id": "hsg-bn26-18",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho 3 chất X, Y, Z là một trong số H₂O, HBr, HF. Nhiệt độ nóng chảy / nhiệt độ sôi (°C): X (-86,9 / -66,8); Y (-83,6 / 19,5); Z (0 / 100). Phát biểu nào sau đây đúng?",
+    "options": [
+      "A. X là HBr, Y là H₂O, Z là HF.",
+      "B. X là HF, Y là H₂O, Z là HBr.",
+      "C. X là HBr, Y là HF, Z là H₂O.",
+      "D. X là HF, Y là HBr, Z là H₂O."
+    ],
+    "answer": "C",
+    "hints": [
+      "H₂O sôi ở 100°C; HF có liên kết hydrogen nên sôi ở 19,5°C cao hơn HBr (-66,8°C)."
+    ],
+    "solution": "Z có t°nc = 0°C, t°s = 100°C là H₂O; Y có liên kết hydrogen mạnh (t°s = 19,5°C) là HF; X không có liên kết hydrogen (t°s = -66,8°C) là HBr. Chọn C."
+  },
+  {
+    "id": "hsg-bn26-19",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho các chất A, B, C có công thức cấu tạo như hình bên.\nCho các phát biểu sau:\n(a) Các chất A, B, C là đồng phân của nhau.\n(b) Có 2 chất phản ứng được với NaOH trong dung dịch.\n(c) Có 3 chất phản ứng được với NaHCO₃ trong dung dịch.\n(d) Có 1 chất phản ứng với iodine trong môi trường kiềm tạo kết tủa màu vàng.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 1.",
+      "D. 3."
+    ],
+    "answer": "D",
+    "hints": [
+      "Xác định CTPT và nhóm chức của A (o-HO-C₆H₄-COCH₃), B (o-HOCH₂-C₆H₄-CHO), C (o-CH₃-C₆H₄-COOH)."
+    ],
+    "solution": "• (a) Đúng: cả A, B, C đều có CTPT C₈H₈O₂.\n• (b) Đúng: A (phenol) và C (carboxylic acid) tác dụng với NaOH; B không tác dụng.\n• (c) Sai: chỉ có C (carboxylic acid) phản ứng với NaHCO₃.\n• (d) Đúng: chỉ A có nhóm CH₃-CO- nên có phản ứng iodoform tạo kết tủa vàng CHI₃.\n⇒ Có 3 phát biểu đúng (a, b, d). Chọn D.",
+    "image": "images/hsg_bn_q19.webp"
+  },
+  {
+    "id": "hsg-bn26-20",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho các chất: Cl₂, CO₂, MgO, HCl, CH₄, NaNO₃, H₂O. Số chất chứa liên kết cộng hóa trị là:",
+    "options": [
+      "A. 4.",
+      "B. 7.",
+      "C. 5.",
+      "D. 6."
+    ],
+    "answer": "D",
+    "hints": [
+      "Chú ý NaNO₃ là hợp chất ion nhưng trong ion NO₃⁻ có liên kết cộng hóa trị giữa N và O!"
+    ],
+    "solution": "Các chất chứa liên kết cộng hóa trị gồm: Cl₂, CO₂, HCl, CH₄, H₂O và NaNO₃ (trong anion NO₃⁻ có liên kết cộng hóa trị). Chỉ MgO thuần liên kết ion ⇒ có 6 chất. Chọn D."
+  },
+  {
+    "id": "hsg-bn26-21",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho các phát biểu sau:\n(a) Nguyên tắc làm mềm nước cứng là làm giảm nồng độ các cation Mg²⁺ và Ca²⁺.\n(b) Dùng Ca(OH)₂ với lượng vừa đủ có thể làm mất tính cứng tạm thời của nước.\n(c) Dùng Na₂CO₃ dư có thể làm mất tính cứng vĩnh cửu của nước.\n(d) Phương pháp trao đổi ion làm giảm được tính cứng tạm thời nhưng không làm giảm được tính cứng vĩnh cửu.\n(e) Nhựa cationite trao đổi theo phương trình M²⁺ + 2RSO₃X → (RSO₃)₂M + 2X⁺. Dùng 1,50 kg cationite chứa 7,94% S (chỉ ở dạng RSO₃X) loại bỏ được tối đa 1,86 mol M²⁺ (làm tròn đến hàng phần trăm).\nSố phát biểu đúng là:",
+    "options": [
+      "A. 5.",
+      "B. 3.",
+      "C. 4.",
+      "D. 2."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phương pháp trao đổi ion làm mềm được mọi loại nước cứng. Tính n(S) = 1500 × 0,0794 / 32 rồi chia 2."
+    ],
+    "solution": "• (a), (b), (c) Đúng.\n• (d) Sai: phương pháp trao đổi ion làm giảm được cả tính cứng tạm thời và tính cứng vĩnh cửu.\n• (e) Đúng: n(RSO₃X) = n(S) = 1500 × 0,0794 / 32 = 3,7219 mol ⇒ n(M²⁺)max = 3,7219 / 2 = 1,8609 ≈ 1,86 mol.\n⇒ Có 4 phát biểu đúng (a, b, c, e). Chọn C."
+  },
+  {
+    "id": "hsg-bn26-22",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Trong công nghiệp, đồng được tinh chế bằng phương pháp điện phân đồng thô (tạp chất trơ) trong dung dịch CuSO₄/H₂SO₄.\nCho các phát biểu sau:\n(a) Anode là đồng thô.\n(b) Cathode là đồng tinh khiết.\n(c) Tại anode xảy ra quá trình: Cu²⁺(aq) + 2e → Cu(s).\n(d) Kết thúc điện phân, đồng tinh khiết thu được tại cathode.\n(e) Để điện phân xảy ra, nối anode với cực âm và cathode với cực dương của nguồn điện.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": "B",
+    "hints": [
+      "Trong bình điện phân: anode nối cực dương (xảy ra sự oxi hóa Cu → Cu²⁺ + 2e), cathode nối cực âm (xảy ra sự khử Cu²⁺ + 2e → Cu)."
+    ],
+    "solution": "• (a), (b), (d) Đúng.\n• (c) Sai: tại anode xảy ra sự oxi hóa Cu(s) → Cu²⁺(aq) + 2e.\n• (e) Sai: anode nối cực dương, cathode nối cực âm.\n⇒ Có 3 phát biểu đúng (a, b, d). Chọn B."
+  },
+  {
+    "id": "hsg-bn26-23",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Lấy 4,6 lít ethyl alcohol 8° lên men giấm với hiệu suất 30% thu được dung dịch giấm ăn. Biết D(C₂H₅OH) = 0,8 g/mL, D(H₂O) = 1 g/mL (coi V dung dịch bằng tổng V alcohol và V nước). Nồng độ phần trăm của acetic acid trong giấm ăn thu được là a%. Giá trị của a là (làm tròn đến hàng phần trăm):",
+    "options": [
+      "A. 2,55.",
+      "B. 3,27.",
+      "C. 4,06.",
+      "D. 2,51."
+    ],
+    "answer": "D",
+    "hints": [
+      "Nhớ cộng thêm khối lượng O₂ tham gia phản ứng vào m(dung dịch sau phản ứng)!"
+    ],
+    "solution": "V(C₂H₅OH) = 4600 × 0,08 = 368 mL ⇒ m(C₂H₅OH) = 368 × 0,8 = 294,4 g ⇒ n = 6,4 mol.\nV(H₂O) = 4600 × 0,92 = 4232 mL ⇒ m(H₂O) = 4232 g.\nC₂H₅OH + O₂ → CH₃COOH + H₂O (H = 30%):\nn(CH₃COOH) = n(O₂ pư) = 6,4 × 0,3 = 1,92 mol ⇒ m(CH₃COOH) = 115,2 g.\nm(dd sau) = 294,4 + 4232 + 1,92 × 32 = 4587,84 g.\n⇒ C% = 115,2 / 4587,84 × 100% = 2,51%. Chọn D."
+  },
+  {
+    "id": "hsg-bn26-24",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Poly(butylene adipate terephthalate) (PBAT) là vật liệu phân hủy sinh học tổng hợp từ p-HOOC-C₆H₄-COOH, HO-[CH₂]₄-OH và HOOC-[CH₂]₄-COOH.\nCho các phát biểu sau:\n(a) PBAT kém bền trong môi trường base nhưng bền trong môi trường acid.\n(b) Phản ứng tổng hợp PBAT thuộc loại phản ứng trùng hợp.\n(c) Túi nylon làm từ PBAT thân thiện với môi trường hơn túi làm từ LDPE.\n(d) Trong phân tử PBAT có chứa nhóm chức ester.\n(e) Tương tự polyethylene, PBAT thuộc loại chất dẻo.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [
+      "PBAT là polyester (tổng hợp bằng trùng ngưng) nên bị thủy phân trong cả môi trường acid và base."
+    ],
+    "solution": "• (a) Sai: chứa nhóm chức ester nên kém bền trong cả môi trường acid và base.\n• (b) Sai: phản ứng trùng ngưng.\n• (c) Đúng: phân hủy sinh học tốt hơn LDPE.\n• (d) Đúng.\n• (e) Đúng: dùng làm túi nylon, bao bì thực phẩm tương tự LDPE.\n⇒ Có 3 phát biểu đúng (c, d, e). Chọn C."
+  },
+  {
+    "id": "hsg-bn26-25",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho sơ đồ cơ chế giặt rửa của xà phòng và chất giặt rửa như hình bên và các phát biểu sau:\n(a) Các chất CH₃[CH₂]₁₁C₆H₄SO₃Na và CH₃[CH₂]₁₁OSO₃Na là xà phòng.\n(b) Cấu tạo chung của xà phòng và chất giặt rửa phổ biến gồm một phần ưa nước nối với một phần kị nước (gốc hydrocarbon mạch dài).\n(c) Saponin trong quả bồ hòn và bồ kết có khả năng giặt rửa, tạo lớp bọt nhẹ khi tiếp xúc với nước.\n(d) Xà phòng giảm tác dụng giặt rửa trong nước cứng vì tạo kết tủa với Mg²⁺, Ca²⁺.\n(e) Xà phòng, chất giặt rửa làm giảm sức căng bề mặt của nước giúp vật cần giặt dễ thấm ướt.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 5.",
+      "D. 3."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân biệt xà phòng (muối Na/K của acid béo RCOONa) và chất giặt rửa tổng hợp (muối sulfonate, sulfate)."
+    ],
+    "solution": "• (a) Sai: hai chất này là chất giặt rửa tổng hợp, không phải xà phòng.\n• (b), (c), (d), (e) Đúng.\n⇒ Có 4 phát biểu đúng. Chọn A.",
+    "image": "images/hsg_bn_q25.webp"
+  },
+  {
+    "id": "hsg-bn26-26",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho các phát biểu về quá trình tái chế nhôm:\n(a) Việc cắt, băm nhỏ phế liệu nhôm giúp quá trình nung chảy xảy ra nhanh hơn.\n(b) So với tách Al từ quặng bauxite, tái chế nhôm tiết kiệm tài nguyên, năng lượng và bảo vệ môi trường.\n(c) Hiện nay trên thế giới, nhôm được tái chế nhiều hơn sắt (dưới dạng thép).\n(d) Nhôm có thể tái chế nhiều lần mà không mất đi các tính chất vốn có.\n(e) Trong quá trình tái chế nhôm có xảy ra sự nóng chảy và đông đặc.\nSố phát biểu đúng là:",
+    "options": [
+      "A. 3.",
+      "B. 2.",
+      "C. 4.",
+      "D. 5."
+    ],
+    "answer": "C",
+    "hints": [
+      "Kim loại được tái chế với sản lượng lớn nhất trên thế giới là sắt/thép."
+    ],
+    "solution": "• (a), (b), (d), (e) Đúng.\n• (c) Sai: trên thế giới, sắt (thép) có sản lượng tái chế lớn hơn nhôm rất nhiều.\n⇒ Có 4 phát biểu đúng. Chọn C."
+  },
+  {
+    "id": "hsg-bn26-27",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Phát biểu nào sau đây không đúng?",
+    "options": [
+      "A. Trong phân tử methylamine, nguyên tử nitrogen có số oxi hóa là -3.",
+      "B. Glutamic acid có tính chất lưỡng tính.",
+      "C. Protein bị đông tụ khi được đun nóng.",
+      "D. Dung dịch aniline làm quỳ tím chuyển sang màu xanh."
+    ],
+    "answer": "D",
+    "hints": [
+      "Aniline có tính base rất yếu (yếu hơn NH₃) nên không làm đổi màu quỳ tím."
+    ],
+    "solution": "Aniline (C₆H₅NH₂) có tính base rất yếu, không làm quỳ tím đổi màu ⇒ D sai. Chọn D."
+  },
+  {
+    "id": "hsg-bn26-28",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Hợp chất hữu cơ X (methyl anthranilate) có công thức cấu tạo như hình bên.\nCho các phát biểu sau:\n(a) Phân tử khối của X bằng 151.\n(b) X phản ứng với NaOH trong dung dịch theo tỉ lệ mol tương ứng là 1 : 2.\n(c) X phản ứng với HCl trong dung dịch tạo ra muối.\n(d) Cho 1,51 gam X vào 200 mL dung dịch NaOH 0,10 M đun nóng thu được dung dịch Y. Cho HCl dư vào Y thu được dung dịch Z chứa m gam muối. Giá trị của m là 2,54 (làm tròn đến hàng phần trăm).\nSố phát biểu đúng là:",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": "C",
+    "hints": [
+      "X là o-H₂N-C₆H₄-COOCH₃ (C₈H₉NO₂). Khi cho HCl dư vào Y, cả nhóm -NH₂ lẫn -COONa và NaOH dư đều phản ứng!"
+    ],
+    "solution": "• (a) Đúng: C₈H₉NO₂ có M = 151.\n• (b) Sai: X là ester của alcohol (CH₃OH) nên phản ứng với NaOH theo tỉ lệ 1 : 1.\n• (c) Đúng: có nhóm -NH₂ nên tạo muối với HCl.\n• (d) Sai: n(X) = 0,01 mol, n(NaOH) = 0,02 mol ⇒ Y gồm 0,01 mol H₂N-C₆H₄-COONa và 0,01 mol NaOH dư. Khi thêm HCl dư, thu được 0,01 mol ClH₃N-C₆H₄-COOH (M = 173,5) và 0,02 mol NaCl (58,5) ⇒ m = 1,735 + 1,17 = 2,905 g ≠ 2,54 g.\n⇒ Có 2 phát biểu đúng (a, c). Chọn C.",
+    "image": "images/hsg_bn_q28.webp"
+  },
+  {
+    "id": "hsg-bn26-29",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Trong bộ chuyển đổi xúc tác ở ống xả động cơ, phản ứng nào sau đây KHÔNG chuyển hóa được hoàn toàn các chất ô nhiễm, chất độc hại trong khí thải thành những chất ít gây hại hơn?",
+    "options": [
+      "A. CO + O₂ → CO₂.",
+      "B. CₐH_b + NOₓ → H₂O + CO + N₂.",
+      "C. CₐH_b + NOₓ → H₂O + CO₂ + N₂.",
+      "D. CO + NOₓ → CO₂ + N₂."
+    ],
+    "answer": "B",
+    "hints": [
+      "Khí CO là khí rất độc, không phải chất ít gây hại."
+    ],
+    "solution": "Phản ứng B tạo ra khí CO rất độc, chưa chuyển hóa hoàn toàn thành CO₂ ít hại hơn. Chọn B."
+  },
+  {
+    "id": "hsg-bn26-30",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Phương pháp Solvay sản xuất NaHCO₃ và Na₂CO₃ được minh họa theo sơ đồ bên.\nCho các phát biểu sau:\n(a) Phương pháp kết tinh đã được áp dụng khi tách NaHCO₃ từ dung dịch ở tháp carbonate hóa (2).\n(b) Sử dụng CaO (từ quá trình nung đá vôi (1)) và NH₄Cl (từ tháp (2)) để tái tạo NH₃.\n(c) Trong thực tế sản xuất, người ta sử dụng BaCO₃ thay cho CaCO₃ ở (1).\n(d) Nếu dùng 1170 kg NaCl (không tạp chất) với hiệu suất cả quá trình 80% thì thu được 848 kg Na₂CO₃ (làm tròn đến hàng đơn vị).\nSố phát biểu đúng là:",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 1.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [
+      "Kiểm tra tỉ lệ 2NaCl → Na₂CO₃: n(NaCl) = 1170 / 58,5 = 20 kmol."
+    ],
+    "solution": "• (a) Đúng: NaHCO₃ ít tan nên kết tinh tách khỏi dung dịch.\n• (b) Đúng: CaO + H₂O → Ca(OH)₂; Ca(OH)₂ + 2NH₄Cl → CaCl₂ + 2NH₃ + 2H₂O.\n• (c) Sai: BaCO₃ đắt và khó nhiệt phân hơn CaCO₃ rất nhiều.\n• (d) Đúng: n(NaCl) = 1170 / 58,5 = 20 kmol ⇒ m(Na₂CO₃) = (20 / 2) × 106 × 0,80 = 848 kg.\n⇒ Có 3 phát biểu đúng (a, b, d). Chọn B.",
+    "image": "images/hsg_bn_q30.webp"
+  },
+  {
+    "id": "hsg-bn26-31",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Khi cho cao su thiên nhiên tác dụng với lưu huỳnh thu được cao su lưu hóa có các cầu nối disulfide (-S-S-) liên kết các chuỗi polymer tạo mạng lưới không gian như hình vẽ.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong một loại cao su lưu hóa có 2,0% sulfur về khối lượng (giả thiết S thay thế H ở nhóm methylene), trung bình cứ 64 mắt xích isoprene sẽ có một cầu disulfide (-S-S-) (làm tròn đến hàng đơn vị).",
+        "ans": false,
+        "trap": "Giải 64 / (68n + 62) = 0,02 ra n ≈ 46, không phải 64."
+      },
+      {
+        "label": "b",
+        "text": "Cao su thiên nhiên tan trong dung môi xăng tốt hơn cao su lưu hóa.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng lưu hóa cao su thiên nhiên thuộc loại phản ứng giữ nguyên mạch polymer.",
+        "ans": false,
+        "trap": "Là phản ứng tăng mạch (tạo cầu nối mạng không gian), không phải giữ nguyên mạch."
+      },
+      {
+        "label": "d",
+        "text": "Khi trùng hợp isoprene có chất xúc tác, ở nhiệt độ và áp suất thích hợp thì thu được cao su thiên nhiên.",
+        "ans": false,
+        "trap": "Trùng hợp isoprene tạo cao su isoprene (tổng hợp), không phải cao su thiên nhiên."
+      }
+    ],
+    "hints": [
+      "Thiết lập phương trình %S cho công thức (C₅H₈)n - 2H + 2S: 64 / (68n - 2 + 64) = 0,02."
+    ],
+    "solution": "• a) Sai: 64 / (68n + 62) = 0,02 ⇒ 68n + 62 = 3200 ⇒ n = 46,15 ≈ 46 mắt xích (không phải 64).\n• b) Đúng: cao su lưu hóa có cấu trúc mạng không gian nên khó tan hơn cao su thiên nhiên.\n• c) Sai: phản ứng lưu hóa là phản ứng tăng mạch polymer (tạo mạng không gian).\n• d) Sai: thu được cao su isoprene (tổng hợp), còn cao su thiên nhiên lấy từ mủ cây cao su.",
+    "image": "images/hsg_bn_tf1.webp"
+  },
+  {
+    "id": "hsg-bn26-32",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho carbohydrate X có cấu tạo như hình bên.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Hỗn hợp Y gồm cellulose trinitrate và cellulose dinitrate có %m(N) = 13,37% thì %m(O) = 58,72% (làm tròn đến hàng phần trăm).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Công thức phân tử của X là C₆H₁₀O₅.",
+        "ans": false,
+        "trap": "Phải là (C₆H₁₀O₅)n."
+      },
+      {
+        "label": "c",
+        "text": "Trong mỗi mắt xích của X có 3 nhóm -OH.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Carbohydrate X thuộc loại polysaccharide.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Cellulose trinitrate C₆H₇O₂(ONO₂)₃ (M=297, 3N, 11O) và dinitrate C₆H₇O₂(OH)(ONO₂)₂ (M=252, 2N, 9O)."
+    ],
+    "solution": "• a) Đúng: Đặt x mol trinitrate (M=297, 42g N, 176g O) và (1-x) mol dinitrate (M=252, 28g N, 144g O). Từ (42x + 28(1-x)) / (297x + 252(1-x)) = 0,1337 ⇒ x = 0,7130 ⇒ %O = (176x + 144(1-x)) / (297x + 252(1-x)) × 100% = 58,72%.\n• b) Sai: công thức phân tử của cellulose là (C₆H₁₀O₅)n.\n• c) Đúng.\n• d) Đúng.",
+    "image": "images/hsg_bn_tf2.webp"
+  },
+  {
+    "id": "hsg-bn26-33",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Trong một dự án STEM, học sinh kiểm chứng giả thuyết: 'Có thể tách được tinh dầu vỏ bưởi (chứa các terpene (C₅H₈)n, n ≥ 2) bằng phương pháp chưng cất lôi cuốn hơi nước ở khoảng nhiệt độ sôi của nước' theo mô hình hình bên: cho vỏ bưởi cắt nhỏ vào bình (4), nước làm mát vào cửa dưới (6) ra cửa trên (7), đun sôi nước ở bình (2) dẫn hơi (3) qua bình (4), thu hỗn hợp ngưng tụ (8) vào bình tách (9).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở bước 2, cho dòng nước làm mát chảy ngược chiều dòng hơi nước nóng giúp hơi ngưng tụ hiệu quả.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Từ kết quả thí nghiệm có thể kết luận giả thuyết của nhóm học sinh đưa ra là đúng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Hơi nước làm tinh dầu bay hơi chứng tỏ các chất trong tinh dầu đều có nhiệt độ sôi thấp hơn nhiệt độ sôi của nước.",
+        "ans": false,
+        "trap": "Tinh dầu vỏ bưởi (limonene ~176°C) có t°s cao hơn nước, nhưng hỗn hợp không tan sôi ở nhiệt độ thấp hơn t°s của mỗi chất (P_tổng = P_H2O + P_tinh dầu = P_kq)."
+      },
+      {
+        "label": "d",
+        "text": "Trong bình tách (9), lớp tinh dầu ở phía trên chứng tỏ khối lượng riêng của tinh dầu nhỏ hơn nước.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Nhớ nguyên lý chưng cất lôi cuốn hơi nước: giúp chưng cất các chất sôi cao ở nhiệt độ thấp hơn 100°C."
+    ],
+    "solution": "• a) Đúng: nguyên tắc trao đổi nhiệt ngược chiều.\n• b) Đúng: thu được lớp tinh dầu tách ra ở bình (9).\n• c) Sai: thành phần chính tinh dầu bưởi (như limonene, t°s ≈ 176°C) có nhiệt độ sôi cao hơn nước; nhờ chưng cất lôi cuốn hơi nước mà chúng bay hơi ở nhiệt độ dưới 100°C.\n• d) Đúng: chất lỏng nhẹ hơn và không tan sẽ nổi lên trên.",
+    "image": "images/hsg_bn_tf3.webp"
+  },
+  {
+    "id": "hsg-bn26-34",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Sulfuric acid được sản xuất bằng phương pháp tiếp xúc từ quặng pyrite qua 3 giai đoạn:\n(1) 4FeS₂(s) + 11O₂(g) → 2Fe₂O₃(s) + 8SO₂(g)\n(2) 2SO₂(g) + O₂(g) ⇌ 2SO₃(g) (450°C, 1-2 bar, V₂O₅)\n(3) H₂SO₄(aq) + nSO₃(g) → H₂SO₄.nSO₃ (oleum)\n(4) H₂SO₄.nSO₃(l) + nH₂O(l) → (n+1)H₂SO₄(aq).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Hòa tan 15,48 gam oleum Y (H₂SO₄.2SO₃) vào nước thành 500 mL dung dịch Z. Chuẩn độ 10,0 mL dung dịch Z bằng NaOH 0,5 M cần 7,2 mL (làm tròn đến hàng phần mười).",
+        "ans": false,
+        "trap": "H₂SO₄ là acid 2 nấc (n(NaOH) = 2 n(H₂SO₄)) ⇒ V(NaOH) = 14,4 mL, không phải 7,2 mL."
+      },
+      {
+        "label": "b",
+        "text": "Trong các phản ứng (1), (2), (3), (4) có 3 phản ứng oxi hóa - khử.",
+        "ans": false,
+        "trap": "Chỉ có (1) và (2) là phản ứng oxi hóa - khử."
+      },
+      {
+        "label": "c",
+        "text": "Ở giai đoạn 3, dùng nước hấp thụ trực tiếp SO₃ sẽ đạt hiệu quả kinh tế cao hơn dùng H₂SO₄ đặc.",
+        "ans": false,
+        "trap": "Hấp thụ trực tiếp bằng nước tạo sương mù H₂SO₄ rất khó ngưng tụ và ăn mòn thiết bị."
+      },
+      {
+        "label": "d",
+        "text": "Hấp thụ hết 50 kg SO₃ bằng 150 kg dung dịch H₂SO₄ 98% thu được oleum X thì %m(SO₃) trong X là 25,38% (làm tròn đến hàng phần trăm).",
+        "ans": false,
+        "trap": "3 kg H₂O trong H₂SO₄ 98% phản ứng hết với 13,33 kg SO₃ ⇒ còn 36,67 kg SO₃ tự do ⇒ 18,33%."
+      }
+    ],
+    "hints": [
+      "Tính kỹ số mol H₂SO₄ (2 nấc!) ở ý a và lượng H₂O tiêu thụ SO₃ trong 150 kg H₂SO₄ 98% ở ý d."
+    ],
+    "solution": "• a) Sai: n(Y) = 15,48 / 258 = 0,06 mol ⇒ n(H₂SO₄) = 0,18 mol (trong 500 mL). Trong 10 mL có 0,0036 mol H₂SO₄ ⇒ n(NaOH) = 0,0072 mol ⇒ V = 14,4 mL.\n• b) Sai: chỉ có 2 phản ứng oxi hóa - khử là (1) và (2).\n• c) Sai: dùng nước trực tiếp tạo mù acid gây thất thoát và ăn mòn.\n• d) Sai: trong 150 kg H₂SO₄ 98% có 3 kg H₂O ⇒ n(H₂O) = 3/18 kmol tiêu thụ (3/18)×80 = 13,333 kg SO₃ ⇒ m(SO₃ còn) = 50 - 13,333 = 36,667 kg ⇒ %m(SO₃) = 36,667 / 200 × 100% = 18,33%."
+  },
+  {
+    "id": "hsg-bn26-35",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Một pin Galvani Cu - Ag được thiết lập ở điều kiện chuẩn theo sơ đồ hình bên với cầu muối chứa NH₄NO₃. Khi pin hoạt động:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng xảy ra trong pin là: Cu(s) + Ag⁺(aq) → Cu⁺(aq) + Ag(s).",
+        "ans": false,
+        "trap": "Phản ứng đúng là Cu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s)."
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng hóa học diễn ra trong pin giải phóng năng lượng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Có dòng electron di chuyển qua dây dẫn từ điện cực Cu sang điện cực Ag.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Ion NH₄⁺ trong cầu muối di chuyển về dung dịch bên anode, còn ion NO₃⁻ di chuyển về dung dịch bên cathode.",
+        "ans": false,
+        "trap": "Cation (NH₄⁺) di chuyển về cathode, anion (NO₃⁻) di chuyển về anode."
+      }
+    ],
+    "hints": [
+      "Trong pin Galvani Cu-Ag: Cu là anode (-), Ag là cathode (+). Cation cầu muối về cathode, anion về anode."
+    ],
+    "solution": "• a) Sai: tạo ion Cu²⁺, không phải Cu⁺ (Cu + 2Ag⁺ → Cu²⁺ + 2Ag).\n• b) Đúng: pin điện chuyển hóa năng lượng phản ứng hóa học tự diễn biến thành điện năng.\n• c) Đúng: electron đi từ anode (Cu) sang cathode (Ag).\n• d) Sai: NH₄⁺ di chuyển về cathode (Ag) và NO₃⁻ di chuyển về anode (Cu) để trung hòa điện tích.",
+    "image": "images/hsg_bn_tf5.webp"
+  },
+  {
+    "id": "hsg-bn26-36",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Để bảo vệ các công trình cầu cảng, đường ống dẫn dầu bằng thép, người ta sử dụng phương pháp 'bảo vệ cathode bằng dòng điện ngoài': nối vật cần bảo vệ với một cực của nguồn điện một chiều, cực còn lại nối với điện cực trơ (than chì hoặc titanium phủ oxide kim loại).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong phương pháp này, cực dương của nguồn điện một chiều phải được nối với các vật bằng thép (vật cần bảo vệ).",
+        "ans": false,
+        "trap": "Vật cần bảo vệ phải đóng vai trò cathode nên nối với cực ÂM của nguồn điện."
+      },
+      {
+        "label": "b",
+        "text": "Trong quá trình ăn mòn các vật bằng thép thì sắt (iron) đóng vai trò là cathode.",
+        "ans": false,
+        "trap": "Khi thép bị ăn mòn điện hóa, Fe bị oxi hóa nên đóng vai trò anode."
+      },
+      {
+        "label": "c",
+        "text": "So với phương pháp anode hi sinh, phương pháp này không tiêu tốn kim loại hi sinh nhưng chi phí vận hành cao hơn do tiêu thụ điện năng và lắp đặt phức tạp hơn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Sau một thời gian bị ăn mòn, trên bề mặt thép có lớp gỉ màu nâu đỏ có thành phần chủ yếu là FeO.nH₂O.",
+        "ans": false,
+        "trap": "Gỉ sắt màu nâu đỏ có thành phần chủ yếu là Fe₂O₃.nH₂O."
+      }
+    ],
+    "hints": [
+      "Phân biệt vai trò anode/cathode khi bị ăn mòn vs khi được bảo vệ cathode."
+    ],
+    "solution": "• a) Sai: vật cần bảo vệ (cathode) phải nối với cực âm của nguồn điện một chiều.\n• b) Sai: khi thép bị ăn mòn, Fe là anode (bị oxi hóa thành Fe²⁺).\n• c) Đúng.\n• d) Sai: gỉ sắt màu nâu đỏ có thành phần chủ yếu là Fe₂O₃.nH₂O."
+  },
+  {
+    "id": "hsg-bn26-37",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Alcohol đa chức X (M = 92) có %C = 39,13%, %H = 8,70%, %O = 52,17%. Cho X tác dụng với acetic acid (H₂SO₄ đặc, đun nóng) thu được hỗn hợp sản phẩm hữu cơ, trong đó có chất Y chứa 45,45% oxygen về khối lượng.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Y có 2 công thức cấu tạo thỏa mãn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Công thức phân tử của X là C₃H₈O₃.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "X có tên thay thế là glycerol.",
+        "ans": false,
+        "trap": "Tên thay thế của glycerol là propane-1,2,3-triol."
+      },
+      {
+        "label": "d",
+        "text": "Trong phân tử Y có 23 liên kết σ (xích ma).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Tìm CTPT X (C₃H₈O₃), kiểm tra %O của mono-, di-, tri-acetate của glycerol. Với phân tử mạch hở, số liên kết σ = tổng số nguyên tử - 1."
+    ],
+    "solution": "• b) Đúng: X có C = 92×0,3913/12 = 3; H = 92×0,087/1 = 8; O = 92×0,5217/16 = 3 ⇒ C₃H₈O₃ (glycerol).\n• a) Đúng: diacetate C₃H₅(OH)(OOCCH₃)₂ = C₇H₁₂O₅ (M = 176) có %O = 80/176 × 100% = 45,45%. Có 2 đồng phân cấu tạo: 1,2-diacetate và 1,3-diacetate.\n• c) Sai: glycerol là tên thông thường; tên thay thế là propane-1,2,3-triol.\n• d) Đúng: C₇H₁₂O₅ mạch hở có tổng số nguyên tử = 7 + 12 + 5 = 24 ⇒ số liên kết σ = 24 - 1 = 23."
+  },
+  {
+    "id": "hsg-bn26-38",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Men răng Ca₅(PO₄)₃OH được tạo thành theo cân bằng (1): 5Ca²⁺ + 3PO₄³⁻ + OH⁻ ⇌ Ca₅(PO₄)₃OH. Khi đánh răng bằng kem chứa F⁻ xảy ra cân bằng (2): 5Ca²⁺ + 3PO₄³⁻ + F⁻ ⇌ Ca₅(PO₄)₃F (thay thế một phần men răng giúp bảo vệ răng tốt hơn).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu cân bằng (1) có hằng số Kc1 và cân bằng (2) có hằng số Kc2 thì Kc1 nhỏ hơn Kc2.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng (1) là phản ứng thuận nghịch.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Thói quen 'ăn trầu' không tốt cho quá trình hình thành men răng.",
+        "ans": false,
+        "trap": "Trầu có vôi tôi Ca(OH)₂ cung cấp Ca²⁺ và OH⁻, đẩy cân bằng (1) theo chiều thuận tạo men răng."
+      },
+      {
+        "label": "d",
+        "text": "Vệ sinh răng miệng hợp lí và hạn chế ăn đồ nhiều đường giúp bảo vệ sức khỏe răng miệng.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Ca₅(PO₄)₃F ít tan và bền hơn Ca₅(PO₄)₃OH nên cân bằng (2) ưu tiên tạo chất rắn hơn (Kc2 > Kc1). Vôi ăn trầu chứa Ca(OH)₂."
+    ],
+    "solution": "• a) Đúng: Ca₅(PO₄)₃F bền hơn, ít tan hơn ⇒ Kc2 > Kc1.\n• b) Đúng.\n• c) Sai: ăn trầu có vôi tôi Ca(OH)₂ bổ sung ion Ca²⁺ và OH⁻ làm cân bằng (1) chuyển dịch theo chiều thuận (tạo men răng).\n• d) Đúng."
+  },
+  {
+    "id": "hsg-bn26-39",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Phân NPK được trộn từ NH₄NO₃, (NH₄)₂HPO₄, KCl và phụ gia trơ. Bón cho 1 cây cà phê qua 3 thời kì: (1) Bón thúc ra hoa: 0,5 kg NPK 10.12.5; (2) Bón đậu quả: 0,7 kg NPK 12.8.2; (3) Bón thúc quả lớn: 0,6 kg NPK 16.16.16.\nCho các phát biểu:\n(1) Tổng khối lượng N cung cấp cho mỗi cây trong cả 3 thời kì là 0,23 kg (làm tròn hàng phần trăm).\n(2) Thời kì cung cấp P nhiều nhất là thời kì bón đậu quả.\n(3) Khối lượng muối KCl ở thời kì bón thúc quả lớn là 0,096 kg (làm tròn hàng phần nghìn).\n(4) Khối lượng muối NH₄NO₃ ở thời kì bón thúc ra hoa là 0,075 kg (làm tròn hàng phần nghìn).\nCác phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 12; 234).",
+    "answer": "14",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Đừng nhầm khối lượng K₂O (0,096 kg) với khối lượng KCl (0,152 kg)!"
+    ],
+    "hints": [
+      "Tính m(N), m(P₂O₅), m(KCl) từ K₂O, và chú ý (NH₄)₂HPO₄ cũng cung cấp N!"
+    ],
+    "solution": "• (1) Đúng: m(N) = 0,5×0,10 + 0,7×0,12 + 0,6×0,16 = 0,05 + 0,084 + 0,096 = 0,23 kg.\n• (2) Sai: m(P₂O₅) ở 3 kì lần lượt là 0,06; 0,056; 0,096 kg ⇒ kì 3 nhiều nhất.\n• (3) Sai: m(K₂O) = 0,6×0,16 = 0,096 kg ⇒ m(KCl) = (0,096 / 94) × 2 × 74,5 = 0,152 kg.\n• (4) Đúng: ở kì 1, m(P₂O₅) = 0,06 kg ⇒ n((NH₄)₂HPO₄) = (0,06/142)×2 ⇒ m(N trong DAP) = n×28 = 0,02366 kg ⇒ m(N trong NH₄NO₃) = 0,05 - 0,02366 = 0,02634 kg ⇒ m(NH₄NO₃) = 0,02634 × 80 / 28 = 0,0753 ≈ 0,075 kg.\n⇒ Đáp số: 14."
+  },
+  {
+    "id": "hsg-bn26-40",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Cho hằng số phân li acid Ka ở 25°C: Phenol (1,0×10⁻¹⁰); 2,4-dinitrophenol (1,1×10⁻⁴); Picric acid (0,4); Formic acid (1,8×10⁻⁴); Acetic acid (1,8×10⁻⁵); H₂CO₃ (Ka1 = 5,0×10⁻⁷, Ka2 = 5,0×10⁻¹¹).\nCho các phát biểu:\n(1) Sục CO₂ vào dung dịch sodium phenolate thấy dung dịch bị vẩn đục.\n(2) Cho picric acid (dư) vào dung dịch Na₂CO₃ thấy có bọt khí thoát ra.\n(3) Cho quỳ tím vào dung dịch 2,4-dinitrophenol 0,1 M thấy quỳ tím chuyển sang màu đỏ.\n(4) Lực acid của acetic acid mạnh hơn formic acid.\n(5) Trong các chất trên, picric acid có lực acid yếu nhất.\nCác phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn).",
+    "answer": "123",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Ka càng lớn thì lực acid càng mạnh; 2,4-dinitrophenol 0,1 M có [H⁺] ≈ √(0,1×1,1×10⁻⁴) ≈ 3,3×10⁻³ M ⇒ pH ≈ 2,48 làm quỳ hóa đỏ."
+    ],
+    "hints": [
+      "So sánh trực tiếp giá trị Ka của các acid."
+    ],
+    "solution": "• (1) Đúng: Ka1(H₂CO₃) > Ka(phenol) > Ka2(H₂CO₃) ⇒ tạo kết tủa/vẩn đục phenol và NaHCO₃.\n• (2) Đúng: Ka(picric acid) = 0,4 >> Ka1(H₂CO₃) ⇒ giải phóng khí CO₂.\n• (3) Đúng: pH ≈ -lg√(0,1 × 1,1×10⁻⁴) ≈ 2,48 ⇒ quỳ tím chuyển đỏ.\n• (4) Sai: Ka(CH₃COOH) < Ka(HCOOH).\n• (5) Sai: picric acid có Ka = 0,4 lớn nhất ⇒ mạnh nhất.\n⇒ Đáp số: 123."
+  },
+  {
+    "id": "hsg-bn26-41",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Nước thải chứa 192 mg/L ion NH₄⁺ cần xử lí về 5 mg/L bằng phương pháp Anammox gồm 2 giai đoạn:\n• Giai đoạn 1 (dùng NaHCO₃ dư 10%): NH₄⁺ + O₂ + HCO₃⁻ → NO₂⁻ + CO₂ + H₂O (chưa cân bằng)\n• Giai đoạn 2: NH₄⁺ + NO₂⁻ → N₂ + H₂O (chưa cân bằng)\nCác phản ứng xảy ra hoàn toàn. Khối lượng (kg) NaHCO₃ tối thiểu cần dùng để xử lí 750 m³ nước thải trên là bao nhiêu? (Làm tròn đến hàng đơn vị).",
+    "answer": "720",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Cân bằng đúng giai đoạn 1: 2NH₄⁺ + 3O₂ + 4HCO₃⁻ → 2NO₂⁻ + 4CO₂ + 6H₂O ⇒ tỉ lệ tổng n(HCO₃⁻) : n(NH₄⁺ tổng) = 1 : 1!"
+    ],
+    "hints": [
+      "Cân bằng điện tích giai đoạn 1 để tìm đúng hệ số HCO₃⁻, rồi cộng 2 giai đoạn lại."
+    ],
+    "solution": "Cân bằng:\n• GĐ1: NH₄⁺ + 1,5O₂ + 2HCO₃⁻ → NO₂⁻ + 2CO₂ + 3H₂O\n• GĐ2: NH₄⁺ + NO₂⁻ → N₂ + 2H₂O\nCộng 2 giai đoạn: 2NH₄⁺ + 1,5O₂ + 2HCO₃⁻ → N₂ + 2CO₂ + 5H₂O ⇒ n(HCO₃⁻ phản ứng) = n(NH₄⁺ cần xử lí).\nKhối lượng NH₄⁺ cần xử lí trong 750 m³ (750000 L): m = (192 - 5) × 750 = 140250 g ⇒ n(NH₄⁺) = 140250 / 18 = 7791,67 mol.\nDùng NaHCO₃ dư 10% ⇒ m(NaHCO₃) = 7791,67 × 84 × 1,10 / 1000 = 719,95 kg ≈ 720 kg."
+  },
+  {
+    "id": "hsg-bn26-42",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Dựa vào đồ thị độ tan của NaCl và KCl theo nhiệt độ như hình bên, tiến hành tách KCl từ quặng sylvinite:\n• Bước 1: Hòa tan lượng dư quặng vào 1200 gam nước ở 100°C, lọc bỏ phần không tan thu được dung dịch bão hòa X.\n• Bước 2: Làm lạnh X xuống 10°C (lượng nước không đổi) tách ra m₁ gam chất rắn Y.\n• Bước 3: Cho m₁ gam Y vào 150 gam H₂O ở 20°C, khuấy đều thu được m₂ gam chất rắn Z.\nGiá trị của m₂ là bao nhiêu? (Làm tròn đến hàng đơn vị).",
+    "answer": "243",
+    "tolerance": 1,
+    "unit": "gam",
+    "traps": [
+      "Đọc đúng độ tan trên đồ thị: 100°C (KCl 56,6; NaCl 39,1); 10°C (KCl 32; NaCl 35,7); 20°C (KCl 34,7; NaCl 35,8)."
+    ],
+    "hints": [
+      "Tính riêng khối lượng KCl và NaCl kết tinh ở bước 2, rồi trừ đi lượng tan tối đa trong 150 g H₂O ở 20°C."
+    ],
+    "solution": "Từ đồ thị độ tan (g/100g H₂O):\n• 100°C: S(KCl) = 56,6; S(NaCl) = 39,1.\n• 10°C: S(KCl) = 32,0; S(NaCl) = 35,7.\n• 20°C: S(KCl) = 34,7; S(NaCl) = 35,8.\nBước 2 (1200 g H₂O = 12 × 100 g):\n• m(KCl trong Y) = 12 × (56,6 - 32,0) = 295,2 g.\n• m(NaCl trong Y) = 12 × (39,1 - 35,7) = 40,8 g.\nBước 3 (150 g H₂O ở 20°C hòa tan tối đa 1,5 × 34,7 = 52,05 g KCl và 1,5 × 35,8 = 53,7 g NaCl):\n• NaCl (40,8 g < 53,7 g) tan hoàn toàn.\n• KCl còn lại không tan: m₂ = 295,2 - 52,05 = 243,15 g ≈ 243 g.",
+    "image": "images/hsg_bn_sa4.webp"
+  },
+  {
+    "id": "hsg-bn26-43",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Chỉ số acid là số mg KOH cần thiết để trung hòa acid béo tự do trong 1 gam chất béo (dầu ăn dùng làm thực phẩm khi chỉ số acid ≤ 2). Hòa tan 1,5 gam dầu ăn X vào 20 mL dung môi ethanol-ether, chuẩn độ bằng NaOH 0,05 M hết trung bình 2,2 mL.\nCho các phát biểu:\n(1) Chỉ số acid của dầu ăn X là 2,9 (làm tròn hàng phần mười).\n(2) Dầu ăn X phù hợp để sử dụng làm thực phẩm.\n(3) Ở bước chuẩn độ có thể thay NaOH bằng NaCl.\n(4) Trong công nghiệp dầu ăn X được lên men để điều chế ethanol.\nCác phát biểu KHÔNG ĐÚNG gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn).",
+    "answer": "1234",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Bẫy cực hay ở (1): chuẩn độ bằng NaOH nhưng chỉ số acid phải quy ra mg KOH (M = 56, không phải 40)!"
+    ],
+    "hints": [
+      "Tính chỉ số acid = n(NaOH) × 56 × 1000 / m(dầu ăn)."
+    ],
+    "solution": "• n(acid béo) = n(NaOH) = 0,0022 × 0,05 = 1,1×10⁻⁴ mol.\n• Chỉ số acid = (1,1×10⁻⁴ × 56 × 1000) / 1,5 = 4,11 (nếu nhầm M = 40 của NaOH mới ra 2,93) ⇒ (1) Sai.\n• (2) Sai: 4,11 > 2 nên không phù hợp làm thực phẩm.\n• (3) Sai: NaCl không trung hòa được acid béo.\n• (4) Sai: ethanol điều chế bằng lên men tinh bột/đường, không lên men dầu ăn.\n⇒ Cả 4 phát biểu đều không đúng: 1234."
+  },
+  {
+    "id": "hsg-bn26-44",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+    "stem": "Chất T (C₂₈H₃₈O₁₉) được tạo ra từ phản ứng ester hóa saccharose với acetic anhydride (CH₃CO)₂O, dùng làm phụ gia thực phẩm và chất chống cắn móng tay do vị rất đắng.\nCho các phát biểu:\n(1) T không độc nên được sử dụng làm chất phụ gia thực phẩm.\n(2) T hòa tan được Cu(OH)₂ trong môi trường kiềm ở điều kiện thường tạo dung dịch xanh lam.\n(3) 1 mol T phản ứng tối đa với 6 mol NaOH trong dung dịch.\n(4) Cho 10,0 gam saccharose phản ứng với 30 mL (CH₃CO)₂O (D = 1,08 g/mL), hiệu suất 75%, thu được 20,2 gam T (làm tròn hàng phần mười).\nCác phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn).",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "C₂₈H₃₈O₁₉ là saccharose octaacetate (8 nhóm -OH đã ester hóa hết!). Kiểm tra chất hết - chất dư giữa saccharose và (CH₃CO)₂O."
+    ],
+    "hints": [
+      "C₁₂H₁₄O₃(OH)₈ + 8(CH₃CO)₂O → C₁₂H₁₄O₃(OOCCH₃)₈ + 8CH₃COOH."
+    ],
+    "solution": "• (1) Đúng (theo dữ kiện đề bài).\n• (2) Sai: cả 8 nhóm -OH đều đã bị ester hóa thành -OOCCH₃ nên không còn nhóm -OH kề nhau.\n• (3) Sai: 1 mol T có 8 nhóm ester nên phản ứng tối đa với 8 mol NaOH.\n• (4) Sai: n(saccharose) = 10/342 = 0,02924 mol; n((CH₃CO)₂O) = 30×1,08/102 = 0,3176 mol > 8 × 0,02924 ⇒ tính theo saccharose: m(T) = 0,02924 × 678 × 0,75 = 14,87 g ≠ 20,2 g.\n⇒ Chỉ có phát biểu 1 đúng. Đáp số: 1."
+  }
+]

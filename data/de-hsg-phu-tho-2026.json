@@ -1,0 +1,970 @@
+[
+  {
+    "id": "pt-q01",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho chuỗi chuyển hóa: $\\text{N}_2 \\xrightarrow{\\text{O}_2} \\text{NO} \\xrightarrow{\\text{O}_2} \\text{NO}_2 \\xrightarrow{\\text{O}_2+\\text{H}_2\\text{O}} \\text{HNO}_3 \\xrightarrow{\\text{CaCO}_3} \\text{Ca(NO}_3)_2$. Số quá trình nitrogen thay đổi số oxi hóa là:",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>3 quá trình đầu thay đổi số oxi hóa của N ($0 \\rightarrow +2 \\rightarrow +4 \\rightarrow +5$); bước cuối không đổi. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "pt-q02",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Xét hai phản ứng: (1) $\\text{C}_6\\text{H}_{12}\\text{O}_6 \\rightarrow 2\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{CO}_2$; (2) $\\text{C}_2\\text{H}_5\\text{OH} + \\text{O}_2 \\rightarrow \\text{CH}_3\\text{COOH} + \\text{H}_2\\text{O}$. Cho các phát biểu:<br>(a) Glucose vừa là chất oxi hóa vừa là chất khử.<br>(b) Ethanol bị khử thành acetic acid bởi oxygen.<br>(c) Số oxi hóa trung bình của carbon trong glucose, ethanol và acetic acid đều bằng 0.<br>(d) Phản ứng (1) và (2) không có sự thay đổi số oxi hóa của hydrogen.<br>Phát biểu đúng là:",
+    "options": [
+      "A. (a) và (c).",
+      "B. (a) và (b).",
+      "C. (c) và (d).",
+      "D. (a) và (d)."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(a) Đúng ($\\text{C}^0$ trong glucose chuyển thành $\\text{C}^{-2}$ trong ethanol và $\\text{C}^{+4}$ trong $\\text{CO}_2$). (b) Sai (bị oxi hóa). (c) Sai (C trong ethanol là $-2$). (d) Đúng (H luôn là $+1$). Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "pt-q03",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Xét phản ứng cháy của methane (1) $\\text{CH}_4 + 2\\text{O}_2 \\rightarrow \\text{CO}_2 + 2\\text{H}_2\\text{O}(g)$ và acetylene (2) $2\\text{C}_2\\text{H}_2 + 5\\text{O}_2 \\rightarrow 4\\text{CO}_2 + 2\\text{H}_2\\text{O}(g)$. Biết $\\Delta_f H^\\circ_{298}$ (kJ/mol): $\\text{CH}_4$ ($-74,9$), $\\text{C}_2\\text{H}_2$ ($+227,0$), $\\text{CO}_2$ ($-393,5$), $\\text{H}_2\\text{O}(g)$ ($-241,8$). Phát biểu nào sau đây sai?",
+    "options": [
+      "A. Biến thiên enthalpy chuẩn của phản ứng (2) là $-2511,6$ kJ.",
+      "B. Xét cùng số mol, lượng nhiệt tỏa ra từ $\\text{C}_2\\text{H}_2$ gấp $\\text{CH}_4$ xấp xỉ 3,131 lần.",
+      "C. Xét cùng khối lượng, lượng nhiệt tỏa ra khi đốt $\\text{CH}_4$ gấp $\\text{C}_2\\text{H}_2$ xấp xỉ 1,038 lần.",
+      "D. Biến thiên enthalpy chuẩn của phản ứng (1) là $-802,2$ kJ."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>$\\Delta_r H^\\circ(1) = -802,2\\text{ kJ/mol CH}_4$; $\\Delta_r H^\\circ(2) = -2511,6\\text{ kJ}$ (cho 2 mol $\\text{C}_2\\text{H}_2$, tức $-1255,8\\text{ kJ/mol}$). Xét cùng số mol, tỉ lệ là $1255,8 / 802,2 = 1,565$ (không phải 3,131). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "pt-q04",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Sơ đồ hình vẽ biểu diễn quá trình $X \\rightleftharpoons Y$ (X: hình tròn đặc, Y: hình tròn rỗng). Phát biểu nào mô tả chính xác nhất phản ứng tại thời điểm 1000 giây?",
+    "options": [
+      "A. Phản ứng đạt trạng thái cân bằng vì nồng độ của X và Y không thay đổi.",
+      "B. Phản ứng chưa đạt trạng thái cân bằng vì chưa tiêu thụ hết X.",
+      "C. Phản ứng không đạt trạng thái cân bằng vì nồng độ X không bằng nồng độ Y.",
+      "D. Phản ứng chưa đạt trạng thái cân bằng vì vị trí các phân tử vẫn đang thay đổi."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Tại $t = 100\\text{ s}$ và $t = 1000\\text{ s}$, số phân tử X (8 đặc) và Y (10 rỗng) giữ nguyên không đổi $\\Rightarrow$ hệ đã đạt trạng thái cân bằng động. Chọn <b>A</b>.</p>",
+    "image": "images/hsg_pt_q4.webp"
+  },
+  {
+    "id": "pt-q05",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Nung nóng hỗn hợp $\\text{N}_2$ và $\\text{H}_2$ (tỉ lệ mol 1 : 3) trong bình kín có xúc tác Fe, đưa về nhiệt độ ban đầu thấy áp suất giảm 12,25%. Hiệu suất tổng hợp $\\text{NH}_3$ là:",
+    "options": [
+      "A. 24,0%.",
+      "B. 25,25%.",
+      "C. 26,25%.",
+      "D. 24,5%."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Xét 1 mol $\\text{N}_2$ và 3 mol $\\text{H}_2$ (tổng 4 mol). Gọi $x$ mol $\\text{N}_2$ phản ứng $\\Rightarrow$ số mol khí giảm $= 2x$. Ta có $\\dfrac{2x}{4} = 0,1225 \\Rightarrow x = 0,245 \\Rightarrow H = 24,5\\%$. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "pt-q06",
+    "grade": "12",
+    "chapter": "Pin điện và Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho $E^\\circ$ của $X^+/X = +0,799\\text{ V}$; $Y^{2+}/Y = -0,440\\text{ V}$; $Z^{2+}/Z = +0,340\\text{ V}$; $T^+/T = -2,713\\text{ V}$. Xét các phát biểu:<br>(a) Tính oxi hóa giảm dần: $T^+ > Y^{2+} > Z^{2+} > X^+$.<br>(b) Kim loại Z khử được ion $Y^{2+}$ trong dung dịch.<br>(c) Kim loại X khử được ion $\\text{H}^+$ trong dung dịch HCl.<br>(d) Ở điều kiện chuẩn, pin Galvani Z–X có sức điện động 0,459 V.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Chỉ (d) đúng: $E^\\circ_{\\text{pin}} = 0,799 - 0,340 = 0,459\\text{ V}$. (a), (b), (c) đều ngược chiều dãy điện hóa. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "pt-q07",
+    "grade": "12",
+    "chapter": "Pin điện và Điện phân",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Mạ bạc dày 0,01 cm ($D_{\\text{Ag}} = 10,5\\text{ g/cm}^3$) lên toàn bộ bề mặt vật hình trụ bán kính đáy 3 cm, chiều cao 0,3 cm bằng điện phân $\\text{AgNO}_3$ dư với $I = 2\\text{ A}$, hiệu suất 100%, $F = 96500$, $\\pi = 3,14$. Thời gian t (phút) cần mạ là:",
+    "options": [
+      "A. 47,285.",
+      "B. 48,910.",
+      "C. 44,189.",
+      "D. 45,352."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Thể tích chính xác lớp bạc phủ: $V = \\pi(3+0,01)^2(0,3+0,02) - \\pi\\cdot 3^2\\cdot 0,3 = 0,62559\\text{ cm}^3 \\Rightarrow m_{\\text{Ag}} = 6,5687\\text{ g}$.</p><p>$t = \\dfrac{6,5687}{108}\\times\\dfrac{96500}{2\\times 60} = \\mathbf{48,910}\\text{ phút}$. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "pt-q08",
+    "grade": "12",
+    "chapter": "Pin điện và Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Khi điện phân dung dịch hỗn hợp $\\text{Cu(NO}_3)_2$ 1 M và $\\text{AgNO}_3$ 1 M với điện cực trơ, phát biểu nào sau đây đúng?",
+    "options": [
+      "A. Tại cathode xảy ra quá trình khử $\\text{Cu}^{2+}$ trước.",
+      "B. Khối lượng dung dịch giảm bằng khối lượng kim loại bám vào cathode.",
+      "C. Khi bắt đầu điện phân có khí thoát ra tại cathode.",
+      "D. Tại anode xảy ra quá trình oxi hóa $\\text{H}_2\\text{O}$."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Ở anode có $\\text{NO}_3^-$ không bị điện phân nên $\\text{H}_2\\text{O}$ bị oxi hóa sinh $\\text{O}_2$. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "pt-q09",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA - IIA",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Thử nghiệm 4 mẫu dung dịch: $+\\text{HCl}$ (sủi bọt khí); $+\\text{Na}_2\\text{CO}_3$ (kết tủa); $+\\text{NaOH}$ (kết tủa); $+\\text{BaCl}_2$ (kết tủa). Dung dịch chứa những ion nào trong số: (1) $\\text{Ca}^{2+}$, (2) $\\text{CO}_3^{2-}$, (3) $\\text{HCO}_3^-$, (4) $\\text{SO}_4^{2-}$?",
+    "options": [
+      "A. (1), (3), (4).",
+      "B. (2), (3), (4).",
+      "C. (1), (2), (4).",
+      "D. (1), (2), (3)."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>$\\text{Ca}^{2+}$ không cùng tồn tại với $\\text{CO}_3^{2-}$ (tạo kết tủa). Với $\\text{Ca}^{2+}, \\text{HCO}_3^-, \\text{SO}_4^{2-}$: $+\\text{HCl}$ sủi $\\text{CO}_2$, $+\\text{Na}_2\\text{CO}_3$ tạo $\\text{CaCO}_3\\downarrow$, $+\\text{NaOH}$ tạo $\\text{CaCO}_3\\downarrow$, $+\\text{BaCl}_2$ tạo $\\text{BaSO}_4\\downarrow$. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "pt-q10",
+    "grade": "12",
+    "chapter": "Pin điện và Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Phát biểu nào sau đây sai?",
+    "options": [
+      "A. Oxi hóa $\\text{NH}_3$ trong $\\text{O}_2$ dư ở $900^\\circ\\text{C}$, xúc tác Pt thu được NO và $\\text{H}_2\\text{O}$.",
+      "B. Hỗn hợp Cu và $\\text{Fe}_2\\text{O}_3$ (tỉ lệ mol 1 : 1) tan hoàn toàn trong HCl dư.",
+      "C. Điện phân $\\text{CaCl}_2$ nóng chảy (điện cực trơ), tại anode xảy ra sự khử ion $\\text{Cl}^-$.",
+      "D. Số oxi hóa của nitrogen trong nitric acid là $+5$."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Tại anode luôn xảy ra sự <b>oxi hóa</b> ($2\\text{Cl}^- \\rightarrow \\text{Cl}_2 + 2\\text{e}$). Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "pt-q11",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho các phát biểu:<br>(a) Dùng bình sắt đựng được $\\text{H}_2\\text{SO}_4$ đặc nguội.<br>(b) Điện phân dung dịch $\\text{Na}_2\\text{SO}_4$ (điện cực trơ), khí ở cathode và anode lần lượt là $\\text{O}_2$ và $\\text{H}_2$.<br>(c) Cho $\\text{FeCl}_2$ tác dụng hoàn toàn với $\\text{AgNO}_3$ dư thu được kết tủa gồm hai chất.<br>(d) Cho Mg vào dung dịch $\\text{FeCl}_3$ dư đến khi kết thúc thu được Fe.<br>(e) Để bảo quản dung dịch muối iron(II), người ta ngâm đinh sắt vào dung dịch.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 2.",
+      "D. 5."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(a), (c) ($\\text{AgCl}$ và $\\text{Ag}$), (e) đúng. (b) Sai (cathode ra $\\text{H}_2$, anode ra $\\text{O}_2$); (d) Sai ($\\text{FeCl}_3$ dư nên chỉ tạo $\\text{FeCl}_2$, không ra Fe). Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "pt-q12",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Bón phân NPK ($\\text{NH}_4\\text{NO}_3, (\\text{NH}_4)_2\\text{HPO}_4, \\text{KCl}$) cho mỗi cây cà phê qua 3 đợt: 0,5 kg (10-12-5); 0,7 kg (12-8-2); 0,6 kg (16-16-16). Cho các phát biểu:<br>(a) Tổng khối lượng nguyên tố K cung cấp cho mỗi cây là 135 g.<br>(b) Cho $\\text{Ca(OH)}_2$ đun nóng vào 3 muối trên thì có 2 muối sinh khí mùi khai.<br>(c) $\\text{NH}_4\\text{NO}_3$ chỉ cung cấp N dưới dạng ion $\\text{NH}_4^+$.<br>(d) Nguyên tố N được bổ sung nhiều nhất ở giai đoạn 3.<br>(e) Trong phản ứng $\\text{NH}_3 + \\text{HNO}_3 \\rightarrow \\text{NH}_4\\text{NO}_3$, $\\text{NH}_3$ là base vì có khả năng nhường proton.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 4.",
+      "D. 5."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(a) Sai (135 g là khối lượng $\\text{K}_2\\text{O}$, còn K là $135\\times 78/94 = 112\\text{ g}$). (b) Đúng ($\\text{NH}_4\\text{NO}_3$ và $(\\text{NH}_4)_2\\text{HPO}_4$). (c) Sai (cả $\\text{NH}_4^+$ và $\\text{NO}_3^-$). (d) Đúng ($0,096 > 0,084 > 0,05\\text{ kg N}$). (e) Sai ($\\text{NH}_3$ <b>nhận</b> proton). Có 2 phát biểu đúng. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "pt-q13",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Sắp xếp đúng thứ tự các bước kết tinh: (a) Lọc nóng loại chất rắn không tan; (b) Hòa tan tạo dung dịch bão hòa ở nhiệt độ cao; (c) Lọc thu chất rắn; (d) Để nguội và làm lạnh để kết tinh.",
+    "options": [
+      "A. (c), (b), (d), (a).",
+      "B. (b), (a), (d), (c).",
+      "C. (b), (a), (c), (d).",
+      "D. (b), (c), (d), (a)."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Thứ tự chuẩn: (b) $\\rightarrow$ (a) $\\rightarrow$ (d) $\\rightarrow$ (c). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "pt-q14",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho công thức cấu tạo của myrcene và limonene như hình vẽ. Chọn phát biểu đúng:",
+    "options": [
+      "A. Myrcene và limonene là hai chất đồng đẳng của nhau.",
+      "B. Hydrogen hóa hoàn toàn 1 mol myrcene hoặc 1 mol limonene cần lượng $\\text{H}_2$ như nhau.",
+      "C. Hydrogen hóa hoàn toàn myrcene hoặc limonene đều thu được alkane.",
+      "D. Đốt cháy hoàn toàn 1 mol myrcene hoặc 1 mol limonene đều thu được cùng số mol $\\text{CO}_2$."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Cả hai đều có công thức $\\text{C}_{10}\\text{H}_{16}$ (đồng phân của nhau), nên đốt 1 mol mỗi chất đều thu được 10 mol $\\text{CO}_2$. Chọn <b>D</b>.</p>",
+    "image": "images/hsg_pt_q14.webp"
+  },
+  {
+    "id": "pt-q15",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho dãy chuyển hóa: $\\text{CH}_3-\\text{CH(OH)}-\\text{CH}_2-\\text{CH}_3 \\xrightarrow{\\text{H}_2\\text{SO}_4\\text{ đặc}, 170^\\circ\\text{C}} X\\text{ (sản phẩm chính)} \\xrightarrow{+\\text{HBr}} Y$. Tên của X, Y lần lượt là:",
+    "options": [
+      "A. But-2-ene và 2-bromobutane.",
+      "B. But-1-ene và 2-bromobutane.",
+      "C. But-2-ene và 1-bromobutane.",
+      "D. But-1-ene và 1-bromobutane."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Theo quy tắc Zaitsev, tách nước butan-2-ol cho sản phẩm chính là but-2-ene; cộng HBr vào but-2-ene thu được 2-bromobutane. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "pt-q16",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Muscone (hình vẽ) tạo mùi xạ hương. Cho các phát biểu:<br>(a) Muscone thuộc hợp chất ketone.<br>(b) Công thức phân tử của muscone là $\\text{C}_{16}\\text{H}_{30}\\text{O}$.<br>(c) Muscone có phản ứng cộng với HCN.<br>(d) Muscone có nhiệt độ sôi cao hơn ethanal.<br>(e) Muscone tham gia phản ứng tráng bạc với thuốc thử Tollens.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 2.",
+      "D. 5."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(a), (b), (c), (d) đúng (vòng 15C + 1 nhánh methyl = 16C, 1 vòng + 1 $\\text{C}=\\text{O}$ nên $k=2 \\Rightarrow \\text{C}_{16}\\text{H}_{30}\\text{O}$). (e) Sai (ketone không tráng bạc). Có 4 phát biểu đúng. Chọn <b>B</b>.</p>",
+    "image": "images/hsg_pt_q16.webp"
+  },
+  {
+    "id": "pt-q17",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Quinidine ($X, \\text{C}_{20}\\text{H}_{24}\\text{N}_2\\text{O}_2$) được tổng hợp bằng cách khử 1,00 g quinidinone ($Y, \\text{C}_{20}\\text{H}_{22}\\text{N}_2\\text{O}_2$) bằng $\\text{LiAlH}_4$ (hình vẽ), chiết bằng diethyl ether, làm khan bằng $\\text{Na}_2\\text{SO}_4$, tinh chế thu 0,54 g X. Cho các phát biểu:<br>(a) Trong phân tử X có một nhóm $-\\text{OH}$.<br>(b) Để yên phễu chiết 10 phút để X còn phân bố trong nước chuyển vào lớp hữu cơ.<br>(c) $\\text{Na}_2\\text{SO}_4$ có tác dụng hút nước làm khan lớp hữu cơ.<br>(d) Hiệu suất tổng hợp là 53,667%.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 4.",
+      "D. 1."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(a) Đúng (khử nhóm $\\text{C}=\\text{O}$ thành $-\\text{CH(OH)}-$). (b) Sai (để yên giúp hai lớp dung môi tách pha rõ ràng, còn sự chuyển pha xảy ra khi lắc đều). (c) Đúng. (d) Đúng: $H = \\dfrac{0,54/324}{1,00/322}\\times 100\\% = 53,667\\%$. Có 3 phát biểu đúng. Chọn <b>B</b>.</p>",
+    "image": "images/hsg_pt_q17.webp"
+  },
+  {
+    "id": "pt-q18",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Công thức cấu tạo của methyl methacrylate là:",
+    "options": [
+      "A. $\\text{CH}_2=\\text{CH}-\\text{COOCH}_3$.",
+      "B. $\\text{CH}_3\\text{COO}-\\text{CH}=\\text{CH}_2$.",
+      "C. $\\text{CH}_2=\\text{C(CH}_3)-\\text{COOCH}_3$.",
+      "D. $\\text{CH}_3\\text{COO}-\\text{C(CH}_3)=\\text{CH}_2$."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Methyl methacrylate có công thức $\\text{CH}_2=\\text{C(CH}_3)-\\text{COOCH}_3$. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "pt-q19",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho các phát biểu về nước giặt rửa từ quả bồ kết (chứa saponin):<br>(a) Dung dịch thu được gọi là chất giặt rửa tự nhiên.<br>(b) Thành phần chính của chất giặt rửa tự nhiên tương tự chất giặt rửa tổng hợp.<br>(c) Đặc điểm chung của chất giặt rửa là có phần không phân cực và phần phân cực.<br>(d) Chất giặt rửa tự nhiên khó phân hủy sinh học, gây ô nhiễm môi trường.<br>Số phát biểu sai là:",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(b) và (d) sai (2 phát biểu sai). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "pt-q20",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Ester đơn chức mạch hở X (60% C, 8% H, 32% O; $M = 100$) tạo bởi alcohol Y và carboxylic acid Z mạch phân nhánh. Cho các phát biểu:<br>(a) X là $\\text{C}_5\\text{H}_8\\text{O}_2$, tên gọi ethyl acrylate.<br>(b) X là monomer dùng sản xuất thủy tinh hữu cơ.<br>(c) X chứa 2 liên kết $\\pi$ và 13 liên kết $\\sigma$.<br>(d) Y là chất độc, vào cơ thể có thể gây mù mắt hoặc tử vong.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 1.",
+      "B. 3.",
+      "C. 4.",
+      "D. 2."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>X là $\\text{CH}_2=\\text{C(CH}_3)-\\text{COOCH}_3$ (methyl methacrylate); Y là $\\text{CH}_3\\text{OH}$. (a) Sai; (b) Đúng; (c) Sai (số liên kết $\\sigma = 5+8+2-1 = 14$); (d) Đúng. Có 2 phát biểu đúng. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "pt-q21",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Carbohydrate X hòa tan $\\text{Cu(OH)}_2/\\text{OH}^-$ tạo dung dịch xanh lam và đun nóng cho kết tủa đỏ gạch. X không thể là:",
+    "options": [
+      "A. Glucose.",
+      "B. Fructose.",
+      "C. Saccharose.",
+      "D. Maltose."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Saccharose không có tính khử nên không tạo kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "pt-q22",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho các phát biểu:<br>(a) Phân biệt fructose và glucose bằng nước bromine.<br>(b) Thủy phân hoàn toàn hỗn hợp saccharose và tinh bột chỉ thu được một loại monosaccharide.<br>(c) Phản ứng của glucose với $\\text{H}_2$ chứng minh glucose có tính khử.<br>(d) Tinh bột và cellulose là đồng phân của nhau.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 1.",
+      "B. 3.",
+      "C. 2.",
+      "D. 4."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Chỉ (a) đúng. (b) Sai (thu cả glucose và fructose); (c) Sai (chứng minh tính oxi hóa); (d) Sai (khác hệ số $n$). Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "pt-q23",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Maltose tồn tại cân bằng giữa dạng (I) và (II) như hình vẽ. Cho các phát biểu:<br>(a) Dạng (I) có nhiều liên kết $\\sigma$ hơn dạng (II).<br>(b) Liên kết giữa hai monosaccharide là $\\beta$-1,4-glycoside.<br>(c) Enzyme maltase xúc tác đặc hiệu cho phản ứng thủy phân X.<br>(d) Thủy phân X trong $\\text{H}_2\\text{SO}_4$ 98% nhanh hơn trong $\\text{H}_2\\text{SO}_4$ 50%.<br>(e) Dạng (I) có một nhóm $-\\text{OH}$ hemiacetal.<br>(g) Số nhóm $-\\text{OH}$ ở dạng (I) và dạng (II) bằng nhau.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 2.",
+      "D. 5."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(a), (c), (e), (g) đúng (cả hai dạng đều có 8 nhóm $-\\text{OH}$). (b) Sai ($\\alpha$-1,4-glycoside); (d) Sai ($\\text{H}_2\\text{SO}_4$ 98% than hóa đường). Có 4 phát biểu đúng. Chọn <b>A</b>.</p>",
+    "image": "images/hsg_pt_q23.webp"
+  },
+  {
+    "id": "pt-q24",
+    "grade": "12",
+    "chapter": "Hợp chất chứa Nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho các amine: $\\text{CH}_3\\text{NHCH}_2\\text{CH}_3$ ($X_1$), $\\text{C}_6\\text{H}_5\\text{NH}_2$ ($X_2$), $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{NH}_2$ ($X_3$). Phát biểu nào sau đây sai?",
+    "options": [
+      "A. $X_3$ tác dụng với $\\text{HNO}_2$ ở nhiệt độ thường thu được alcohol bậc I.",
+      "B. $X_3$ tạo được liên kết hydrogen với nước.",
+      "C. Tên thay thế của $X_1$ là N-methylethanamine.",
+      "D. $X_1$ và $X_2$ đều làm quỳ tím ẩm chuyển màu xanh."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>$X_2$ (aniline) có tính base rất yếu, không làm đổi màu quỳ tím. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "pt-q25",
+    "grade": "12",
+    "chapter": "Hợp chất chứa Nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Thủy phân không hoàn toàn heptapeptide X thu được các tripeptide: Glu-Gln-Cys, Gly-Ile-Val, Gln-Cys-Cys, Val-Glu-Gln. Đánh số 1 từ đầu N, amino acid ở vị trí số 5 là:",
+    "options": [
+      "A. Gln.",
+      "B. Cys.",
+      "C. Glu.",
+      "D. Val."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Ghép mạch: Gly(1)-Ile(2)-Val(3)-Glu(4)-Gln(5)-Cys(6)-Cys(7). Vị trí số 5 là Gln. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "pt-q26",
+    "grade": "12",
+    "chapter": "Hợp chất chứa Nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho cấu tạo tyrosine như hình vẽ. Xét các phát biểu:<br>(a) Tyrosine thuộc loại $\\alpha$-amino acid.<br>(b) Tyrosine tác dụng tối đa với KOH theo tỉ lệ mol 1 : 1.<br>(c) Tyrosine là hợp chất hữu cơ đa chức.<br>(d) Tyrosine phản ứng với dung dịch $\\text{Br}_2$ thu được kết tủa.<br>Số phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(a) Đúng; (b) Sai (tác dụng tỉ lệ 1:2 do có cả $-\\text{COOH}$ và $-\\text{OH}$ phenol); (c) Sai (hợp chất tạp chức); (d) Đúng (do có vòng phenol). Có 2 phát biểu đúng. Chọn <b>C</b>.</p>",
+    "image": "images/hsg_pt_q26.webp"
+  },
+  {
+    "id": "pt-q27",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Ethylhexyl palmitate (hình vẽ) được điều chế từ acid X và alcohol Y. Phát biểu nào sau đây sai?",
+    "options": [
+      "A. Trong X, số nguyên tử H gấp đôi số nguyên tử C.",
+      "B. Số nguyên tử C trong X gấp đôi số nguyên tử C trong Y.",
+      "C. Phần trăm khối lượng C trong Y là 68,83%.",
+      "D. X có ít hơn linoleic acid hai liên kết $\\pi$ và ít hơn oleic acid một liên kết $\\pi$."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>X là palmitic acid ($\\text{C}_{16}\\text{H}_{32}\\text{O}_2$), Y là 2-ethylhexan-1-ol ($\\text{C}_8\\text{H}_{18}\\text{O}, M=130$). $\\%C_Y = \\dfrac{96}{130}\\times 100\\% = 73,85\\% \\ne 68,83\\%$. Chọn <b>C</b>.</p>",
+    "image": "images/hsg_pt_q27.webp"
+  },
+  {
+    "id": "pt-q28",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho các polymer: polybuta-1,3-diene, poly(vinyl chloride), poly(phenol-formaldehyde), polyethylene, poly(methyl methacrylate). Số polymer dùng làm chất dẻo là:",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 3.",
+      "D. 5."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Gồm 4 chất dẻo: PVC, PPF, PE, PMMA (polybuta-1,3-diene là cao su). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "pt-q29",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Caprolactam được điều chế từ cyclohexanone theo sơ đồ hình vẽ với hiệu suất cả quá trình 80%. Để sản xuất 1,13 tấn caprolactam cần m tấn cyclohexanone. Giá trị của m là:",
+    "options": [
+      "A. 1,225.",
+      "B. 1,375.",
+      "C. 0,980.",
+      "D. 0,784."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>$m = \\dfrac{1,13}{113}\\times 98 \\div 0,80 = 1,225\\text{ tấn}$. Chọn <b>A</b>.</p>",
+    "image": "images/hsg_pt_q29.webp"
+  },
+  {
+    "id": "pt-q30",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Tổng hợp DEP ($D = 1,125\\text{ g/mL}$) từ phthalic anhydride và ethanol với hiệu suất 80%. Để sản xuất 2000 lọ thuốc (mỗi lọ 8 mL DEP) cần m kg phthalic anhydride. Giá trị của m là:",
+    "options": [
+      "A. 15,0.",
+      "B. 13,73.",
+      "C. 17,16.",
+      "D. 12,0."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>$m_{\\text{DEP}} = 2000\\times 8\\times 1,125 = 18000\\text{ g} = 18\\text{ kg} \\Rightarrow m = \\dfrac{18}{222}\\times 148 \\div 0,80 = 15,0\\text{ kg}$. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "pt-q31",
+    "grade": "12",
+    "chapter": "Hợp chất chứa Nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Ephedrine (hình vẽ) có dạng bào chế ephedrine hydrochloride 30 mg/mL/ống. Cho các phát biểu:<br>(a) Công thức phân tử của ephedrine là $\\text{C}_{10}\\text{H}_{15}\\text{NO}$.<br>(b) Ephedrine là chất hữu cơ tạp chức chứa nhóm alcohol và amine.<br>(c) Ephedrine hydrochloride điều chế từ ephedrine và HCl.<br>(d) Mỗi hộp 10 ống (1 mL/ống) chứa tổng cộng 3 g ephedrine hydrochloride.<br>Những phát biểu đúng là:",
+    "options": [
+      "A. (a), (d), (c).",
+      "B. (b), (c), (d).",
+      "C. (a), (b), (d).",
+      "D. (a), (b), (c)."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>(a), (b), (c) đúng. (d) Sai: $10 \\times 30\\text{ mg} = 300\\text{ mg} = 0,3\\text{ g}$ (không phải 3 g). Chọn <b>D</b>.</p>",
+    "image": "images/hsg_pt_q31.webp"
+  },
+  {
+    "id": "pt-q32",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Mỡ lợn X chứa 44,5% tristearin, 44,2% triolein, 8,06% tripalmitin và 3,24% tạp chất trơ (30000 đ/kg). Xà phòng hóa X bằng dung dịch NaOH 40% vừa đủ (19000 đ/kg) với hiệu suất 80%. Muối acid béo chiếm 75% khối lượng bánh xà phòng, còn lại là phụ gia/chất độn (100000 đ/kg), chi phí nhân công máy móc 25000 đ/kg thành phẩm. Giá sản xuất 5 bánh xà phòng (90 g/bánh) gần nhất với (nghìn đồng):",
+    "options": [
+      "A. 30,6.",
+      "B. 40,2.",
+      "C. 37,8.",
+      "D. 52,4."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
+    ],
+    "solution": "<p>Xét 1 kg mỡ: $0,5\\text{ mol}$ tristearin, $0,5\\text{ mol}$ triolein, $0,1\\text{ mol}$ tripalmitin $\\Rightarrow 3,3\\text{ mol NaOH}$ ($0,33\\text{ kg}$ dd NaOH 40%). Với $H=80\\%$: $m_{\\text{muối}} = 0,8(1,5\\times 306 + 1,5\\times 304 + 0,3\\times 278) = 798,72\\text{ g} \\Rightarrow m_{\\text{xà phòng}} = 1,06496\\text{ kg}$ (chứa $0,26624\\text{ kg}$ phụ gia).</p><p>Tổng chi phí cho 1,06496 kg thành phẩm $= 30 + 0,33\\times 19 + 0,26624\\times 100 + 1,06496\\times 25 = 89,518$ nghìn đồng. Với 5 bánh ($0,45\\text{ kg}$): $89,518\\times 0,45/1,06496 = 37,83 \\approx 37,8$ nghìn đồng. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "pt-tf01",
+    "grade": "12",
+    "chapter": "Pin điện và Điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Pin điện hóa chuẩn $\\text{Cu}|\\text{Cu}^{n+}\\ 1\\text{M}||\\text{Ag}^+\\ 1\\text{M}|\\text{Ag}$ (hình vẽ). Biết $E^\\circ$: $\\text{Cu}^{2+}/\\text{Cu}^+ = +0,16\\text{ V}$; $\\text{Cu}^{2+}/\\text{Cu} = +0,34\\text{ V}$; $\\text{Cu}^+/\\text{Cu} = +0,52\\text{ V}$; $\\text{Ag}^+/\\text{Ag} = +0,80\\text{ V}$.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Với n = 1 hoặc n = 2, khi pin hoạt động, điện cực Ag luôn đóng vai trò là cathode.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Với n = 2, sức điện động chuẩn của pin đo được bằng 0,46 V.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Với n = 1, khi pin hoạt động, nồng độ ion Cu⁺ tăng dần.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Cầu muối có vai trò khép kín mạch điện và trung hòa dung dịch điện li ở hai điện cực.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
+    ],
+    "solution": "<p>Cả 4 ý a, b, c, d đều <b>Đúng</b>: do $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0,80\\text{ V}$ lớn hơn cả $+0,34\\text{ V}$ và $+0,52\\text{ V}$ nên Ag luôn là cathode, Cu là anode bị oxi hóa tạo $\\text{Cu}^{n+}$.</p>",
+    "image": "images/hsg_pt_tf1.webp"
+  },
+  {
+    "id": "pt-tf02",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA - IIA",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Quy trình Solvay sản xuất $\\text{NaHCO}_3$ và $\\text{Na}_2\\text{CO}_3$: (1) $\\text{CO}_2 + \\text{H}_2\\text{O} + \\text{NH}_3 + \\text{NaCl} \\rightleftharpoons \\text{NH}_4\\text{Cl} + \\text{NaHCO}_3\\downarrow$; (2) $2\\text{NaHCO}_3 \\xrightarrow{t^\\circ} \\text{Na}_2\\text{CO}_3 + \\text{CO}_2 + \\text{H}_2\\text{O}$.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng (1) xảy ra được là do NaHCO₃ có độ tan kém hơn nên bị kết tinh trước.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Trong thực tế sản xuất, người ta đun nóng hỗn hợp phản ứng (1) để thu được Na₂CO₃ ngay.",
+        "ans": false,
+        "trap": "Đun nóng làm bay hơi NH₃, CO₂ và tăng độ tan NaHCO₃; phải tách NaHCO₃ rắn rồi mới nung riêng."
+      },
+      {
+        "label": "c",
+        "text": "Nguyên liệu chính ban đầu của quy trình Solvay là NaCl, NH₃, CaCO₃ và H₂O.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "NaHCO₃ được ứng dụng làm bột nở.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
+    ],
+    "solution": "<p><b>a), c), d) Đúng.</b> <b>b) Sai</b> (phải lọc tách $\\text{NaHCO}_3$ rồi mới nhiệt phân ở giai đoạn 2).</p>"
+  },
+  {
+    "id": "pt-tf03",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Sản xuất 10000 hộp thuốc 'Aspirin 81 mg' (10 vỉ/hộp, 10 viên/vỉ, 200 mg/viên chứa 81 mg aspirin $o\\text{-CH}_3\\text{COOC}_6\\text{H}_4\\text{COOH}$ và tá dược) từ phenol.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "x mol aspirin tác dụng tối đa với 3x mol NaOH trong dung dịch.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Phần trăm khối lượng của tá dược trong toàn bộ lô sản xuất là 59,5%.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Liên kết C–O trong nhóm ester bền hơn liên kết O–H trong nhóm carboxyl nên aspirin không bị thủy phân trong môi trường acid ở dạ dày.",
+        "ans": false,
+        "trap": "Nhóm ester của aspirin vẫn bị thủy phân chậm trong môi trường acid dạ dày."
+      },
+      {
+        "label": "d",
+        "text": "Nâng hiệu suất toàn bộ quá trình từ 75% lên 90% giúp tiết kiệm được 470000 đồng mua phenol (giá 50000 đ/kg).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
+    ],
+    "solution": "<p><b>a) Đúng</b> (1 nhóm $-\\text{COOH}$ + 1 nhóm ester của phenol $\\Rightarrow 3\\text{ NaOH}$). <b>b) Đúng:</b> $(200-81)/200 = 59,5\\%$. <b>c) Sai.</b> <b>d) Đúng:</b> $n_{\\text{aspirin}} = 81\\text{ kg}/180 = 0,45\\text{ kmol} \\Rightarrow \\Delta m_{\\text{phenol}} = 0,45\\times 94\\times (1/0,75 - 1/0,90) = 9,4\\text{ kg} \\Rightarrow 9,4\\times 50000 = 470000\\text{ đồng}$.</p>"
+  },
+  {
+    "id": "pt-tf04",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "tf",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Hợp chất X (C, H, O; $M = 90$) có nhóm $-\\text{OH}$ và $-\\text{COOH}$ cùng gắn vào 1 nguyên tử C. Đun nóng X với $\\text{H}_2\\text{SO}_4$ đặc thu được hợp chất Y (chỉ chứa 2 liên kết $\\pi$, 44,44% O về khối lượng, $75 < M_Y < 150$).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "X là hợp chất hữu cơ tạp chức.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Hợp chất Y có công thức phân tử là C₆H₁₀O₄.",
+        "ans": false,
+        "trap": "Y là lactide C₆H₈O₄ (M = 144, %O = 64/144 = 44,44%, 2 liên kết π C=O và 1 vòng)."
+      },
+      {
+        "label": "c",
+        "text": "Trong phân tử X có chứa 10 liên kết sigma (σ).",
+        "ans": false,
+        "trap": "Lactic acid C₃H₆O₃ có 3+6+3-1 = 11 liên kết σ."
+      },
+      {
+        "label": "d",
+        "text": "Cả X và Y đều tác dụng được với dung dịch NaOH.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
+    ],
+    "solution": "<p>X là lactic acid $\\text{CH}_3\\text{CH(OH)COOH}$ ($\\text{C}_3\\text{H}_6\\text{O}_3$, 11 liên kết $\\sigma$). Đun nóng tạo lactide vòng 6 cạnh $\\text{C}_6\\text{H}_8\\text{O}_4$ ($M=144$, $64/144 = 44,44\\%$ O). Vậy <b>a), d) Đúng; b), c) Sai.</b></p>"
+  },
+  {
+    "id": "pt-sa01",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Sản xuất $\\text{H}_2$ theo phản ứng (2) $\\text{CH}_4(g) + \\text{H}_2\\text{O}(g) \\rightarrow \\text{CO}(g) + 3\\text{H}_2(g)$. Nhiệt lượng cho (2) lấy từ đốt $\\text{CH}_4$ (3) $\\text{CH}_4(g) + 2\\text{O}_2(g) \\rightarrow \\text{CO}_2(g) + 2\\text{H}_2\\text{O}(g)$ (90% nhiệt tỏa ra được sử dụng). Biết $\\Delta_f H^\\circ_{298}$ (kJ/mol): $\\text{CH}_4$ ($-74,9$), CO ($-110,5$), $\\text{CO}_2$ ($-393,5$), $\\text{H}_2\\text{O}(g)$ ($-241,8$). Cần tổng bao nhiêu tấn $\\text{CH}_4$ để sản xuất 0,3 tấn $\\text{H}_2$? (Làm tròn đến hàng phần trăm).",
+    "answer": "1.03",
+    "tolerance": 0.01,
+    "unit": "tấn",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
+    ],
+    "traps": [],
+    "solution": "<p>$\\Delta_r H^\\circ(2) = +206,2\\text{ kJ}$; $\\Delta_r H^\\circ(3) = -802,2\\text{ kJ}$. $n_{\\text{H}_2} = 0,15\\text{ Mmol} \\Rightarrow n_{\\text{CH}_4(2)} = 0,05\\text{ Mmol}$; $n_{\\text{CH}_4(3)} = \\dfrac{0,05\\times 206,2}{802,2\\times 0,9} = 0,01428\\text{ Mmol}$.</p><p>Tổng $m_{\\text{CH}_4} = (0,05 + 0,01428)\\times 16 = 1,0285 \\approx \\mathbf{1,03}\\text{ tấn}$.</p>"
+  },
+  {
+    "id": "pt-sa02",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp - Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho 12 g Fe vào 100 mL $\\text{H}_2\\text{SO}_4$ 15% ($D = 1,10\\text{ g/cm}^3$), lọc, thêm vài giọt $\\text{H}_2\\text{SO}_4$ loãng, cô cạn trong khí quyển $\\text{CO}_2$ và kết tinh thu được 32 g tinh thể X ($\\text{FeSO}_4\\cdot n\\text{H}_2\\text{O}$) chứa 11,51% S. Cho các phát biểu:<br>(1) Thêm vài giọt $\\text{H}_2\\text{SO}_4$ loãng nhằm giảm sự thủy phân muối sắt.<br>(2) Có thể thay khí $\\text{CO}_2$ bằng khí $\\text{N}_2$.<br>(3) Hiệu suất cả quá trình điều chế X là 81,12%.<br>(4) Có thể thay $\\text{H}_2\\text{SO}_4$ 15% bằng $\\text{H}_2\\text{SO}_4$ 80% để tăng tốc độ phản ứng.<br>(5) Tinh thể X là $\\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "125",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
+    ],
+    "traps": [],
+    "solution": "<p>(1), (2), (5) đúng ($M_X = 32/0,1151 = 278 \\Rightarrow \\text{FeSO}_4\\cdot 7\\text{H}_2\\text{O}$). (3) Sai: $n_{\\text{H}_2\\text{SO}_4} = 110\\times 0,15/98 = 0,16837\\text{ mol} < n_{\\text{Fe}} = 0,2143 \\Rightarrow H = (32/278)/0,16837 = 68,37\\%$. (4) Sai ($\\text{H}_2\\text{SO}_4$ đặc tạo muối $\\text{Fe}^{3+}$ và $\\text{SO}_2$). Đáp số: <b>125</b>.</p>"
+  },
+  {
+    "id": "pt-sa03",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA - IIA",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Lon cà phê tự làm nóng 160 mL ($D = 1,0\\text{ g/mL}, c = 4,18\\text{ J/g}\\cdot\\text{K}$) từ $10^\\circ\\text{C}$ lên $40^\\circ\\text{C}$ nhờ phản ứng $\\text{CaO}(s) + \\text{H}_2\\text{O}(l) \\rightarrow \\text{Ca(OH)}_2(aq)$. Biết $\\Delta_f H^\\circ_{298}$ (kJ/mol) lần lượt là $-635; -286; -985$ và nhiệt thất thoát 20%. Khối lượng CaO cần dùng là bao nhiêu gam? (Làm tròn đến hàng phần trăm).",
+    "answer": "21.95",
+    "tolerance": 0.05,
+    "unit": "gam",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
+    ],
+    "traps": [],
+    "solution": "<p>$\\Delta_r H^\\circ = -985 - (-635 - 286) = -64\\text{ kJ/mol}$. $Q_{\\text{cần}} = 160\\times 4,18\\times 30/1000 = 20,064\\text{ kJ}$.</p><p>$m_{\\text{CaO}} = \\dfrac{20,064}{64\\times 0,80}\\times 56 = 21,945 \\approx \\mathbf{21,95}\\text{ g}$.</p>"
+  },
+  {
+    "id": "pt-sa04",
+    "grade": "12",
+    "chapter": "Hợp chất chứa Nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho các phát biểu:<br>(1) $(\\text{CH}_3)_3\\text{N}$ có danh pháp thay thế là trimethylamine.<br>(2) Glycine phản ứng với dung dịch HCl.<br>(3) Phân tử lysine có hai nguyên tử nitrogen.<br>(4) Trong môi trường acid, alanine tồn tại chủ yếu ở dạng cation.<br>(5) Protein là nguồn thức ăn bổ sung các amino acid thiết yếu.<br>(6) 'Gạch cua' nổi lên khi nấu riêu cua là hiện tượng đông tụ protein.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "23456",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
+    ],
+    "traps": [],
+    "solution": "<p>(1) Sai (danh pháp thay thế là N,N-dimethylmethanamine; trimethylamine là tên gốc – chức). Các phát biểu (2), (3), (4), (5), (6) đều đúng. Đáp số: <b>23456</b>.</p>"
+  },
+  {
+    "id": "pt-sa05",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Cho 4 dung dịch 0,01 M của HCOOH, $\\text{CH}_3\\text{COOH}$, HCl, $\\text{C}_6\\text{H}_5\\text{OH}$ có pH lần lượt là X (6,48), Y (3,22), Z (2,00), T (3,45). Xét các phát biểu:<br>(1) X tác dụng với nước bromine xuất hiện kết tủa trắng.<br>(2) T được điều chế trực tiếp từ ethyl alcohol.<br>(3) T có thể tham gia phản ứng tráng bạc.<br>(4) Đun nóng Y với $\\text{Cu(OH)}_2/\\text{OH}^-$ thu được kết tủa đỏ gạch.<br>(5) Nhiệt độ sôi của X lớn hơn Y.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "1245",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
+    ],
+    "traps": [],
+    "solution": "<p>Z: HCl (2,00); Y: HCOOH (3,22); T: $\\text{CH}_3\\text{COOH}$ (3,45); X: $\\text{C}_6\\text{H}_5\\text{OH}$ (6,48). (1), (2), (4), (5) đúng (phenol sôi ở $182^\\circ\\text{C} >$ HCOOH $101^\\circ\\text{C}$); (3) sai ($\\text{CH}_3\\text{COOH}$ không tráng bạc). Đáp số: <b>1245</b>.</p>"
+  },
+  {
+    "id": "pt-sa06",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "Tổng hợp ester Y (mùi quả anh đào) từ benzene: $\\text{C}_6\\text{H}_6 \\xrightarrow{\\text{CH}_3\\text{COCl/AlCl}_3\\ (I)} \\text{C}_6\\text{H}_5\\text{COCH}_3 \\xrightarrow{\\text{I}_2+\\text{NaOH}\\ (II)} \\text{C}_6\\text{H}_5\\text{COONa} \\xrightarrow{\\text{H}^+\\ (III)} X \\xrightarrow{\\text{C}_2\\text{H}_5\\text{OH/H}_2\\text{SO}_4\\text{ đặc}\\ (IV)} Y$. Cho các phát biểu:<br>(1) X và Y có số liên kết $\\pi$ bằng nhau.<br>(2) Sau (IV) có sự phân lớp vì Y ít tan trong dung môi không phân cực.<br>(3) Phản ứng (II) tạo kết tủa vàng iodoform.<br>(4) Cho sodium benzoate tác dụng với carbonic acid thu được X.<br>(5) Y không làm mất màu nước bromine ở điều kiện thường.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "135",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
+    ],
+    "traps": [],
+    "solution": "<p>X là $\\text{C}_6\\text{H}_5\\text{COOH}$, Y là $\\text{C}_6\\text{H}_5\\text{COOC}_2\\text{H}_5$. (1) Đúng (đều có 4 liên kết $\\pi$). (2) Sai (Y ít tan trong nước — dung môi phân cực). (3) Đúng ($\\text{CHI}_3\\downarrow$). (4) Sai (benzoic acid mạnh hơn carbonic acid). (5) Đúng. Đáp số: <b>135</b>.</p>"
+  },
+  {
+    "id": "pt-sa07",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Phú Thọ 2025-2026",
+    "stem": "[Tự luận Câu 1.2 quy đổi] Xét cân bằng: $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{SO}_3(g)$. Nếu nồng độ ban đầu của $\\text{SO}_2$ và $\\text{O}_2$ là 4 M và 2 M thì hiệu suất tổng hợp $\\text{SO}_3$ đạt 80%. Để tăng hiệu suất lên 90% (với $\\text{SO}_2$ ban đầu vẫn 4 M) ở cùng nhiệt độ thì nồng độ ban đầu của $\\text{O}_2$ là x M. Tính giá trị của x.",
+    "answer": "3.825",
+    "tolerance": 0.01,
+    "unit": "M",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
+    ],
+    "traps": [],
+    "solution": "<p>Ở $H = 80\\%$: $[\\text{SO}_2] = 0,8; [\\text{O}_2] = 0,4; [\\text{SO}_3] = 3,2 \\Rightarrow K_C = \\dfrac{3,2^2}{0,8^2\\times 0,4} = 40$.</p><p>Ở $H = 90\\%$: $[\\text{SO}_2] = 0,4; [\\text{SO}_3] = 3,6; [\\text{O}_2] = x - 1,8$. Ta có $\\dfrac{3,6^2}{0,4^2(x - 1,8)} = 40 \\Rightarrow x = 1,8 + 2,025 = \\mathbf{3,825}\\text{ M}$.</p>"
+  }
+]

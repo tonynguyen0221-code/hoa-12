@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0",
+  "version": "2.11",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 3595,
-  "totalImages": 602,
+  "totalQuestions": 3849,
+  "totalImages": 685,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -2758,7 +2758,227 @@
         "Đại cương kim loại"
       ],
       "sizeKB": 68.9
+    },
+    {
+      "id": "de-tinh-hoa-06",
+      "title": "Đề Tinh Hoa Đặc Biệt Số 06",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-tinh-hoa-06.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 10,
+        "Cơ bản": 7,
+        "VDC": 11
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Hợp chất chứa Nitrogen",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Kim loại nhóm IA - IIA",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 45.4
+    },
+    {
+      "id": "de-hsg-ninh-binh-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Ninh Bình (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 32,
+      "path": "data/de-hsg-ninh-binh-2026.json",
+      "byType": {
+        "mcq": 20,
+        "tf": 6,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 4,
+        "VDC": 14,
+        "Vận dụng": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Hợp chất chứa Nitrogen",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học"
+      ],
+      "sizeKB": 47.9
+    },
+    {
+      "id": "de-hsg-dong-nai-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Đồng Nai (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 31,
+      "path": "data/de-hsg-dong-nai-2026.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 9
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 8,
+        "VDC": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 34.3
+    },
+    {
+      "id": "de-hsg-le-van-thinh-bn-2026",
+      "title": "Đề HSG Hóa 12 - THPT Lê Văn Thịnh Bắc Ninh (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 44,
+      "path": "data/de-hsg-le-van-thinh-bn-2026.json",
+      "byType": {
+        "mcq": 30,
+        "tf": 8,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 18,
+        "VDC": 8
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Hợp chất chứa Nitrogen",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Kim loại nhóm IA - IIA",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 56.3
+    },
+    {
+      "id": "de-hsg-phu-tho-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Phú Thọ (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 43,
+      "path": "data/de-hsg-phu-tho-2026.json",
+      "byType": {
+        "mcq": 32,
+        "tf": 4,
+        "sa": 7
+      },
+      "byLevel": {
+        "Cơ bản": 15,
+        "Vận dụng": 19,
+        "VDC": 9
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Hợp chất chứa Nitrogen",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Kim loại nhóm IA - IIA",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 50.7
+    },
+    {
+      "id": "de-hsg-bac-ninh-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 44,
+      "path": "data/de-hsg-bac-ninh-2026.json",
+      "byType": {
+        "mcq": 30,
+        "tf": 8,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 17,
+        "Cơ bản": 13,
+        "VDC": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "sizeKB": 67.3
+    },
+    {
+      "id": "de-hsg-hung-yen-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Hưng Yên (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 32,
+      "path": "data/de-hsg-hung-yen-2026.json",
+      "byType": {
+        "mcq": 20,
+        "tf": 6,
+        "sa": 6
+      },
+      "byLevel": {
+        "VDC": 16,
+        "Vận dụng": 14,
+        "Cơ bản": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "sizeKB": 51.5
     }
   ],
-  "totalBanks": 96
+  "totalBanks": 103
 }
