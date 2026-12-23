@@ -67,9 +67,9 @@
     "unit": "",
     "traps": [],
     "hints": [
-      "Cấu hình ion M³⁺ có 5e độc thân là [Ar]3d⁵."
+      "Cấu hình ion M³⁺ có 5e độc thân là [Ar]₃d⁵."
     ],
-    "solution": "<p>Ion M<sup>3+</sup> có 5 electron độc thân ⇒ cấu hình [Ar]3d<sup>5</sup> ⇒ M là <b>Fe (Z = 26)</b>: [Ar]3d<sup>6</sup>4s<sup>2</sup>.</p><p>Kiểm tra: Fe<sup>2+</sup> làm mất màu dung dịch KMnO<sub>4</sub>/H<sup>+</sup> và Fe là kim loại phổ biến đứng thứ 2 trong vỏ Trái Đất.</p><p><b>Đáp số: 26</b></p>"
+    "solution": "<p>Ion M<sup>3+</sup> có 5 electron độc thân ⇒ cấu hình [Ar]₃d<sup>5</sup> ⇒ M là <b>Fe (Z = 26)</b>: [Ar]₃d<sup>6</sup>4s<sup>2</sup>.</p><p>Kiểm tra: Fe<sup>2+</sup> làm mất màu dung dịch KMnO<sub>4</sub>/H<sup>+</sup> và Fe là kim loại phổ biến đứng thứ 2 trong vỏ Trái Đất.</p><p><b>Đáp số: 26</b></p>"
   },
   {
     "id": "vc9_q5",
@@ -242,7 +242,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Trong công nghiệp sản xuất sulfuric acid, người ta dùng dung dịch H₂SO₄ 98% để hấp thụ hoàn toàn SO₃ tạo ra sản phẩm là oleum (H₂SO₄.nSO3). Lấy 5,0 gam oleum sinh ra ở trên pha loãng với nước cất thu được 1000 mL dung dịch H₂SO₄ loãng (dung dịch X). Để xác định nồng độ H₂SO₄ trong X, người ta tiến hành chuẩn độ như sau:\n- Bước 1: Rửa sạch burette loại 25 mL bằng nước cất, tráng lại bằng dd chuẩn NaOH 0,1M rồi lắp burette lên giá đỡ, cho dung dịch chuẩn NaOH 0,1M vào burette, điều chỉnh dung dịch trong burette đến vạch 0.\n- Bước 2: Hút 10,0 mL dd X cho vào bình tam giác 250 mL. Thêm 3-4 giọt phenolphthalein, lắc đều.\n- Bước 3: Mở khóa burette để dung dịch NaOH được nhỏ từ từ xuống bình tam giác, lắc đều cho đến khi dung dịch chuyển từ không màu sang màu hồng bền trong khoảng 30 giây thì dừng lại, ghi thể tích dung dịch NaOH đã dùng. Kết quả của 3 lần chuẩn độ như sau:\nLần chuẩn độ 1 2 3 Thể tích dung dịch NaOH đã dùng (mL) 11,7 11,8 11,7 Để sản xuất được 15 tấn oleum ở trên cần dùng m tấn dung dịch H₂SO₄ 98%. Tính giá trị của m? (làm tròn đến hàng phần mười)",
+    "stem": "Trong công nghiệp sản xuất sulfuric acid, người ta dùng dung dịch H₂SO₄ 98% để hấp thụ hoàn toàn SO₃ tạo ra sản phẩm là oleum (H₂SO₄.nSO₃). Lấy 5,0 gam oleum sinh ra ở trên pha loãng với nước cất thu được 1000 mL dung dịch H₂SO₄ loãng (dung dịch X). Để xác định nồng độ H₂SO₄ trong X, người ta tiến hành chuẩn độ như sau:\n- Bước 1: Rửa sạch burette loại 25 mL bằng nước cất, tráng lại bằng dd chuẩn NaOH 0,1M rồi lắp burette lên giá đỡ, cho dung dịch chuẩn NaOH 0,1M vào burette, điều chỉnh dung dịch trong burette đến vạch 0.\n- Bước 2: Hút 10,0 mL dd X cho vào bình tam giác 250 mL. Thêm 3-4 giọt phenolphthalein, lắc đều.\n- Bước 3: Mở khóa burette để dung dịch NaOH được nhỏ từ từ xuống bình tam giác, lắc đều cho đến khi dung dịch chuyển từ không màu sang màu hồng bền trong khoảng 30 giây thì dừng lại, ghi thể tích dung dịch NaOH đã dùng. Kết quả của 3 lần chuẩn độ như sau:\nLần chuẩn độ 1 2 3 Thể tích dung dịch NaOH đã dùng (mL) 11,7 11,8 11,7 Để sản xuất được 15 tấn oleum ở trên cần dùng m tấn dung dịch H₂SO₄ 98%. Tính giá trị của m? (làm tròn đến hàng phần mười)",
     "answer": "13",
     "tolerance": 0,
     "unit": "",
@@ -423,7 +423,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Việc khử SO<sub>2</sub> trong khí thải theo quy trình Wellman–Lord dùng dung dịch hấp thụ Na<sub>2</sub>SO<sub>3</sub> gồm các phản ứng:<br>(1) Na<sub>2</sub>SO<sub>3</sub>(aq) + SO<sub>2</sub>(g) + H<sub>2</sub>O(l) → 2NaHSO<sub>3</sub>(aq)<br>(2) 2NaHSO<sub>3</sub>(aq) → Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>(s) + H<sub>2</sub>O(l)<br>(3) Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>(s) + H<sub>2</sub>O(l) —t°→ 2NaHSO<sub>3</sub>(aq)<br>(4) 2NaHSO<sub>3</sub>(aq) —t°→ Na<sub>2</sub>SO<sub>3</sub>(aq) + SO<sub>2</sub>(g) + H<sub>2</sub>O(l)<br>Cho các phát biểu:<br>(1) Phản ứng (1) đóng vai trò hấp thụ SO<sub>2</sub> trong khí thải.<br>(2) Trong quy trình không có phản ứng oxi hoá – khử xảy ra.<br>(3) Hạn chế của quy trình là sản phẩm cuối cùng vẫn là khí SO<sub>2</sub> ban đầu.<br>(4) Chỉ có Na<sub>2</sub>SO<sub>3</sub> là chất được tái chế trong quy trình.<br>Số phát biểu đúng là bao nhiêu?",
+    "stem": "Việc khử SO<sub>2</sub> trong khí thải theo quy trình Wellman–Lord dùng dung dịch hấp thụ Na<sub>2</sub>SO<sub>3</sub> gồm các phản ứng:<br>(1) Na<sub>2</sub>SO<sub>3</sub>(aq) + SO<sub>2</sub>(g) + H<sub>2</sub>O(l) → 2NaHSO<sub>3</sub>(aq)<br>(2) 2NaHSO<sub>3</sub>(aq) → Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>(s) + H<sub>2</sub>O(l)<br>(3) Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>(s) + H<sub>2</sub>O(l) —(t°)→ 2NaHSO<sub>3</sub>(aq)<br>(4) 2NaHSO<sub>3</sub>(aq) —(t°)→ Na<sub>2</sub>SO<sub>3</sub>(aq) + SO<sub>2</sub>(g) + H<sub>2</sub>O(l)<br>Cho các phát biểu:<br>(1) Phản ứng (1) đóng vai trò hấp thụ SO<sub>2</sub> trong khí thải.<br>(2) Trong quy trình không có phản ứng oxi hoá – khử xảy ra.<br>(3) Hạn chế của quy trình là sản phẩm cuối cùng vẫn là khí SO<sub>2</sub> ban đầu.<br>(4) Chỉ có Na<sub>2</sub>SO<sub>3</sub> là chất được tái chế trong quy trình.<br>Số phát biểu đúng là bao nhiêu?",
     "answer": "2",
     "tolerance": 0,
     "unit": "phát biểu",
@@ -568,7 +568,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Magnetide là một khoáng vật quan trọng trong ngành công nghiệp và khai thác quặng sắt, có thành chính là Fe₃O₄. Hàm lượng sắt trong quặng này có thể được xác định bằng phương pháp chuẩn độ. Người ta tiến hành thí nghiệm như sau:\n• Bước 1: Cân chính xác 5,0 gam mẫu quặng magnetide đã nghiền mịn và chuyển toàn bộ sang cốc thủy tinh 100 mL.\n• Bước 2: Thêm 50 mL dung dịch H₂SO₄ loãng vào cốc, đun nhẹ để hòa tan quặng. Sau khi hòa tan hoàn toàn, lọc lấy dung dịch và loại bỏ phần không tan. Sau đó định mức thành 100 mL dung dịch.\n• Bước 3: Hút chính xác 10,00 mL dung dịch sau khi định mức cho vào bình tam giác, thêm 4 mL dung dịch H₂SO₄ loãng và thêm tiếp 10 giọt dung dịch H₃PO₄ (để che màu vàng của ion Fe³⁺). Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO₄ nồng độ 0,02M đến khi xuất hiện màu hồng nhạt bền trong 10 giây thì dừng lại. Lặp lại thí nghiệm ba lần thấy thể tích KMnO₄ trung bình dùng là 20,04ml. Phần trăm Fe trong quặng là bao nhiêu%? (Làm tròn kết quả đến hàng phần mười). Cho phản ứng chuẩn độ như sau:10FeSO4 + 2KMnO4 + 8H2SO4 → 5Fe2(SO₄)3 + 2MnSO4 + K₂SO₄ + 8H2O",
+    "stem": "Magnetide là một khoáng vật quan trọng trong ngành công nghiệp và khai thác quặng sắt, có thành chính là Fe₃O₄. Hàm lượng sắt trong quặng này có thể được xác định bằng phương pháp chuẩn độ. Người ta tiến hành thí nghiệm như sau:\n• Bước 1: Cân chính xác 5,0 gam mẫu quặng magnetide đã nghiền mịn và chuyển toàn bộ sang cốc thủy tinh 100 mL.\n• Bước 2: Thêm 50 mL dung dịch H₂SO₄ loãng vào cốc, đun nhẹ để hòa tan quặng. Sau khi hòa tan hoàn toàn, lọc lấy dung dịch và loại bỏ phần không tan. Sau đó định mức thành 100 mL dung dịch.\n• Bước 3: Hút chính xác 10,00 mL dung dịch sau khi định mức cho vào bình tam giác, thêm 4 mL dung dịch H₂SO₄ loãng và thêm tiếp 10 giọt dung dịch H₃PO₄ (để che màu vàng của ion Fe³⁺). Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO₄ nồng độ 0,02M đến khi xuất hiện màu hồng nhạt bền trong 10 giây thì dừng lại. Lặp lại thí nghiệm ba lần thấy thể tích KMnO₄ trung bình dùng là 20,04ml. Phần trăm Fe trong quặng là bao nhiêu%? (Làm tròn kết quả đến hàng phần mười). Cho phản ứng chuẩn độ như sau:10FeSO₄ + 2KMnO₄ + 8H₂SO₄ → 5Fe₂(SO₄)₃ + 2MnSO₄ + K₂SO₄ + 8H₂O",
     "answer": "67.3",
     "tolerance": 0.1,
     "unit": "%",
@@ -586,7 +586,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Cisplatin (hợp chất A) là một phức chất của platinum với NH₃ và Cl– có công thức [Pt(NH₃)2Cl2], được sử dụng làm thuốc hóa trị trong điều trị một số bệnh ung thư. Trong một bài báo khoa học được công bố năm 2018 của Arnoud Boot và các cộng sự đã nghiên cứu về cân bằng hóa học của sự thủy phân A trong các điều kiện khác nhau như trong máu (nồng độ Cl– khoảng 100⋅10–3 M) hoặc trong tế bào (nồng Cl– khoảng 4⋅10–3 đến 20⋅10–3 M). Một trong số các cân bằng xảy ra đầu tiên với A như sau Phức chất B là dạng hoạt động sinh học và có khả năng tương tác với DNA của tế bào tốt hơn so với A. Cho các phát biểu sau:\n(1) A và B đều có dạng hình học tứ diện.\n(2) Nguyên tử trung tâm trong A và B đều là Pt2+ .\n(3) Phức chất B có điện tích là +1.\n(4) Transplatin là một đồng phân của (A) được biểu diễn bằng công thức dưới đây:\n(5) Hoạt tính sinh học của cisplatin khi ở trong tế bào sẽ cao hơn khi ở trong máu. Liệt kê các phát biểu đúng theo số thứ tự tăng dần? (ví dụ: 23, 123, 1234….)",
+    "stem": "Cisplatin (hợp chất A) là một phức chất của platinum với NH₃ và Cl– có công thức [Pt(NH₃)₂Cl₂], được sử dụng làm thuốc hóa trị trong điều trị một số bệnh ung thư. Trong một bài báo khoa học được công bố năm 2018 của Arnoud Boot và các cộng sự đã nghiên cứu về cân bằng hóa học của sự thủy phân A trong các điều kiện khác nhau như trong máu (nồng độ Cl– khoảng 100⋅10–3 M) hoặc trong tế bào (nồng Cl– khoảng 4⋅10–3 đến 20⋅10–3 M). Một trong số các cân bằng xảy ra đầu tiên với A như sau Phức chất B là dạng hoạt động sinh học và có khả năng tương tác với DNA của tế bào tốt hơn so với A. Cho các phát biểu sau:\n(1) A và B đều có dạng hình học tứ diện.\n(2) Nguyên tử trung tâm trong A và B đều là Pt2+ .\n(3) Phức chất B có điện tích là +1.\n(4) Transplatin là một đồng phân của (A) được biểu diễn bằng công thức dưới đây:\n(5) Hoạt tính sinh học của cisplatin khi ở trong tế bào sẽ cao hơn khi ở trong máu. Liệt kê các phát biểu đúng theo số thứ tự tăng dần? (ví dụ: 23, 123, 1234….)",
     "answer": "4",
     "tolerance": 0,
     "unit": "phối tử",
@@ -640,7 +640,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Khi bảo quản trong phòng thí nghiệm, muối Mohr (FeSO₄.(NH₄)2SO4.6H2O) hút ẩm và bị oxi hóa một phần bởi O₂ trong không khí thành hỗn hợp X. Để xác định phần trăm khối lượng muối Mohr trong X, tiến hành hòa tan hoàn toàn 2,656 gam X trong nước rồi pha thành 100,0 mL dung dịch Y. Chuẩn độ 10,00 mL dung dịch Y (trong môi trường sulfuric acid loãng, dư) bằng dung dịch KMnO₄ nồng độ 0,012 M đến khi xuất hiện màu hồng nhạt thì dừng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần nữa. Thể tích trung bình của dung dịch KMnO₄ sau 3 lần chuẩn độ là 9,72 mL. Phần trăm khối lượng của muối Mohr trong X là a %. Tính giá trị của a (làm tròn đến hàng phần mười). Cho biết nguyên tử khối của các nguyên tố: H=1; N=14; O=16; S=32; K=39; Mn=55; Fe=56.",
+    "stem": "Khi bảo quản trong phòng thí nghiệm, muối Mohr (FeSO₄.(NH₄)₂SO₄.6H₂O) hút ẩm và bị oxi hóa một phần bởi O₂ trong không khí thành hỗn hợp X. Để xác định phần trăm khối lượng muối Mohr trong X, tiến hành hòa tan hoàn toàn 2,656 gam X trong nước rồi pha thành 100,0 mL dung dịch Y. Chuẩn độ 10,00 mL dung dịch Y (trong môi trường sulfuric acid loãng, dư) bằng dung dịch KMnO₄ nồng độ 0,012 M đến khi xuất hiện màu hồng nhạt thì dừng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần nữa. Thể tích trung bình của dung dịch KMnO₄ sau 3 lần chuẩn độ là 9,72 mL. Phần trăm khối lượng của muối Mohr trong X là a %. Tính giá trị của a (làm tròn đến hàng phần mười). Cho biết nguyên tử khối của các nguyên tố: H=1; N=14; O=16; S=32; K=39; Mn=55; Fe=56.",
     "answer": "86.1",
     "tolerance": 0.1,
     "unit": "%",
@@ -676,7 +676,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Nhỏ muối thiocyanate (SCN⁻) vào dung dịch muối Fe³⁺ loãng, dung dịch từ màu vàng nhạt chuyển sang màu đỏ máu là do 1 phối tử nước trong phức chất aqua của Fe³⁺ (có cấu trúc bát diện) bị thay thế bởi 1 phối tử SCN⁻. Cho các phát biểu:\n(1) Phức chất aqua của Fe³⁺ có công thức hoá học là [Fe(H₂O)6]3+.\n(2) Phức chất màu đỏ máu có công thức hoá học là [Fe(H₂O)5(SCN)]2+.\n(3) Trong phức chất màu đỏ máu có chứa 6 loại phối tử.\n(4) Nguyên tử trung tâm trong phức chất màu đỏ máu là Fe³⁺. Trong các phát biểu trên thì những phát biểu nào đúng (liệt kê theo thứ tự số tăng dần)",
+    "stem": "Nhỏ muối thiocyanate (SCN⁻) vào dung dịch muối Fe³⁺ loãng, dung dịch từ màu vàng nhạt chuyển sang màu đỏ máu là do 1 phối tử nước trong phức chất aqua của Fe³⁺ (có cấu trúc bát diện) bị thay thế bởi 1 phối tử SCN⁻. Cho các phát biểu:\n(1) Phức chất aqua của Fe³⁺ có công thức hoá học là [Fe(H₂O)₆]³⁺.\n(2) Phức chất màu đỏ máu có công thức hoá học là [Fe(H₂O)₅(SCN)]²⁺.\n(3) Trong phức chất màu đỏ máu có chứa 6 loại phối tử.\n(4) Nguyên tử trung tâm trong phức chất màu đỏ máu là Fe³⁺. Trong các phát biểu trên thì những phát biểu nào đúng (liệt kê theo thứ tự số tăng dần)",
     "answer": "6",
     "tolerance": 0,
     "unit": "phối tử",
@@ -702,7 +702,7 @@
     "hints": [
       "Nhớ 2 trường hợp nhảy electron từ 4s sang 3d là Cr và Cu."
     ],
-    "solution": "<p>Trong dãy kim loại chuyển tiếp thứ nhất (Z = 21 → 29), có <b>2 nguyên tố</b> có cấu hình bão hòa/bán bão hòa phân lớp 3d với phân lớp 4s<sup>1</sup>:</p><ul><li><b>Cr (Z = 24)</b>: [Ar]3d<sup>5</sup>4s<sup>1</sup></li><li><b>Cu (Z = 29)</b>: [Ar]3d<sup>10</sup>4s<sup>1</sup></li></ul><p><b>Đáp số: 2</b></p>"
+    "solution": "<p>Trong dãy kim loại chuyển tiếp thứ nhất (Z = 21 → 29), có <b>2 nguyên tố</b> có cấu hình bão hòa/bán bão hòa phân lớp 3d với phân lớp 4s<sup>1</sup>:</p><ul><li><b>Cr (Z = 24)</b>: [Ar]₃d<sup>5</sup>4s<sup>1</sup></li><li><b>Cu (Z = 29)</b>: [Ar]₃d<sup>10</sup>4s<sup>1</sup></li></ul><p><b>Đáp số: 2</b></p>"
   },
   {
     "id": "vc9_q52",
@@ -712,7 +712,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Cho các phát biểu sau:\n(a) Nguyên tắc làm mềm nước cứng là làm giảm nồng độ các cation Mg²⁺ và Ca²⁺ trong nước cứng. (b) Dùng Ca(OH)₂ với lượng vừa đủ có thể làm mất tính cứng tạm thời của nước. (c) Dùng Na₂CO₃ dư có thể làm mất tính cứng vĩnh cửu của nước. (d) Phương pháp trao đổi ion làm giảm được tính cứng tạm thời nhưng không thể làm giảm được tính cứng vĩnh cửu của nước. (e) Vật liệu trao đổi ion thường được làm từ các loại nhựa. Cationite là một loại nhựa trao đổi cation có thể làm mềm nước cứng theo phương trình sau: M2+ 2RSO3X → (RSO3)2M + 2X+ (Trong đó M2+ là kí hiệu chung của Ca²⁺, Mg²⁺; X+ là H⁺ hoặc Na⁺). Khi dùng 1,50 kg một loại cationite (có phần trăm khối lượng sulfur là 7,94%; sulfur chỉ tồn tại ở dạng RSO3X) có thể loại bỏ tối đa 1,86 mol M2+. (Kết quả làm tròn đến hàng phần trăm) Số phát biểu đúng là:",
+    "stem": "Cho các phát biểu sau:\n(a) Nguyên tắc làm mềm nước cứng là làm giảm nồng độ các cation Mg²⁺ và Ca²⁺ trong nước cứng. (b) Dùng Ca(OH)₂ với lượng vừa đủ có thể làm mất tính cứng tạm thời của nước. (c) Dùng Na₂CO₃ dư có thể làm mất tính cứng vĩnh cửu của nước. (d) Phương pháp trao đổi ion làm giảm được tính cứng tạm thời nhưng không thể làm giảm được tính cứng vĩnh cửu của nước. (e) Vật liệu trao đổi ion thường được làm từ các loại nhựa. Cationite là một loại nhựa trao đổi cation có thể làm mềm nước cứng theo phương trình sau: M2+ 2RSO3X → (RSO3)₂M + 2X+ (Trong đó M2+ là kí hiệu chung của Ca²⁺, Mg²⁺; X+ là H⁺ hoặc Na⁺). Khi dùng 1,50 kg một loại cationite (có phần trăm khối lượng sulfur là 7,94%; sulfur chỉ tồn tại ở dạng RSO3X) có thể loại bỏ tối đa 1,86 mol M2+. (Kết quả làm tròn đến hàng phần trăm) Số phát biểu đúng là:",
     "answer": "3",
     "tolerance": 0,
     "unit": "chất",
@@ -846,7 +846,7 @@
     "hints": [
       "Tính m(CaCO₃) nguyên chất rồi nhân tỉ lệ 56/100 và hiệu suất 75%."
     ],
-    "solution": "<p>m<sub>CaCO₃</sub> = 1000 × 80% = 800 kg ⇒ n<sub>CaCO₃</sub> = 800 / 100 = 8 kmol.</p><p>CaCO<sub>3</sub> —t°→ CaO + CO<sub>2</sub> (H = 75%)</p><p>m<sub>CaO</sub> = 8 × 75% × 56 = <b>336 kg</b>.</p><p><b>Đáp số: 336</b></p>"
+    "solution": "<p>m<sub>CaCO₃</sub> = 1000 × 80% = 800 kg ⇒ n<sub>CaCO₃</sub> = 800 / 100 = 8 kmol.</p><p>CaCO<sub>3</sub> —(t°)→ CaO + CO<sub>2</sub> (H = 75%)</p><p>m<sub>CaO</sub> = 8 × 75% × 56 = <b>336 kg</b>.</p><p><b>Đáp số: 336</b></p>"
   },
   {
     "id": "vc9_q60",
@@ -882,7 +882,7 @@
     "hints": [
       "Kim loại kiềm (K, Na) không đẩy được kim loại yếu hơn ra khỏi dung dịch muối."
     ],
-    "solution": "<ul><li><b>(1) Đúng</b>: điện phân dung dịch thu Cu ở cathode.</li><li>(2) Sai: K phản ứng với nước tạo KOH, sau đó tạo kết tủa Cu(OH)<sub>2</sub>, không thu được Cu.</li><li><b>(3) Đúng</b>: 2CuO + C —t°→ 2Cu + CO<sub>2</sub>.</li><li><b>(4) Đúng</b>: CuO + CO —t°→ Cu + CO<sub>2</sub>.</li></ul><p>Có <b>3 phương án</b>: (1), (3), (4).</p><p><b>Đáp số: 3</b></p>"
+    "solution": "<ul><li><b>(1) Đúng</b>: điện phân dung dịch thu Cu ở cathode.</li><li>(2) Sai: K phản ứng với nước tạo KOH, sau đó tạo kết tủa Cu(OH)<sub>2</sub>, không thu được Cu.</li><li><b>(3) Đúng</b>: 2CuO + C —(t°)→ 2Cu + CO<sub>2</sub>.</li><li><b>(4) Đúng</b>: CuO + CO —(t°)→ Cu + CO<sub>2</sub>.</li></ul><p>Có <b>3 phương án</b>: (1), (3), (4).</p><p><b>Đáp số: 3</b></p>"
   },
   {
     "id": "vc9_q65",
@@ -892,7 +892,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Trong công nghiệp sản xuất sulfuric acid, người ta dùng dung dịch H₂SO₄ 98% để hấp thụ hoàn toàn SO₃ tạo ra sản phẩm là oleum (H₂SO₄.nSO3). Lấy 5,0 gam oleum sinh ra ở trên pha loãng với nước cất thu được 1000 mL dung dịch H₂SO₄ loãng (dung dịch X). Để xác định nồng độ H₂SO₄ trong X, người ta tiến hành chuẩn độ như sau:\n- Bước 1: Rửa sạch burette loại 25 mL bằng nước cất, tráng lại bằng dd chuẩn NaOH 0,1M rồi lắp burette lên giá đỡ, cho dung dịch chuẩn NaOH 0,1M vào burette, điều chỉnh dung dịch trong burette đến vạch 0.\n- Bước 2: Hút 10,0 mL dd X cho vào bình tam giác 250 mL. Thêm 3-4 giọt phenolphthalein, lắc đều.\n- Bước 3: Mở khóa burette để dung dịch NaOH được nhỏ từ từ xuống bình tam giác, lắc đều cho đến khi dung dịch chuyển từ không màu sang màu hồng bền trong khoảng 30 giây thì dừng lại, ghi thể tích dung dịch NaOH đã dùng. Kết quả của 3 lần chuẩn độ như sau:\nLần chuẩn độ 1 2 3 Thể tích dung dịch NaOH đã dùng (mL) 11,7 11,8 11,7 Để sản xuất được 15 tấn oleum ở trên cần dùng m tấn dung dịch H₂SO₄ 98%. Tính giá trị của m? (làm tròn đến hàng phần mười)",
+    "stem": "Trong công nghiệp sản xuất sulfuric acid, người ta dùng dung dịch H₂SO₄ 98% để hấp thụ hoàn toàn SO₃ tạo ra sản phẩm là oleum (H₂SO₄.nSO₃). Lấy 5,0 gam oleum sinh ra ở trên pha loãng với nước cất thu được 1000 mL dung dịch H₂SO₄ loãng (dung dịch X). Để xác định nồng độ H₂SO₄ trong X, người ta tiến hành chuẩn độ như sau:\n- Bước 1: Rửa sạch burette loại 25 mL bằng nước cất, tráng lại bằng dd chuẩn NaOH 0,1M rồi lắp burette lên giá đỡ, cho dung dịch chuẩn NaOH 0,1M vào burette, điều chỉnh dung dịch trong burette đến vạch 0.\n- Bước 2: Hút 10,0 mL dd X cho vào bình tam giác 250 mL. Thêm 3-4 giọt phenolphthalein, lắc đều.\n- Bước 3: Mở khóa burette để dung dịch NaOH được nhỏ từ từ xuống bình tam giác, lắc đều cho đến khi dung dịch chuyển từ không màu sang màu hồng bền trong khoảng 30 giây thì dừng lại, ghi thể tích dung dịch NaOH đã dùng. Kết quả của 3 lần chuẩn độ như sau:\nLần chuẩn độ 1 2 3 Thể tích dung dịch NaOH đã dùng (mL) 11,7 11,8 11,7 Để sản xuất được 15 tấn oleum ở trên cần dùng m tấn dung dịch H₂SO₄ 98%. Tính giá trị của m? (làm tròn đến hàng phần mười)",
     "answer": "4.6",
     "tolerance": 0.1,
     "unit": "tấn",
@@ -928,7 +928,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Trong một nghiên cứu phân tích thành phần hợp kim từ huy chương đồng của Thế vận hội London 2012, người ta đã thực hiện quy trình định lượng như sau:\n- Hòa tan 0,800g mẫu huy chương đồng vào dung dịch nitric acid (HNO₃) đậm đặc, nóng.\n- Sau khi làm nguội và pha loãng, thêm một lượng dư dung dịch potassium iodide vào rồi tiếp tục pha loãng dung dịch đến 250,0 mL.\n- Biết 25,00 mL mẫu dung dịch này phản ứng vừa đủ với 12,20mL dung dịch sodium thiosulfate 0,100 M. Cho các phương trình xảy ra như sau:\n2Cu2+(aq) + 4I-(aq) → 2CuI(s) + I₂(aq) I₂(aq) + 2S2O32-(aq) → 2I-(aq) + S₄O₆₂-(aq) Biết rằng các huy chương Đồng được làm bằng hợp kim chứa copper. Tính % khối lượng copper (Cu) trong chiếc huy chương trên. (Kết quả làm tròn đến hàng phần mười)",
+    "stem": "Trong một nghiên cứu phân tích thành phần hợp kim từ huy chương đồng của Thế vận hội London 2012, người ta đã thực hiện quy trình định lượng như sau:\n- Hòa tan 0,800g mẫu huy chương đồng vào dung dịch nitric acid (HNO₃) đậm đặc, nóng.\n- Sau khi làm nguội và pha loãng, thêm một lượng dư dung dịch potassium iodide vào rồi tiếp tục pha loãng dung dịch đến 250,0 mL.\n- Biết 25,00 mL mẫu dung dịch này phản ứng vừa đủ với 12,20mL dung dịch sodium thiosulfate 0,100 M. Cho các phương trình xảy ra như sau:\n2Cu₂+(aq) + 4I⁻(aq) → 2CuI(s) + I₂(aq) I₂(aq) + 2S2O32-(aq) → 2I⁻(aq) + S₄O₆₂-(aq) Biết rằng các huy chương Đồng được làm bằng hợp kim chứa copper. Tính % khối lượng copper (Cu) trong chiếc huy chương trên. (Kết quả làm tròn đến hàng phần mười)",
     "answer": "97.6",
     "tolerance": 0.1,
     "unit": "%",

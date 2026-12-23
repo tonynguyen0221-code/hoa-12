@@ -279,7 +279,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đồ thị – Thực tế Phần 3 (Câu 16)",
-    "stem": "Hiện nay người ta dùng thiết bị breathalyzer để đo nồng độ cồn trong khí thở của người tham gia giao thông. Khi có nồng độ cồn trong khí thở sẽ xảy ra phản ứng:\nC₂H₅OH + K₂Cr₂O₇ + H₂SO₄ CH₃COOH + Cr2(SO₄)3 + K₂SO₄ + H₂O (*) Tùy thuộc vào lượng K₂Cr₂O₇ phản ứng, trên màn hình thiết bị sẽ xuất hiện số chỉ nồng độ cồn tương ứng. Người đi xe máy có nồng độ cồn trong khí thở sẽ bị xử phạt theo khung sau đây (trích từ Nghị định 100/ 2019/ NĐ-CP sửa đổi tại Nghị định 123/2021/NĐ-CP):\nNồng độ cồn Mức tiền phạt Hình phạt bổ sung (mg/1L khí thở) (VND) (tước giấy phép lái xe) ≤ 0,25 2 triệu - 3 triệu 10 - 12 tháng 0,25 đến 0,4 4 triệu - 5 triệu 16 - 18 tháng > 0,4 6 triệu - 8 triệu 22 - 24 tháng Chọn đúng hoặc sai trong mỗi phát biểu sau:",
+    "stem": "Hiện nay người ta dùng thiết bị breathalyzer để đo nồng độ cồn trong khí thở của người tham gia giao thông. Khi có nồng độ cồn trong khí thở sẽ xảy ra phản ứng:\nC₂H₅OH + K₂Cr₂O₇ + H₂SO₄ CH₃COOH + Cr2(SO₄)₃ + K₂SO₄ + H₂O (*) Tùy thuộc vào lượng K₂Cr₂O₇ phản ứng, trên màn hình thiết bị sẽ xuất hiện số chỉ nồng độ cồn tương ứng. Người đi xe máy có nồng độ cồn trong khí thở sẽ bị xử phạt theo khung sau đây (trích từ Nghị định 100/ 2019/ NĐ-CP sửa đổi tại Nghị định 123/2021/NĐ-CP):\nNồng độ cồn Mức tiền phạt Hình phạt bổ sung (mg/1L khí thở) (VND) (tước giấy phép lái xe) ≤ 0,25 2 triệu - 3 triệu 10 - 12 tháng 0,25 đến 0,4 4 triệu - 5 triệu 16 - 18 tháng > 0,4 6 triệu - 8 triệu 22 - 24 tháng Chọn đúng hoặc sai trong mỗi phát biểu sau:",
     "statements": [
       {
         "label": "a",
@@ -291,7 +291,7 @@
         "label": "b",
         "text": "Tổng hệ số tối giản của tất cả các chất tham gia và sản phẩm trong phản ứng (*) bằng 30.",
         "ans": false,
-        "trap": "3C2H5OH + 2K2Cr2O7 + 8H2SO4 → 3CH3COOH + 2Cr2(SO₄)3 + 2K2SO4 + 11H2O ⇒ tổng hệ số = 3+2+8+3+2+2+11 = 31."
+        "trap": "3C₂H₅OH + 2K₂Cr₂O₇ + 8H₂SO₄ → 3CH₃COOH + 2Cr2(SO₄)₃ + 2K₂SO₄ + 11H₂O ⇒ tổng hệ số = 3+2+8+3+2+2+11 = 31."
       },
       {
         "label": "c",
@@ -411,7 +411,7 @@
         "label": "b",
         "text": "Công thức phân tử của rutin là C<sub>26</sub>H<sub>28</sub>O<sub>16</sub>.",
         "ans": false,
-        "trap": "Rutin là C₂₇H₃₀O₁₆ (bằng C₁₅H₁₀O₇ + C₆H₁₂O₆ + C₆H₁₂O₅ − 2H2O)."
+        "trap": "Rutin là C₂₇H₃₀O₁₆ (bằng C₁₅H₁₀O₇ + C₆H₁₂O₆ + C₆H₁₂O₅ − 2H₂O)."
       },
       {
         "label": "c",
@@ -427,7 +427,7 @@
       }
     ],
     "hints": [
-      "Bảo toàn nguyên tử: C₁₅H₁₀O₇ + C₆H₁₂O₆ + C₆H₁₂O₅ − 2H2O = C₂₇H₃₀O₁₆."
+      "Bảo toàn nguyên tử: C₁₅H₁₀O₇ + C₆H₁₂O₆ + C₆H₁₂O₅ − 2H₂O = C₂₇H₃₀O₁₆."
     ],
     "solution": "<p><b>a) Sai.</b> <b>b) Sai</b> (C<sub>27</sub>H<sub>30</sub>O<sub>16</sub>). <b>c) Đúng</b> (độ tan giảm mạnh từ 5,2 xuống 0,125 g/L). <b>d) Đúng.</b></p>"
   },
@@ -467,7 +467,7 @@
       "Cân bằng sai tỉ lệ electron: 1 C₂H₅OH nhường 12e (C từ −2 lên +4), 1 CrO₃ nhận 3e ⇒ tỉ lệ 1 C₂H₅OH: 4 CrO₃."
     ],
     "hints": [
-      "C₂H₅OH + 4CrO3 → 2Cr2O3 + 2CO2 + 3H2O ⇒ n(C₂H₅OH) = 0,25·n(CrO₃)."
+      "C₂H₅OH + 4CrO₃ → 2Cr₂O₃ + 2CO₂ + 3H₂O ⇒ n(C₂H₅OH) = 0,25·n(CrO₃)."
     ],
     "solution": "<p>PTHH: C<sub>2</sub>H<sub>5</sub>OH + 4CrO<sub>3</sub> → 2Cr<sub>2</sub>O<sub>3</sub> + 2CO<sub>2</sub> + 3H<sub>2</sub>O.</p><p>n<sub>CrO<sub>3</sub></sub> = 16 / 100 = 0,16 mmol ⇒ n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 0,04 mmol ⇒ m = 0,04 × 46 = 1,84 mg/L.</p><p>Số đơn vị chuẩn = 1,84 / 0,23 = <b>8</b>.</p>"
   },

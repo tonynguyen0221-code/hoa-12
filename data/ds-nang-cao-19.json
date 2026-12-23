@@ -77,7 +77,7 @@
       }
     ],
     "hints": [
-      "A là [Co(NH₃)₄(NO₂)₂]+ (bát diện); B là phức chlorophyll có nhân Mg (vuông phẳng, 1 phối tử vòng porphyrin)."
+      "A là [Co(NH₃)₄(NO₂)₂]⁺ (bát diện); B là phức chlorophyll có nhân Mg (vuông phẳng, 1 phối tử vòng porphyrin)."
     ],
     "solution": "<b>a) Sai:</b> Phức A có nguyên tử trung tâm là Co (kim loại chuyển tiếp), nhưng phức B có nguyên tử trung tâm là Mg (kim loại kiềm thổ, nhóm IIA, không phải kim loại chuyển tiếp).<br><b>b) Sai:</b> Phức B chỉ có <b>1 phối tử</b> vòng lớn (porphyrin, phối tử 4 càng) liên kết với Mg qua 4 nguyên tử N.<br><b>c) Đúng:</b> Phức A có dạng hình học <b>bát diện</b>, còn phức B có dạng <b>vuông phẳng</b>.<br><b>d) Sai:</b> A có 2 loại phối tử (NH<sub>3</sub> và NO<sub>2</sub><sup>−</sup>), nhưng B chỉ có 1 phối tử duy nhất."
   },
@@ -498,7 +498,7 @@
         "label": "a",
         "text": "X có đồng phân hình học.",
         "ans": false,
-        "trap": "X là propene (CH2=CH-CH3) có 2 nguyên tử H ở cùng 1 C nối đôi nên không có đồng phân hình học"
+        "trap": "X là propene (CH₂=CH-CH₃) có 2 nguyên tử H ở cùng 1 C nối đôi nên không có đồng phân hình học"
       },
       {
         "label": "b",
@@ -557,11 +557,11 @@
         "label": "d",
         "text": "Trong phức chất [Fe(CN)<sub>6</sub>]<sup>n−</sup>, n luôn nhận giá trị là 4.",
         "ans": false,
-        "trap": "Còn tồn tại ion phức [Fe(CN)₆]3− (với Fe³⁺, n = 3)"
+        "trap": "Còn tồn tại ion phức [Fe(CN)₆]₃− (với Fe³⁺, n = 3)"
       }
     ],
     "hints": [
-      "Fe có cả số oxi hóa +2 và +3 nên tạo được [Fe(CN)₆]4− và [Fe(CN)₆]3−."
+      "Fe có cả số oxi hóa +2 và +3 nên tạo được [Fe(CN)₆]₄− và [Fe(CN)₆]₃−."
     ],
     "solution": "<b>a) Đúng:</b> x + 6×(−1) = −4 ⇒ x = +2 (Fe<sup>2+</sup>).<br><b>b) Sai:</b> Cả 6 phối tử CN<sup>−</sup> đều liên kết với nguyên tử trung tâm Fe<sup>2+</sup> bằng <b>6 liên kết cho–nhận</b> (liên kết phối trí).<br><b>c) Sai:</b> Để trung hòa điện tích 4− của ion phức cần 4 ion K<sup>+</sup> ⇒ công thức là <b>K<sub>4</sub>[Fe(CN)<sub>6</sub>]</b>.<br><b>d) Sai:</b> Với nguyên tử trung tâm Fe<sup>3+</sup> còn tạo được ion phức [Fe(CN)<sub>6</sub>]<sup>3−</sup> (n = 3)."
   },
@@ -591,7 +591,7 @@
         "label": "c",
         "text": "Tổng số nguyên tử oxygen trong một phân tử phèn trên là 28.",
         "ans": false,
-        "trap": "Công thức là K₂SO₄·Al₂(SO₄)₃·24H2O -> tổng số O = 4 + 12 + 24 = 40"
+        "trap": "Công thức là K₂SO₄·Al₂(SO₄)₃·24H₂O -> tổng số O = 4 + 12 + 24 = 40"
       },
       {
         "label": "d",
@@ -642,7 +642,7 @@
       }
     ],
     "hints": [
-      "FeS₂ → 2H2SO4; chú ý 40% tạp chất nên còn 60% FeS₂ nguyên chất."
+      "FeS₂ → 2H₂SO₄; chú ý 40% tạp chất nên còn 60% FeS₂ nguyên chất."
     ],
     "solution": "<b>a) Đúng:</b> Dùng H<sub>2</sub>SO<sub>4</sub> đặc (X) hấp thụ SO<sub>3</sub> tạo oleum H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> (Y), sau đó pha loãng bằng nước thu H<sub>2</sub>SO<sub>4</sub> 98%.<br><b>b) Sai:</b> Phản ứng thuận làm giảm số mol khí (3 mol → 2 mol) nên muốn tăng hiệu suất tạo SO<sub>3</sub> phải <b>tăng áp suất</b>.<br><b>c) Sai:</b> Chất xúc tác V<sub>2</sub>O<sub>5</sub> chỉ làm tăng tốc độ phản ứng (nhanh đạt cân bằng), <b>không</b> làm chuyển dịch cân bằng.<br><b>d) Sai:</b> m<sub>FeS<sub>2</sub></sub> = 3,2 × 60% = 1,92 tấn. Theo bảo toàn S: FeS<sub>2</sub> (120) → 2H<sub>2</sub>SO<sub>4</sub> (196) ⇒ m<sub>H<sub>2</sub>SO<sub>4</sub></sub> = (1,92 / 120) × 196 × 80% = <b>2,5088 tấn</b> (nếu tính dung dịch 98% là 2,56 tấn), không phải 1,544 tấn."
   },
@@ -735,7 +735,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q20.webp",
-    "stem": "Khi sản xuất sữa chua, việc làm lạnh có thể bắt đầu khi quá trình acid hóa đạt giá trị pH từ 4,4 đến 4,6. Một nhóm học sinh làm sữa chua, để xác định độ pH của một mẫu sữa chua này, nhóm chuẩn bị đủ các dụng cụ cần thiết, hóa chất gồm dung dịch NạOH 0,01 M, phenolphtalein. Kỹ thuật viên tiến hành thí nghiệm theo các bước sau:\nBước 1: Lấy 10 mL mẫu sữa chua cho vào bình tam giác, thêm vào bình 1-2 giọt phenolphthalein.\nBước 2: Cho vào burette 25 mL dung dịch NaOH 0,01 M, điều chỉnh burette về mức 0 và lắp các dụng cụ như hình vẽ.\nBước 3: Mở khóa burette, nhỏ từng giọt dung dịch NaOH xuống bình tam giác (lắc đều trong quá trình chuẩn độ) đến khi dung dịch xuất hiện màu hồng nhạt bền trong khoảng 10 giây thì dừng chuẩn độ. Ghi lại thể tích dung dịch NaOH đã dùng. Tiến hành chuẩn độ 3 lần, khi kết thúc chuẩn độ thì thể tích NaOH được ghi lại như bảng sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 Thể tích dung dịch NaOH (mL) 7,70 7,69 7,71 Cho biết trong sữa chua chỉ chứa thành phần acid là lactic acid, các acid khác không đáng kể; Ka của lactic acid là 1,4.10-4. Phương trình điện li của lactic acid như sau:\nCH₃-CH(OH)-COOH (aq) ⇌ ⇌ ⇌ CH₃-CH(OH)-COO⁻ (aq) + H⁺ (aq)",
+    "stem": "Khi sản xuất sữa chua, việc làm lạnh có thể bắt đầu khi quá trình acid hóa đạt giá trị pH từ 4,4 đến 4,6. Một nhóm học sinh làm sữa chua, để xác định độ pH của một mẫu sữa chua này, nhóm chuẩn bị đủ các dụng cụ cần thiết, hóa chất gồm dung dịch NạOH 0,01 M, phenolphtalein. Kỹ thuật viên tiến hành thí nghiệm theo các bước sau:\nBước 1: Lấy 10 mL mẫu sữa chua cho vào bình tam giác, thêm vào bình 1-2 giọt phenolphthalein.\nBước 2: Cho vào burette 25 mL dung dịch NaOH 0,01 M, điều chỉnh burette về mức 0 và lắp các dụng cụ như hình vẽ.\nBước 3: Mở khóa burette, nhỏ từng giọt dung dịch NaOH xuống bình tam giác (lắc đều trong quá trình chuẩn độ) đến khi dung dịch xuất hiện màu hồng nhạt bền trong khoảng 10 giây thì dừng chuẩn độ. Ghi lại thể tích dung dịch NaOH đã dùng. Tiến hành chuẩn độ 3 lần, khi kết thúc chuẩn độ thì thể tích NaOH được ghi lại như bảng sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 Thể tích dung dịch NaOH (mL) 7,70 7,69 7,71 Cho biết trong sữa chua chỉ chứa thành phần acid là lactic acid, các acid khác không đáng kể; Ka của lactic acid là 1,4.10-4. Phương trình điện li của lactic acid như sau:\nCH₃-CH(OH)-COOH (aq) ⇌ CH₃-CH(OH)-COO⁻ (aq) + H⁺ (aq)",
     "statements": [
       {
         "label": "a",
@@ -966,7 +966,7 @@
       }
     ],
     "hints": [
-      "[Ni(CO)₄] trung hòa điện tích (0); [Co(CN)₆]3− và [Co(NH₃)₆]3+ có điện tích đối nhau."
+      "[Ni(CO)₄] trung hòa điện tích (0); [Co(CN)₆]₃− và [Co(NH₃)₆]³⁺ có điện tích đối nhau."
     ],
     "solution": "<b>a) Đúng:</b> Cả hai ion phức đều có số phối trí 6 và dạng hình học bát diện.<br><b>b) Đúng:</b> Trong [Co(CN)<sub>6</sub>]<sup>3−</sup>: x − 6 = −3 ⇒ x = +3; trong [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>: y + 0 = +3 ⇒ y = +3.<br><b>c) Đúng:</b> Phức [Ni(CO)<sub>4</sub>] trung hòa điện (điện tích = 0). Để hợp chất trung hòa điện thì (−3)·a + (+3)·b = 0 ⇒ <b>a = b</b>.<br><b>d) Sai:</b> Màu sắc của phức chất phụ thuộc vào cả nguyên tử trung tâm lẫn <b>bản chất phối tử</b> (như CN<sup>−</sup> khác NH<sub>3</sub>)."
   },
@@ -1188,7 +1188,7 @@
         "label": "a",
         "text": "Đối với môi trường, sulfur dioxide gây ra hiện tượng hiệu ứng nhà kính.",
         "ans": false,
-        "trap": "SO₂ là nguyên nhân chính gây mưa acid (không phải khí nhà kính chính như CO₂, CH4)"
+        "trap": "SO₂ là nguyên nhân chính gây mưa acid (không phải khí nhà kính chính như CO₂, CH₄)"
       },
       {
         "label": "b",
