@@ -1,0 +1,668 @@
+[
+  {
+    "id": "lqdnb-26-q01",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Nitric acid loãng (HNO₃) không thể hiện tính oxi hóa khi tác dụng với chất nào sau đây?",
+    "options": [
+      "A. FeCO₃.",
+      "B. Cu.",
+      "C. FeO.",
+      "D. Cu(OH)₂."
+    ],
+    "answer": "D",
+    "hints": [
+      "Chọn chất mà nguyên tố kim loại đã đạt số oxi hóa cao nhất."
+    ],
+    "solution": "Trong Cu(OH)₂, đồng đã có số oxi hóa cao nhất +2 nên phản ứng với HNO₃ chỉ là phản ứng acid - base (không oxi hóa - khử). Chọn D."
+  },
+  {
+    "id": "lqdnb-26-q02",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Cho biết sức điện động chuẩn của pin Cu–Ag là 0,459 V; thế điện cực chuẩn của các cặp Cu²⁺/Cu là +0,340 V; Fe²⁺/Fe là -0,440 V. Sức điện động chuẩn của pin Fe–Ag là",
+    "options": [
+      "A. 1,239 V.",
+      "B. 0,262 V.",
+      "C. 1,658 V.",
+      "D. 0,581 V."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tính E°(Ag⁺/Ag) từ pin Cu–Ag trước."
+    ],
+    "solution": "E°(Ag⁺/Ag) = E°(Cu²⁺/Cu) + E°(Cu–Ag) = 0,340 + 0,459 = +0,799 V.\nE°(Fe–Ag) = 0,799 - (-0,440) = 1,239 V. Chọn A."
+  },
+  {
+    "id": "lqdnb-26-q03",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Tơ capron là loại tơ có tính dai, độ đàn hồi và độ bóng cao, ít thấm nước và được sử dụng để dệt vải may mặc. Tơ capron được tổng hợp từ caprolactam theo phương trình hóa học sau:\nCho các phát biểu sau:\na) Tơ capron được điều chế bằng phản ứng trùng hợp. b) Tơ capron là tơ bán tổng hợp. c) Phản ứng thuỷ phân hoàn toàn tơ capron trong môi trường base thuộc loại phản ứng giữ nguyên mạch polymer. d) Do tơ capron có các nhóm –CO–NH– nên tơ capron là peptide. Số phát biểu đúng là",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": "D",
+    "hints": [
+      "Caprolactam mở vòng tạo tơ capron là phản ứng trùng hợp; tơ capron là tơ tổng hợp."
+    ],
+    "solution": "Chỉ có phát biểu (a) đúng.\n- (b) Sai: tơ capron là tơ tổng hợp.\n- (c) Sai: thủy phân là phản ứng cắt mạch polymer.\n- (d) Sai: peptide tạo từ các α-amino acid, còn tơ capron tạo từ ε-amino acid (caprolactam). Chọn D.",
+    "image": "images/b12_lqdnb_q3.webp"
+  },
+  {
+    "id": "lqdnb-26-q04",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Từ phổ khối lượng MS, phân tử khối của alcohol X được xác định là 46. Công thức phù hợp với X là",
+    "options": [
+      "A. C₃H₇OH.",
+      "B. CH₃OH.",
+      "C. C₂H₅OH.",
+      "D. C₄H₉OH."
+    ],
+    "answer": "C",
+    "hints": [
+      "M(C₂H₅OH) = 24 + 5 + 17 = 46."
+    ],
+    "solution": "Alcohol có M = 46 là ethanol C₂H₅OH. Chọn C."
+  },
+  {
+    "id": "lqdnb-26-q05",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Cho phản ứng hoá học sau: H₂(g) + I₂(g) ⇌ 2HI(g). Biểu thức hằng số cân bằng (K_C) của phản ứng trên là",
+    "options": [
+      "A. K_C = 2[HI] / ([I₂][H₂]).",
+      "B. K_C = ([H₂][I₂]) / [HI]².",
+      "C. K_C = ([H₂][I₂]) / (2[HI]).",
+      "D. K_C = [HI]² / ([H₂][I₂])."
+    ],
+    "answer": "D",
+    "hints": [
+      "K_C bằng tích nồng độ sản phẩm (mũ hệ số) chia tích nồng độ chất phản ứng."
+    ],
+    "solution": "Biểu thức đúng là K_C = [HI]² / ([H₂][I₂]). Chọn D."
+  },
+  {
+    "id": "lqdnb-26-q06",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Thủy phân hoàn toàn 1 mol pentapeptide X mạch hở, thu được 3 mol glycine, 1 mol alanine và 1 mol valine. Mặt khác, thủy phân không hoàn toàn X thu được hỗn hợp sản phẩm trong đó có Ala-Gly, Gly-Ala, Gly-Gly-Val. Cấu tạo của X là",
+    "options": [
+      "A. Ala-Gly-Gly-Val-Gly.",
+      "B. Gly-Gly-Ala-Gly-Val.",
+      "C. Gly-Ala-Gly-Gly-Val.",
+      "D. Gly-Gly-Val-Gly-Ala."
+    ],
+    "answer": "C",
+    "hints": [
+      "Ghép các đoạn Gly-Ala, Ala-Gly và Gly-Gly-Val sao cho đủ 3 Gly, 1 Ala, 1 Val."
+    ],
+    "solution": "Vì có cả Gly-Ala và Ala-Gly nên có đoạn Gly-Ala-Gly; ghép tiếp với Gly-Gly-Val cho X là Gly-Ala-Gly-Gly-Val (đủ 3 Gly, 1 Ala, 1 Val). Chọn C."
+  },
+  {
+    "id": "lqdnb-26-q07",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Số đồng phân cấu tạo ester có công thức phân tử C₄H₈O₂ là",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 3.",
+      "D. 5."
+    ],
+    "answer": "A",
+    "hints": [
+      "Gồm 2 formate, 1 acetate và 1 propionate."
+    ],
+    "solution": "Có 4 đồng phân cấu tạo ester ứng với C₄H₈O₂. Chọn A."
+  },
+  {
+    "id": "lqdnb-26-q08",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Để mạ bạc (Ag) cho chiếc bình bằng thép, người ta điện phân dung dịch chứa AgNO₃ với anode là thanh bạc Ag và bình thép nối với cathode. Ở cathode xảy ra quá trình nào sau đây?",
+    "options": [
+      "A. 2H₂O → 4H⁺ + O₂ + 4e.",
+      "B. Ag⁺ + 1e → Ag.",
+      "C. 2H⁺ + 2e → H₂.",
+      "D. Ag → Ag⁺ + 1e."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tại cathode xảy ra sự khử ion kim loại cần mạ."
+    ],
+    "solution": "Tại cathode (bình thép), ion Ag⁺ bị khử thành kim loại Ag bám lên bề mặt: Ag⁺ + 1e → Ag. Chọn B."
+  },
+  {
+    "id": "lqdnb-26-q09",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Ethylene là một trong những hóa chất quan trọng, có nhiều ứng dụng trọng đời sống: kích thích quả mau chín, điều chế nhựa làm sản phẩm gia dụng,… Phản ứng hóa học của ethylene với dung dịch Br₂ như sau:\nH2C CH₂ + Br₂ H2C CH₂ Br Br Cơ chế của phản ứng trên xảy ra như sau:\nNhận định nào sau đây không đúng?",
+    "options": [
+      "A. Giai đoạn 1, liên kết đôi phản ứng với tác nhân Br^(δ-) tạo thành phần tử mang điện dương.",
+      "B. Hiện tượng của phản ứng là dung dịch bromine bị nhạt màu.",
+      "C. Phản ứng trên thuộc loại phản ứng cộng.",
+      "D. Giai đoạn 2, phần tử mang điện dương kết hợp với anion Br⁻ tạo thành sản phẩm."
+    ],
+    "answer": "A",
+    "hints": [
+      "Liên kết đôi C=C giàu electron nên tương tác với đầu mang điện tích dương Br^(δ+)."
+    ],
+    "solution": "Ở giai đoạn 1, liên kết π giàu electron tấn công vào đầu phân cực dương Br^(δ+) (tác nhân electrophile), không phải Br^(δ-) → A sai. Chọn A.",
+    "image": "images/b12_lqdnb_q9.webp"
+  },
+  {
+    "id": "lqdnb-26-q10",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Tên gọi của ester CH₃COOCH₃ là",
+    "options": [
+      "A. ethyl acetate.",
+      "B. ethyl formate.",
+      "C. methyl propionate.",
+      "D. methyl acetate."
+    ],
+    "answer": "D",
+    "hints": [
+      "Gốc methyl (-CH₃) + gốc acetate (CH₃COO-)."
+    ],
+    "solution": "CH₃COOCH₃ có tên gọi là methyl acetate. Chọn D."
+  },
+  {
+    "id": "lqdnb-26-q11",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Chất nào sau đây chứa liên kết ion?",
+    "options": [
+      "A. CH₄.",
+      "B. HCl.",
+      "C. NaCl.",
+      "D. N₂."
+    ],
+    "answer": "C",
+    "hints": [
+      "Liên kết ion hình thành giữa kim loại điển hình và phi kim điển hình."
+    ],
+    "solution": "NaCl tạo bởi ion Na⁺ và Cl⁻ nên chứa liên kết ion. Chọn C."
+  },
+  {
+    "id": "lqdnb-26-q12",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Một loại chất béo trung tính có chứa 75% tristearin về khối lượng (còn lại là tạp chất trơ). Để sản xuất 3000 bánh xà phòng (mỗi bánh chứa 70 gam sodium stearate) cần dùng tối thiểu x kg loại chất béo trên cho phản ứng với dung dịch NaOH, đun nóng. Giá trị của x gần nhất với giá trị nào sau đây?",
+    "options": [
+      "A. 230.",
+      "B. 271.",
+      "C. 229.",
+      "D. 247."
+    ],
+    "answer": "B",
+    "hints": [
+      "(C₁₇H₃₅COO)₃C₃H₅ (890) → 3C₁₇H₃₅COONa (3 × 306 = 918)."
+    ],
+    "solution": "m(C₁₇H₃₅COONa) = 3000 × 0,070 = 210 kg.\nm(tristearin) = (210 / 918) × 890 = 203,595 kg.\nx = 203,595 / 0,75 = 271,46 ≈ 271 kg. Chọn B."
+  },
+  {
+    "id": "lqdnb-26-q13",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Trong các hợp chất sau, chất nào là hợp chất hữu cơ?",
+    "options": [
+      "A. Na₂CO₃.",
+      "B. CH₃COOH.",
+      "C. Al₄C₃.",
+      "D. CO₂."
+    ],
+    "answer": "B",
+    "hints": [
+      "Trừ oxide của carbon, muối carbonate và carbide."
+    ],
+    "solution": "CH₃COOH (acetic acid) là hợp chất hữu cơ. Chọn B."
+  },
+  {
+    "id": "lqdnb-26-q14",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Số nguyên tử oxygen trong phân tử glutamic acid là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 4.",
+      "D. 3."
+    ],
+    "answer": "C",
+    "hints": [
+      "Glutamic acid là C₅H₉NO₄."
+    ],
+    "solution": "Glutamic acid có 2 nhóm -COOH nên có 4 nguyên tử oxygen. Chọn C."
+  },
+  {
+    "id": "lqdnb-26-q15",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Polymer nào sau đây có chứa nguyên tố chlorine?",
+    "options": [
+      "A. PP.",
+      "B. PVC.",
+      "C. PE.",
+      "D. PS."
+    ],
+    "answer": "B",
+    "hints": [
+      "PVC là poly(vinyl chloride)."
+    ],
+    "solution": "PVC (-CH₂-CHCl-)ₙ chứa nguyên tố chlorine. Chọn B."
+  },
+  {
+    "id": "lqdnb-26-q16",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Trong quá trình điện phân KCl nóng chảy với các điện cực trơ, ở anode xảy ra quá trình",
+    "options": [
+      "A. oxi hóa ion Cl⁻.",
+      "B. khử ion Cl⁻.",
+      "C. khử ion K⁺.",
+      "D. oxi hóa ion K⁺."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tại anode (cực dương) luôn xảy ra quá trình oxi hóa."
+    ],
+    "solution": "Tại anode: 2Cl⁻ → Cl₂ + 2e (sự oxi hóa ion Cl⁻). Chọn A."
+  },
+  {
+    "id": "lqdnb-26-q17",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Xăng sinh học E5 (chứa 5% ethanol về thể tích) dùng làm nhiên liệu sạch, được sản xuất thông qua quá trình lên men các chất hữu cơ như tinh bột, cellulose. Thể tích xăng E5 thu được từ một tấn mùn cưa chứa 45% cellulose về khối lượng là (biết hiệu suất cả quá trình đạt 70% và khối lượng riêng của ethanol là 0,789 gam/ml).",
+    "options": [
+      "A. 9254,2 lít.",
+      "B. 4534,6 lít.",
+      "C. 5368,4 lít.",
+      "D. 4307,8 lít."
+    ],
+    "answer": "B",
+    "hints": [
+      "(C₆H₁₀O₅)ₙ → 2nC₂H₅OH (162 → 92); V(E5) = V(EtOH) / 0,05."
+    ],
+    "solution": "m(cellulose) = 450 kg ⇒ m(C₂H₅OH) = (450 / 162) × 92 × 0,70 = 178,889 kg.\nV(C₂H₅OH) = 178,889 / 0,789 = 226,729 L.\nV(xăng E5) = 226,729 / 0,05 = 4534,57 ≈ 4534,6 lít. Chọn B."
+  },
+  {
+    "id": "lqdnb-26-q18",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Nguyên tử sodium (Na) có số hiệu nguyên tử Z = 11. Cấu hình electron của nguyên tử sodium là",
+    "options": [
+      "A. 1s²2s²2p⁶3s¹.",
+      "B. 1s²2s²2p⁶3s²3p¹.",
+      "C. 1s²2s²2p⁵.",
+      "D. 1s²2s²2p⁶3s²."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tổng số electron bằng 11."
+    ],
+    "solution": "Na (Z = 11) có cấu hình electron 1s²2s²2p⁶3s¹. Chọn A."
+  },
+  {
+    "id": "lqdnb-26-tf1",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Saccharose monolaurate là một trong những chất phụ gia có chức năng kép do khả năng nhũ hóa và hoạt tính kháng khuẩn của nó. Saccharose monolaurate là hợp chất thu được khi cho saccharose tác dụng với lauric acid. O O O CH2OH O OH O HO HO CH2OH OH a ha s m n lau a OH",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Lauric acid là một carboxylic acid no, đơn chức, mạch hở không phân nhánh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Từ 400 gam saccharose và 80 gam lauric acid, với hiệu suất phản ứng đạt 47%, có thể điều chế được tối đa 98,512 gam saccharose monolaurate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Saccharose có phản ứng với thuốc thử Tollens.",
+        "ans": false,
+        "trap": "Saccharose không còn nhóm -OH hemiacetal nên không mở vòng và không tráng bạc."
+      },
+      {
+        "label": "d",
+        "text": "Trong phân tử saccharose có chứa liên kết α-1,2-glycoside.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "So sánh số mol saccharose (400/342) và lauric acid (80/200 = 0,4 mol); M(saccharose monolaurate) = 342 + 200 - 18 = 524."
+    ],
+    "solution": "a) Đúng: lauric acid là CH₃[CH₂]₁₀COOH (C₁₁H₂₃COOH).\nb) Đúng: n(lauric acid) = 80 / 200 = 0,4 mol < n(saccharose) = 400 / 342 = 1,17 mol ⇒ tính theo lauric acid.\nm(sản phẩm) = 0,4 × (342 + 200 - 18) × 0,47 = 98,512 g.\nc) Sai: saccharose không có phản ứng với thuốc thử Tollens.\nd) Đúng: liên kết giữa α-glucose (C1) và β-fructose (C2) là α-1,2-glycoside.",
+    "image": "images/b12_lqdnb_tf1.webp"
+  },
+  {
+    "id": "lqdnb-26-tf2",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Hợp chất hữu cơ X mạch hở, công thức phân tử là C₃H₆O và có phổ IR như hình vẽ.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chất X phản ứng với iodine trong môi trường kiềm tạo ra kết tủa iodoform.",
+        "ans": false,
+        "trap": "X là propanal (CH₃CH₂CHO), không có nhóm CH₃CO- nên không cho phản ứng iodoform."
+      },
+      {
+        "label": "b",
+        "text": "Chất X có phản ứng tráng bạc.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Chất X bị khử bằng LiAlH₄ tạo ra alcohol bậc một.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tên thay thế của X là allyl alcohol.",
+        "ans": false,
+        "trap": "X là propanal (không có dải -OH tù rộng ở 3200–3600 cm⁻¹)."
+      }
+    ],
+    "hints": [
+      "Các peak 2828, 2724 cm⁻¹ (C-H aldehyde) và 1733 cm⁻¹ (C=O) chứng tỏ X là propanal."
+    ],
+    "solution": "Phổ IR có peak mạnh 1733 cm⁻¹ (C=O) và cặp peak đặc trưng 2828, 2724 cm⁻¹ (C-H của nhóm -CHO) ⇒ X là propanal (CH₃CH₂CHO).\na) Sai: propanal không có nhóm CH₃CO- nên không tạo iodoform.\nb) Đúng: aldehyde có phản ứng tráng bạc.\nc) Đúng: khử CH₃CH₂CHO bằng LiAlH₄ thu được propan-1-ol (alcohol bậc một).\nd) Sai: X là propanal, không phải allyl alcohol.",
+    "image": "images/b12_lqdnb_tf2.webp"
+  },
+  {
+    "id": "lqdnb-26-tf3",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Thiết lập một pin điện hóa có cấu tạo như hình vẽ (gồm thanh Zn nhúng trong Zn²⁺ 1,00 M và điện cực hydrogen chuẩn H₂ 1 bar / H⁺ 1,00 M / mảnh Pt ở 298 K; vôn kế chỉ 0,76 V).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sức điện động chuẩn của pin là 0,76 V.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Hai cặp oxi hóa - khử của pin là Zn²⁺/Zn và Pt²⁺/Pt.",
+        "ans": false,
+        "trap": "Pt chỉ là điện cực trơ; cặp oxi hóa - khử bên phải là 2H⁺/H₂."
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng hóa học xảy ra trong pin là: Zn + 2H⁺ → Zn²⁺ + H₂.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tại anode xảy ra quá trình: 2H⁺ + 2e → H₂.",
+        "ans": false,
+        "trap": "Tại anode (Zn) xảy ra quá trình oxi hóa Zn → Zn²⁺ + 2e."
+      }
+    ],
+    "hints": [
+      "Điện cực hydrogen chuẩn dùng mảnh Pt làm chất dẫn điện trơ cho cặp 2H⁺/H₂."
+    ],
+    "solution": "a) Đúng: số chỉ vôn kế ở điều kiện chuẩn là 0,76 V.\nb) Sai: hai cặp oxi hóa - khử là Zn²⁺/Zn và 2H⁺/H₂.\nc) Đúng.\nd) Sai: tại anode (Zn) xảy ra quá trình oxi hóa Zn → Zn²⁺ + 2e.",
+    "image": "images/b12_lqdnb_tf3.webp"
+  },
+  {
+    "id": "lqdnb-26-tf4",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Aniline là một trong nguyên liệu quan trong để tổng hợp phẩm nhuộm, chất hoạt động bề mặt và nhiều ứng dụng khác. Aniline được điều chế theo sơ đồ sau:\nB e n z e n e ⎯ ⎯→ N i t r o b e n z e n e ⎯ ⎯→ A n i l i n e",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Aniline có tính base, dung dịch aniline làm quỳ tím chuyển màu xanh.",
+        "ans": false,
+        "trap": "Aniline có tính base rất yếu, không làm đổi màu quỳ tím."
+      },
+      {
+        "label": "b",
+        "text": "Để phân biệt hai chất lỏng aniline và benzene ta có thể dùng nước bromine.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Để sản xuất được 200 kg aniline theo sơ đồ trên cần 179,4 kg benzene với hiệu suất chung cả quá trình là 85%.",
+        "ans": false,
+        "trap": "m(benzene) = (200 / 93) × 78 / 0,85 = 197,34 kg (không phải 179,4 kg)."
+      },
+      {
+        "label": "d",
+        "text": "Aniline là amine bậc 1, thuộc arylamine.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "C₆H₆ (78) → C₆H₅NH₂ (93)."
+    ],
+    "solution": "a) Sai: aniline không làm đổi màu quỳ tím.\nb) Đúng: aniline tạo kết tủa trắng với nước bromine, benzene không phản ứng ở điều kiện thường.\nc) Sai: m(benzene) = (200 / 93) × 78 / 0,85 = 197,34 kg (khác 179,4 kg).\nd) Đúng."
+  },
+  {
+    "id": "lqdnb-26-sa1",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Các dạng tồn tại của glutamic acid ứng với các giá trị pH = 1,5; 3,22; 6,96; 11,5 được thể hiện ở bảng hình bên. Giá trị pH của dung dịch bằng bao nhiêu thì glutamic acid di chuyển về cực âm trong điện trường?",
+    "answer": "1.5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Chọn nhầm pH = 3,22 (điểm đẳng điện, không di chuyển)."
+    ],
+    "hints": [
+      "Dạng di chuyển về cực âm phải mang điện tích dương (cation)."
+    ],
+    "solution": "Tại pH = 1,5, glutamic acid tồn tại ở dạng cation mang điện tích +1 nên di chuyển về phía cực âm trong điện trường. (Ở pH = 3,22 là ion lưỡng cực không di chuyển; ở 6,96 và 11,5 là anion đi về cực dương).",
+    "image": "images/b12_lqdnb_sa1.webp"
+  },
+  {
+    "id": "lqdnb-26-sa2",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Omega-3 là nhóm acid béo thiết yếu gồm DHA, EPA và ALA. Cho một số acid béo thường gặp như hình bên (đánh số 1, 2, 3, 4). Có bao nhiêu acid béo thuộc nhóm omega-3?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "acid béo",
+    "traps": [
+      "Đếm nhầm nối đôi từ đầu -COOH thay vì từ đầu -CH₃."
+    ],
+    "hints": [
+      "Đánh số carbon từ đầu nhóm -CH₃ đến liên kết đôi C=C đầu tiên."
+    ],
+    "solution": "Đếm từ đầu -CH₃: chỉ có chất (1) có liên kết đôi C=C đầu tiên ở vị trí C3 (omega-3); các chất (2), (3), (4) lần lượt là omega-6, omega-9 hoặc no → có 1 acid béo thuộc nhóm omega-3.",
+    "image": "images/b12_lqdnb_sa2.webp"
+  },
+  {
+    "id": "lqdnb-26-sa3",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Nổ bụi là vụ nổ gây ra bởi quá trình bốc cháy nhanh của các hạt bụi mịn phân tán trong không khí bên trong một không gian hạn chế, xảy ra khi có đủ năm yếu tố: nguồn oxygen, nguồn nhiệt, nhiên liệu (bụi có thể cháy được), nồng độ bụi mịn đủ lớn và không gian đủ kín. Năm 2007, một vụ nổ bụi xảy ra tại phân xưởng sản xuất bột mì ở Bình Dương.\nCho các phát biểu sau:\n(1) Nổ bụi là một vụ nổ vật lí.\n(2) Vụ nổ bụi xảy ra khi có đủ các yếu tố nguồn oxygen, nguồn nhiệt, không gian đủ kín.\n(3) Nhiên liệu trong vụ nổ bụi tại phân xưởng bột mì ở Bình Dương là bụi bột mì.\n(4) Bụi càng mịn khả năng gây nổ càng cao do phát tán nhanh và dễ lơ lửng trong không khí.\nLiệt kê các phát biểu đúng theo thứ tự tăng dần (VD: 123, 134...).",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Cho rằng ý (2) đủ điều kiện (thiếu nhiên liệu và nồng độ bụi đủ lớn)."
+    ],
+    "hints": [
+      "Nổ bụi là phản ứng cháy nhanh (nổ hóa học) và cần đủ cả 5 yếu tố."
+    ],
+    "solution": "(1) Sai: nổ bụi là nổ hóa học (sự cháy nhanh).\n(2) Sai: thiếu 2 yếu tố là nhiên liệu và nồng độ bụi mịn đủ lớn.\n(3) Đúng.\n(4) Đúng.\nVậy dãy số đúng là 34."
+  },
+  {
+    "id": "lqdnb-26-sa4",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Tiến hành thí nghiệm về phản ứng của protein:\nBước 1: Ống nghiệm 1: cho khoảng 1 mL dung dịch HNO₃ đặc vào ống nghiệm.\nBước 2: Ống nghiệm 2: cho khoảng 1 mL dung dịch NaOH 30% vào ống nghiệm, nhỏ thêm 3-4 giọt dung dịch CuSO₄ 2%, lắc đều.\nBước 3: Cho khoảng 1 mL lòng trắng trứng vào ống nghiệm 1; cho khoảng 1 mL dung dịch lòng trắng trứng vào ống nghiệm 2, khuấy đều. Cho các phát biểu sau:\n1) Sau bước 3, ở ống nghiệm 1 xuất hiện kết tủa màu vàng. 2) Sau bước 3, ở ống nghiệm 2 có dung dịch màu tím được tạo thành 3) Thí nghiệm ở ống nghiệm 1 nếu thay dung dịch HNO₃ đặc bằng dung dịch HCl đặc thì hiện tượng quan sát được sau bước 3 là như nhau. 4) Thí nghiệm ở ống nghiệm 2 có thể dùng để phân biệt dung dịch lòng trắng trứng với dung dịch đường saccharose. Liệt kê các phát biểu đúng theo thứ tự tăng dần (VD :123, 134..)",
+    "answer": "124",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm HCl đặc cũng tạo kết tủa vàng với protein."
+    ],
+    "hints": [
+      "HNO₃ đặc vừa làm đông tụ vừa nitro hóa vòng thơm tạo kết tủa vàng; HCl đặc chỉ làm đông tụ màu trắng."
+    ],
+    "solution": "(1) Đúng (phản ứng màu với HNO₃ đặc tạo chất rắn màu vàng).\n(2) Đúng (phản ứng màu biuret tạo dung dịch màu tím).\n(3) Sai: HCl đặc chỉ làm đông tụ protein thành kết tủa trắng, không tạo màu vàng.\n(4) Đúng: lòng trắng trứng cho màu tím, saccharose cho dung dịch màu xanh lam.\nDãy số đúng là 124."
+  },
+  {
+    "id": "lqdnb-26-sa5",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Sodium là kim loại nhẹ, được sản xuất trong công nghiệp bằng cách điện phân muối ăn nóng chảy ở nhiệt độ khoản 800°C. Sơ đồ bình điện phân được mô tả như hình bên Cho các phát biểu sau:\n1) Trong quá trình sản xuất sodium, người ta sử dụng điện cực X làm bằng than chì, điện cực Y làm bằng kim loại Fe. 2) Hệ thống ống dẫn sodium và bình thu sodium nóng chảy luôn được đặt trong môi trường khí trơ. 3) Hệ thống thu kim loại sodium được lắp đặt phía trên bề mặt bình điện phân do sodium là kim loại nhẹ nổi lên trên. 4) Với một quy mô sản xuất ở mức trung bình, người ta dùng cường độ dòng điện là 9000 A thì sau 16,0 giờ sản xuất được 49,42 kg sodium (hiệu suất của cả quá trình đạt 80%. Biết điện lượng được tính theo công thức:\nq = I.t = n.F. Trong đó t là thời gian (s), I là cường độ dòng điện (A), n là số mol electron trao đổi mỗi điện cực, F = 96500 C/mol. Kết quả được làm tròn đến hàng phần trăm. Liệt kê các phát biểu đúng theo thứ tự tăng dần (VD :123, 134..)",
+    "answer": "23",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm điện cực X (cực âm) là than chì hoặc tính nhầm m(Na) có chia 2 ở ý (4)."
+    ],
+    "hints": [
+      "Trên hình: X nối cực âm (-) là cathode bằng Fe; Y nối cực dương (+) là anode bằng than chì. Na⁺ + 1e → Na (n = 1)."
+    ],
+    "solution": "(1) Sai: X nối cực (-) là cathode bằng thép/Fe (thu Na); Y nối cực (+) là anode bằng than chì (thu Cl₂).\n(2) Đúng: tránh Na nóng chảy phản ứng với O₂ và hơi ẩm.\n(3) Đúng: Na lỏng nhẹ hơn NaCl nóng chảy nên nổi lên trên.\n(4) Sai: m(Na) = (23 × 9000 × 16 × 3600) / (1 × 96500) × 0,80 = 98 852 g = 98,85 kg (khác 49,42 kg).\nDãy số đúng là 23.",
+    "image": "images/b12_lqdnb_sa5.webp"
+  },
+  {
+    "id": "lqdnb-26-sa6",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+    "stem": "Cho phản ứng đơn giản xảy ra trong bình kín: 2NO(g) + O₂(g) → 2NO₂(g) có biểu thức tốc độ v = k·C(NO)²·C(O₂). Khi nồng độ NO tăng 3 lần và giữ nguyên nồng độ O₂ thì tốc độ phản ứng tăng lên bao nhiêu lần?",
+    "answer": "9",
+    "tolerance": 0,
+    "unit": "lần",
+    "traps": [
+      "Quên bình phương hệ số 3."
+    ],
+    "hints": [
+      "v' / v = 3² = 9."
+    ],
+    "solution": "Vì v tỉ lệ với C(NO)², khi nồng độ NO tăng 3 lần và giữ nguyên C(O₂) thì tốc độ phản ứng tăng 3² = 9 lần."
+  }
+]

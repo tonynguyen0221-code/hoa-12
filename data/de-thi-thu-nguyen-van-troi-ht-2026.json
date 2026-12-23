@@ -1,0 +1,668 @@
+[
+  {
+    "id": "b12-nvt-01",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Nhựa ABS được sử dụng rộng rãi để sản xuất đồ chơi trẻ em, có công thức cấu tạo như sau:\nĐể sản xuất ABS, không cần sử dụng loại nguyên liệu nào dưới đây?",
+    "options": [
+      "A. Isoprene.",
+      "B. Styrene.",
+      "C. Buta-1,3-diene.",
+      "D. Acrylonitrile."
+    ],
+    "answer": "A",
+    "hints": [
+      "ABS là viết tắt của Acrylonitrile - Butadiene - Styrene."
+    ],
+    "solution": "ABS được đồng trùng hợp từ acrylonitrile, buta-1,3-diene và styrene, không dùng isoprene. Chọn A.",
+    "image": "images/b12_nvt_q1.webp"
+  },
+  {
+    "id": "b12-nvt-02",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Phản ứng cộng hydrogen bromide vào propylene diễn ra theo cơ chế như sau:\nCác sản phẩm trung gian (1*) và (2*) là những ion có nguyên tử carbon mang điện tích dương, còn được gọi là carbocation. Độ bền tương đối của carbocation tăng khi bậc của nguyên tử carbon mang điện tích dương tăng. Phát biểu nào sau đây là không đúng?",
+    "options": [
+      "A. Liên kết π trong propylene bị phá vỡ trong giai đoạn đầu tiên.",
+      "B. Cơ chế của phản ứng diễn ra qua hai giai đoạn.",
+      "C. Sản phẩm chính là sản phẩm số (2) có tên 2-bromopropane.",
+      "D. Carbocation (1*) có độ bền cao hơn carbocation (2*)."
+    ],
+    "answer": "D",
+    "hints": [
+      "Carbocation bậc II (2*) bền hơn carbocation bậc I (1*)."
+    ],
+    "solution": "(2*) là carbocation bậc II nên bền hơn carbocation bậc I (1*) ⇒ D sai. Chọn D.",
+    "image": "images/b12_nvt_q2.webp"
+  },
+  {
+    "id": "b12-nvt-03",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Biogas là một loại khí sinh học, được sản xuất bằng cách ủ kín các chất thải hữu cơ trong chăn nuôi, sinh hoạt. Biogas được dùng để đun nấu, chạy máy phát điện sinh hoạt gia đình. Thành phần chính của biogas là:",
+    "options": [
+      "A. N₂.",
+      "B. CO₂.",
+      "C. CH₄.",
+      "D. NH₃."
+    ],
+    "answer": "C",
+    "hints": [
+      "Biogas chứa chủ yếu khí methane."
+    ],
+    "solution": "Thành phần chính của biogas là CH₄. Chọn C."
+  },
+  {
+    "id": "b12-nvt-04",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Pin Galvani Cu - Ag ở điều kiện chuẩn (E°(Cu²⁺/Cu) = 0,34 V; E°(Ag⁺/Ag) = 0,799 V) như hình bên. Phát biểu nào sau đây đúng?",
+    "options": [
+      "A. Phương trình hóa học xảy ra trong pin: 2Ag⁺ + Cu → 2Ag + Cu²⁺.",
+      "B. Sức điện động chuẩn của pin là 0,495 V.",
+      "C. Thanh Ag là nơi nhận electron nên đóng vai trò anode.",
+      "D. Thanh Cu là nguồn cung cấp electron nên đóng vai trò cathode."
+    ],
+    "answer": "A",
+    "hints": [
+      "E°pin = 0,799 - 0,34 = 0,459 V; Cu là anode (-), Ag là cathode (+)."
+    ],
+    "solution": "A đúng (2Ag⁺ + Cu → 2Ag + Cu²⁺). B sai (0,459 V); C sai (Ag là cathode); D sai (Cu là anode). Chọn A.",
+    "image": "images/b12_nvt_q4.webp"
+  },
+  {
+    "id": "b12-nvt-05",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Tơ nylon-6,6 thuộc loại tơ nào sau đây?",
+    "options": [
+      "A. Tơ polyester.",
+      "B. Tơ tổng hợp.",
+      "C. Tơ bán tổng hợp.",
+      "D. Tơ thiên nhiên."
+    ],
+    "answer": "B",
+    "hints": [
+      "Nylon-6,6 là tơ tổng hợp (nhóm polyamide)."
+    ],
+    "solution": "Tơ nylon-6,6 thuộc loại tơ tổng hợp. Chọn B."
+  },
+  {
+    "id": "b12-nvt-06",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Hằng ngày, cơ thể chúng ta cần cung cấp nhiều thực phẩm có nguồn gốc là carbohydrate như: bột, saccharose, glucose, fructose, cellulose (chất xơ),… Cho các phát biểu về các carbohydrate như sau:\n(a) Glucose phản ứng với methanol khi có mặt HCl khan tạo thành methyl glucoside. (b) Cellulose và tinh bột đều là các polysaccharide có phân tử khối rất lớn, nhưng phân tử khối của cellulose lớn hơn nhiều so với tinh bột. (c) Amylopectin được cấu tạo từ nhiều đơn vị α-glucose liên kết với nhau qua liên kết α-1,4-glycoside và α-1,6-glycoside hình thành cấu trúc mạch phân nhánh. (d) Phân tử maltose có thể mở vòng trong dung dịch nước để tạo nhóm aldehyde trong khi saccharose không thể mở vòng được do không có nhóm –OH hemiacetal. Số phát biểu đúng là:",
+    "options": [
+      "A. 4.",
+      "B. 1.",
+      "C. 2.",
+      "D. 3."
+    ],
+    "answer": "A",
+    "hints": [
+      "Kiểm tra cả 4 phát biểu theo chuẩn SGK Hóa 12."
+    ],
+    "solution": "Cả 4 phát biểu (a), (b), (c), (d) đều đúng. Chọn A."
+  },
+  {
+    "id": "b12-nvt-07",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Xét phân tử xà phòng có cấu tạo như hình bên. Nhóm được khoanh tròn (-COO⁻Na⁺) là:",
+    "options": [
+      "A. nhóm đồng thể.",
+      "B. nhóm ưa nước.",
+      "C. nhóm dị thể.",
+      "D. nhóm kị nước."
+    ],
+    "answer": "B",
+    "hints": [
+      "Đầu phân cực -COO⁻Na⁺ là nhóm ưa nước."
+    ],
+    "solution": "Nhóm -COO⁻Na⁺ phân cực mạnh nên là nhóm ưa nước. Chọn B.",
+    "image": "images/b12_nvt_q7.webp"
+  },
+  {
+    "id": "b12-nvt-08",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Ethyl acetate là một chất lỏng không màu, có mùi dễ chịu và thường được dùng làm dung môi. Công thức cấu tạo của ethyl acetate là:",
+    "options": [
+      "A. C₂H₅COOCH₃.",
+      "B. CH₃COOC₂H₅.",
+      "C. CH₃COOCH₃.",
+      "D. HCOOC₂H₅."
+    ],
+    "answer": "B",
+    "hints": [
+      "Ethyl (-C₂H₅) + acetate (CH₃COO-)."
+    ],
+    "solution": "Ethyl acetate là CH₃COOC₂H₅. Chọn B."
+  },
+  {
+    "id": "b12-nvt-09",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Kim loại nào sau đây có nhiệt độ nóng chảy cao nhất?",
+    "options": [
+      "A. Al.",
+      "B. W.",
+      "C. Fe.",
+      "D. Na."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tungsten (W) có nhiệt độ nóng chảy cao nhất (~3410°C)."
+    ],
+    "solution": "W (tungsten) có nhiệt độ nóng chảy cao nhất trong các kim loại. Chọn B."
+  },
+  {
+    "id": "b12-nvt-10",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "“...(1)... là vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau, tạo nên vật liệu mới có tính chất vượt trội so với các vật liệu thành phần. Trong đó vật liệu ...(2)... có vai trò đảm bảo cho các thành phần cấu thành của composite liên kết với nhau nhằm tạo ra tính nguyên khối và thống nhất”. Nội dung phù hợp trong (1), (2) là:",
+    "options": [
+      "A. Vật liệu composite, nền.",
+      "B. Chất dẻo, cốt.",
+      "C. Chất dẻo, nền.",
+      "D. Vật liệu composite, cốt."
+    ],
+    "answer": "A",
+    "hints": [
+      "Vật liệu nền liên kết các vật liệu cốt lại với nhau."
+    ],
+    "solution": "(1) Vật liệu composite; (2) nền. Chọn A."
+  },
+  {
+    "id": "b12-nvt-11",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Cho đồ thị nồng độ theo thời gian của cân bằng H₂(g) + I₂(g) ⇌ 2HI(g) như hình bên. Sau bao nhiêu giây thì hệ đạt trạng thái cân bằng lần đầu tiên?",
+    "options": [
+      "A. 20.",
+      "B. 10.",
+      "C. 40.",
+      "D. 35."
+    ],
+    "answer": "B",
+    "hints": [
+      "Quan sát thời điểm các đường nồng độ bắt đầu đi ngang lần đầu tiên."
+    ],
+    "solution": "Từ giây thứ 10 đến giây thứ 20 các đường nồng độ nằm ngang không đổi ⇒ hệ đạt cân bằng lần đầu tại t = 10 s. Chọn B.",
+    "image": "images/b12_nvt_q11.webp"
+  },
+  {
+    "id": "b12-nvt-12",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Amine nào sau đây phản ứng được với nitrous acid (HNO₂) ở nhiệt độ thấp tạo thành muối diazonium (một chất trung gian quan trọng trong tổng hợp hữu cơ)?",
+    "options": [
+      "A. Aniline.",
+      "B. Ethylamine.",
+      "C. Methylamine.",
+      "D. Propylamine."
+    ],
+    "answer": "A",
+    "hints": [
+      "Arylamine bậc I (aniline) tạo muối diazonium ở 0–5°C."
+    ],
+    "solution": "Aniline (C₆H₅NH₂) phản ứng với HNO₂/HCl ở 0–5°C tạo muối benzenediazonium chloride. Chọn A."
+  },
+  {
+    "id": "b12-nvt-13",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Ở nhiệt độ cao, CO khử được oxide nào sau đây?",
+    "options": [
+      "A. CaO.",
+      "B. K₂O.",
+      "C. Na₂O.",
+      "D. Fe₂O₃."
+    ],
+    "answer": "D",
+    "hints": [
+      "CO chỉ khử được các oxide kim loại đứng sau Al."
+    ],
+    "solution": "CO khử được Fe₂O₃ ở nhiệt độ cao tạo Fe và CO₂. Chọn D."
+  },
+  {
+    "id": "b12-nvt-14",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Cho phương trình nhiệt hóa học của phản ứng tổng hợp NH₃ như sau:\nN₂(g) + 3H2(g) ⇌ 2NH3(g). ΔrH0₂₉₈ = a (kJ) Cho biết năng lượng liên kết của một số liên kết hóa học:\nLiên kết N≡N N-H H-H Năng lượng liên kết Eb (kJ/mol) 945 391 432 Giá trị của a là:",
+    "options": [
+      "A. -105.",
+      "B. +105.",
+      "C. -1459.",
+      "D. +1459."
+    ],
+    "answer": "A",
+    "hints": [
+      "ΔrH° = ΣEb(cđ) - ΣEb(sp) = (945 + 3×432) - 6×391."
+    ],
+    "solution": "a = (945 + 3×432) - 6×391 = 2241 - 2346 = -105 kJ. Chọn A."
+  },
+  {
+    "id": "b12-nvt-15",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Kết quả thí nghiệm của các dung dịch X, Y, Z, T với thuốc thử được ghi ở bảng sau:\nChất Thuốc thử Hiện tượng X, Y Cu(OH)₂ Dung dịch xanh lam\nChất Thuốc thử Hiện tượng Y Thuốc thử Tollens Kết tủa Ag trắng sáng Z Nước bromine Kết tủa trắng T Quỳ tím Quỳ tím chuyển màu xanh X, Y, Z, T lần lượt là:",
+    "options": [
+      "A. saccharose, glucose, aniline, ethylamine.",
+      "B. aniline, ethylamine, saccharose, glucose.",
+      "C. glucose, saccharose, aniline, ethylamine.",
+      "D. saccharose, aniline, glucose, ethylamine."
+    ],
+    "answer": "A",
+    "hints": [
+      "Y tráng bạc ⇒ Y là glucose, suy ra X là saccharose; Z tạo kết tủa trắng với Br₂ là aniline; T làm quỳ xanh là ethylamine."
+    ],
+    "solution": "X = saccharose, Y = glucose, Z = aniline, T = ethylamine. Chọn A."
+  },
+  {
+    "id": "b12-nvt-16",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Glutamic acid có các dạng tồn tại trong dung dịch tương ứng giá trị pH như sau:\nDưới tác dụng của điện trường, giá trị pH của dung dịch bằng bao nhiêu thì glutamic acid không bị điện di?",
+    "options": [
+      "A. 6,96.",
+      "B. 3,22.",
+      "C. 11,50.",
+      "D. 1,50."
+    ],
+    "answer": "B",
+    "hints": [
+      "Amino acid không di chuyển trong điện trường tại điểm đẳng điện pI (dạng ion lưỡng cực có tổng điện tích bằng 0)."
+    ],
+    "solution": "Tại pH = 3,22 glutamic acid tồn tại dạng ion lưỡng cực trung hòa điện tích nên không bị điện di. Chọn B.",
+    "image": "images/b12_nvt_q16.webp"
+  },
+  {
+    "id": "b12-nvt-17",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Trường hợp nào sau đây KHÔNG xảy ra sự ăn mòn kim loại?",
+    "options": [
+      "A. Trống đồng bị chuyển màu xanh trong không khí ẩm.",
+      "B. Nấu chảy vàng để đúc khuôn chế tác trang sức.",
+      "C. Tàu đánh cá bằng thép bị hoen gỉ sau khi đi biển.",
+      "D. Vòng tay bạc bị hóa đen khi dùng lâu ngày."
+    ],
+    "answer": "B",
+    "hints": [
+      "Nấu chảy vàng chỉ là quá trình vật lí (chuyển thể rắn → lỏng)."
+    ],
+    "solution": "Nấu chảy vàng để đúc khuôn là quá trình vật lí, không có sự phá hủy hóa học/điện hóa kim loại. Chọn B."
+  },
+  {
+    "id": "b12-nvt-18",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Điện phân dung dịch CuSO₄ với anode bằng đồng (anode tan) và điện phân dung dịch CuSO₄ với anode bằng graphite (điện cực trơ) đều có đặc điểm chung là:",
+    "options": [
+      "A. Ở anode xảy ra sự oxi hóa: Cu → Cu²⁺ + 2e.",
+      "B. Ở cathode xảy ra sự oxi hóa: 2H₂O + 2e → H₂ + 2OH⁻.",
+      "C. Ở cathode xảy ra sự khử: Cu²⁺ + 2e → Cu.",
+      "D. Ở anode xảy ra sự khử: 2H₂O → 4H⁺ + O₂ + 4e."
+    ],
+    "answer": "C",
+    "hints": [
+      "Cả hai trường hợp đều có cùng quá trình khử ion Cu²⁺ tại cathode."
+    ],
+    "solution": "Ở cathode của cả hai bình điện phân đều xảy ra quá trình khử Cu²⁺ + 2e → Cu. Chọn C."
+  },
+  {
+    "id": "b12-nvt-19",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Trong vỏ Trái Đất, sắt và nhôm là hai nguyên tố kim loại có hàm lượng cao hơn so với các kim loại khác.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi điện phân nóng chảy Al₂O₃ + Na₃AlF₆, vì hai cực đều làm bằng graphite nên nếu đổi chiều dòng điện thì quá trình điện phân vẫn xảy ra bình thường.",
+        "ans": false,
+        "trap": "Thiết kế bể điện phân Al cố định: cathode là đáy bể (thu Al lỏng chìm xuống dưới), anode là các khối than chì nhúng từ trên xuống (thoát O₂/CO₂); đổi chiều sẽ làm Al sinh ra ở trên và hỏng bể."
+      },
+      {
+        "label": "b",
+        "text": "Sắt và nhôm đều được sử dụng làm kim loại cơ bản trong sản xuất các hợp kim nặng.",
+        "ans": false,
+        "trap": "Nhôm là kim loại nhẹ (D = 2,7 g/cm³), dùng làm hợp kim nhẹ (duralumin)."
+      },
+      {
+        "label": "c",
+        "text": "Từ quặng bauxite sẽ tách được sắt bằng phương pháp điện phân.",
+        "ans": false,
+        "trap": "Quặng bauxite (Al₂O₃·2H₂O) dùng để tách nhôm, không phải sắt."
+      },
+      {
+        "label": "d",
+        "text": "Tráng một lớp kẽm lên đinh thép giúp hạn chế sự ăn mòn sắt trong thép theo phương pháp điện hóa.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Kiểm tra kỹ thiết kế bể điện phân nhôm, phân loại hợp kim nhẹ/nặng và quặng bauxite."
+    ],
+    "solution": "• a) Sai: cấu tạo bể điện phân có cathode ở đáy thu Al lỏng và anode treo phía trên; đổi chiều sẽ phá vỡ quy trình.\n• b) Sai: nhôm dùng chế tạo hợp kim nhẹ.\n• c) Sai: bauxite là quặng nhôm.\n• d) Đúng: Zn có tính khử mạnh hơn Fe nên đóng vai trò anode hi sinh bảo vệ thép."
+  },
+  {
+    "id": "b12-nvt-20",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Chỉ số octane là chỉ số đo lường khả năng chống kích nổ của một nhiên liệu khi nhiên liệu cháy với không khí bên trong xilanh của động cơ đốt trong. Quy ước chỉ số octane của 2,2,4-trimethylpentane là 100 và của heptane là 0. Chỉ số octane càng cao, hiệu suất cháy của xăng càng cao. RON là viết tắt của “research octane number”, tức chỉ số octane nghiên cứu. Ví dụ RON 92 thì có chỉ số octane bằng 92, tức là 100 lít xăng RON 92 có thể quy đổi tương ứng 92 lít xăng có chỉ số octane 100, còn lại là xăng có chỉ số octane bằng 0. Xăng E5 có chứa 5% ethanol và 95% xăng RON 92 theo thể tích, cho biết ethanol có chỉ số octane là 109.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ứng dụng của phản ứng reforming alkane là sản xuất xăng có chỉ số octane cao.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Xăng E5 có hiệu suất cháy kém hơn xăng RON 95.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Công thức phân tử của 2,2,4-trimethylpentane là C₇H₁₆.",
+        "ans": false,
+        "trap": "2,2,4-trimethylpentane có 3 + 5 = 8 nguyên tử C ⇒ C₈H₁₈."
+      },
+      {
+        "label": "d",
+        "text": "Công thức cấu tạo của ethanol là CH₃-CH₂-OH.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Tính chỉ số octane của xăng E5 = 0,05×109 + 0,95×92 = 92,85 < 95."
+    ],
+    "solution": "• a) Đúng.\n• b) Đúng: chỉ số octane E5 = 0,05×109 + 0,95×92 = 92,85 < 95 (RON 95).\n• c) Sai: C₈H₁₈.\n• d) Đúng."
+  },
+  {
+    "id": "b12-nvt-21",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Melamine là hợp chất hữu cơ tan ít trong nước, kết dính tốt được dùng trong chế tạo keo dán, nội thất. Một số cơ sở sản xuất sữa thường thêm melamine vào sản phẩm để tạo hàm lượng đạm giả trong sữa, gây nguy hại đến sức khỏe. Bê bối sữa nghiêm trọng năm 2008 đã xảy ra với người tiêu dùng Trung Quốc, khoảng 300.000 trẻ em bị đầu độc khi các nhà cung cấp bổ sung melamine vào sữa bột để tăng chỉ số hàm lượng protein trong các cuộc kiểm tra. Melamine có công thức cấu tạo như hình bên dưới.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Melamine được sử dụng như một loại keo để kết dính các vật liệu trong trang trí nội thất.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Muốn tăng 1 độ đạm (1 gam N) cho sữa tươi cần thêm vào 1 lít sữa khoảng 1500 mg melamine.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phân tử melamine có công thức đơn giản nhất là CH₂N₂.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Melamine thuộc loại arylamine có tính base.",
+        "ans": false,
+        "trap": "Melamine là dị vòng triazine, không chứa vòng benzene nên không phải arylamine."
+      }
+    ],
+    "hints": [
+      "Melamine C₃H₆N₆ (M = 126, 6N = 84) ⇒ m(melamine) cho 1 g N = 126/84 = 1,5 g = 1500 mg."
+    ],
+    "solution": "• a) Đúng.\n• b) Đúng: 1 × (126 / 84) = 1,5 g = 1500 mg.\n• c) Đúng: C₃H₆N₆ ⇒ CTĐGN CH₂N₂.\n• d) Sai: vòng 6 cạnh chứa 3N (triazine), không phải vòng benzene nên không phải arylamine.",
+    "image": "images/b12_nvt_tf3.webp"
+  },
+  {
+    "id": "b12-nvt-22",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Cho biết thế điện cực chuẩn của các kim loại X, Y, Z, T như sau:\nCặp oxi hóa X⁺/X Y²⁺/Y Z²⁺/Z T²⁺/T – khử Thế điện cực chuẩn, V\n+0,799 −0,257 −0,44 +0,340 Cho các phát biểu sau:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng giữa T²⁺/T và Z²⁺/Z xảy ra theo phương trình: T + Z²⁺ → T²⁺ + Z.",
+        "ans": false,
+        "trap": "Z có E° nhỏ hơn T nên phản ứng tự diễn biến là Z + T²⁺ → Z²⁺ + T."
+      },
+      {
+        "label": "b",
+        "text": "Pin Galvani Z - X có sức điện động lớn nhất trong các pin tạo từ 4 kim loại trên.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Có 2 kim loại X và T phản ứng với dung dịch HCl tạo khí hydrogen.",
+        "ans": false,
+        "trap": "X (+0,799) và T (+0,340) đều > 0 nên KHÔNG phản ứng với HCl; Y và Z mới phản ứng."
+      },
+      {
+        "label": "d",
+        "text": "Tính oxi hóa được xếp theo thứ tự: Z²⁺ > Y²⁺ > T²⁺ > X⁺.",
+        "ans": false,
+        "trap": "Thứ tự tính oxi hóa tăng dần theo E°: Z²⁺ < Y²⁺ < T²⁺ < X⁺."
+      }
+    ],
+    "hints": [
+      "Xếp thứ tự E° tăng dần: Z (-0,44) < Y (-0,257) < H (0) < T (+0,340) < X (+0,799)."
+    ],
+    "solution": "• a) Sai: Z + T²⁺ → Z²⁺ + T.\n• b) Đúng: E°(Z-X) = 0,799 - (-0,44) = 1,239 V là lớn nhất.\n• c) Sai: Y và Z mới có E° < 0 (phản ứng với HCl).\n• d) Sai: tính oxi hóa tăng dần Z²⁺ < Y²⁺ < T²⁺ < X⁺."
+  },
+  {
+    "id": "b12-nvt-23",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Răng được bảo vệ bởi lớp men cứng, dày khoảng 2 mm. Lớp men này là hợp chất Ca₅(PO₄)₃OH và được tạo thành bằng phản ứng: 5Ca²⁺ + 3PO₄³⁻ + OH⁻ ⇌ Ca₅(PO₄)₃OH (1) Sau bữa ăn, vi khuẩn trong miệng tấn công các thức ăn còn lại trên răng tạo thành các acid hữu cơ như acetic acid, lactic acid. Thức ăn với hàm lượng đường cao tạo điều kiện tốt nhất cho việc sản sinh các acid đó. Lượng acid trong miệng tăng, pH giảm, tạo điều kiện cho sâu răng phát triển. Cho các phát biểu dưới đây:\n(1) Lượng acid trong miệng tăng, cân bằng (1) chuyển dịch theo chiều nghịch và men răng bị ăn mòn, tạo điều kiện cho sâu răng phát triển.\n(2) Biện pháp tốt nhất phòng sâu răng là ăn thức ăn ít chua, ít đường và đánh răng sau khi ăn.\n(3) Kem đánh răng thường chứa Ca²⁺ và F⁻ tạo điều kiện hình thành hợp chất Ca₅(PO₄)₃F. Hợp chất Ca₅(PO₄)₃F là men răng thay thế một phần Ca₅(PO₄)₃OH.\n(4) Ở nước ta, một số người có thói quen ăn trầu, việc này không tốt cho việc tạo men răng gây sâu răng. Liệt kê các phát biểu đúng theo thứ tự chữ số từ nhỏ đến lớn (ví dụ: 12, 134, …).",
+    "answer": "123",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Ăn trầu có vôi Ca(OH)₂ cung cấp OH⁻, Ca²⁺ giúp đẩy cân bằng (1) thuận (tạo men răng)."
+    ],
+    "hints": [
+      "Kiểm tra ảnh hưởng của H⁺, F⁻ và Ca(OH)₂ tới cân bằng (1)."
+    ],
+    "solution": "(1), (2), (3) đúng; (4) sai vì vôi trong trầu cung cấp Ca²⁺, OH⁻ giúp tăng tạo men răng. Đáp số: 123."
+  },
+  {
+    "id": "b12-nvt-24",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể. Trung bình 1 gam chất béo cung cấp 37,7 kJ. Mỗi ngày, một học sinh trung học phổ thông cần cung cấp 10000 kJ (trong đó năng lượng từ chất béo đóng góp 20%) thì học sinh đó phải ăn bao nhiêu gam chất béo phù hợp? (Kết quả làm tròn đến hàng đơn vị)",
+    "answer": "53",
+    "tolerance": 0,
+    "unit": "gam",
+    "traps": [
+      "Tính 20% của 10000 kJ rồi chia cho 37,7."
+    ],
+    "hints": [
+      "m = (10000 × 0,20) / 37,7."
+    ],
+    "solution": "Năng lượng từ chất béo = 10000 × 0,20 = 2000 kJ ⇒ m = 2000 / 37,7 = 53,05 ≈ 53 gam."
+  },
+  {
+    "id": "b12-nvt-25",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Có bao nhiêu đồng phân cấu tạo của amine ứng với công thức phân tử C₄H₁₁N tác dụng với hỗn hợp HCl và NaNO₂ sinh ra chất khí?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Alkylamine bậc I phản ứng với HNO₂ giải phóng khí N₂!"
+    ],
+    "hints": [
+      "Đếm số đồng phân amine bậc I dạng C₄H₉-NH₂ (số gốc butyl = 4)."
+    ],
+    "solution": "Chỉ alkylamine bậc I (C₄H₉-NH₂) phản ứng với HNO₂ giải phóng khí N₂. Gốc -C₄H₉ có 4 đồng phân cấu tạo ⇒ có 4 amine thỏa mãn. Đáp số: 4."
+  },
+  {
+    "id": "b12-nvt-26",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Cho các chất lỏng: benzene, aniline, toluene, phenol và styrene. Nhỏ nước bromine vào từng ống nghiệm chứa riêng mỗi chất, lắc đều. Có bao nhiêu trường hợp xảy ra phản ứng hóa học?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Benzene và toluene không phản ứng với nước bromine ở điều kiện thường."
+    ],
+    "hints": [
+      "Kiểm tra từng chất: aniline (thế), phenol (thế), styrene (cộng C=C)."
+    ],
+    "solution": "Có 3 chất phản ứng với nước bromine: aniline (kết tủa trắng), phenol (kết tủa trắng), styrene (mất màu do cộng vào -CH=CH₂). Đáp số: 3."
+  },
+  {
+    "id": "b12-nvt-27",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Khi bảo quản trong phòng thí nghiệm, muối Mohr FeSO₄·(NH₄)₂SO₄·6H₂O hút ẩm và bị oxi hóa một phần bởi O₂ trong không khí thành hỗn hợp X. Để xác định phần trăm khối lượng muối Mohr trong X, tiến hành thí nghiệm theo các bước sau:\nBước 1: Cân chính xác 3,0 gam X, rồi cho vào bình định mức 100 mL, cho nước cất vào, dùng đũa thủy tinh khuấy cho tan hết. Thêm nước cất vào bình định mức đến vạch, lắc đều, thu được 100 mL dung dịch Y.\nBước 2: Lấy 10,00 mL dung dịch Y cho vào bình tam giác, thêm 5 mL sulfuric acid nồng độ 1M. Tiến hành chuẩn độ bằng dung dịch KMnO₄ 0,015M đến khi dung dịch chuyển từ không màu sang màu tím nhạt bền trong 20 giây (đây là điểm tương đương của phép chuẩn độ). Lặp lại thí nghiệm chuẩn độ thêm 2 lần nữa. Kết quả thể tích dung dịch KMnO₄ 0,015M được ghi trong bảng sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 V(KMnO₄) (mL) 9,4 9,2 9,3 Phần trăm khối lượng của muối Mohr trong X là a%. Giá trị của a là bao nhiêu? (làm tròn đến hàng phần mười)",
+    "answer": "91.1",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Nhớ nhân 10 vì chỉ chuẩn độ 10 mL trong tổng 100 mL dung dịch Y; M(muối Mohr) = 392."
+    ],
+    "hints": [
+      "V_tb = 9,3 mL; 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O."
+    ],
+    "solution": "V_tb(KMnO₄) = (9,4 + 9,2 + 9,3)/3 = 9,3 mL ⇒ n(KMnO₄) = 1,395×10⁻⁴ mol.\nn(Fe²⁺ trong 100 mL) = 10 × 5 × 1,395×10⁻⁴ = 6,975×10⁻³ mol.\n%m(muối Mohr) = (6,975×10⁻³ × 392 / 3,0) × 100% = 91,14% ≈ 91,1%."
+  },
+  {
+    "id": "b12-nvt-28",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
+    "stem": "Các nhà nghiên cứu thuộc Viện Công nghệ sinh học và Công nghệ Nano (IBN) của Singapore vừa phát hiện một sơ đồ hóa học mới có thể chuyển hóa đường glucose thành adipic acid như sau:\nTrong công nghiệp, adipic acid được dùng để sản xuất poly(hexamethylene adipamide) qua phản ứng trùng ngưng giữa hexamethylenediamine và adipic acid với hiệu suất đạt 90%. Lượng adipic acid được tạo từ 225 kg glucose theo sơ đồ (1) có thể sản xuất được a kg chỉ nha khoa. Biết rằng chỉ nha khoa đạt 92% về khối lượng poly(hexamethylene adipamide). Giá trị của a là bao nhiêu? (Kết quả làm tròn đến hàng đơn vị)",
+    "answer": "199",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Mắt xích nylon-6,6 có M = 226; nhớ chia cho độ tinh khiết 0,92 để ra khối lượng chỉ nha khoa."
+    ],
+    "hints": [
+      "n(glucose) = 225/180 = 1,25 kmol ⇒ m(nylon-6,6) = 1,25 × 0,8 × 0,9 × 0,9 × 226."
+    ],
+    "solution": "n(glucose) = 225 / 180 = 1,25 kmol.\nm(nylon-6,6) = 1,25 × 0,80 × 0,90 × 0,90 × 226 = 183,06 kg.\nm(chỉ nha khoa) = 183,06 / 0,92 = 198,98 ≈ 199 kg.",
+    "image": "images/b12_nvt_sa6.webp"
+  }
+]

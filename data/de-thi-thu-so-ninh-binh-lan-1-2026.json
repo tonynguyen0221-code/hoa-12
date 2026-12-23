@@ -1,0 +1,665 @@
+[
+  {
+    "id": "snb1-26-q01",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Trong pin điện hoá, điện cực âm (anode) là nơi xảy ra quá trình ...(1)... và điện cực dương (cathode) là nơi xảy ra quá trình ...(2)... Nội dung phù hợp điền vào chỗ trống (1) và (2) là",
+    "options": [
+      "A. (1)–cho proton; (2)–nhận proton.",
+      "B. (1)–oxi hoá; (2)–khử.",
+      "C. (1)–khử; (2)–oxi hoá.",
+      "D. (1)–nhận proton; (2)–cho proton."
+    ],
+    "answer": "B",
+    "hints": [
+      "Anode luôn là nơi xảy ra quá trình oxi hóa, cathode là nơi xảy ra quá trình khử."
+    ],
+    "solution": "Trong pin điện hóa: anode (-) xảy ra quá trình oxi hóa, cathode (+) xảy ra quá trình khử. Chọn B."
+  },
+  {
+    "id": "snb1-26-q02",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Bơ thực vật (margarine) được điều chế từ dầu thực vật. Để chuyển hoá dầu thực vật thành bơ thực vật người ta thực hiện phản ứng ...(1)... nhằm chuyển chất béo không no thành chất béo no. Nội dung phù hợp với chỗ trống (1) là",
+    "options": [
+      "A. hydrogen hoá.",
+      "B. hydrate hoá.",
+      "C. xà phòng hoá.",
+      "D. oxi hoá."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cộng H₂ vào liên kết đôi C=C của gốc acid béo không no."
+    ],
+    "solution": "Phản ứng cộng H₂ (hydrogen hóa) biến chất béo lỏng không no thành chất béo rắn no (margarine). Chọn A."
+  },
+  {
+    "id": "snb1-26-q03",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cho sơ đồ của phản ứng lưu huỳnh (sulfur) hoá cao su để tạo thành cao su lưu hoá như hình bên. Nhận xét nào sau đây không đúng?",
+    "options": [
+      "A. Cao su lưu hoá dễ hoà tan và dễ nóng chảy hơn cao su (chưa lưu hoá).",
+      "B. Phản ứng lưu hoá cao su thuộc loại phản ứng tăng mạch polymer.",
+      "C. Các đoạn mạch trong cao su lưu hoá nối với nhau qua các cầu disulfide.",
+      "D. Cao su lưu hoá là polymer có cấu trúc mạng không gian."
+    ],
+    "answer": "A",
+    "hints": [
+      "Polymer mạng không gian khó nóng chảy và khó hòa tan hơn mạch không phân nhánh."
+    ],
+    "solution": "Cao su lưu hóa có cấu trúc mạng không gian nên khó hòa tan và khó nóng chảy hơn cao su chưa lưu hóa → A sai. Chọn A.",
+    "image": "images/b12_snb1_q3.webp"
+  },
+  {
+    "id": "snb1-26-q04",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Ester ứng với công thức cấu tạo CH₃-COO-CH₂-CH₂-CH₃ có tên gọi là",
+    "options": [
+      "A. propyl acetate.",
+      "B. ethyl propionate.",
+      "C. methyl butyrate.",
+      "D. isopropyl acetate."
+    ],
+    "answer": "A",
+    "hints": [
+      "Gốc -CH₂CH₂CH₃ là propyl, gốc CH₃COO- là acetate."
+    ],
+    "solution": "CH₃COOCH₂CH₂CH₃ có tên gọi là propyl acetate. Chọn A."
+  },
+  {
+    "id": "snb1-26-q05",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cho các cặp chất sau: (a) Fe³⁺/Fe²⁺, (b) Cu²⁺/Cu, (c) 2Cl⁻/Cl₂, (d) Cr₂O₇²⁻/2CrO₄²⁻, (e) 2H⁺/H₂; (f) 2H⁺/H₂O. Số cặp chất tương ứng với cặp oxi hoá - khử là",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 2.",
+      "D. 5."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cặp oxi hóa - khử viết theo đúng thứ tự dạng oxi hóa / dạng khử và có sự thay đổi số oxi hóa."
+    ],
+    "solution": "Các cặp oxi hóa - khử đúng là (a) Fe³⁺/Fe²⁺, (b) Cu²⁺/Cu, (e) 2H⁺/H₂ → 3 cặp. (c) viết ngược dạng khử/oxi hóa; (d) Cr đều +6; (f) H đều +1. Chọn A."
+  },
+  {
+    "id": "snb1-26-q06",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Nguồn điện nào sau đây không dựa vào các phản ứng hoá học?",
+    "options": [
+      "A. Pin Galvani.",
+      "B. Acquy.",
+      "C. Pin nhiên liệu.",
+      "D. Pin mặt trời."
+    ],
+    "answer": "D",
+    "hints": [
+      "Pin mặt trời chuyển quang năng trực tiếp thành điện năng."
+    ],
+    "solution": "Pin mặt trời hoạt động dựa trên hiệu ứng quang điện (quang năng → điện năng), không dựa trên phản ứng hóa học. Chọn D."
+  },
+  {
+    "id": "snb1-26-q07",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cho các peptide sau: Ala-Gly; Gly-Val-Ala-Gly; Val-Gly-Ala; Gly-Val-Ala. Số peptide có phản ứng màu biuret là",
+    "options": [
+      "A. 3.",
+      "B. 1.",
+      "C. 2.",
+      "D. 4."
+    ],
+    "answer": "A",
+    "hints": [
+      "Dipeptide không có phản ứng màu biuret; từ tripeptide trở lên đều có."
+    ],
+    "solution": "Các peptide có phản ứng màu biuret gồm: Gly-Val-Ala-Gly, Val-Gly-Ala, Gly-Val-Ala (3 chất; trừ dipeptide Ala-Gly). Chọn A."
+  },
+  {
+    "id": "snb1-26-q08",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Nhóm chức nào nhất thiết phải có trong các phân tử carbohydrate?",
+    "options": [
+      "A. -OH (hydroxy).",
+      "B. C=O (ketone).",
+      "C. -COOH (carboxyl).",
+      "D. -CHO (aldehyde)."
+    ],
+    "answer": "A",
+    "hints": [
+      "Carbohydrate là hợp chất hữu cơ tạp chức luôn có nhiều nhóm -OH."
+    ],
+    "solution": "Mọi carbohydrate đều chứa nhiều nhóm hydroxy (-OH). Chọn A."
+  },
+  {
+    "id": "snb1-26-q09",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cho phản ứng tổng hợp polymer:\nnH₂N[CH₂]₅COOH —(t°)→ (-HN[CH₂]₅CO-)ₙ + nH₂O\nPhản ứng trên thuộc loại phản ứng",
+    "options": [
+      "A. trùng hợp.",
+      "B. giảm mạch polymer.",
+      "C. trùng ngưng.",
+      "D. giữ nguyên mạch polymer."
+    ],
+    "answer": "C",
+    "hints": [
+      "Quá trình tạo polymer có giải phóng phân tử nhỏ H₂O."
+    ],
+    "solution": "Phản ứng tạo polycaproamide từ 6-aminohexanoic acid kèm giải phóng H₂O là phản ứng trùng ngưng. Chọn C."
+  },
+  {
+    "id": "snb1-26-q10",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Trong phân tử chất nào sau đây có 2 nhóm amino (-NH₂) và 1 nhóm carboxyl (-COOH)?",
+    "options": [
+      "A. Glycine.",
+      "B. Aniline.",
+      "C. Glutamic acid.",
+      "D. Lysine."
+    ],
+    "answer": "D",
+    "hints": [
+      "Lysine là 2,6-diaminohexanoic acid."
+    ],
+    "solution": "Lysine (H₂N[CH₂]₄CH(NH₂)COOH) có 2 nhóm -NH₂ và 1 nhóm -COOH. Chọn D."
+  },
+  {
+    "id": "snb1-26-q11",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cho dãy các chất sau: (a) ethyl acetate, (b) triolein, (c) polypeptide, (d) saccharose, (e) cellulose, (f) nylon-6,6. Số chất trong dãy thuỷ phân được trong môi trường kiềm đun nóng là",
+    "options": [
+      "A. 6.",
+      "B. 4.",
+      "C. 5.",
+      "D. 3."
+    ],
+    "answer": "B",
+    "hints": [
+      "Carbohydrate (saccharose, cellulose) không thủy phân trong môi trường kiềm."
+    ],
+    "solution": "Các chất thủy phân trong môi trường kiềm đun nóng gồm: (a) ethyl acetate, (b) triolein, (c) polypeptide, (f) nylon-6,6 (polyamide) → 4 chất. Chọn B."
+  },
+  {
+    "id": "snb1-26-q12",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Polyethylene được sử dụng chủ yếu làm vật liệu polymer nào sau đây?",
+    "options": [
+      "A. Tơ.",
+      "B. Chất dẻo.",
+      "C. Cao su.",
+      "D. Keo dán."
+    ],
+    "answer": "B",
+    "hints": [
+      "PE là nhựa dẻo thông dụng dùng làm túi nilon, màng bọc."
+    ],
+    "solution": "Polyethylene (PE) là vật liệu chất dẻo. Chọn B."
+  },
+  {
+    "id": "snb1-26-q13",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Phản ứng chung trong pin Galvani X–Y là: X(s) + Y²⁺(aq) → Y(s) + X²⁺(aq) (với X, Y là các kim loại). Quá trình xảy ra tại cathode (cực dương) của pin là",
+    "options": [
+      "A. Y²⁺(aq) + 2e → Y(s).",
+      "B. X²⁺(aq) + 2e → X(s).",
+      "C. Y(s) → Y²⁺(aq) + 2e.",
+      "D. X(s) → X²⁺(aq) + 2e."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tại cathode xảy ra quá trình khử (nhận electron)."
+    ],
+    "solution": "Ở cathode (cực dương) xảy ra sự khử ion Y²⁺: Y²⁺(aq) + 2e → Y(s). Chọn A."
+  },
+  {
+    "id": "snb1-26-q14",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Amine ứng với công thức cấu tạo nào sau đây là amine bậc hai?",
+    "options": [
+      "A. (CH₃)₂CH-NH₂.",
+      "B. (CH₃)₃N.",
+      "C. CH₃-NH-CH₃.",
+      "D. CH₃-CH₂-NH₂."
+    ],
+    "answer": "C",
+    "hints": [
+      "Amine bậc hai có nhóm -NH- liên kết với 2 gốc hydrocarbon."
+    ],
+    "solution": "CH₃-NH-CH₃ (dimethylamine) là amine bậc hai. Chọn C."
+  },
+  {
+    "id": "snb1-26-q15",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Chất nào sau đây thuộc loại disaccharide?",
+    "options": [
+      "A. Glucose.",
+      "B. Cellulose.",
+      "C. Tinh bột.",
+      "D. Saccharose."
+    ],
+    "answer": "D",
+    "hints": [
+      "Disaccharide có công thức C₁₂H₂₂O₁₁ (saccharose, maltose)."
+    ],
+    "solution": "Saccharose là disaccharide; glucose là monosaccharide; tinh bột và cellulose là polysaccharide. Chọn D."
+  },
+  {
+    "id": "snb1-26-q16",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cho dãy các chất sau: glucose, fructose, maltose, saccharose, tinh bột, cellulose. Trong dung dịch kiềm, số hợp chất hòa tan Cu(OH)₂ ở nhiệt độ thường tạo thành dung dịch có màu xanh lam là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "D",
+    "hints": [
+      "Các mono- và disaccharide tan đều có nhiều nhóm -OH kề nhau."
+    ],
+    "solution": "Gồm 4 chất: glucose, fructose, maltose và saccharose. Chọn D."
+  },
+  {
+    "id": "snb1-26-q17",
+    "grade": "12",
+    "chapter": "Tổng hợp",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cho phản ứng của methane với bromine tạo methyl bromide: CH₄ + Br₂ —(as)→ CH₃Br + HBr (*) theo cơ chế gốc tự do:\n- Giai đoạn 1 (khơi mào): Br₂ → 2Br•\n- Giai đoạn 2 (phát triển mạch): Br• + CH₄ → HBr + •CH₃; •CH₃ + Br₂ → CH₃Br + Br•\n- Giai đoạn 3 (tắt mạch): 2Br• → Br₂; Br• + •CH₃ → CH₃Br; 2•CH₃ → C₂H₆\nPhát biểu nào sau đây sai?",
+    "options": [
+      "A. Sản phẩm CH₃Br được sinh ra chủ yếu ở giai đoạn 2.",
+      "B. Nếu thay methane bằng ethane thì giai đoạn (3) thu được propane.",
+      "C. Các tiểu phân •CH₃, Br• đều chứa electron chưa ghép đôi nên được gọi là gốc tự do.",
+      "D. Phản ứng (*) là phản ứng thế gốc tự do của alkane."
+    ],
+    "answer": "B",
+    "hints": [
+      "Khi thay bằng ethane, gốc tự do là •C₂H₅; hai gốc •C₂H₅ kết hợp tạo butane (C₄H₁₀)."
+    ],
+    "solution": "Nếu thay methane bằng ethane thì gốc tạo thành là •C₂H₅; ở giai đoạn tắt mạch hai gốc •C₂H₅ kết hợp tạo C₄H₁₀ (butane), không phải propane → B sai. Chọn B."
+  },
+  {
+    "id": "snb1-26-q18",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Hợp chất hữu cơ đơn chức X (có chứa vòng benzene) và Y đều chứa các nguyên tố C, H, O. Từ nguyên liệu ban đầu là X, Y với xúc tác acid, tạo thành sản phẩm trung gian F, trùng ngưng F thu được polymer E có nhiều ứng dụng trong công nghiệp. Một đoạn mạch của E cấu tạo như sau:\nChất X và Y ban đầu là",
+    "options": [
+      "A. phenol (C₆H₅OH) và formaldehyde.",
+      "B. phenol (C₆H₅OH) và acetaldehyde.",
+      "C. 3-methylphenol và formaldehyde.",
+      "D. 3-methylphenol và acetaldehyde."
+    ],
+    "answer": "C",
+    "hints": [
+      "Quan sát nhóm thế trên vòng benzene (-OH và -CH₃ ở vị trí 1,3) và cầu nối -CH₂- giữa các vòng."
+    ],
+    "solution": "Mỗi vòng benzene có 1 nhóm -OH và 1 nhóm -CH₃ ở vị trí meta (3-methylphenol), các vòng nối với nhau bằng cầu methylene -CH₂- (từ formaldehyde HCHO). Chọn C.",
+    "image": "images/b12_snb1_q18.webp"
+  },
+  {
+    "id": "snb1-26-tf1",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cấu tạo và cơ chế hoạt động của pin Galvani Zn–Cu được biểu diễn ở sơ đồ sau:\nCho biết: Thể tích của các dung dịch đều là 500 mL và nồng độ ban đầu của các muối đều là 1,00 M; nhiệt độ của thí nghiệm là 25 °C; thế điện cực chuẩn của Cu2+/Cu là 0,34V; của Zn2+/Zn là –0,76V.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nồng độ các ion (NH₄⁺, Cl⁻) trong cầu muối giảm trong quá trình pin hoạt động.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Sức điện động của pin là 1,10 V và không thay đổi trong quá trình pin hoạt động.",
+        "ans": false,
+        "trap": "Khi pin hoạt động, [Cu²⁺] giảm và [Zn²⁺] tăng nên sức điện động giảm dần về 0."
+      },
+      {
+        "label": "c",
+        "text": "Trong pin Galvani Zn–Cu, điện cực Zn là anode và điện cực Cu là cathode.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Sau khi pin Galvani Zn–Cu dừng hoạt động (phản ứng kết thúc), khối lượng dung dịch CuSO₄ giảm đúng bằng khối lượng Cu đã bám vào điện cực.",
+        "ans": false,
+        "trap": "Ion NH₄⁺ từ cầu muối đi vào dung dịch CuSO₄ để trung hòa điện tích nên độ giảm khối lượng dung dịch nhỏ hơn khối lượng Cu bám vào."
+      }
+    ],
+    "hints": [
+      "Nhớ vai trò cầu muối: ion dương NH₄⁺ di chuyển sang bình CuSO₄, ion âm Cl⁻ sang bình ZnSO₄."
+    ],
+    "solution": "a) Đúng: ion NH₄⁺ và Cl⁻ khuếch tán từ cầu muối vào hai dung dịch để duy trì trung hòa điện tích nên nồng độ trong cầu muối giảm.\nb) Sai: 1,10 V là sức điện động chuẩn ban đầu; khi pin phóng điện nồng độ ion thay đổi làm E_pin giảm dần.\nc) Đúng.\nd) Sai: trong quá trình pin hoạt động, ion Cu²⁺ tách ra đồng thời ion NH₄⁺ từ cầu muối đi vào dung dịch CuSO₄ nên Δm(dd CuSO₄) = m(Cu) - m(NH₄⁺) < m(Cu).",
+    "image": "images/b12_snb1_tf1.webp"
+  },
+  {
+    "id": "snb1-26-tf2",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Chỉ số acid (Acid value – AV) được định nghĩa là số mg KOH sử dụng để trung hoà acid béo có trong 1 gam chất béo (mỡ động vật, dầu thực vật). Chỉ số acid là một trong các tiêu chí để đánh giá chất lượng của chất béo – chỉ số acid càng lớn thì chất lượng chất béo càng giảm do sự thuỷ phân của chất béo trong quá trình bảo quản. Một nhóm học sinh tiến hành xác định chỉ số acid của chất béo (mỡ lợn) dựa vào phản ứng chuẩn độ acid béo. Nhóm học sinh tiến hành các bước sau:\nBước 1: Lấy một mẫu mỡ lợn đem cân được 5,01 gam và cho vào cốc sứ, đun nhẹ để mỡ hoá lỏng. Thêm dung môi là hỗn hợp ether và ethanol vào để hoà tan hết mỡ (có thể đun nóng), thu được 100,00 mL dung dịch.\nBước 2: Lấy 20,00 mL dung dịch ra cốc nhỏ, thêm tiếp 2–3 giọt phenolphthalein sau đó chuẩn độ bằng dung dịch NaOH 0,01 M từ burette, khuấy nhẹ liên tục cho tới khi xuất hiện màu hồng nhạt bền (màu hồng duy trì khoảng 20–30 giây) và ghi lại thể tích dung dịch đã dùng. Lặp lại bước 2 thêm hai lần nữa. Kết quả chuẩn độ được ghi ở bảng sau:\nThí nghiệm 1 2 3 Thể tích dung dịch NaOH (mL) 3,45 3,51 3,45",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng chuẩn độ trong thí nghiệm trên xảy ra theo phương trình hoá học: RCOOH + NaOH → RCOONa + H₂O.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Từ kết quả thí nghiệm xác định được chỉ số acid là 1,94 (làm tròn đến hàng phần trăm).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Kết quả chuẩn độ có sai lệch ở các thí nghiệm là do sự thuỷ phân của chất béo trong quá trình chuẩn độ.",
+        "ans": false,
+        "trap": "Ở nhiệt độ thường với NaOH rất loãng (0,01 M), chất béo không bị thủy phân; sai lệch nhỏ là sai số ngẫu nhiên của phép đo chuẩn độ."
+      },
+      {
+        "label": "d",
+        "text": "Giả thiết phù hợp được đưa ra với thí nghiệm trên là: \"Chỉ số acid của chất béo xác định được bằng phản ứng chuẩn độ acid - base\".",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "V_tb = (3,45 + 3,51 + 3,45)/3 = 3,47 mL; số mol KOH tương đương bằng số mol NaOH (nhân 5 cho 100 mL)."
+    ],
+    "solution": "a) Đúng.\nb) Đúng: V_tb = 3,47 mL ⇒ n(NaOH trong 100 mL) = 5 × 0,00347 × 0,01 = 1,735×10⁻⁴ mol.\nAV = (1,735×10⁻⁴ × 56 × 1000) / 5,01 = 1,9393 ≈ 1,94 mg KOH/g.\nc) Sai: chất béo không bị thủy phân ở nhiệt độ thường bởi NaOH 0,01 M.\nd) Đúng."
+  },
+  {
+    "id": "snb1-26-tf3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cellulose trinitrate được điều chế theo phản ứng:\n[C₆H₇O₂(OH)₃]ₙ + 3nHNO₃ —(H₂SO₄ đặc, t°)→ [C₆H₇O₂(ONO₂)₃]ₙ + 3nH₂O (1)",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong các mắt xích của cellulose trinitrate đều có hai nhóm hydroxy (-OH).",
+        "ans": false,
+        "trap": "Cả 3 nhóm -OH đều đã bị ester hóa thành -ONO₂."
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng (1) là phản ứng tăng mạch polymer.",
+        "ans": false,
+        "trap": "Hệ số n không đổi nên đây là phản ứng giữ nguyên mạch polymer."
+      },
+      {
+        "label": "c",
+        "text": "Nếu hiệu suất chuyển hoá của cellulose thành cellulose trinitrate là 90% thì từ 100 kg cellulose sẽ thu được 165 kg cellulose trinitrate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Các hoá chất HNO₃ và H₂SO₄ được sử dụng trong phản ứng đều là các dung dịch có nồng độ thấp.",
+        "ans": false,
+        "trap": "Phải dùng HNO₃ đặc và H₂SO₄ đặc."
+      }
+    ],
+    "hints": [
+      "M(mắt xích cellulose) = 162; M(mắt xích cellulose trinitrate) = 297."
+    ],
+    "solution": "a) Sai: cellulose trinitrate không còn nhóm -OH tự do.\nb) Sai: là phản ứng giữ nguyên mạch polymer.\nc) Đúng: m = (100 / 162) × 297 × 0,90 = 165 kg.\nd) Sai: dùng dung dịch HNO₃ đặc và H₂SO₄ đặc."
+  },
+  {
+    "id": "snb1-26-tf4",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Alanine là amino acid phổ biến thứ hai trong protein và là amino acid không thiết yếu với con người vì cơ thể có thể tổng hợp được. Tuỳ thuộc vào pH của dung dịch, alanine tồn tại các dạng sau:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tên thay thế của alanine là α-aminopropionic acid.",
+        "ans": false,
+        "trap": "α-aminopropionic acid là tên bán hệ thống; tên thay thế là 2-aminopropanoic acid."
+      },
+      {
+        "label": "b",
+        "text": "Khi đặt trong điện trường, các dạng (I) và (III) đều điện di.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Nhúng quỳ tím vào dung dịch chứa dạng (III), quỳ tím chuyển sang màu xanh.",
+        "ans": false,
+        "trap": "Dạng (III) là cation tồn tại trong môi trường acid nên làm quỳ tím hóa đỏ."
+      },
+      {
+        "label": "d",
+        "text": "Trong các dạng tồn tại của alanine, dạng (II) có tính chất lưỡng tính.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Dạng (I) là anion (-), dạng (II) là ion lưỡng cực (0), dạng (III) là cation (+)."
+    ],
+    "solution": "a) Sai: tên thay thế là 2-aminopropanoic acid.\nb) Đúng: (I) mang điện âm đi về cực dương, (III) mang điện dương đi về cực âm.\nc) Sai: dạng (III) tồn tại ở môi trường acid nên quỳ tím chuyển sang màu đỏ.\nd) Đúng: ion lưỡng cực (II) vừa có nhóm -NH₃⁺ (acid) vừa có nhóm -COO⁻ (base).",
+    "image": "images/b12_snb1_tf4.webp"
+  },
+  {
+    "id": "snb1-26-sa1",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Vật liệu composite là vật liệu được tổ hợp từ hai hay nhiều vật liệu ...(a)..., tạo nên vật liệu mới có tính chất ...(b)... so với các vật liệu thành phần. Thành phần vật liệu composite gồm ...(c)... (chủ yếu là polymer) và ...(d)... (sợi thuỷ tinh, sợi carbon, vải...) được trộn vào ...(c)... để tăng tính chất cơ lí.\nLựa chọn các cụm từ được số hoá: (1)-giống nhau; (2)-khác nhau; (3)-tương tự; (4)-vượt trội; (5)-vật liệu cốt; (6)-vật liệu nền vào các chỗ trống (a), (b), (c), (d) thành bộ số gồm 4 chữ số theo trình tự abcd.",
+    "answer": "2465",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Đảo vị trí vật liệu nền (6) và vật liệu cốt (5)."
+    ],
+    "hints": [
+      "(c) chủ yếu là polymer → vật liệu nền (6); (d) là sợi thủy tinh/carbon → vật liệu cốt (5)."
+    ],
+    "solution": "(a) khác nhau (2); (b) vượt trội (4); (c) vật liệu nền (6); (d) vật liệu cốt (5) → Bộ số là 2465."
+  },
+  {
+    "id": "snb1-26-sa2",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Peptide X có công thức cấu tạo như hình bên. Phần trăm khối lượng của nguyên tố nitrogen trong X là a%. Giá trị của a bằng bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+    "answer": "20.7",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Đếm nhầm số gốc Gly hoặc tính nhầm M của tripeptide."
+    ],
+    "hints": [
+      "X là tripeptide Gly-Gly-Ala (M = 2×75 + 89 - 2×18 = 203)."
+    ],
+    "solution": "Từ công thức cấu tạo, X là Gly-Gly-Ala:\nM(X) = 75 + 75 + 89 - 2×18 = 203.\nTrong X có 3 nguyên tử N ⇒ %N = (3 × 14 / 203) × 100% = 20,69% ≈ 20,7%.",
+    "image": "images/b12_snb1_sa2.webp"
+  },
+  {
+    "id": "snb1-26-sa3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Lên men glucose điều chế ethyl alcohol với hiệu suất phản ứng lên men đạt 60%. Để sản xuất được 10,0 L ethyl alcohol (D = 0,8 g/cm³) thì khối lượng glucose (theo kg) để lên men là bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+    "answer": "26.1",
+    "tolerance": 0.1,
+    "unit": "kg",
+    "traps": [
+      "Nhân với 0,60 thay vì chia cho 0,60."
+    ],
+    "hints": [
+      "m(EtOH) = 8 kg; C₆H₁₂O₆ → 2C₂H₅OH (180 → 92)."
+    ],
+    "solution": "m(C₂H₅OH) = 10,0 × 0,8 = 8,0 kg.\nm(glucose) = (8,0 / 92) × 180 / 0,60 = 26,087 ≈ 26,1 kg."
+  },
+  {
+    "id": "snb1-26-sa4",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Pin nhiên liệu sử dụng ethanol được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng chung trong pin ethanol – oxygen như sau:\nC₂H₅OH(l) + 3O2(g) → 2CO2(g) + 3H2O(l) Một pin ethanol – oxygen được dùng để thắp sáng 8 bóng đèn LED, mỗi bóng có công suất 3 W (3 J s-1) liên tục trong t giờ, tiêu thụ hết 230 gam ethanol. Biết rằng 60% lượng nhiệt sinh ra từ phản ứng (ở điều kiện chuẩn) được chuyển hoá thành điện năng. Cho biết nhiệt tạo thành chuẩn của các chất:\nChất C₂H₅OH (l) O₂ (g) CO₂ (g) H₂O (l)  f H 02 9 8 (kJ mol-1) –277,6 0 –393,5 –285,8 Giá trị của t bằng bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+    "answer": "47.5",
+    "tolerance": 0.1,
+    "unit": "giờ",
+    "traps": [
+      "Quên đổi kJ sang J hoặc quên chia 3600 để đổi giây sang giờ."
+    ],
+    "hints": [
+      "ΔrH° = 2(-393,5) + 3(-285,8) - (-277,6) = -1366,8 kJ/mol; P_tổng = 8 × 3 = 24 W."
+    ],
+    "solution": "ΔrH°₂₉₈ = 2×(-393,5) + 3×(-285,8) - (-277,6) = -1366,8 kJ/mol.\nn(C₂H₅OH) = 230 / 46 = 5 mol ⇒ Q(nhiệt) = 5 × 1366,8 = 6834 kJ.\nĐiện năng hữu ích: A = 6834 × 10³ × 0,60 = 4 100 400 J.\nCông suất 8 đèn: P = 8 × 3 = 24 W ⇒ t = 4 100 400 / (24 × 3600) = 47,458 ≈ 47,5 giờ."
+  },
+  {
+    "id": "snb1-26-sa5",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Hãy cho biết có bao nhiêu công thức cấu tạo là ester ứng với công thức phân tử C₄H₈O₂?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "đồng phân",
+    "traps": [
+      "Quên đồng phân nhánh HCOOCH(CH₃)₂."
+    ],
+    "hints": [
+      "Viết lần lượt từ gốc formate (2), acetate (1), propionate (1)."
+    ],
+    "solution": "Có 4 đồng phân ester C₄H₈O₂: HCOOCH₂CH₂CH₃, HCOOCH(CH₃)₂, CH₃COOC₂H₅, C₂H₅COOCH₃."
+  },
+  {
+    "id": "snb1-26-sa6",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+    "stem": "Cho thế điện cực chuẩn của hai cặp oxi hoá - khử: E°(Ni²⁺/Ni) = -0,26 V; E°(Ag⁺/Ag) = +0,80 V. Sức điện động chuẩn (E°pin) của pin tạo bởi hai cặp oxi hoá – khử trên là a (V). Xác định giá trị của a.",
+    "answer": "1.06",
+    "tolerance": 0.01,
+    "unit": "V",
+    "traps": [
+      "Lấy 0,80 - 0,26 = 0,54 thay vì 0,80 - (-0,26)."
+    ],
+    "hints": [
+      "E°pin = E°(cathode) - E°(anode)."
+    ],
+    "solution": "E°pin = E°(Ag⁺/Ag) - E°(Ni²⁺/Ni) = 0,80 - (-0,26) = 1,06 V."
+  }
+]

@@ -1,8 +1,8 @@
 {
-  "version": "2.11",
+  "version": "2.12.1",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 3849,
-  "totalImages": 685,
+  "totalQuestions": 4129,
+  "totalImages": 758,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -2619,7 +2619,7 @@
         "Tổng hợp hữu cơ",
         "Đại cương Hóa hữu cơ"
       ],
-      "sizeKB": 39.3
+      "sizeKB": 50.4
     },
     {
       "id": "de-tinh-hoa-03",
@@ -2661,7 +2661,7 @@
         "Điện phân – Công nghiệp chlorine-kiềm",
         "Độ tan – Muối ngậm nước"
       ],
-      "sizeKB": 39.1
+      "sizeKB": 49.3
     },
     {
       "id": "de-tinh-hoa-05",
@@ -2703,7 +2703,7 @@
         "Điện phân – Công nghiệp chlorine-kiềm",
         "Độ tan – Muối ngậm nước"
       ],
-      "sizeKB": 41.8
+      "sizeKB": 55.7
     },
     {
       "id": "sa-vo-co-09",
@@ -2789,7 +2789,7 @@
         "Tổng hợp hóa học",
         "Đại cương kim loại"
       ],
-      "sizeKB": 45.4
+      "sizeKB": 49.7
     },
     {
       "id": "de-hsg-ninh-binh-2026",
@@ -2818,7 +2818,7 @@
         "Polymer",
         "Tổng hợp hóa học"
       ],
-      "sizeKB": 47.9
+      "sizeKB": 56.0
     },
     {
       "id": "de-hsg-dong-nai-2026",
@@ -2848,7 +2848,7 @@
         "Tổng hợp hóa học",
         "Đại cương kim loại"
       ],
-      "sizeKB": 34.3
+      "sizeKB": 31.4
     },
     {
       "id": "de-hsg-le-van-thinh-bn-2026",
@@ -2880,7 +2880,7 @@
         "Tổng hợp hóa học",
         "Đại cương kim loại"
       ],
-      "sizeKB": 56.3
+      "sizeKB": 65.7
     },
     {
       "id": "de-hsg-phu-tho-2026",
@@ -2912,7 +2912,7 @@
         "Tổng hợp hóa học",
         "Đại cương kim loại"
       ],
-      "sizeKB": 50.7
+      "sizeKB": 56.2
     },
     {
       "id": "de-hsg-bac-ninh-2026",
@@ -2944,7 +2944,7 @@
         "Tổng hợp hữu cơ",
         "Tổng hợp vô cơ"
       ],
-      "sizeKB": 67.3
+      "sizeKB": 79.7
     },
     {
       "id": "de-hsg-hung-yen-2026",
@@ -2977,8 +2977,311 @@
         "Tổng hợp hữu cơ",
         "Tổng hợp vô cơ"
       ],
-      "sizeKB": 51.5
+      "sizeKB": 59.5
+    },
+    {
+      "id": "de-thi-thu-truc-ninh-nb-2026",
+      "title": "Đề Thi Thử - THPT Trực Ninh, Ninh Bình (2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 5,
+        "VDC": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-thi-thu-truc-ninh-nb-2026.json",
+      "sizeKB": 29.9
+    },
+    {
+      "id": "de-thi-thu-nguyen-van-troi-ht-2026",
+      "title": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 9,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-thi-thu-nguyen-van-troi-ht-2026.json",
+      "sizeKB": 33.4
+    },
+    {
+      "id": "de-on-tap-tong-hop-28",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp Số 28",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 11,
+        "Vận dụng": 9,
+        "VDC": 8
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-on-tap-tong-hop-28.json",
+      "sizeKB": 38.0
+    },
+    {
+      "id": "de-thi-thu-chuyen-le-thanh-tong-dn-2026",
+      "title": "Đề Thi Thử - THPT Chuyên Lê Thánh Tông, Đà Nẵng (2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 13,
+        "Vận dụng": 13,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-thi-thu-chuyen-le-thanh-tong-dn-2026.json",
+      "sizeKB": 32.7
+    },
+    {
+      "id": "de-on-tap-tong-hop-24",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 7,
+        "VDC": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-on-tap-tong-hop-24.json",
+      "sizeKB": 33.2
+    },
+    {
+      "id": "de-thi-thu-so-bac-ninh-lan-1-2026",
+      "title": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 7,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp"
+      ],
+      "path": "data/de-thi-thu-so-bac-ninh-lan-1-2026.json",
+      "sizeKB": 34.4
+    },
+    {
+      "id": "de-on-tap-tong-hop-27",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp Số 27",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 6,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nhóm IA - IIA",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-on-tap-tong-hop-27.json",
+      "sizeKB": 37.3
+    },
+    {
+      "id": "de-khao-sat-nguyen-khuyen-ltt-tphcm-2026",
+      "title": "Đề Khảo Sát - THPT Nguyễn Khuyến & Lê Thánh Tông TP.HCM (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 8,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Tổng hợp"
+      ],
+      "path": "data/de-khao-sat-nguyen-khuyen-ltt-tphcm-2026.json",
+      "sizeKB": 32.8
+    },
+    {
+      "id": "de-thi-thu-so-ninh-binh-lan-1-2026",
+      "title": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 10,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp"
+      ],
+      "path": "data/de-thi-thu-so-ninh-binh-lan-1-2026.json",
+      "sizeKB": 31.1
+    },
+    {
+      "id": "de-thi-thu-le-quy-don-nb-2026",
+      "title": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 10,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp"
+      ],
+      "path": "data/de-thi-thu-le-quy-don-nb-2026.json",
+      "sizeKB": 30.9
     }
-  ],
-  "totalBanks": 103
+  ]
 }

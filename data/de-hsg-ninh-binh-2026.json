@@ -7,7 +7,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Cho phản ứng hóa học sau: $\\text{K}_2\\text{Cr}_2\\text{O}_7 + \\text{HCl} \\rightarrow \\text{KCl} + \\text{CrCl}_3 + \\text{Cl}_2 + \\text{H}_2\\text{O}$. Tỉ lệ mol giữa chất bị khử và chất bị oxi hóa ở phản ứng trên là:",
+    "stem": "Cho phản ứng hóa học sau: K₂Cr₂O₇ + HCl → KCl + CrCl₃ + Cl₂ + H₂O. Tỉ lệ mol giữa chất bị khử và chất bị oxi hóa ở phản ứng trên là:",
     "options": [
       "A. 6 : 1.",
       "B. 1 : 6.",
@@ -18,7 +18,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>Phương trình: $\\text{K}_2\\text{Cr}_2\\text{O}_7 + 14\\text{HCl} \\rightarrow 2\\text{KCl} + 2\\text{CrCl}_3 + 3\\text{Cl}_2 + 7\\text{H}_2\\text{O}$. Có 1 mol $\\text{K}_2\\text{Cr}_2\\text{O}_7$ (chất bị khử) và 6 mol HCl đóng vai trò chất khử (chất bị oxi hóa, tạo $3\\text{Cl}_2$). Tỉ lệ là 1 : 6. Chọn <b>B</b>.</p>"
+    "solution": "<p>Phương trình: K₂Cr₂O₇ + 14HCl → 2KCl + 2CrCl₃ + 3Cl₂ + 7H₂O. Có 1 mol K₂Cr₂O₇ (chất bị khử) và 6 mol HCl đóng vai trò chất khử (chất bị oxi hóa, tạo 3Cl₂). Tỉ lệ là 1 : 6. Chọn <b>B</b>.</p>"
   },
   {
     "id": "nb-q02",
@@ -28,7 +28,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Tiến hành phân tích hydrocarbon A (88% C, 12% H; $M = 150$) bằng phản ứng ozone phân rồi khử bằng $(\\text{CH}_3)_2\\text{S}$ thu được $A_1$ và $A_2$ như hình vẽ. Số liên kết $\\pi$ trong A là:",
+    "stem": "Có thể dùng phản ứng ozone phân để xác định cấu tạo của hydrocarbon không no, khi đó liên kết đôi C=C bị oxi hóa bằng ozone, rồi khử ngay bằng chất khử (CH₃)2S tạo ra sản phẩm hữu cơ chứa oxygen theo sơ đồ sau:\n(trong đó R1, R2, R3, R4 là các gốc hydrocarbon hoặc nguyên tử H) Để xác định cấu tạo của hydrocarbon A, người ta làm như sau:\n• Tiến hành phân tích nguyên tố trong A, kết quả: carbon chiếm 88% về khối lượng, còn lại là hydrogen.\n• Xác định phân tử khối của A bằng phương pháp phổ khối lượng, kết quả: peak ion phân tử có giá trị m/z lớn nhất là 150.\n• Tiến hành ozone phân rồi khử A, thu được A1 và A2 theo sơ đồ sau:\nSố liên kết π trong A là",
     "options": [
       "A. 2.",
       "B. 5.",
@@ -39,7 +39,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>$M_A = 150$, 88% C $\\Rightarrow C = 11, H = 18 \\Rightarrow \\text{C}_{11}\\text{H}_{18}$ ($k = 3$). Sản phẩm ozone phân $A_1$ (1 nhóm $\\text{C}=\\text{O}$) và $A_2$ (3 nhóm $\\text{C}=\\text{O}$) có tổng cộng 4 nhóm $\\text{C}=\\text{O}$, chứng tỏ A có $4/2 = 2$ liên kết đôi $\\text{C}=\\text{C}$ (2 liên kết $\\pi$) và 1 vòng. Chọn <b>A</b>.</p>",
+    "solution": "<p>MA = 150, 88% C \\Rightarrow C = 11, H = 18 \\Rightarrow C₁₁H₁₈ (k = 3). Sản phẩm ozone phân A₁ (1 nhóm C=O) và A₂ (3 nhóm C=O) có tổng cộng 4 nhóm C=O, chứng tỏ A có 4/2 = 2 liên kết đôi C=C (2 liên kết π) và 1 vòng. Chọn <b>A</b>.</p>",
     "image": "images/hsg_nb_q2b.webp"
   },
   {
@@ -50,7 +50,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Cho nhiệt độ sôi của các hydrogen halide: X ($-66,7^\\circ\\text{C}$), Y ($19,5^\\circ\\text{C}$), Z ($-84,9^\\circ\\text{C}$), T ($-35,8^\\circ\\text{C}$). Chất X là:",
+    "stem": "Cho giá trị nhiệt độ sôi của các hydrogen halide trong bảng sau:\nChất X Y Z T\nNhiệt độ sôi (°C) -66,7 19,5 -84,9 -35,8\nChất X là",
     "options": [
       "A. HI.",
       "B. HF.",
@@ -61,7 +61,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>Thứ tự nhiệt độ sôi tăng dần: $\\text{HCl}\\ (-84,9) < \\text{HBr}\\ (-66,7) < \\text{HI}\\ (-35,8) < \\text{HF}\\ (19,5)$ (HF có liên kết hydrogen liên phân tử). Vậy X là HBr. Chọn <b>D</b>.</p>"
+    "solution": "<p>Thứ tự nhiệt độ sôi tăng dần: HCl (-84,9) < HBr (-66,7) < HI (-35,8) < HF (19,5) (HF có liên kết hydrogen liên phân tử). Vậy X là HBr. Chọn <b>D</b>.</p>"
   },
   {
     "id": "nb-q04",
@@ -71,7 +71,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Đất chua có pH từ 3,0 đến 6,5. Khoảng pH thích hợp của một số cây: Ngô (5,7–7,5), Cà chua (6,0–7,0), Cải thảo (6,5–7,0), Chè (4,5–5,5), Thanh long (4,0–6,0), Mía (5,0–8,0). Một khu đất canh tác có pH = 5,4. Cho các phát biểu:<br>(1) Khu đất trên thuộc loại đất chua.<br>(2) Có bốn loại cây trồng ở bảng trên thích hợp với khu đất này.<br>(3) Bón tro thực vật ($\\text{K}_2\\text{CO}_3$) vào đất chua làm tăng pH của đất.<br>(4) Để xử lí đất chua thường dùng vôi bột.<br>(5) Để trồng cải thảo và cà chua ở khu đất này cần bón nhiều đạm $\\text{NH}_4\\text{NO}_3$ để tăng pH.<br>Số phát biểu đúng là:",
+    "stem": "Đất chua là đất có độ pH từ 3,0 đến 6,5. Nếu đất chua nhiều có thể độc cho hệ rễ cây, làm cho rễ bị bó và phát triển chậm. Muốn sản xuất được trên nền đất này cần phải cải thiện độ chua của đất trước khi gieo trồng. Cho biết một số loại cây trồng phù hợp với đất có giá trị pH như sau:\nSTT Cây trồng pH thích hợp STT Cây trồng pH thích hợp 1 Ngô 5,7 - 7,5 4 Chè 4,5 - 5,5 2 Cà chua 6,0 - 7,0 5 Thanh long 4,0 - 6,0 3 Cải thảo 6,5 - 7,0 6 Mía 5,0 - 8,0 Một kỹ sư nông nghiệp đã xác định được giá trị pH trong khu vực đất canh tác là 5,4. Cho các phát biểu sau:\n(1) Khu vực đất canh tác trên thuộc loại đất chua.\n(2) Có bốn loại cây trồng ở bảng trên thích hợp với khu vực đất canh tác trên.\n(3) Nếu bón tro thực vật (K2CO3) vào đất chua sẽ làm tăng giá trị pH của đất.\n(4) Để xử lý đất chua, người ta thường dùng vôi bột để cải tạo đất.\n(5) Để trồng cây cải thảo và cà chua vào khu vực đất canh tác trên, cần bón nhiều đạm NH4NO3 để tăng pH của đất. Số phát biểu đúng là",
     "options": [
       "A. 4.",
       "B. 5.",
@@ -82,7 +82,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>(1) Đúng. (2) Sai: chỉ có <b>3</b> cây phù hợp với pH = 5,4 là Chè, Thanh long và Mía. (3) Đúng ($\\text{CO}_3^{2-}$ thủy phân tạo môi trường kiềm). (4) Đúng. (5) Sai ($\\text{NH}_4^+$ thủy phân làm đất chua thêm). Có 3 phát biểu đúng. Chọn <b>D</b>.</p>"
+    "solution": "<p>(1) Đúng. (2) Sai: chỉ có <b>3</b> cây phù hợp với pH = 5,4 là Chè, Thanh long và Mía. (3) Đúng (CO₃²⁻ thủy phân tạo môi trường kiềm). (4) Đúng. (5) Sai (NH₄⁺ thủy phân làm đất chua thêm). Có 3 phát biểu đúng. Chọn <b>D</b>.</p>"
   },
   {
     "id": "nb-q05",
@@ -92,7 +92,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Cho cấu trúc của cellulose như hình vẽ và các phát biểu sau:<br>(1) Cellulose là polymer thiên nhiên.<br>(2) Phân tử cellulose tạo bởi nhiều đơn vị $\\alpha$-glucose nối qua liên kết $\\alpha$-1,4-glycoside.<br>(3) Cellulose có nhiều trong sợi bông.<br>(4) Cellulose là chất rắn màu trắng, dạng sợi, không tan trong nước, tan tốt trong benzene hay ether.<br>(5) Cellulose tan được trong dung dịch $[\\text{Cu}(\\text{NH}_3)_4](\\text{OH})_2$.<br>(6) Cần dùng 43,5 tấn dung dịch $\\text{HNO}_3$ 63% để sản xuất 29,7 tấn cellulose trinitrate với hiệu suất 75%.<br>Số phát biểu đúng là:",
+    "stem": "Cellulose được sử dụng làm vật liệu xây dựng, sản xuất giấy, sợi tự nhiên, sợi nhân tạo và làm nguyên liệu để sản xuất ethanol. Dưới đây là cấu trúc của cellulose:\nCho các phát biểu sau:\n(1) Cellulose polymer thiên nhiên.\n(2) Phân tử cellulose tạo bởi nhiều đơn vị α-glucose, nối với nhau qua liên kết α-1,4-glycoside.\n(3) Cellulose có nhiều trong sợi bông.\n(4) Cellulose là chất rắn, màu trắng, dạng sợi không tan trong nước, tan tốt trong benzene hay ether.\n(5) Cellulose tan được trong dung dịch [Cu(NH₃)4](OH)2.\n(6) Cần dùng 43,5 tấn dung dịch HNO₃ 63% để sản xuất 29,7 tấn cellulose trinitrate với hiệu suất tính theo HNO₃ là 75% (kết quả làm tròn đến hàng phần mười). Số phát biểu đúng là",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -103,7 +103,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>(1), (3), (5) đúng. (2) Sai ($\\beta$-glucose, liên kết $\\beta$-1,4-glycoside). (4) Sai (không tan trong benzene, ether). (6) Sai: $m_{\\text{dd HNO}_3} = \\dfrac{29,7}{297} \\times 3 \\times 63 \\div 0,63 \\div 0,75 = 40,0\\text{ tấn}$. Có 3 phát biểu đúng. Chọn <b>C</b>.</p>",
+    "solution": "<p>(1), (3), (5) đúng. (2) Sai (β-glucose, liên kết β-1,4-glycoside). (4) Sai (không tan trong benzene, ether). (6) Sai: mdd HNO_₃ = \\dfrac29,7297 × 3 × 63 \\div 0,63 \\div 0,75 = 40,0 tấn. Có 3 phát biểu đúng. Chọn <b>C</b>.</p>",
     "image": "images/hsg_nb_q5.webp"
   },
   {
@@ -114,7 +114,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Phản ứng $A + 2B \\rightarrow C$ có biểu thức tốc độ $v = k\\cdot C_A\\cdot C_B^2$. Nếu nồng độ A giảm 2 lần và nồng độ B tăng 2 lần thì tốc độ phản ứng:",
+    "stem": "Phản ứng hoá học: A + 2B → C, có mối liên hệ giữa tốc độ phản ứng và nồng độ các chất tham gia phản ứng là v = k.CA.CB². Tốc độ phản ứng thay đổi như thế nào nếu nồng độ chất A giảm đi 2 lần và nồng độ chất B tăng lên 2 lần?.",
     "options": [
       "A. không thay đổi.",
       "B. tăng lên 2 lần.",
@@ -125,7 +125,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>$\\dfrac{v'}{v} = \\dfrac{1}{2} \\times 2^2 = 2$ (tăng lên 2 lần). Chọn <b>B</b>.</p>"
+    "solution": "<p>\\dfracv'v = \\dfrac12 × 2² = 2 (tăng lên 2 lần). Chọn <b>B</b>.</p>"
   },
   {
     "id": "nb-q07",
@@ -135,7 +135,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Xét cân bằng tổng hợp ammonia: $\\text{N}_2(g) + 3\\text{H}_2(g) \\rightleftharpoons 2\\text{NH}_3(g)$, $\\Delta_r H^\\circ_{298} = -92\\text{ kJ}$. Cho các phát biểu:<br>(1) Khi tăng áp suất của hệ thì hiệu suất tổng hợp ammonia tăng.<br>(2) Thêm chất xúc tác làm cân bằng chuyển dịch theo chiều thuận.<br>(3) Khi tăng nhiệt độ thì tỉ khối của hỗn hợp khí so với $\\text{H}_2$ giảm.<br>(4) Khi làm lạnh hỗn hợp khí $\\text{NH}_3, \\text{H}_2, \\text{N}_2$ thì $\\text{NH}_3$ hóa lỏng trước.<br>(5) Hỗn hợp X gồm $\\text{N}_2, \\text{H}_2$ có $d_{X/\\text{H}_2} = 4,25$. Nung X với xúc tác Fe thu được hỗn hợp Y có $d_{Y/\\text{H}_2} = 4,8$. Hiệu suất tổng hợp $\\text{NH}_3$ là 25%.<br>Số phát biểu đúng là:",
+    "stem": "Ammonia được sản xuất trong công nghiệp dựa trên phản ứng sau đây:\nN₂(g) + 3H2(g) ⇋ 2NH3(g) (t°, p, xt) ΔrH2 0 98 = -92 kJ Cho các phát biểu sau:\n(1) Khi hỗn hợp phản ứng đang ở trạng thái cân bằng, nếu tăng áp suất của hệ thì hiệu suất tổng hợp ammonia tăng.\n(2) Khi hỗn hợp phản ứng đang ở trạng thái cân bằng, nếu thêm chất xúc tác thì cân bằng chuyển dịch theo chiều thuận.\n(3) Khi hỗn hợp phản ứng đang ở trạng thái cân bằng, nếu tăng nhiệt độ thì tỉ khối của hỗn hợp khí so với H₂ giảm.\n(4) Khi làm lạnh hỗn hợp khí gồm ammonia, hydrogen và nitrogen thì ammonia hoá lỏng trước.\n(5) Hỗn hợp khí X gồm N₂ và H₂ có tỉ khối hơi so với H₂ bằng 4,25. Đun nóng X một thời gian trong bình kín (có bột Fe làm xúc tác), thu được hỗn hợp khí Y có tỉ khối hơi so với H₂ bằng 4,8.\nHiệu suất phản ứng tổng hợp NH₃ là 25% (kết quả làm tròn đến hàng đơn vị). Số phát biểu đúng là",
     "options": [
       "A. 2.",
       "B. 5.",
@@ -146,7 +146,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>(1), (3), (4) đúng. (2) Sai (xúc tác không làm chuyển dịch cân bằng). (5) Sai: $M_X = 8,5 \\Rightarrow$ 1 mol X gồm $0,25\\text{ mol N}_2$ và $0,75\\text{ mol H}_2$. $n_Y = 8,5 / 9,6 = 0,8854\\text{ mol} \\Rightarrow n_{\\text{N}_2\\text{ pư}} = (1 - 0,8854)/2 = 0,0573\\text{ mol} \\Rightarrow H = 0,0573/0,25 = 22,9\\% \\approx 23\\%$ (tính lại: $n_{\\text{giảm}} = 2n_{\\text{N}_2\\text{ pư}} = 0,1146 \\Rightarrow n_{\\text{N}_2\\text{ pư}} = 0,0573 \\Rightarrow H = 22,9\\%$, không phải 25%). Có 3 phát biểu đúng. Chọn <b>C</b>.</p>"
+    "solution": "<p>(1), (3), (4) đúng. (2) Sai (xúc tác không làm chuyển dịch cân bằng). (5) Sai: MX = 8,5 \\Rightarrow 1 mol X gồm 0,25 mol N₂ và 0,75 mol H₂. nY = 8,5 / 9,6 = 0,8854 mol \\Rightarrow nN_₂ ₚư = (1 - 0,8854)/2 = 0,0573 mol \\Rightarrow H = 0,0573/0,25 = 22,9% ≈ 23% (tính lại: ngiảₘ = 2nN_₂ ₚư = 0,1146 \\Rightarrow nN_₂ ₚư = 0,0573 \\Rightarrow H = 22,9%, không phải 25%). Có 3 phát biểu đúng. Chọn <b>C</b>.</p>"
   },
   {
     "id": "nb-q08",
@@ -156,7 +156,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Sáp Carnauba có thành phần chính là myricyl cerotate tạo bởi myricyl alcohol $\\text{CH}_3[\\text{CH}_2]_{29}\\text{OH}$ và cerotic acid $\\text{C}_{25}\\text{H}_{51}\\text{COOH}$. Cho các phát biểu:<br>(1) Cerotic acid là acid béo chưa bão hòa.<br>(2) Công thức phân tử của myricyl cerotate là $\\text{C}_{56}\\text{H}_{110}\\text{O}_2$.<br>(3) Sáp Carnauba có thành phần chính là chất béo.<br>(4) Thực vật ngăn ngừa mất nước bằng cách phủ sáp trên bề mặt lá.<br>(5) Thủy phân hoàn toàn 81,6 g myricyl cerotate trong kiềm thu được 43,8 g myricyl alcohol.<br>Số phát biểu đúng là:",
+    "stem": "Sáp Carnauba là một loại sáp thực vật thu được từ lá cây cọ Carnauba của Brazil. Sáp Carnauba có thành phần chính là myricyl cerotate, một ester tạo bởi myricyl alcohol có công thức là CH₃[CH₂]29OH và cerotic acid là một acid béo có công thức C25H51COOH. Sáp Carnauba được sử dụng rộng rãi để đánh bóng sàn nhà, ô tô, đồ nội thất. Cho các phát biểu sau:\n(1) Cerotic acid là một acid béo chưa bão hoà.\n(2) Công thức phân tử của myricyl cerotate là C56H110O2.\n(3) Sáp Carnauba có thành phần chính là chất béo.\n(4) Thực vật ngăn ngừa mất nước bằng cách phủ sáp trên bề mặt lá của chúng.\n(5) Thủy phân hoàn toàn 81,6 gam myricyl cerotate trong môi trường kiềm thu được 43,8 gam myricyl alcohol. Số phát biểu đúng là",
     "options": [
       "A. 2.",
       "B. 4.",
@@ -167,7 +167,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>(1) Sai (no). (2) Sai ($\\text{C}_{56}\\text{H}_{112}\\text{O}_2$, $M = 816$). (3) Sai (là ester đơn chức, không phải triester của glycerol). (4) Đúng. (5) Đúng ($81,6/816 = 0,1\\text{ mol} \\Rightarrow m_{\\text{C}_{30}\\text{H}_{61}\\text{OH}} = 0,1 \\times 438 = 43,8\\text{ g}$). Có 2 phát biểu đúng. Chọn <b>A</b>.</p>"
+    "solution": "<p>(1) Sai (no). (2) Sai (C₅₆H₁₁₂O₂, M = 816). (3) Sai (là ester đơn chức, không phải triester của glycerol). (4) Đúng. (5) Đúng (81,6/816 = 0,1 mol \\Rightarrow m_C₃₀H₆₁OH = 0,1 × 438 = 43,8 g). Có 2 phát biểu đúng. Chọn <b>A</b>.</p>"
   },
   {
     "id": "nb-q09",
@@ -177,7 +177,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Khi chlorine hóa propane thu được 1-chloropropane (43%) và 2-chloropropane (57%). Tỉ lệ khả năng phản ứng tương đối của nguyên tử H gắn với C bậc I so với H gắn với C bậc II là:",
+    "stem": "Khi cho propane tác dụng với chlorine ở điều kiện thích hợp thu được hỗn hợp hai sản phẩm thế monochloro là 1-chloropropane (43%) và 2-chloropropane (57%). Tỉ lệ khả năng phản ứng tương đối của nguyên tử hydrogen gắn với nguyên tử carbon bậc I so với nguyên tử hydrogen gắn với nguyên tử carbon bậc II trong phản ứng trên là",
     "options": [
       "A. 43 : 171.",
       "B. 43 : 57.",
@@ -188,7 +188,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>Propane có 6 nguyên tử H bậc I và 2 nguyên tử H bậc II. Tỉ lệ khả năng phản ứng $= \\dfrac{43}{6} : \\dfrac{57}{2} = 43 : 171$. Chọn <b>A</b>.</p>"
+    "solution": "<p>Propane có 6 nguyên tử H bậc I và 2 nguyên tử H bậc II. Tỉ lệ khả năng phản ứng = \\dfrac436 : \\dfrac572 = 43 : 171. Chọn <b>A</b>.</p>"
   },
   {
     "id": "nb-q10",
@@ -198,7 +198,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Ở trạng thái cơ bản, nguyên tử nguyên tố X có tổng số electron trên các phân lớp p là 11. Hình ảnh nào mô tả kiểu xen phủ giữa các orbital nguyên tử để tạo phân tử $\\text{X}_2$?",
+    "stem": "Ở trạng thái cơ bản, nguyên tử nguyên tố X có tổng số electron trên phân lớp p là 11. Cho các kiểu xen phủ:\nHình ảnh nào ở trên thể hiện kiểu xen phủ giữa các orbital nguyên tử để tạo ra phân tử X2?",
     "options": [
       "A. Hình ảnh (d).",
       "B. Hình ảnh (c).",
@@ -209,7 +209,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>Tổng e phân lớp p = 11 $\\Rightarrow 1s^2 2s^2 2p^6 3s^2 3p^5$ (Cl). Phân tử $\\text{Cl}_2$ hình thành do xen phủ trục giữa 2 orbital $3p$ $\\Rightarrow$ Hình (c). Chọn <b>B</b>.</p>",
+    "solution": "<p>Tổng e phân lớp p = 11 \\Rightarrow 1s² 2s² 2p⁶ 3s² 3p⁵ (Cl). Phân tử Cl₂ hình thành do xen phủ trục giữa 2 orbital 3p \\Rightarrow Hình (c). Chọn <b>B</b>.</p>",
     "image": "images/hsg_nb_q10.webp"
   },
   {
@@ -241,7 +241,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Phản ứng hydrate hóa ethylene xúc tác $\\text{H}_2\\text{SO}_4$ loãng diễn ra theo cơ chế như hình vẽ. Cho các phát biểu:<br>(1) Ở giai đoạn tạo thành X, liên kết $\\pi$ giữa hai nguyên tử carbon bị phân cắt.<br>(2) X là carbocation có độ bền kém hơn $^+\\text{C}(\\text{CH}_3)_3$.<br>(3) Trong Y, nguyên tử oxygen thỏa mãn quy tắc octet.<br>(4) Ion $\\text{H}^+$ đóng vai trò xúc tác cho phản ứng.<br>(5) Phản ứng diễn ra theo cơ chế $A_N$.<br>Số phát biểu đúng là:",
+    "stem": "Phản ứng giữa ethylene với nước (xúc tác: dung dịch H₂SO₄ loãng, đun nóng), diễn ra theo cơ chế như sau:\nBiết số hiệu nguyên tử của các nguyên tố: H (Z = 1); C (Z = 6); O (Z = 8). Cho các phát biểu sau:\n(1) Ở giai đoạn tạo thành X, liên kết π giữa hai nguyên tử carbon bị phân cắt.\n(2) X là một carbocation có độ bền tương đối kém hơn +C(CH₃)3.\n(3) Trong Y, nguyên tử oxygen thỏa mãn quy tắc octet.\n(4) Ion H+ đóng vai trò xúc tác cho phản ứng giữa ethylene và nước.\n(5) Phản ứng giữa ethylene với nước được xúc tác bằng dung dịch H₂SO₄ loãng, đun nóng diễn ra theo cơ chế AN. Số phát biểu đúng là",
     "options": [
       "A. 2.",
       "B. 3.",
@@ -252,7 +252,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>(1), (2), (3), (4) đúng. (5) Sai: đây là cơ chế cộng electrophile ($A_E$), không phải $A_N$. Có 4 phát biểu đúng. Chọn <b>D</b>.</p>",
+    "solution": "<p>(1), (2), (3), (4) đúng. (5) Sai: đây là cơ chế cộng electrophile (AE), không phải AN. Có 4 phát biểu đúng. Chọn <b>D</b>.</p>",
     "image": "images/hsg_nb_q12.webp"
   },
   {
@@ -263,7 +263,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Thủy phân hoàn toàn nonapeptide X thu được 3 Pro, 2 Arg, 2 Phe, 1 Ser, 1 Gly. Thủy phân không hoàn toàn X thu được pentapeptide Pro-Pro-Gly-Phe-Ser, tripeptide Ser-Pro-Phe và Arg. Biết amino acid đầu N và đầu C của X giống nhau. Nếu đánh số 1 từ đầu N thì số thứ tự của Ser trong X là:",
+    "stem": "Một nonapeptide X được sản sinh từ huyết thanh trong máu, có thể bị thủy phân hoàn toàn trong môi trường acid để tạo ra 3 phân tử Pro, 2 phân tử Arg, 2 phân tử Phe, 1 phân tử Ser và 1 phân tử Gly. Thuỷ phân không hoàn toàn X thu được hỗn hợp sản phẩm trong đó có pentapeptide Pro-Pro-Gly-Phe- Ser, tripeptide Ser-Pro-Phe và Arg. Phân tích nhóm đầu và nhóm cuối của X cho thấy các amino acid đều giống nhau. Nếu đánh số 1 là amino acid đầu N thì số thứ tự của Ser trong X là số mấy?",
     "options": [
       "A. 1.",
       "B. 6.",
@@ -274,7 +274,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>Ghép 2 mảnh qua mắt xích Ser duy nhất: Pro-Pro-Gly-Phe-Ser-Pro-Phe (7 mắt xích). Còn lại 2 Arg và đầu N giống đầu C $\\Rightarrow$ X là: <b>Arg(1)-Pro(2)-Pro(3)-Gly(4)-Phe(5)-Ser(6)-Pro(7)-Phe(8)-Arg(9)</b>. Ser ở vị trí số 6. Chọn <b>B</b>.</p>"
+    "solution": "<p>Ghép 2 mảnh qua mắt xích Ser duy nhất: Pro-Pro-Gly-Phe-Ser-Pro-Phe (7 mắt xích). Còn lại 2 Arg và đầu N giống đầu C \\Rightarrow X là: <b>Arg(1)-Pro(2)-Pro(3)-Gly(4)-Phe(5)-Ser(6)-Pro(7)-Phe(8)-Arg(9)</b>. Ser ở vị trí số 6. Chọn <b>B</b>.</p>"
   },
   {
     "id": "nb-q14",
@@ -284,7 +284,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Thêm hexane vào dung dịch iodine trong nước, lắc đều rồi để yên, thu lớp hữu cơ và làm bay hơi dung môi để thu iodine (như hình vẽ). Cho các phát biểu:<br>(1) Lớp hữu cơ màu tím do iodine tan trong hexane.<br>(2) Hexane có nhiệt độ sôi thấp dễ bay hơi nên dễ thu hồi sản phẩm chiết.<br>(3) Lớp nước (màu nâu nhạt) được gọi là dịch chiết.<br>(4) Quy trình trên là phương pháp chiết lỏng – lỏng.<br>(5) Có thể dùng hexane để tách $\\beta$-carotene từ nước ép cà rốt bằng phương pháp trên.<br>Số phát biểu đúng là:",
+    "stem": "Thêm hexane vào dung dịch iodine trong nước, lắc đều rồi để yên, sau đó thu lấy lớp hữu cơ, làm bay hơi dung môi để thu lấy iodine. Cho các phát biểu sau:\n(1) Sau khi lắc, lớp hữu cơ (màu tím) do iodine tan trong hexane.\n(2) Dung môi hexane có nhiệt độ sôi thấp dễ bay hơi, nên sau khi chiết dễ thu hồi sản phẩm chiết.\n(3) Lớp nước (màu nâu nhạt) được gọi là dịch chiết.\n(4) Phương pháp thu lấy iodine từ dung dịch iodine trong nước theo quy trình được mô tả ở trên là chiết lỏng – lỏng.\n(5) Có thể dùng hexane để tách β-carotene từ nước ép cà rốt bằng phương pháp trên. Số phát biểu đúng là",
     "options": [
       "A. 3.",
       "B. 4.",
@@ -306,7 +306,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Theo phương trình Arrhenius $k = A\\cdot e^{-E_a/(RT)}$ ($R = 8,314\\text{ J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$). Cho các phát biểu:<br>(1) Phản ứng có $E_a$ càng nhỏ thì tốc độ phản ứng càng lớn.<br>(2) Với đa số phản ứng, nhiệt độ càng cao thì tốc độ phản ứng càng lớn.<br>(3) Chất xúc tác làm giảm $E_a$ từ đó làm tăng tốc độ phản ứng.<br>(4) Phản ứng có $k = 11\\text{ M}^{-1}\\text{s}^{-1}$ tại 445 K và $A = 20\\text{ M}^{-1}\\text{s}^{-1}$ thì $E_a = 1418\\text{ J/mol}$.<br>(5) Phản ứng có $E_a = 100\\text{ kJ/mol}$, khi tăng nhiệt độ từ 298 K lên 308 K thì tốc độ tăng 3,7 lần.<br>Số phát biểu đúng là:",
+    "stem": "Năng lượng hoạt hóa (kí hiệu Ea) là năng lượng tối thiểu mà các chất phản ứng cần phải có để phản ứng có thể xảy ra. Phương trình kinh nghiệm Arrhenius biểu diễn mối liên hệ giữa nhiệt độ, năng lượng hoạt hóa với hằng số tốc độ phản ứng: , trong đó:\n• k: hằng số tốc độ của phản ứng\n• A: hằng số đặc trưng cho mỗi phản ứng\n• e = 2,7183 (cơ số logarit tự nhiên)\n• R: hằng số khí lí tưởng (R = 8,314 J/(mol.K))\n• T: nhiệt độ theo thang Kelvin: T(K) = t(°C) + 273\n• Ea: năng lượng hoạt hóa, đơn vị J/mol Cho các phát biểu sau:\n(1) Phản ứng có năng lượng hoạt hóa càng nhỏ thì tốc độ phản ứng càng lớn.\n(2) Với đa số phản ứng, nhiệt độ càng cao, tốc độ phản ứng càng lớn.\n(3) Chất xúc tác làm giảm năng lượng hoạt hóa từ đó làm tăng tốc độ phản ứng.\n(4) Một phản ứng hoá học có hằng số tốc độ là 11 M-1.s-1 tại nhiệt độ 445K và hằng số đặc trưng A là 20 M-1.s-1 thì năng lượng hoạt hoá của phản ứng trên là 1418 J/mol (kết quả làm tròn đến hàng đơn vị).\n(5) Một phản ứng hoá học có năng lượng hoạt hóa Ea = 100 kJ/mol, khi tăng nhiệt độ từ 298K lên 308K thì tốc độ phản ứng tăng lên 3,7 lần (kết quả làm tròn đến hàng phần mười). Số phát biểu đúng là",
     "options": [
       "A. 5.",
       "B. 3.",
@@ -317,7 +317,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>(1), (2), (3) đúng. (4) Sai: $E_a = -8,314 \\times 445 \\times \\ln(11/20) = 2212\\text{ J/mol}$ (không phải 1418). (5) Đúng: $\\dfrac{k_2}{k_1} = \\exp\\left[\\dfrac{100000}{8,314}\\left(\\dfrac{1}{298} - \\dfrac{1}{308}\\right)\\right] = 3,71 \\approx 3,7$. Có 4 phát biểu đúng. Chọn <b>D</b>.</p>"
+    "solution": "<p>(1), (2), (3) đúng. (4) Sai: Eₐ = -8,314 × 445 × \\ln(11/20) = 2212 J/mol (không phải 1418). (5) Đúng: \\dfrack₂k₁ = \\exp≤ft[\\dfrac1000008,314≤ft(\\dfrac1298 - \\dfrac1308)] = 3,71 ≈ 3,7. Có 4 phát biểu đúng. Chọn <b>D</b>.</p>"
   },
   {
     "id": "nb-q16",
@@ -327,7 +327,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Disaccharide X là thành phần chính của đường mạch nha, tồn tại cân bằng giữa hai dạng (I) và (II) như hình vẽ. Cho các phát biểu:<br>(1) Dạng (I) nhiều hơn dạng (II) một liên kết $\\sigma$.<br>(2) Liên kết giữa hai đơn vị monosaccharide trong X là liên kết $\\alpha$-1,4-glycoside.<br>(3) X và saccharose đều phản ứng với $\\text{Cu(OH)}_2/\\text{NaOH}$ ở điều kiện thường.<br>(4) Thủy phân X trong môi trường kiềm chỉ thu được glucose.<br>(5) X có thể thu được khi thủy phân cellulose bởi enzyme amylase.<br>Số phát biểu đúng là:",
+    "stem": "Disaccharide X là thành phần chính của đường mạch nha, tồn tại cân bằng giữa hai dạng (I) và (II) như hình vẽ. Cho các phát biểu:<br>(1) Dạng (I) nhiều hơn dạng (II) một liên kết \\sigma.<br>(2) Liên kết giữa hai đơn vị monosaccharide trong X là liên kết α-1,4-glycoside.<br>(3) X và saccharose đều phản ứng với Cu(OH)₂/NaOH ở điều kiện thường.<br>(4) Thủy phân X trong môi trường kiềm chỉ thu được glucose.<br>(5) X có thể thu được khi thủy phân cellulose bởi enzyme amylase.<br>Số phát biểu đúng là:",
     "options": [
       "A. 3.",
       "B. 2.",
@@ -338,7 +338,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>X là maltose. (1) Đúng (khi mở vòng từ (I) sang (II), mất 1 liên kết $\\sigma$ và hình thành 1 liên kết $\\pi$ $\\text{C}=\\text{O}$). (2) Đúng. (3) Đúng. (4) Sai (disaccharide không bị thủy phân trong môi trường kiềm). (5) Sai (amylase thủy phân tinh bột, không thủy phân cellulose). Có 3 phát biểu đúng. Chọn <b>A</b>.</p>",
+    "solution": "<p>X là maltose. (1) Đúng (khi mở vòng từ (I) sang (II), mất 1 liên kết \\sigma và hình thành 1 liên kết π C=O). (2) Đúng. (3) Đúng. (4) Sai (disaccharide không bị thủy phân trong môi trường kiềm). (5) Sai (amylase thủy phân tinh bột, không thủy phân cellulose). Có 3 phát biểu đúng. Chọn <b>A</b>.</p>",
     "image": "images/hsg_nb_q16.webp"
   },
   {
@@ -349,7 +349,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Pin nhiên liệu methane – oxygen hoạt động ở $80^\\circ\\text{C}$ trong môi trường acid (hình vẽ): (1) $\\text{CH}_4(g) + 2\\text{H}_2\\text{O}(g) \\rightarrow \\text{CO}_2(g) + 8\\text{H}^+(aq) + 8\\text{e}$; (2) $\\text{O}_2(g) + 4\\text{H}^+(aq) + 4\\text{e} \\rightarrow 2\\text{H}_2\\text{O}(g)$. Cho các phát biểu:<br>(1) Quá trình (1) xảy ra tại anode và quá trình (2) xảy ra tại cathode.<br>(2) Trong cùng khoảng thời gian, số mol khí đi vào anode lớn hơn số mol khí đi vào cathode.<br>(3) Trong cùng khoảng thời gian, số mol chất đi ra khỏi anode lớn hơn số mol chất đi ra khỏi cathode.<br>(4) Ion $\\text{H}^+$ di chuyển từ anode đến cathode để trung hòa điện tích.<br>(5) Trong pin xảy ra quá trình oxi hóa trực tiếp methane.<br>Số phát biểu đúng là:",
+    "stem": "Pin nhiên liệu methane – oxygen hoạt động ở 80°C, có cấu tạo và sơ đồ vận chuyển của nguyên liệu, sản phẩm như hình bên. Chất điện li là acid và các quá trình xảy ra như sau:\n(1) CH₄(g) + 2H2O(g) → CO₂(g) + 8H+(aq) + 8e\n(2) O₂(g) + 4H+(aq) + 4e → 2H2O(g) Pin nhiên liệu hoạt động liên tục nên nguyên liệu liên tục được nạp vào và sản phẩm được chuyển ra khỏi hai điện cực. Cho các phát biểu sau:\n(1) Quá trình (1) xảy ra tại anode và quá trình (2) xảy ra tại cathode.\n(2) Trong cùng một khoảng thời gian, số mol khí đi vào anode lớn hơn số mol khí đi vào cathode.\n(3) Trong cùng một khoảng thời gian, số mol chất đi ra khỏi anode lớn hơn số mol chất đi ra khỏi cathode.\n(4) Trong quá trình pin hoạt động, ion H+ di chuyển từ anode đến cathode để trung hòa điện tích sinh ra do chuyển động electron và duy trì dòng điện ổn định trong mạch ngoài.\n(5) Trong pin nhiên liệu methane – oxygen xảy ra quá trình oxi hoá trực tiếp methane. Số phát biểu đúng là",
     "options": [
       "A. 3.",
       "B. 5.",
@@ -360,7 +360,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>Với 8 mol electron trao đổi: anode nhận $1\\text{ mol CH}_4 + 2\\text{ mol H}_2\\text{O} = 3\\text{ mol}$ khí và thải $1\\text{ mol CO}_2$; cathode nhận $2\\text{ mol O}_2$ và thải $4\\text{ mol H}_2\\text{O}$. Do đó (1), (2), (4) đúng; (3) sai ($1 < 4$); (5) sai (oxi hóa gián tiếp qua hai bán phản ứng điện cực). Chọn <b>A</b>.</p>",
+    "solution": "<p>Với 8 mol electron trao đổi: anode nhận 1 mol CH₄ + 2 mol H₂O = 3 mol khí và thải 1 mol CO₂; cathode nhận 2 mol O₂ và thải 4 mol H₂O. Do đó (1), (2), (4) đúng; (3) sai (1 < 4); (5) sai (oxi hóa gián tiếp qua hai bán phản ứng điện cực). Chọn <b>A</b>.</p>",
     "image": "images/hsg_nb_q17.webp"
   },
   {
@@ -371,18 +371,18 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Cho sơ đồ (1) điện phân dung dịch $\\text{CuSO}_4$ với điện cực trơ và sơ đồ (2) tinh luyện đồng bằng điện phân dung dịch $\\text{CuSO}_4$ (hình vẽ). Phát biểu nào sau đây sai?",
+    "stem": "Cho sơ đồ (1) biểu diễn quá trình điện phân dung dịch CuSO₄ với điện cực trơ, sơ đồ (2) biểu diễn quá trình tinh luyện đồng bằng phương pháp điện phân. Trong sơ đồ (2), khối đồng không tinh khiết (các tạp chất không tham gia quá trình điện phân) được gắn với một điện cực của nguồn điện, thanh đồng tinh khiết được gắn với điện cực còn lại của nguồn điện, dung dịch điện phân là dung dịch CuSO₄. Phát biểu nào sau đây sai?",
     "options": [
       "A. Muốn tinh luyện Cu như sơ đồ (2) thì khối đồng không tinh khiết nối vào anode, thanh đồng tinh khiết nối vào cathode.",
-      "B. Ở anode của sơ đồ (1) và sơ đồ (2) đều xảy ra quá trình oxi hóa $\\text{H}_2\\text{O}$.",
-      "C. Ở cathode của sơ đồ (1) và sơ đồ (2) đều xảy ra quá trình khử $\\text{Cu}^{2+}$.",
-      "D. Ở sơ đồ (2), nồng độ $\\text{Cu}^{2+}$ trong dung dịch không đổi theo thời gian."
+      "B. Ở anode của sơ đồ (1) và sơ đồ (2) đều xảy ra quá trình oxi hóa H₂O.",
+      "C. Ở cathode của sơ đồ (1) và sơ đồ (2) đều xảy ra quá trình khử Cu²⁺.",
+      "D. Ở sơ đồ (2), nồng độ Cu²⁺ trong dung dịch không đổi theo thời gian."
     ],
     "answer": "B",
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>Ở sơ đồ (2), anode là đồng không tinh khiết (anode tan) nên xảy ra quá trình oxi hóa đồng: $\\text{Cu} \\rightarrow \\text{Cu}^{2+} + 2\\text{e}$, không phải oxi hóa $\\text{H}_2\\text{O}$. Chọn <b>B</b>.</p>",
+    "solution": "<p>Ở sơ đồ (2), anode là đồng không tinh khiết (anode tan) nên xảy ra quá trình oxi hóa đồng: Cu → Cu²⁺ + 2e, không phải oxi hóa H₂O. Chọn <b>B</b>.</p>",
     "image": "images/hsg_nb_q18.webp"
   },
   {
@@ -393,7 +393,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Một mẫu đạm urea X gồm $(\\text{NH}_2)_2\\text{CO}$ và 4% tạp chất trơ không chứa N. Khi hút ẩm, một phần chuyển thành $(\\text{NH}_4)_2\\text{CO}_3$ theo phản ứng $(\\text{NH}_2)_2\\text{CO} + 2\\text{H}_2\\text{O} \\rightarrow (\\text{NH}_4)_2\\text{CO}_3$, tạo mẫu Y có độ dinh dưỡng 41,79%. Cho các phát biểu:<br>(1) Đối với đất chua nên trộn đạm urea với vôi sống để vừa bón phân vừa khử chua.<br>(2) Trong công nghiệp, sản xuất urea từ $\\text{NH}_3$ và $\\text{CO}_2$.<br>(3) Đạm urea khô dạng hạt màu trắng, dễ hút ẩm, tan tốt trong nước.<br>(4) Trong các loại phân đạm hiện nay, urea có độ dinh dưỡng cao nhất.<br>(5) Phần trăm khối lượng của $(\\text{NH}_4)_2\\text{CO}_3$ trong Y là 19,71%.<br>Số phát biểu đúng là:",
+    "stem": "Độ dinh dưỡng của phân đạm được đánh giá theo tỉ lệ phần trăm về khối lượng của nitrogen. Một mẫu đạm urea X (gồm (NH2)2CO và tạp chất trơ không có nitrogen chiếm 4% về khối lượng). Trong quá trình bảo quản, X hút ẩm và chuyển hóa một phần thành (NH₄)2CO3 theo phương nguyên tố trình hoá học sau: (NH2)2CO + 2H2O → (NH₄)2CO3, thu được mẫu đạm Y (gồm (NH₄)2CO3, (NH2)2CO và các tạp chất trơ ban đầu) có độ dinh dưỡng là 41,79%. Cho các phát biểu sau:\n(1) Đối với loại đất chua nên trộn đạm urea với vôi sống để vừa bón phân, vừa khử chua.\n(2) Trong công nghiệp, sản xuất đạm urea bằng cách cho khí ammonia tác dụng với khí carbon dioxide trong điều kiện sản xuất thích hợp.\n(3) Đạm urea khô ở dạng hạt, màu trắng, dễ hút ẩm, tan tốt trong nước.\n(4) Trong các loại phân đạm hiện nay, đạm urea là phân đạm có độ dinh dưỡng cao nhất.\n(5) Phần trăm về khối lượng của (NH₄)2CO3 trong Y là 19,71% (chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng phần trăm). Số phát biểu đúng là",
     "options": [
       "A. 5.",
       "B. 3.",
@@ -404,7 +404,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>(1) Sai (vôi sống làm mất đạm do tạo khí $\\text{NH}_3$). (2), (3), (4) đúng. (5) Sai: xét 100 g X gồm 96 g urea (1,6 mol) $\\Rightarrow m_N = 44,8\\text{ g}$. $m_Y = 44,8 / 0,4179 = 107,20\\text{ g} \\Rightarrow m_{\\text{H}_2\\text{O}} = 7,20\\text{ g} \\Rightarrow n_{(\\text{NH}_4)_2\\text{CO}_3} = 7,20/36 = 0,20\\text{ mol} \\Rightarrow \\%m = \\dfrac{0,20\\times 96}{107,20}\\times 100\\% = 17,92\\%$. Có 3 phát biểu đúng. Chọn <b>B</b>.</p>"
+    "solution": "<p>(1) Sai (vôi sống làm mất đạm do tạo khí NH₃). (2), (3), (4) đúng. (5) Sai: xét 100 g X gồm 96 g urea (1,6 mol) \\Rightarrow mN = 44,8 g. mY = 44,8 / 0,4179 = 107,20 g \\Rightarrow mH_₂O = 7,20 g \\Rightarrow n₍NH_₄₎_₂CO_₃ = 7,20/36 = 0,20 mol \\Rightarrow %m = \\dfrac0,20× 96107,20× 100% = 17,92%. Có 3 phát biểu đúng. Chọn <b>B</b>.</p>"
   },
   {
     "id": "nb-q20",
@@ -414,7 +414,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Cho X, Y, Z, T là 4 chất khác nhau trong $\\text{CH}_3\\text{COOH}, \\text{C}_2\\text{H}_5\\text{OH}, \\text{CH}_3\\text{CHO}, \\text{HCOOH}$ có nhiệt độ sôi lần lượt là X ($78,3^\\circ\\text{C}$), Y ($101^\\circ\\text{C}$), Z ($20^\\circ\\text{C}$), T ($118^\\circ\\text{C}$). Cho các phát biểu:<br>(1) Ở cùng nồng độ mol/L, pH của dung dịch Y nhỏ hơn của dung dịch T.<br>(2) Có thể dùng dung dịch T để loại bỏ cặn $\\text{CaCO}_3$ trong ấm đun nước.<br>(3) Nhiệt độ sôi của Y lớn hơn X vì liên kết hydrogen giữa các phân tử Y bền hơn giữa các phân tử X.<br>(4) Từ X và Z đều có thể điều chế trực tiếp được T.<br>(5) Có thể dùng phổ hồng ngoại để phân biệt X, Y, Z.<br>(6) Ở $25^\\circ\\text{C}$ các chất X, Y, Z, T đều là chất lỏng.<br>Số phát biểu đúng là:",
+    "stem": "Cho X, Y, Z, T là 4 chất khác nhau trong CH₃COOH, C₂H₅OH, CH₃CHO, HCOOH có nhiệt độ sôi lần lượt là X (78,3°C), Y (101°C), Z (20°C), T (118°C). Cho các phát biểu:<br>(1) Ở cùng nồng độ mol/L, pH của dung dịch Y nhỏ hơn của dung dịch T.<br>(2) Có thể dùng dung dịch T để loại bỏ cặn CaCO₃ trong ấm đun nước.<br>(3) Nhiệt độ sôi của Y lớn hơn X vì liên kết hydrogen giữa các phân tử Y bền hơn giữa các phân tử X.<br>(4) Từ X và Z đều có thể điều chế trực tiếp được T.<br>(5) Có thể dùng phổ hồng ngoại để phân biệt X, Y, Z.<br>(6) Ở 25°C các chất X, Y, Z, T đều là chất lỏng.<br>Số phát biểu đúng là:",
     "options": [
       "A. 2.",
       "B. 5.",
@@ -425,7 +425,7 @@
     "hints": [
       "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
     ],
-    "solution": "<p>Z: $\\text{CH}_3\\text{CHO}$; X: $\\text{C}_2\\text{H}_5\\text{OH}$; Y: $\\text{HCOOH}$; T: $\\text{CH}_3\\text{COOH}$. (1)–(5) đều đúng; (6) sai vì $\\text{CH}_3\\text{CHO}$ sôi ở $20^\\circ\\text{C}$ nên ở $25^\\circ\\text{C}$ là chất khí. Có 5 phát biểu đúng. Chọn <b>B</b>.</p>"
+    "solution": "<p>Z: CH₃CHO; X: C₂H₅OH; Y: HCOOH; T: CH₃COOH. (1)–(5) đều đúng; (6) sai vì CH₃CHO sôi ở 20°C nên ở 25°C là chất khí. Có 5 phát biểu đúng. Chọn <b>B</b>.</p>"
   },
   {
     "id": "nb-tf01",
@@ -435,7 +435,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Thí nghiệm nghiên cứu tính tan và thủy phân isoamyl acetate ($D = 0,876\\text{ g/cm}^3$): Bước 1 cho 5 mL nước cất vào ống (1), 5 mL $\\text{H}_2\\text{SO}_4$ 20% vào ống (2), 5 mL $\\text{NaOH}$ 30% vào ống (3). Bước 2 thêm 2 mL isoamyl acetate vào mỗi ống. Bước 3 đun cách thủy 20 phút. Bước 4 quan sát hiện tượng như hình vẽ.",
+    "stem": "Một nhóm học sinh tiến hành thí nghiệm nghiên cứu tính tan và khả năng thủy phân của ester trong các điều kiện khác nhau. Chuẩn bị: Isoamyl acetate (cho biết t°nc = -78°C; t°s = 142°C; D = 0,876 g/cm³), dung dịch H₂SO₄ 20%, dung dịch NaOH 30%, nước cất, ống nghiệm và các dụng cụ cần thiết khác. Các bước tiến hành :\n• Bước 1: Cho 5 mL nước cất vào ống nghiệm (1); 5 mL dung dịch H₂SO₄ 20% vào ống nghiệm (2); 5 mL dung dịch NaOH 30% vào ống nghiệm (3).\n• Bước 2: Thêm vào mỗi ống nghiệm 2 mL isoamyl acetate, lắc đều chất lỏng trong các ống nghiệm.\n• Bước 3: Đun cách thuỷ các ống nghiệm trong khoảng thời gian 20 phút.\n• Bước 4: Lấy các ống nghiệm đó ra và quan sát hiện tượng (hình vẽ minh họa).",
     "statements": [
       {
         "label": "a",
@@ -465,7 +465,7 @@
     "hints": [
       "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
     ],
-    "solution": "<p><b>a) Sai</b> (còn có $\\text{H}_2\\text{SO}_4$). <b>b) Sai</b> (không đủ cơ sở kết luận cho 'tất cả' ester). <b>c) Đúng</b> (isoamyl acetate hầu như không tan và nhẹ hơn nước). <b>d) Sai</b> (phương trình vẽ sai công thức alcohol thành pentan-2-ol thay vì isoamyl alcohol).</p>",
+    "solution": "<p><b>a) Sai</b> (còn có H₂SO₄). <b>b) Sai</b> (không đủ cơ sở kết luận cho 'tất cả' ester). <b>c) Đúng</b> (isoamyl acetate hầu như không tan và nhẹ hơn nước). <b>d) Sai</b> (phương trình vẽ sai công thức alcohol thành pentan-2-ol thay vì isoamyl alcohol).</p>",
     "image": "images/hsg_nb_tf1.webp"
   },
   {
@@ -476,7 +476,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Một lò nung vôi công nghiệp công suất 350 tấn $\\text{CaO}$/ngày dùng than đá (27000 kJ/kg, hiệu suất hấp thụ nhiệt 50%; chứa 1% S, 80% S cháy thành $\\text{SO}_2$ và 1,6% lượng $\\text{SO}_2$ thoát ra khí quyển). Để phân hủy 1 kg $\\text{CaCO}_3$ cần 1800 kJ.",
+    "stem": "Vôi sống có nhiều ứng dụng như: sản xuất vật liệu xây dựng, vật liệu chịu nhiệt, khử chua đất trồng, tẩy uế, sát trùng, xử lí nước thải,. Hiện nay, nhiều lò nung vôi thủ công hoạt động tự phát, gây ảnh hưởng xấu đến môi trường xung quanh. Ở các lò nung vôi công nghiệp, quá trình kiểm soát phát thải ô nhiễm được thực hiện chặt chẽ hơn. Xét một lò nung vôi công nghiệp sử dụng than đá làm nhiên liệu. Giả thiết :\n- Đá vôi chỉ chứa CaCO₃ và để phân hủy 1 kg đá vôi cần cung cấp một nhiệt lượng là 1800 kJ.\n- Đốt cháy 1 kg than đá giải phóng ra một nhiệt lượng là 27000 kJ và có 50% lượng nhiệt này được hấp thụ ở quá trình phân hủy đá vôi.\n- Than đá chứa 1% sulfur (ở dạng hợp chất như FeS₂, CaSO₄, CxHySH,…) về khối lượng, 80% lượng sulfur bị đốt cháy tạo thành SO₂ và 1,6% lượng SO₂ sinh ra phát thải vào khí quyển.\n- Công suất của lò nung vôi là 350 tấn vôi sống/ngày.",
     "statements": [
       {
         "label": "a",
@@ -506,7 +506,7 @@
     "hints": [
       "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
     ],
-    "solution": "<p><b>a) Sai</b> (thu nhiệt $\\Delta H > 0$). <b>b) Sai</b> ($\\text{CO}_2$ không gây phú dưỡng). <b>c) Đúng:</b> $m_{\\text{CaCO}_3} = 350\\times 100/56 = 625\\text{ tấn} \\Rightarrow m_{\\text{than}} = \\dfrac{625\\times 1800}{27000\\times 0,5} = 83,33\\text{ tấn/ngày}$. <b>d) Sai:</b> $n_{\\text{SO}_2\\text{ (30 ngày)}} = \\dfrac{30\\times 83,33\\cdot 10^6\\times 0,01}{32}\\times 0,8\\times 0,016 = 10000\\text{ mol} \\Rightarrow V_{\\text{mưa}} = 10^9\\text{ L} = 10^6\\text{ m}^3 \\Rightarrow h = \\dfrac{10^6}{40\\cdot 10^6}\\text{ m} = 25,0\\text{ mm}$.</p>"
+    "solution": "<p><b>a) Sai</b> (thu nhiệt Δ H > 0). <b>b) Sai</b> (CO₂ không gây phú dưỡng). <b>c) Đúng:</b> mCₐCO_₃ = 350× 100/56 = 625 tấn \\Rightarrow mₜₕₐₙ = \\dfrac625× 180027000× 0,5 = 83,33 tấn/ngày. <b>d) Sai:</b> nSO_₂ ₍₃₀ ₙgày₎ = \\dfrac30× 83,33· 10⁶× 0,0132× 0,8× 0,016 = 10000 mol \\Rightarrow Vₘưₐ = 10⁹ L = 10⁶ m³ \\Rightarrow h = \\dfrac10⁶40· 10⁶ m = 25,0 mm.</p>"
   },
   {
     "id": "nb-tf03",
@@ -516,7 +516,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Phô mai Emmental có các lỗ khí $\\text{CO}_2$ tạo từ quá trình lên men lactose: Giai đoạn 1: $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11} + \\text{H}_2\\text{O} \\rightarrow 4\\text{C}_3\\text{H}_6\\text{O}_3$; Giai đoạn 2: $3\\text{C}_3\\text{H}_6\\text{O}_3 \\rightarrow 2\\text{C}_3\\text{H}_6\\text{O}_2 + \\text{C}_2\\text{H}_4\\text{O}_2 + \\text{CO}_2 + \\text{H}_2\\text{O}$. Phổ IR của ba acid cho như hình vẽ.",
+    "stem": "Emmental là một loại phô mai làm từ sữa bò, có màu vàng nhạt và vị chua nhẹ (gần giống vị của trái cây). Một trong những đặc điểm hấp dẫn của Emmental là những lỗ khí tròn nhỏ rải đều bên trong, tạo nên vẻ ngoài đặc trưng. Những lỗ bong bóng này được hình thành do khí carbon dioxide sinh ra trong quá trình lên men vi sinh vật từ lactose, như sau :\n• Giai đoạn 1: Vi khuẩn Lactobacillus lên men lactose :\nC₁₂H₂₂O₁₁ (lactose) + H₂O → 4C3H6O3\n• Giai đoạn 2: Vi khuẩn Propionibacterium freudenreichii tiếp tục chuyển hóa các sản phẩm trên, tạo ra CO₂ - hình thành các bong bóng khí :\n3C3H6O3 (Propionibacterium freudenreichii) → 2C3H6O2 + C2H4O2 + CO₂ + H₂O Các hợp chất C3H6O3, C3H6O2, C2H4O2 góp phần gây ra vị chua của phô mai. Phổ hồng ngoại IR của ba chất C3H6O3, C3H6O2, C2H4O2 được biểu diễn như sau :\nBiết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại (IR) :\nC=O (carboxylic O-H (carboxylic Liên kết O-H (alcohol) C=O (aldehyde) C-H (aldehyde) acid) acid) Số sóng (cm-1) 3500 - 3200 1740 - 1685 2830 - 2695 1760 - 1690 3300 - 2500",
     "statements": [
       {
         "label": "a",
@@ -546,7 +546,7 @@
     "hints": [
       "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
     ],
-    "solution": "<p><b>a) Đúng:</b> acetic acid, propanoic acid (đơn chức) và lactic acid $\\text{CH}_3\\text{CH(OH)COOH}$ (tạp chức). <b>b) Sai</b> (tên thay thế là propanoic acid). <b>c) Sai</b> (vi sinh vật/enzyme bị ức chế/biến tính ở nhiệt độ cao). <b>d) Đúng:</b> $V = \\dfrac{4}{3}\\times 3,14\\times 0,25^3 = 0,06542\\text{ cm}^3 \\Rightarrow n_{\\text{CO}_2} = 2,6388\\cdot 10^{-6}\\text{ mol} \\Rightarrow m_{\\text{lactose}} = \\dfrac{3}{4}\\times \\dfrac{2,6388\\cdot 10^{-6}}{0,9}\\times 342\\times 1000 = 0,752\\text{ mg} \\approx 0,75\\text{ mg}$.</p>",
+    "solution": "<p><b>a) Đúng:</b> acetic acid, propanoic acid (đơn chức) và lactic acid CH₃CH(OH)COOH (tạp chức). <b>b) Sai</b> (tên thay thế là propanoic acid). <b>c) Sai</b> (vi sinh vật/enzyme bị ức chế/biến tính ở nhiệt độ cao). <b>d) Đúng:</b> V = \\dfrac43× 3,14× 0,25³ = 0,06542 cm³ \\Rightarrow nCO_₂ = 2,6388· 10⁻⁶ mol \\Rightarrow mₗₐcₜₒₛₑ = \\dfrac34× \\dfrac2,6388· 10⁻⁶0,9× 342× 1000 = 0,752 mg ≈ 0,75 mg.</p>",
     "image": "images/hsg_nb_tf3.webp"
   },
   {
@@ -557,7 +557,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Đo pH các dung dịch 0,1 M ở $25^\\circ\\text{C}$ thu được: $\\text{NH}_3$ (11,1); $\\text{CH}_3\\text{NH}_2$ (11,3); $\\text{C}_2\\text{H}_5\\text{NH}_2$ (11,4); $(\\text{CH}_3)_2\\text{NH}$ (11,7); $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{NH}_2$ (11,5).",
+    "stem": "Một nhóm học sinh tiến hành đo pH các dung dịch có nồng độ 0,1M ở 25°C của các chất: NH₃; CH3NH2; CH3CH2NH2; (CH₃)2NH; CH3CH2CH2NH2. Kết quả thu được như sau :\nChất NH₃ CH3NH2 C2H5NH2 (CH₃)2NH CH3CH2CH2NH2\npH 11,1 11,3 11,4 11,7 11,5",
     "statements": [
       {
         "label": "a",
@@ -587,7 +587,7 @@
     "hints": [
       "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
     ],
-    "solution": "<p><b>a) Đúng:</b> $\\text{pOH} = 2,7 \\Rightarrow [\\text{OH}^-] = 10^{-2,7} \\Rightarrow K_b = \\dfrac{(10^{-2,7})^2}{0,1 - 10^{-2,7}} = 4,062\\cdot 10^{-5}$. <b>b) Sai</b> ($\\text{Fe(OH)}_3$ không tạo phức tan với amine). <b>c) Sai</b> (dimethyamine 2C mạnh hơn propylamine 3C). <b>d) Đúng</b> ($11,1$ nhỏ nhất).</p>"
+    "solution": "<p><b>a) Đúng:</b> pOH = 2,7 \\Rightarrow [OH⁻] = 10⁻²,⁷ \\Rightarrow Kb = \\dfrac(10⁻²,⁷)²0,1 - 10⁻²,⁷ = 4,062· 10⁻⁵. <b>b) Sai</b> (Fe(OH)₃ không tạo phức tan với amine). <b>c) Sai</b> (dimethyamine 2C mạnh hơn propylamine 3C). <b>d) Đúng</b> (11,1 nhỏ nhất).</p>"
   },
   {
     "id": "nb-tf05",
@@ -597,7 +597,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Chuẩn độ 10,0 mL dung dịch $\\text{CH}_3\\text{COOH}$ ($K_a = 1,8\\cdot 10^{-5}$ ở $25^\\circ\\text{C}$) bằng dung dịch $\\text{NaOH}$ 0,10 M (chỉ thị phenolphthalein) thu được thể tích $\\text{NaOH}$ qua 3 lần đo là 15,0; 15,1; 15,2 mL.",
+    "stem": "Trong phòng thí nghiệm, nồng độ của dung dịch acetic acid được xác định bằng phương pháp chuẩn độ acid – base, biết hằng số phân li của CH₃COOH (nhiệt độ 25°C) là Ka = 1,8.10-5. Nhóm học sinh tiến hành thí nghiệm với các dụng cụ và hoá chất như sau :\n- Dụng cụ: pipette, burette, bình tam giác.\n- Hoá chất: Dung dịch chuẩn NaOH 0,10M, dung dịch CH₃COOH, phenolphthalein. Các bước tiến hành :\n• Bước 1: Dùng pipette lấy 10,0 mL dung dịch CH₃COOH cho vào bình tam giác, nhỏ thêm 2 đến 3 giọt phenolphthalein vào và lắc đều.\n• Bước 2: Lấy dung dịch NaOH 0,10 M vào burette (loại 25 mL) và điều chỉnh dung dịch trong burette ở mức 0.\n• Bước 3: Mở khoá burette, nhỏ từ từ dung dịch NaOH vào bình tam giác đựng mẫu acid (lắc đều bình trong quá trình chuẩn độ), đến khi kết thúc chuẩn độ, ghi thể tích dung dịch NaOH 0,10M trong burette đã dùng. Kết quả thu được sau 3 lần chuẩn độ như sau :\nLần Thể tích dung dịch CH₃COOH (mL) Thể tích NaOH (mL) 1 10 15,0 2 10 15,1 3 10 15,2",
     "statements": [
       {
         "label": "a",
@@ -627,7 +627,7 @@
     "hints": [
       "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
     ],
-    "solution": "<p><b>a) Đúng</b> ($\\text{CH}_3\\text{COONa}$ thủy phân tạo môi trường kiềm). <b>b) Sai</b> (nồng độ tính được cao hơn thực tế). <b>c) Đúng:</b> $V_{\\text{tb}} = 15,1\\text{ mL} \\Rightarrow C = 0,151\\text{ M}$. <b>d) Đúng:</b> Sau trộn $C_a = 0,0755\\text{ M}, C_b = 0,005\\text{ M}$. Giải $\\dfrac{x(0,005+x)}{0,0755-x} = 1,8\\cdot 10^{-5} \\Rightarrow x = 2,576\\cdot 10^{-4} \\Rightarrow \\text{pH} = 3,59 \\approx 3,6$.</p>"
+    "solution": "<p><b>a) Đúng</b> (CH₃COONa thủy phân tạo môi trường kiềm). <b>b) Sai</b> (nồng độ tính được cao hơn thực tế). <b>c) Đúng:</b> Vₜb = 15,1 mL \\Rightarrow C = 0,151 M. <b>d) Đúng:</b> Sau trộn Cₐ = 0,0755 M, Cb = 0,005 M. Giải \\dfracx(0,005+x)0,0755-x = 1,8· 10⁻⁵ \\Rightarrow x = 2,576· 10⁻⁴ \\Rightarrow pH = 3,59 ≈ 3,6.</p>"
   },
   {
     "id": "nb-tf06",
@@ -637,7 +637,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Thí nghiệm điện phân dung dịch $\\text{NaCl}$ bão hòa có màng ngăn xốp bằng hai điện cực than chì và pin 9V (hình vẽ).",
+    "stem": "Một nhóm học sinh tiến hành điện phân dung dịch sodium chloride có màng ngăn xốp với các dụng cụ và hoá chất như sau :\n- Hoá chất: Dung dịch NaCl bão hòa.\n- Dụng cụ: Cốc thuỷ tinh loại 100 mL, hai điện cực than chì, nguồn điện (pin 9V), dây dẫn điện, kẹp kim loại, màng ngăn xốp.\n- Các bước tiến hành :\n• Bước 1: Rót khoảng 60 mL dung dịch NaCl bão hòa vào cốc thuỷ tinh.\n• Bước 2: Đặt màng ngăn xốp vào giữa cốc ngăn cách dung dịch thành hai phần bằng nhau.\n• Bước 3: Nhúng hai điện cực vào hai phần khác nhau của dung dịch.\n• Bước 4: Nối hai điện cực với hai cực của nguồn điện (như hình vẽ minh hoạ) và tiến hành điện phân trong khoảng 5 phút.",
     "statements": [
       {
         "label": "a",
@@ -667,7 +667,7 @@
     "hints": [
       "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
     ],
-    "solution": "<p><b>a) Sai</b> (oxi hóa $\\text{Cl}^-$). <b>b) Sai</b> ($\\text{Na}^+$ vẫn đi qua màng ngăn). <b>c) Đúng</b> (tạo nước Javel $\\text{NaClO}$ tẩy màu). <b>d) Đúng:</b> $n_{\\text{NaOH}} = 5\\text{ Mmol} \\Rightarrow n_{\\text{Cl}_2} = 2,5\\text{ Mmol} \\Rightarrow n_{\\text{HCl}} = 2,5\\times 0,6\\times 2\\times 0,8 = 2,4\\text{ Mmol} \\Rightarrow V = \\dfrac{2,4\\times 36,5}{0,32\\times 1,153} = 237,42\\text{ m}^3 \\approx 237,4\\text{ m}^3$.</p>",
+    "solution": "<p><b>a) Sai</b> (oxi hóa Cl⁻). <b>b) Sai</b> (Na⁺ vẫn đi qua màng ngăn). <b>c) Đúng</b> (tạo nước Javel NaClO tẩy màu). <b>d) Đúng:</b> nNₐOH = 5 Mmol \\Rightarrow nCₗ_₂ = 2,5 Mmol \\Rightarrow nHCₗ = 2,5× 0,6× 2× 0,8 = 2,4 Mmol \\Rightarrow V = \\dfrac2,4× 36,50,32× 1,153 = 237,42 m³ ≈ 237,4 m³.</p>",
     "image": "images/hsg_nb_tf6.webp"
   },
   {
@@ -678,7 +678,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Thủy phân hoàn toàn peptide X (Gly-Glu-Arg) thu được các amino acid đánh số nhóm chức như hình vẽ. Biết pI của Glu, Gly, Arg lần lượt là 3,08; 6,06; 10,76. Cho các phát biểu:<br>(1) X có amino acid đầu N là Arg, đầu C là Gly.<br>(2) Trong X, nhóm $-\\text{COOH}$ số (2) của Glu tạo liên kết peptide với nhóm $-\\text{NH}_2$ số (2) của Arg.<br>(3) Tại pH = 6,06 thì Glu tồn tại chủ yếu ở dạng cation.<br>(4) Tại pH = 12, trong điện trường cả ba amino acid cùng di chuyển về cực dương.<br>(5) Cho Glu tác dụng với NaOH tỉ lệ 1:1 thu được chất Y; trong điện trường Y di chuyển về cực dương.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "stem": "Thuỷ phân hoàn toàn peptide X (Gly-Glu-Arg) thu được các amino acid sau :\nCho biết: Điểm đẳng điện (kí hiệu pI) là giá trị pH của dung dịch mà tại đó amino acid tồn tại ở dạng ion lưỡng cực và tổng điện tích dương bằng tổng điện tích âm. Khi pH < pI thì amino acid đó tồn tại chủ yếu ở dạng cation, khi pH > pI thì amino acid đó tồn tại chủ yếu ở dạng anion. Giá trị pI tương ứng của glutamic acid, glycine, arginine là 3,08; 6,06; 10,76. Cho các phát biểu sau :\n(1) X có amino acid đầu N là Arg, amino acid đầu C là Gly.\n(2) Trong phân tử X, nhóm -COOH số (2) của Glu đã tham gia tạo liên kết peptide với nhóm -NH2 số (2) của Arg.\n(3) Tại pH = 6,06 thì Glu tồn tại chủ yếu ở dạng cation.\n(4) Tại pH = 12, khi đặt trong điện trường cả ba amino acid cùng di chuyển về cực dương.\n(5) Cho glutamic acid tác dụng với NaOH trong dung dịch theo tỉ lệ mol 1 : 1 thu được chất hữu cơ Y, khi đặt trong điện trường chất Y sẽ di chuyển về phía cực dương. Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ: 123, 124,…)",
     "answer": "245",
     "tolerance": 0,
     "unit": "",
@@ -686,7 +686,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
     ],
     "traps": [],
-    "solution": "<p>(1) Sai (đầu N là Gly, đầu C là Arg). (2) Đúng (cả hai đều là nhóm chức vị trí $\\alpha$). (3) Sai ($6,06 > 3,08$ nên Glu là anion). (4) Đúng ($12 > \\text{pI}$ của cả 3 nên đều là anion về cực dương). (5) Đúng (monosodium glutamate mang điện tích âm). Đáp số: <b>245</b>.</p>",
+    "solution": "<p>(1) Sai (đầu N là Gly, đầu C là Arg). (2) Đúng (cả hai đều là nhóm chức vị trí α). (3) Sai (6,06 > 3,08 nên Glu là anion). (4) Đúng (12 > pI của cả 3 nên đều là anion về cực dương). (5) Đúng (monosodium glutamate mang điện tích âm). Đáp số: <b>245</b>.</p>",
     "image": "images/hsg_nb_sa1.webp"
   },
   {
@@ -697,7 +697,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Quy trình sản xuất khép kín PVC từ ethylene theo sơ đồ hình vẽ. Cho các phát biểu:<br>(1) Các phản ứng (1), (2), (3), (4) đều là phản ứng oxi hóa – khử.<br>(2) Phản ứng (3) giúp tăng hiệu quả sản xuất và hạn chế ô nhiễm môi trường.<br>(3) PVC là polymer nhiệt dẻo, bị phân hủy khi đun nóng.<br>(4) Có thể tái chế và tái sử dụng các sản phẩm làm từ nhựa PVC.<br>(5) Để sản xuất 2,0 tấn PVC với hiệu suất các phản ứng (1), (2), (4) lần lượt là 90%, 85%, 95% thì cần 618,44 kg ethylene.<br>Số phát biểu đúng là bao nhiêu?",
+    "stem": "Trong công nghiệp, để hạn chế chất thải ra môi trường và làm tăng hiệu quả của quá trình sản xuất PVC từ ethylene, người ta thực hiện quy trình sản xuất khép kín ứng với các phản ứng (1), (2), (3),\n(4) theo sơ đồ sau :\nCho các phát biểu sau :\n(1) Phản ứng (1), (2), (3) và (4) đều là các phản ứng oxi hoá - khử.\n(2) Phản ứng (3) giúp tăng hiệu quả của quá trình sản xuất PVC và hạn chế gây ô nhiễm môi trường.\n(3) PVC là polymer nhiệt dẻo, bị phân hủy khi đun nóng.\n(4) Có thể tái chế và tái sử dụng các sản phẩm làm từ nhựa PVC.\n(5) Để sản xuất 2,0 tấn PVC theo sơ đồ trên với hiệu suất của phản ứng (1), (2), (4) lần lượt là 90%, 85%, 95% thì cần 618,44 kg ethylene (chỉ làm tròn ở phép tinh cuối cùng, kết quả làm tròn đến hàng phần trăm). Số phát biểu đúng là bao nhiêu ?",
     "answer": "3",
     "tolerance": 0,
     "unit": "phát biểu",
@@ -705,7 +705,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
     ],
     "traps": [],
-    "solution": "<p>(1) Sai (phản ứng (2) tách HCl và (4) trùng hợp không phải oxi hóa – khử). (2), (3), (4) đúng. (5) Sai: $m_{\\text{C}_2\\text{H}_4} = \\dfrac{2000}{62,5}\\times 28 \\div (0,90\\times 0,85\\times 0,95) = 1232,89\\text{ kg}$. Có <b>3</b> phát biểu đúng.</p>",
+    "solution": "<p>(1) Sai (phản ứng (2) tách HCl và (4) trùng hợp không phải oxi hóa – khử). (2), (3), (4) đúng. (5) Sai: mC_₂H_₄ = \\dfrac200062,5× 28 \\div (0,90× 0,85× 0,95) = 1232,89 kg. Có <b>3</b> phát biểu đúng.</p>",
     "image": "images/hsg_nb_sa2.webp"
   },
   {
@@ -716,7 +716,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Điện phân nóng chảy $\\text{Al}_2\\text{O}_3$ với điện cực than chì thu được m tấn Al và hỗn hợp khí anode X gồm $\\text{CO}_2, \\text{CO}, \\text{O}_2$ tỉ lệ thể tích $7 : 2 : 1$ (hình vẽ). Biết khối lượng carbon bị oxi hóa ở anode là 2,7 tấn. Giá trị của m là bao nhiêu?",
+    "stem": "Trong công nghiệp, nhôm được sản xuất từ quặng bauxite theo 2 giai đoạn chính :\n• Giai đoạn 1: Tinh chế quặng bauxite.\n• Giai đoạn 2: Điện phân Al₂O₃ nóng chảy (Al₂O₃ được trộn cùng với cryolite Na3AlF). Sản phẩm điện phân ở cathode là nhôm (lỏng) và ở anode là hỗn hợp khí CO₂, CO, O₂. Cấu tạo bể điện phân như hình sau :\nSau một thời gian điện phân thu được m tấn Al và hỗn hợp khí X (gồm CO₂, CO và O₂ có tỉ lệ về thể tích là 7 : 2 : 1 trong cùng điều kiện). Giả thiết không có thêm sản phẩm nào được sinh ra trong quá trình điện phân. Biết rằng khối lượng carbon bị oxi hóa trên anode là 2,7 tấn. Giá trị của m là bao nhiêu ?",
     "answer": "8.1",
     "tolerance": 0.05,
     "unit": "tấn",
@@ -724,7 +724,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
     ],
     "traps": [],
-    "solution": "<p>$n_{\\text{C}} = 2,7/12 = 0,225\\text{ Mmol}$. Gọi $n_{\\text{CO}_2}=7a, n_{\\text{CO}}=2a, n_{\\text{O}_2}=a \\Rightarrow 9a = 0,225 \\Rightarrow a = 0,025\\text{ Mmol}$.</p><p>Tổng $n_{\\text{O}_2\\text{ sinh ra}} = 7a + a + a = 9a = 0,225\\text{ Mmol} \\Rightarrow n_e = 4\\times 0,225 = 0,9\\text{ Mmol} \\Rightarrow n_{\\text{Al}} = 0,3\\text{ Mmol} \\Rightarrow m = 0,3\\times 27 = \\mathbf{8,1}\\text{ tấn}$.</p>",
+    "solution": "<p>nC = 2,7/12 = 0,225 Mmol. Gọi nCO_₂=7a, nCO=2a, nO_₂=a \\Rightarrow 9a = 0,225 \\Rightarrow a = 0,025 Mmol.</p><p>Tổng nO_₂ ₛiₙₕ rₐ = 7a + a + a = 9a = 0,225 Mmol \\Rightarrow nₑ = 4× 0,225 = 0,9 Mmol \\Rightarrow nAₗ = 0,3 Mmol \\Rightarrow m = 0,3× 27 = \\mathbf8,1 tấn.</p>",
     "image": "images/hsg_nb_sa3.webp"
   },
   {
@@ -735,7 +735,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Methane hydrate có công thức $(\\text{CH}_4)_x(\\text{H}_2\\text{O})_{23}$, trong đó H chiếm 12,971% về khối lượng. Phá hủy hoàn toàn m tấn tinh thể này rồi đốt cháy hết $\\text{CH}_4$ tỏa ra năng lượng tối đa 4140 kWh (1 kWh = 3600 kJ). Biết $\\Delta_f H^\\circ_{298}$ (kJ/mol) của $\\text{CH}_4(g), \\text{CO}_2(g), \\text{H}_2\\text{O}(l)$ lần lượt là $-74,6; -393,5; -285,8$. Giá trị của m là bao nhiêu? (Làm tròn đến hàng đơn vị).",
+    "stem": "Methane hydrate (có công thức (CH₄)x(H₂O)23, trong đó hydrogen chiếm 12,971% về khối lượng) là hợp chất kết tinh, có khả năng cung cấp khí đốt. Nếu phá hủy hoàn toàn m tấn tinh thể methane hydrate, rồi đốt cháy hết lượng CH₄ thu được (ở điều kiện chuẩn), thì năng lượng sinh ra tối đa là 4140 kWh. Biết: 1 kWh = 3600 kJ; phản ứng đốt cháy: CH₄(g) + 2O2(g) → CO₂(g) + 2H2O(l), có :\nChất CH₄(g) O₂(g) CO₂(g) H₂O(l) ΔfH2 0 98 (kJ/mol) -74,6 0 -393,5 -285,8 Giá trị của m là bao nhiêu? (chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng đơn vị).",
     "answer": "2",
     "tolerance": 0,
     "unit": "tấn",
@@ -743,7 +743,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
     ],
     "traps": [],
-    "solution": "<p>$\\dfrac{4x + 46}{16x + 414} = 0,12971 \\Rightarrow x = 4 \\Rightarrow (\\text{CH}_4)_4(\\text{H}_2\\text{O})_{23}$ ($M = 478$).</p><p>$\\Delta_r H^\\circ = -393,5 + 2(-285,8) - (-74,6) = -890,5\\text{ kJ/mol}$.</p><p>$n_{\\text{CH}_4} = \\dfrac{4140\\times 3600}{890,5} = 16736,66\\text{ mol} \\Rightarrow m = \\dfrac{16736,66}{4}\\times 478\\cdot 10^{-6} = 2,000\\text{ tấn} = \\mathbf{2}$.</p>"
+    "solution": "<p>\\dfrac4x + 4616x + 414 = 0,12971 \\Rightarrow x = 4 \\Rightarrow (CH₄)₄(H₂O)₂₃ (M = 478).</p><p>Δᵣ H° = -393,5 + 2(-285,8) - (-74,6) = -890,5 kJ/mol.</p><p>nCH_₄ = \\dfrac4140× 3600890,5 = 16736,66 mol \\Rightarrow m = \\dfrac16736,664× 478· 10⁻⁶ = 2,000 tấn = \\mathbf2.</p>"
   },
   {
     "id": "nb-sa05",
@@ -753,7 +753,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Trong quy trình tiếp xúc sản xuất $\\text{H}_2\\text{SO}_4$ từ quặng pyrite ($\\text{FeS}_2$):<br>(1) Ở giai đoạn 1 có thể thay quặng pyrite bằng sulfur.<br>(2) Ở giai đoạn 2 ($2\\text{SO}_2 + \\text{O}_2 \\rightleftharpoons 2\\text{SO}_3, \\Delta H = -196\\text{ kJ}$), giảm nhiệt độ làm cân bằng dịch theo chiều thuận nhưng tốc độ chậm, nên thực hiện ở khoảng $450^\\circ\\text{C}$.<br>(3) Ở giai đoạn 3, oleum được tạo ra bằng cách phun dung dịch $\\text{H}_2\\text{SO}_4$ loãng từ trên xuống và bơm $\\text{SO}_3$ từ dưới lên.<br>(4) Từ 1,2 tấn quặng pyrite (80% $\\text{FeS}_2$, hiệu suất 90%) sản xuất được 870 lít dung dịch $\\text{H}_2\\text{SO}_4$ 98% ($D = 1,84\\text{ g/mL}$).<br>(5) Pha loãng 3,38 g oleum X thành 1,0 L dung dịch; chuẩn độ 10,0 mL dung dịch này cần 8,00 mL $\\text{NaOH}$ 0,10 M thì % khối lượng S trong X là 37,87%.<br>Số phát biểu đúng là bao nhiêu?",
+    "stem": "Sulfuric acid là một trong những hóa chất quan trọng được sử dụng trong công nghiệp. Phương pháp sản xuất sulfuric acid phổ biến là phương pháp tiếp xúc, theo đó acid có thể được sản xuất từ quặng pyrite qua các giai đoạn theo sơ đồ sau :\n• Giai đoạn 1: Sản xuất SO₂ 4FeS2(s) + 11O2(g) → 2Fe2O3(s) + 8SO2(g) (1)\n• Giai đoạn 2: Sản xuất SO₃ 2SO2(g) + O₂(g) ⇋ 2SO3(g) ΔrH2 0 98 = -196kJ (2)\n• Giai đoạn 3: Sản xuất H₂SO₄ H₂SO₄(aq) + nSO3(g) → H₂SO₄.nSO3) (oleum) (3) H₂SO₄.пSO₃() + nH2O(1) → (n + 1)H₂SO₄(aq) (4) Cho các phát biểu sau :\n(1) Ở giai đoạn (1) có thể thay quặng pyrite bằng sulfur.\n(2) Ở giai đoạn (2), khi giảm nhiệt độ, cân bằng chuyển dịch theo chiều thuận, nhưng nhiệt độ thấp thì tốc độ phản ứng chậm; nhiệt độ phù hợp thực hiện phản ứng khoảng 450°C.\n(3) Ở giai đoạn (3), oleum được tạo ra bằng cách phun dung dịch H₂SO₄ loãng từ trên xuống và bơm SO₃ từ dưới lên.\n(4) Từ 1,2 tấn quặng pyrite (chứa 80% FeS₂, các tạp chất trong quặng không chứa sulfur) sản xuất được 870 lít dung dịch H₂SO₄ 98% (D = 1,84 g/mL). Biết hiệu suất của cả quá trình là 90% (chỉ làm tròn ở phép tính cuối cùng, kết quả làm tròn đến hàng đơn vị).\n(5) Pha loãng 3,38 gam oleum X vào nước thành 1,0 lít dung dịch sulfuric acid, sau đó tiến hành chuẩn độ 10,0 mL dung dịch acid này bằng dung dịch chuẩn NaOH 0,10 M. Thể tích NaOH trung bình cần sử dụng để chuẩn độ là 8,00 mL. Phần trăm khối lượng của sulfur trong X là 37,87% (kết quả làm tròn đến hàng phần trăm). Số phát biểu đúng là bao nhiêu ?",
     "answer": "3",
     "tolerance": 0,
     "unit": "phát biểu",
@@ -761,7 +761,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
     ],
     "traps": [],
-    "solution": "<p>(1), (2) đúng. (3) Sai (dùng $\\text{H}_2\\text{SO}_4$ đặc 98%, không phải loãng). (4) Sai: $n_{\\text{H}_2\\text{SO}_4} = \\dfrac{1200\\times 0,8}{120}\\times 2\\times 0,9 = 14,4\\text{ kmol} \\Rightarrow V = \\dfrac{14,4\\times 98}{0,98\\times 1,84} = 782,6\\text{ L}$. (5) Đúng: $n_{\\text{S}} = n_{\\text{H}_2\\text{SO}_4} = \\dfrac{0,008\\times 0,1}{2}\\times 100 = 0,04\\text{ mol} \\Rightarrow \\%\\text{S} = \\dfrac{0,04\\times 32}{3,38}\\times 100\\% = 37,87\\%$. Có <b>3</b> phát biểu đúng.</p>"
+    "solution": "<p>(1), (2) đúng. (3) Sai (dùng H₂SO₄ đặc 98%, không phải loãng). (4) Sai: nH_₂SO_₄ = \\dfrac1200× 0,8120× 2× 0,9 = 14,4 kmol \\Rightarrow V = \\dfrac14,4× 980,98× 1,84 = 782,6 L. (5) Đúng: nS = nH_₂SO_₄ = \\dfrac0,008× 0,12× 100 = 0,04 mol \\Rightarrow %S = \\dfrac0,04× 323,38× 100% = 37,87%. Có <b>3</b> phát biểu đúng.</p>"
   },
   {
     "id": "nb-sa06",
@@ -771,7 +771,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Cho chuỗi chuyển hóa: $\\text{C}_6\\text{H}_6 \\xrightarrow{\\text{HNO}_3/\\text{H}_2\\text{SO}_4\\ (1)} \\text{C}_6\\text{H}_5\\text{NO}_2\\ (X) \\xrightarrow{\\text{Fe/HCl}\\ (2)} \\text{C}_6\\text{H}_7\\text{N}\\ (Y) \\xrightarrow{\\text{Br}_2/\\text{H}_2\\text{O}\\ (3)} \\text{C}_6\\text{H}_4\\text{Br}_3\\text{N}\\ (Z)$. Cho các phát biểu:<br>(1) Phản ứng (1) và (3) đều là phản ứng thế electrophile.<br>(2) X, Y, Z đều là dẫn xuất hydrocarbon.<br>(3) Cho Y phản ứng với $\\text{HNO}_2$ ở $0 - 5^\\circ\\text{C}$ thu được phenol.<br>(4) Phản ứng (2) xảy ra sự oxi hóa chất X.<br>(5) Ở điều kiện thường, X và Y đều là chất lỏng không màu.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "stem": "Cho chuỗi chuyển hóa: C₆H₆ →HNO₃/H₂SO₄ (1) C₆H₅NO₂ (X) →Fe/HCl (2) C₆H₇N (Y) →Br₂/H₂O (3) C₆H₄Br₃N (Z). Cho các phát biểu:<br>(1) Phản ứng (1) và (3) đều là phản ứng thế electrophile.<br>(2) X, Y, Z đều là dẫn xuất hydrocarbon.<br>(3) Cho Y phản ứng với HNO₂ ở 0 - 5°C thu được phenol.<br>(4) Phản ứng (2) xảy ra sự oxi hóa chất X.<br>(5) Ở điều kiện thường, X và Y đều là chất lỏng không màu.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
     "answer": "12",
     "tolerance": 0,
     "unit": "",
@@ -779,6 +779,6 @@
       "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
     ],
     "traps": [],
-    "solution": "<p>(1) Đúng (nitro hóa benzene và brom hóa aniline đều là thế electrophile $S_E$). (2) Đúng. (3) Sai (ở $0-5^\\circ\\text{C}$ tạo muối diazonium $\\text{C}_6\\text{H}_5\\text{N}_2^+\\text{Cl}^-$, đun nóng mới ra phenol). (4) Sai (X bị khử thành Y). (5) Sai (nitrobenzene là chất lỏng màu vàng nhạt). Đáp số: <b>12</b>.</p>"
+    "solution": "<p>(1) Đúng (nitro hóa benzene và brom hóa aniline đều là thế electrophile SE). (2) Đúng. (3) Sai (ở 0-5°C tạo muối diazonium C₆H₅N₂⁺Cl⁻, đun nóng mới ra phenol). (4) Sai (X bị khử thành Y). (5) Sai (nitrobenzene là chất lỏng màu vàng nhạt). Đáp số: <b>12</b>.</p>"
   }
 ]

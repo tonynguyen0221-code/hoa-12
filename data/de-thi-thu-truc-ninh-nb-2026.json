@@ -1,0 +1,666 @@
+[
+  {
+    "id": "b12-tn-01",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Cho thứ tự sắp xếp các cặp oxi hóa - khử trong dãy điện hóa: Ca²⁺/Ca, H₂O/H₂, 2H⁺/H₂, Ag⁺/Ag. Cặp oxi hóa - khử có giá trị thế điện cực chuẩn lớn nhất trong dãy là:",
+    "options": [
+      "A. H₂O/H₂.",
+      "B. Ca²⁺/Ca.",
+      "C. Ag⁺/Ag.",
+      "D. 2H⁺/H₂."
+    ],
+    "answer": "C",
+    "hints": [
+      "Trong dãy điện hóa, từ trái sang phải thế điện cực chuẩn E° tăng dần."
+    ],
+    "solution": "Cặp Ag⁺/Ag đứng cuối dãy (E° = +0,799 V) có thế điện cực chuẩn lớn nhất. Chọn C."
+  },
+  {
+    "id": "b12-tn-02",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Bơ thực vật là một loại chất béo ở dạng rắn, thường dùng để tạo mùi thơm, vị ngậy cho các món xào, chiên rán… được chuyển hóa từ dầu thực vật nhờ phản ứng hóa học nào sau đây?",
+    "options": [
+      "A. Hydrogen hóa.",
+      "B. Ester hóa.",
+      "C. Oxi hóa.",
+      "D. Xà phòng hóa."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cộng H₂ vào liên kết C=C giúp chuyển chất béo không no (lỏng) thành chất béo no (rắn)."
+    ],
+    "solution": "Dầu thực vật được hydrogen hóa (cộng H₂ có xúc tác Ni) để tạo bơ thực vật. Chọn A."
+  },
+  {
+    "id": "b12-tn-03",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Do nhu cầu chế tạo vật liệu an toàn với môi trường, nhóm sinh viên một trường đại học đã nghiên cứu và sản xuất thành công túi giấy từ thân cây chuối. Túi giấy này là sản phẩm từ thực vật, an toàn cho sức khoẻ với nhiều tính năng vượt trội so với túi nylon làm bằng chất dẻo PE. Cho các phát biểu sau:\n(a) Thành phần chính của túi giấy là cellulose. (b) Túi giấy dễ phân huỷ sinh học nên thân thiện với môi trường. (c) Túi làm từ chất dẻo PE cũng là vật liệu dễ phân huỷ sinh học. (d) Polymer trong túi giấy được cấu tạo từ các gốc β-glucose. Các phát biểu đúng là",
+    "options": [
+      "A. (a), (c), (d).",
+      "B. (a), (b), (d).",
+      "C. (c), (b), (d).",
+      "D. (a), (b), (c)."
+    ],
+    "answer": "B",
+    "hints": [
+      "PE (polyethylene) rất khó phân hủy sinh học."
+    ],
+    "solution": "(a), (b), (d) đúng; (c) sai vì PE rất bền, khó phân hủy sinh học. Chọn B."
+  },
+  {
+    "id": "b12-tn-04",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Quá trình nung vôi được người ta thực hiện bằng việc nung Đá vôi ở nhiệt độ cao (khoảng 1000 °C) theo phương trình hóa học sau : CaCO₃   ot  CaO + CO₂ H > 0. Phản ứng này thuộc loại",
+    "options": [
+      "A. phản ứng giải phóng năng lượng.",
+      "B. phản ứng oxi hóa - khử.",
+      "C. phản ứng thu nhiệt.",
+      "D. phản ứng tỏa nhiệt."
+    ],
+    "answer": "C",
+    "hints": [
+      "ΔH > 0 là phản ứng thu nhiệt."
+    ],
+    "solution": "Phản ứng có ΔH > 0 là phản ứng thu nhiệt. Chọn C."
+  },
+  {
+    "id": "b12-tn-05",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Thủy phân hoàn toàn methyl propionate trong dung dịch NaOH, sản phẩm thu được là:",
+    "options": [
+      "A. CH₃CH₂COOH và CH₃OH.",
+      "B. CH₃CH₂COONa và CH₃CH₂OH.",
+      "C. CH₃CH₂COONa và CH₃OH.",
+      "D. CH₃COONa và CH₃CH₂OH."
+    ],
+    "answer": "C",
+    "hints": [
+      "Methyl propionate là CH₃CH₂COOCH₃."
+    ],
+    "solution": "CH₃CH₂COOCH₃ + NaOH → CH₃CH₂COONa + CH₃OH. Chọn C."
+  },
+  {
+    "id": "b12-tn-06",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Ở dạng phân tử, amino acid nào sau đây có số lượng nhóm chức amino nhiều hơn số lượng nhóm chức carboxyl?",
+    "options": [
+      "A. Lysine.",
+      "B. Glutamic acid.",
+      "C. Valine.",
+      "D. Alanine."
+    ],
+    "answer": "A",
+    "hints": [
+      "Lysine có 2 nhóm -NH₂ và 1 nhóm -COOH."
+    ],
+    "solution": "Lysine có 2 nhóm -NH₂ và 1 nhóm -COOH. Chọn A."
+  },
+  {
+    "id": "b12-tn-07",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Muốn mạ nickel lên một vật bằng sắt người ta phải dùng cathode là vật bằng sắt, anode làm bằng Ni, dung dịch điện li là dung dịch muối nickel (có thể dùng dung dịch NiSO4). Phương trình hoá học của phản ứng xảy ra ở điện cực âm là",
+    "options": [
+      "A. Ni → Ni²⁺ + 2e.",
+      "B. Fe³⁺ + 3e → Fe.",
+      "C. Ni²⁺ + 2e → Ni.",
+      "D. Fe²⁺ + 2e → Fe."
+    ],
+    "answer": "C",
+    "hints": [
+      "Tại cathode (cực âm) xảy ra sự khử ion kim loại mạ Ni²⁺."
+    ],
+    "solution": "Tại cathode: Ni²⁺ + 2e → Ni bám lên vật bằng sắt. Chọn C."
+  },
+  {
+    "id": "b12-tn-08",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Cho hai cặp oxi hoá - khử và thế điện cực chuẩn E0 (V) tương ứng của oxh/kh F e 2 + / F e ; Cu2+/Cu lần lượt có giá trị là -0,44 và 0,34. Sức điện động chuẩn của pin điện hoá tạo bởi hai cặp oxi hoá - khử F e 2 + / F e và Cu2+/Culà",
+    "options": [
+      "A. 0,78 V.",
+      "B. 1,56 V.",
+      "C. -0,87 V.",
+      "D. -0,10 V."
+    ],
+    "answer": "A",
+    "hints": [
+      "E°pin = E°(cathode) - E°(anode) = 0,34 - (-0,44)."
+    ],
+    "solution": "E°pin = 0,34 - (-0,44) = 0,78 V. Chọn A."
+  },
+  {
+    "id": "b12-tn-09",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Phát biểu nào sau đây về fructose KHÔNG đúng?",
+    "options": [
+      "A. Fructose thuộc loại monosaccharide.",
+      "B. Fructose có công thức phân tử C₆H₁₂O₆.",
+      "C. Fructose phản ứng được với Cu(OH)₂ trong môi trường kiềm ở điều kiện thường.",
+      "D. Fructose làm mất màu nước bromine ở điều kiện thường."
+    ],
+    "answer": "D",
+    "hints": [
+      "Fructose không có nhóm -CHO nên không làm mất màu nước bromine."
+    ],
+    "solution": "Fructose không phản ứng với nước bromine (đây là thuốc thử phân biệt glucose và fructose). Chọn D."
+  },
+  {
+    "id": "b12-tn-10",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Cho dung dịch lòng trắng trứng vào ống nghiệm chứa Cu(OH)₂ và lắc nhẹ sẽ thu được dung dịch có màu:",
+    "options": [
+      "A. cam.",
+      "B. tím.",
+      "C. xanh lam.",
+      "D. vàng."
+    ],
+    "answer": "B",
+    "hints": [
+      "Protein có phản ứng màu biuret với Cu(OH)₂ tạo phức màu tím."
+    ],
+    "solution": "Lòng trắng trứng (albumin) phản ứng màu biuret với Cu(OH)₂ tạo màu tím đặc trưng. Chọn B."
+  },
+  {
+    "id": "b12-tn-11",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Acetylene được ứng dụng rộng rãi trong ngành công nghiệp: dùng làm nhiên liệu cho quá trình hàn – cắt kim loại, là nguyên liệu để sản xuất chất dẻo PVC, sợi tổng hợp, cao su…..Acetylene có công thức phân tử là",
+    "options": [
+      "A. C₂H₄.",
+      "B. C₆H₆.",
+      "C. C₂H₆.",
+      "D. C₂H₂."
+    ],
+    "answer": "D",
+    "hints": [
+      "Acetylene là alkyne đơn giản nhất: HC≡CH."
+    ],
+    "solution": "Acetylene là C₂H₂. Chọn D."
+  },
+  {
+    "id": "b12-tn-12",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "PVC là chất dẻo được dùng để sản xuất giày ủng, rèm nhựa, khung cửa, sàn nhựa, ống nước, vải giả da...PVC được điều chế từ phản ứng trùng hợp monomer nào sau đây?",
+    "options": [
+      "A. CH₂=CH-CH₃.",
+      "B. CH₃-CH₂-Cl.",
+      "C. CH₂=CH₂.",
+      "D. CH₂=CH-Cl."
+    ],
+    "answer": "D",
+    "hints": [
+      "PVC là poly(vinyl chloride)."
+    ],
+    "solution": "Trùng hợp vinyl chloride (CH₂=CH-Cl) thu được PVC. Chọn D."
+  },
+  {
+    "id": "b12-tn-13",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Linoleic acid (có cấu tạo như hình dưới) là một trong những acid béo có lợi cho sức khỏe tim mạch ngăn ngừa các bệnh về tim, động mạch vành. O O H Linoleic acid thuộc loại",
+    "options": [
+      "A. omega-3.",
+      "B. acid béo no.",
+      "C. omega-6.",
+      "D. omega-9."
+    ],
+    "answer": "C",
+    "hints": [
+      "Đếm từ đầu nhóm -CH₃ (bên trái) đến liên kết đôi C=C đầu tiên: C6=C7."
+    ],
+    "solution": "Liên kết đôi C=C đầu tiên tính từ đầu -CH₃ ở vị trí C6 ⇒ omega-6. Chọn C.",
+    "image": "images/b12_tn_q13.webp"
+  },
+  {
+    "id": "b12-tn-14",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Trong thiết bị điện phân, quá trình oxi hóa:",
+    "options": [
+      "A. chỉ xảy ra ở cathode.",
+      "B. chỉ xảy ra ở anode.",
+      "C. không xảy ra ở điện cực nào.",
+      "D. xảy ra ở cả hai cực."
+    ],
+    "answer": "B",
+    "hints": [
+      "Luôn nhớ: Anode - Oxi hóa; Cathode - Khử."
+    ],
+    "solution": "Ở mọi bình điện phân và pin điện, quá trình oxi hóa luôn chỉ xảy ra ở anode. Chọn B."
+  },
+  {
+    "id": "b12-tn-15",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Ngày nay, thay vì sử dụng các loại dầu gội nhiều hóa chất, nhiều người vẫn giữ thói quen gội đầu bằng các hợp chất thiên nhiên lành tính, ít gây xơ tóc, rụng tóc. Người ta thường lấy bồ kết, lá hương nhu, vỏ bưởi rồi đem đun hỗn hợp với nước sôi. Sau đó, lọc bỏ đi phần bã rồi lấy phần nước để đem đi gội đầu. Cách làm này dựa trên phương pháp nào sau đây?",
+    "options": [
+      "A. Chưng cất.",
+      "B. Kết tinh.",
+      "C. Cô cạn.",
+      "D. Chiết lỏng - rắn."
+    ],
+    "answer": "D",
+    "hints": [
+      "Dùng dung môi lỏng (nước nóng) hòa tan chất từ hỗn hợp rắn."
+    ],
+    "solution": "Đây là phương pháp chiết lỏng - rắn. Chọn D."
+  },
+  {
+    "id": "b12-tn-16",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Gelatin là hợp chất được chiết xuất từ collagen, một thành phần chính có trong mô liên kết của động vật. Nó thường được sử dụng trong ẩm thực để tạo độ đặc, độ sệt cho nhiều món ăn như kẹo dẻo, thạch rau câu, các món bánh ngọt….Gelatin thuộc loại nào sau đây?",
+    "options": [
+      "A. Chất béo.",
+      "B. Protein.",
+      "C. Hydrocarbon.",
+      "D. Carbohydrate."
+    ],
+    "answer": "B",
+    "hints": [
+      "Collagen và gelatin đều là protein."
+    ],
+    "solution": "Gelatin thuộc loại protein. Chọn B."
+  },
+  {
+    "id": "b12-tn-17",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Pin Mặt Trời (pin quang điện) bao gồm nhiều tế bào quang điện làm biến đổi năng lượng ánh sáng thành năng lượng điện. Pin Mặt Trời mang đến rất nhiều lợi ích, nó được ứng dụng khá rộng rãi trong đời sống hiện nay. Phát biểu nào sau đây không đúng của việc sử dụng pin Mặt Trời?",
+    "options": [
+      "A. Sử dụng nguồn năng lượng vô tận là ánh sáng mặt trời.",
+      "B. Công suất sản sinh dòng điện phụ thuộc vào cường độ ánh sáng.",
+      "C. Tạo ra nguồn năng lượng sạch.",
+      "D. Pin mặt trời tạo ra dòng điện nhờ phản ứng oxi hóa hydrogen."
+    ],
+    "answer": "D",
+    "hints": [
+      "Pin mặt trời chuyển trực tiếp quang năng thành điện năng (không dùng phản ứng oxi hóa H₂ như pin nhiên liệu)."
+    ],
+    "solution": "Pin mặt trời hoạt động theo hiệu ứng quang điện, không nhờ phản ứng oxi hóa hydrogen ⇒ D sai. Chọn D."
+  },
+  {
+    "id": "b12-tn-18",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Phản ứng chung trong pin Li-ion khi pin phóng điện là: LiC6(s) + CoO2(s) → LiCoO2(s) + C6. Khi đó, các ion Li+ sẽ di chuyển từ điện cực này sang điện cực kia trong môi trường điện li giữa hai điện cực. Bán phản ứng xảy ra tại anode của pin là",
+    "options": [
+      "A. LiC₆ → Li⁺ + C₆ + e.",
+      "B. LiCoO₂ → Li⁺ + CoO₂ + e.",
+      "C. Li⁺ + C₆ + e → LiC₆.",
+      "D. CoO₂ + Li⁺ + e → LiCoO₂."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tại anode xảy ra quá trình oxi hóa (nhường electron) của chất khử LiC₆."
+    ],
+    "solution": "LiC₆ nhường e tạo Li⁺ và C₆ ⇒ tại anode: LiC₆ → Li⁺ + C₆ + e. Chọn A."
+  },
+  {
+    "id": "b12-tn-19",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Một pin điện hoá Ni - H₂ được thiết lập ở điều kiện chuẩn (vôn kế có điện trở rất lớn) như hình sau:\nBiết thế điện cực chuẩn của cặp oxi hóa – khử Ni2+/Ni bằng -0,257 V. Dung dịch NiSO4 và HCl đều có thể tích là 500 ml và nồng độ 1M.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở anode xảy ra quá trình oxi hóa Ni, ở cathode xảy ra quá trình khử cation H⁺.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Từ cầu muối, ion K⁺ đi vào dung dịch NiSO₄, ion Cl⁻ đi vào dung dịch HCl.",
+        "ans": false,
+        "trap": "Cation K⁺ về cathode (HCl), anion Cl⁻ về anode (NiSO₄)."
+      },
+      {
+        "label": "c",
+        "text": "Khối lượng điện cực Ni giảm dần, khối lượng điện cực Pt không đổi.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Khi pin bắt đầu hoạt động, giá trị hiển thị trên vôn kế là 0,257 V.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Ni là anode (-), điện cực chuẩn H₂/Pt là cathode (+). E°pin = 0 - (-0,257) = 0,257 V."
+    ],
+    "solution": "• a) Đúng.\n• b) Sai: K⁺ di chuyển về cathode (HCl), Cl⁻ di chuyển về anode (NiSO₄).\n• c) Đúng: Ni tan ra, còn bên Pt thoát khí H₂ nên khối lượng Pt không đổi.\n• d) Đúng: E°pin = 0 - (-0,257) = 0,257 V.",
+    "image": "images/b12_tn_tf1.webp"
+  },
+  {
+    "id": "b12-tn-20",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Công nghệ sử dụng phổ biến để điều chế Cl₂ và NaOH là điện phân dung dịch NaCl có màng ngăn. Mô hình thiết bị điện phân được thể hiện trong hình sau:\nDung dịch NaCl được đưa vào từ anode và được duy trì ở mức cao hơn bên cathode giúp chất lỏng chảy từ trái sang phải, ngăn không cho dung dịch NaOH chảy sang ngăn anode.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khí X là chlorine và khí Y là hydrogen.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Phương trình hóa học: 2NaCl(aq) + 2H₂O(l) → Cl₂(g) + H₂(g) + 2NaOH(aq).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong quá trình điện phân, dung dịch ở khu vực cathode có pH < 7.",
+        "ans": false,
+        "trap": "Ở cathode tạo OH⁻ nên pH > 7."
+      },
+      {
+        "label": "d",
+        "text": "Nếu hiệu suất 95%, sản xuất 200 tấn NaOH mỗi ngày cần m tấn dung dịch NaCl bão hòa với m = 308 (làm tròn đến hàng đơn vị).",
+        "ans": false,
+        "trap": "308 tấn là khối lượng NaCl NGUYÊN CHẤT, không phải dung dịch NaCl bão hòa (nồng độ ~26% nên cần > 1180 tấn dung dịch!)."
+      }
+    ],
+    "hints": [
+      "Phân biệt kỹ khối lượng NaCl nguyên chất (307,9 ≈ 308 tấn) với khối lượng DUNG DỊCH NaCl bão hòa!"
+    ],
+    "solution": "• a) Đúng (X ở anode là Cl₂, Y ở cathode là H₂).\n• b) Đúng.\n• c) Sai: cathode sinh OH⁻ ⇒ pH > 7.\n• d) Sai: m(NaCl nguyên chất) = (200/40) × 58,5 / 0,95 = 307,89 ≈ 308 tấn; còn khối lượng dung dịch NaCl bão hòa phải lớn hơn nhiều (~1180 tấn).",
+    "image": "images/b12_tn_tf2.webp"
+  },
+  {
+    "id": "b12-tn-21",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Cho peptide X có công thức cấu tạo như hình bên.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phân tử X chứa 5 liên kết peptide.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Thủy phân hoàn toàn X bằng dung dịch NaOH thu được tối đa 4 muối.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phần trăm khối lượng của nguyên tố nitrogen trong X là 18,45% (làm tròn đến hàng phần trăm).",
+        "ans": false,
+        "trap": "M = 531, 7N = 98 ⇒ %N = 98/531 × 100% = 18,4557% ≈ 18,46%."
+      },
+      {
+        "label": "d",
+        "text": "Thủy phân không hoàn toàn X có thể thu được dipeptide Ala-Glu.",
+        "ans": false,
+        "trap": "Trình tự là Lys-Ala-Gly-Ala-Gly-Glu nên không có mảnh Ala-Glu (chỉ có Gly-Glu)."
+      }
+    ],
+    "hints": [
+      "Đọc trình tự X từ trái sang phải: Lys-Ala-Gly-Ala-Gly-Glu (6 gốc amino acid, 5 liên kết peptide, M = 531, 7 nguyên tử N)."
+    ],
+    "solution": "X là hexapeptide Lys-Ala-Gly-Ala-Gly-Glu (M = 146 + 89 + 75 + 89 + 75 + 147 - 5×18 = 531, chứa 7N).\n• a) Đúng (5 liên kết peptide).\n• b) Đúng (4 muối của Lys, Ala, Gly, Glu).\n• c) Sai: %N = 98 / 531 × 100% = 18,4557% ≈ 18,46%.\n• d) Sai: đầu C là Gly-Glu, không có Ala-Glu.",
+    "image": "images/b12_tn_tf3.webp"
+  },
+  {
+    "id": "b12-tn-22",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Maltose là thành phần chính của đường mạch nha. Trong dung dịch nước, maltose tồn tại chủ yếu ở hai dạng cấu tạo (I) và (II). Các dạng này tồn tại trong cân bằng sau:\n(*) Biết rằng maltose bị thủy phân trong môi trường acid hoặc enzyme maltase tạo thành glucose.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Maltose thuộc loại polysaccharide.",
+        "ans": false,
+        "trap": "Maltose là disaccharide."
+      },
+      {
+        "label": "b",
+        "text": "Liên kết giữa hai đơn vị monosaccharide trong maltose là liên kết β-1,4-glycoside.",
+        "ans": false,
+        "trap": "Maltose có liên kết α-1,4-glycoside."
+      },
+      {
+        "label": "c",
+        "text": "Enzyme maltase là xúc tác đặc hiệu cho phản ứng thủy phân maltose.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Khi thêm thuốc thử Tollens vào dung dịch maltose, cân bằng (*) chuyển dịch về phía thuận.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Maltose là disaccharide có liên kết α-1,4-glycoside."
+    ],
+    "solution": "• a) Sai (disaccharide).\n• b) Sai (α-1,4-glycoside).\n• c) Đúng.\n• d) Đúng: thuốc thử Tollens oxi hóa nhóm -CHO ở dạng (II) kéo cân bằng chuyển dịch thuận.",
+    "image": "images/b12_tn_tf4.webp"
+  },
+  {
+    "id": "b12-tn-23",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Khối lượng (theo amu) của một mắt xích tinh bột là bao nhiêu?",
+    "answer": "162",
+    "tolerance": 0,
+    "unit": "amu",
+    "traps": [
+      "Mắt xích tinh bột là C₆H₁₀O₅ (162), không phải C₆H₁₂O₆ (180)."
+    ],
+    "hints": [
+      "Tính M(C₆H₁₀O₅)."
+    ],
+    "solution": "M(C₆H₁₀O₅) = 6×12 + 10 + 5×16 = 162 amu."
+  },
+  {
+    "id": "b12-tn-24",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Tùy thuộc vào pH môi trường mà glutamic acid tồn tại ở các dạng (1), (2), (3), (4) như hình bên. Hãy sắp xếp theo thứ tự tăng dần pH của các dạng tồn tại đó.",
+    "answer": "3142",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Càng tăng pH thì các nhóm -COOH và -NH₃⁺ càng mất H⁺ dần: (3) +1 → (1) 0 → (4) -1 → (2) -2."
+    ],
+    "hints": [
+      "Xếp theo chiều điện tích giảm dần: +1 → 0 → -1 → -2."
+    ],
+    "solution": "Thứ tự tăng dần pH tương ứng điện tích giảm dần: (3) điện tích +1 (pH thấp nhất) → (1) điện tích 0 (ion lưỡng cực) → (4) điện tích -1 → (2) điện tích -2 (pH cao nhất). Đáp số: 3142.",
+    "image": "images/b12_tn_sa2.webp"
+  },
+  {
+    "id": "b12-tn-25",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Cho bảng nhiệt độ sôi và nhiệt độ nóng chảy của các chất được đánh số thứ tự từ (1) đến (4)\nChất (1) (2) (3) (4)\nNhiệt độ sôi (0C) 77,1 -42,1 -6,5 181\nNhiệt độ nóng chảy (0C) -84 -187,7 -93 41 Liệt kê các chất tồn tại trạng thái lỏng ở điều kiện thường (250C) theo số thứ tự tăng dần.",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Chất ở thể lỏng khi t°nc < 25°C < t°s."
+    ],
+    "hints": [
+      "Kiểm tra điều kiện t°nc < 25°C < t°s cho từng chất."
+    ],
+    "solution": "(1) -84 < 25 < 77,1 ⇒ lỏng; (2) và (3) t°s < 25°C ⇒ khí; (4) t°nc = 41 > 25°C ⇒ rắn. Đáp số: 1."
+  },
+  {
+    "id": "b12-tn-26",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Lên men glucose điều chế ethyl alcohol với hiệu suất phản ứng lên men đạt 60%. Để sản xuất được 10,0 L ethyl alcohol (D = 0,8 g/mL) thì khối lượng glucose (theo kg) để lên men là bao nhiêu?(Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+    "answer": "26.1",
+    "tolerance": 0.1,
+    "unit": "kg",
+    "traps": [
+      "1 mol glucose tạo 2 mol C₂H₅OH."
+    ],
+    "hints": [
+      "m(EtOH) = 8 kg ⇒ m(glucose) = (8/92) × 180 / 0,60."
+    ],
+    "solution": "m(C₂H₅OH) = 10 × 0,8 = 8,0 kg ⇒ m(glucose) = (8,0 / 92) × 180 / 0,60 = 26,087 ≈ 26,1 kg."
+  },
+  {
+    "id": "b12-tn-27",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Toluene (tên gọi khác là methylbenzene) phản ứng với HNO₃ đặc với xúc tác thích hợp tạo ra trinitrotoluene thường được dùng làm thuốc nổ. Khi 1 mol trinitrotoluene phát nổ hoàn toàn sẽ tạo thành a mol hỗn hợp sản phẩm gồm CO, N₂, C (muội than) và hơi nước. Giá trị của a là bao nhiêu? Biết rằng phản ứng nổ không có sự tham gia của oxygen.",
+    "answer": "11",
+    "tolerance": 0,
+    "unit": "mol",
+    "traps": [
+      "Cân bằng đúng phản ứng nổ TNT: C₇H₅N₃O₆ → 6CO + 1,5N₂ + 2,5H₂O + C? Không! H₂O chứa O nên tổng O = 6!"
+    ],
+    "hints": [
+      "Cân bằng bảo toàn O, H, N, C cho C₇H₅N₃O₆ → xCO + yH₂O + zN₂ + tC!"
+    ],
+    "solution": "Wait! Kiểm tra bảo toàn O: C₇H₅N₃O₆ có 6 nguyên tử O và 5 nguyên tử H ⇒ tạo 2,5H₂O (dùng 2,5 O), còn 3,5 O tạo 3,5CO, còn 3,5C và 1,5N₂ ⇒ tổng mol = 3,5 + 2,5 + 1,5 + 3,5 = 11 mol! (Nhân 2: 2C₇H₅N₃O₆ → 7CO + 5H₂O + 3N₂ + 7C, tổng 22 mol / 2 = 11 mol). Đáp số: 11."
+  },
+  {
+    "id": "b12-tn-28",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Thi Thử Lần 1 - THPT Trực Ninh, Ninh Bình (2025-2026)",
+    "stem": "Hòa tan I₂ vào nước được 500 mL dung dịch bão hòa (độ tan 0,3 g/L). Lấy 100 mL dung dịch này chiết với 20 mL dung môi hữu cơ X. Chuẩn độ lượng I₂ còn lại trong pha nước cần vừa đủ 3,15 mL Na₂S₂O₃ 0,01 M (I₂ + 2Na₂S₂O₃ → 2NaI + Na₂S₄O₆). Tính hệ số phân bố K_D = C_H / C_N (làm tròn đến hàng phần mười).",
+    "answer": "32.5",
+    "tolerance": 0.1,
+    "unit": "",
+    "traps": [
+      "Chú ý tỉ lệ chuẩn độ 1 I₂ : 2 Na₂S₂O₃ và thể tích hai pha khác nhau (20 mL vs 100 mL)."
+    ],
+    "hints": [
+      "Tính n(I₂ ban đầu) trong 100 mL, n(I₂ còn lại trong nước), suy ra n(I₂ trong 20 mL pha hữu cơ) rồi chia thể tích."
+    ],
+    "solution": "Trong 100 mL ban đầu: n(I₂) = 0,03 / 254 = 1,1811×10⁻⁴ mol.\nSau chiết, trong 100 mL nước: n(I₂ nước) = 0,5 × 3,15×10⁻³ × 0,01 = 1,575×10⁻⁵ mol ⇒ C_N = 1,575×10⁻⁴ M.\nTrong 20 mL pha hữu cơ: n(I₂ hc) = 1,1811×10⁻⁴ - 1,575×10⁻⁵ = 1,0236×10⁻⁴ mol ⇒ C_H = 1,0236×10⁻⁴ / 0,02 = 5,118×10⁻³ M.\n⇒ K_D = C_H / C_N = 32,495 ≈ 32,5."
+  }
+]

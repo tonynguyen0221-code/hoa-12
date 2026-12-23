@@ -7,18 +7,18 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Thực hiện phản ứng: $\\text{CaCO}_3(s) + 2\\text{HCl}(aq) \\rightarrow \\text{CaCl}_2(aq) + \\text{CO}_2(g) + \\text{H}_2\\text{O}(l)$ (*). Đồ thị thể tích $\\text{CO}_2$ theo thời gian cho như hình vẽ. Phát biểu nào sau đây đúng?",
+    "stem": "Thực hiện phản ứng sau:\nCaCO₃(s) + 2HCl(aq) → CaCl₂(aq) + CO₂(g) + H₂O(l) (*) Theo dõi thể tích CO₂ thoát ra theo thời gian, thu được đồ thị như hình bên (thể tích khí được đo ở áp suất khí quyển và nhiệt độ phòng). Trong các phát biểu sau, phát biểu nào đúng?",
     "options": [
-      "A. Lượng khí $\\text{CO}_2$ thoát ra tối đa là 15 mL.",
+      "A. Lượng khí CO₂ thoát ra tối đa là 15 mL.",
       "B. Tốc độ phản ứng (*) giảm trong khoảng thời gian từ 0 đến 90 giây.",
-      "C. Tốc độ trung bình của phản ứng tính theo $\\text{CO}_2$ trong thời gian từ 0 đến 75 giây là 0,33 mL/s.",
+      "C. Tốc độ trung bình của phản ứng tính theo CO₂ trong thời gian từ 0 đến 75 giây là 0,33 mL/s.",
       "D. Ở thời điểm 30 giây, tốc độ phản ứng (*) bằng 0."
     ],
     "answer": "C",
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Thể tích $\\text{CO}_2$ cực đại đạt 25 mL tại $t = 75\\text{ s}$ (từ 75 s đến 90 s phản ứng đã dừng, tốc độ bằng 0). Tốc độ trung bình từ 0 đến 75 s là $25/75 = 0,333 \\approx 0,33\\text{ mL/s}$. Chọn <b>C</b>.</p>",
+    "solution": "<p>Thể tích CO₂ cực đại đạt 25 mL tại t = 75 s (từ 75 s đến 90 s phản ứng đã dừng, tốc độ bằng 0). Tốc độ trung bình từ 0 đến 75 s là 25/75 = 0,333 ≈ 0,33 mL/s. Chọn <b>C</b>.</p>",
     "image": "images/hsg_lvt_q1.webp"
   },
   {
@@ -40,7 +40,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Alcohol bậc II dạng $\\text{CH}_3\\text{CH(OH)R}$ bị oxi hóa tạo methyl ketone $\\text{CH}_3\\text{COR}$ có phản ứng iodoform: gồm (2) propan-2-ol và (4) butan-2-ol. Chọn <b>A</b>.</p>",
+    "solution": "<p>Alcohol bậc II dạng CH₃CH(OH)R bị oxi hóa tạo methyl ketone CH₃COR có phản ứng iodoform: gồm (2) propan-2-ol và (4) butan-2-ol. Chọn <b>A</b>.</p>",
     "image": "images/hsg_lvt_q2.webp"
   },
   {
@@ -51,12 +51,12 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Trong dung dịch, glycine tồn tại ở dạng (I) $^+\\text{H}_3\\text{N}-\\text{CH}_2-\\text{COOH}$ (pH 2,0); dạng (II) $^+\\text{H}_3\\text{N}-\\text{CH}_2-\\text{COO}^-$ (pH 6,0); dạng (III) $\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COO}^-$ (pH 11,0). Phát biểu nào sau đây sai?",
+    "stem": "Glycine (H2NCH2COOH) là một amino acid rất cần thiết cho cơ thể, giúp thúc đẩy quá trình sinh tổng hợp creatine, góp phần trong sự hình thành collagen,... Trong dung dịch, tùy theo pH của môi trường mà dạng tồn tại của glycine có thể khác nhau. Với mỗi môi trường có giá trị pH bằng 2,0; 6,0; 11,0, coi glycine chỉ tồn tại ở dạng cho dưới đây:\npH 2,0 6,0 11,0 Dạng tồn tại\n+H3N-CH₂-COOH +H3N-CH₂-COO- H2N-CH₂-COO- Dạng (I) Dạng (II) Dạng (III) Phát biểu nào sau đây sai?",
     "options": [
       "A. Khi điện di ở pH = 11 thì dạng (III) di chuyển về phía cực âm.",
       "B. Khi điện di ở pH = 2 thì dạng (I) di chuyển về cực âm.",
       "C. Dạng (II) được gọi là dạng ion lưỡng cực.",
-      "D. Glycine tác dụng với NaOH tạo muối $\\text{H}_2\\text{NCH}_2\\text{COONa}$."
+      "D. Glycine tác dụng với NaOH tạo muối H₂NCH₂COONa."
     ],
     "answer": "A",
     "hints": [
@@ -93,7 +93,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho hợp chất X có công thức như hình vẽ. Xét các phát biểu:<br>(a) Công thức phân tử của X là $\\text{C}_8\\text{H}_{14}\\text{O}_5\\text{N}_2$.<br>(b) Hợp chất X có phản ứng màu biuret.<br>(c) Phân tử khối của X là 236.<br>(d) X được cấu tạo bởi ba loại $\\alpha$-amino acid khác nhau.<br>(e) Một phân tử X phản ứng tối đa với 2 mol NaOH trong dung dịch.<br>(f) Thủy phân hoàn toàn 4,36 g X bằng HCl dư thu được 6,18 g hỗn hợp muối.<br>Số phát biểu đúng là:",
+    "stem": "Cho hợp chất X có công thức như hình vẽ. Xét các phát biểu:<br>(a) Công thức phân tử của X là C₈H₁₄O₅N₂.<br>(b) Hợp chất X có phản ứng màu biuret.<br>(c) Phân tử khối của X là 236.<br>(d) X được cấu tạo bởi ba loại α-amino acid khác nhau.<br>(e) Một phân tử X phản ứng tối đa với 2 mol NaOH trong dung dịch.<br>(f) Thủy phân hoàn toàn 4,36 g X bằng HCl dư thu được 6,18 g hỗn hợp muối.<br>Số phát biểu đúng là:",
     "options": [
       "A. 3.",
       "B. 1.",
@@ -104,7 +104,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>X là dipeptide Glu-Ala ($\\text{C}_8\\text{H}_{14}\\text{O}_5\\text{N}_2, M = 218$). (a) Đúng; (b) Sai (dipeptide không có phản ứng màu biuret); (c) Sai ($M=218$); (d) Sai (2 loại: Glu và Ala); (e) Sai (tác dụng tối đa 3 mol NaOH); (f) Đúng ($n_X = 0,02 \\Rightarrow m_{\\text{muối}} = 4,36 + 0,02\\times 18 + 0,04\\times 36,5 = 6,18\\text{ g}$). Có 2 phát biểu đúng. Chọn <b>D</b>.</p>",
+    "solution": "<p>X là dipeptide Glu-Ala (C₈H₁₄O₅N₂, M = 218). (a) Đúng; (b) Sai (dipeptide không có phản ứng màu biuret); (c) Sai (M=218); (d) Sai (2 loại: Glu và Ala); (e) Sai (tác dụng tối đa 3 mol NaOH); (f) Đúng (nX = 0,02 \\Rightarrow mₘuối = 4,36 + 0,02× 18 + 0,04× 36,5 = 6,18 g). Có 2 phát biểu đúng. Chọn <b>D</b>.</p>",
     "image": "images/hsg_lvt_q5.webp"
   },
   {
@@ -115,12 +115,12 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Lactose (hình vẽ) là đường sữa tạo từ một phân tử glucose và một phân tử galactose. Phát biểu nào sau đây về lactose không đúng?",
+    "stem": "Lactose (có công thức cấu tạo ở hình bên), còn gọi là đường sữa, là một loại đường disaccharide được tạo thành từ một phân tử glucose và một phân tử galactose liên kết với nhau. Phát biểu nào sau đây về lactose không đúng?",
     "options": [
       "A. Thủy phân 1 phân tử lactose trong môi trường acid thu được 2 phân tử glucose.",
-      "B. Công thức phân tử của lactose là $\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$.",
+      "B. Công thức phân tử của lactose là C₁₂H₂₂O₁₁.",
       "C. Lactose phản ứng với thuốc thử Tollens khi đun nóng.",
-      "D. Ở nhiệt độ thường, dung dịch lactose hòa tan $\\text{Cu(OH)}_2/\\text{OH}^-$ tạo dung dịch màu xanh lam."
+      "D. Ở nhiệt độ thường, dung dịch lactose hòa tan Cu(OH)₂/OH⁻ tạo dung dịch màu xanh lam."
     ],
     "answer": "A",
     "hints": [
@@ -137,7 +137,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Hợp chất mạch hở X (chứa C, H, O; $M = 90$) tác dụng với Na dư cho $n_{\\text{H}_2} = n_X$ và tác dụng được với $\\text{NaHCO}_3$. Số công thức cấu tạo thỏa mãn của X là:",
+    "stem": "X là hợp chất mạch hở (chứa C, H, O) có phân tử khối bằng 90. Cho X tác dụng với Na dư thu được số mol H₂ bằng số mol X phản ứng. Mặt khác, X có khả năng phản ứng với NaHCO₃. Số công thức cấu tạo của X có thể là",
     "options": [
       "A. 4.",
       "B. 3.",
@@ -148,7 +148,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>X có nhóm $-\\text{COOH}$ và tổng 2 nhóm chức chứa H linh động. Các công thức: (1) $(\\text{COOH})_2$ ($M=90$, 1 CT); (2) $\\text{HO}-\\text{C}_2\\text{H}_4-\\text{COOH}$ ($M=90$, 2 CT: $\\text{CH}_3\\text{CH(OH)COOH}$ và $\\text{HOCH}_2\\text{CH}_2\\text{COOH}$). Tổng cộng có 3 công thức cấu tạo. Chọn <b>B</b>.</p>"
+    "solution": "<p>X có nhóm -COOH và tổng 2 nhóm chức chứa H linh động. Các công thức: (1) (COOH)₂ (M=90, 1 CT); (2) HO-C₂H₄-COOH (M=90, 2 CT: CH₃CH(OH)COOH và HOCH₂CH₂COOH). Tổng cộng có 3 công thức cấu tạo. Chọn <b>B</b>.</p>"
   },
   {
     "id": "lvt-q08",
@@ -158,7 +158,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Khi bị bỏng sulfuric acid, bước đầu tiên thực hiện để sơ cấp cứu là:",
+    "stem": "Sơ cấp cứu là cung cấp sự trợ giúp y tế ngay lập tức cho nạn nhân hoặc người bệnh cho đến khi họ nhận được sự chăm sóc bởi nhân viên y tế chuyên nghiệp. Khi bị bỏng sulfuric acid, bước đầu tiên thực hiện để sơ cấp cứu là",
     "options": [
       "A. cho dung dịch NaOH loãng vào vết bỏng.",
       "B. xoa kem, gel, dầu lên vết bỏng.",
@@ -179,7 +179,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Nấu nước bồ kết (chứa saponin) bằng cách đun sôi 20 quả bồ kết với 1 lít nước trong 30 phút thu được dung dịch màu nâu sẫm. Cho các phát biểu:<br>(1) Dung dịch thu được gọi là chất giặt rửa tự nhiên.<br>(2) Saponin tạo lớp bọt nhẹ tương tự xà phòng khi tiếp xúc với nước.<br>(3) Saponin dễ bị phân hủy bởi vi sinh vật nên không gây ô nhiễm môi trường.<br>(4) Saponin có cấu tạo gồm phần ưa nước nối với phần kị nước.<br>(5) Quy trình trên sử dụng phương pháp chiết lỏng – lỏng.<br>Số phát biểu đúng là:",
+    "stem": "Trong quả bồ kết có saponin. Chất này có tính chất giặt rửa. Cho 20 quả bồ kết vào nồi và thêm 1 lít nước, đun sôi nhỏ lửa khoảng 30 phút tới khi được dung dịch có màu nâu sẫm. Cho các phát biểu sau:\n(1) Dung dịch thu được có tính chất giặt rửa và được gọi là chất giặt rửa tự nhiên.\n(2) Khi tiếp xúc với nước, saponin tạo ra lớp bọt nhẹ tương tự xà phòng.\n(3) Saponin dễ bị phân hủy bởi vi sinh vật nên không gây ô nhiễm môi trường.\n(4) Saponin có cấu tạo gồm một phần ưa nước nối với một phần kị nước.\n(5) Quy trình chế tạo nước giặt rửa từ quả bồ kết, sử dụng phương pháp chiết lỏng – lỏng. Số phát biểu đúng là",
     "options": [
       "A. 4.",
       "B. 5.",
@@ -200,7 +200,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Xét mô hình điện phân dung dịch NaCl có màng ngăn và đồ thị độ tan của NaOH, NaCl (hình vẽ). Cho các phát biểu:<br>(a) Sản phẩm cơ bản của công nghiệp chlorine – kiềm là NaOH, $\\text{Cl}_2$ và $\\text{H}_2$.<br>(b) Khí X là chlorine và khí Y là hydrogen.<br>(c) Tại cực âm (anode) xảy ra quá trình khử $\\text{H}_2\\text{O}$ thành $\\text{H}_2$ và $\\text{OH}^-$.<br>(d) Nếu màng ngăn rò rỉ, $\\text{OH}^-$ khuếch tán sang anode phản ứng với $\\text{Cl}_2$ tạo $\\text{ClO}^-$ làm giảm hiệu suất.<br>(e) Cô đặc dung dịch sau điện phân, NaCl ít tan hơn kết tinh trước được tách ra, sau đó cô đặc và làm lạnh thu NaOH rắn.<br>(f) Ở $20^\\circ\\text{C}$, độ tan của NaOH lớn hơn độ tan của NaCl.<br>Số phát biểu đúng là:",
+    "stem": "Ngành công nghiệp chlorine – kiềm sản xuất chlorine (Cl₂) và sodium hydroxide (NaOH) bằng phương pháp điện phân dung dịch NaCl có màng ngăn. Mô hình thiết bị điện phân được thể hiện trong hình sau. Dung dịch NaCl được đưa vào từ anode và được duy trì ở mức cao hơn bên cathode giúp chất lỏng chảy từ trái sang phải, ngăn không cho dung dịch NaOH chảy sang ngăn anode. Mô hình điện phân dung dịch NaCl Độ tan của NaOH và NaCl Cho các phát biểu sau:\n(a) Sản phẩm cơ bản của công nghiệp chlorine – kiềm là sodium hydroxide, chlorine và hydrogen. (b) Khí X là chlorine và khí Y là hydrogen. (c) Tại cực âm (anode) xảy ra quá trình khử H₂O thành khí H₂ và OH-. (d) Nếu màng ngăn bị rò rỉ, ion OH- có thể khuếch tán sang anode, có phản ứng giữa Cl₂ và OH- tạo thành ClO- làm giảm hiệu suất của quá trình điều chế Cl₂ và NaOH. (e) Dung dịch sau điện phân có thành phần gồm NaOH và NaCl dư. Để thu được NaOH người ta cô đặc dung dịch sau điện phân, khi đó NaCl ít tan hơn so với NaOH nên kết tinh trước và được tách ra khỏi dung dịch. Sau đó, tiếp tục cô đặc dung dịch NaOH và làm lạnh để tách được NaOH rắn. (f) Ở 200C, độ tan của NaOH lớn hơn độ tan của NaCl. Số phát biểu đúng là",
     "options": [
       "A. 4.",
       "B. 3.",
@@ -211,7 +211,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>(a), (d), (e), (f) đúng. (b) Sai (Y bên anode là $\\text{Cl}_2$, X bên cathode là $\\text{H}_2$). (c) Sai (cực âm là cathode, không phải anode). Có 4 phát biểu đúng. Chọn <b>A</b>.</p>",
+    "solution": "<p>(a), (d), (e), (f) đúng. (b) Sai (Y bên anode là Cl₂, X bên cathode là H₂). (c) Sai (cực âm là cathode, không phải anode). Có 4 phát biểu đúng. Chọn <b>A</b>.</p>",
     "image": "images/hsg_lvt_q10.webp"
   },
   {
@@ -222,7 +222,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Kim loại Ca có cấu tạo mạng tinh thể lập phương tâm diện (hình vẽ). Số phối trí của một nguyên tử kim loại calcium là:",
+    "stem": "Trong tinh thể kim loại, dung lượng phối trí (số phối trí) của một nguyên tử kim loại là số nguyên tử kim loại gần nhất tiếp xúc trực tiếp với nguyên tử kim loại đó. Kim loại Ca có cấu tạo mạng tinh thể lập phương tâm diện (hình bên). Số phối trí của một nguyên tử kim loại calcium là",
     "options": [
       "A. 12.",
       "B. 4.",
@@ -244,7 +244,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Mỗi viên thuốc ritalin chứa 10 mg methylphenidate hydrochloride được điều chế từ ritalinic acid hydrochloride theo sơ đồ hình vẽ. Cho các phát biểu:<br>(a) Ritalinic acid hydrochloride có công thức phân tử $\\text{C}_{13}\\text{H}_{18}\\text{NO}_2\\text{Cl}$.<br>(b) Phản ứng tạo methylphenidate hydrochloride từ ritalinic acid hydrochloride là phản ứng ester hóa.<br>(c) 1 mol methylphenidate hydrochloride tác dụng tối đa với 1 mol NaOH.<br>(d) Để sản xuất 10 triệu hộp thuốc (30 viên/hộp) với hiệu suất 75% cần tối thiểu 3,60 tấn ritalinic acid hydrochloride.<br>Số phát biểu đúng là:",
+    "stem": "Thuốc ritalin là chất kích thích hệ thần kinh trung ương được sử dụng phổ biến trong điều trị rối loạn tăng động giảm chú ý và chứng rối loạn giấc ngủ. Mỗi viên thuốc ritalin chứa 10 mg methylphenidate hydrochloride được điều chế theo sơ đồ sau:\nRitalinic acid hydrochloride Methylphenidate hydrochloride Cho các phát biểu sau:\n(a) Ritalinic acid hydrochloride có công thức phân tử là C13H18NO2Cl. (b) Phản ứng tạo methylphenidate hydrochloride từ ritalinic acid hydrochloride là phản ứng ester hóa. (c) 1 mol methylphenidate hydrochloride tác dụng tối đa với 1 mol NaOH. (d) Để sản xuất 10 triệu hộp thuốc ritalin loại 30 viên/hộp với hiệu suất là 75% tính theo ritalinic acid hydrochloride thì cần dùng tối thiểu 3,60 tấn ritalinic acid hydrochloride. Số phát biểu đúng là",
     "options": [
       "A. 2.",
       "B. 4.",
@@ -255,7 +255,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>(a) Đúng ($\\text{C}_{13}\\text{H}_{18}\\text{NO}_2\\text{Cl}, M = 255,5$). (b) Đúng. (c) Sai: 1 mol methylphenidate hydrochloride tác dụng tối đa <b>2 mol NaOH</b> (1 mol trung hòa muối $-\\text{NH}_2\\text{Cl}$ và 1 mol thủy phân nhóm ester $-\\text{COOCH}_3$). (d) Sai: $m_{\\text{sp}} = 10^7\\times 30\\times 10\\text{ mg} = 3,0\\text{ tấn} \\Rightarrow m_{\\text{acid}} = \\dfrac{3,0}{269,5}\\times 255,5 \\div 0,75 = 3,79\\text{ tấn}$. Có 2 phát biểu đúng. Chọn <b>A</b>.</p>",
+    "solution": "<p>(a) Đúng (C₁₃H₁₈NO₂Cl, M = 255,5). (b) Đúng. (c) Sai: 1 mol methylphenidate hydrochloride tác dụng tối đa <b>2 mol NaOH</b> (1 mol trung hòa muối -NH₂Cl và 1 mol thủy phân nhóm ester -COOCH₃). (d) Sai: mₛₚ = 10⁷× 30× 10 mg = 3,0 tấn \\Rightarrow mₐcid = \\dfrac3,0269,5× 255,5 \\div 0,75 = 3,79 tấn. Có 2 phát biểu đúng. Chọn <b>A</b>.</p>",
     "image": "images/hsg_lvt_q12.webp"
   },
   {
@@ -266,7 +266,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho các chất: $\\text{C}_2\\text{H}_6, \\text{H}_2\\text{O}, \\text{NH}_3, \\text{HF}, \\text{HCl}, \\text{C}_2\\text{H}_5\\text{OH}$. Có bao nhiêu chất tạo được liên kết hydrogen giữa các phân tử cùng loại?",
+    "stem": "Cho các chất sau: C₂H₆, H₂O, NH₃, HF, HCl, C₂H₅OH. Có bao nhiêu chất trong các chất đã cho có thể tạo được liên kết hydrogen giữa các phân tử cùng loại với nhau?",
     "options": [
       "A. 4.",
       "B. 5.",
@@ -277,7 +277,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Gồm 4 chất: $\\text{H}_2\\text{O}, \\text{NH}_3, \\text{HF}, \\text{C}_2\\text{H}_5\\text{OH}$. Chọn <b>A</b>.</p>"
+    "solution": "<p>Gồm 4 chất: H₂O, NH₃, HF, C₂H₅OH. Chọn <b>A</b>.</p>"
   },
   {
     "id": "lvt-q14",
@@ -287,10 +287,10 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Nhận xét nào sau đây không đúng về linoleic acid (hình vẽ)?",
+    "stem": "Linoleic acid (có cấu tạo như hình dưới) là một trong những acid béo có lợi cho sức khỏe tim mạch ngăn ngừa các bệnh về tim, động mạch vành. O O H Nhận xét nào sau đây không đúng về linoleic acid?",
     "options": [
-      "A. Công thức phân tử của linoleic acid là $\\text{C}_{18}\\text{H}_{34}\\text{O}_2$.",
-      "B. Trong phân tử linoleic acid có ba liên kết $\\pi$.",
+      "A. Công thức phân tử của linoleic acid là C₁₈H₃₄O₂.",
+      "B. Trong phân tử linoleic acid có ba liên kết π.",
       "C. Linoleic acid thuộc loại omega-6.",
       "D. Linoleic acid có 18 nguyên tử carbon trong phân tử."
     ],
@@ -298,7 +298,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Linoleic acid có công thức $\\text{C}_{18}\\text{H}_{32}\\text{O}_2$ ($\\text{C}_{17}\\text{H}_{31}\\text{COOH}$), không phải $\\text{C}_{18}\\text{H}_{34}\\text{O}_2$ (oleic acid). Chọn <b>A</b>.</p>",
+    "solution": "<p>Linoleic acid có công thức C₁₈H₃₂O₂ (C₁₇H₃₁COOH), không phải C₁₈H₃₄O₂ (oleic acid). Chọn <b>A</b>.</p>",
     "image": "images/hsg_lvt_q14.webp"
   },
   {
@@ -309,7 +309,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho các kiểu xen phủ orbital: (a) xen phủ trục s–s, (b) xen phủ trục s–p, (c) xen phủ trục p–p, (d) xen phủ bên p–p. Biết $Z_H=1, Z_F=9, Z_S=16$. Sự tạo liên kết trong $\\text{H}_2\\text{S}$ và $\\text{F}_2$ tương ứng theo kiểu:",
+    "stem": "Cho các hình biểu diễn sự xen phủ orbital nguyên tử để tạo liên kết hóa học sau:\nBiết số hiệu các nguyên tử của H, F và S lần lượt là 1, 9 và 16. Sự tạo thành liên kết trong các phân tử H₂S và F₂ theo kiểu xen phủ tương ứng là",
     "options": [
       "A. (a) và (c).",
       "B. (c) và (d).",
@@ -320,7 +320,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>$\\text{H}_2\\text{S}$ tạo liên kết bằng xen phủ trục $1s-3p$ (b); $\\text{F}_2$ tạo liên kết bằng xen phủ trục $2p-2p$ (c). Chọn <b>C</b>.</p>"
+    "solution": "<p>H₂S tạo liên kết bằng xen phủ trục 1s-3p (b); F₂ tạo liên kết bằng xen phủ trục 2p-2p (c). Chọn <b>C</b>.</p>"
   },
   {
     "id": "lvt-q16",
@@ -330,7 +330,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Citric acid có trong nước chanh có cấu tạo như hình vẽ. Cho các nhận định:<br>(a) Citric acid là hợp chất hữu cơ tạp chức có công thức phân tử $\\text{C}_6\\text{H}_6\\text{O}_7$.<br>(b) Nước ép chanh tẩy được cặn $\\text{CaCO}_3$ trong ấm đun nước.<br>(c) Citric acid tác dụng với NaOH theo tỉ lệ mol 1 : 4.<br>(d) Nhỏ nước ép chanh vào cốc sữa thấy xuất hiện kết tủa.<br>(e) Thuốc sủi chứa citric acid và $\\text{NaHCO}_3$ khi pha vào nước sẽ sủi bọt khí.<br>Số nhận định đúng là:",
+    "stem": "Quả chanh được sử dụng làm thực phẩm trên khắp thế giới, chủ yếu dùng nước ép của nó. Nước ép chanh chứa khoảng 5% (khoảng 0,3 mol/lít) citric acid và có vị chua. Citric acid có công thức cấu tạo như hình bên:\nCho các nhận định sau:\n(a) Citric acid thuộc loại hợp chất hữu cơ tạp chức và có công thức phân tử là C6H6O7. (b) Nước ép chanh có thể tẩy được cặn trong ấm đun nước (cặn có thành phần chính là CaCO₃). (c) Citric acid tác dụng với NaOH theo tỉ lệ mol 1 : 4. (d) Nhỏ nước ép chanh vào cốc sữa thấy xuất hiện kết tủa. (e) Một loại thuốc uống có chứa citric acid và sodium hydrogencarbonate, khi pha thuốc này vào nước sẽ sủi bọt khí. Số nhận định đúng là",
     "options": [
       "A. 4.",
       "B. 5.",
@@ -341,7 +341,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>(a) Sai (CTPT là $\\text{C}_6\\text{H}_8\\text{O}_7$). (b) Đúng. (c) Sai (có 3 nhóm $-\\text{COOH}$ nên tỉ lệ 1 : 3; nhóm $-\\text{OH}$ alcohol không phản ứng NaOH). (d) Đúng (đông tụ protein sữa). (e) Đúng (sinh $\\text{CO}_2$). Có 3 nhận định đúng. Chọn <b>C</b>.</p>",
+    "solution": "<p>(a) Sai (CTPT là C₆H₈O₇). (b) Đúng. (c) Sai (có 3 nhóm -COOH nên tỉ lệ 1 : 3; nhóm -OH alcohol không phản ứng NaOH). (d) Đúng (đông tụ protein sữa). (e) Đúng (sinh CO₂). Có 3 nhận định đúng. Chọn <b>C</b>.</p>",
     "image": "images/hsg_lvt_q16.webp"
   },
   {
@@ -352,18 +352,18 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Một pin Galvani Cu – Ag được thiết lập ở điều kiện chuẩn (cầu muối chứa $\\text{NH}_4\\text{NO}_3$) như hình vẽ. Khi pin hoạt động, phát biểu nào sau đây đúng?",
+    "stem": "Một pin Galvani Cu – Ag được thiết lập ở điều kiện chuẩn (cầu muối chứa NH₄NO₃) như hình vẽ. Khi pin hoạt động, phát biểu nào sau đây đúng?",
     "options": [
-      "A. Giá trị ghi trên vôn kế là $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} - E^\\circ_{\\text{Ag}^+/\\text{Ag}}$.",
+      "A. Giá trị ghi trên vôn kế là E°Cu²⁺/Cu - E°Ag⁺/Ag.",
       "B. Dòng electron từ lá Ag chạy qua dây dẫn sang lá Cu.",
       "C. Cứ 0,08 g Cu tan ở cực âm có 0,135 g Ag bám lên cực dương.",
-      "D. Ion $\\text{NH}_4^+$ trong cầu muối di chuyển về cathode."
+      "D. Ion NH₄⁺ trong cầu muối di chuyển về cathode."
     ],
     "answer": "D",
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Cu là anode (cực âm), Ag là cathode (cực dương). A sai (phải là $E^\\circ_{\\text{Ag}^+/\\text{Ag}} - E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}}$); B sai (e đi từ Cu sang Ag); C sai ($m_{\\text{Ag}} = 0,08/64 \\times 2 \\times 108 = 0,27\\text{ g}$); <b>D đúng</b> (cation di chuyển về cathode để trung hòa điện tích). Chọn <b>D</b>.</p>",
+    "solution": "<p>Cu là anode (cực âm), Ag là cathode (cực dương). A sai (phải là E°Ag⁺/Ag - E°Cu²⁺/Cu); B sai (e đi từ Cu sang Ag); C sai (mAg = 0,08/64 × 2 × 108 = 0,27 g); <b>D đúng</b> (cation di chuyển về cathode để trung hòa điện tích). Chọn <b>D</b>.</p>",
     "image": "images/hsg_lvt_q17.webp"
   },
   {
@@ -374,7 +374,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho các phát biểu về thuốc muối dạ dày 'Nabica':<br>(a) Công thức hóa học của Nabica là $\\text{NaHCO}_3$.<br>(b) Khi uống từng lượng nhỏ cách quãng thì pH dịch vị dạ dày tăng lên.<br>(c) Khi uống Nabica sẽ sinh ra khí $\\text{CO}_2$.<br>(d) Để nâng pH của 10 mL dịch vị (coi chỉ chứa HCl) từ pH = 1 lên pH = 2 cần 0,0756 g Nabica nguyên chất.<br>(e) Trong công nghiệp, $\\text{NaHCO}_3$ được sản xuất bằng phương pháp Solvay.<br>Số phát biểu đúng là:",
+    "stem": "Thành phần dịch vị dạ dày gồm nước, enzyme và hydrochloric acid. Sự có mặt của hydrochloric acid làm cho pH của dịch vị trong khoảng từ 2 – 3. Khi độ acid trong dịch vị dạ dày tăng thì dễ bị ợ chua, ợ hơi, ói mửa, buồn nôn, loét dạ dày, tá tràng. Để làm giảm bớt lượng acid dư trong dịch vị dạ dày người ta thường uống thuốc muối dạ dày “Nabica” từng lượng nhỏ và cách quãng. Cho các phát biểu sau:\n(a) Công thức hoá học của thuốc muối “Nabica” là NaHCO₃. (b) Khi uống từng lượng nhỏ và cách quãng thuốc muối “Nabica” thì pH của dịch vị dạ dày tăng lên. (c) Khi uống thuốc muối “Nabica” thì sẽ sinh ra khí carbon dioxide. (d) Nếu có 10 mL dịch vị dạ dày và coi pH của dạ dày hoàn toàn do hydrochloric acid gây ra, để nâng\npH của dạ dày từ pH=1 lên pH=2 ta cần dùng hết 0,0756 gam thuốc muối Nabica (với giả thiết Nabica là nguyên chất). (e) Trong công nghiệp NaHCO₃ được sản xuất bằng phương pháp Solvay. Số phát biểu đúng là",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -385,7 +385,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Cả 5 phát biểu đều đúng. Kiểm tra (d): $n_{\\text{H}^+\\text{ giảm}} = 0,01\\times (0,1 - 0,01) = 9\\cdot 10^{-4}\\text{ mol} \\Rightarrow m_{\\text{NaHCO}_3} = 9\\cdot 10^{-4}\\times 84 = 0,0756\\text{ g}$. Chọn <b>A</b>.</p>"
+    "solution": "<p>Cả 5 phát biểu đều đúng. Kiểm tra (d): nH⁺ giảₘ = 0,01× (0,1 - 0,01) = 9· 10⁻⁴ mol \\Rightarrow mNₐHCO_₃ = 9· 10⁻⁴× 84 = 0,0756 g. Chọn <b>A</b>.</p>"
   },
   {
     "id": "lvt-q19",
@@ -395,7 +395,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Xét cân bằng: $2\\text{NO}(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{NO}_2(g)$, $\\Delta_r H^\\circ_{298} = -115\\text{ kJ}$. Cho các nhận định:<br>(a) Phản ứng thuận là phản ứng tỏa nhiệt.<br>(b) Tăng nhiệt độ cân bằng dịch theo chiều nghịch.<br>(c) Tăng áp suất hệ cân bằng dịch theo chiều nghịch.<br>(d) Hằng số cân bằng $K_C$ chỉ phụ thuộc vào nồng độ.<br>(e) Khi đạt cân bằng, các chất trong hệ không phản ứng với nhau.<br>(f) Tỉ khối hơi của hỗn hợp so với $\\text{H}_2$ ở $T_1, T_2$ là $x, y$. Nếu $T_1 > T_2$ thì $x < y$.<br>Số nhận định không đúng là:",
+    "stem": "Cho cân bằng hoá học sau: 2NO(g) + O₂(g)  2NO2(g);  r H 02 9 8 = − 1 1 5 k J Có các nhận định về cân bằng hóa học trên:\n(a) Phản ứng thuận là phản ứng tỏa nhiệt. (b) Nếu tăng nhiệt độ thì cân bằng trên chuyển dịch theo chiều nghịch. (c) Khi hệ đạt đến trạng thái cân bằng, nếu tăng áp suất hệ thì cân bằng sẽ chuyển dịch theo chiều nghịch. (d) Hằng số cân bằng (KC) của phản ứng trên chỉ phụ thuộc vào nồng độ. (e) Khi hệ đạt đến trạng thái cân bằng, các chất trong hệ không phản ứng với nhau. (f) Khi hệ đạt đến trạng thái cân bằng ở các nhiệt độ T1 và T2, tỉ khối hơi của hỗn hợp so với H₂ tương ứng có giá trị là x và y. Nếu T1 > T2 và giữ nguyên các yếu tố khác thì x < y. Số nhận định không đúng là",
     "options": [
       "A. 3.",
       "B. 5.",
@@ -406,7 +406,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Các nhận định <b>không đúng</b> là: (c) tăng áp suất dịch theo chiều thuận; (d) $K_C$ chỉ phụ thuộc nhiệt độ; (e) cân bằng hóa học là cân bằng động. Có 3 nhận định không đúng. Chọn <b>A</b>.</p>"
+    "solution": "<p>Các nhận định <b>không đúng</b> là: (c) tăng áp suất dịch theo chiều thuận; (d) KC chỉ phụ thuộc nhiệt độ; (e) cân bằng hóa học là cân bằng động. Có 3 nhận định không đúng. Chọn <b>A</b>.</p>"
   },
   {
     "id": "lvt-q20",
@@ -416,7 +416,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Độ tan của $\\text{MgSO}_4$ ở $20^\\circ\\text{C}$ và $60^\\circ\\text{C}$ lần lượt là 33,7 g và 54,6 g trong 100 g nước. Làm lạnh 200 g dung dịch $\\text{MgSO}_4$ bão hòa ở $60^\\circ\\text{C}$ xuống $20^\\circ\\text{C}$ tách ra 85,8 g tinh thể chất X. Tổng số nguyên tử trong 1 phân tử X là:",
+    "stem": "Độ tan của MgSO₄ theo nhiệt độ được cho trong bảng sau:\nNhiệt độ (0C) 20 40 60\nĐộ tan (gam/100 gam nước) 33,7 44,5 54,6 Làm lạnh 200 gam dung dịch MgSO₄ bão hoà ở 600C đến khi thu được dung dịch bão hòa ở 200C thì tách ra 85,8 gam (kết quả làm tròn đến hàng phần mười) tinh thể chất X. Tổng số nguyên tử có trong 1 phân tử chất X là",
     "options": [
       "A. 6.",
       "B. 18.",
@@ -427,7 +427,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Ở $60^\\circ\\text{C}$: $m_{\\text{MgSO}_4} = 200\\times\\dfrac{54,6}{154,6} = 70,634\\text{ g}$; $m_{\\text{H}_2\\text{O}} = 129,366\\text{ g}$. Đặt X là $\\text{MgSO}_4\\cdot n\\text{H}_2\\text{O}$: thử $n = 7$ ($M = 246$) $\\Rightarrow \\dfrac{70,634 - 85,8\\times 120/246}{129,366 - 85,8\\times 126/246}\\times 100 = 33,69 \\approx 33,7$. Vậy X là $\\text{MgSO}_4\\cdot 7\\text{H}_2\\text{O}$, có $1+1+4+21 = 27$ nguyên tử. Chọn <b>C</b>.</p>"
+    "solution": "<p>Ở 60°C: mMgSO_₄ = 200×\\dfrac54,6154,6 = 70,634 g; mH_₂O = 129,366 g. Đặt X là MgSO₄· nH₂O: thử n = 7 (M = 246) \\Rightarrow \\dfrac70,634 - 85,8× 120/246129,366 - 85,8× 126/246× 100 = 33,69 ≈ 33,7. Vậy X là MgSO₄· 7H₂O, có 1+1+4+21 = 27 nguyên tử. Chọn <b>C</b>.</p>"
   },
   {
     "id": "lvt-q21",
@@ -448,7 +448,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Chỉ có (1) $\\text{CH}_3\\text{COOH}$ và (3) $\\text{HCOOCH}_3$ đúng hóa trị. (2) N thiếu hóa trị (mới có 2 liên kết), (4) viết nhầm Cl có 4 liên kết. Chọn <b>B</b>.</p>",
+    "solution": "<p>Chỉ có (1) CH₃COOH và (3) HCOOCH₃ đúng hóa trị. (2) N thiếu hóa trị (mới có 2 liên kết), (4) viết nhầm Cl có 4 liên kết. Chọn <b>B</b>.</p>",
     "image": "images/hsg_lvt_q21.webp"
   },
   {
@@ -459,7 +459,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho 6 kí hiệu nhựa tái chế (1: PET, 2: HDPE, 3: PVC, 4: LDPE, 5: PP, 6: PS) như hình vẽ. Xét các phát biểu:<br>(a) Loại số 3 được điều chế bằng phương pháp trùng hợp.<br>(b) Trong 6 polymer trên, có 3 polymer chỉ chứa C, H.<br>(c) Cả 6 polymer đều được tổng hợp bằng phản ứng trùng hợp.<br>(d) Số 2 (HDPE) và số 4 (LDPE) đều là nhựa PE khác nhau về mật độ phân tử.<br>(e) Ba mũi tên tương ứng 3R: Reduce, Reuse, Recycle.<br>Số phát biểu đúng là:",
+    "stem": "Cho các vật liệu polymer thuộc loại chất dẻo mô tả như hình sau. Các polymer này có thể tái chế được, các kí hiệu này thường được in trên bao bì, vỏ hộp, đồ dùng,… để giúp nhận biết vật liệu polymer cũng như thuận lợi trong việc thu gom và tái chế. (a) Trong 6 polymer trên, loại số 3 được điều chế bằng phương pháp trùng hợp. (b) Trong 6 polymer trên, có 3 polymer trong thành phần chỉ chứa C, H. (c) Các polymer trên đều được tổng hợp từ phản ứng trùng hợp các monomer tương ứng. (d) Cả hai loại số 2 và số 4 đều có chung tính chất của nhựa PE chỉ khác nhau về mật độ phân tử vì vậy nhựa HDPE làm ống cấp thoát nước trong nghành công nghiệp nhẹ, nhựa LDPE làm bao bì, túi nylon, giấy đựng, túi xốp. (e) Ba mũi tên của các kí hiệu nhựa trên tương ứng thuật ngữ 3R bao gồm Reduce (tiết giảm), Reused (tái sử dụng) và Recycle (tái chế) nhằm hạn chế rác thải nói chung và chất dẻo nói riêng đã xuất hiện và thực hiện từ lâu trên thế giới. Số phát biểu đúng là",
     "options": [
       "A. 1.",
       "B. 4.",
@@ -481,7 +481,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "R là nguyên tố có phân lớp electron ngoài cùng là $3p^5$. Cho các phát biểu:<br>(1) Tổng số hạt mang điện trong nguyên tử R là 17.<br>(2) Số electron độc thân trong nguyên tử R là 3.<br>(3) Oxide cao nhất của R là $\\text{R}_2\\text{O}_7$.<br>(4) Dung dịch muối NaR tác dụng với $\\text{AgNO}_3$ sinh ra kết tủa.<br>(5) Đơn chất $\\text{R}_2$ có nhiều trong tự nhiên.<br>Số nhận xét đúng là:",
+    "stem": "R là nguyên tố có phân lớp electron ngoài cùng là 3p⁵. Cho các phát biểu:<br>(1) Tổng số hạt mang điện trong nguyên tử R là 17.<br>(2) Số electron độc thân trong nguyên tử R là 3.<br>(3) Oxide cao nhất của R là R₂O₇.<br>(4) Dung dịch muối NaR tác dụng với AgNO₃ sinh ra kết tủa.<br>(5) Đơn chất R₂ có nhiều trong tự nhiên.<br>Số nhận xét đúng là:",
     "options": [
       "A. 3.",
       "B. 4.",
@@ -492,7 +492,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>R là Cl ($Z=17$). (1) Sai (tổng hạt mang điện là $2Z = 34$). (2) Sai (1 e độc thân). (3) Đúng ($\\text{Cl}_2\\text{O}_7$). (4) Đúng (kết tủa AgCl). (5) Sai (trong tự nhiên Cl chỉ tồn tại dạng hợp chất). Có 2 nhận xét đúng. Chọn <b>D</b>.</p>"
+    "solution": "<p>R là Cl (Z=17). (1) Sai (tổng hạt mang điện là 2Z = 34). (2) Sai (1 e độc thân). (3) Đúng (Cl₂O₇). (4) Đúng (kết tủa AgCl). (5) Sai (trong tự nhiên Cl chỉ tồn tại dạng hợp chất). Có 2 nhận xét đúng. Chọn <b>D</b>.</p>"
   },
   {
     "id": "lvt-q24",
@@ -513,7 +513,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Mắt xích $-\\text{NH}-(\\text{CH}_2)_5-\\text{CO}-$ là tơ capron (nylon-6). Chọn <b>B</b>.</p>",
+    "solution": "<p>Mắt xích -NH-(CH₂)₅-CO- là tơ capron (nylon-6). Chọn <b>B</b>.</p>",
     "image": "images/hsg_lvt_q24.webp"
   },
   {
@@ -524,7 +524,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho dãy các ester: $\\text{HCOOC}_2\\text{H}_5$; $\\text{CH}_3\\text{COOCH}_3$; $(\\text{HCOO})_2\\text{C}_2\\text{H}_4$; $\\text{CH}_2=\\text{CHCOOCH}_3$; $\\text{C}_6\\text{H}_5\\text{COOCH}_2\\text{CH}_3$. Số ester no, đơn chức, mạch hở là:",
+    "stem": "Cho dãy các ester sau: HCOOC2H5; CH3COOCH3; (HCOO)2C2H4; CH₂=CHCOOCH3 và C6H5COOCH2CH3. Có bao nhiêu ester trong dãy thuộc loại ester no, đơn chức, mạch hở?",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -535,7 +535,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Gồm 2 ester: $\\text{HCOOC}_2\\text{H}_5$ và $\\text{CH}_3\\text{COOCH}_3$. Chọn <b>B</b>.</p>"
+    "solution": "<p>Gồm 2 ester: HCOOC₂H₅ và CH₃COOCH₃. Chọn <b>B</b>.</p>"
   },
   {
     "id": "lvt-q26",
@@ -545,7 +545,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Trong công thức cấu tạo dạng mạch vòng $\\alpha$-glucose, nhóm $-\\text{OH}$ hemiacetal là nhóm $-\\text{OH}$ gắn ở nguyên tử carbon số mấy?",
+    "stem": "Trong công thức cấu tạo dạng mạch vòng α-glucose, nhóm -OH hemiacetal là nhóm -OH gắn ở nguyên tử carbon số mấy?",
     "options": [
       "A. 2.",
       "B. 1.",
@@ -556,7 +556,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Nhóm $-\\text{OH}$ hemiacetal gắn vào nguyên tử carbon số 1 (C1). Chọn <b>B</b>.</p>"
+    "solution": "<p>Nhóm -OH hemiacetal gắn vào nguyên tử carbon số 1 (C1). Chọn <b>B</b>.</p>"
   },
   {
     "id": "lvt-q27",
@@ -566,7 +566,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Để cung cấp 17,2 kg N, 3,5 kg P và 8,3 kg K cho một thửa ruộng, người ta dùng đồng thời x kg phân NPK (16-16-8), y kg đạm urea (46% N) và z kg phân kali (60% $\\text{K}_2\\text{O}$). Tổng giá trị $(x + y + z)$ gần nhất với:",
+    "stem": "Phân bón là sản phẩm có chức năng cung cấp chất dinh dưỡng cho cây trồng hoặc có tác dụng cải tạo đất. Trong thực tiễn trồng trọt truyền thống ở Việt Nam, nông dân thường bón các loại phân ở dạng tan hoặc không tan theo từng thời kì sinh trưởng của cây trồng. Một số phân bón thông dụng ở Việt Nam gồm: phân đạm, phân lân, phân kali, phân hỗn hợp NPK, phân bón hữu cơ. Độ dinh dưỡng của một số loại phân bón được quy định như sau:\n- Độ dinh dưỡng của phân đạm được tính bằng %N có trong phân bón.\n- Độ dinh dưỡng của phân lân được tính bằng %P2O5 tương ứng với lượng P có trong phân bón.\n- Độ dinh dưỡng của phân kali được tính bằng %K₂O tương ứng với lượng K có trong phân bón. Một loại phân NPK có độ dinh dưỡng: 16%N, 16%P2O5, 8%K₂O. Để cung cấp 17,2 kg nitrogen, 3,5 kg phosphorus và 8,3 kg potassium cho một thửa ruộng, người ta sử dụng đồng thời x kg phân NPK (trên), y kg đạm urea (độ dinh dưỡng là 46%) và z kg phân kali (độ dinh dưỡng là 60%). Tổng giá trị (x + y + z) là",
     "options": [
       "A. 62,6.",
       "B. 77,2.",
@@ -577,7 +577,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Từ P: $0,16x\\cdot\\dfrac{62}{142} = 3,5 \\Rightarrow x = 50,10\\text{ kg}$. Từ N: $0,16x + 0,46y = 17,2 \\Rightarrow y = 19,96\\text{ kg}$. Từ K: $(0,08x + 0,60z)\\cdot\\dfrac{78}{94} = 8,3 \\Rightarrow z = 9,99\\text{ kg}$. Tổng $x+y+z = 80,05 \\approx 80,0$. Chọn <b>C</b>.</p>"
+    "solution": "<p>Từ P: 0,16x·\\dfrac62142 = 3,5 \\Rightarrow x = 50,10 kg. Từ N: 0,16x + 0,46y = 17,2 \\Rightarrow y = 19,96 kg. Từ K: (0,08x + 0,60z)·\\dfrac7894 = 8,3 \\Rightarrow z = 9,99 kg. Tổng x+y+z = 80,05 ≈ 80,0. Chọn <b>C</b>.</p>"
   },
   {
     "id": "lvt-q28",
@@ -587,7 +587,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho điện trở suất ($\\Omega\\cdot\\text{m}$) của 4 kim loại X, Y, Z, T (ứng với Ag, Al, Fe, Cu) lần lượt là $2,82\\cdot 10^{-8}$; $1,72\\cdot 10^{-8}$; $1,00\\cdot 10^{-7}$; $1,59\\cdot 10^{-8}$. Cho các phát biểu:<br>(1) Điện trở suất của Cu là $2,82\\cdot 10^{-8}\\ \\Omega\\cdot\\text{m}$.<br>(2) Kim loại T là Fe.<br>(3) Giá trị điện trở suất: $\\text{Fe} > \\text{Al} > \\text{Cu} > \\text{Ag}$.<br>(4) Đồng được dùng làm dây dẫn điện cao thế.<br>(5) Kim loại T dẫn điện tốt nhất trong 4 kim loại trên.<br>Số phát biểu đúng là:",
+    "stem": "Điện trở suất là đại lượng đặc trưng cho khả năng cản trở dòng điện của mỗi chất. Chất có điện trở suất càng lớn thì độ dẫn điện của chất đó càng kém. Cho 4 kim loại X, Y, Z, T ngẫu nhiên tương ứng với Ag, Al, Fe, Cu. Cho bảng giá trị điện trở của các kim loại như sau:\nKim loại X Y Z T Điện trở suất (Ωm) 2,82.10-8 1,72.10-8 1,00.10-7 1,59.10-8 Cho các phát biểu sau:\n(1) Điện trở suất của Cu là 2,82.10-8 Ωm.\n(2) Kim loại T là Fe.\n(3) Giá trị điện trở suất của Fe > Al > Cu > Ag.\n(4) Do có khả năng dẫn điện tốt nên đồng được sử dụng làm dây dẫn điện cao thế.\n(5) Kim loại T dẫn điện tốt nhất trong các kim loại X, Y, Z, T. Số phát biểu đúng là",
     "options": [
       "A. 4.",
       "B. 5.",
@@ -598,7 +598,7 @@
     "hints": [
       "Phân tích kỹ dữ kiện và kiểm tra từng nhận định."
     ],
-    "solution": "<p>Độ dẫn điện giảm dần: $\\text{Ag (T)} > \\text{Cu (Y)} > \\text{Al (X)} > \\text{Fe (Z)}$. Do đó (3) và (5) đúng; (1) sai, (2) sai, (4) sai (dây điện cao thế thường dùng nhôm do nhẹ và rẻ). Chọn <b>D</b>.</p>"
+    "solution": "<p>Độ dẫn điện giảm dần: Ag (T) > Cu (Y) > Al (X) > Fe (Z). Do đó (3) và (5) đúng; (1) sai, (2) sai, (4) sai (dây điện cao thế thường dùng nhôm do nhẹ và rẻ). Chọn <b>D</b>.</p>"
   },
   {
     "id": "lvt-q29",
@@ -608,7 +608,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho các phát biểu về ăn mòn điện hóa và bảo vệ công trình thép ngâm nước biển bằng cách gắn khối Al hoặc Zn:<br>(a) Các khối Al hoặc Zn bảo vệ thép theo phương pháp điện hóa.<br>(b) Khi thép bị ăn mòn điện hóa, sắt trong thép bị oxi hóa.<br>(c) Thép bị ăn mòn điện hóa mà không cần tiếp xúc với dung dịch chất điện li.<br>(d) Khi bảo vệ thép, Al hoặc Zn đóng vai trò cathode nên bị ăn mòn trước.<br>(e) Có thể dùng khối kim loại Na thay thế Al hoặc Zn.<br>Số phát biểu đúng là:",
+    "stem": "Các công trình bằng thép (hợp kim của Fe và C) dễ bị ăn mòn điện hóa khi tiếp xúc với nước biển. Một trong số các phương pháp bảo vệ các công trình bằng thép khỏi sự ăn mòn điện hóa là gắn các khối nhôm (aluminium, Al), kẽm (zinc, Zn) hoặc hợp kim của chúng vào phần chìm dưới nước biển của công trình đó. Cho các phát biểu sau về ăn mòn điện hóa và phương pháp bảo vệ đối với các công trình bằng thép nêu trên:\n(a) Các khối nhôm hoặc khối kẽm bảo vệ thép theo phương pháp điện hóa. (b) Khi thép bị ăn mòn điện hóa, sắt trong thép bị oxi hoá. (c) Thép bị ăn mòn điện hóa mà không cần tiếp xúc với dung dịch chất điện li. (d) Khi bảo vệ thép theo phương pháp điện hóa, nhôm hoặc kẽm đóng vai trò là cathode nên bị ăn mòn trước. (e) Có thể sử dụng khối kim loại natri (sodium, Na) thay thế cho các khối nhôm hoặc kẽm để bảo vệ các công trình bằng thép đó. Số phát biểu đúng là",
     "options": [
       "A. 4.",
       "B. 1.",
@@ -629,7 +629,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Chuẩn độ 10 mL dung dịch HCl 0,1 M bằng dung dịch NaOH chưa biết nồng độ (chỉ thị phenolphthalein). Cho các phát biểu:<br>(a) Phương pháp này xác định nồng độ dung dịch acid hoặc base chưa biết.<br>(b) Cần lặp lại ít nhất 3 lần và lấy giá trị trung bình.<br>(c) Nếu thể tích trung bình NaOH là 12,5 mL thì nồng độ NaOH là 0,08 M.<br>(d) Có thể mở khóa burette cho NaOH chảy nhanh xuống bình tam giác.<br>(e) Khi đọc vạch burette, mắt nhìn hướng từ trên xuống.<br>(f) Có thể thay dung dịch chuẩn HCl 0,1 M bằng $\\text{HNO}_3$ 0,1 M.<br>(g) Có thể đổi chỗ cho HCl vào burette và NaOH vào bình tam giác mà độ chính xác không đổi.<br>Số phát biểu đúng là:",
+    "stem": "Tiến hành chuẩn độ dung dịch NaOH chưa biết nồng độ (biết nồng độ trong khoảng gần 0,1M) bằng dung dịch chuẩn HCl 0,1M với chất chỉ thị phenolphthalein như sau:\n- Bước 1: Dùng pipette lấy 10 mL dung dịch HCl 0,1M cho vào bình tam giác, thêm 1 – 2 giọt phenolphthalein.\n- Bước 2: Cho dung dịch NaOH vào burette, điều chỉnh dung dịch trong burette về mức 0.\n- Bước 3: Mở khóa burette, nhỏ từng giọt dung dịch NaOH xuống bình tam giác (lắc đều trong quá trình chuẩn độ) cho đến khi dung dịch xuất hiện màu hồng nhạt (bền trong khoảng 20 giây) thì dừng chuẩn độ.\n- Bước 4: Ghi lại thể tích dung dịch NaOH đã dùng. Cho các phát biểu sau:\n(a) Phương pháp này để xác định nồng độ dung dịch base hoặc dung dịch acid chưa biết nồng độ. (b) Thí nghiệm cần lặp lại ít nhất 3 lần, lấy giá trị trung bình của các lần chuẩn độ. (c) Khi kết thúc chuẩn độ, thể tích (trung bình) dung dịch NaOH đã sử dụng là 12,5 mL thì nồng độ NaOH ban đầu là 0,08M. (d) Ở bước 3, có thể mở khóa burette, để dung dịch NaOH chảy nhanh xuống bình tam giác để quá trình chuẩn độ nhanh hơn. (e) Ở bước 4, đọc thể tích dung dịch NaOH trên vạch burette mắt nhìn hướng từ trên xuống. (f) Có thể thay dung dịch chuẩn HCl 0,1M bằng dung dịch HNO₃ 0,1M. (g) Ở bước 1 và bước 2 của thí nghiệm này, có thể cho dung dịch HCl vào burette và dung dịch NaOH vào bình tam giác, khi đó độ chính xác của quá trình chuẩn độ không thay đổi. Số phát biểu đúng là",
     "options": [
       "A. 3.",
       "B. 2.",
@@ -650,7 +650,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Nhựa trao đổi ion (cationite) có gốc $-\\text{SO}_3\\text{X}$ ($\\text{X}^+$ là $\\text{H}^+$ hoặc $\\text{Na}^+$) làm mềm nước cứng theo phản ứng: $\\text{M}^{2+} + 2\\text{RSO}_3\\text{X} \\rightarrow (\\text{RSO}_3)_2\\text{M} + 2\\text{X}^+$.",
+    "stem": "Phương pháp trao đổi ion để làm mềm nước cứng dựa trên sự thay thế các ion Mg2+ và Ca2+ trong nước cứng (kí hiệu chung là M2+) bằng các cation Na+, H+ có trong các gốc –SO3Na hoặc -SO3H được gắn vào trong nhựa trao đổi ion. Khi nước cứng đi qua nhựa, các ion Ca2+, Mg2+ sẽ được giữ lại và các ion H+, Na+ từ nhựa sẽ đi vào nước theo phản ứng:\nM2+ + 2-SO3X → (-SO₃)2M + 2X+ (X+ là H⁺ hoặc Na+).",
     "statements": [
       {
         "label": "a",
@@ -680,7 +680,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a), b) Đúng.</b> <b>c) Sai</b> (làm mềm được mọi loại nước cứng). <b>d) Đúng:</b> $n_{\\text{S}} = 500\\times 0,0805/32 = 1,2578\\text{ mol} \\Rightarrow x = 1,2578/2 = 0,6289 \\approx 0,63\\text{ mol}$.</p>"
+    "solution": "<p><b>a), b) Đúng.</b> <b>c) Sai</b> (làm mềm được mọi loại nước cứng). <b>d) Đúng:</b> nS = 500× 0,0805/32 = 1,2578 mol \\Rightarrow x = 1,2578/2 = 0,6289 ≈ 0,63 mol.</p>"
   },
   {
     "id": "lvt-tf02",
@@ -690,7 +690,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Điều chế benzoic acid từ 2,0 mL toluene ($D = 0,867\\text{ g/mL}$) qua 2 bước: (1) $+\\text{KMnO}_4\\text{ dư}, t^\\circ \\rightarrow \\text{C}_6\\text{H}_5\\text{COOK}$; (2) $+\\text{HCl dư} \\rightarrow \\text{C}_6\\text{H}_5\\text{COOH}$, thu được 1,40 g benzoic acid (hiệu suất h%).",
+    "stem": "Trong phòng thí nghiệm, benzoic acid được điều chế từ toluene theo sơ đồ gồm hai giai đoạn được đánh số (1) và (2) như sau:\nC H CH₃⎯+⎯KM⎯nO₄⎯ (aq⎯), t°⎯→C H COOK⎯+⎯HC⎯l(aq⎯)→C H COOH 6 5 (1) 6 5 (2) 6 5 Trong một thí nghiệm tổng hợp benzoic acid theo sơ đồ trên, từ 2,0 mL toluene (khối lượng riêng bằng 0,867 g. mL⁻¹) thu được 1,40 gam benzoic acid. Biết KMnO₄ và HCl được lấy dư. Hiệu suất của quá trình tổng hợp benzoic acid từ toluene là h%. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau:\nLiên kết O–H (alcohol) O–H (carboxylic acid) C=O (ester, carboxylic acid) Số sóng (cm⁻¹) 3650–3200 3300–2500 1780–1650",
     "statements": [
       {
         "label": "a",
@@ -720,7 +720,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Sai</b> (chất khử). <b>b) Đúng:</b> $n_{\\text{toluene}} = \\dfrac{2,0\\times 0,867}{92} = 0,01885\\text{ mol} \\Rightarrow h = \\dfrac{1,40}{0,01885\\times 122}\\times 100\\% = 60,88\\% \\approx 60,9\\%$. <b>c) Sai</b> (đặc trưng cho $\\text{C}=\\text{O}$). <b>d) Đúng</b> (nhận $\\text{H}^+$).</p>"
+    "solution": "<p><b>a) Sai</b> (chất khử). <b>b) Đúng:</b> nₜₒₗuₑₙₑ = \\dfrac2,0× 0,86792 = 0,01885 mol \\Rightarrow h = \\dfrac1,400,01885× 122× 100% = 60,88% ≈ 60,9%. <b>c) Sai</b> (đặc trưng cho C=O). <b>d) Đúng</b> (nhận H⁺).</p>"
   },
   {
     "id": "lvt-tf03",
@@ -730,7 +730,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Tách vàng bằng phương pháp cyanide: (1) $4\\text{Au} + 8\\text{KCN} + \\text{O}_2 + 2\\text{H}_2\\text{O} \\rightarrow 4\\text{K}[\\text{Au(CN)}_2] + 4\\text{KOH}$; (2) $\\text{Zn} + 2\\text{K}[\\text{Au(CN)}_2] \\rightarrow \\text{K}_2[\\text{Zn(CN)}_4] + 2\\text{Au}$.",
+    "stem": "Quặng vàng (Gold) tồn tại trong tự nhiên thường có hàm lượng vàng thấp. Phương pháp tách vàng phù hợp hiện nay là phương pháp cyanide. Theo phương pháp này, để thu hồi vàng từ quặng, người ta thường nghiền nhỏ quặng rồi hoà tan trong dung dịch KCN (potassium cyanide, rất độc) dòng không khí liên tục được thổi vào. Khi đó, vàng bị hoà tan tạo thành phức chất (các chất khác trong quặng không phản ứng với KCN):\n4Au(s) + 8KCN(aq) + O₂(g) + 2H2O(l) → 4K[Au(CN)2](aq) + 4KOH(aq) (1) Tiếp theo cho bột kẽm (zinc) đến dư vào dung dịch phức, thu được bột vàng (có lẫn một ít bột kẽm):\nZn(s) + 2K[Au(CN)2](aq) → K2[Zn(CN)4](aq)+ 2Au(s) (2)",
     "statements": [
       {
         "label": "a",
@@ -760,7 +760,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Đúng</b> (Zn tan trong HCl, Au không tan). <b>b) Sai:</b> $m_{\\text{KCN}} = \\dfrac{37,5}{197}\\times 2\\times 65 \\div 0,95 = 26,05\\text{ g}$. <b>c) Sai</b> (cyanide rất độc). <b>d) Sai</b> (thủy luyện).</p>"
+    "solution": "<p><b>a) Đúng</b> (Zn tan trong HCl, Au không tan). <b>b) Sai:</b> mKCN = \\dfrac37,5197× 2× 65 \\div 0,95 = 26,05 g. <b>c) Sai</b> (cyanide rất độc). <b>d) Sai</b> (thủy luyện).</p>"
   },
   {
     "id": "lvt-tf04",
@@ -770,7 +770,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Khảo sát khả năng phân hủy cellulose (2,03 g bông gòn) bởi men vi sinh trong 5 ngày ở các nhiệt độ khác nhau. Khối lượng bông còn lại: ở $25^\\circ\\text{C}$ (đối chứng 2,03 g; có men 1,21 g), $37^\\circ\\text{C}$ (2,03 g; 0,81 g), $45^\\circ\\text{C}$ (2,03 g; 0,92 g), $55^\\circ\\text{C}$ (2,03 g; 1,58 g).",
+    "stem": "Một nhóm học sinh tiến hành thí nghiệm khảo sát khả năng phân hủy cellulose (có trong bông gòn) bởi một loại men vi sinh ở các nhiệt độ khác nhau. Nhóm chuẩn bị các mẫu thí nghiệm, mỗi mẫu chứa 2,03 gam bông gòn và 5 mL men vi sinh, được ủ trong 5 ngày ở các nhiệt độ tương ứng: 25⁰C, 37⁰C, 45⁰C, 55⁰C. Các mẫu đối chứng được chuẩn bị tương tự nhưng không có men vi sinh. Sau khi kết thúc, phần bông còn lại được xử lý và cân, kết quả thu được như sau:",
     "statements": [
       {
         "label": "a",
@@ -800,7 +800,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a), c), d) Đúng.</b> <b>b) Sai:</b> ở $37^\\circ\\text{C}$ bông bị phân hủy nhiều nhất (còn 0,81 g), nên nhiệt độ tối ưu là $37^\\circ\\text{C}$.</p>"
+    "solution": "<p><b>a), c), d) Đúng.</b> <b>b) Sai:</b> ở 37°C bông bị phân hủy nhiều nhất (còn 0,81 g), nên nhiệt độ tối ưu là 37°C.</p>"
   },
   {
     "id": "lvt-tf05",
@@ -810,7 +810,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Đun nóng chitin với dung dịch NaOH 40–50% thu được chitosan (khi có ít nhất 50% số nhóm $-\\text{NHCOCH}_3$ chuyển thành $-\\text{NH}_2$, sơ đồ hình vẽ).",
+    "stem": "Chitin là một loại polymer thiên nhiên với trữ lượng rất lớn (đứng thứ hai sau cellulose). Trong tự nhiên, chitin tồn tại trong cả động vật và thực vật. Trong động vật, chitin là một thành phần cấu trúc quan trọng trong vỏ của một số động vật không xương sống như: giáp xác (tôm, cua,...), côn trùng, nhuyễn thể, giun tròn,... Đun nóng chitin với dung dịch NaOH 40 – 50%, thu được chitosan theo sơ đồ sau:\nBiết rằng, chỉ cần 50% số nhóm -NHCOCH3 trong chitin chuyển thành nhóm -NH2 thì sản phẩm sẽ được gọi là chitosan.",
     "statements": [
       {
         "label": "a",
@@ -840,7 +840,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Sai:</b> $n_{\\text{mắt xích}} = 193/203 = 0,9507\\text{ mol}$; mỗi nhóm $-\\text{NHCOCH}_3$ chuyển thành $-\\text{NH}_2$ giảm $42\\text{ g/mol} \\Rightarrow n_{\\text{pư}} = (193 - 167,4)/42 = 0,6095\\text{ mol} \\Rightarrow \\% = 64,1\\%$. <b>b) Sai</b> (giữ nguyên mạch). <b>c), d) Đúng.</b></p>",
+    "solution": "<p><b>a) Sai:</b> nₘắₜ ₓícₕ = 193/203 = 0,9507 mol; mỗi nhóm -NHCOCH₃ chuyển thành -NH₂ giảm 42 g/mol \\Rightarrow nₚư = (193 - 167,4)/42 = 0,6095 mol \\Rightarrow % = 64,1%. <b>b) Sai</b> (giữ nguyên mạch). <b>c), d) Đúng.</b></p>",
     "image": "images/hsg_lvt_tf5.webp"
   },
   {
@@ -851,7 +851,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Xét phản ứng: $\\text{SO}_2(g) + \\text{NO}_2(g) \\rightleftharpoons \\text{SO}_3(g) + \\text{NO}(g)$, $\\Delta_r H^\\circ_{298} = -41,8\\text{ kJ}$ (*).",
+    "stem": "Xét phản ứng: SO₂(g) + NO₂(g) ⇌ SO₃(g) + NO(g), Δᵣ H°₂₉₈ = -41,8 kJ (*).",
     "statements": [
       {
         "label": "a",
@@ -881,7 +881,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Sai</b> ($-229,1\\text{ kJ/mol}$). <b>b) Sai</b> (tỏa nhiệt). <b>c) Đúng:</b> $K_C = \\dfrac{3\\times 2}{4\\times 0,5} = 3$. Sau thêm $[\\text{NO}_2] = 2\\text{ M}$, giải $\\dfrac{(3+x)(2+x)}{(4-x)(2-x)} = 3 \\Rightarrow x = 0,8446 \\Rightarrow [\\text{NO}] = 2,84\\text{ M}$. <b>d) Sai</b> (NO là oxide trung tính).</p>"
+    "solution": "<p><b>a) Sai</b> (-229,1 kJ/mol). <b>b) Sai</b> (tỏa nhiệt). <b>c) Đúng:</b> KC = \\dfrac3× 24× 0,5 = 3. Sau thêm [NO₂] = 2 M, giải \\dfrac(3+x)(2+x)(4-x)(2-x) = 3 \\Rightarrow x = 0,8446 \\Rightarrow [NO] = 2,84 M. <b>d) Sai</b> (NO là oxide trung tính).</p>"
   },
   {
     "id": "lvt-tf07",
@@ -891,7 +891,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Khảo sát pin Zn–Cu ở $25^\\circ\\text{C}$ với $\\text{CuSO}_4$ 1 M cố định và $\\text{ZnSO}_4$ thay đổi từ 1 M; 0,5 M; 0,1 M; 0,05 M; 0,01 M thu được suất điện động lần lượt là 1,102; 1,109; 1,130; 1,138; 1,159 V (hình vẽ). Giả thuyết: 'Khi giảm nồng độ ion kim loại thì thế điện cực của kim loại cũng giảm'.",
+    "stem": "Một nhóm học sinh làm thí nghiệm để nghiên cứu sự phụ thuộc của thế điện cực vào nồng độ của ion kim loại. Giả thuyết mà nhóm học sinh đặt ra là: \"Khi giảm nồng độ ion kim loại trong dung dịch thì thế điện cực của kim loại cũng giảm\". Để kiểm chứng giả thuyết trên, nhóm học sinh tiến hành thí nghiệm như sau:\n‒ Bước 1: chuẩn bị 5 cốc chứa dung dịch CuSO₄ 1M; 5 cốc chứa dung dịch ZnSO₄ có nồng độ lần lượt là 1M; 0,5M; 0,1M; 0,05M; 0,01M; Các thanh điện cực Zn và Cu có kích thước như nhau; cầu muối; điện kế để đo sức điện động. ‒ Bước 2: Tiến hành lắp các dụng cụ theo sơ đồ như hình bên. ‒ Bước 3: Lần lượt thay các cốc chứa ZnSO₄ có nồng độ khác nhau, tiến hành đo sức điện động c ủa pin ở 250C. Kết quả thí nghiệm được học sinh ghi lại theo bảng sau:\nNồng độ ZnSO₄ 1M 0,5M 0,1M 0,05M 0,01M Sức điện động (Volt) 1,102 1,109 1,130 1,138 1,159",
     "statements": [
       {
         "label": "a",
@@ -921,7 +921,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a) Đúng:</b> $E_{\\text{Zn}^{2+}/\\text{Zn}} = 0,340 - 1,159 = -0,819\\text{ V}$. <b>b) Sai.</b> <b>c) Đúng.</b> <b>d) Sai</b> (giả thuyết đúng).</p>",
+    "solution": "<p><b>a) Đúng:</b> EZₙ²⁺/Zₙ = 0,340 - 1,159 = -0,819 V. <b>b) Sai.</b> <b>c) Đúng.</b> <b>d) Sai</b> (giả thuyết đúng).</p>",
     "image": "images/hsg_lvt_tf7.webp"
   },
   {
@@ -932,7 +932,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Alkane là hydrocarbon no, mạch hở có nhiều ứng dụng làm nhiên liệu, dung môi.",
+    "stem": "Alkane là những hydrocarbon no, mạch hở, trong phân tử chỉ chứa liên kết đơn. Alkane có nhiều ứng dụng quan trọng như sử dụng làm nhiên liệu, làm nguyên liệu, làm dung môi…",
     "statements": [
       {
         "label": "a",
@@ -962,7 +962,7 @@
     "hints": [
       "Đánh giá từng mệnh đề a, b, c, d dựa trên bản chất hóa học."
     ],
-    "solution": "<p><b>a), b) Đúng.</b> <b>c) Đúng:</b> isopentane có 9 H(I), 2 H(II), 1 H(III) $\\Rightarrow \\% = \\dfrac{1\\times 4,4}{9\\times 1 + 2\\times 3,3 + 1\\times 4,4}\\times 100\\% = 22\\%$. <b>d) Sai</b> (chỉ 2 sản phẩm).</p>"
+    "solution": "<p><b>a), b) Đúng.</b> <b>c) Đúng:</b> isopentane có 9 H(I), 2 H(II), 1 H(III) \\Rightarrow % = \\dfrac1× 4,49× 1 + 2× 3,3 + 1× 4,4× 100% = 22%. <b>d) Sai</b> (chỉ 2 sản phẩm).</p>"
   },
   {
     "id": "lvt-sa01",
@@ -972,7 +972,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Thiết bị đo nồng độ cồn breathalyzer dựa trên phản ứng: $\\text{C}_2\\text{H}_5\\text{OH} + \\text{K}_2\\text{Cr}_2\\text{O}_7 + \\text{H}_2\\text{SO}_4 \\rightarrow \\text{CH}_3\\text{COOH} + \\text{Cr}_2(\\text{SO}_4)_3 + \\text{K}_2\\text{SO}_4 + \\text{H}_2\\text{O}$ (*). Mức phạt xe máy: $\\le 0,25$ mg/L (2–3 triệu); $0,25-0,4$ mg/L (4–5 triệu); $> 0,4$ mg/L (6–8 triệu, tước GPLX 22–24 tháng). Cho các phát biểu:<br>(1) Người đi xe máy có nồng độ cồn 0,2 mg/L khí thở không bị xử phạt.<br>(2) Sau khi uống đồ uống có cồn, ethanol được hấp thụ qua hệ tiêu hóa.<br>(3) Tổng hệ số cân bằng tối giản của phản ứng (*) là 30.<br>(4) Thổi 26,25 mL khí thở làm phản ứng hết 0,056 mg $\\text{K}_2\\text{Cr}_2\\text{O}_7$ thì người lái xe máy bị phạt 6–8 triệu, tước GPLX 22–24 tháng.<br>(5) Trong phản ứng (*), $\\text{C}_2\\text{H}_5\\text{OH}$ là chất oxi hóa.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "stem": "Hiện nay người ta dùng thiết bị breathalyzer để đo nồng độ cồn trong khí thở của người tham gia giao thông. Khi có nồng độ cồn trong khí thở sẽ xảy ra phản ứng:\nC₂H₅OH + K₂Cr₂O₇ + H₂SO₄ → CH₃COOH + Cr2(SO₄)3 + K2SO4 + H₂O (*) Tùy thuộc vào lượng K₂Cr₂O₇ phản ứng, trên màn hình thiết bị sẽ xuất hiện số chỉ nồng độ cồn tương ứng. Người điều khiển xe máy có nồng độ cồn trong khí thở sẽ bị xử phạt theo khung sau đây (trích từ Nghị định 100/ 2019/ NĐ-CP sửa đổi tại Nghị định 123/2021/NĐ-CP):\nNồng độ cồn Mức tiền phạt Hình phạt bổ sung (mg/L khí thở) (VND) (tước giấy phép lái xe) ≤ 0,25 2 triệu – 3 triệu 10 – 12 tháng 0,25 đến 0,4 4 triệu – 5 triệu 16 – 18 tháng > 0,4 6 triệu – 8 triệu 22 – 24 tháng Cho các phát biểu sau:\n(1) Theo quy định trên người điều khiển xe máy có nồng độ cồn 0,2mg/L khí thở sẽ không bị xử phạt.\n(2) Sau khi uống đồ uống có cồn, ethanol sẽ được hấp thụ vào cơ thể thông qua hệ tiêu hóa.\n(3) Tổng hệ số các chất trong phương trình hóa học của phản ứng (*) (với hệ số là bộ số nguyên, tối giản) là 30.\n(4) Một mẫu khí thở của một người điều khiển xe máy tham gia giao thông có thể tích 26,25 mL được thổi vào thiết bị breathalyzer thì có 0,056 mg K₂Cr₂O₇ phản ứng (trong môi trường H₂SO₄). Người điều khiển xe máy đã vi phạm giao thông với mức tiền phạt (6 triệu - 8 triệu), tước giấy phép lái xe (22 - 24 tháng).\n(5) Trong phản ứng (*), C₂H₅OH là chất oxi hóa. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 234;...)",
     "answer": "24",
     "tolerance": 0,
     "unit": "",
@@ -980,7 +980,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
     ],
     "traps": [],
-    "solution": "<p>(1) Sai (vẫn bị phạt 2–3 triệu). (2) Đúng. (3) Sai: $3\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{K}_2\\text{Cr}_2\\text{O}_7 + 8\\text{H}_2\\text{SO}_4 \\rightarrow 3\\text{CH}_3\\text{COOH} + 2\\text{Cr}_2(\\text{SO}_4)_3 + 2\\text{K}_2\\text{SO}_4 + 11\\text{H}_2\\text{O}$ có tổng hệ số là <b>31</b>. (4) Đúng: $C = \\dfrac{1,5\\times 0,056/294\\times 46}{0,02625} = 0,501\\text{ mg/L} > 0,4$. (5) Sai (là chất khử). Đáp số: <b>24</b>.</p>"
+    "solution": "<p>(1) Sai (vẫn bị phạt 2–3 triệu). (2) Đúng. (3) Sai: 3C₂H₅OH + 2K₂Cr₂O₇ + 8H₂SO₄ → 3CH₃COOH + 2Cr₂(SO₄)₃ + 2K₂SO₄ + 11H₂O có tổng hệ số là <b>31</b>. (4) Đúng: C = \\dfrac1,5× 0,056/294× 460,02625 = 0,501 mg/L > 0,4. (5) Sai (là chất khử). Đáp số: <b>24</b>.</p>"
   },
   {
     "id": "lvt-sa02",
@@ -990,7 +990,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Nung nóng 20 g quặng malachite chứa $\\text{Cu(OH)}_2\\cdot\\text{CuCO}_3$ và tạp chất trơ. Hòa tan toàn bộ CuO thu được bằng dung dịch $\\text{H}_2\\text{SO}_4$ 20% vừa đủ rồi làm lạnh đến $10^\\circ\\text{C}$ thấy tách ra 24,6 g tinh thể $\\text{CuSO}_4\\cdot 5\\text{H}_2\\text{O}$. Biết độ tan của $\\text{CuSO}_4$ ở $10^\\circ\\text{C}$ là 17,4 g. Hàm lượng % của $\\text{Cu(OH)}_2\\cdot\\text{CuCO}_3$ trong quặng là bao nhiêu? (Làm tròn đến hàng phần mười).",
+    "stem": "Nung nóng 20 gam một mẫu quặng malachite có thành phần chính là Cu(OH)₂.CuCO3 (còn lại là tạp chất trơ) trong không khí. Hòa tan toàn bộ lượng CuO thu được bằng dung dịch H₂SO₄ 20% vừa đủ, sau đó làm lạnh dung dịch đến 10°C thì có 24,6 gam tinh thể CuSO₄.5H2O tách ra. Biết các phản ứng đều xảy ra hoàn toàn và độ tan của CuSO₄ ở 10°C là 17,4 gam. Hàm lượng phần trăm của Cu(OH)₂.CuCO3 có trong mẫu quặng bằng x%. Giá trị của x bằng bao nhiêu? (Kết quả làm tròn đến hàng phần mười)",
     "answer": "88.9",
     "tolerance": 0.1,
     "unit": "%",
@@ -998,7 +998,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
     ],
     "traps": [],
-    "solution": "<p>Đặt $n_{\\text{malachite}} = x \\Rightarrow n_{\\text{CuSO}_4} = 2x$ ($320x$ g); $m_{\\text{dd H}_2\\text{SO}_4\\ 20\\%} = 980x \\Rightarrow$ tổng $m_{\\text{H}_2\\text{O}} = 784x + 36x = 820x$ g.</p><p>Tinh thể tách ra: $n = 24,6/250 = 0,0984\\text{ mol}$ ($15,744\\text{ g CuSO}_4$ và $8,856\\text{ g H}_2\\text{O}$).</p><p>$\\dfrac{320x - 15,744}{820x - 8,856} = \\dfrac{17,4}{100} \\Rightarrow x = 0,0801\\text{ mol} \\Rightarrow \\% = \\dfrac{0,0801\\times 222}{20}\\times 100\\% = \\mathbf{88,9\\%}$.</p>"
+    "solution": "<p>Đặt nₘₐₗₐcₕiₜₑ = x \\Rightarrow nCuSO_₄ = 2x (320x g); mdd H_₂SO_₄ ₂₀% = 980x \\Rightarrow tổng mH_₂O = 784x + 36x = 820x g.</p><p>Tinh thể tách ra: n = 24,6/250 = 0,0984 mol (15,744 g CuSO₄ và 8,856 g H₂O).</p><p>\\dfrac320x - 15,744820x - 8,856 = \\dfrac17,4100 \\Rightarrow x = 0,0801 mol \\Rightarrow % = \\dfrac0,0801× 22220× 100% = \\mathbf88,9%.</p>"
   },
   {
     "id": "lvt-sa03",
@@ -1008,7 +1008,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Hòa tan 1,095 g quặng siderite ($\\text{FeCO}_3$) bằng $\\text{H}_2\\text{SO}_4$ loãng, lọc rồi định mức thành 100 mL. Lấy 10,00 mL dung dịch chuẩn độ bằng $\\text{KMnO}_4$ 0,015 M (trong $\\text{H}_2\\text{SO}_4$ loãng + $\\text{H}_3\\text{PO}_4$ ở $60^\\circ\\text{C}$) hết trung bình 10,06 mL. Phần trăm khối lượng Fe trong quặng là bao nhiêu? (Làm tròn đến hàng phần mười).",
+    "stem": "Hòa tan 1,095 g quặng siderite (FeCO₃) bằng H₂SO₄ loãng, lọc rồi định mức thành 100 mL. Lấy 10,00 mL dung dịch chuẩn độ bằng KMnO₄ 0,015 M (trong H₂SO₄ loãng + H₃PO₄ ở 60°C) hết trung bình 10,06 mL. Phần trăm khối lượng Fe trong quặng là bao nhiêu? (Làm tròn đến hàng phần mười).",
     "answer": "38.6",
     "tolerance": 0.1,
     "unit": "%",
@@ -1016,7 +1016,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
     ],
     "traps": [],
-    "solution": "<p>$n_{\\text{Fe}^{2+}\\text{ (100 mL)}} = 10\\times 5\\times 0,01006\\times 0,015 = 7,545\\cdot 10^{-3}\\text{ mol} \\Rightarrow \\%\\text{Fe} = \\dfrac{7,545\\cdot 10^{-3}\\times 56}{1,095}\\times 100\\% = \\mathbf{38,6\\%}$.</p>"
+    "solution": "<p>nFₑ²⁺ ₍₁₀₀ ₘL₎ = 10× 5× 0,01006× 0,015 = 7,545· 10⁻³ mol \\Rightarrow %Fe = \\dfrac7,545· 10⁻³× 561,095× 100% = \\mathbf38,6%.</p>"
   },
   {
     "id": "lvt-sa04",
@@ -1026,7 +1026,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Melamine được điều chế từ urea: $(\\text{NH}_2)_2\\text{CO} \\rightarrow \\text{HCNO} + \\text{NH}_3$; $6\\text{HCNO} \\rightarrow \\text{Melamine} + 3\\text{CO}_2$. Cho các phát biểu:<br>(1) Thành phần nguyên tố của melamine gồm C, H, O, N.<br>(2) Melamine có công thức phân tử $\\text{C}_3\\text{H}_6\\text{N}_6$.<br>(3) Melamine là một base hữu cơ.<br>(4) Melamine tác dụng với base trong máu tạo muối kết tủa gây sỏi thận.<br>(5) Điều chế 1 tấn melamine (hiệu suất 50%) cần 7,14 tấn urea.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "stem": "Melamine là một hợp chất hữu cơ có hàm lượng nitrogen cao, chính vì vậy mà thường được nhà sản xuất thêm vào sữa để làm tăng hàm lượng protein biểu kiến trong sữa. Tuy nhiên, melamine xâm nhập vào cơ thể lâu ngày sẽ dẫn đến tác hại về sinh sản, sỏi bàng quang hoặc suy thận và sỏi thận, có thể gây ung thư bàng quang. Bộ Y tế đã ban hành Quyết định 38/2008/QĐ-BYT về việc quy định mức giới hạn tối đa nhiễm chéo melamine trong thực phẩm, theo đó lượng melamine có trong các chế phẩm sữa cho trẻ em dưới 36 tháng tuổi không vượt quá 1mg/kg thực phẩm (tương đương với 1 ppm) Trong công nghiệm, melamine được điều chế từ phân đạm urea như sau theo quy trình sau:\n(*) (NH2)2CO → HCNO + NH₃ (**) 6HCNO → Melamine + 3CO2 Cho các phát biểu sau:\n(1) Thành phần nguyên tố có trong Melamine gồm C, H, O, N.\n(2) Melamine có công thức phân tử là C3H6N6.\n(3) Melamine là một base hữu cơ.\n(4) Melamine khi tác dụng với base trong máu tạo ra muối kết tủa là nguyên nhân gây sỏi ở thận và bàng quang.\n(5) Để điều chế 1 tấn melamine (hiệu suất 50%) cần 7,14 tấn urea. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 234;...)",
     "answer": "23",
     "tolerance": 0,
     "unit": "",
@@ -1034,7 +1034,7 @@
       "Kiểm tra đơn vị, hệ số cân bằng và làm tròn theo yêu cầu."
     ],
     "traps": [],
-    "solution": "<p>(1) Sai (chỉ gồm C, H, N). (2) Đúng ($\\text{C}_3\\text{H}_6\\text{N}_6, M=126$). (3) Đúng. (4) Sai (tạo phức kết tủa với cyanuric acid/acid uric, không phải với base). (5) Sai: $m_{\\text{urea}} = \\dfrac{1}{126}\\times 6\\times 60 \\div 0,5 = 5,71\\text{ tấn}$. Đáp số: <b>23</b>.</p>"
+    "solution": "<p>(1) Sai (chỉ gồm C, H, N). (2) Đúng (C₃H₆N₆, M=126). (3) Đúng. (4) Sai (tạo phức kết tủa với cyanuric acid/acid uric, không phải với base). (5) Sai: murₑₐ = \\dfrac1126× 6× 60 \\div 0,5 = 5,71 tấn. Đáp số: <b>23</b>.</p>"
   },
   {
     "id": "lvt-sa05",
@@ -1044,7 +1044,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Cho 6 phản ứng: (1) n-hexane $\\rightarrow$ benzene + $4\\text{H}_2$; (2) glucose $\\rightarrow 2\\text{C}_2\\text{H}_5\\text{OH} + 2\\text{CO}_2$; (3) tristearin + 3KOH $\\rightarrow$ muối + glycerol; (4) cellulose + $n\\text{H}_2\\text{O} \\rightarrow n$ glucose; (5) glucose $\\rightarrow 2\\text{CH}_3\\text{CH(OH)COOH}$; (6) $\\text{CH}_3\\text{CHO} + \\text{AgNO}_3/\\text{NH}_3 \\rightarrow$ Ag. Gán số thứ tự các phương trình theo đúng thứ tự tên gọi: xà phòng hóa, lên men lactic, reforming, tráng bạc.",
+    "stem": "Cho 6 phản ứng: (1) n-hexane → benzene + 4H₂; (2) glucose → 2C₂H₅OH + 2CO₂; (3) tristearin + 3KOH → muối + glycerol; (4) cellulose + nH₂O → n glucose; (5) glucose → 2CH₃CH(OH)COOH; (6) CH₃CHO + AgNO₃/NH₃ → Ag. Gán số thứ tự các phương trình theo đúng thứ tự tên gọi: xà phòng hóa, lên men lactic, reforming, tráng bạc.",
     "answer": "3516",
     "tolerance": 0,
     "unit": "",
@@ -1062,7 +1062,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề HSG THPT Lê Văn Thịnh Bắc Ninh 2025-2026",
-    "stem": "Chưng cất 100 mL cồn $30^\\circ$ có thêm đá bọt trong bộ dụng cụ như hình vẽ, thu phân đoạn $75-80^\\circ\\text{C}$. Cho các phát biểu:<br>(1) Phương pháp sử dụng là chưng cất ở áp suất thường.<br>(2) Sinh hàn có tác dụng ngưng tụ hơi thành chất lỏng.<br>(3) Ngoài chưng cất có thể dùng phương pháp kết tinh để tách ethyl alcohol.<br>(4) Chất lỏng thu được ở bình tam giác thành phần chỉ có ethyl alcohol.<br>(5) Đá bọt giúp tăng đối lưu, tránh sôi bùng trào lên khi đun nóng.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "stem": "Tiến hành thí nghiệm chưng cất ethyl alcohol theo các bước sau:\nBước 1: Cho khoảng 100 mL cồn 300 vào bình cầu 250 mL, thêm đá bọt vào bình cầu.\nBước 2: Lắp dụng cụ thí nghiệm như hình bên\nBước 3: Tiến hành chưng cất và thu lấy phân đoạn chất lỏng có nhiệt độ sôi khoảng 75 – 800C vào bình tam giác. Dùng ống đong đo thể tích chất lỏng chưng cất được. Cho các phát biểu sau:\n(1) Phương pháp sử dụng ở bước 3 của thí nghiệm trên là phương pháp chưng cất ở áp suất thường.\n(2) Sinh hàn có tác dụng để ngưng tụ hơi thành chất lỏng.\n(3) Ngoài phương pháp chưng cất để tách ethyl alcohol như trên ta còn có thể sử dụng phương pháp kết tinh.\n(4) Do nhiệt độ sôi của ethyl alcohol thấp hơn nước, vì vậy chất lỏng thu được ở bình tam giác thành phần chỉ có ethyl alcohol.\n(5) Đá bọt có vai trò làm tăng sự đối lưu của chất lỏng trong bình cầu, giúp cho chất lỏng trong bình cầu không trào lên khi đun nóng. Các phát biểu đúng gồm những phát biểu nào? (Liệt kê theo thứ tự từ nhỏ đến lớn, ví dụ 123; 234;...) Cán bộ coi thi không giải thích gì thêm.",
     "answer": "125",
     "tolerance": 0,
     "unit": "",
