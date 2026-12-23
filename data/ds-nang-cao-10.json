@@ -48,7 +48,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "Trong phòng thí nghiệm, để xác định nồng độ của một dung dịch KMnO₄ được pha sẵn, người ta sử dụng phương pháp chuẩn độ oxi hóa – khử với chất chuẩn là H2C2O4 0,1M. Phản ứng chuẩn độ diễn ra theo sơ đồ sau:\nH2C2O4 + KMnO₄ + H₂SO₄ → CO₂ + MnSO4 + K2SO4 + H₂O (1) Quy trình tiến hành chuẩn độ: Dùng pipette lấy 10,0 mL dung dịch H2C2O4 0,1 M cho vào bình tam giác, thêm khoảng 10,0 mL dung dịch H₂SO₄ 2M, đun nóng trên bếp điện đến 70 – 80°C (không đun sôi). Cho đầy dung dịch KMnO₄ cần xác định nồng độ (được pha sẵn) vào burete và điều chỉnh đến vạch số 0. Nhỏ từng giọt dung dịch KMnO₄ cần xác định ở trên vào bình tam giác đựng dung dịch H2C2O4 đã acid hóa, lắc đều dung dịch tới khi có màu hồng nhạt bền khoảng 20 giây. Đọc và ghi lại thể tích KMnO₄ trên burette.",
+    "stem": "Trong phòng thí nghiệm, để xác định nồng độ của một dung dịch KMnO₄ được pha sẵn, người ta sử dụng phương pháp chuẩn độ oxi hóa – khử với chất chuẩn là H₂C₂O₄ 0,1M. Phản ứng chuẩn độ diễn ra theo sơ đồ sau:\nH₂C₂O₄ + KMnO₄ + H₂SO₄ → CO₂ + MnSO₄ + K₂SO₄ + H₂O (1) Quy trình tiến hành chuẩn độ: Dùng pipette lấy 10,0 mL dung dịch H₂C₂O₄ 0,1 M cho vào bình tam giác, thêm khoảng 10,0 mL dung dịch H₂SO₄ 2M, đun nóng trên bếp điện đến 70 – 80°C (không đun sôi). Cho đầy dung dịch KMnO₄ cần xác định nồng độ (được pha sẵn) vào burete và điều chỉnh đến vạch số 0. Nhỏ từng giọt dung dịch KMnO₄ cần xác định ở trên vào bình tam giác đựng dung dịch H₂C₂O₄ đã acid hóa, lắc đều dung dịch tới khi có màu hồng nhạt bền khoảng 20 giây. Đọc và ghi lại thể tích KMnO₄ trên burette.",
     "statements": [
       {
         "label": "a",
@@ -78,7 +78,7 @@
     "hints": [
       "Cân bằng: 5H₂C₂O₄ + 2KMnO₄ + 3H₂SO₄ → 10CO₂ + 2MnSO₄ + K₂SO₄ + 8H₂O."
     ],
-    "solution": "<b>a) Đúng:</b> 5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2KMnO<sub>4</sub> + 3H<sub>2</sub>SO<sub>4</sub> → 10CO<sub>2</sub> + 2MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + 8H<sub>2</sub>O ⇒ tổng hệ số chất tham gia = 5 + 2 + 3 = <b>10</b>.<br><b>b) Sai:</b> Khi đang chuẩn độ, mỗi giọt KMnO<sub>4</sub> nhỏ xuống đều mất màu; điểm kết thúc là khi giọt KMnO<sub>4</sub> dư tạo <b>màu hồng nhạt bền ~20 giây</b>.<br><b>c) Đúng:</b> V<sub>tb</sub> = 13,233 mL ⇒ C<sub>KMnO4</sub> = (10,0 × 0,1 × 2/5) / 13,233 = <b>0,0302 M ≈ 0,03 M</b>.<br><b>d) Sai:</b> Không thay H<sub>2</sub>SO<sub>4</sub> bằng HCl vì MnO<sub>4</sub><sup>−</sup> oxi hóa được Cl<sup>−</sup> tạo khí Cl<sub>2</sub>."
+    "solution": "<b>a) Đúng:</b> 5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2KMnO<sub>4</sub> + 3H<sub>2</sub>SO<sub>4</sub> → 10CO<sub>2</sub> + 2MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + 8H<sub>2</sub>O ⇒ tổng hệ số chất tham gia = 5 + 2 + 3 = <b>10</b>.<br><b>b) Sai:</b> Khi đang chuẩn độ, mỗi giọt KMnO<sub>4</sub> nhỏ xuống đều mất màu; điểm kết thúc là khi giọt KMnO<sub>4</sub> dư tạo <b>màu hồng nhạt bền ~20 giây</b>.<br><b>c) Đúng:</b> V<sub>tb</sub> = 13,233 mL ⇒ C<sub>KMnO₄</sub> = (10,0 × 0,1 × 2/5) / 13,233 = <b>0,0302 M ≈ 0,03 M</b>.<br><b>d) Sai:</b> Không thay H<sub>2</sub>SO<sub>4</sub> bằng HCl vì MnO<sub>4</sub><sup>−</sup> oxi hóa được Cl<sup>−</sup> tạo khí Cl<sub>2</sub>."
   },
   {
     "id": "ds10_q4",
@@ -88,7 +88,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "Stilbene (kí hiệu là S) là hydrocarbon thơm có công thức phân tử C14H12, phân tử có 2 vòng benzene không có chung các nguyên tử carbon. Khi tác dụng với bromine trong nước, S tạo được hợp chất dibromo. Mỗi phát biểu sau là đúng hay sai về stilbene?",
+    "stem": "Stilbene (kí hiệu là S) là hydrocarbon thơm có công thức phân tử C₁₄H₁₂, phân tử có 2 vòng benzene không có chung các nguyên tử carbon. Khi tác dụng với bromine trong nước, S tạo được hợp chất dibromo. Mỗi phát biểu sau là đúng hay sai về stilbene?",
     "statements": [
       {
         "label": "a",
@@ -291,7 +291,7 @@
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q10.webp",
-    "stem": "Pin nhiên liệu hydrogen là một nguồn sản xuất điện sạch với hiệu suất cao. Pin hoạt động thông qua phản ứng điện hoá giữa nhiên liệu là hydrogen và chất oxi hoá là oxygen. Khi pin hoạt động, hydrogen có vai trò tương tự như kim loại mạnh hơn trong pin Galvani; ở cathode, oxygen nhận electron và kết hợp với ion H+ để tạo thành nước. Dòng electron di chuyển qua mạch ngoài tạo ra dòng điện, cung cấp năng lượng cho các thiết bị hoặc động cơ.",
+    "stem": "Pin nhiên liệu hydrogen là một nguồn sản xuất điện sạch với hiệu suất cao. Pin hoạt động thông qua phản ứng điện hoá giữa nhiên liệu là hydrogen và chất oxi hoá là oxygen. Khi pin hoạt động, hydrogen có vai trò tương tự như kim loại mạnh hơn trong pin Galvani; ở cathode, oxygen nhận electron và kết hợp với ion H⁺ để tạo thành nước. Dòng electron di chuyển qua mạch ngoài tạo ra dòng điện, cung cấp năng lượng cho các thiết bị hoặc động cơ.",
     "statements": [
       {
         "label": "a",
@@ -321,7 +321,7 @@
     "hints": [
       "n(H₂) = 432/2 = 216 mol → n_e(hữu ích) = 216 × 2 × 0,55 = 237,6 mol → t = n_e·F / I."
     ],
-    "solution": "<b>a) Đúng:</b> Phản ứng tổng trong pin nhiên liệu H<sub>2</sub>–O<sub>2</sub>.<br><b>b) Đúng:</b> Tại cathode (+), O<sub>2</sub> bị khử: O<sub>2</sub> + 4H<sup>+</sup> + 4e → 2H<sub>2</sub>O.<br><b>c) Đúng:</b> n<sub>H2</sub> = 432/2 = 216 mol ⇒ n<sub>e hữu ích</sub> = 216 × 2 × 55% = 237,6 mol ⇒ t = (237,6 × 96500) / (300 × 3600) = <b>21,23 giờ</b>.<br><b>d) Sai:</b> Giá thành cao là <b>nhược điểm</b> của pin nhiên liệu."
+    "solution": "<b>a) Đúng:</b> Phản ứng tổng trong pin nhiên liệu H<sub>2</sub>–O<sub>2</sub>.<br><b>b) Đúng:</b> Tại cathode (+), O<sub>2</sub> bị khử: O<sub>2</sub> + 4H<sup>+</sup> + 4e → 2H<sub>2</sub>O.<br><b>c) Đúng:</b> n<sub>H₂</sub> = 432/2 = 216 mol ⇒ n<sub>e hữu ích</sub> = 216 × 2 × 55% = 237,6 mol ⇒ t = (237,6 × 96500) / (300 × 3600) = <b>21,23 giờ</b>.<br><b>d) Sai:</b> Giá thành cao là <b>nhược điểm</b> của pin nhiên liệu."
   },
   {
     "id": "ds10_q11",
@@ -362,7 +362,7 @@
     "hints": [
       "So sánh E° để biết Zn chỉ phản ứng với Co²⁺, không phản ứng với Mn²⁺; và nhúng trực tiếp thì hóa năng thành nhiệt năng."
     ],
-    "solution": "<b>a) Đúng:</b> Nếu ghép thành pin Zn–Co thì E°<sub>pin</sub> = −0,28 − (−0,76) = <b>0,48 V</b>.<br><b>b) Sai:</b> Ở hình vẽ, Zn tiếp xúc trực tiếp với dung dịch trong một cốc (không có mạch ngoài) nên hóa năng chuyển chủ yếu thành <b>nhiệt năng</b>.<br><b>c) Sai:</b> Phản ứng Zn + Co<sup>2+</sup> → Zn<sup>2+</sup> + Co có tỉ lệ 1 : 1 nên tổng nồng độ ion trong dung dịch không đổi.<br><b>d) Sai:</b> Vì E°<sub>Mn<sup>2+</sup>/Mn</sub> (−1,18 V) &lt; E°<sub>Zn<sup>2+</sup>/Zn</sub> (−0,76 V) nên Zn không phản ứng với Mn<sup>2+</sup> mà chỉ phản ứng với Co<sup>2+</sup>."
+    "solution": "<b>a) Đúng:</b> Nếu ghép thành pin Zn–Co thì E°<sub>pin</sub> = −0,28 − (−0,76) = <b>0,48 V</b>.<br><b>b) Sai:</b> Ở hình vẽ, Zn tiếp xúc trực tiếp với dung dịch trong một cốc (không có mạch ngoài) nên hóa năng chuyển chủ yếu thành <b>nhiệt năng</b>.<br><b>c) Sai:</b> Phản ứng Zn + Co<sup>2+</sup> → Zn<sup>2+</sup> + Co có tỉ lệ 1: 1 nên tổng nồng độ ion trong dung dịch không đổi.<br><b>d) Sai:</b> Vì E°<sub>Mn<sup>2+</sup>/Mn</sub> (−1,18 V) &lt; E°<sub>Zn<sup>2+</sup>/Zn</sub> (−0,76 V) nên Zn không phản ứng với Mn<sup>2+</sup> mà chỉ phản ứng với Co<sup>2+</sup>."
   },
   {
     "id": "ds10_q12",
@@ -665,7 +665,7 @@
       },
       {
         "label": "b",
-        "text": "Từ 20 kg gạo nếp (chứa 48,6% tinh bột) với hiệu suất 80% (D<sub>C2H5OH</sub> = 0,8 g/mL) chưng cất được 18,4 lít rượu 30°.",
+        "text": "Từ 20 kg gạo nếp (chứa 48,6% tinh bột) với hiệu suất 80% (D<sub>C₂H₅OH</sub> = 0,8 g/mL) chưng cất được 18,4 lít rượu 30°.",
         "ans": true,
         "trap": ""
       },
@@ -735,7 +735,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "Đồng (Cu) có độ tinh khiết cao có khả năng dẫn điện tốt, bền về mặt hóa học nên được sử dụng rộng rãi trong các thiết bị điện tử. Đồng có độ tinh khiết cao có thể thu được từ đồng có độ tinh khiết thấp qua quá trình tinh luyện bằng phương pháp điện phân, trong đó:\n- Dung dịch chất điện li là dung dịch CuSO₄.\n- Cực dương làm bằng tấm đồng có độ tinh khiết thấp.\n- Cực âm làm bằng tấm đồng có độ tinh khiết cao. Hai điện cực của bình điện phân được áp đặt một thế điện cực sao cho tại cực dương chỉ xảy ra quá trình oxi hóa những chất có tính khử lớn hơn Cu hoặc Cu và cực âm chỉ xảy ra quá trình khử những chất có tính oxi hóa mạnh hơn Cu2+ hoặc Cu2+.",
+    "stem": "Đồng (Cu) có độ tinh khiết cao có khả năng dẫn điện tốt, bền về mặt hóa học nên được sử dụng rộng rãi trong các thiết bị điện tử. Đồng có độ tinh khiết cao có thể thu được từ đồng có độ tinh khiết thấp qua quá trình tinh luyện bằng phương pháp điện phân, trong đó:\n- Dung dịch chất điện li là dung dịch CuSO₄.\n- Cực dương làm bằng tấm đồng có độ tinh khiết thấp.\n- Cực âm làm bằng tấm đồng có độ tinh khiết cao. Hai điện cực của bình điện phân được áp đặt một thế điện cực sao cho tại cực dương chỉ xảy ra quá trình oxi hóa những chất có tính khử lớn hơn Cu hoặc Cu và cực âm chỉ xảy ra quá trình khử những chất có tính oxi hóa mạnh hơn Cu²⁺ hoặc Cu²⁺.",
     "statements": [
       {
         "label": "a",
@@ -857,7 +857,7 @@
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q31.webp",
-    "stem": "Melamine là một hợp chất hữu cơ có hàm lượng nitrogen cao, chính vì vậy mà thường được nhà sản xuất thêm vào sữa để làm tăng hàm lượng protein biểu kiến trong sữa. Tuy nhiên, melamine xâm nhập vào cơ thể lâu ngày sẽ dẫn đến tác hại về sinh sản, sỏi bàng quang hoặc suy thận và sỏi thận, có thể gây ung thư bàng quang. Bộ Y tế đã ban hành Quyết định 38/2008/QĐ-BYT về việc quy định mức giới hạn tối đa nhiễm chéo melamine trong thực phẩm, theo đó lượng melamine có trong các chế phẩm sữa cho trẻ em dưới 36 tháng tuổi không vượt quá 1mg/kg thực phẩm (tương đương với 1 ppm) Trong công nghiệm, melamine được điều chế từ phân đạm urea như sau theo quy trình sau:\n(1) (NH2)2CO → HCNO + NH₃\n(2) 6HCNO → Melamine + 3CO2",
+    "stem": "Melamine là một hợp chất hữu cơ có hàm lượng nitrogen cao, chính vì vậy mà thường được nhà sản xuất thêm vào sữa để làm tăng hàm lượng protein biểu kiến trong sữa. Tuy nhiên, melamine xâm nhập vào cơ thể lâu ngày sẽ dẫn đến tác hại về sinh sản, sỏi bàng quang hoặc suy thận và sỏi thận, có thể gây ung thư bàng quang. Bộ Y tế đã ban hành Quyết định 38/2008/QĐ-BYT về việc quy định mức giới hạn tối đa nhiễm chéo melamine trong thực phẩm, theo đó lượng melamine có trong các chế phẩm sữa cho trẻ em dưới 36 tháng tuổi không vượt quá 1mg/kg thực phẩm (tương đương với 1 ppm) Trong công nghiệm, melamine được điều chế từ phân đạm urea như sau theo quy trình sau:\n(1) (NH₂)₂CO → HCNO + NH₃\n(2) 6HCNO → Melamine + 3CO2",
     "statements": [
       {
         "label": "a",
@@ -925,7 +925,7 @@
       }
     ],
     "hints": [
-      "So sánh tỉ lệ mol H₂SO₄/Cu (1 : 1 ở cách 1 vs 2 : 1 ở cách 2) và tính khối lượng thuốc cho 2500 L."
+      "So sánh tỉ lệ mol H₂SO₄/Cu (1: 1 ở cách 1 vs 2: 1 ở cách 2) và tính khối lượng thuốc cho 2500 L."
     ],
     "solution": "<b>a) Đúng:</b> Cách 1 tốn 1 mol H<sub>2</sub>SO<sub>4</sub>/mol Cu, chỉ bằng một nửa so với cách 2 (2 mol H<sub>2</sub>SO<sub>4</sub>/mol Cu).<br><b>b) Đúng:</b> Cách 1 không thải ra khí độc SO<sub>2</sub> như cách 2.<br><b>c) Sai:</b> Trong (1), <b>O<sub>2</sub></b> là chất oxi hóa; H<sub>2</sub>SO<sub>4</sub> loãng chỉ tạo môi trường.<br><b>d) Sai:</b> V = 5 × 500 = 2500 L ⇒ m<sub>thuốc</sub> = (2500 / 8) × 25 = 7812,5 g = <b>7,8125 kg</b>."
   },
@@ -938,7 +938,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q33.webp",
-    "stem": "Acquy chì có cấu tạo như hình vẽ dưới đây:\nCực dương là thanh than chì (C) được phủ PbO2 và cực âm là tấm chì (Pb), cùng nhúng vào dung dịch H₂SO₄ nồng độ 28%. Quá trình phóng điện (xả điện) : diễn ra nếu giữa hai cực ắc quy có một thiết bị tiêu thụ điện năng, khi này quá trình phản ứng hóa học xảy ra như sau:\nPb(s) + PbO2(s) + 2H2SO4 (aq) → 2PbSO4(s) + 2H2O(l)\n- Quá trình này sẽ kết thúc khi PbO2 ở cực dương và Pb ở cực âm chuyển hoàn toàn thành PbSO4. Biết rằng PbSO4 sinh ra từ điện cực nào đều bám hết vào điện cực đó. Quá trình nạp điện cho bình ắc quy. Xảy ra quá trình sau\n- 2PbSO4 (s) + 2H2O (l) → Pb(s) + PbO2(s) + 2H2SO4 (aq)\n- Khi quá trình nạp kết thúc thì ắc quy trở lại trạng thái ban đầu.",
+    "stem": "Acquy chì có cấu tạo như hình vẽ dưới đây:\nCực dương là thanh than chì (C) được phủ PbO₂ và cực âm là tấm chì (Pb), cùng nhúng vào dung dịch H₂SO₄ nồng độ 28%. Quá trình phóng điện (xả điện): diễn ra nếu giữa hai cực ắc quy có một thiết bị tiêu thụ điện năng, khi này quá trình phản ứng hóa học xảy ra như sau:\nPb(s) + PbO₂(s) + 2H2SO4 (aq) → 2PbSO4(s) + 2H2O(l)\n- Quá trình này sẽ kết thúc khi PbO₂ ở cực dương và Pb ở cực âm chuyển hoàn toàn thành PbSO₄. Biết rằng PbSO₄ sinh ra từ điện cực nào đều bám hết vào điện cực đó. Quá trình nạp điện cho bình ắc quy. Xảy ra quá trình sau\n- 2PbSO4 (s) + 2H2O (l) → Pb(s) + PbO₂(s) + 2H2SO4 (aq)\n- Khi quá trình nạp kết thúc thì ắc quy trở lại trạng thái ban đầu.",
     "statements": [
       {
         "label": "a",
@@ -1048,7 +1048,7 @@
     "hints": [
       "5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O ⇒ n(Fe²⁺) = 5·n(KMnO₄)."
     ],
-    "solution": "<b>a) Đúng:</b> Trong môi trường acid H<sub>2</sub>SO<sub>4</sub>, MnO<sub>4</sub><sup>−</sup> bị khử về Mn<sup>2+</sup> không màu.<br><b>b) Sai:</b> HCl bị KMnO<sub>4</sub> oxi hóa tạo Cl<sub>2</sub>; HNO<sub>3</sub> lại oxi hóa Fe<sup>2+</sup> nên không thể thay H<sub>2</sub>SO<sub>4</sub>.<br><b>c) Đúng:</b> KMnO<sub>4</sub> tự làm chất chỉ thị.<br><b>d) Sai:</b> V<sub>tb</sub> = 16,0333 mL ⇒ n<sub>Fe2+ (trong 10 mL)</sub> = 5 × 0,0160333 × 0,023 = 0,0018438 mol ⇒ m<sub>Mohr (trong 100 mL)</sub> = 10 × 0,0018438 × 392 = 7,2278 g ⇒ % tinh khiết = 7,2278 / 7,237 × 100% = <b>99,87%</b>."
+    "solution": "<b>a) Đúng:</b> Trong môi trường acid H<sub>2</sub>SO<sub>4</sub>, MnO<sub>4</sub><sup>−</sup> bị khử về Mn<sup>2+</sup> không màu.<br><b>b) Sai:</b> HCl bị KMnO<sub>4</sub> oxi hóa tạo Cl<sub>2</sub>; HNO<sub>3</sub> lại oxi hóa Fe<sup>2+</sup> nên không thể thay H<sub>2</sub>SO<sub>4</sub>.<br><b>c) Đúng:</b> KMnO<sub>4</sub> tự làm chất chỉ thị.<br><b>d) Sai:</b> V<sub>tb</sub> = 16,0333 mL ⇒ n<sub>Fe²⁺ (trong 10 mL)</sub> = 5 × 0,0160333 × 0,023 = 0,0018438 mol ⇒ m<sub>Mohr (trong 100 mL)</sub> = 10 × 0,0018438 × 392 = 7,2278 g ⇒ % tinh khiết = 7,2278 / 7,237 × 100% = <b>99,87%</b>."
   },
   {
     "id": "ds10_q36",

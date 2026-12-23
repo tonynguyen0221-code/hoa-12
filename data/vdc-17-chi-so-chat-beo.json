@@ -79,7 +79,7 @@
       "Nhân 3 cho cả stearic acid (acid đơn chức chỉ tác dụng tỉ lệ 1:1 với KOH)."
     ],
     "hints": [
-      "M(C17H35COOH) = 284; M((C17H35COO)3C3H5) = 890.",
+      "M(C₁₇H₃₅COOH) = 284; M((C₁₇H₃₅COO)₃C₃H₅) = 890.",
       "n(KOH) = 0,0355/284 + 3 × 0,89/890."
     ],
     "solution": "<p>Trong 1 g chất béo:</p><p>• n<sub>stearic acid</sub> = 0,0355 / 284 = 1,25×10<sup>−4</sup> mol ⇒ cần 1,25×10<sup>−4</sup> mol KOH.</p><p>• n<sub>tristearin</sub> = 0,89 / 890 = 10<sup>−3</sup> mol ⇒ cần 3×10<sup>−3</sup> mol KOH.</p><p>Tổng n<sub>KOH</sub> = 3,125×10<sup>−3</sup> mol ⇒ Chỉ số xà phòng hóa = 3,125×10<sup>−3</sup> × 56 × 1000 = <b>175</b>.</p>"
@@ -101,9 +101,9 @@
       "Tính nhầm n(glycerol) = n(NaOH tổng)/3 mà không trừ n(NaOH trung hòa acid)."
     ],
     "hints": [
-      "n(acid béo tự do) = (100 000 × 7×10^-3) / 56 = 12,5 mol = n(H2O).",
+      "n(acid béo tự do) = (100 000 × 7×10^-3) / 56 = 12,5 mol = n(H₂O).",
       "n(NaOH tổng) = 14 100 / 40 = 352,5 mol ⇒ n(glycerol) = (352,5 − 12,5)/3 = 340/3 mol.",
-      "Áp dụng bảo toàn khối lượng: m(muối) = m(chất béo) + m(NaOH) − m(H2O) − m(glycerol)."
+      "Áp dụng bảo toàn khối lượng: m(muối) = m(chất béo) + m(NaOH) − m(H₂O) − m(glycerol)."
     ],
     "solution": "<p><b>Bước 1:</b> n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (100×10<sup>3</sup> × 7×10<sup>−3</sup>) / 56 = 12,5 mol.</p><p><b>Bước 2:</b> n<sub>NaOH</sub> = 14 100 / 40 = 352,5 mol ⇒ n<sub>NaOH (ester)</sub> = 352,5 − 12,5 = 340 mol ⇒ n<sub>glycerol</sub> = 340/3 mol.</p><p><b>Bước 3:</b> Bảo toàn khối lượng:</p><p>m<sub>muối</sub> = 100 000 + 14 100 − 12,5×18 − (340/3)×92 = 103 448,33 g ≈ <b>103448 g</b>.</p>"
   },
@@ -121,11 +121,11 @@
     "unit": "kg",
     "traps": [
       "Quên trừ lượng NaOH dư (0,05 mol = 2 g) trước khi bảo toàn khối lượng.",
-      "Quên trừ khối lượng nước (n(H2O) = n(acid tự do) = 1,25 mol)."
+      "Quên trừ khối lượng nước (n(H₂O) = n(acid tự do) = 1,25 mol)."
     ],
     "hints": [
-      "Bảo toàn khối lượng: m(chất béo) + m(NaOH pư) = m(muối) + m(glycerol) + m(H2O).",
-      "n(NaOH pư) = 1420/40 − 0,05 = 35,45 mol; n(H2O) = 10×7 / 56 = 1,25 mol."
+      "Bảo toàn khối lượng: m(chất béo) + m(NaOH pư) = m(muối) + m(glycerol) + m(H₂O).",
+      "n(NaOH pư) = 1420/40 − 0,05 = 35,45 mol; n(H₂O) = 10×7 / 56 = 1,25 mol."
     ],
     "solution": "<p><b>Bước 1:</b> n<sub>NaOH ban đầu</sub> = 1420 / 40 = 35,5 mol; n<sub>NaOH dư</sub> = n<sub>HCl</sub> = 0,05 × 1 = 0,05 mol ⇒ n<sub>NaOH pư</sub> = 35,45 mol (m = 1,418 kg).</p><p><b>Bước 2:</b> n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (10 000 × 7×10<sup>−3</sup>) / 56 = 1,25 mol ⇒ m<sub>H<sub>2</sub>O</sub> = 1,25 × 18 = 22,5 g = 0,0225 kg.</p><p><b>Bước 3:</b> Bảo toàn khối lượng:</p><p>m<sub>glycerol</sub> + m<sub>xà phòng</sub> = 10 + 1,418 − 0,0225 = 11,3955 kg ≈ <b>11,40 kg</b>.</p>"
   },
@@ -166,7 +166,7 @@
       "Quên lập ẩn n(NaOH) = x rồi biểu diễn n(glycerol) = (x − 0,025)/3."
     ],
     "hints": [
-      "n(acid tự do) = n(H2O) = 200 × 0,007 / 56 = 0,025 mol.",
+      "n(acid tự do) = n(H₂O) = 200 × 0,007 / 56 = 0,025 mol.",
       "Đặt n(NaOH) = x ⇒ 200 + 40x = 207,55 + 0,025×18 + ((x − 0,025)/3)×92."
     ],
     "solution": "<p>n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (200 × 7×10<sup>−3</sup>) / 56 = 0,025 mol.</p><p>Đặt n<sub>NaOH</sub> = x mol ⇒ n<sub>glycerol</sub> = (x − 0,025) / 3 mol.</p><p>Bảo toàn khối lượng: 200 + 40x = 207,55 + 0,025×18 + 92(x − 0,025)/3 ⇒ (28/3)x = 21,7/3 ⇒ x = 0,775 mol.</p><p>m<sub>NaOH</sub> = 0,775 × 40 = <b>31 g</b>.</p>"
@@ -205,12 +205,12 @@
     "tolerance": 2,
     "unit": "g",
     "traps": [
-      "Quên tính lượng nước sinh ra từ acid béo tự do (n(H2O) = n(NaOH) − 3·n(glycerol)).",
+      "Quên tính lượng nước sinh ra từ acid béo tự do (n(H₂O) = n(NaOH) − 3·n(glycerol)).",
       "Nhân 0,72 thay vì chia 0,72 khi tính khối lượng xà phòng từ khối lượng muối."
     ],
     "hints": [
       "n(NaOH) = 260/40 = 6,5 mol; n(glycerol) = 184/92 = 2 mol.",
-      "n(acid tự do) = 6,5 − 3×2 = 0,5 mol = n(H2O).",
+      "n(acid tự do) = 6,5 − 3×2 = 0,5 mol = n(H₂O).",
       "m(muối) = 2145 + 260 − 184 − 0,5×18 = 2212 g ⇒ m(xà phòng) = 2212 / 0,72."
     ],
     "solution": "<p><b>Bước 1:</b> n<sub>NaOH</sub> = 260 / 40 = 6,5 mol; n<sub>glycerol</sub> = 184 / 92 = 2 mol.</p><p>n<sub>NaOH (acid)</sub> = n<sub>H<sub>2</sub>O</sub> = 6,5 − 3×2 = 0,5 mol.</p><p><b>Bước 2:</b> Bảo toàn khối lượng: m<sub>muối</sub> = 2145 + 260 − 184 − 0,5×18 = 2212 g.</p><p><b>Bước 3:</b> Khối lượng xà phòng (72% muối): m<sub>xà phòng</sub> = 2212 / 0,72 = 3072,22 g ≈ <b>3072 g</b>.</p>"
@@ -232,7 +232,7 @@
     ],
     "hints": [
       "m(muối) = 8677 × 120 × 0,72 = 749,6928 kg; n(NaOH) = 140 000 / 40 = 3500 mol.",
-      "Gọi khối lượng chất béo nguyên chất đã phản ứng là m (kg): n(H2O) = 0,125m (mol); n(glycerol) = (3500 − 0,125m)/3.",
+      "Gọi khối lượng chất béo nguyên chất đã phản ứng là m (kg): n(H₂O) = 0,125m (mol); n(glycerol) = (3500 − 0,125m)/3.",
       "Bảo toàn khối lượng tìm m, sau đó chia cho (0,70 × 0,95) rồi đổi sang tấn."
     ],
     "solution": "<p><b>Bước 1:</b> Khối lượng muối tạo thành: m<sub>muối</sub> = 8677 × 120 × 0,72 = 749 692,8 g = 749,6928 kg.</p><p>Số mol NaOH phản ứng: n<sub>NaOH</sub> = 140 000 / 40 = 3500 mol.</p><p><b>Bước 2:</b> Đặt m (kg) là khối lượng chất béo nguyên chất đã phản ứng:</p><p>n<sub>H<sub>2</sub>O</sub> = 1000m × 0,007 / 56 = 0,125m mol; n<sub>glycerol</sub> = (3500 − 0,125m) / 3 mol.</p><p>Bảo toàn khối lượng (theo gam): 1000m + 140 000 = 749 692,8 + 18(0,125m) + 92(3500 − 0,125m)/3 ⇒ m ≈ 715,89 kg.</p><p><b>Bước 3:</b> Do hiệu suất 70% và chất béo chứa 5% tạp chất (95% nguyên chất):</p><p>m<sub>nguyên liệu</sub> = 715,89 / (0,70 × 0,95) ≈ 1076,5 kg ≈ <b>1,1 tấn</b>.</p>"
@@ -250,11 +250,11 @@
     "tolerance": 0.5,
     "unit": "kg",
     "traps": [
-      "Quên chia tỉ lệ 3 khi tính n(tristearin) từ n(C17H35COONa).",
+      "Quên chia tỉ lệ 3 khi tính n(tristearin) từ n(C₁₇H₃₅COONa).",
       "Quên chia cho hàm lượng 89% tristearin trong chất béo."
     ],
     "hints": [
-      "m(C17H35COONa) = 5000 × 100 × 0,7344 = 367 200 g ⇒ n = 1200 mol (M = 306).",
+      "m(C₁₇H₃₅COONa) = 5000 × 100 × 0,7344 = 367 200 g ⇒ n = 1200 mol (M = 306).",
       "n(tristearin) = 1200 / 3 = 400 mol ⇒ m(tristearin) = 356 kg ⇒ x = 356 / 0,89."
     ],
     "solution": "<p><b>Bước 1:</b> Khối lượng và số mol sodium stearate (C<sub>17</sub>H<sub>35</sub>COONa, M = 306):</p><p>m<sub>muối</sub> = 5000 × 100 × 73,44% = 367 200 g ⇒ n<sub>muối</sub> = 367 200 / 306 = 1200 mol.</p><p><b>Bước 2:</b> (C<sub>17</sub>H<sub>35</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub> → 3C<sub>17</sub>H<sub>35</sub>COONa ⇒ n<sub>tristearin</sub> = 1200 / 3 = 400 mol.</p><p>m<sub>tristearin</sub> = 400 × 890 = 356 000 g = 356 kg ⇒ x = 356 / 0,89 = <b>400 kg</b>.</p>"

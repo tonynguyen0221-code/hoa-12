@@ -68,7 +68,7 @@
       "Nhầm dung lượng phối trí của ethylenediamine (en) bằng 1 thay vì 2."
     ],
     "hints": [
-      "Ethylenediamine (H2N-CH2-CH2-NH2) là phối tử hai càng nên [Cr(en)3]3+ có số phối trí 3 × 2 = 6."
+      "Ethylenediamine (H₂N-CH2-CH2-NH₂) là phối tử hai càng nên [Cr(en)3]3+ có số phối trí 3 × 2 = 6."
     ],
     "solution": "• <b>(1) Đúng:</b> Cr³⁺, Ti³⁺, Co³⁺ đều có số oxi hóa +3 và là kim loại chuyển tiếp dãy thứ nhất.<br>• <b>(2) Sai:</b> Phối tử en (H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>) có 2 nguyên tử N cho cặp e nên có dung lượng phối trí bằng <b>2</b> (phối tử 2 càng), không phải 1.<br>• <b>(3) Đúng:</b> Cả 3 phức đều có số phối trí bằng 6 (3×2 = 6 ở [Cr(en)<sub>3</sub>]³⁺) nên đều có dạng hình học bát diện.<br>• <b>(4) Sai:</b> Cả 3 nguyên tử trung tâm đều có số phối trí giống nhau (= 6).<br>• <b>(5) Đúng:</b> Liên kết giữa phối tử và nguyên tử trung tâm là liên kết cho – nhận.<br>• <b>(6) Đúng:</b> Các liên kết cho – nhận này đều là liên kết σ.<br>⇒ Có <b>4</b> phát biểu đúng: (1), (3), (5), (6) → chọn <b>D</b>."
   },
@@ -92,7 +92,7 @@
       "Chỉ đếm 2 hoặc 3 loại mà bỏ sót liên kết N–H···O."
     ],
     "hints": [
-      "Có 2 loại phân tử (H2O và NH3), mỗi loại đều vừa cho H vừa nhận liên kết hydrogen → 2 × 2 = 4 loại."
+      "Có 2 loại phân tử (H₂O và NH₃), mỗi loại đều vừa cho H vừa nhận liên kết hydrogen → 2 × 2 = 4 loại."
     ],
     "solution": "Trong dung dịch NH<sub>3</sub> (hỗn hợp NH<sub>3</sub> và H<sub>2</sub>O) tồn tại <b>4 loại liên kết hydrogen</b>:<br>1) Giữa H<sub>2</sub>O với H<sub>2</sub>O: O–H···O<br>2) Giữa NH<sub>3</sub> với NH<sub>3</sub>: N–H···N<br>3) Giữa H của H<sub>2</sub>O với N của NH<sub>3</sub>: O–H···N<br>4) Giữa H của NH<sub>3</sub> với O của H<sub>2</sub>O: N–H···O<br>⇒ Có <b>4</b> loại liên kết hydrogen → chọn <b>D</b>."
   },
@@ -113,7 +113,7 @@
     ],
     "answer": "C",
     "traps": [
-      "Quên phản ứng S + 2H2SO4 đặc nóng → 3SO2 + 2H2O hoặc nhầm với H2SO4 loãng."
+      "Quên phản ứng S + 2H2SO4 đặc nóng → 3SO2 + 2H2O hoặc nhầm với H₂SO₄ loãng."
     ],
     "hints": [
       "Xét sự tăng số oxi hóa của S từ 0 lên +4 hoặc +6."
@@ -152,7 +152,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 7)",
-    "stem": "<p>Hình vẽ bên mô tả thí nghiệm điều chế và thử tính chất của khí X :</p><p>Cho các phát biểu về thí nghiệm trên như sau:</p><p>(a) Đá bọt được sử dụng có thành phần hóa học là CaCO<sub>3</sub> tinh khiết.</p><p>(b) Thay dung dịch Br<sub>2</sub> bằng dung dịch KMnO<sub>4</sub> có kết tủa xuất hiện.</p><p>(c) Bông tẩm NaOH có tác dụng hấp thụ khí SO<sub>2</sub> và CO<sub>2</sub>.</p><p>(d) Dung dịch Br<sub>2</sub> bị nhạt màu dần.</p><p>(e) Khí X đi vào dung dịch Br<sub>2</sub> là C<sub>2</sub>H<sub>4</sub>.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Hình vẽ bên mô tả thí nghiệm điều chế và thử tính chất của khí X:</p><p>Cho các phát biểu về thí nghiệm trên như sau:</p><p>(a) Đá bọt được sử dụng có thành phần hóa học là CaCO<sub>3</sub> tinh khiết.</p><p>(b) Thay dung dịch Br<sub>2</sub> bằng dung dịch KMnO<sub>4</sub> có kết tủa xuất hiện.</p><p>(c) Bông tẩm NaOH có tác dụng hấp thụ khí SO<sub>2</sub> và CO<sub>2</sub>.</p><p>(d) Dung dịch Br<sub>2</sub> bị nhạt màu dần.</p><p>(e) Khí X đi vào dung dịch Br<sub>2</sub> là C<sub>2</sub>H<sub>4</sub>.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 1.",
       "B. 5.",
@@ -161,10 +161,10 @@
     ],
     "answer": "D",
     "traps": [
-      "Nhầm đá bọt là đá vôi CaCO3."
+      "Nhầm đá bọt là đá vôi CaCO₃."
     ],
     "hints": [
-      "Đá bọt phải trơ với H2SO4 đặc để điều hòa quá trình sôi."
+      "Đá bọt phải trơ với H₂SO₄ đặc để điều hòa quá trình sôi."
     ],
     "solution": "Thí nghiệm điều chế ethylene (C<sub>2</sub>H<sub>4</sub>) bằng cách tách nước C<sub>2</sub>H<sub>5</sub>OH với H<sub>2</sub>SO<sub>4</sub> đặc:<br>• <b>(a) Sai:</b> Đá bọt có thành phần chính là SiO<sub>2</sub>/silicate trơ, xốp giúp chất lỏng sôi đều; nếu là CaCO<sub>3</sub> sẽ phản ứng ngay với H<sub>2</sub>SO<sub>4</sub>.<br>• <b>(b) Đúng:</b> C<sub>2</sub>H<sub>4</sub> phản ứng với dung dịch KMnO<sub>4</sub> tạo kết tủa nâu đen MnO<sub>2</sub>.<br>• <b>(c) Đúng:</b> Bông tẩm NaOH đặc hấp thụ khí tạp chất SO<sub>2</sub> và CO<sub>2</sub> sinh ra do phản ứng phụ.<br>• <b>(d) Đúng:</b> C<sub>2</sub>H<sub>4</sub> cộng Br<sub>2</sub> làm dung dịch Br<sub>2</sub> nhạt màu dần.<br>• <b>(e) Đúng:</b> Khí X sau khi loại tạp chất đi vào dung dịch Br<sub>2</sub> là C<sub>2</sub>H<sub>4</sub>.<br>⇒ Có <b>4</b> phát biểu đúng: (b), (c), (d), (e) → chọn <b>D</b>.",
     "image": "images/ltdn_p2_i1.webp"
@@ -177,7 +177,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 8)",
-    "stem": "<p>Cho các phát biểu sau :</p><p>(a) Đốt cháy hoàn toàn ester no, đơn chức, mạch hở luôn thu được số mol CO<sub>2</sub> bằng số mol H<sub>2</sub>O.</p><p>(b) Trong hợp chất hữu cơ nhất thiết phải có carbon và hydrogen.</p><p>(c) Những hợp chất hữu cơ có thành phần nguyên tố giống nhau, thành phần phân tử hơn kém nhau một hay nhiều nhóm CH<sub>2</sub> là đồng đẳng của nhau.</p><p>(d) Dung dịch glucose bị khử bởi AgNO<sub>3</sub> trong NH<sub>3</sub> tạo ra Ag.</p><p>(e) Saccharose chỉ có cấu tạo mạch vòng.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(a) Đốt cháy hoàn toàn ester no, đơn chức, mạch hở luôn thu được số mol CO<sub>2</sub> bằng số mol H<sub>2</sub>O.</p><p>(b) Trong hợp chất hữu cơ nhất thiết phải có carbon và hydrogen.</p><p>(c) Những hợp chất hữu cơ có thành phần nguyên tố giống nhau, thành phần phân tử hơn kém nhau một hay nhiều nhóm CH<sub>2</sub> là đồng đẳng của nhau.</p><p>(d) Dung dịch glucose bị khử bởi AgNO<sub>3</sub> trong NH<sub>3</sub> tạo ra Ag.</p><p>(e) Saccharose chỉ có cấu tạo mạch vòng.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -191,7 +191,7 @@
     "hints": [
       "Phân biệt rõ 'chất khử' (bị oxi hóa) và 'chất oxi hóa' (bị khử)."
     ],
-    "solution": "• <b>(a) Đúng:</b> Ester no, đơn chức, mạch hở C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub> cháy cho n<sub>CO2</sub> = n<sub>H2O</sub>.<br>• <b>(b) Sai:</b> Hợp chất hữu cơ nhất thiết có C, không nhất thiết có H (ví dụ CCl<sub>4</sub>).<br>• <b>(c) Sai:</b> Đồng đẳng còn phải có tính chất hóa học tương tự nhau.<br>• <b>(d) Sai:</b> Glucose bị <b>oxi hóa</b> (không phải bị khử) bởi AgNO<sub>3</sub>/NH<sub>3</sub> tạo Ag.<br>• <b>(e) Đúng:</b> Saccharose không có nhóm -OH hemiacetal nên chỉ tồn tại ở dạng mạch vòng.<br>⇒ Có <b>2</b> phát biểu đúng: (a), (e) → chọn <b>D</b>."
+    "solution": "• <b>(a) Đúng:</b> Ester no, đơn chức, mạch hở C<sub>n</sub>H<sub>2n</sub>O<sub>2</sub> cháy cho n<sub>CO₂</sub> = n<sub>H₂O</sub>.<br>• <b>(b) Sai:</b> Hợp chất hữu cơ nhất thiết có C, không nhất thiết có H (ví dụ CCl<sub>4</sub>).<br>• <b>(c) Sai:</b> Đồng đẳng còn phải có tính chất hóa học tương tự nhau.<br>• <b>(d) Sai:</b> Glucose bị <b>oxi hóa</b> (không phải bị khử) bởi AgNO<sub>3</sub>/NH<sub>3</sub> tạo Ag.<br>• <b>(e) Đúng:</b> Saccharose không có nhóm -OH hemiacetal nên chỉ tồn tại ở dạng mạch vòng.<br>⇒ Có <b>2</b> phát biểu đúng: (a), (e) → chọn <b>D</b>."
   },
   {
     "id": "ltdn_9",
@@ -201,7 +201,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 9)",
-    "stem": "<p>Đồng hồ mạ vàng được làm từ thép không gỉ và được mạ một lớp vàng mỏng bên ngoài để tạo độ thẩm mỹ, sự sang trọng cho người dùng. Để mạ vàng cho chiếc đồng hồ, người ta dùng phương pháp điện phân dung dịch với cực dương tan.</p><p>Cho các phát biểu sau :</p><p>(1) Cathode được gắn với thanh kim loại gold (Au); anode là chiếc đồng hồ.</p><p>(2) Anode và cathode cùng đặt trong bình điện phân chứa dung dịch muối Au<sup>3+</sup>.</p><p>(3) Khi có dòng điện chạy qua, các ion Au<sup>3+</sup> sẽ di chuyển về anode, bị khử thành Au và phủ lên bề mặt chiếc đồng hồ.</p><p>(4) Nồng độ ion Au<sup>3+</sup> giảm dần theo thời gian điện phân.</p><p>(5) Trong qua trình điện phân, anode tan ra, khối lượng cathode tăng lên.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Đồng hồ mạ vàng được làm từ thép không gỉ và được mạ một lớp vàng mỏng bên ngoài để tạo độ thẩm mỹ, sự sang trọng cho người dùng. Để mạ vàng cho chiếc đồng hồ, người ta dùng phương pháp điện phân dung dịch với cực dương tan.</p><p>Cho các phát biểu sau:</p><p>(1) Cathode được gắn với thanh kim loại gold (Au); anode là chiếc đồng hồ.</p><p>(2) Anode và cathode cùng đặt trong bình điện phân chứa dung dịch muối Au<sup>3+</sup>.</p><p>(3) Khi có dòng điện chạy qua, các ion Au<sup>3+</sup> sẽ di chuyển về anode, bị khử thành Au và phủ lên bề mặt chiếc đồng hồ.</p><p>(4) Nồng độ ion Au<sup>3+</sup> giảm dần theo thời gian điện phân.</p><p>(5) Trong qua trình điện phân, anode tan ra, khối lượng cathode tăng lên.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 2.",
       "B. 3.",
@@ -225,7 +225,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 10)",
-    "stem": "Glutamic acid được sử dụng bởi hầu hết các sinh vật sống trong quá trình tổng hợp ra protein, được xác định trong DNA bằng mã di truyền GAA hay GAG. Nó không phải là hoạt chất thiết yếu trong cơ thể người, có nghĩa là cơ thể có thể tự tổng hợp nó. Glutamic acid có công thức cấu tạo như sau:\nCho các phát biểu sau:\na) Glutamic acid là một hợp chất hữu cơ đa chức có công thức phân tử là C4H9O4N. b) Glutamic acid có tính lưỡng tính, có thể tác dụng với acid mạnh cũng như base mạnh. c) Glutamic acid là một α-amino acid. d) Đặt glutamic acid ở pH = 6,0 vào một điện trường, glutamic acid dịch chuyển về phía điện cực dương. Số phát biểu đúng là?",
+    "stem": "Glutamic acid được sử dụng bởi hầu hết các sinh vật sống trong quá trình tổng hợp ra protein, được xác định trong DNA bằng mã di truyền GAA hay GAG. Nó không phải là hoạt chất thiết yếu trong cơ thể người, có nghĩa là cơ thể có thể tự tổng hợp nó. Glutamic acid có công thức cấu tạo như sau:\nCho các phát biểu sau:\na) Glutamic acid là một hợp chất hữu cơ đa chức có công thức phân tử là C₄H₉O₄N. b) Glutamic acid có tính lưỡng tính, có thể tác dụng với acid mạnh cũng như base mạnh. c) Glutamic acid là một α-amino acid. d) Đặt glutamic acid ở pH = 6,0 vào một điện trường, glutamic acid dịch chuyển về phía điện cực dương. Số phát biểu đúng là?",
     "options": [
       "A. 1.",
       "B. 4.",
@@ -237,7 +237,7 @@
       "Đếm nhầm vị trí carbon số 1 (carbon của nhóm -COOH) ở công thức (4)."
     ],
     "hints": [
-      "Đánh số 1 tại C của nhóm -COOH, kiểm tra xem -NH2 có gắn trực tiếp ở C số 2 không."
+      "Đánh số 1 tại C của nhóm -COOH, kiểm tra xem -NH₂ có gắn trực tiếp ở C số 2 không."
     ],
     "solution": "α-amino acid có nhóm –NH<sub>2</sub> gắn vào nguyên tử C vị trí số 2 (C<sub>α</sub>, liền kề nhóm –COOH):<br>• <b>(1)</b> CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH: là α-amino acid (Alanine).<br>• <b>(2)</b> CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH: là α-amino acid (Alanine).<br>• <b>(3)</b> H<sub>2</sub>N–CH<sub>2</sub>–CH<sub>2</sub>–COOH: nhóm –NH<sub>2</sub> ở vị trí C<sub>β</sub> ⇒ <b>không phải</b> α-amino acid.<br>• <b>(4)</b> CH<sub>3</sub>–CH<sub>2</sub>–CH(NH<sub>2</sub>)–CH<sub>2</sub>–COOH: nhóm –NH<sub>2</sub> ở vị trí C<sub>β</sub> ⇒ <b>không phải</b> α-amino acid.<br>⇒ Có <b>2</b> chất không phải là α-amino acid → chọn <b>D</b>.",
     "image": "images/ltdn_q10_vec.webp"
@@ -259,10 +259,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Nhầm KMnO4 có màu tím trong nước là do tạo phức chất."
+      "Nhầm KMnO₄ có màu tím trong nước là do tạo phức chất."
     ],
     "hints": [
-      "Ion K+ không tạo phức aqua bền; màu tím của dung dịch KMnO4 là màu sẵn có của anion MnO4-."
+      "Ion K⁺ không tạo phức aqua bền; màu tím của dung dịch KMnO₄ là màu sẵn có của anion MnO₄⁻."
     ],
     "solution": "• <b>(a) Đúng:</b> Phản ứng tạo thành phức chất thường kèm theo sự biến đổi màu sắc đặc trưng.<br>• <b>(b) Đúng:</b> Phức chất tạo thành thường bền hơn so với chất tham gia.<br>• <b>(c) Đúng:</b> Hòa tan CuCl<sub>2</sub> trong nước tạo phức aqua [Cu(OH<sub>2</sub>)<sub>6</sub>]²⁺ màu xanh lam.<br>• <b>(d) Sai:</b> KMnO<sub>4</sub> tan trong nước phân li thành K⁺ và MnO<sub>4</sub>⁻ (màu tím vốn có của MnO<sub>4</sub>⁻), không có phản ứng hình thành phức chất.<br>• <b>(e) Đúng:</b> Hòa tan Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> trong nước tạo phức aqua [Al(OH<sub>2</sub>)<sub>6</sub>]³⁺.<br>⇒ Có <b>4</b> phát biểu đúng: (a), (b), (c), (e) → chọn <b>B</b>."
   },
@@ -332,7 +332,7 @@
     ],
     "answer": "D",
     "traps": [
-      "Đề hỏi 'đơn chất' (bao gồm cả khí H2, O2), không phải chỉ 'kim loại'!"
+      "Đề hỏi 'đơn chất' (bao gồm cả khí H₂, O₂), không phải chỉ 'kim loại'!"
     ],
     "hints": [
       "Đọc thật kỹ yêu cầu: 'thu được đơn chất' khác với 'thu được kim loại'."
@@ -356,7 +356,7 @@
     ],
     "answer": "D",
     "traps": [
-      "Nhầm C6H5COOCH3 là ester của phenol (thực chất là ester của methanol với benzoic acid)."
+      "Nhầm C₆H₅COOCH₃ là ester của phenol (thực chất là ester của methanol với benzoic acid)."
     ],
     "hints": [
       "Chỉ ester của phenol (RCOO-Ar) và ester của alcohol không bền (tạo aldehyde/ketone) mới thủy phân một chiều trong acid."
@@ -380,10 +380,10 @@
     ],
     "answer": "D",
     "traps": [
-      "Quên thứ tự phản ứng khi nhỏ từ từ HCl vào Na2CO3 dư."
+      "Quên thứ tự phản ứng khi nhỏ từ từ HCl vào Na₂CO₃ dư."
     ],
     "hints": [
-      "Khi HCl nhỏ từ từ vào Na2CO3 dư, phản ứng dừng ở nấc tạo HCO3- nên không có bọt khí."
+      "Khi HCl nhỏ từ từ vào Na₂CO₃ dư, phản ứng dừng ở nấc tạo HCO₃⁻ nên không có bọt khí."
     ],
     "solution": "• <b>(a) Sai:</b> AgNO<sub>3</sub> + HCl → kết tủa <b>trắng</b> AgCl (không phải màu vàng).<br>• <b>(b) Đúng:</b> Sục từ từ CO<sub>2</sub> đến dư vào Ca(OH)<sub>2</sub> tạo kết tủa trắng CaCO<sub>3</sub>, sau đó tan thành Ca(HCO<sub>3</sub>)<sub>2</sub>.<br>• <b>(c) Đúng:</b> Cho từ từ HCl vào Na<sub>2</sub>CO<sub>3</sub> dư: H⁺ + CO<sub>3</sub>²⁻ → HCO<sub>3</sub>⁻ (vì Na<sub>2</sub>CO<sub>3</sub> dư nên chưa tạo CO<sub>2</sub>).<br>• <b>(d) Sai:</b> Al(OH)<sub>3</sub> kết tủa keo trắng <b>không tan</b> trong dung dịch NH<sub>3</sub> dư.<br>⇒ Có <b>2</b> thí nghiệm mô tả đúng: (b), (c) → chọn <b>D</b>."
   },
@@ -452,7 +452,7 @@
     ],
     "answer": "D",
     "traps": [
-      "Nhầm Cl2 hoặc SO2 thu được bằng cách dời nước."
+      "Nhầm Cl₂ hoặc SO₂ thu được bằng cách dời nước."
     ],
     "hints": [
       "Chỉ các khí không tan/rất ít tan trong nước mới thu bằng phương pháp dời nước."
@@ -502,10 +502,10 @@
     ],
     "answer": "D",
     "traps": [
-      "Bỏ sót ý (5) ghi nhầm CH3OH thay vì C2H5OH."
+      "Bỏ sót ý (5) ghi nhầm CH₃OH thay vì C₂H₅OH."
     ],
     "hints": [
-      "Bromoethane có 2 carbon (C2H5Br) nên thủy phân tạo C2H5OH."
+      "Bromoethane có 2 carbon (C₂H₅Br) nên thủy phân tạo C₂H₅OH."
     ],
     "solution": "• <b>(1) Sai:</b> Kết tủa AgBr sinh ra từ ion Br⁻ (tạo ra sau khi thủy phân C<sub>2</sub>H<sub>5</sub>Br bằng NaOH) với Ag⁺, không phải trực tiếp từ bromoethane + AgNO<sub>3</sub>.<br>• <b>(2) Đúng:</b> Bước 1 rửa sạch ion Br⁻ lẫn sẵn trong bromoethane.<br>• <b>(3) Đúng:</b> Có thể thay NaOH bằng KOH.<br>• <b>(4) Sai:</b> Không thể thay HNO<sub>3</sub> bằng HCl (tạo kết tủa trắng AgCl gây nhiễu) hoặc H<sub>2</sub>SO<sub>4</sub> (có thể tạo Ag<sub>2</sub>SO<sub>4</sub> ít tan).<br>• <b>(5) Sai:</b> Thủy phân C<sub>2</sub>H<sub>5</sub>Br tạo ethanol (<b>C<sub>2</sub>H<sub>5</sub>OH</b>), không phải CH<sub>3</sub>OH.<br>• <b>(6) Đúng:</b> Bromoethane (d ≈ 1,46 g/mL) nặng hơn nước nên nằm ở lớp dưới, nước + Br⁻ ở lớp trên.<br>• <b>(7) Đúng:</b> Thêm HNO<sub>3</sub> để trung hòa NaOH dư (tránh NaOH + AgNO<sub>3</sub> tạo kết tủa Ag<sub>2</sub>O đen).<br>• <b>(8) Đúng:</b> Dùng AgNO<sub>3</sub> kiểm tra lớp nước rửa còn Br⁻ hay không.<br>⇒ Có <b>5</b> phát biểu đúng: (2), (3), (6), (7), (8) → chọn <b>D</b>."
   },
@@ -526,10 +526,10 @@
     ],
     "answer": "A",
     "traps": [
-      "Nhầm công thức phân tử Glutamic acid là C4H9O4N thay vì C5H9O4N."
+      "Nhầm công thức phân tử Glutamic acid là C₄H₉O₄N thay vì C₅H₉O₄N."
     ],
     "hints": [
-      "Glutamic acid có 5 nguyên tử C: HOOC-CH2-CH2-CH(NH2)-COOH."
+      "Glutamic acid có 5 nguyên tử C: HOOC-CH2-CH2-CH(NH₂)-COOH."
     ],
     "solution": "• <b>(a) Sai:</b> Glutamic acid là hợp chất <b>tạp chức</b> và có công thức phân tử là <b>C<sub>5</sub>H<sub>9</sub>O<sub>4</sub>N</b> (không phải C<sub>4</sub>H<sub>9</sub>O<sub>4</sub>N).<br>• <b>(b) Đúng:</b> Có tính lưỡng tính (chứa cả nhóm –NH<sub>2</sub> và –COOH).<br>• <b>(c) Đúng:</b> Nhóm –NH<sub>2</sub> ở vị trí C<sub>α</sub> nên là α-amino acid.<br>• <b>(d) Đúng:</b> Điểm đẳng điện pI của Glu ≈ 3,2 &lt; 6,0 ⇒ ở pH = 6,0 Glu tồn tại chủ yếu dạng anion (mang điện âm) nên di chuyển về <b>điện cực dương</b>.<br>⇒ Có <b>3</b> phát biểu đúng: (b), (c), (d) → chọn <b>A</b>.",
     "image": "images/ltdn_q23_vec.webp"
@@ -554,7 +554,7 @@
       "Đọc ngược chiều so sánh ở ý (d) và nhầm bậc amine ở ý (b)."
     ],
     "hints": [
-      "Nhóm -NH2 gắn với 1 gốc hydrocarbon luôn là amine bậc I."
+      "Nhóm -NH₂ gắn với 1 gốc hydrocarbon luôn là amine bậc I."
     ],
     "solution": "Từ công thức cấu tạo Dopamine: (HO)<sub>2</sub>C<sub>6</sub>H<sub>3</sub>–CH<sub>2</sub>–CH<sub>2</sub>–NH<sub>2</sub>:<br>• <b>(a) Đúng:</b> CTPT là C<sub>8</sub>H<sub>11</sub>NO<sub>2</sub>.<br>• <b>(b) Sai:</b> Nhóm –NH<sub>2</sub> là amine <b>bậc một</b>, không phải bậc hai.<br>• <b>(c) Đúng:</b> Dopamine tổng hợp từ tyrosine nên bổ sung thực phẩm giàu tyrosine là hợp lí.<br>• <b>(d) Sai:</b> Theo bảng, nồng độ Dopamine và DOPAC ở nhóm <b>bệnh nhân Parkinson giảm</b> so với nhóm chứng (đề viết ngược 'giảm ở nhóm chứng so với bệnh nhân').<br>⇒ Có <b>2</b> phát biểu đúng: (a), (c) → chọn <b>D</b>.",
     "image": "images/ltdn_q24_vec.webp"
@@ -579,7 +579,7 @@
       "Quên cộng 1 nguyên tử H trong nhóm -COOH (nhầm 31 thay vì 32)."
     ],
     "hints": [
-      "C17H31COOH có tổng 31 + 1 = 32 nguyên tử H."
+      "C₁₇H₃₁COOH có tổng 31 + 1 = 32 nguyên tử H."
     ],
     "solution": "Linoleic acid có công thức C<sub>17</sub>H<sub>31</sub>COOH = C<sub>18</sub>H<sub>32</sub>O<sub>2</sub> (mạch 18 C, 2 liên kết đôi C=C).<br>⇒ Số nguyên tử H trong một phân tử là <b>32</b> → chọn <b>D</b>.",
     "image": "images/ltdn_p7_i1.webp"
@@ -673,7 +673,7 @@
     ],
     "answer": "B",
     "traps": [
-      "Đếm luôn cả amine bậc II, bậc III của C2H7N và C3H9N."
+      "Đếm luôn cả amine bậc II, bậc III của C₂H₇N và C₃H₉N."
     ],
     "hints": [
       "Số đồng phân amine bậc I của C_nH_{2n+3}N bằng số gốc alkyl -C_nH_{2n+1}: 1, 1, 2."
@@ -697,10 +697,10 @@
     ],
     "answer": "A",
     "traps": [
-      "Quên AgNO3 sau điện phân sinh ra HNO3."
+      "Quên AgNO₃ sau điện phân sinh ra HNO₃."
     ],
     "hints": [
-      "Muối của kim loại yếu với gốc acid có O (SO4 2-, NO3-) sinh acid; muối của kim loại mạnh với Cl- sinh base."
+      "Muối của kim loại yếu với gốc acid có O (SO₄ 2-, NO₃⁻) sinh acid; muối của kim loại mạnh với Cl⁻ sinh base."
     ],
     "solution": "Dung dịch sau điện phân hoàn toàn (điện cực trơ, có màng ngăn) hòa tan được Al<sub>2</sub>O<sub>3</sub> khi có môi trường acid (H⁺) hoặc base (OH⁻):<br>• <b>CuSO<sub>4</sub></b> → Cu + ½O<sub>2</sub> + <b>H<sub>2</sub>SO<sub>4</sub></b> ⇒ hòa tan Al<sub>2</sub>O<sub>3</sub> (Đúng).<br>• ZnCl<sub>2</sub> → Zn + Cl<sub>2</sub> (hết muối, còn H<sub>2</sub>O trung tính) ⇒ Không.<br>• <b>NaCl</b> → <b>NaOH</b> + ½H<sub>2</sub> + ½Cl<sub>2</sub> ⇒ hòa tan Al<sub>2</sub>O<sub>3</sub> (Đúng).<br>• KNO<sub>3</sub> → chỉ điện phân H<sub>2</sub>O, dung dịch vẫn trung tính ⇒ Không.<br>• <b>AgNO<sub>3</sub></b> → Ag + ¼O<sub>2</sub> + <b>HNO<sub>3</sub></b> ⇒ hòa tan Al<sub>2</sub>O<sub>3</sub> (Đúng).<br>• CuCl<sub>2</sub> → Cu + Cl<sub>2</sub> (còn H<sub>2</sub>O trung tính) ⇒ Không.<br>⇒ Có <b>3</b> dung dịch thỏa mãn (CuSO<sub>4</sub>, NaCl, AgNO<sub>3</sub>) → chọn <b>A</b>."
   },
@@ -770,10 +770,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Nhầm SO2 dùng để khử trùng nước sinh hoạt giống Cl2."
+      "Nhầm SO₂ dùng để khử trùng nước sinh hoạt giống Cl₂."
     ],
     "hints": [
-      "SO2 tan tạo H2SO3 có mùi hắc độc hại nên không dùng khử trùng nước uống."
+      "SO₂ tan tạo H₂SO₃ có mùi hắc độc hại nên không dùng khử trùng nước uống."
     ],
     "solution": "• <b>(1) Đúng:</b> SO<sub>2</sub> là chất trung gian sản xuất H<sub>2</sub>SO<sub>4</sub> (SO<sub>2</sub> → SO<sub>3</sub> → H<sub>2</sub>SO<sub>4</sub>).<br>• <b>(2) Đúng:</b> SO<sub>2</sub> dùng tẩy trắng bột giấy và khử màu trong sản xuất đường.<br>• <b>(3) Đúng:</b> SO<sub>2</sub> có tính diệt nấm mốc trong bảo quản mây tre đan, hoa quả sấy.<br>• <b>(4) Sai:</b> Khử trùng nước sinh hoạt dùng Cl<sub>2</sub> hoặc O<sub>3</sub>, không dùng SO<sub>2</sub>.<br>⇒ Có <b>3</b> ứng dụng đúng: (1), (2), (3) → chọn <b>C</b>."
   },
@@ -818,10 +818,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Nhầm số oxi hóa của Ni trong [Ni(CO)4] là +2 thay vì 0."
+      "Nhầm số oxi hóa của Ni trong [Ni(CO)₄] là +2 thay vì 0."
     ],
     "hints": [
-      "Phối tử CO là phân tử trung hòa nên nguyên tử trung tâm trong [Ni(CO)4] có số oxi hóa 0."
+      "Phối tử CO là phân tử trung hòa nên nguyên tử trung tâm trong [Ni(CO)₄] có số oxi hóa 0."
     ],
     "solution": "• <b>(a) Đúng:</b> Nguyên tử trung tâm là cation kim loại hoặc nguyên tử kim loại nhận cặp e hóa trị riêng của phối tử.<br>• <b>(b) Đúng:</b> Trong [Co(OH<sub>2</sub>)<sub>6</sub>]³⁺, nước trung hòa điện nên nguyên tử trung tâm là Co³⁺.<br>• <b>(c) Sai:</b> Nguyên tử trung tâm không chỉ là kim loại chuyển tiếp (có thể là Al³⁺, Be²⁺, Mg²⁺… như [Al(OH)<sub>4</sub>]⁻).<br>• <b>(d) Sai:</b> Trong [Ni(CO)<sub>4</sub>], CO trung hòa điện nên nguyên tử trung tâm là nguyên tử <b>Ni</b> (số oxi hóa 0), không phải cation Ni²⁺.<br>⇒ Có <b>2</b> phát biểu đúng: (a), (b) → chọn <b>C</b>."
   },
@@ -987,7 +987,7 @@
     ],
     "answer": "D",
     "traps": [
-      "Nhầm Na đẩy được Cu ra khỏi dung dịch CuSO4."
+      "Nhầm Na đẩy được Cu ra khỏi dung dịch CuSO₄."
     ],
     "hints": [
       "Kim loại kiềm (Na, K) phản ứng với nước trong dung dịch trước, không đẩy kim loại yếu ra khỏi muối."
@@ -1027,7 +1027,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 45)",
-    "stem": "<p>Cho bảng nhiệt độ sôi (°C) đo ở áp suất 1 atm như sau :</p><p>Chất C<sub>2</sub>H<sub>5</sub>OH CH<sub>3</sub>COOH H<sub>2</sub>O CH<sub>3</sub>COOHC<sub>2</sub>H<sub>5</sub> H<sub>2</sub>SO<sub>4</sub> t° sôi 78,3 118 100 77 337 Ethyl acetate được điều chế bằng cách đun nóng hỗn hợp gồm acetic acid, ethanol và dung dịch H<sub>2</sub>SO<sub>4</sub> 98%, đựng trong bình cầu có nhánh. Nhiệt độ bếp được thiết lập ở 80°C. Mô hình điều chế và tách ethyl acetate được thực hiện như sau :</p><p>Cho các nhận định sau đây:</p><p>1. Phản ứng điều chế ethyl acetate từ các nguyên liệu trên được gọi là phản ứng ester hóa.</p><p>2. H<sub>2</sub>SO<sub>4</sub> đặc có vai trò làm chất xúc tác và hút nước để làm tăng hiệu suất phản ứng.</p><p>3. Trong quá trình phản ứng, phần hơi tách ra từ bình cầu có nhánh sang bình hứng chủ yếu gồm ethyl acetate và nước.</p><p>4. Nếu thiết lập nhiệt độ bếp ở 150°C sẽ thu được nhiều sản phẩm ester hơn ở bình hứng.</p><p>Số phát biểu đúng là</p>",
+    "stem": "<p>Cho bảng nhiệt độ sôi (°C) đo ở áp suất 1 atm như sau:</p><p>Chất C<sub>2</sub>H<sub>5</sub>OH CH<sub>3</sub>COOH H<sub>2</sub>O CH<sub>3</sub>COOHC<sub>2</sub>H<sub>5</sub> H<sub>2</sub>SO<sub>4</sub> t° sôi 78,3 118 100 77 337 Ethyl acetate được điều chế bằng cách đun nóng hỗn hợp gồm acetic acid, ethanol và dung dịch H<sub>2</sub>SO<sub>4</sub> 98%, đựng trong bình cầu có nhánh. Nhiệt độ bếp được thiết lập ở 80°C. Mô hình điều chế và tách ethyl acetate được thực hiện như sau:</p><p>Cho các nhận định sau đây:</p><p>1. Phản ứng điều chế ethyl acetate từ các nguyên liệu trên được gọi là phản ứng ester hóa.</p><p>2. H<sub>2</sub>SO<sub>4</sub> đặc có vai trò làm chất xúc tác và hút nước để làm tăng hiệu suất phản ứng.</p><p>3. Trong quá trình phản ứng, phần hơi tách ra từ bình cầu có nhánh sang bình hứng chủ yếu gồm ethyl acetate và nước.</p><p>4. Nếu thiết lập nhiệt độ bếp ở 150°C sẽ thu được nhiều sản phẩm ester hơn ở bình hứng.</p><p>Số phát biểu đúng là</p>",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -1061,10 +1061,10 @@
     ],
     "answer": "D",
     "traps": [
-      "Quên dữ kiện 'lượng dư dung dịch Fe2(SO4)3' ở ý (4)."
+      "Quên dữ kiện 'lượng dư dung dịch Fe₂(SO₄)₃' ở ý (4)."
     ],
     "hints": [
-      "Áp dụng quy tắc alpha: chất oxi hóa mạnh (Fe3+) tác dụng chất khử mạnh (Cu)."
+      "Áp dụng quy tắc alpha: chất oxi hóa mạnh (Fe³⁺) tác dụng chất khử mạnh (Cu)."
     ],
     "solution": "So sánh thế điện cực chuẩn: E°(Cu²⁺/Cu) = +0,340 V &lt; E°(Fe³⁺/Fe²⁺) = +0,771 V.<br>• <b>(1) Đúng:</b> Fe³⁺ có tính oxi hóa mạnh hơn Cu²⁺.<br>• <b>(2) Đúng:</b> Cu có tính khử mạnh hơn Fe²⁺.<br>• <b>(3) Đúng:</b> Phản ứng xảy ra: Cu + 2Fe³⁺ → Cu²⁺ + 2Fe²⁺ (Cu khử Fe³⁺ thành Fe²⁺).<br>• <b>(4) Đúng:</b> Vì dùng lượng <b>dư</b> Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> nên dung dịch X chứa 3 muối: CuSO<sub>4</sub>, FeSO<sub>4</sub> và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> dư.<br>⇒ Có <b>4</b> phát biểu đúng → chọn <b>D</b>."
   },
@@ -1232,10 +1232,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Nhầm Al phản ứng nhanh với H2O ở điều kiện thường chỉ vì xét thế điện cực."
+      "Nhầm Al phản ứng nhanh với H₂O ở điều kiện thường chỉ vì xét thế điện cực."
     ],
     "hints": [
-      "Lớp màng Al2O3 bảo vệ ngăn Al phản ứng trực tiếp với H2O."
+      "Lớp màng Al₂O₃ bảo vệ ngăn Al phản ứng trực tiếp với H₂O."
     ],
     "solution": "• <b>(a) Sai:</b> Dù E°(Al³⁺/Al) = −1,676 V &lt; E°(2H<sub>2</sub>O/H<sub>2</sub>,2OH⁻) = −0,413 V (pH=7), thực tế trên bề mặt Al có lớp màng oxide Al<sub>2</sub>O<sub>3</sub> rất bền bảo vệ nên Al <b>không</b> phản ứng với nước ở điều kiện thường.<br>• <b>(b) Đúng:</b> Lớp màng Al<sub>2</sub>O<sub>3</sub> mỏng, mịn, bền giúp vật dụng bằng nhôm bền trong không khí.<br>• <b>(c) Đúng:</b> Nhôm là kim loại nhẹ (D = 2,7 g/cm³), dùng chế tạo hợp kim nhẹ cho hàng không, ô tô.<br>• <b>(d) Đúng:</b> Nhôm dẫn điện, dẫn nhiệt tốt nên làm dây điện, đồ gia dụng, tản nhiệt.<br>• <b>(e) Sai:</b> Trong công nghiệp, Al điều chế từ quặng bauxite bằng phương pháp <b>điện phân nóng chảy</b> (không phải nhiệt luyện).<br>⇒ Có <b>3</b> nhận định đúng: (b), (c), (d) → chọn <b>B</b>."
   },
@@ -1283,7 +1283,7 @@
       "Bẫy từ khóa 'quá trình khử kim loại' ở ý (c) và 'tất cả các kim loại' ở ý (b)."
     ],
     "hints": [
-      "Kim loại nhường electron là QUÁ TRÌNH OXI HÓA; Au và Pt trơ với H2SO4 đặc nóng."
+      "Kim loại nhường electron là QUÁ TRÌNH OXI HÓA; Au và Pt trơ với H₂SO₄ đặc nóng."
     ],
     "solution": "• <b>(a) Đúng:</b> Ống (1): Fe + H<sub>2</sub>SO<sub>4</sub> loãng → FeSO<sub>4</sub> + H<sub>2</sub>↑; Ống (2): Cu không tan trong H<sub>2</sub>SO<sub>4</sub> loãng; Ống (3): Cu + 2H<sub>2</sub>SO<sub>4</sub> đặc nóng → CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O.<br>• <b>(b) Sai:</b> H<sub>2</sub>SO<sub>4</sub> đặc nóng <b>không</b> tác dụng với Au và Pt (không phải 'tất cả các kim loại').<br>• <b>(c) Sai:</b> Ở ống (1) và (3), kim loại bị <b>oxi hóa</b> (quá trình oxi hóa, không phải quá trình khử) tạo cation kim loại.<br>• <b>(d) Sai:</b> HCl đặc cũng không hòa tan được Cu nên ống (3) không xảy ra phản ứng tương tự.<br>⇒ Chỉ có <b>1</b> nhận định đúng: (a) → chọn <b>A</b>."
   },
@@ -1304,7 +1304,7 @@
     ],
     "answer": "A",
     "traps": [
-      "Nhầm Fe + Fe(NO3)3 tạo ra kim loại bám vào lá sắt."
+      "Nhầm Fe + Fe(NO₃)₃ tạo ra kim loại bám vào lá sắt."
     ],
     "hints": [
       "Fe + 2Fe3+ → 3Fe2+ chỉ làm tan sắt chứ không tạo kim loại bám lên."
@@ -1328,10 +1328,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Bỏ sót pyrite (FeS2) hoặc nhầm calcite là quặng sắt."
+      "Bỏ sót pyrite (FeS₂) hoặc nhầm calcite là quặng sắt."
     ],
     "hints": [
-      "3 quặng sắt quen thuộc: hematite (Fe2O3), magnetite (Fe3O4), pyrite (FeS2)."
+      "3 quặng sắt quen thuộc: hematite (Fe₂O₃), magnetite (Fe₃O₄), pyrite (FeS₂)."
     ],
     "solution": "Xét thành phần các quặng:<br>• bauxite: Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O (quặng nhôm).<br>• <b>hematite</b>: Fe<sub>2</sub>O<sub>3</sub> (quặng sắt) — Đúng.<br>• <b>magnetite</b>: Fe<sub>3</sub>O<sub>4</sub> (quặng sắt) — Đúng.<br>• <b>pyrite</b>: FeS<sub>2</sub> (quặng sắt) — Đúng.<br>• calcite: CaCO<sub>3</sub> (quặng đá vôi).<br>⇒ Có <b>3</b> quặng của sắt → chọn <b>C</b>."
   },
@@ -1352,7 +1352,7 @@
     ],
     "answer": "C",
     "traps": [
-      "Nhầm Na hoặc Ba đẩy được Cu ra khỏi dung dịch CuSO4."
+      "Nhầm Na hoặc Ba đẩy được Cu ra khỏi dung dịch CuSO₄."
     ],
     "hints": [
       "Kim loại kiềm, kiềm thổ (trừ Be, Mg) tác dụng nước trước nên không đẩy được Cu khỏi muối."
@@ -1450,7 +1450,7 @@
     ],
     "answer": "D",
     "traps": [
-      "Tính nhầm pI của Lys (lấy nhầm pKa của nhóm -COOH thay vì 2 nhóm -NH3+)."
+      "Tính nhầm pI của Lys (lấy nhầm pKa của nhóm -COOH thay vì 2 nhóm -NH₃+)."
     ],
     "hints": [
       "Với amino acid có 2 nhóm giống nhau, lấy trung bình cộng 2 giá trị pKa của 2 nhóm giống nhau đó."
@@ -1466,7 +1466,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 64)",
-    "stem": "<p>Kết quả phân tích nguyên tố cho thấy thành phần phần trăm về khối lượng của các nguyên tố carbon, hydrogen, oxygen trong hợp chất hữu cơ X lần lượt là 64,62%; 10,77%; 24,61%. Phổ MS của X cho thấy chất này có phân tử khối là 130. X có mạch không phân nhánh và phổ hồng ngoại của X như sau:</p><p>Cho các phát biểu sau:</p><p>(1) X có 6 nguyên tử carbon.</p><p>(2) X tác dụng được với NaHCO<sub>3</sub>.</p><p>(3) X thuộc loại hợp chất ester.</p><p>(4) Tỉ lệ số nguyên tử C và H trong X là 1 : 2</p><p>Số nhận định đúng là</p>",
+    "stem": "<p>Kết quả phân tích nguyên tố cho thấy thành phần phần trăm về khối lượng của các nguyên tố carbon, hydrogen, oxygen trong hợp chất hữu cơ X lần lượt là 64,62%; 10,77%; 24,61%. Phổ MS của X cho thấy chất này có phân tử khối là 130. X có mạch không phân nhánh và phổ hồng ngoại của X như sau:</p><p>Cho các phát biểu sau:</p><p>(1) X có 6 nguyên tử carbon.</p><p>(2) X tác dụng được với NaHCO<sub>3</sub>.</p><p>(3) X thuộc loại hợp chất ester.</p><p>(4) Tỉ lệ số nguyên tử C và H trong X là 1: 2</p><p>Số nhận định đúng là</p>",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -1480,7 +1480,7 @@
     "hints": [
       "Carboxylic acid luôn có dải hấp thụ O-H rất rộng từ 2500 đến 3300 cm⁻¹; không có dải này ⇒ ester."
     ],
-    "solution": "Tìm CTPT của X (M = 130):<br>• Số C = 130 × 64,62% / 12 = <b>7</b>; Số H = 130 × 10,77% / 1 = <b>14</b>; Số O = 130 × 24,61% / 16 = <b>2</b> ⇒ CTPT là <b>C<sub>7</sub>H<sub>14</sub>O<sub>2</sub></b>.<br>• Trên phổ IR: có peak nhọn mạnh ~1740 cm⁻¹ (C=O ester) và <b>không có</b> dải tù rộng của –OH carboxylic acid vùng 2500–3300 cm⁻¹ ⇒ X là <b>ester</b>.<br>Xét các phát biểu:<br>• <b>(1) Sai:</b> X có <b>7</b> nguyên tử carbon.<br>• <b>(2) Sai:</b> Ester không tác dụng với NaHCO<sub>3</sub>.<br>• <b>(3) Đúng:</b> X thuộc loại hợp chất ester.<br>• <b>(4) Đúng:</b> Tỉ lệ C : H = 7 : 14 = 1 : 2.<br>⇒ Có <b>2</b> nhận định đúng: (3), (4) → chọn <b>B</b>.",
+    "solution": "Tìm CTPT của X (M = 130):<br>• Số C = 130 × 64,62% / 12 = <b>7</b>; Số H = 130 × 10,77% / 1 = <b>14</b>; Số O = 130 × 24,61% / 16 = <b>2</b> ⇒ CTPT là <b>C<sub>7</sub>H<sub>14</sub>O<sub>2</sub></b>.<br>• Trên phổ IR: có peak nhọn mạnh ~1740 cm⁻¹ (C=O ester) và <b>không có</b> dải tù rộng của –OH carboxylic acid vùng 2500–3300 cm⁻¹ ⇒ X là <b>ester</b>.<br>Xét các phát biểu:<br>• <b>(1) Sai:</b> X có <b>7</b> nguyên tử carbon.<br>• <b>(2) Sai:</b> Ester không tác dụng với NaHCO<sub>3</sub>.<br>• <b>(3) Đúng:</b> X thuộc loại hợp chất ester.<br>• <b>(4) Đúng:</b> Tỉ lệ C: H = 7: 14 = 1: 2.<br>⇒ Có <b>2</b> nhận định đúng: (3), (4) → chọn <b>B</b>.",
     "image": "images/ltdn_p17_i4.webp"
   },
   {
@@ -1500,7 +1500,7 @@
     ],
     "answer": "B",
     "traps": [
-      "Nhầm (5) Cu + Fe2(SO4)3 có ăn mòn điện hóa (không hề có kim loại thứ hai sinh ra!)."
+      "Nhầm (5) Cu + Fe₂(SO₄)₃ có ăn mòn điện hóa (không hề có kim loại thứ hai sinh ra!)."
     ],
     "hints": [
       "Phải có 2 điện cực khác bản chất cùng nhúng trong môi trường điện li."
@@ -1621,10 +1621,10 @@
     ],
     "answer": "D",
     "traps": [
-      "Nhầm tỉ lệ mol H2 ở ý (d): 1 nhóm -OH chỉ sinh 1/2 mol H2!"
+      "Nhầm tỉ lệ mol H₂ ở ý (d): 1 nhóm -OH chỉ sinh 1/2 mol H₂!"
     ],
     "hints": [
-      "Nhóm -OH gắn trực tiếp vòng thơm là phenol; 2R-OH + 2Na → 2R-ONa + H2."
+      "Nhóm -OH gắn trực tiếp vòng thơm là phenol; 2R-OH + 2Na → 2R-ONa + H₂."
     ],
     "solution": "Methyl salicylate (o-HO–C<sub>6</sub>H<sub>4</sub>–COOCH<sub>3</sub>):<br>• <b>(a) Sai:</b> Chứa chức ester và chức <b>phenol</b> (nhóm –OH gắn trực tiếp vòng benzene), không phải chức alcohol.<br>• <b>(b) Đúng:</b> 1 mol X tác dụng tối đa với 2 mol NaOH (1 cho –OH phenol, 1 cho –COOCH<sub>3</sub>).<br>• <b>(c) Đúng:</b> CTPT là C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>.<br>• <b>(d) Sai:</b> 1 mol X có 1 nhóm –OH nên tác dụng với 1 mol Na chỉ sinh ra <b>0,5 mol H<sub>2</sub></b> (không phải a mol H<sub>2</sub>).<br>• <b>(e) Đúng:</b> Có nhóm C=O ester nên phổ IR có peak hấp thụ đặc trưng vùng ~1700 cm⁻¹.<br>⇒ Có <b>3</b> phát biểu đúng: (b), (c), (e) → chọn <b>D</b>.",
     "image": "images/ltdn_q70_vec.webp"
@@ -1709,7 +1709,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 74)",
-    "stem": "<p>Thực hiện các thí nghiệm sau:</p><p>(a) Cho kim loại Na vào dung dịch Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>.</p><p>(b) Cho dung dịch NaHCO<sub>3</sub> vào dung dịch Ca(OH)<sub>2</sub>.</p><p>(c) Đun nóng dung dịch Ca(HCO<sub>3</sub>)<sub>2</sub>.</p><p>(d) Cho (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> vào dung dịch Ba(OH)<sub>2</sub> đun nóng.</p><p>(đ) Cho dung dịch AgNO<sub>3</sub> vào dung dịch Fe(NO<sub>3</sub>)<sub>2</sub>. Sau khi các phản ứng kết thúc, số thí nghiệm vừa thu được kết tủa vừa thu được chất khí là :</p>",
+    "stem": "<p>Thực hiện các thí nghiệm sau:</p><p>(a) Cho kim loại Na vào dung dịch Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>.</p><p>(b) Cho dung dịch NaHCO<sub>3</sub> vào dung dịch Ca(OH)<sub>2</sub>.</p><p>(c) Đun nóng dung dịch Ca(HCO<sub>3</sub>)<sub>2</sub>.</p><p>(d) Cho (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> vào dung dịch Ba(OH)<sub>2</sub> đun nóng.</p><p>(đ) Cho dung dịch AgNO<sub>3</sub> vào dung dịch Fe(NO<sub>3</sub>)<sub>2</sub>. Sau khi các phản ứng kết thúc, số thí nghiệm vừa thu được kết tủa vừa thu được chất khí là:</p>",
     "options": [
       "A. 5.",
       "B. 2.",
@@ -1718,7 +1718,7 @@
     ],
     "answer": "C",
     "traps": [
-      "Quên khí H2 thoát ra khi cho kim loại Na vào dung dịch muối."
+      "Quên khí H₂ thoát ra khi cho kim loại Na vào dung dịch muối."
     ],
     "hints": [
       "Luôn viết đầy đủ phản ứng của kim loại kiềm với nước trước khi xét phản ứng với muối."
@@ -1745,7 +1745,7 @@
       "Nhầm cryolite với cao lanh hoặc bauxite với dolomite."
     ],
     "hints": [
-      "Cryolite = Na3AlF6; quặng nhôm = bauxite (Al2O3.2H2O)."
+      "Cryolite = Na₃AlF₆; quặng nhôm = bauxite (Al₂O₃.2H2O)."
     ],
     "solution": "Quan sát sơ đồ thùng điện phân nóng chảy Al<sub>2</sub>O<sub>3</sub>:<br>• <b>(a) Đúng:</b> Cryolite (Na<sub>3</sub>AlF<sub>6</sub>) hạ nhiệt độ nóng chảy của Al<sub>2</sub>O<sub>3</sub> từ ~2050°C xuống ~900°C.<br>• <b>(b) Đúng:</b> O<sub>2</sub> sinh ra ở anode đốt cháy cực dương than chì tạo CO, CO<sub>2</sub> nên phải thay định kì.<br>• <b>(c) Sai:</b> Công thức cryolite là <b>Na<sub>3</sub>AlF<sub>6</sub></b> (Al<sub>2</sub>O<sub>3</sub>·2SiO<sub>2</sub>·2H<sub>2</sub>O là cao lanh/đất sét).<br>• <b>(d) Đúng:</b> Chất Y nằm ở đáy thùng là Al nóng chảy (nặng hơn hỗn hợp X), được tháo định kì qua cửa tháo.<br>• <b>(e) Sai:</b> Nguyên liệu sản xuất nhôm là quặng <b>bauxite</b> (dolomite là CaCO<sub>3</sub>·MgCO<sub>3</sub>).<br>⇒ Có <b>3</b> phát biểu đúng: (a), (b), (d) → chọn <b>B</b>.",
     "image": "images/ltdn_p20_i1.webp"
@@ -1816,10 +1816,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Bẫy chữ 'bị khử thành Zn2+' ở ý (3) — đúng phải là 'bị oxi hóa thành Zn2+'."
+      "Bẫy chữ 'bị khử thành Zn²⁺' ở ý (3) — đúng phải là 'bị oxi hóa thành Zn²⁺'."
     ],
     "hints": [
-      "Zn → Zn2+ + 2e là quá trình oxi hóa (Zn bị oxi hóa)."
+      "Zn → Zn²⁺ + 2e là quá trình oxi hóa (Zn bị oxi hóa)."
     ],
     "solution": "Quan sát hình vẽ: TN 1 cắm cả Zn và Cu vào cùng 1 quả chanh (mạch kín); TN 2 cắm vào 2 quả chanh tách rời (hở mạch).<br>• <b>(1) Đúng:</b> TN 1 tạo pin điện hóa kín mạch nên đèn LED sáng; TN 2 hở mạch nên đèn không sáng.<br>• <b>(2) Đúng:</b> Ở TN 1, Zn là anode nên electron chuyển dời từ thanh Zn sang thanh Cu.<br>• <b>(3) Sai:</b> Thanh kẽm bị <b>oxi hóa</b> (không phải bị khử) thành Zn²⁺.<br>• <b>(4) Đúng:</b> TN 1 xảy ra ăn mòn điện hóa.<br>• <b>(5) Đúng:</b> TN 2 hai điện cực không cùng tiếp xúc 1 dung dịch điện li nên chỉ xảy ra ăn mòn hóa học ở thanh Zn.<br>⇒ Có <b>4</b> nhận định đúng: (1), (2), (4), (5) → chọn <b>B</b>.",
     "image": "images/ltdn_p21_i2.webp"
@@ -1913,7 +1913,7 @@
     ],
     "answer": "D",
     "traps": [
-      "Quên 3 vị trí ortho, meta, para trên vòng benzene của HCOO-C6H4-CH=CH2."
+      "Quên 3 vị trí ortho, meta, para trên vòng benzene của HCOO-C₆H₄-CH=CH2."
     ],
     "hints": [
       "Tính k = 6 = 4 (vòng benzene) + 1 (COO) + 1 (C=C), rồi phân bố nhóm C=C ở phía acid hoặc phía phenol."
@@ -1928,7 +1928,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 83)",
-    "stem": "<p>Cho các phát biểu sau:</p><p>(a) Glucose phản ứng với Cu(OH)<sub>2</sub> trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch.</p><p>(b) Trong môi trường acid, glucose và fructose có thể chuyển hóa lẫn nhau.</p><p>(c) Có thể phân biệt glucose và fructose bằng phản ứng với nước bromine.</p><p>(d) Trong dung dịch, glucose và fructose đều hòa tan Cu(OH)<sub>2</sub> ở nhiệt độ thường cho dung dịch màu xanh lam.</p><p>(e) Fructose là hợp chất đa chức.</p><p>(g) Có thể điều chế ethyl alcohol từ glucose bằng phương pháp lên men.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(a) Glucose phản ứng với Cu(OH)<sub>2</sub> trong môi trường kiềm khi đun nóng tạo kết tủa đỏ gạch.</p><p>(b) Trong môi trường acid, glucose và fructose có thể chuyển hóa lẫn nhau.</p><p>(c) Có thể phân biệt glucose và fructose bằng phản ứng với nước bromine.</p><p>(d) Trong dung dịch, glucose và fructose đều hòa tan Cu(OH)<sub>2</sub> ở nhiệt độ thường cho dung dịch màu xanh lam.</p><p>(e) Fructose là hợp chất đa chức.</p><p>(g) Có thể điều chế ethyl alcohol từ glucose bằng phương pháp lên men.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 4.",
       "B. 5.",
@@ -1940,7 +1940,7 @@
       "Nhầm fructose là hợp chất đa chức thay vì tạp chức."
     ],
     "hints": [
-      "Nước Br2 phân biệt được glucose (mất màu) và fructose (không mất màu)."
+      "Nước Br₂ phân biệt được glucose (mất màu) và fructose (không mất màu)."
     ],
     "solution": "• <b>(a) Đúng:</b> Glucose có nhóm –CHO nên đun nóng với Cu(OH)<sub>2</sub>/OH⁻ tạo kết tủa đỏ gạch Cu<sub>2</sub>O.<br>• <b>(b) Sai:</b> Glucose và fructose chuyển hóa lẫn nhau trong môi trường <b>kiềm</b> (không phải acid).<br>• <b>(c) Đúng:</b> Glucose làm mất màu nước Br<sub>2</sub> còn fructose thì không.<br>• <b>(d) Đúng:</b> Cả hai hòa tan Cu(OH)<sub>2</sub> ở nhiệt độ thường tạo dung dịch xanh lam.<br>• <b>(e) Sai:</b> Fructose là hợp chất <b>tạp chức</b> (không phải đa chức).<br>• <b>(g) Đúng:</b> Lên men glucose tạo ethyl alcohol.<br>⇒ Có <b>4</b> phát biểu đúng: (a), (c), (d), (g) → chọn <b>A</b>."
   },
@@ -1952,7 +1952,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 84)",
-    "stem": "<p>Nicotine là một chất gây nghiện, chất độc thần kinh có trong cây thuốc lá. Nicotine chiếm 0,6 đến 3% trọng lượng của cây thuốc lá khô. Công thức cấu tạo của nicotine cho như hình bên.</p><p>Cho các phát biểu sau:</p><p>(a) Nicotine có công thức phân tử là C<sub>10</sub>H<sub>14</sub>N<sub>2</sub>.</p><p>(b) Nicotine có tính lưỡng tính.</p><p>(c) Trong một phân tử nicotin có 3 liên kết π.</p><p>(d) Nicotine có phản ứng với dung dịch HCl.</p><p>(e) Nicotine thuộc loại amine thơm có chứa vòng benzene.</p><p>Trong các phát biểu trên, số phát biểu đúng :</p>",
+    "stem": "<p>Nicotine là một chất gây nghiện, chất độc thần kinh có trong cây thuốc lá. Nicotine chiếm 0,6 đến 3% trọng lượng của cây thuốc lá khô. Công thức cấu tạo của nicotine cho như hình bên.</p><p>Cho các phát biểu sau:</p><p>(a) Nicotine có công thức phân tử là C<sub>10</sub>H<sub>14</sub>N<sub>2</sub>.</p><p>(b) Nicotine có tính lưỡng tính.</p><p>(c) Trong một phân tử nicotin có 3 liên kết π.</p><p>(d) Nicotine có phản ứng với dung dịch HCl.</p><p>(e) Nicotine thuộc loại amine thơm có chứa vòng benzene.</p><p>Trong các phát biểu trên, số phát biểu đúng:</p>",
     "options": [
       "A. 2.",
       "B. 3.",
@@ -1977,7 +1977,7 @@
     "level": "Nhận biết",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 85)",
-    "stem": "<p>Cho các tính chất sau:</p><p>(1) có vị ngọt</p><p>(2) dễ tan trong nước</p><p>(3) có phản ứng với thuốc thử Tollens</p><p>(4) bị thủy phân trong môi trường kiềm.</p><p>(5) hòa tan Cu(OH)<sub>2</sub> trong môi trường kiềm thành dung dịch màu xanh lam.</p><p>Số tính chất đúng với saccharose :</p>",
+    "stem": "<p>Cho các tính chất sau:</p><p>(1) có vị ngọt</p><p>(2) dễ tan trong nước</p><p>(3) có phản ứng với thuốc thử Tollens</p><p>(4) bị thủy phân trong môi trường kiềm.</p><p>(5) hòa tan Cu(OH)<sub>2</sub> trong môi trường kiềm thành dung dịch màu xanh lam.</p><p>Số tính chất đúng với saccharose:</p>",
     "options": [
       "A. 3.",
       "B. 4.",
@@ -2001,7 +2001,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 86)",
-    "stem": "<p>Có 5 dung dịch đựng trong 5 lọ riêng biệt, mỗi dung dịch chỉ chứa 1 chất tan có nồng độ 0,1M, gồm: (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, K<sub>2</sub>SO<sub>4</sub>, Ba(OH)<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>, HCl. Tiến hành thí nghiệm với các dung dịch trên cho kết quả như sau:</p><p>- Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (3) có kết tủa và khí thoát ra.</p><p>- Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (1) hoặc dung dịch ở lọ (4) đều có kết tủa.</p><p>- Dung dịch ở lọ (4) tác dụng với dung dịch ở lọ (5) có khí thoát ra.</p><p>Cho các phát biểu sau:</p><p>(a) Độ pH của dung dịch ở lọ (4) lớn hơn độ pH của dung dịch ở lọ (1).</p><p>(b) Nhỏ vài giọt phenolphtalein vào dung dịch ở lọ (2), phenolphtalein chuyển sang màu hồng.</p><p>(c) Chất tan trong lọ (5) có trong dịch vị của dạ dày của con người.</p><p>(d) Cho dung dịch BaCl<sub>2</sub> vào dung dịch ở lọ (3), thấy xuất hiện kết tủa.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Có 5 dung dịch đựng trong 5 lọ riêng biệt, mỗi dung dịch chỉ chứa 1 chất tan có nồng độ 0,1M, gồm: (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, K<sub>2</sub>SO<sub>4</sub>, Ba(OH)<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>, HCl. Tiến hành thí nghiệm với các dung dịch trên cho kết quả như sau:</p><p>- Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (3) có kết tủa và khí thoát ra.</p><p>- Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (1) hoặc dung dịch ở lọ (4) đều có kết tủa.</p><p>- Dung dịch ở lọ (4) tác dụng với dung dịch ở lọ (5) có khí thoát ra.</p><p>Cho các phát biểu sau:</p><p>(a) Độ pH của dung dịch ở lọ (4) lớn hơn độ pH của dung dịch ở lọ (1).</p><p>(b) Nhỏ vài giọt phenolphtalein vào dung dịch ở lọ (2), phenolphtalein chuyển sang màu hồng.</p><p>(c) Chất tan trong lọ (5) có trong dịch vị của dạ dày của con người.</p><p>(d) Cho dung dịch BaCl<sub>2</sub> vào dung dịch ở lọ (3), thấy xuất hiện kết tủa.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 4.",
       "B. 2.",
@@ -2010,10 +2010,10 @@
     ],
     "answer": "A",
     "traps": [
-      "Xác định nhầm giữa lọ (1) K2SO4 và lọ (4) Na2CO3."
+      "Xác định nhầm giữa lọ (1) K₂SO₄ và lọ (4) Na₂CO₃."
     ],
     "hints": [
-      "Dựa vào dữ kiện '(4) + (5) có khí' để chốt (4) là Na2CO3 và (5) là HCl."
+      "Dựa vào dữ kiện '(4) + (5) có khí' để chốt (4) là Na₂CO₃ và (5) là HCl."
     ],
     "solution": "Xác định 5 lọ dung dịch 0,1M ((NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, K<sub>2</sub>SO<sub>4</sub>, Ba(OH)<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>, HCl):<br>• (2) tác dụng với 3 lọ (1), (3), (4) đều có kết tủa, riêng với (3) có cả khí ⇒ <b>(2) là Ba(OH)<sub>2</sub></b> và <b>(3) là (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub></b> (tạo BaSO<sub>4</sub>↓ + NH<sub>3</sub>↑).<br>• (4) vừa tạo kết tủa với (2), vừa tạo khí với (5) ⇒ <b>(4) là Na<sub>2</sub>CO<sub>3</sub></b>, <b>(5) là HCl</b> (tạo CO<sub>2</sub>↑), còn lại <b>(1) là K<sub>2</sub>SO<sub>4</sub></b>.<br>Xét các phát biểu:<br>• <b>(a) Đúng:</b> Na<sub>2</sub>CO<sub>3</sub> (pH &gt; 7) có pH lớn hơn K<sub>2</sub>SO<sub>4</sub> (pH = 7).<br>• <b>(b) Đúng:</b> Ba(OH)<sub>2</sub> là base mạnh làm phenolphthalein hóa hồng.<br>• <b>(c) Đúng:</b> HCl có trong dịch vị dạ dày.<br>• <b>(d) Đúng:</b> BaCl<sub>2</sub> + (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> → BaSO<sub>4</sub>↓ trắng.<br>⇒ Cả <b>4</b> phát biểu đều đúng → chọn <b>A</b>."
   },
@@ -2025,7 +2025,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 87)",
-    "stem": "<p>X là một amine trong những chất tạo ra mùi tanh của cá, đặc biệt là cá mè. Phân tích thành phần nguyên tố chất X thu được kết quả sau: 61,02% C; 15,25% H; 23,73%N về khối lượng. Bằng phương pháp khác, xác định được phân tử X có cấu trúc đối xứng. Cho các nhận định sau:</p><p>(a) X là (CH<sub>3</sub>)<sub>3</sub>N</p><p>(b) Phổ khối lượng của X có tín hiệu m/z lớn nhất bằng 59.</p><p>(c) Khi cho dung dịch nitrous acid vào dung dịch X thấy có khí nitrogen thoát ra.</p><p>(d) Phổ IR của X không có tín hiệu đặc trưng của liên kết N-H (có sóng từ 3500 - 3300 cm⁻¹).</p><p>Số nhận định đúng là :</p>",
+    "stem": "<p>X là một amine trong những chất tạo ra mùi tanh của cá, đặc biệt là cá mè. Phân tích thành phần nguyên tố chất X thu được kết quả sau: 61,02% C; 15,25% H; 23,73%N về khối lượng. Bằng phương pháp khác, xác định được phân tử X có cấu trúc đối xứng. Cho các nhận định sau:</p><p>(a) X là (CH<sub>3</sub>)<sub>3</sub>N</p><p>(b) Phổ khối lượng của X có tín hiệu m/z lớn nhất bằng 59.</p><p>(c) Khi cho dung dịch nitrous acid vào dung dịch X thấy có khí nitrogen thoát ra.</p><p>(d) Phổ IR của X không có tín hiệu đặc trưng của liên kết N-H (có sóng từ 3500 - 3300 cm⁻¹).</p><p>Số nhận định đúng là:</p>",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -2034,12 +2034,12 @@
     ],
     "answer": "C",
     "traps": [
-      "Nhầm mọi amine đều phản ứng với HNO2 tạo khí N2."
+      "Nhầm mọi amine đều phản ứng với HNO₂ tạo khí N₂."
     ],
     "hints": [
-      "Trimethylamine (CH3)3N là amine bậc III nên không có liên kết N-H và không tạo N2 với HNO2."
+      "Trimethylamine (CH₃)₃N là amine bậc III nên không có liên kết N-H và không tạo N₂ với HNO₂."
     ],
-    "solution": "Tìm CTPT của X: n<sub>C</sub> : n<sub>H</sub> : n<sub>N</sub> = (61,02/12) : (15,25/1) : (23,73/14) = 5,085 : 15,25 : 1,695 = 3 : 9 : 1 ⇒ <b>C<sub>3</sub>H<sub>9</sub>N</b>.<br>Vì X có cấu trúc đối xứng ⇒ X là trimethylamine <b>(CH<sub>3</sub>)<sub>3</sub>N</b> (amine bậc III).<br>• <b>(a) Đúng:</b> X là (CH<sub>3</sub>)<sub>3</sub>N.<br>• <b>(b) Đúng:</b> M(C<sub>3</sub>H<sub>9</sub>N) = <b>59</b> ⇒ m/z lớn nhất là 59.<br>• <b>(c) Sai:</b> Amine bậc III <b>không</b> phản ứng với HNO<sub>2</sub> giải phóng khí N<sub>2</sub> (chỉ amine bậc I mạch hở mới giải phóng N<sub>2</sub>).<br>• <b>(d) Đúng:</b> (CH<sub>3</sub>)<sub>3</sub>N không có liên kết N–H nên không có tín hiệu ở vùng 3500–3300 cm⁻¹ trên phổ IR.<br>⇒ Có <b>3</b> nhận định đúng: (a), (b), (d) → chọn <b>C</b>."
+    "solution": "Tìm CTPT của X: n<sub>C</sub>: n<sub>H</sub>: n<sub>N</sub> = (61,02/12): (15,25/1): (23,73/14) = 5,085: 15,25: 1,695 = 3: 9: 1 ⇒ <b>C<sub>3</sub>H<sub>9</sub>N</b>.<br>Vì X có cấu trúc đối xứng ⇒ X là trimethylamine <b>(CH<sub>3</sub>)<sub>3</sub>N</b> (amine bậc III).<br>• <b>(a) Đúng:</b> X là (CH<sub>3</sub>)<sub>3</sub>N.<br>• <b>(b) Đúng:</b> M(C<sub>3</sub>H<sub>9</sub>N) = <b>59</b> ⇒ m/z lớn nhất là 59.<br>• <b>(c) Sai:</b> Amine bậc III <b>không</b> phản ứng với HNO<sub>2</sub> giải phóng khí N<sub>2</sub> (chỉ amine bậc I mạch hở mới giải phóng N<sub>2</sub>).<br>• <b>(d) Đúng:</b> (CH<sub>3</sub>)<sub>3</sub>N không có liên kết N–H nên không có tín hiệu ở vùng 3500–3300 cm⁻¹ trên phổ IR.<br>⇒ Có <b>3</b> nhận định đúng: (a), (b), (d) → chọn <b>C</b>."
   },
   {
     "id": "ltdn_88",
@@ -2049,7 +2049,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 88)",
-    "stem": "<p>Cho các cân bằng sau :</p><p>(1) 2SO<sub>2</sub>(k) + O<sub>2</sub>(k) ⇋ 2SO<sub>3</sub>(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> &lt; 0).</p><p>(2) N<sub>2</sub>(k) + 3H<sub>2</sub>(k) ⇋ 2NH<sub>3</sub>(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> &lt; 0)</p><p>(3) C(r) + H<sub>2</sub>O(k) ⇋ CO(k) + H<sub>2</sub>(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> > 0)</p><p>(4) 2HI(k) ⇋ H<sub>2</sub>(k) + I<sub>2</sub>(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> > 0)</p><p>(5) CO<sub>2</sub>(k) + C(r) ⇋ 2CO(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> > 0) Khi tăng áp suất hoặc giảm nhiệt độ cân bằng đều chuyển dịch theo chiều thuận. Số cân bằng hoá học thỏa mãn đặc điểm trên là :</p>",
+    "stem": "<p>Cho các cân bằng sau:</p><p>(1) 2SO<sub>2</sub>(k) + O<sub>2</sub>(k) ⇋ 2SO<sub>3</sub>(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> &lt; 0).</p><p>(2) N<sub>2</sub>(k) + 3H<sub>2</sub>(k) ⇋ 2NH<sub>3</sub>(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> &lt; 0)</p><p>(3) C(r) + H<sub>2</sub>O(k) ⇋ CO(k) + H<sub>2</sub>(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> > 0)</p><p>(4) 2HI(k) ⇋ H<sub>2</sub>(k) + I<sub>2</sub>(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> > 0)</p><p>(5) CO<sub>2</sub>(k) + C(r) ⇋ 2CO(k) (Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> > 0) Khi tăng áp suất hoặc giảm nhiệt độ cân bằng đều chuyển dịch theo chiều thuận. Số cân bằng hoá học thỏa mãn đặc điểm trên là:</p>",
     "options": [
       "A. 2.",
       "B. 1.",
@@ -2073,7 +2073,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 89)",
-    "stem": "<p>Quan sát hình mô phỏng thí nghiệm sau :</p><p>Cho các phát biểu sau đây :</p><p>(1) Hình mô phỏng thí nghiệm phương pháp sắc kí cột.</p><p>(2) Các chất a, b, c có khả năng tan trong dung môi (pha động) và khả năng bị hấp phụ bởi chất hấp phụ (pha tĩnh) khác nhau nên bị tách ra khỏi nhau trong cột sắc kí.</p><p>(3) Chất bị hấp phụ mạnh nhất là chất c.</p><p>(4) Chất hấp phụ kém nhất là chất a.</p><p>(5) Chất c hòa tan trong dung môi tốt nhất.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Quan sát hình mô phỏng thí nghiệm sau:</p><p>Cho các phát biểu sau đây:</p><p>(1) Hình mô phỏng thí nghiệm phương pháp sắc kí cột.</p><p>(2) Các chất a, b, c có khả năng tan trong dung môi (pha động) và khả năng bị hấp phụ bởi chất hấp phụ (pha tĩnh) khác nhau nên bị tách ra khỏi nhau trong cột sắc kí.</p><p>(3) Chất bị hấp phụ mạnh nhất là chất c.</p><p>(4) Chất hấp phụ kém nhất là chất a.</p><p>(5) Chất c hòa tan trong dung môi tốt nhất.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -2131,10 +2131,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Bỏ sót đồng phân mạch nhánh HCOOCH=C(CH3)2 ở ý (2)."
+      "Bỏ sót đồng phân mạch nhánh HCOOCH=C(CH₃)₂ ở ý (2)."
     ],
     "hints": [
-      "Gốc -CH=C(CH3)2 khi thủy phân chuyển vị thành aldehyde (CH3)2CH-CHO."
+      "Gốc -CH=C(CH₃)₂ khi thủy phân chuyển vị thành aldehyde (CH₃)₂CH-CHO."
     ],
     "solution": "• <b>(1) Đúng:</b> Chất béo không tan trong nước, nhẹ hơn nước, tan tốt trong dung môi hữu cơ.<br>• <b>(2) Đúng:</b> Các ester C<sub>5</sub>H<sub>8</sub>O<sub>2</sub> tạo aldehyde (có dạng RCOO–CH=CH–R' hoặc RCOO–CH=CR'R''):<br>HCOOCH=CHCH<sub>2</sub>CH<sub>3</sub>, HCOOCH=C(CH<sub>3</sub>)<sub>2</sub>, CH<sub>3</sub>COOCH=CHCH<sub>3</sub>, C<sub>2</sub>H<sub>5</sub>COOCH=CH<sub>2</sub> ⇒ đúng <b>4</b> ester cấu tạo.<br>• <b>(3) Sai:</b> Trong công nghiệp điều chế từ acetic acid đậm đặc (không dùng giấm ăn loãng).<br>• <b>(4) Đúng:</b> Thủy phân chất béo trong môi trường acid là thuận nghịch.<br>• <b>(5) Đúng:</b> CH<sub>3</sub>OH + CH<sub>2</sub>=C(CH<sub>3</sub>)COOH → methyl methacrylate (dùng trùng hợp tạo thủy tinh hữu cơ PMMA).<br>• <b>(6) Đúng:</b> Hydrogen hóa dầu thực vật (chất béo lỏng) tạo chất béo rắn / bơ nhân tạo.<br>⇒ Có <b>5</b> nhận xét đúng: (1), (2), (4), (5), (6) → chọn <b>C</b>."
   },
@@ -2158,7 +2158,7 @@
       "Quên đồng phân allene (buta-1,2-diene) ở ý (d) hoặc quên vinylacetylene ở ý (g)."
     ],
     "hints": [
-      "C4H6 mạch hở gồm 2 alkyne và 2 alkadiene."
+      "C₄H₆ mạch hở gồm 2 alkyne và 2 alkadiene."
     ],
     "solution": "• <b>(a) Đúng:</b> Ethylene là alkene quan trọng nhất trong công nghiệp tổng hợp polymer và hữu cơ.<br>• <b>(b) Sai:</b> Trong công nghiệp, ethylene được sản xuất chủ yếu bằng cracking dầu mỏ/khí tự nhiên (không phải từ ethanol).<br>• <b>(c) Đúng:</b> Acetylene + AgNO<sub>3</sub>/NH<sub>3</sub> → kết tủa vàng nhạt Ag<sub>2</sub>C<sub>2</sub>.<br>• <b>(d) Đúng:</b> 4 đồng phân cấu tạo mạch hở của C<sub>4</sub>H<sub>6</sub>: but-1-yne, but-2-yne, buta-1,3-diene, buta-1,2-diene.<br>• <b>(e) Sai:</b> Styrene là C<sub>6</sub>H<sub>5</sub>–CH=CH<sub>2</sub> (C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>CH<sub>3</sub> là ethylbenzene).<br>• <b>(g) Đúng:</b> 4 hydrocarbon thể khí (≤ 4 C) có liên kết ba đầu mạch tác dụng AgNO<sub>3</sub>/NH<sub>3</sub>: C<sub>2</sub>H<sub>2</sub>, CH≡C–CH<sub>3</sub>, CH≡C–CH<sub>2</sub>–CH<sub>3</sub>, CH≡C–CH=CH<sub>2</sub>.<br>⇒ Có <b>4</b> phát biểu đúng: (a), (c), (d), (g) → chọn <b>A</b>."
   },
@@ -2179,12 +2179,12 @@
     ],
     "answer": "B",
     "traps": [
-      "Quên muối NaHCO3 dư ở ý (b) hoặc quên FeCl3 dư ở ý (e)."
+      "Quên muối NaHCO₃ dư ở ý (b) hoặc quên FeCl₃ dư ở ý (e)."
     ],
     "hints": [
       "Kiểm tra kỹ chất dư trong dung dịch sau phản ứng."
     ],
-    "solution": "Xét dung dịch sau phản ứng có chứa đúng <b>2 muối</b> hay không:<br>• (a) n<sub>OH⁻</sub>/n<sub>CO2</sub> = 1,3 ⇒ tạo BaCO<sub>3</sub>↓ và Ba(HCO<sub>3</sub>)<sub>2</sub> ⇒ chỉ 1 muối tan.<br>• <b>(b) Đúng:</b> NaHCO<sub>3</sub> dư + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub>↓ + <b>Na<sub>2</sub>CO<sub>3</sub> + NaHCO<sub>3</sub> dư</b> (2 muối).<br>• <b>(c) Đúng:</b> Cl<sub>2</sub> + 2NaOH → <b>NaCl + NaClO</b> + H<sub>2</sub>O (2 muối).<br>• <b>(d) Đúng:</b> x mol KHSO<sub>4</sub> + x mol NaHCO<sub>3</sub> → CO<sub>2</sub> + H<sub>2</sub>O + dd chứa <b>K<sub>2</sub>SO<sub>4</sub> và Na<sub>2</sub>SO<sub>4</sub></b> (2 muối).<br>• (e) Mg + FeCl<sub>3</sub> dư → MgCl<sub>2</sub>, FeCl<sub>2</sub>, FeCl<sub>3</sub> dư (3 muối).<br>• (f) NH<sub>3</sub> dư + AlCl<sub>3</sub> → Al(OH)<sub>3</sub>↓ + NH<sub>4</sub>Cl (1 muối).<br>• (g) Ba + CuSO<sub>4</sub> dư → BaSO<sub>4</sub>↓ + Cu(OH)<sub>2</sub>↓ + CuSO<sub>4</sub> dư (1 muối).<br>⇒ Có <b>3</b> thí nghiệm: (b), (c), (d) → chọn <b>B</b>."
+    "solution": "Xét dung dịch sau phản ứng có chứa đúng <b>2 muối</b> hay không:<br>• (a) n<sub>OH⁻</sub>/n<sub>CO₂</sub> = 1,3 ⇒ tạo BaCO<sub>3</sub>↓ và Ba(HCO<sub>3</sub>)<sub>2</sub> ⇒ chỉ 1 muối tan.<br>• <b>(b) Đúng:</b> NaHCO<sub>3</sub> dư + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub>↓ + <b>Na<sub>2</sub>CO<sub>3</sub> + NaHCO<sub>3</sub> dư</b> (2 muối).<br>• <b>(c) Đúng:</b> Cl<sub>2</sub> + 2NaOH → <b>NaCl + NaClO</b> + H<sub>2</sub>O (2 muối).<br>• <b>(d) Đúng:</b> x mol KHSO<sub>4</sub> + x mol NaHCO<sub>3</sub> → CO<sub>2</sub> + H<sub>2</sub>O + dd chứa <b>K<sub>2</sub>SO<sub>4</sub> và Na<sub>2</sub>SO<sub>4</sub></b> (2 muối).<br>• (e) Mg + FeCl<sub>3</sub> dư → MgCl<sub>2</sub>, FeCl<sub>2</sub>, FeCl<sub>3</sub> dư (3 muối).<br>• (f) NH<sub>3</sub> dư + AlCl<sub>3</sub> → Al(OH)<sub>3</sub>↓ + NH<sub>4</sub>Cl (1 muối).<br>• (g) Ba + CuSO<sub>4</sub> dư → BaSO<sub>4</sub>↓ + Cu(OH)<sub>2</sub>↓ + CuSO<sub>4</sub> dư (1 muối).<br>⇒ Có <b>3</b> thí nghiệm: (b), (c), (d) → chọn <b>B</b>."
   },
   {
     "id": "ltdn_94",
@@ -2206,7 +2206,7 @@
       "Nhầm benzylamine cũng là arylamine không làm đổi màu quỳ tím như aniline."
     ],
     "hints": [
-      "Benzylamine có nhóm -NH2 gắn vào -CH2- (không gắn trực tiếp vào vòng thơm) nên tính base mạnh, làm xanh quỳ tím."
+      "Benzylamine có nhóm -NH₂ gắn vào -CH2- (không gắn trực tiếp vào vòng thơm) nên tính base mạnh, làm xanh quỳ tím."
     ],
     "solution": "• <b>(a) Sai:</b> Aniline ít tan trong nước nên dung dịch bị vẩn đục/tách lớp, không trong suốt.<br>• <b>(b) Sai:</b> Aniline có tính base rất yếu nên <b>không</b> làm đổi màu giấy quỳ tím.<br>• <b>(c) Đúng:</b> Thêm HCl tạo muối C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub>Cl tan tốt ⇒ dung dịch trở nên trong suốt.<br>• <b>(d) Đúng:</b> Nhỏ Br<sub>2</sub> vào dung dịch muối aniline (hoặc aniline) vẫn xảy ra phản ứng thế vòng thơm tạo kết tủa trắng 2,4,6-tribromoaniline.<br>• <b>(e) Sai:</b> Benzylamine (C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>NH<sub>2</sub>) có tính base mạnh hơn NH<sub>3</sub> nên làm quỳ tím hóa xanh (khác aniline).<br>⇒ Có <b>2</b> phát biểu đúng: (c), (d) → chọn <b>B</b>."
   },
@@ -2218,7 +2218,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 95)",
-    "stem": "<p>Cho các phát biểu sau:</p><p>(1) Dung dịch glucose hòa tan được Cu(OH)<sub>2</sub> ở điều kiện thường, tạo phức xanh lam.</p><p>(2) Lòng trắng trứng hòa tan được Cu(OH)<sub>2</sub> ở điều kiện thường, tạo phức màu xanh tím.</p><p>(3) Nhỏ dung dịch iodine vào dung dịch hồ tinh bột, xuất hiện màu tím.</p><p>(4) Cho dung dịch aniline vào nước bromine, xuất hiện kết tủa trắng.</p><p>(5) Cho dung dịch fructose vào dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>, đun nóng thu được kết tủa bạc trắng.</p><p>(6) Cho aniline vào nước cất, để yên thấy dung dịch phân lớp.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(1) Dung dịch glucose hòa tan được Cu(OH)<sub>2</sub> ở điều kiện thường, tạo phức xanh lam.</p><p>(2) Lòng trắng trứng hòa tan được Cu(OH)<sub>2</sub> ở điều kiện thường, tạo phức màu xanh tím.</p><p>(3) Nhỏ dung dịch iodine vào dung dịch hồ tinh bột, xuất hiện màu tím.</p><p>(4) Cho dung dịch aniline vào nước bromine, xuất hiện kết tủa trắng.</p><p>(5) Cho dung dịch fructose vào dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>, đun nóng thu được kết tủa bạc trắng.</p><p>(6) Cho aniline vào nước cất, để yên thấy dung dịch phân lớp.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -2242,7 +2242,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 96)",
-    "stem": "<p>Cho E (C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>) và F (C<sub>4</sub>H<sub>6</sub>O<sub>5</sub>) là các chất hữu cơ mạch hở. Trong phân tử chất F chứa đồng thời các nhóm -OH, -COO- và -COOH. Cho các chuyển hóa sau:</p><p>(1) E + NaOH (t°) → X + Y</p><p>(2) F + NaOH (t°) → X + H<sub>2</sub>O</p><p>(3) X + HCl → Z + NaCl Biết X, Y, Z là các hợp chất hữu cơ. Cho các phát biểu sau:</p><p>(a) Chất X có số nguyên tử oxygen bằng số nguyên tử hydrogen.</p><p>(b) Phân tử chất E chứa đồng thời nhóm -OH và nhóm -COOH.</p><p>(c) Trong công nghiệp, chất Y được điều chế trực tiếp từ ethylene.</p><p>(d) Nhiệt độ sôi của chất Y nhỏ hơn nhiệt độ sôi của ethyl alcohol.</p><p>Số nhận định đúng là</p>",
+    "stem": "<p>Cho E (C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>) và F (C<sub>4</sub>H<sub>6</sub>O<sub>5</sub>) là các chất hữu cơ mạch hở. Trong phân tử chất F chứa đồng thời các nhóm -OH, -COO⁻ và -COOH. Cho các chuyển hóa sau:</p><p>(1) E + NaOH (t°) → X + Y</p><p>(2) F + NaOH (t°) → X + H<sub>2</sub>O</p><p>(3) X + HCl → Z + NaCl Biết X, Y, Z là các hợp chất hữu cơ. Cho các phát biểu sau:</p><p>(a) Chất X có số nguyên tử oxygen bằng số nguyên tử hydrogen.</p><p>(b) Phân tử chất E chứa đồng thời nhóm -OH và nhóm -COOH.</p><p>(c) Trong công nghiệp, chất Y được điều chế trực tiếp từ ethylene.</p><p>(d) Nhiệt độ sôi của chất Y nhỏ hơn nhiệt độ sôi của ethyl alcohol.</p><p>Số nhận định đúng là</p>",
     "options": [
       "A. 3.",
       "B. 2.",
@@ -2323,10 +2323,10 @@
     ],
     "answer": "A",
     "traps": [
-      "Đếm thiếu 1 nhóm -NH2 nhánh của Lysine ở ý (b)."
+      "Đếm thiếu 1 nhóm -NH₂ nhánh của Lysine ở ý (b)."
     ],
     "hints": [
-      "Mỗi gốc Lys có 2 nhóm -NH2 nên Val-Val-Lys cần 1 + 1 + 2 = 4 mol HCl."
+      "Mỗi gốc Lys có 2 nhóm -NH₂ nên Val-Val-Lys cần 1 + 1 + 2 = 4 mol HCl."
     ],
     "solution": "• <b>(a) Đúng:</b> Amino acid đầu N còn nhóm –NH<sub>2</sub> tự do.<br>• <b>(b) Sai:</b> Val-Val-Lys có 3 gốc α-amino acid (1 Val, 1 Val, 1 Lys có 2 –NH<sub>2</sub>) ⇒ tổng <b>4 nhóm –NH<sub>2</sub></b> sau thủy phân ⇒ 1 mol tác dụng tối đa <b>4 mol HCl</b>.<br>• <b>(c) Đúng:</b> Val-Glu có 1 gốc Val (1 –COOH) và 1 gốc Glu (2 –COOH) ⇒ 1 mol tác dụng tối đa <b>3 mol KOH</b>.<br>• <b>(d) Đúng:</b> Thủy phân hoàn toàn protein đơn giản thu được các α-amino acid.<br>• <b>(e) Đúng:</b> Dung dịch protein có phản ứng màu biuret với Cu(OH)<sub>2</sub>/OH⁻ cho màu tím đặc trưng.<br>⇒ Có <b>4</b> phát biểu đúng: (a), (c), (d), (e) → chọn <b>A</b>."
   },
@@ -2347,10 +2347,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Nhầm aniline nổi trên nước (thực tế aniline nặng hơn nước) và nhầm màu kết tủa với Br2."
+      "Nhầm aniline nổi trên nước (thực tế aniline nặng hơn nước) và nhầm màu kết tủa với Br₂."
     ],
     "hints": [
-      "Aniline nặng hơn nước (nằm lớp dưới), không làm xanh quỳ tím và tạo kết tủa trắng với Br2."
+      "Aniline nặng hơn nước (nằm lớp dưới), không làm xanh quỳ tím và tạo kết tủa trắng với Br₂."
     ],
     "solution": "• <b>(a) Đúng:</b> Aniline ít tan và có khối lượng riêng lớn hơn nước (d ≈ 1,02 g/mL) nên tách lớp, aniline nằm ở lớp dưới.<br>• <b>(b) Sai:</b> Aniline không làm đổi màu quỳ tím.<br>• <b>(c) Đúng:</b> Thêm HCl tạo muối tan ⇒ dung dịch trong suốt.<br>• <b>(d) Đúng:</b> Muối tạo thành là phenylammonium chloride (C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub>Cl) tan tốt trong nước.<br>• <b>(e) Sai:</b> Thay HCl bằng Br<sub>2</sub> sẽ xuất hiện kết tủa <b>màu trắng</b> (không phải màu vàng).<br>⇒ Có <b>3</b> phát biểu đúng: (a), (c), (d) → chọn <b>B</b>."
   },
@@ -2386,7 +2386,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 102)",
-    "stem": "<p>Cho các phát biểu sau :</p><p>(1) Đun nóng hỗn hợp rượu trắng, giấm ăn và H<sub>2</sub>SO<sub>4</sub> đặc, thu được ethyl acetate.</p><p>(2) Thủy phân cellulose trong dung dịch NaOH đun nóng, thu được glucose.</p><p>(3) Glutamic acid, lysine là các chất lưỡng tính.</p><p>(4) Tơ visco, tơ cellulose acetate, cao su lưu hóa đều là các polymer bản tổng hợp.</p><p>(5) Ở nhiệt độ thường, các amine đều là các chất lỏng.</p><p>(6) Bơ nhân tạo được điều chế bằng phản ứng hydrogen hóa chất béo lỏng.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(1) Đun nóng hỗn hợp rượu trắng, giấm ăn và H<sub>2</sub>SO<sub>4</sub> đặc, thu được ethyl acetate.</p><p>(2) Thủy phân cellulose trong dung dịch NaOH đun nóng, thu được glucose.</p><p>(3) Glutamic acid, lysine là các chất lưỡng tính.</p><p>(4) Tơ visco, tơ cellulose acetate, cao su lưu hóa đều là các polymer bản tổng hợp.</p><p>(5) Ở nhiệt độ thường, các amine đều là các chất lỏng.</p><p>(6) Bơ nhân tạo được điều chế bằng phản ứng hydrogen hóa chất béo lỏng.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 5.",
       "B. 6.",
@@ -2410,7 +2410,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 104)",
-    "stem": "<p>Trong công nghiệp, đồng phế liệu hoặc đồng thô tinh chế bằng phương pháp điện phân. Bình điện phân tinh chế đồng chứa dung dịch muối CuSO<sub>4</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub>.</p><p>Cho các phát biểu về quá trình điện phân trên như sau :</p><p>(a) Anode là đồng tinh khiết.</p><p>(b) Cathode là đồng thô.</p><p>(c) Tại anode, xảy ra quá trình: Cu<sup>2+</sup> + 2e → Cu.</p><p>(d) Tại cathode, xảy ra quá trình: Cu → Cu<sup>2+</sup> + 2e.</p><p>(đ) Kết thúc quá trình điện phân, đồng tinh khiết thu được tại cathode.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Trong công nghiệp, đồng phế liệu hoặc đồng thô tinh chế bằng phương pháp điện phân. Bình điện phân tinh chế đồng chứa dung dịch muối CuSO<sub>4</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub>.</p><p>Cho các phát biểu về quá trình điện phân trên như sau:</p><p>(a) Anode là đồng tinh khiết.</p><p>(b) Cathode là đồng thô.</p><p>(c) Tại anode, xảy ra quá trình: Cu<sup>2+</sup> + 2e → Cu.</p><p>(d) Tại cathode, xảy ra quá trình: Cu → Cu<sup>2+</sup> + 2e.</p><p>(đ) Kết thúc quá trình điện phân, đồng tinh khiết thu được tại cathode.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 3.",
       "B. 4.",
@@ -2434,7 +2434,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 105)",
-    "stem": "<p>Khi con người sử dụng thức ăn chứa tinh bột, enzyme α-amylase có trong nước bọt thúc đẩy quá trình thuỷ phân tinh bột thành các phân tử nhỏ hơn gồm dextrin và maltose. Quá trình này tiếp tục ở ruột non, nơi phần lớn tinh bột bị thuỷ phân thành glucose. Glucose được hấp thụ vào máu và di chuyển đến các tế bào trong khắp cơ thể. Glucose có thể được sử dụng cho nhu cầu năng lượng hoặc có thể được chuyển đổi thành glycogen lưu trữ trong gan và cơ.</p><p>(a) Khi ăn cơm, nếu nhai kĩ sẽ thấy vị ngọt vì tinh bột bị thuỷ phân thành glucose.</p><p>(b) Tinh bột bị thủy phân bởi enzyme α-amylase hoặc môi trường acid.</p><p>(c) Glucose chủ yếu đóng vai trò cung cấp năng lượng cho tế bào.</p><p>(d) Glycogen lưu trữ trong gan và cơ, khi cần thiết có thể chuyển hoá thành glucose để cung cấp năng lượng cho cơ thể.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Khi con người sử dụng thức ăn chứa tinh bột, enzyme α-amylase có trong nước bọt thúc đẩy quá trình thuỷ phân tinh bột thành các phân tử nhỏ hơn gồm dextrin và maltose. Quá trình này tiếp tục ở ruột non, nơi phần lớn tinh bột bị thuỷ phân thành glucose. Glucose được hấp thụ vào máu và di chuyển đến các tế bào trong khắp cơ thể. Glucose có thể được sử dụng cho nhu cầu năng lượng hoặc có thể được chuyển đổi thành glycogen lưu trữ trong gan và cơ.</p><p>(a) Khi ăn cơm, nếu nhai kĩ sẽ thấy vị ngọt vì tinh bột bị thuỷ phân thành glucose.</p><p>(b) Tinh bột bị thủy phân bởi enzyme α-amylase hoặc môi trường acid.</p><p>(c) Glucose chủ yếu đóng vai trò cung cấp năng lượng cho tế bào.</p><p>(d) Glycogen lưu trữ trong gan và cơ, khi cần thiết có thể chuyển hoá thành glucose để cung cấp năng lượng cho cơ thể.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 1.",
       "B. 4.",
@@ -2470,7 +2470,7 @@
       "Nhầm methanol dùng để pha xăng sinh học E5."
     ],
     "hints": [
-      "Xăng sinh học E5 chứa 5% ethanol (C2H5OH), không phải methanol (CH3OH)."
+      "Xăng sinh học E5 chứa 5% ethanol (C₂H₅OH), không phải methanol (CH₃OH)."
     ],
     "solution": "Tìm CTPT của E (M = 88): C = 88×54,55%/12 = 4; H = 88×9,09%/1 = 8; O = 88×36,36%/16 = 2 ⇒ <b>C<sub>4</sub>H<sub>8</sub>O<sub>2</sub></b>.<br>Thủy phân E thu được muối của acid X và chất Y có t° sôi = 64,7°C &lt; ethanol (78,3°C) ⇒ Y là <b>CH<sub>3</sub>OH</b> (methanol), X là <b>C<sub>2</sub>H<sub>5</sub>COOH</b> (propanoic acid), E là <b>C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub></b>.<br>• <b>(a) Đúng:</b> CTPT của E là C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>.<br>• <b>(b) Đúng:</b> Carboxylic acid X là propanoic acid.<br>• <b>(c) Sai:</b> Xăng sinh học E5 phối trộn <b>ethanol</b> (không phải methanol) với xăng RON 92.<br>• <b>(d) Sai:</b> Methyl propanoate điều chế trực tiếp được bằng phản ứng ester hóa giữa propanoic acid và methanol.<br>⇒ Có <b>2</b> nhận định đúng: (a), (b) → chọn <b>C</b>."
   },
@@ -2515,7 +2515,7 @@
     ],
     "answer": "A",
     "traps": [
-      "Tính nhầm chất rắn Fe2O3 và Fe vào số mol khí ở phản ứng (2)."
+      "Tính nhầm chất rắn Fe₂O₃ và Fe vào số mol khí ở phản ứng (2)."
     ],
     "hints": [
       "Chỉ đếm hệ số chất khí (g) ở hai vế."
@@ -2563,10 +2563,10 @@
     ],
     "answer": "A",
     "traps": [
-      "Đếm cả đồng phân amine bậc II, bậc III của C4H11N."
+      "Đếm cả đồng phân amine bậc II, bậc III của C₄H₁₁N."
     ],
     "hints": [
-      "Chỉ amine bậc I mạch hở tác dụng với HNO2 giải phóng khí N2; số đồng phân = số gốc alkyl -C4H9 = 4."
+      "Chỉ amine bậc I mạch hở tác dụng với HNO₂ giải phóng khí N₂; số đồng phân = số gốc alkyl -C₄H₉ = 4."
     ],
     "solution": "Amine no, đơn chức, mạch hở phản ứng với HNO<sub>2</sub> ở điều kiện thường giải phóng khí N<sub>2</sub> phải là <b>amine bậc I</b> (C<sub>4</sub>H<sub>9</sub>–NH<sub>2</sub>).<br>Số gốc –C<sub>4</sub>H<sub>9</sub> là 4 (n-butyl, isobutyl, sec-butyl, tert-butyl) ⇒ có <b>4</b> đồng phân amine bậc I.<br>⇒ Chọn <b>A</b>."
   },
@@ -2590,7 +2590,7 @@
       "Đếm nhầm sang mạch A (màu xanh lá) hoặc đếm sót Gly ở vị trí B23."
     ],
     "hints": [
-      "Chỉ đếm các hạt màu hồng tím thuộc Mạch B theo thứ tự từ đầu H2N đến đầu COOH."
+      "Chỉ đếm các hạt màu hồng tím thuộc Mạch B theo thứ tự từ đầu H₂N đến đầu COOH."
     ],
     "solution": "Đếm trực tiếp trên đoạn mạch B (30 α-amino acid, màu hồng tím) của insulin trong hình:<br>• <b>Gly</b>: 3 đơn vị (vị trí B8, B20, B23)<br>• <b>Ala</b>: 1 đơn vị (vị trí B14)<br>• <b>Val</b>: 3 đơn vị (vị trí B2, B12, B18)<br>• <b>Glu</b>: 2 đơn vị (vị trí B13, B21)<br>• <b>Lys</b>: 1 đơn vị (vị trí B29)<br>⇒ Tổng số đơn vị = 3 + 1 + 3 + 2 + 1 = <b>10</b> → chọn <b>A</b>.",
     "image": "images/ltdn_p29_i1.webp"
@@ -2603,7 +2603,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 112)",
-    "stem": "<p>Cho các sơ đồ phản ứng sau :</p><p>(1) M + NaOH → X + Y</p><p>(2) Q + NaOH → X + Z</p><p>(3) Y + HCl → T + NaCl Biết M, Q đều là các hợp chất hữu cơ no, mạch hở, chỉ chứa nhóm chức ester (được tạo thành từ carboxylic acid và alcohol) và trong phân tử có số nguyên tử carbon bằng số nguyên tử oxygen; M và Z có cùng số nguyên tử carbon; MM &lt; MQ &lt; 175. Cho các phát biểu sau :</p><p>(a) Nhiệt độ sôi của M thấp hơn nhiệt độ sôi của CH<sub>3</sub>COOH.</p><p>(b) Có duy nhất một công thức cấu tạo của Q thỏa mãn sơ đồ trên.</p><p>(c) Hai chất M và T có công thức đơn giản nhất khác nhau.</p><p>(d) Đốt cháy hoàn toàn Z, thu được Na<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub> và H<sub>2</sub>O.</p><p>(e) X là chất lỏng, giữa các phân tử của X có liên kết hydrogen.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho các sơ đồ phản ứng sau:</p><p>(1) M + NaOH → X + Y</p><p>(2) Q + NaOH → X + Z</p><p>(3) Y + HCl → T + NaCl Biết M, Q đều là các hợp chất hữu cơ no, mạch hở, chỉ chứa nhóm chức ester (được tạo thành từ carboxylic acid và alcohol) và trong phân tử có số nguyên tử carbon bằng số nguyên tử oxygen; M và Z có cùng số nguyên tử carbon; MM &lt; MQ &lt; 175. Cho các phát biểu sau:</p><p>(a) Nhiệt độ sôi của M thấp hơn nhiệt độ sôi của CH<sub>3</sub>COOH.</p><p>(b) Có duy nhất một công thức cấu tạo của Q thỏa mãn sơ đồ trên.</p><p>(c) Hai chất M và T có công thức đơn giản nhất khác nhau.</p><p>(d) Đốt cháy hoàn toàn Z, thu được Na<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub> và H<sub>2</sub>O.</p><p>(e) X là chất lỏng, giữa các phân tử của X có liên kết hydrogen.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 3.",
       "B. 4.",
@@ -2612,10 +2612,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Quên rằng muối (COONa)2 không có nguyên tử H nên đốt cháy không sinh ra H2O ở ý (d)."
+      "Quên rằng muối (COONa)2 không có nguyên tử H nên đốt cháy không sinh ra H₂O ở ý (d)."
     ],
     "hints": [
-      "Ester no, mạch hở có số C = số O chỉ có thể là C2H4O2 (M=60) hoặc C4H6O4 (M=118) khi M < 175."
+      "Ester no, mạch hở có số C = số O chỉ có thể là C₂H₄O₂ (M=60) hoặc C₄H₆O₄ (M=118) khi M < 175."
     ],
     "solution": "M, Q là ester no, mạch hở có số C = số O và M<sub>M</sub> &lt; M<sub>Q</sub> &lt; 175:<br>• Với 1 chức: C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> (HCOOCH<sub>3</sub>, M = 60).<br>• Với 2 chức: C<sub>4</sub>H<sub>6</sub>O<sub>4</sub> (M = 118): (COOCH<sub>3</sub>)<sub>2</sub> hoặc (HCOO)<sub>2</sub>C<sub>2</sub>H<sub>4</sub>.<br>• Với 3 chức: C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> (M = 176 &gt; 175, loại).<br>Vì M và Q cùng tạo X, đồng thời M và Z cùng số nguyên tử C (= 2):<br>⇒ M là <b>HCOOCH<sub>3</sub></b> (2 C), X là <b>CH<sub>3</sub>OH</b>, Y là <b>HCOONa</b>, T là <b>HCOOH</b>, Q là <b>(COOCH<sub>3</sub>)<sub>2</sub></b> và Z là <b>(COONa)<sub>2</sub></b> (2 C).<br>Xét các phát biểu:<br>• <b>(a) Đúng:</b> t° sôi của ester HCOOCH<sub>3</sub> thấp hơn carboxylic acid CH<sub>3</sub>COOH.<br>• <b>(b) Đúng:</b> Có duy nhất 1 CTCT của Q là CH<sub>3</sub>OOC–COOCH<sub>3</sub>.<br>• <b>(c) Đúng:</b> CTĐGN của M là CH<sub>2</sub>O, của T là CH<sub>2</sub>O<sub>2</sub> (khác nhau).<br>• <b>(d) Sai:</b> Z là Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> không chứa H nên đốt cháy chỉ thu được Na<sub>2</sub>CO<sub>3</sub> và CO<sub>2</sub> (không có H<sub>2</sub>O).<br>• <b>(e) Đúng:</b> X (CH<sub>3</sub>OH) là chất lỏng, có liên kết hydrogen giữa các phân tử.<br>⇒ Có <b>4</b> phát biểu đúng: (a), (b), (c), (e) → chọn <b>B</b>."
   },
@@ -2676,7 +2676,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 115)",
-    "stem": "<p>Chất hữu cơ X có công thức phân tử là C<sub>4</sub>H<sub>6</sub>O<sub>2</sub>, bền trong dung dịch sulfuric acid loãng nóng. X có thể phản ứng với thuốc thử Tollens (dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub> dư). Ngoài ra, X tác dụng với dung dịch I<sub>2</sub> trong môi trường kiềm thấy xuất hiện kết tủa vàng. Cho các phát biểu sau :</p><p>(a) Khử hoàn toàn chất X bằng LiAlH<sub>4</sub> thu được chất hữu cơ có thể hoà tan copper (II) hydroxide tạo dung dịch màu xanh lam.</p><p>(b) 1 mol chất X phản ứng với thuốc thử Tollens tạo ra tối đa 2 mol Ag.</p><p>(c) Kết tủa vàng là hợp chất hữu cơ có phần trăm khối lượng nguyên tố carbon nhỏ hơn 10%.</p><p>(d) 1 mol chất X tác dụng được tối đa với 2 mol hydrogen cyanide (HCN).</p><p>(e) Phân tử chất X chứa 12 liên kết sigma.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Chất hữu cơ X có công thức phân tử là C<sub>4</sub>H<sub>6</sub>O<sub>2</sub>, bền trong dung dịch sulfuric acid loãng nóng. X có thể phản ứng với thuốc thử Tollens (dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub> dư). Ngoài ra, X tác dụng với dung dịch I<sub>2</sub> trong môi trường kiềm thấy xuất hiện kết tủa vàng. Cho các phát biểu sau:</p><p>(a) Khử hoàn toàn chất X bằng LiAlH<sub>4</sub> thu được chất hữu cơ có thể hoà tan copper (II) hydroxide tạo dung dịch màu xanh lam.</p><p>(b) 1 mol chất X phản ứng với thuốc thử Tollens tạo ra tối đa 2 mol Ag.</p><p>(c) Kết tủa vàng là hợp chất hữu cơ có phần trăm khối lượng nguyên tố carbon nhỏ hơn 10%.</p><p>(d) 1 mol chất X tác dụng được tối đa với 2 mol hydrogen cyanide (HCN).</p><p>(e) Phân tử chất X chứa 12 liên kết sigma.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -2685,7 +2685,7 @@
     ],
     "answer": "C",
     "traps": [
-      "Quên rằng butane-1,3-diol không có 2 nhóm -OH kề nhau nên không hòa tan Cu(OH)2."
+      "Quên rằng butane-1,3-diol không có 2 nhóm -OH kề nhau nên không hòa tan Cu(OH)₂."
     ],
     "hints": [
       "Phân tử mạch hở gồm N nguyên tử luôn có đúng N − 1 liên kết sigma."
@@ -2700,7 +2700,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 116)",
-    "stem": "<p>Một nonapeptide (X) được sản sinh từ huyết thanh trong máu, có thể bị thuỷ phân hoàn toàn trong môi trường acid để tạo ra 3 phân tử Pro, 2 phân tử Arg, 2 phân tử Phe, 1 phân tử Ser và 1 phân tử Gly. Xử lí bằng enzyme chymotrypsin tạo ra pentapeptide Arg-Pro-Pro-Gly-Phe, tripeptide Ser-Pro-Phe và Arg. Phân tích nhóm đầu và nhóm cuối của peptide cho thấy các amino acid đều giống nhau. Cho các phát biểu sau :</p><p>(a) X có 8 liên kết peptide trong phân tử.</p><p>(b) X phản ứng với Cu(OH)<sub>2</sub> trong môi trường kiềm tạo hợp chất màu tím.</p><p>(c) X thuộc loại polypeptide.</p><p>(d) Trình tự các amino acid có trong nonapeptide là Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Một nonapeptide (X) được sản sinh từ huyết thanh trong máu, có thể bị thuỷ phân hoàn toàn trong môi trường acid để tạo ra 3 phân tử Pro, 2 phân tử Arg, 2 phân tử Phe, 1 phân tử Ser và 1 phân tử Gly. Xử lí bằng enzyme chymotrypsin tạo ra pentapeptide Arg-Pro-Pro-Gly-Phe, tripeptide Ser-Pro-Phe và Arg. Phân tích nhóm đầu và nhóm cuối của peptide cho thấy các amino acid đều giống nhau. Cho các phát biểu sau:</p><p>(a) X có 8 liên kết peptide trong phân tử.</p><p>(b) X phản ứng với Cu(OH)<sub>2</sub> trong môi trường kiềm tạo hợp chất màu tím.</p><p>(c) X thuộc loại polypeptide.</p><p>(d) Trình tự các amino acid có trong nonapeptide là Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -2724,7 +2724,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 117)",
-    "stem": "<p>Cho sơ đồ phản ứng gây ra mưa chứa nitric acid.</p><p>Cho các phát biểu sau :</p><p>(a) Trong sơ đồ chuyển hoá trên có ba phản ứng thuộc loại phản ứng oxi hoá khử.</p><p>(b) Nước mưa chứa nitric acid có giá trị pH > 7.</p><p>(c) Nước mưa chứa nitric acid sẽ làm hư hỏng các vật dụng, công trình làm bằng kim loại.</p><p>(d) Trong sơ đồ chuyển hoá trên O<sub>2</sub> thuộc loại chất bị oxi hoá.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho sơ đồ phản ứng gây ra mưa chứa nitric acid.</p><p>Cho các phát biểu sau:</p><p>(a) Trong sơ đồ chuyển hoá trên có ba phản ứng thuộc loại phản ứng oxi hoá khử.</p><p>(b) Nước mưa chứa nitric acid có giá trị pH > 7.</p><p>(c) Nước mưa chứa nitric acid sẽ làm hư hỏng các vật dụng, công trình làm bằng kim loại.</p><p>(d) Trong sơ đồ chuyển hoá trên O<sub>2</sub> thuộc loại chất bị oxi hoá.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -2733,10 +2733,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Bẫy từ khóa 'chất bị oxi hóa' ở ý (d): O2 là chất oxi hóa nên nó bị KHỬ."
+      "Bẫy từ khóa 'chất bị oxi hóa' ở ý (d): O₂ là chất oxi hóa nên nó bị KHỬ."
     ],
     "hints": [
-      "Đếm số mũi tên có thay đổi số oxi hóa: N2 → NO → NO2 → HNO3 là 3 phản ứng oxi hóa – khử."
+      "Đếm số mũi tên có thay đổi số oxi hóa: N₂ → NO → NO₂ → HNO₃ là 3 phản ứng oxi hóa – khử."
     ],
     "solution": "Quan sát sơ đồ mưa nitric acid: N<sub>2</sub> → NO → NO<sub>2</sub> → HNO<sub>3</sub> → H⁺ + NO<sub>3</sub>⁻.<br>• <b>(a) Đúng:</b> 3 phản ứng đầu đều có sự thay đổi số oxi hóa của N (0 → +2 → +4 → +5) ⇒ 3 phản ứng oxi hóa – khử (bước cuối là sự điện li).<br>• <b>(b) Sai:</b> Mưa acid có pH &lt; 5,6 (nhỏ hơn 7).<br>• <b>(c) Đúng:</b> HNO<sub>3</sub> ăn mòn kim loại và công trình xây dựng.<br>• <b>(d) Sai:</b> O<sub>2</sub> nhận electron (0 → −2) là chất oxi hóa (chất <b>bị khử</b>, không phải bị oxi hóa).<br>⇒ Có <b>2</b> phát biểu đúng: (a), (c) → chọn <b>B</b>.",
     "image": "images/ltdn_p30_i1.webp"
@@ -2758,7 +2758,7 @@
     ],
     "answer": "C",
     "traps": [
-      "Quên Al(OH)3 lưỡng tính bị tan hết trong NaOH dư."
+      "Quên Al(OH)₃ lưỡng tính bị tan hết trong NaOH dư."
     ],
     "hints": [
       "Đọc kỹ đề: 'NaOH dư' và 'kết tủa CÒN trong ống'."
@@ -2806,10 +2806,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Nhầm màu vàng nhạt là màu của ion Mn2+."
+      "Nhầm màu vàng nhạt là màu của ion Mn²⁺."
     ],
     "hints": [
-      "Ion Fe3+ trong dung dịch nước có màu vàng nhạt/nâu vàng đặc trưng."
+      "Ion Fe³⁺ trong dung dịch nước có màu vàng nhạt/nâu vàng đặc trưng."
     ],
     "solution": "Phản ứng: 5Fe²⁺ + MnO<sub>4</sub>⁻ + 8H⁺ → Mn²⁺ + 5Fe³⁺ + 4H<sub>2</sub>O.<br>• <b>(a) Sai:</b> Màu vàng nhạt của dung dịch sau phản ứng là màu của ion <b>Fe³⁺</b> (Mn²⁺ gần như không màu ở nồng độ loãng).<br>• <b>(b) Đúng:</b> Hai cặp oxi hóa – khử liên quan là MnO<sub>4</sub>⁻/Mn²⁺ và Fe³⁺/Fe²⁺.<br>• <b>(c) Đúng:</b> Phản ứng tự xảy ra ở điều kiện chuẩn nên E°(MnO<sub>4</sub>⁻/Mn²⁺) &gt; E°(Fe³⁺/Fe²⁺).<br>• <b>(d) Đúng:</b> MnO<sub>4</sub>⁻ nhận e (Mn⁺⁷ → Mn⁺²) là chất oxi hóa.<br>⇒ Có <b>3</b> phát biểu đúng: (b), (c), (d) → chọn <b>C</b>."
   },
@@ -2821,7 +2821,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 121)",
-    "stem": "<p>Một học sinh sử dụng các thanh kim loại, dây dẫn, bóng đèn nhỏ và các quả chanh để lắp ráp các hệ thống như hình dưới đây : Ở các hệ thống (1), (2), (3), khi lắp ráp không để hai thanh kim loại chạm nhau. Cho các phát biểu sau :</p><p>(1) Các bóng đèn ở hệ thống (1) và (2) đều phát sáng do có dòng điện chạy qua.</p><p>(2) Ở hệ thống (2), nếu thay hai thanh kẽm bằng hai thanh đồng thì đèn vẫn sáng.</p><p>(3) Ở hệ thống (3), giá trị đọc được trên vôn kế chính là sức điện động chuẩn của pin Zn-Cu.</p><p>(4) Bóng đèn ở hệ thống (4) sáng hơn đèn ở hệ thống (1) do sử dụng nhiều chất điện li hơn.</p><p>(5) Ở hệ thống (1), độ sáng của bóng đèn sẽ giảm dần theo thời gian.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Một học sinh sử dụng các thanh kim loại, dây dẫn, bóng đèn nhỏ và các quả chanh để lắp ráp các hệ thống như hình dưới đây: Ở các hệ thống (1), (2), (3), khi lắp ráp không để hai thanh kim loại chạm nhau. Cho các phát biểu sau:</p><p>(1) Các bóng đèn ở hệ thống (1) và (2) đều phát sáng do có dòng điện chạy qua.</p><p>(2) Ở hệ thống (2), nếu thay hai thanh kẽm bằng hai thanh đồng thì đèn vẫn sáng.</p><p>(3) Ở hệ thống (3), giá trị đọc được trên vôn kế chính là sức điện động chuẩn của pin Zn-Cu.</p><p>(4) Bóng đèn ở hệ thống (4) sáng hơn đèn ở hệ thống (1) do sử dụng nhiều chất điện li hơn.</p><p>(5) Ở hệ thống (1), độ sáng của bóng đèn sẽ giảm dần theo thời gian.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 3.",
       "B. 4.",
@@ -2846,7 +2846,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 122)",
-    "stem": "<p>Tiến hành thí nghiệm theo các bước sau :</p><p>• Bước 1: Cho 10 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 70% vào ống nghiệm khô (ống nghiệm (1)), sau đó thêm tiếp một nhúm bông vào ống nghiệm (1) và dùng đũa thủy tinh khuấy đều. Đặt ống nghiệm (1) vào cốc nước nóng và khuấy trong khoảng 3 phút để cho bông tan hết tạo dung dịch đồng nhất.</p><p>• Bước 2: Thêm từ từ NaHCO<sub>3</sub> vào ống nghiệm (1) cho đến khi khí ngừng thoát ra.</p><p>• Bước 3: Cho 1 mL dung dịch AgNO<sub>3</sub> 1% vào ống nghiệm khô khác (ống nghiệm (2)), giọt dung dịch NH<sub>3</sub> cho đến khi kết tủa vừa xuất hiện tan hết.</p><p>• Bước 4: Cho dung dịch trong ống nghiệm (1) vào ống nghiệm (2) và đun nóng nhẹ.</p><p>Cho các phát biểu sau :</p><p>(a) Trong bước 1, xảy ra phản ứng thủy phân cellulose.</p><p>(b) Tại bước 2, dùng NaHCO<sub>3</sub> để loại bỏ hoàn toàn H<sub>2</sub>SO<sub>4</sub>.</p><p>(c) Sau bước 4, xuất hiện kết tủa Ag bám vào thành ống nghiệm.</p><p>(d) Tại bước 2, có thể thay NaHCO<sub>3</sub> bằng dung dịch NaOH.</p><p>(e) Phản ứng ở bước 4, chứng minh cellulose có tham gia phản ứng tráng bạc.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Tiến hành thí nghiệm theo các bước sau:</p><p>• Bước 1: Cho 10 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 70% vào ống nghiệm khô (ống nghiệm (1)), sau đó thêm tiếp một nhúm bông vào ống nghiệm (1) và dùng đũa thủy tinh khuấy đều. Đặt ống nghiệm (1) vào cốc nước nóng và khuấy trong khoảng 3 phút để cho bông tan hết tạo dung dịch đồng nhất.</p><p>• Bước 2: Thêm từ từ NaHCO<sub>3</sub> vào ống nghiệm (1) cho đến khi khí ngừng thoát ra.</p><p>• Bước 3: Cho 1 mL dung dịch AgNO<sub>3</sub> 1% vào ống nghiệm khô khác (ống nghiệm (2)), giọt dung dịch NH<sub>3</sub> cho đến khi kết tủa vừa xuất hiện tan hết.</p><p>• Bước 4: Cho dung dịch trong ống nghiệm (1) vào ống nghiệm (2) và đun nóng nhẹ.</p><p>Cho các phát biểu sau:</p><p>(a) Trong bước 1, xảy ra phản ứng thủy phân cellulose.</p><p>(b) Tại bước 2, dùng NaHCO<sub>3</sub> để loại bỏ hoàn toàn H<sub>2</sub>SO<sub>4</sub>.</p><p>(c) Sau bước 4, xuất hiện kết tủa Ag bám vào thành ống nghiệm.</p><p>(d) Tại bước 2, có thể thay NaHCO<sub>3</sub> bằng dung dịch NaOH.</p><p>(e) Phản ứng ở bước 4, chứng minh cellulose có tham gia phản ứng tráng bạc.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 2.",
       "B. 1.",
@@ -2858,7 +2858,7 @@
       "Mắc bẫy ý (e): cellulose KHÔNG tráng bạc, chỉ sản phẩm thủy phân (glucose) mới tráng bạc."
     ],
     "hints": [
-      "NaHCO3 được dùng để trung hòa acid vì có dấu hiệu ngừng sủi bọt khí dễ nhận biết và không tạo môi trường kiềm quá mạnh."
+      "NaHCO₃ được dùng để trung hòa acid vì có dấu hiệu ngừng sủi bọt khí dễ nhận biết và không tạo môi trường kiềm quá mạnh."
     ],
     "solution": "• <b>(a) Đúng:</b> Đun nóng bông (cellulose) với H<sub>2</sub>SO<sub>4</sub> 70% xảy ra phản ứng thủy phân cellulose tạo glucose.<br>• <b>(b) Đúng:</b> Thêm NaHCO<sub>3</sub> cho đến khi hết sủi bọt khí giúp trung hòa hoàn toàn H<sub>2</sub>SO<sub>4</sub> dư (tạo môi trường thuận lợi cho bước tráng bạc).<br>• <b>(c) Đúng:</b> Glucose tạo thành tham gia phản ứng tráng bạc sinh kết tủa Ag bám lên thành ống nghiệm.<br>• <b>(d) Sai:</b> Có thể trung hòa bằng NaOH, nhưng khó nhận biết chính xác điểm vừa đủ (dễ dư kiềm mạnh), tuy nhiên về nguyên tắc hóa học vẫn trung hòa được acid; xét ý (e):<br>• <b>(e) Sai:</b> Phản ứng ở bước 4 chứng minh <b>sản phẩm thủy phân</b> của cellulose (glucose) có phản ứng tráng bạc, không phải bản thân cellulose tráng bạc!<br>⇒ Lưu ý: NaHCO<sub>3</sub> thường ưu tiên vì nhìn thấy hết khí CO<sub>2</sub>, nhưng xét hóa học NaOH cũng trung hòa được H<sub>2</sub>SO<sub>4</sub> — kiểm tra 4 ý (a),(b),(c) chắc chắn đúng, (e) chắc chắn sai. Nếu đề coi (d) sai (vì không có dấu hiệu nhận biết dư acid/base) thì có <b>3</b> phát biểu đúng → chọn <b>D</b> (hoặc 4 nếu tính cả d). Chuẩn đề thi thử THPT: (d) <b>Sai</b> hoặc chấp nhận — theo đáp án phổ biến của bài thực hành SGK mới, dùng NaOH được nhưng dễ phá hủy thuốc thử nếu dư quá nhiều, tuy nhiên trong hầu hết đề của thầy Phạm Văn Trọng ý (d) 'có thể thay NaHCO<sub>3</sub> bằng NaOH' được tính là <b>Đúng</b> hay <b>Sai</b>? Xét chuẩn: NaHCO<sub>3</sub> không gây dư kiềm mạnh làm hỏng glucose khi đun nóng, còn NaOH dùng thay được nếu kiểm soát pH; trong đề thi chuẩn, câu này chọn <b>D. 3</b> ((a), (b), (c))."
   },
@@ -2870,7 +2870,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 123)",
-    "stem": "<p>Cho các phát biểu sau :</p><p>(a) Các kim loại đều có tính dẻo, tính dẫn nhiệt, tính dẫn điện và có ánh kim.</p><p>(b) Các kim loại nhóm IA, nhóm IIA và Al đều được gọi là kim loại nhẹ.</p><p>(c) Tính chất hoá học đặc trưng của kim loại là tính dễ bị khử.</p><p>(d) Kim loại có thế điện cực chuẩn càng lớn thì có tính khử càng mạnh.</p><p>(e) Trong công nghiệp, phương pháp nhiệt luyện và phương pháp điện phân đều được sử dụng để tách kim loại zinc.</p><p>(g) Trong môi trường không khí ẩm thép carbon bị ăn mòn điện hoá, sắt là cathode và carbon là anode.</p><p>(h) Nhiệt độ càng cao độ dẫn điện của các kim loại càng tăng.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(a) Các kim loại đều có tính dẻo, tính dẫn nhiệt, tính dẫn điện và có ánh kim.</p><p>(b) Các kim loại nhóm IA, nhóm IIA và Al đều được gọi là kim loại nhẹ.</p><p>(c) Tính chất hoá học đặc trưng của kim loại là tính dễ bị khử.</p><p>(d) Kim loại có thế điện cực chuẩn càng lớn thì có tính khử càng mạnh.</p><p>(e) Trong công nghiệp, phương pháp nhiệt luyện và phương pháp điện phân đều được sử dụng để tách kim loại zinc.</p><p>(g) Trong môi trường không khí ẩm thép carbon bị ăn mòn điện hoá, sắt là cathode và carbon là anode.</p><p>(h) Nhiệt độ càng cao độ dẫn điện của các kim loại càng tăng.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -2894,7 +2894,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 124)",
-    "stem": "<p>Có năm dung dịch dựng trong năm lọ riêng biệt, mỗi dung dịch chỉ chứa một chất tan có nồng độ 0,1M, gồm: (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, K<sub>2</sub>SO<sub>4</sub>, Ba(OH)<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>, HCl được đánh số ngẫu nhiên từ (1) đến (5). Tiến hành thí nghiệm với các dung dịch trên cho kết quả như sau :</p><p>- Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (3) có kết tủa và khí thoát ra.</p><p>- Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (1) hoặc dung dịch ở lọ (4) đều có kết tủa.</p><p>- Dung dịch ở lọ (4) tác dụng với dung dịch ở lọ (5) có khí thoát ra.</p><p>Cho các phát biểu sau :</p><p>(a) Độ pH của dung dịch ở lọ (4) lớn hơn độ pH của dung dịch ở lọ (1).</p><p>(b) Nhỏ vài giọt vào dung dịch ở lọ (2) vào giấy quỳ tím, giấy quỳ tím chuyển sang màu xanh.</p><p>(c) Chất tan trong lọ (5) có trong dịch vị của dạ dày của người.</p><p>(d) Cho dung dịch BaCl<sub>2</sub> vào dung dịch ở lọ (3), thấy xuất hiện kết tủa màu vàng.</p><p>(e) Các chất tan trong lọ (1) và lọ (3) có thể được sử dụng làm phân bón hoá học.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Có năm dung dịch dựng trong năm lọ riêng biệt, mỗi dung dịch chỉ chứa một chất tan có nồng độ 0,1M, gồm: (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, K<sub>2</sub>SO<sub>4</sub>, Ba(OH)<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>, HCl được đánh số ngẫu nhiên từ (1) đến (5). Tiến hành thí nghiệm với các dung dịch trên cho kết quả như sau:</p><p>- Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (3) có kết tủa và khí thoát ra.</p><p>- Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (1) hoặc dung dịch ở lọ (4) đều có kết tủa.</p><p>- Dung dịch ở lọ (4) tác dụng với dung dịch ở lọ (5) có khí thoát ra.</p><p>Cho các phát biểu sau:</p><p>(a) Độ pH của dung dịch ở lọ (4) lớn hơn độ pH của dung dịch ở lọ (1).</p><p>(b) Nhỏ vài giọt vào dung dịch ở lọ (2) vào giấy quỳ tím, giấy quỳ tím chuyển sang màu xanh.</p><p>(c) Chất tan trong lọ (5) có trong dịch vị của dạ dày của người.</p><p>(d) Cho dung dịch BaCl<sub>2</sub> vào dung dịch ở lọ (3), thấy xuất hiện kết tủa màu vàng.</p><p>(e) Các chất tan trong lọ (1) và lọ (3) có thể được sử dụng làm phân bón hoá học.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 4.",
       "B. 1.",
@@ -2903,10 +2903,10 @@
     ],
     "answer": "A",
     "traps": [
-      "Đọc lướt màu kết tủa BaSO4 là 'màu vàng' ở ý (d)."
+      "Đọc lướt màu kết tủa BaSO₄ là 'màu vàng' ở ý (d)."
     ],
     "hints": [
-      "BaSO4 là kết tủa màu trắng, không tan trong acid mạnh."
+      "BaSO₄ là kết tủa màu trắng, không tan trong acid mạnh."
     ],
     "solution": "Tương tự bài nhận biết 5 lọ 0,1M: (1) K<sub>2</sub>SO<sub>4</sub>, (2) Ba(OH)<sub>2</sub>, (3) (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, (4) Na<sub>2</sub>CO<sub>3</sub>, (5) HCl.<br>• <b>(a) Đúng:</b> pH của Na<sub>2</sub>CO<sub>3</sub> (&gt; 7) lớn hơn K<sub>2</sub>SO<sub>4</sub> (= 7).<br>• <b>(b) Đúng:</b> Ba(OH)<sub>2</sub> làm quỳ tím hóa xanh.<br>• <b>(c) Đúng:</b> HCl có trong dịch vị dạ dày.<br>• <b>(d) Sai:</b> BaCl<sub>2</sub> + (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> → kết tủa BaSO<sub>4</sub> màu <b>trắng</b> (không phải màu vàng).<br>• <b>(e) Đúng:</b> K<sub>2</sub>SO<sub>4</sub> (phân kali) và (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> (phân đạm) đều là phân bón hóa học.<br>⇒ Có <b>4</b> phát biểu đúng: (a), (b), (c), (e) → chọn <b>A</b>."
   },
@@ -2918,7 +2918,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 125)",
-    "stem": "<p>Polymer Y được dùng làm hộp đựng thực phẩm, đồ chơi trẻ em, vỏ đĩa CD, DVD,. Trong công nghiệp sản xuất chất dẻo, polymer Y được điều chế theo sơ đồ sau :</p><p>Cho các phát biểu sau :</p><p>(a) Trong phản ứng (1), X là ethane.</p><p>(b) Phản ứng (1) thuộc loại phản ứng cộng.</p><p>(c) Đồ hộp làm từ chất Y không nên đựng thực phẩm nóng hoặc sử dụng trong lò vi sóng để làm nóng thức ăn.</p><p>(d) Polymer Y có tính đàn hồi cao, dùng để sản xuất vật liệu chống thấm, lốp xe,.</p><p>(e) Từ 100 kg benzene và 32 m³ khí X (ở 25°C, 1 bar), với hiệu suất mỗi quá trình (1), (2), (3) lần lượt là 60%, 55% và 60%, thu được 26,4 kg polymer Y.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Polymer Y được dùng làm hộp đựng thực phẩm, đồ chơi trẻ em, vỏ đĩa CD, DVD,. Trong công nghiệp sản xuất chất dẻo, polymer Y được điều chế theo sơ đồ sau:</p><p>Cho các phát biểu sau:</p><p>(a) Trong phản ứng (1), X là ethane.</p><p>(b) Phản ứng (1) thuộc loại phản ứng cộng.</p><p>(c) Đồ hộp làm từ chất Y không nên đựng thực phẩm nóng hoặc sử dụng trong lò vi sóng để làm nóng thức ăn.</p><p>(d) Polymer Y có tính đàn hồi cao, dùng để sản xuất vật liệu chống thấm, lốp xe,.</p><p>(e) Từ 100 kg benzene và 32 m³ khí X (ở 25°C, 1 bar), với hiệu suất mỗi quá trình (1), (2), (3) lần lượt là 60%, 55% và 60%, thu được 26,4 kg polymer Y.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -2927,12 +2927,12 @@
     ],
     "answer": "D",
     "traps": [
-      "Tính nhầm theo C2H4 thay vì chất hết là benzene ở ý (e)."
+      "Tính nhầm theo C₂H₄ thay vì chất hết là benzene ở ý (e)."
     ],
     "hints": [
-      "So sánh số mol benzene (1282,05 mol) và C2H4 (1290,84 mol) rồi nhân liên tiếp 3 hiệu suất."
+      "So sánh số mol benzene (1282,05 mol) và C₂H₄ (1290,84 mol) rồi nhân liên tiếp 3 hiệu suất."
     ],
-    "solution": "Từ sơ đồ: Benzene + X (<b>C<sub>2</sub>H<sub>4</sub></b>, ethylene) → Ethylbenzene → Styrene → Polymer Y (<b>Polystyrene, PS</b>).<br>• <b>(a) Sai:</b> X là <b>ethylene</b> (C<sub>2</sub>H<sub>4</sub>), không phải ethane (C<sub>2</sub>H<sub>6</sub>).<br>• <b>(b) Đúng:</b> Phản ứng (1) là phản ứng cộng (alkyl hóa benzene bằng ethylene).<br>• <b>(c) Đúng:</b> Hộp xốp PS không nên đựng thực phẩm nóng hoặc cho vào lò vi sóng vì có thể giải phóng monomer styrene độc hại.<br>• <b>(d) Sai:</b> PS thuộc loại <b>chất dẻo</b> cứng giòn (không phải cao su có tính đàn hồi cao làm lốp xe).<br>• <b>(e) Đúng:</b> n<sub>benzene</sub> = 100 000 / 78 = 1282,05 mol; n<sub>C2H4</sub> = 32 000 / 24,79 = 1290,84 mol ⇒ tính theo benzene:<br>m<sub>PS</sub> = 1282,05 × 0,60 × 0,55 × 0,60 × 104 / 1000 = <b>26,40 kg</b>.<br>⇒ Có <b>3</b> phát biểu đúng: (b), (c), (e) → chọn <b>D</b>.",
+    "solution": "Từ sơ đồ: Benzene + X (<b>C<sub>2</sub>H<sub>4</sub></b>, ethylene) → Ethylbenzene → Styrene → Polymer Y (<b>Polystyrene, PS</b>).<br>• <b>(a) Sai:</b> X là <b>ethylene</b> (C<sub>2</sub>H<sub>4</sub>), không phải ethane (C<sub>2</sub>H<sub>6</sub>).<br>• <b>(b) Đúng:</b> Phản ứng (1) là phản ứng cộng (alkyl hóa benzene bằng ethylene).<br>• <b>(c) Đúng:</b> Hộp xốp PS không nên đựng thực phẩm nóng hoặc cho vào lò vi sóng vì có thể giải phóng monomer styrene độc hại.<br>• <b>(d) Sai:</b> PS thuộc loại <b>chất dẻo</b> cứng giòn (không phải cao su có tính đàn hồi cao làm lốp xe).<br>• <b>(e) Đúng:</b> n<sub>benzene</sub> = 100 000 / 78 = 1282,05 mol; n<sub>C₂H₄</sub> = 32 000 / 24,79 = 1290,84 mol ⇒ tính theo benzene:<br>m<sub>PS</sub> = 1282,05 × 0,60 × 0,55 × 0,60 × 104 / 1000 = <b>26,40 kg</b>.<br>⇒ Có <b>3</b> phát biểu đúng: (b), (c), (e) → chọn <b>D</b>.",
     "image": "images/ltdn_p33_i1.webp"
   },
   {
@@ -2991,7 +2991,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 128)",
-    "stem": "<p>Sulfuric acid là một trong những hóa chất quan trọng nhất được sử dụng trong công nghiệp, được sản xuất hàng trăm triệu tấn mỗi năm. Phương pháp sản xuất sulfuric acid phổ biến nhất là phương pháp tiếp xúc, theo đó acid có thể được sản xuất từ quặng pyrite qua các giai đoạn sau:</p><p>• Giai đoạn 1: Sản xuất SO<sub>2</sub> 4FeS<sub>2</sub>(s) + 11O<sub>2</sub>(g) → 2Fe<sub>2</sub>O<sub>3</sub>(s) + 8SO<sub>2</sub>(g) (1)</p><p>• Giai đoạn 2: Sản xuất SO<sub>3</sub> 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇋ 2SO<sub>3</sub>(g) Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> = -196kJ (2)</p><p>• Giai đoạn 3: Sản xuất H<sub>2</sub>SO<sub>4</sub> H<sub>2</sub>SO<sub>4</sub>(aq) + nSO3(g) → H<sub>2</sub>SO<sub>4</sub>.nSO3) (oleum) (3) H<sub>2</sub>SO<sub>4</sub>.пSO3() + nH2O(1) → (n + 1)H<sub>2</sub>SO<sub>4</sub>(aq) (4)</p><p>(a) Phản ứng (2) nên được thực hiện ở nhiệt độ rất cao để tăng hiệu suất điều chế SO<sub>3</sub>.</p><p>(b) Cách thực hiện đạt hiệu quả tiếp xúc tốt nhất ở giai đoạn 3 là khí SO<sub>3</sub> được phun vào từ phía trên tháp xuống, dung dịch H<sub>2</sub>SO<sub>4</sub> được bơm từ dưới lên.</p><p>(c) Nếu ở giai đoạn 3 dùng nước thay cho H<sub>2</sub>SO<sub>4</sub> đặc để hấp thụ SO<sub>3</sub> thì sẽ gây ra hiện tượng khói mù acid.</p><p>(d) Để xác định công thức của oleum thu được, người ta pha loãng 8,36 gam oleum vào nước thành 1,0 L dung dịch acid H<sub>2</sub>SO<sub>4</sub>, sau đó tiến hành chuẩn độ 10,0 mL dung dịch acid này bằng dung dịch chuẩn NaOH 0,1M. Thể tích NaOH trung bình cần sử dụng để chuẩn độ là 20,0 mL. Công thức của oleum thu được ở trên là H<sub>2</sub>SO<sub>4</sub>.SO<sub>3</sub>.</p><p>Số phát biểu đúng là</p>",
+    "stem": "<p>Sulfuric acid là một trong những hóa chất quan trọng nhất được sử dụng trong công nghiệp, được sản xuất hàng trăm triệu tấn mỗi năm. Phương pháp sản xuất sulfuric acid phổ biến nhất là phương pháp tiếp xúc, theo đó acid có thể được sản xuất từ quặng pyrite qua các giai đoạn sau:</p><p>• Giai đoạn 1: Sản xuất SO<sub>2</sub> 4FeS<sub>2</sub>(s) + 11O<sub>2</sub>(g) → 2Fe<sub>2</sub>O<sub>3</sub>(s) + 8SO<sub>2</sub>(g) (1)</p><p>• Giai đoạn 2: Sản xuất SO<sub>3</sub> 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇋ 2SO<sub>3</sub>(g) Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> = -196kJ (2)</p><p>• Giai đoạn 3: Sản xuất H<sub>2</sub>SO<sub>4</sub> H<sub>2</sub>SO<sub>4</sub>(aq) + nSO3(g) → H<sub>2</sub>SO<sub>4</sub>.nSO3) (oleum) (3) H<sub>2</sub>SO<sub>4</sub>.пSO₃() + nH2O(1) → (n + 1)H<sub>2</sub>SO<sub>4</sub>(aq) (4)</p><p>(a) Phản ứng (2) nên được thực hiện ở nhiệt độ rất cao để tăng hiệu suất điều chế SO<sub>3</sub>.</p><p>(b) Cách thực hiện đạt hiệu quả tiếp xúc tốt nhất ở giai đoạn 3 là khí SO<sub>3</sub> được phun vào từ phía trên tháp xuống, dung dịch H<sub>2</sub>SO<sub>4</sub> được bơm từ dưới lên.</p><p>(c) Nếu ở giai đoạn 3 dùng nước thay cho H<sub>2</sub>SO<sub>4</sub> đặc để hấp thụ SO<sub>3</sub> thì sẽ gây ra hiện tượng khói mù acid.</p><p>(d) Để xác định công thức của oleum thu được, người ta pha loãng 8,36 gam oleum vào nước thành 1,0 L dung dịch acid H<sub>2</sub>SO<sub>4</sub>, sau đó tiến hành chuẩn độ 10,0 mL dung dịch acid này bằng dung dịch chuẩn NaOH 0,1M. Thể tích NaOH trung bình cần sử dụng để chuẩn độ là 20,0 mL. Công thức của oleum thu được ở trên là H<sub>2</sub>SO<sub>4</sub>.SO<sub>3</sub>.</p><p>Số phát biểu đúng là</p>",
     "options": [
       "A. 2.",
       "B. 1.",
@@ -3000,12 +3000,12 @@
     ],
     "answer": "B",
     "traps": [
-      "Nhầm chiều phun ngược dòng khí SO3 và H2SO4 đặc ở ý (b)."
+      "Nhầm chiều phun ngược dòng khí SO₃ và H₂SO₄ đặc ở ý (b)."
     ],
     "hints": [
       "Khí nhẹ đi từ dưới lên, chất lỏng nặng phun từ trên xuống để tiếp xúc ngược dòng tốt nhất."
     ],
-    "solution": "• <b>(a) Sai:</b> Phản ứng (2) tỏa nhiệt (Δ<sub>r</sub>H° = −196 kJ &lt; 0) nên thực hiện ở nhiệt độ rất cao sẽ làm cân bằng chuyển dịch theo chiều nghịch, <b>giảm</b> hiệu suất (thực tế chọn ~450°C tối ưu).<br>• <b>(b) Sai:</b> Để tiếp xúc ngược dòng hiệu quả nhất, khí SO<sub>3</sub> được thổi từ <b>dưới lên</b> và dung dịch H<sub>2</sub>SO<sub>4</sub> đặc phun từ <b>trên xuống</b>.<br>• <b>(c) Đúng:</b> Dùng nước hấp thụ trực tiếp SO<sub>3</sub> tỏa nhiệt mạnh gây hiện tượng khói mù acid khó hấp thụ.<br>• <b>(d) Sai:</b> Chuẩn độ 10 mL cần 0,002 mol NaOH ⇒ 1 L cần 0,2 mol NaOH ⇒ n<sub>H2SO4</sub> = 0,1 mol.<br>Với H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>: n<sub>oleum</sub> = 0,1/(n+1) ⇒ 0,1(98 + 80n)/(n+1) = 8,36 ⇒ 9,8 + 8n = 8,36n + 8,36 ⇒ 0,36n = 1,44 ⇒ <b>n = 4</b> ⇒ công thức là <b>H<sub>2</sub>SO<sub>4</sub>·4SO<sub>3</sub></b> (không phải H<sub>2</sub>SO<sub>4</sub>·SO<sub>3</sub>).<br>⇒ Chỉ có <b>1</b> phát biểu đúng: (c) → chọn <b>B</b>."
+    "solution": "• <b>(a) Sai:</b> Phản ứng (2) tỏa nhiệt (Δ<sub>r</sub>H° = −196 kJ &lt; 0) nên thực hiện ở nhiệt độ rất cao sẽ làm cân bằng chuyển dịch theo chiều nghịch, <b>giảm</b> hiệu suất (thực tế chọn ~450°C tối ưu).<br>• <b>(b) Sai:</b> Để tiếp xúc ngược dòng hiệu quả nhất, khí SO<sub>3</sub> được thổi từ <b>dưới lên</b> và dung dịch H<sub>2</sub>SO<sub>4</sub> đặc phun từ <b>trên xuống</b>.<br>• <b>(c) Đúng:</b> Dùng nước hấp thụ trực tiếp SO<sub>3</sub> tỏa nhiệt mạnh gây hiện tượng khói mù acid khó hấp thụ.<br>• <b>(d) Sai:</b> Chuẩn độ 10 mL cần 0,002 mol NaOH ⇒ 1 L cần 0,2 mol NaOH ⇒ n<sub>H₂SO₄</sub> = 0,1 mol.<br>Với H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>: n<sub>oleum</sub> = 0,1/(n+1) ⇒ 0,1(98 + 80n)/(n+1) = 8,36 ⇒ 9,8 + 8n = 8,36n + 8,36 ⇒ 0,36n = 1,44 ⇒ <b>n = 4</b> ⇒ công thức là <b>H<sub>2</sub>SO<sub>4</sub>·4SO<sub>3</sub></b> (không phải H<sub>2</sub>SO<sub>4</sub>·SO<sub>3</sub>).<br>⇒ Chỉ có <b>1</b> phát biểu đúng: (c) → chọn <b>B</b>."
   },
   {
     "id": "ltdn_129",
@@ -3015,7 +3015,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 129)",
-    "stem": "<p>Xà phòng và chất giặt rửa tổng hợp đều có khả năng làm sạch bụi bẩn, dầu mỡ bám trên bề mặt. Cho các phát biểu sau:</p><p>(a) Phân tử xà phòng và phân tử chất giặt rửa tổng hợp đều có cấu tạo gồm đầu ưa nước chứa nhóm - COO- và đuôi kị nước là gốc hydrocarbon có mạch carbon dài.</p><p>(b) Có thể sử dụng chất giặt rửa tổng hợp với cả nước cứng, do chất giặt rửa tổng hợp không tạo muối khó tan với Ca<sup>2+</sup>, Mg<sup>2+</sup>.</p><p>(c) Chất giặt rửa tổng hợp khó bị phân hủy sinh học bởi các vi sinh vật, do đó gây ô nhiễm môi trường.</p><p>(d) Từ sản phẩm của dầu mỏ, điều chế được cả xà phòng và chất giặt rửa tổng hợp.</p><p>(e) Xà phòng và chất giặt rửa tổng hợp làm sạch chất bẩn trên bề mặt vật rắn là nhờ xảy ra các phản ứng hoá học.</p><p>Số phát biểu đúng là:</p>",
+    "stem": "<p>Xà phòng và chất giặt rửa tổng hợp đều có khả năng làm sạch bụi bẩn, dầu mỡ bám trên bề mặt. Cho các phát biểu sau:</p><p>(a) Phân tử xà phòng và phân tử chất giặt rửa tổng hợp đều có cấu tạo gồm đầu ưa nước chứa nhóm - COO⁻ và đuôi kị nước là gốc hydrocarbon có mạch carbon dài.</p><p>(b) Có thể sử dụng chất giặt rửa tổng hợp với cả nước cứng, do chất giặt rửa tổng hợp không tạo muối khó tan với Ca<sup>2+</sup>, Mg<sup>2+</sup>.</p><p>(c) Chất giặt rửa tổng hợp khó bị phân hủy sinh học bởi các vi sinh vật, do đó gây ô nhiễm môi trường.</p><p>(d) Từ sản phẩm của dầu mỏ, điều chế được cả xà phòng và chất giặt rửa tổng hợp.</p><p>(e) Xà phòng và chất giặt rửa tổng hợp làm sạch chất bẩn trên bề mặt vật rắn là nhờ xảy ra các phản ứng hoá học.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 4.",
       "B. 3.",
@@ -3048,10 +3048,10 @@
     ],
     "answer": "A",
     "traps": [
-      "Bẫy từ 'oxi hóa bằng LiAlH4' ở ý (c) và quên amine bậc III không có liên kết N-H ở ý (e)."
+      "Bẫy từ 'oxi hóa bằng LiAlH₄' ở ý (c) và quên amine bậc III không có liên kết N-H ở ý (e)."
     ],
     "hints": [
-      "LiAlH4 và NaBH4 luôn là chất KHỬ; dùng bảo toàn khối lượng để tính nhanh khối lượng muối."
+      "LiAlH₄ và NaBH₄ luôn là chất KHỬ; dùng bảo toàn khối lượng để tính nhanh khối lượng muối."
     ],
     "solution": "Từ công thức cấu tạo trên hình: Cocaine = C<sub>17</sub>H<sub>21</sub>NO<sub>4</sub> (M = 303); Ketamine = C<sub>13</sub>H<sub>16</sub>ClNO (M = 237,5).<br>• <b>(a) Đúng:</b> Cả hai đều là hợp chất tạp chức và là chất gây nghiện.<br>• <b>(b) Đúng:</b> 303 − 237,5 = <b>65,5 amu</b>.<br>• <b>(c) Sai:</b> LiAlH<sub>4</sub> và NaBH<sub>4</sub> là chất <b>khử</b> (tác nhân khử ketone thành alcohol bậc II, không phải oxi hóa).<br>• <b>(d) Sai:</b> 1 mol cocaine (chứa 2 nhóm ester: –COOCH<sub>3</sub> và –OOCC<sub>6</sub>H<sub>5</sub>) + 2 mol NaOH → 1 mol CH<sub>3</sub>OH (32 g) + 2 muối (C<sub>6</sub>H<sub>5</sub>COONa + muối Na của ecgonine).<br>BTKL: m<sub>muối</sub> = 303 + 2×40 − 32 = <b>351 g</b> (không phải 368 g).<br>• <b>(e) Sai:</b> Cocaine chứa amine <b>bậc III</b> (không có liên kết N–H) nên không có tín hiệu N–H trên phổ IR.<br>⇒ Có <b>2</b> phát biểu đúng: (a), (b) → chọn <b>A</b>.",
     "image": "images/ltdn_p34_i1.webp"
@@ -3073,10 +3073,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Nhầm có thể đun nóng ngay giai đoạn (1) để lấy Na2CO3."
+      "Nhầm có thể đun nóng ngay giai đoạn (1) để lấy Na₂CO₃."
     ],
     "hints": [
-      "Giai đoạn (1) phải thực hiện ở nhiệt độ thấp để hòa tan tối đa khí NH3, CO2 và kết tinh NaHCO3."
+      "Giai đoạn (1) phải thực hiện ở nhiệt độ thấp để hòa tan tối đa khí NH₃, CO₂ và kết tinh NaHCO₃."
     ],
     "solution": "• <b>(a) Đúng:</b> NaHCO<sub>3</sub> ít tan nhất trong hệ nên kết tinh tách ra trước.<br>• <b>(b) Sai:</b> Nếu đun nóng hỗn hợp phản ứng (1), NH<sub>3</sub> và CO<sub>2</sub> sẽ bay hơi hết, không thể tạo Na<sub>2</sub>CO<sub>3</sub> trực tiếp.<br>• <b>(c) Đúng:</b> Tái sử dụng NH<sub>3</sub> giúp tiết kiệm chi phí và bảo vệ môi trường.<br>• <b>(d) Đúng:</b> Nhiệt phân NaHCO<sub>3</sub> sinh khí CO<sub>2</sub> làm bánh nở xốp.<br>• <b>(e) Đúng:</b> Soda (Na<sub>2</sub>CO<sub>3</sub>) là nguyên liệu quan trọng sản xuất thủy tinh, bột giặt, chất tẩy rửa.<br>⇒ Có <b>4</b> phát biểu đúng: (a), (c), (d), (e) → chọn <b>B</b>."
   },
@@ -3102,7 +3102,7 @@
     "hints": [
       "Kiểm tra đúng vị trí X (lớp trên) và Y (lớp dưới) ngay trên sơ đồ."
     ],
-    "solution": "Quan sát sơ đồ thùng điện phân nóng chảy Al<sub>2</sub>O<sub>3</sub>:<br>• <b>(1) Sai:</b> Trên hình vẽ, lớp <b>X ở trên</b> là hỗn hợp Al<sub>2</sub>O<sub>3</sub> + Na<sub>3</sub>AlF<sub>6</sub> nóng chảy; lớp <b>Y ở dưới</b> là Al nóng chảy (đề ghi ngược X và Y!).<br>• <b>(2) Đúng:</b> Hỗn hợp nóng chảy nhẹ hơn Al nổi lên trên ngăn Al tiếp xúc không khí.<br>• <b>(3) Đúng:</b> Cryolite hạ nhiệt độ nóng chảy và tăng độ dẫn điện.<br>• <b>(4) Đúng:</b> Cực dương than chì (anode) bị O<sub>2</sub> đốt cháy nên ăn mòn dần.<br>• <b>(5) Sai:</b> n<sub>Al</sub> = 1,08·10⁶/27 = 40 kmol ⇒ n<sub>e</sub> = 120 kmol ⇒ n<sub>O2 sinh ra</sub> = 30 kmol.<br>Gọi tổng mol khí anode là V: bảo toàn O<sub>2</sub>: (0,42×0,5 + 0,44 + 0,14)V = 0,79V = 30 ⇒ V = 37,975 kmol.<br>n<sub>C</sub> = (0,42 + 0,44)V = 32,658 kmol ⇒ m<sub>C</sub> = 32,658 × 12 / 1000 = <b>0,392 tấn</b> (không phải 0,89 tấn).<br>⇒ Có <b>3</b> phát biểu đúng: (2), (3), (4) → chọn <b>B</b>.",
+    "solution": "Quan sát sơ đồ thùng điện phân nóng chảy Al<sub>2</sub>O<sub>3</sub>:<br>• <b>(1) Sai:</b> Trên hình vẽ, lớp <b>X ở trên</b> là hỗn hợp Al<sub>2</sub>O<sub>3</sub> + Na<sub>3</sub>AlF<sub>6</sub> nóng chảy; lớp <b>Y ở dưới</b> là Al nóng chảy (đề ghi ngược X và Y!).<br>• <b>(2) Đúng:</b> Hỗn hợp nóng chảy nhẹ hơn Al nổi lên trên ngăn Al tiếp xúc không khí.<br>• <b>(3) Đúng:</b> Cryolite hạ nhiệt độ nóng chảy và tăng độ dẫn điện.<br>• <b>(4) Đúng:</b> Cực dương than chì (anode) bị O<sub>2</sub> đốt cháy nên ăn mòn dần.<br>• <b>(5) Sai:</b> n<sub>Al</sub> = 1,08·10⁶/27 = 40 kmol ⇒ n<sub>e</sub> = 120 kmol ⇒ n<sub>O₂ sinh ra</sub> = 30 kmol.<br>Gọi tổng mol khí anode là V: bảo toàn O<sub>2</sub>: (0,42×0,5 + 0,44 + 0,14)V = 0,79V = 30 ⇒ V = 37,975 kmol.<br>n<sub>C</sub> = (0,42 + 0,44)V = 32,658 kmol ⇒ m<sub>C</sub> = 32,658 × 12 / 1000 = <b>0,392 tấn</b> (không phải 0,89 tấn).<br>⇒ Có <b>3</b> phát biểu đúng: (2), (3), (4) → chọn <b>B</b>.",
     "image": "images/ltdn_p20_i1.webp"
   },
   {
@@ -3122,10 +3122,10 @@
     ],
     "answer": "D",
     "traps": [
-      "Quên T có nhóm -COOH nên cũng hòa tan được Cu(OH)2 tạo dung dịch xanh lam ở ý (2)."
+      "Quên T có nhóm -COOH nên cũng hòa tan được Cu(OH)₂ tạo dung dịch xanh lam ở ý (2)."
     ],
     "hints": [
-      "Acid carboxylic + Cu(OH)2 → muối đồng(II) màu xanh lam + H2O."
+      "Acid carboxylic + Cu(OH)₂ → muối đồng(II) màu xanh lam + H₂O."
     ],
     "solution": "Xác định chuỗi chất từ sơ đồ:<br>CH<sub>2</sub>=CH<sub>2</sub> → <b>X</b>: HO–CH<sub>2</sub>–CH<sub>2</sub>–OH → <b>Y</b>: OHC–CHO → <b>Z</b>: HOOC–COOH → <b>T</b> (C<sub>3</sub>H<sub>4</sub>O<sub>4</sub>): HOOC–COOCH<sub>3</sub>.<br>• <b>(1) Đúng:</b> T (HOOC–COOCH<sub>3</sub>) chỉ có 1 nhóm –CH<sub>3</sub>.<br>• <b>(2) Đúng:</b> Ở điều kiện thường, X (polyalcohol kề nhau) và T (có nhóm –COOH acid) đều hòa tan Cu(OH)<sub>2</sub> tạo dung dịch màu xanh lam.<br>• <b>(3) Đúng:</b> X (–OH), Z (–COOH), T (–COOH) đều tác dụng với Na.<br>• <b>(4) Đúng:</b> T có cả –COOH và –COOCH<sub>3</sub> nên tác dụng Na, NaHCO<sub>3</sub>, NaOH.<br>• <b>(5) Sai:</b> Y (OHC–CHO) tạo kết tủa đỏ gạch Cu<sub>2</sub>O khi đun với Cu(OH)<sub>2</sub>/OH⁻, nhưng T không có nhóm –CHO nên không phản ứng.<br>• <b>(6) Sai:</b> X là ethylene glycol (dùng sản xuất tơ PET, không phải PE).<br>⇒ Có <b>4</b> phát biểu đúng: (1), (2), (3), (4) → chọn <b>D</b>.",
     "image": "images/ltdn_p36_i1.webp"
@@ -3196,7 +3196,7 @@
     ],
     "answer": "A",
     "traps": [
-      "Bẫy siêu kinh điển: aniline vs alanine (a), disodium vs monosodium (g), cơ chế tách H2O của ester hóa (c)."
+      "Bẫy siêu kinh điển: aniline vs alanine (a), disodium vs monosodium (g), cơ chế tách H₂O của ester hóa (c)."
     ],
     "hints": [
       "Đọc thật kỹ từng tiền tố: mono- vs di-, aniline vs alanine, trùng hợp vs trùng ngưng."
@@ -3223,7 +3223,7 @@
       "Nhầm A là đồng đẳng của benzaldehyde hoặc quên nhóm -CHO bị nước bromine oxi hóa thành -COOH."
     ],
     "hints": [
-      "Tính CTPT từ % khối lượng trước: C9H8O (cinnamaldehyde)."
+      "Tính CTPT từ % khối lượng trước: C₉H₈O (cinnamaldehyde)."
     ],
     "solution": "Tìm CTPT của A (M = 132): C = 132×81,82%/12 = <b>9</b>; H = 132×6,06%/1 = <b>8</b>; O = 132×12,12%/16 = <b>1</b> ⇒ <b>C<sub>9</sub>H<sub>8</sub>O</b>.<br>A tráng bạc, làm mất màu Br<sub>2</sub>/CCl<sub>4</sub>, oxi hóa bởi KMnO<sub>4</sub> tạo potassium benzoate và không có nhóm –CH<sub>2</sub>– ⇒ A là cinnamaldehyde <b>C<sub>6</sub>H<sub>5</sub>–CH=CH–CHO</b>.<br>• <b>(a) Sai:</b> CTPT của A là <b>C<sub>9</sub>H<sub>8</sub>O</b> (không phải C<sub>9</sub>H<sub>10</sub>O).<br>• <b>(b) Đúng:</b> Peak IR ~1746 cm⁻¹ (C=O) + phản ứng tráng bạc chứng tỏ A có nhóm –CH=O.<br>• <b>(c) Sai:</b> A không phải đồng đẳng của benzaldehyde (C<sub>6</sub>H<sub>5</sub>CHO) vì A có thêm 1 liên kết đôi C=C ở nhánh.<br>• <b>(d) Sai:</b> Với nước Br<sub>2</sub> dư, ngoài cộng vào C=C, nhóm –CHO còn bị oxi hóa thành –COOH ⇒ sản phẩm chứa 2 nguyên tử O (C<sub>9</sub>H<sub>8</sub>O<sub>2</sub>Br<sub>2</sub>), không phải C<sub>9</sub>H<sub>8</sub>OBr<sub>4</sub>.<br>• <b>(e) Đúng:</b> C<sub>6</sub>H<sub>5</sub>–CH=CH–CHO có đồng phân hình học cis–trans.<br>⇒ Có <b>2</b> phát biểu đúng: (b), (e) → chọn <b>B</b>."
   },
@@ -3235,7 +3235,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 138)",
-    "stem": "<p>Trong các thí nghiệm sau :</p><p>(1) Cho dung dịch H<sub>2</sub>SO<sub>4</sub> phản ứng với dung dịch Ba(HCO<sub>3</sub>)<sub>2</sub>.</p><p>(2) Cho dung dịch Na<sub>2</sub>CO<sub>3</sub> vào dung dịch AlCl<sub>3</sub>.</p><p>(3) Cho Ba vào dung dịch NaHSO<sub>3</sub>.</p><p>(4) Cho Mg vào dung dịch NaHSO<sub>4</sub>.</p><p>(5) Cho dung dịch NaHCO<sub>3</sub> vào dung dịch Ca(OH)<sub>2</sub>.</p><p>(6) Cho Na vào dung dịch CuSO<sub>4</sub>.</p><p>Số thí nghiệm vừa có khí bay ra vừa có kết tủa là :</p>",
+    "stem": "<p>Trong các thí nghiệm sau:</p><p>(1) Cho dung dịch H<sub>2</sub>SO<sub>4</sub> phản ứng với dung dịch Ba(HCO<sub>3</sub>)<sub>2</sub>.</p><p>(2) Cho dung dịch Na<sub>2</sub>CO<sub>3</sub> vào dung dịch AlCl<sub>3</sub>.</p><p>(3) Cho Ba vào dung dịch NaHSO<sub>3</sub>.</p><p>(4) Cho Mg vào dung dịch NaHSO<sub>4</sub>.</p><p>(5) Cho dung dịch NaHCO<sub>3</sub> vào dung dịch Ca(OH)<sub>2</sub>.</p><p>(6) Cho Na vào dung dịch CuSO<sub>4</sub>.</p><p>Số thí nghiệm vừa có khí bay ra vừa có kết tủa là:</p>",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -3244,10 +3244,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Quên phản ứng thủy phân lẫn nhau giữa Al3+ và CO3 2- ở thí nghiệm (2)."
+      "Quên phản ứng thủy phân lẫn nhau giữa Al³⁺ và CO₃ 2- ở thí nghiệm (2)."
     ],
     "hints": [
-      "Al2(CO3)3 không tồn tại trong dung dịch nước, bị thủy phân ngay thành Al(OH)3↓ và CO2↑."
+      "Al₂(CO₃)₃ không tồn tại trong dung dịch nước, bị thủy phân ngay thành Al(OH)₃↓ và CO₂↑."
     ],
     "solution": "Xét từng thí nghiệm xem có <b>vừa khí vừa kết tủa</b> không:<br>• <b>(1) Đúng:</b> H<sub>2</sub>SO<sub>4</sub> + Ba(HCO<sub>3</sub>)<sub>2</sub> → <b>BaSO<sub>4</sub>↓</b> + <b>2CO<sub>2</sub>↑</b> + 2H<sub>2</sub>O.<br>• <b>(2) Đúng:</b> 3Na<sub>2</sub>CO<sub>3</sub> + 2AlCl<sub>3</sub> + 3H<sub>2</sub>O → <b>2Al(OH)<sub>3</sub>↓</b> + <b>3CO<sub>2</sub>↑</b> + 6NaCl.<br>• <b>(3) Đúng:</b> Ba + H<sub>2</sub>O → Ba(OH)<sub>2</sub> + <b>H<sub>2</sub>↑</b>; Ba(OH)<sub>2</sub> + NaHSO<sub>3</sub> → <b>BaSO<sub>3</sub>↓</b> + NaOH + H<sub>2</sub>O.<br>• (4) Sai: Mg + 2NaHSO<sub>4</sub> → MgSO<sub>4</sub> + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>↑ (chỉ có khí).<br>• (5) Sai: NaHCO<sub>3</sub> + Ca(OH)<sub>2</sub> → CaCO<sub>3</sub>↓ + NaOH/Na<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O (chỉ có kết tủa).<br>• <b>(6) Đúng:</b> Na + H<sub>2</sub>O → NaOH + <b>½H<sub>2</sub>↑</b>; sau đó tạo <b>Cu(OH)<sub>2</sub>↓</b>.<br>⇒ Có <b>4</b> thí nghiệm: (1), (2), (3), (6) → chọn <b>B</b>."
   },
@@ -3259,7 +3259,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 139)",
-    "stem": "<p>Điện trở suất là đại lượng đặc trưng cho khả năng cản trở dòng điện của mỗi chất. Chất có điện trở suất càng lớn thì độ dẫn điện của chất đó càng kém. Cho 4 kim loại X, Y, Z, T ngẫu nhiên tương ứng với Ag, Al, Fe, Cu. Cho bảng giá trị điện trở suất của các kim loại như sau :</p><p>Kim loại X Y Z T Điện trở suất (Ωm) 2,82.10<sup>−8</sup> 1,72.10<sup>−8</sup> 1,00.10<sup>−7</sup> 1,59.10<sup>−8</sup></p><p>Cho các phát biểu sau :</p><p>a) Điện trở suất của Cu là 1,72.10<sup>−8</sup> Ωm.</p><p>b) Kim loại T là Fe.</p><p>c) Thứ tự giá trị điện trở suất là Fe > Al > Cu > Ag.</p><p>d) Đồng được sử dụng làm dây dẫn điện cao thế.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Điện trở suất là đại lượng đặc trưng cho khả năng cản trở dòng điện của mỗi chất. Chất có điện trở suất càng lớn thì độ dẫn điện của chất đó càng kém. Cho 4 kim loại X, Y, Z, T ngẫu nhiên tương ứng với Ag, Al, Fe, Cu. Cho bảng giá trị điện trở suất của các kim loại như sau:</p><p>Kim loại X Y Z T Điện trở suất (Ωm) 2,82.10<sup>−8</sup> 1,72.10<sup>−8</sup> 1,00.10<sup>−7</sup> 1,59.10<sup>−8</sup></p><p>Cho các phát biểu sau:</p><p>a) Điện trở suất của Cu là 1,72.10<sup>−8</sup> Ωm.</p><p>b) Kim loại T là Fe.</p><p>c) Thứ tự giá trị điện trở suất là Fe > Al > Cu > Ag.</p><p>d) Đồng được sử dụng làm dây dẫn điện cao thế.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -3292,7 +3292,7 @@
     ],
     "answer": "B",
     "traps": [
-      "Nhầm benzyl acetate (CH3COOCH2C6H5) là ester của phenol."
+      "Nhầm benzyl acetate (CH₃COOCH₂C₆H₅) là ester của phenol."
     ],
     "hints": [
       "Nhóm -O- phải gắn trực tiếp vào vòng benzene mới là ester của phenol."
@@ -3331,7 +3331,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 143)",
-    "stem": "<p>Cho sơ đồ chuyến hoá sau: Các chất X, Y, Z đều là chất hữu cơ và đều là sản phẩm chính của các phản ứng.</p><p>Cho các phát biểu sau :</p><p>(1) Công thức cấu tạo của X là CH<sub>3</sub>CHBrCH<sub>3</sub>.</p><p>(2) Tên gọi của Y là propan-1-ol.</p><p>(3) Độ tan trong nước của X lớn hơn Y.</p><p>(4) Chất Z tham gia phản ứng tráng bạc.</p><p>(5) Khi cho hơi Y đi qua bột Al<sub>2</sub>O<sub>3</sub> đun nóng, thu được propene.</p><p>(6) Chất Z phản ứng với I<sub>2</sub> trong môi trường kiềm, tạo ra iodoform là chất kết tủa màu vàng.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho sơ đồ chuyến hoá sau: Các chất X, Y, Z đều là chất hữu cơ và đều là sản phẩm chính của các phản ứng.</p><p>Cho các phát biểu sau:</p><p>(1) Công thức cấu tạo của X là CH<sub>3</sub>CHBrCH<sub>3</sub>.</p><p>(2) Tên gọi của Y là propan-1-ol.</p><p>(3) Độ tan trong nước của X lớn hơn Y.</p><p>(4) Chất Z tham gia phản ứng tráng bạc.</p><p>(5) Khi cho hơi Y đi qua bột Al<sub>2</sub>O<sub>3</sub> đun nóng, thu được propene.</p><p>(6) Chất Z phản ứng với I<sub>2</sub> trong môi trường kiềm, tạo ra iodoform là chất kết tủa màu vàng.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 2.",
       "B. 3.",
@@ -3380,7 +3380,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 145)",
-    "stem": "<p>Cho các phát biểu về sulfur và hợp chất :</p><p>(1) Khi tham gia phản ứng hoá học, sulfur có thể thể hiện tính oxi hoá hoặc tính khử.</p><p>(2) Sulfur dioxide là một trong các tác nhân làm ô nhiễm không khí, gây ra mưa acid.</p><p>(3) H<sub>2</sub>SO<sub>4</sub> đặc có tính acid mạnh, tính oxi hoá mạnh và tính háo nước.</p><p>(4) Muối (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> được sử dụng làm phân đạm.</p><p>(5) Khi cho dung dịch BaCl<sub>2</sub> vào dung dịch Na<sub>2</sub>SO<sub>4</sub> sẽ có kết tủa màu vàng xuất hiện.</p><p>(6) Sản xuất CuSO<sub>4</sub> theo cách (I): 2Cu + O<sub>2</sub> + 2H<sub>2</sub>SO<sub>4</sub> → 2CuSO<sub>4</sub> + 2H<sub>2</sub>O thì sẽ tiêu tốn acid H<sub>2</sub>SO<sub>4</sub> ít hơn cách (II): Cu + 2H<sub>2</sub>SO<sub>4</sub> → CuSO<sub>4</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho các phát biểu về sulfur và hợp chất:</p><p>(1) Khi tham gia phản ứng hoá học, sulfur có thể thể hiện tính oxi hoá hoặc tính khử.</p><p>(2) Sulfur dioxide là một trong các tác nhân làm ô nhiễm không khí, gây ra mưa acid.</p><p>(3) H<sub>2</sub>SO<sub>4</sub> đặc có tính acid mạnh, tính oxi hoá mạnh và tính háo nước.</p><p>(4) Muối (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> được sử dụng làm phân đạm.</p><p>(5) Khi cho dung dịch BaCl<sub>2</sub> vào dung dịch Na<sub>2</sub>SO<sub>4</sub> sẽ có kết tủa màu vàng xuất hiện.</p><p>(6) Sản xuất CuSO<sub>4</sub> theo cách (I): 2Cu + O<sub>2</sub> + 2H<sub>2</sub>SO<sub>4</sub> → 2CuSO<sub>4</sub> + 2H<sub>2</sub>O thì sẽ tiêu tốn acid H<sub>2</sub>SO<sub>4</sub> ít hơn cách (II): Cu + 2H<sub>2</sub>SO<sub>4</sub> → CuSO<sub>4</sub> + SO<sub>2</sub> + 2H<sub>2</sub>O.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 4.",
       "B. 2.",
@@ -3389,10 +3389,10 @@
     ],
     "answer": "D",
     "traps": [
-      "Đọc lướt màu kết tủa BaSO4 ở ý (5)."
+      "Đọc lướt màu kết tủa BaSO₄ ở ý (5)."
     ],
     "hints": [
-      "So sánh hệ số H2SO4 trên cùng 1 mol CuSO4 giữa 2 phương trình ở ý (6)."
+      "So sánh hệ số H₂SO₄ trên cùng 1 mol CuSO₄ giữa 2 phương trình ở ý (6)."
     ],
     "solution": "• <b>(1) Đúng:</b> S (số oxi hóa trung gian 0) vừa có tính oxi hóa vừa có tính khử.<br>• <b>(2) Đúng:</b> SO<sub>2</sub> là tác nhân chính gây mưa acid.<br>• <b>(3) Đúng:</b> H<sub>2</sub>SO<sub>4</sub> đặc có tính acid mạnh, oxi hóa mạnh và háo nước.<br>• <b>(4) Đúng:</b> (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> là phân đạm ammonium.<br>• <b>(5) Sai:</b> BaCl<sub>2</sub> + Na<sub>2</sub>SO<sub>4</sub> → kết tủa BaSO<sub>4</sub> màu <b>trắng</b> (không phải vàng).<br>• <b>(6) Đúng:</b> Để tạo 1 mol CuSO<sub>4</sub>, cách (I) tốn 1 mol H<sub>2</sub>SO<sub>4</sub> (không sinh khí độc SO<sub>2</sub>), còn cách (II) tốn 2 mol H<sub>2</sub>SO<sub>4</sub>.<br>⇒ Có <b>5</b> phát biểu đúng: (1), (2), (3), (4), (6) → chọn <b>D</b>."
   },
@@ -3404,7 +3404,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 146)",
-    "stem": "<p>Để nghiên cứu về sự ăn mòn của kim loại, một học sinh đã thiết kế thí nghiệm như các hình dưới, trong đó bốn thanh sắt được đặt tiếp xúc với những kim loại khác nhau và đều được nhúng trong dung dịch HCl 1M. Có các phát biểu sau :</p><p>(1) Thanh sắt bị hòa tan nhanh nhất sẽ là thanh được đặt tiếp xúc với Cu.</p><p>(2) Cả 4 thí nghiệm đều xảy ra sự ăn mòn điện hóa.</p><p>(3) Có 2 thí nghiệm trong đó Fe đóng vai trò là cathode.</p><p>(4) Có 3 thí nghiệm trong đó Fe bị ăn mòn trước.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Để nghiên cứu về sự ăn mòn của kim loại, một học sinh đã thiết kế thí nghiệm như các hình dưới, trong đó bốn thanh sắt được đặt tiếp xúc với những kim loại khác nhau và đều được nhúng trong dung dịch HCl 1M. Có các phát biểu sau:</p><p>(1) Thanh sắt bị hòa tan nhanh nhất sẽ là thanh được đặt tiếp xúc với Cu.</p><p>(2) Cả 4 thí nghiệm đều xảy ra sự ăn mòn điện hóa.</p><p>(3) Có 2 thí nghiệm trong đó Fe đóng vai trò là cathode.</p><p>(4) Có 3 thí nghiệm trong đó Fe bị ăn mòn trước.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 1.",
       "B. 2.",
@@ -3429,7 +3429,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 147)",
-    "stem": "<p>Insulin là hormone có tác dụng điều tiết lượng đường trong máu. Thủy phân một đã thị phần insulin thu được heptapeptide X mạch hở. Khi thủy phân không hoàn toàn X với xúc tác đặc hiệu, thu được hỗn hợp chứa các peptide: Phe-Phe-Tyr, Pro-Lys-Thr, Tyr-Thr-Pro, Phe-Tyr-Thr. Amino acid đầu C của X có kí hiệu là :</p>",
+    "stem": "<p>Insulin là hormone có tác dụng điều tiết lượng đường trong máu. Thủy phân một đã thị phần insulin thu được heptapeptide X mạch hở. Khi thủy phân không hoàn toàn X với xúc tác đặc hiệu, thu được hỗn hợp chứa các peptide: Phe-Phe-Tyr, Pro-Lys-Thr, Tyr-Thr-Pro, Phe-Tyr-Thr. Amino acid đầu C của X có kí hiệu là:</p>",
     "options": [
       "A. Thr.",
       "B. Pro.",
@@ -3558,10 +3558,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Đếm nhầm cả các muối chứa ion đa nguyên tử như NH4Cl, FeSO4."
+      "Đếm nhầm cả các muối chứa ion đa nguyên tử như NH₄Cl, FeSO₄."
     ],
     "hints": [
-      "Kiểm tra cả hai phần cation và anion: không được chứa nhóm nguyên tử như NH4+, NO3-, SO4 2-."
+      "Kiểm tra cả hai phần cation và anion: không được chứa nhóm nguyên tử như NH₄⁺, NO₃⁻, SO₄ 2-."
     ],
     "solution": "Hợp chất ion <b>đơn nguyên tử</b> có cả cation và anion đều chỉ gồm 1 nguyên tử:<br>• <b>NaF</b> (Na⁺, F⁻) — Đúng.<br>• <b>K<sub>2</sub>O</b> (K⁺, O²⁻) — Đúng.<br>• HCl — hợp chất cộng hóa trị.<br>• <b>BaCl<sub>2</sub></b> (Ba²⁺, Cl⁻) — Đúng.<br>• NH<sub>4</sub>NO<sub>3</sub>, NH<sub>4</sub>Cl, FeSO<sub>4</sub>, Sn(NO<sub>3</sub>)<sub>2</sub>, AgNO<sub>3</sub> — đều chứa ion đa nguyên tử (NH<sub>4</sub>⁺, NO<sub>3</sub>⁻, SO<sub>4</sub>²⁻).<br>• <b>Al<sub>2</sub>O<sub>3</sub></b> (Al³⁺, O²⁻) — Đúng.<br>⇒ Có tối đa <b>4</b> chất: NaF, K<sub>2</sub>O, BaCl<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub> → chọn <b>C</b>."
   },
@@ -3573,7 +3573,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 153)",
-    "stem": "<p>Vật làm bằng gang, thép bị ăn mòn trong không khí ẩm. Cho các phát biểu sau về quá trình này :</p><p>(a) Dạng ăn mòn hoá học là chủ yếu, do sắt dễ dàng phản ứng với oxygen trong không khí.</p><p>(b) Ở cực carbon xảy ra quá trình khử oxygen.</p><p>(c) Oxygen đóng vai trò là chất oxi hoá.</p><p>(d) Tại anode, Fe bị oxi hoá thành Fe<sup>2+</sup>, Fe<sup>2+</sup> bị oxi hoá tiếp thành Fe<sup>3+</sup>.</p><p>(e) Carbon đóng vai trò là cực âm (anode), sắt là cực dương (cathode) khi sự ăn mòn xảy ra.</p><p>Các phát biểu đúng là :</p>",
+    "stem": "<p>Vật làm bằng gang, thép bị ăn mòn trong không khí ẩm. Cho các phát biểu sau về quá trình này:</p><p>(a) Dạng ăn mòn hoá học là chủ yếu, do sắt dễ dàng phản ứng với oxygen trong không khí.</p><p>(b) Ở cực carbon xảy ra quá trình khử oxygen.</p><p>(c) Oxygen đóng vai trò là chất oxi hoá.</p><p>(d) Tại anode, Fe bị oxi hoá thành Fe<sup>2+</sup>, Fe<sup>2+</sup> bị oxi hoá tiếp thành Fe<sup>3+</sup>.</p><p>(e) Carbon đóng vai trò là cực âm (anode), sắt là cực dương (cathode) khi sự ăn mòn xảy ra.</p><p>Các phát biểu đúng là:</p>",
     "options": [
       "A. (b), (c), (d).",
       "B. (a), (c), (d).",
@@ -3585,7 +3585,7 @@
       "Nhầm cực của Fe và C trong ăn mòn điện hóa gang thép."
     ],
     "hints": [
-      "Trong cặp Fe–C: Fe mạnh hơn là anode (−, bị oxi hóa), C là cathode (+, nơi khử O2)."
+      "Trong cặp Fe–C: Fe mạnh hơn là anode (−, bị oxi hóa), C là cathode (+, nơi khử O₂)."
     ],
     "solution": "Ăn mòn gang, thép (Fe–C) trong không khí ẩm là ăn mòn <b>điện hóa học</b> (Fe là anode, C là cathode):<br>• (a) Sai: Ăn mòn <b>điện hóa học</b> mới là chủ yếu.<br>• <b>(b) Đúng:</b> Ở cực dương (carbon) xảy ra quá trình khử O<sub>2</sub>: O<sub>2</sub> + 2H<sub>2</sub>O + 4e → 4OH⁻.<br>• <b>(c) Đúng:</b> O<sub>2</sub> nhận electron nên là chất oxi hóa.<br>• <b>(d) Đúng:</b> Tại anode, Fe bị oxi hóa thành Fe²⁺ rồi tiếp tục thành Fe³⁺ (tạo gỉ sắt).<br>• (e) Sai: Sắt là cực âm (anode), carbon là cực dương (cathode).<br>⇒ Các phát biểu đúng là <b>(b), (c), (d)</b> → chọn <b>A</b>."
   },
@@ -3597,7 +3597,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 154)",
-    "stem": "<p>Cho hai phương trình hoá học sau : N<sub>2</sub>(g) + O<sub>2</sub>(g) → 2NO(g) Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> = 180 kJ (1) 2NO(g) + O<sub>2</sub>(g) → 2NO<sub>2</sub>(g) Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> = -114 kJ (2) Năng lượng liên kết trong phân tử O<sub>2</sub>, N<sub>2</sub> lần lượt là 498 kJ/mol và 946 kJ/mol. Cho các phát biểu:</p><p>(a) Phản ứng (1) là phản ứng thu nhiệt, phản ứng (2) là phản ứng toả nhiệt.</p><p>(b) Phản ứng (2) tạo NO<sub>2</sub> từ NO, là quá trình thuận lợi về mặt năng lượng. Điều này cũng phù hợp với thực tế là khí NO (không màu) nhanh chóng bị oxi hoá thành khí NO<sub>2</sub> (màu nâu đỏ).</p><p>(c) Enthalpy tạo thành chuẩn của NO<sub>2</sub> là 66 kJ/mol.</p><p>(d) Từ giá trị biến thiên enthalpy chuẩn của phản ứng (1), tính được năng lượng liên kết trong phân tử NO ở cùng điều kiện là 632 kJ/mol.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho hai phương trình hoá học sau: N<sub>2</sub>(g) + O<sub>2</sub>(g) → 2NO(g) Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> = 180 kJ (1) 2NO(g) + O<sub>2</sub>(g) → 2NO<sub>2</sub>(g) Δ<sub>r</sub>H<sub>298</sub><sup>0</sup> = -114 kJ (2) Năng lượng liên kết trong phân tử O<sub>2</sub>, N<sub>2</sub> lần lượt là 498 kJ/mol và 946 kJ/mol. Cho các phát biểu:</p><p>(a) Phản ứng (1) là phản ứng thu nhiệt, phản ứng (2) là phản ứng toả nhiệt.</p><p>(b) Phản ứng (2) tạo NO<sub>2</sub> từ NO, là quá trình thuận lợi về mặt năng lượng. Điều này cũng phù hợp với thực tế là khí NO (không màu) nhanh chóng bị oxi hoá thành khí NO<sub>2</sub> (màu nâu đỏ).</p><p>(c) Enthalpy tạo thành chuẩn của NO<sub>2</sub> là 66 kJ/mol.</p><p>(d) Từ giá trị biến thiên enthalpy chuẩn của phản ứng (1), tính được năng lượng liên kết trong phân tử NO ở cùng điều kiện là 632 kJ/mol.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 2.",
       "B. 4.",
@@ -3606,7 +3606,7 @@
     ],
     "answer": "C",
     "traps": [
-      "Quên chia 2 khi tính nhiệt tạo thành chuẩn của 1 mol NO2 ở ý (c)."
+      "Quên chia 2 khi tính nhiệt tạo thành chuẩn của 1 mol NO₂ ở ý (c)."
     ],
     "hints": [
       "Enthalpy tạo thành chuẩn luôn tính cho 1 mol chất tạo thành từ đơn chất bền nhất."
@@ -3621,7 +3621,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 155)",
-    "stem": "<p>Một học sinh tiến hành làm các thí nghiệm sau :</p><p>(a) Cho 1,6 mol carbon dioxide vào dung dịch chứa 1 mol barium hydroxide.</p><p>(b) Cho dung dịch chứa 5 mol silver nitrate vào dung dịch chứa 1 mol iron(II) chloride.</p><p>(c) Cho dung dịch chứa 1 mol calcium hydrogencarbonate vào dung dịch chứa 1 mol sodium hydroxide.</p><p>(d) Cho 2 mol barium vào dung dịch chứa 1 mol aluminium sulfate. Sau khi kết thúc các phản ứng, số thí nghiệm sản phẩm thu được hai kết tủa là :</p>",
+    "stem": "<p>Một học sinh tiến hành làm các thí nghiệm sau:</p><p>(a) Cho 1,6 mol carbon dioxide vào dung dịch chứa 1 mol barium hydroxide.</p><p>(b) Cho dung dịch chứa 5 mol silver nitrate vào dung dịch chứa 1 mol iron(II) chloride.</p><p>(c) Cho dung dịch chứa 1 mol calcium hydrogencarbonate vào dung dịch chứa 1 mol sodium hydroxide.</p><p>(d) Cho 2 mol barium vào dung dịch chứa 1 mol aluminium sulfate. Sau khi kết thúc các phản ứng, số thí nghiệm sản phẩm thu được hai kết tủa là:</p>",
     "options": [
       "A. 3.",
       "B. 1.",
@@ -3630,10 +3630,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Quên phản ứng phụ Fe2+ + Ag+ → Fe3+ + Ag↓ ở (b) hoặc quên kiểm tra tỉ lệ OH-/Al3+ ở (d)."
+      "Quên phản ứng phụ Fe²⁺ + Ag⁺ → Fe³⁺ + Ag↓ ở (b) hoặc quên kiểm tra tỉ lệ OH⁻/Al³⁺ ở (d)."
     ],
     "hints": [
-      "Ở (b) AgNO3 dư sẽ oxi hóa Fe2+ lên Fe3+ tạo thêm kết tủa Ag; ở (d) n(OH-)/n(Al3+) = 2 < 4 nên còn Al(OH)3↓."
+      "Ở (b) AgNO₃ dư sẽ oxi hóa Fe²⁺ lên Fe³⁺ tạo thêm kết tủa Ag; ở (d) n(OH⁻)/n(Al³⁺) = 2 < 4 nên còn Al(OH)₃↓."
     ],
     "solution": "Xét từng thí nghiệm xem có thu được <b>2 kết tủa</b> hay không:<br>• (a) 1,6 mol CO<sub>2</sub> + 1 mol Ba(OH)<sub>2</sub> → chỉ 1 kết tủa BaCO<sub>3</sub>.<br>• <b>(b) Đúng:</b> 5 mol AgNO<sub>3</sub> + 1 mol FeCl<sub>2</sub> → <b>2 mol AgCl↓</b> + <b>1 mol Ag↓</b> (Fe²⁺ + Ag⁺ → Fe³⁺ + Ag↓) ⇒ 2 kết tủa.<br>• (c) 1 mol Ca(HCO<sub>3</sub>)<sub>2</sub> + 1 mol NaOH → chỉ 1 kết tủa CaCO<sub>3</sub>.<br>• <b>(d) Đúng:</b> 2 mol Ba → 2 mol Ba(OH)<sub>2</sub> (4 mol OH⁻) + 1 mol Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> (2 mol Al³⁺, 3 mol SO<sub>4</sub>²⁻): vì n<sub>OH⁻</sub>/n<sub>Al³⁺</sub> = 4/2 = 2 &lt; 3 nên thu được cả <b>2 mol BaSO<sub>4</sub>↓</b> và <b>4/3 mol Al(OH)<sub>3</sub>↓</b> ⇒ 2 kết tủa.<br>⇒ Có <b>2</b> thí nghiệm: (b), (d) → chọn <b>C</b>."
   },
@@ -3645,7 +3645,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 156)",
-    "stem": "<p>Cho các chất sau: ClH<sub>3</sub>NCH<sub>2</sub>COOH; H<sub>2</sub>NCH(CH<sub>3</sub>)CONHCH<sub>2</sub>COOH; (CH<sub>3</sub>NH<sub>3</sub>)<sub>2</sub>SO<sub>4</sub>; H<sub>2</sub>NCH<sub>2</sub>CONHCH<sub>2</sub>COOH; (CH<sub>3</sub>COO)<sub>2</sub>C<sub>2</sub>H<sub>4</sub>. Số chất khi tác dụng với dung dịch NaOH dư, đun nóng, thu được dung dịch chứa một muối là :</p>",
+    "stem": "<p>Cho các chất sau: ClH<sub>3</sub>NCH<sub>2</sub>COOH; H<sub>2</sub>NCH(CH<sub>3</sub>)CONHCH<sub>2</sub>COOH; (CH<sub>3</sub>NH<sub>3</sub>)<sub>2</sub>SO<sub>4</sub>; H<sub>2</sub>NCH<sub>2</sub>CONHCH<sub>2</sub>COOH; (CH<sub>3</sub>COO)<sub>2</sub>C<sub>2</sub>H<sub>4</sub>. Số chất khi tác dụng với dung dịch NaOH dư, đun nóng, thu được dung dịch chứa một muối là:</p>",
     "options": [
       "A. 2.",
       "B. 1.",
@@ -3654,7 +3654,7 @@
     ],
     "answer": "D",
     "traps": [
-      "Quên muối NaCl tạo thêm từ muối ammonium ClH3NCH2COOH."
+      "Quên muối NaCl tạo thêm từ muối ammonium ClH₃NCH₂COOH."
     ],
     "hints": [
       "Viết rõ sản phẩm muối của từng chất sau khi thủy phân/trung hòa bằng NaOH dư."
@@ -3703,10 +3703,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Nhầm điện phân cực dương tan với điện phân điện cực trơ (tạo H2SO4 làm giảm pH)."
+      "Nhầm điện phân cực dương tan với điện phân điện cực trơ (tạo H₂SO₄ làm giảm pH)."
     ],
     "hints": [
-      "Với anode bằng đồng, đồng bị oxi hóa trước nước nên [Cu2+] và pH không đổi."
+      "Với anode bằng đồng, đồng bị oxi hóa trước nước nên [Cu²⁺] và pH không đổi."
     ],
     "solution": "Tinh chế đồng bằng điện phân cực dương tan (anode: đồng thô, cathode: đồng tinh khiết):<br>• <b>(a) Sai:</b> Tại anode (+) xảy ra sự oxi hóa Cu: Cu → Cu²⁺ + 2e.<br>• <b>(b) Sai:</b> Tại cathode (−) xảy ra sự khử Cu²⁺: Cu²⁺ + 2e → Cu.<br>• <b>(c) Sai:</b> Không có sự điện phân nước tạo H⁺ ở anode nên pH dung dịch hầu như <b>không đổi</b>.<br>• <b>(d) Đúng:</b> Lượng Cu²⁺ tan ra ở anode bù đúng lượng Cu²⁺ bị khử ở cathode nên nồng độ Cu²⁺ không đổi.<br>⇒ Chỉ có <b>1</b> phát biểu đúng: (d) → chọn <b>C</b>."
   },
@@ -3727,10 +3727,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Tính nhầm bậc của [H2] là 2 thay vì 3 và không kiểm tra lại kết quả KC = 1,4468."
+      "Tính nhầm bậc của [H₂] là 2 thay vì 3 và không kiểm tra lại kết quả KC = 1,4468."
     ],
     "hints": [
-      "Luôn bấm máy kiểm tra trực tiếp hằng số cân bằng KC = [NH3]^2 / ([N2].[H2]^3)."
+      "Luôn bấm máy kiểm tra trực tiếp hằng số cân bằng KC = [NH₃]^2 / ([N₂].[H₂]^3)."
     ],
     "solution": "Cân bằng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇄ 2NH<sub>3</sub>(g).<br>• Khi tăng nhiệt độ, tỉ khối giảm ⇒ M̄ giảm ⇒ n<sub>khí</sub> tăng ⇒ cân bằng chuyển dịch theo chiều <b>nghịch</b> ⇒ chiều nghịch thu nhiệt ⇒ chiều thuận <b>tỏa nhiệt</b> ⇒ <b>(a) Sai</b>.<br>• Ban đầu (V = 1 L): [N<sub>2</sub>] = 0,1 M; [H<sub>2</sub>] = 0,3 M. Có 20% N<sub>2</sub> phản ứng ⇒ Δ[N<sub>2</sub>] = 0,02 M:<br>Ở cân bằng: [N<sub>2</sub>] = 0,08 M; [H<sub>2</sub>] = 0,3 − 0,06 = 0,24 M; [NH<sub>3</sub>] = 0,04 M.<br>K<sub>C</sub> = 0,04² / (0,08 × 0,24³) = <b>1,4468</b> (không phải 2,4468) ⇒ <b>(b) Sai</b>.<br>• <b>(c) Đúng:</b> Tăng áp suất làm cân bằng chuyển dịch về phía giảm số mol khí (4 → 2, chiều thuận).<br>• <b>(d) Sai:</b> Theo tác dụng khối lượng v = k·[N<sub>2</sub>]·[H<sub>2</sub>]³, tăng [H<sub>2</sub>] lên 3 lần thì tốc độ tăng 3³ = <b>27 lần</b> (không phải 9 lần).<br>⇒ Chỉ có <b>1</b> phát biểu đúng: (c) → chọn <b>B</b>."
   },
@@ -3751,10 +3751,10 @@
     ],
     "answer": "B",
     "traps": [
-      "Nhầm X2 là glycerol (C3H8O3) mà quên dữ kiện X2 có 1 nhóm -CH3."
+      "Nhầm X2 là glycerol (C₃H₈O₃) mà quên dữ kiện X2 có 1 nhóm -CH3."
     ],
     "hints": [
-      "X2 có 3 nhóm -OH và 1 nhóm -CH3 mạch không nhánh ⇒ C4H7(OH)3 (butane-1,2,3-triol)."
+      "X2 có 3 nhóm -OH và 1 nhóm -CH3 mạch không nhánh ⇒ C₄H₇(OH)₃ (butane-1,2,3-triol)."
     ],
     "solution": "• X (C<sub>8</sub>H<sub>14</sub>O<sub>4</sub>, k = 2) + NaOH (tỉ lệ 1:1) → X<sub>1</sub> + X<sub>2</sub> ⇒ X chỉ có 1 nhóm –COO–.<br>• (4): X<sub>2</sub> + 3C<sub>17</sub>H<sub>35</sub>COOH → X<sub>5</sub> + 3H<sub>2</sub>O ⇒ X<sub>2</sub> là alcohol 3 chức, mạch không nhánh, có 1 nhóm –CH<sub>3</sub> ⇒ X<sub>2</sub> là <b>CH<sub>3</sub>–CH(OH)–CH(OH)–CH<sub>2</sub>OH</b> (C<sub>4</sub>H<sub>10</sub>O<sub>3</sub>).<br>• Suy ra X<sub>3</sub> là C<sub>4</sub>H<sub>6</sub>O<sub>2</sub> có đồng phân hình học ⇒ X<sub>3</sub> là <b>CH<sub>3</sub>–CH=CH–COOH</b>; X<sub>1</sub> là <b>CH<sub>3</sub>–CH=CH–COONa</b>.<br>Xét các phát biểu:<br>• <b>(a) Đúng:</b> X<sub>5</sub> là C<sub>4</sub>H<sub>7</sub>(OOCC<sub>17</sub>H<sub>35</sub>)<sub>3</sub> có M = 55 + 3×283 = <b>904</b>.<br>• <b>(b) Sai:</b> X<sub>4</sub> là CH<sub>3</sub>–CH=CH–COOCH<sub>2</sub>CH<sub>2</sub>OH (có –OH, không có –COOH) nên <b>không</b> tác dụng với CaCO<sub>3</sub>.<br>• <b>(c) Đúng:</b> X<sub>1</sub> (CH<sub>3</sub>–CH=CH–COONa) có đồng phân hình học.<br>• <b>(d) Đúng:</b> X<sub>2</sub> có 3 nhóm –OH không đối xứng nên tạo <b>3</b> đồng phân cấu tạo của X.<br>• <b>(đ) Sai:</b> Thủy phân tristearin sinh glycerol (C<sub>3</sub>H<sub>8</sub>O<sub>3</sub>), không phải X<sub>2</sub> (C<sub>4</sub>H<sub>10</sub>O<sub>3</sub>).<br>⇒ Có <b>3</b> phát biểu đúng: (a), (c), (d) → chọn <b>B</b>."
   },
@@ -3775,10 +3775,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Quên tính khối lượng O2 thoát ra sau khi Cl- hết ở ý (c)."
+      "Quên tính khối lượng O₂ thoát ra sau khi Cl⁻ hết ở ý (c)."
     ],
     "hints": [
-      "So sánh n_e(Cu) = 0,3 mol với n_Cl- = 0,1 mol để thấy Cl- hết sớm và nước bị điện phân tạo O2 + H+."
+      "So sánh n_e(Cu) = 0,3 mol với n_Cl⁻ = 0,1 mol để thấy Cl⁻ hết sớm và nước bị điện phân tạo O₂ + H⁺."
     ],
     "solution": "Trong 200 mL X có: n<sub>Cl⁻</sub> = 0,1 mol; n<sub>Cu²⁺</sub> = 0,2 mol.<br>• <b>(a) Đúng:</b> Ban đầu tại anode (trơ), Cl⁻ bị oxi hóa trước nước: 2Cl⁻ → Cl<sub>2</sub> + 2e.<br>• <b>(b) Sai:</b> Khi Cl⁻ hết (tại 0,1 mol e), H<sub>2</sub>O bị oxi hóa ở anode tạo H⁺ (2H<sub>2</sub>O → O<sub>2</sub> + 4H⁺ + 4e) làm pH dung dịch <b>giảm</b> (không phải luôn tăng).<br>• <b>(c) Sai:</b> Thu được 9,6 g Cu = 0,15 mol ⇒ n<sub>e</sub> = 0,3 mol.<br>Ở anode: 0,1 mol Cl⁻ → 0,05 mol Cl<sub>2</sub> (0,1 mol e); còn 0,2 mol e điện phân H<sub>2</sub>O → 0,05 mol O<sub>2</sub>.<br>Δm<sub>dd giảm</sub> = 9,6 + 0,05×71 + 0,05×32 = <b>14,75 g</b> (không phải 11,2 g).<br>• <b>(d) Đúng:</b> Nếu thay anode bằng điện cực đồng (cực dương tan) thì Cu bị oxi hóa trước: Cu → Cu²⁺ + 2e.<br>⇒ Có <b>2</b> phát biểu đúng: (a), (d) → chọn <b>C</b>."
   },
@@ -3814,7 +3814,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 163)",
-    "stem": "<p>Tiến hành các thí nghiệm dưới đây:</p><p>(a) Cho bột Fe (dư) vào dung dịch FeCl<sub>3</sub>.</p><p>(b) Sục khí CO<sub>2</sub> (dư) vào dung dịch NaOH.</p><p>(c) Cho kim loại Cu (dư) vào dung dịch Fe(NO<sub>3</sub>)<sub>3</sub>.</p><p>(d) Cho Na<sub>2</sub>CO<sub>3</sub> vào dung dịch Ca(HCO<sub>3</sub>)<sub>2</sub> (tỉ lệ mol 1 : 1).</p><p>(e) Cho hỗn hợp BaO và Al<sub>2</sub>O<sub>3</sub> (tỉ lệ mol 1 : 1) vào nước (dư).</p><p>(g) Cho hỗn hợp Fe<sub>2</sub>O<sub>3</sub> và Cu (tỉ lệ mol 1 : 1) vào dung dịch HCl (dư). Sau khi các phản ứng xảy ra hoàn toàn, số thí nghiệm thu được dung dịch chứa một muối là</p>",
+    "stem": "<p>Tiến hành các thí nghiệm dưới đây:</p><p>(a) Cho bột Fe (dư) vào dung dịch FeCl<sub>3</sub>.</p><p>(b) Sục khí CO<sub>2</sub> (dư) vào dung dịch NaOH.</p><p>(c) Cho kim loại Cu (dư) vào dung dịch Fe(NO<sub>3</sub>)<sub>3</sub>.</p><p>(d) Cho Na<sub>2</sub>CO<sub>3</sub> vào dung dịch Ca(HCO<sub>3</sub>)<sub>2</sub> (tỉ lệ mol 1: 1).</p><p>(e) Cho hỗn hợp BaO và Al<sub>2</sub>O<sub>3</sub> (tỉ lệ mol 1: 1) vào nước (dư).</p><p>(g) Cho hỗn hợp Fe<sub>2</sub>O<sub>3</sub> và Cu (tỉ lệ mol 1: 1) vào dung dịch HCl (dư). Sau khi các phản ứng xảy ra hoàn toàn, số thí nghiệm thu được dung dịch chứa một muối là</p>",
     "options": [
       "A. 4.",
       "B. 1.",
@@ -3823,7 +3823,7 @@
     ],
     "answer": "A",
     "traps": [
-      "Quên tỉ lệ 1:1 giữa BaO và Al2O3 vừa đủ tan hoàn toàn thành 1 muối Ba[Al(OH)4]2."
+      "Quên tỉ lệ 1:1 giữa BaO và Al₂O₃ vừa đủ tan hoàn toàn thành 1 muối Ba[Al(OH)₄]₂."
     ],
     "hints": [
       "Viết đúng tỉ lệ mol ở (d) và (e) để kiểm tra không còn chất tan dư."
@@ -3922,10 +3922,10 @@
     ],
     "answer": "D",
     "traps": [
-      "Nhầm ion NH4+ cũng có tính base như NH3."
+      "Nhầm ion NH₄⁺ cũng có tính base như NH₃."
     ],
     "hints": [
-      "NH4+ là acid liên hợp của base yếu NH3 nên NH4+ có tính acid yếu."
+      "NH₄⁺ là acid liên hợp của base yếu NH₃ nên NH₄⁺ có tính acid yếu."
     ],
     "solution": "So sánh phân tử NH<sub>3</sub> và ion NH<sub>4</sub>⁺:<br>• <b>(a) Sai:</b> Chỉ NH<sub>3</sub> còn 1 cặp e chưa liên kết; trong NH<sub>4</sub>⁺ cặp e này đã tạo liên kết cho–nhận với H⁺ nên không còn.<br>• <b>(b) Sai:</b> Dung dịch NH<sub>3</sub> còn chứa H<sub>2</sub>O, OH⁻, H⁺ (nhiều hơn chỉ NH<sub>3</sub> và NH<sub>4</sub>⁺).<br>• <b>(c) Sai:</b> NH<sub>3</sub> có tính base yếu, nhưng NH<sub>4</sub>⁺ có tính <b>acid yếu</b> theo Brønsted–Lowry.<br>• <b>(d) Đúng:</b> Nguyên tử N trong cả NH<sub>3</sub> và NH<sub>4</sub>⁺ đều có số oxi hóa là <b>−3</b>.<br>⇒ Chỉ có <b>1</b> nhận định đúng: (d) → chọn <b>D</b>."
   },
@@ -3970,10 +3970,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Quên trừ khối lượng CH3OH (3,2 g) khi bảo toàn khối lượng (40,4 + 3,2 = 43,6 g — đúng con số bẫy!)."
+      "Quên trừ khối lượng CH₃OH (3,2 g) khi bảo toàn khối lượng (40,4 + 3,2 = 43,6 g — đúng con số bẫy!)."
     ],
     "hints": [
-      "Aspartame là methyl ester của dipeptide Asp-Phe nên khi thủy phân bằng NaOH giải phóng 1 mol CH3OH và 1 mol H2O."
+      "Aspartame là methyl ester của dipeptide Asp-Phe nên khi thủy phân bằng NaOH giải phóng 1 mol CH₃OH và 1 mol H₂O."
     ],
     "solution": "Từ công thức cấu tạo Aspartame (APM, HOOC–CH<sub>2</sub>–CH(NH<sub>2</sub>)–CONH–CH(CH<sub>2</sub>C<sub>6</sub>H<sub>5</sub>)–COOCH<sub>3</sub>):<br>• <b>(a) Đúng:</b> CTPT là C<sub>14</sub>H<sub>18</sub>N<sub>2</sub>O<sub>5</sub> (M = 294).<br>• <b>(b) Đúng:</b> Có đúng 1 liên kết amide (–CONH–).<br>• <b>(c) Sai:</b> APM có nhóm ester và liên kết amide/peptide nên <b>kém bền trong cả môi trường acid và môi trường kiềm</b> (dễ bị thủy phân).<br>• <b>(d) Sai:</b> n<sub>APM</sub> = 29,4/294 = 0,1 mol; n<sub>NaOH</sub> = 0,4 mol (dư, chỉ phản ứng 0,3 mol cho 1 –COOH, 1 –CONH–, 1 –COOCH<sub>3</sub>).<br>Phản ứng giải phóng 0,1 mol CH<sub>3</sub>OH (3,2 g) và 0,1 mol H<sub>2</sub>O (1,8 g từ –COOH + NaOH).<br>BTKL: m<sub>chất rắn</sub> = 29,4 + 0,4×40 − 3,2 − 1,8 = <b>40,4 g</b> (không phải 43,6 g).<br>⇒ Có <b>2</b> phát biểu đúng: (a), (b) → chọn <b>C</b>.",
     "image": "images/ltdn_p45_i2.webp"
@@ -3998,7 +3998,7 @@
       "Loại nhầm benzyl acetate (tưởng là ester của phenol)."
     ],
     "hints": [
-      "Benzyl acetate tạo benzyl alcohol (C6H5CH2OH); chỉ vinyl ester và phenyl ester không tạo alcohol."
+      "Benzyl acetate tạo benzyl alcohol (C₆H₅CH₂OH); chỉ vinyl ester và phenyl ester không tạo alcohol."
     ],
     "solution": "Xét từng chất khi thủy phân trong NaOH dư đun nóng xem có sinh <b>alcohol</b> không:<br>• vinyl acetate (CH<sub>3</sub>COOCH=CH<sub>2</sub>) → CH<sub>3</sub>CHO (aldehyde, không phải alcohol).<br>• <b>benzyl acetate</b> (CH<sub>3</sub>COOCH<sub>2</sub>C<sub>6</sub>H<sub>5</sub>) → C<sub>6</sub>H<sub>5</sub>CH<sub>2</sub>OH (alcohol) — Đúng.<br>• phenyl acetate (CH<sub>3</sub>COOC<sub>6</sub>H<sub>5</sub>) → C<sub>6</sub>H<sub>5</sub>ONa (muối phenol, không phải alcohol).<br>• <b>methyl methacrylate</b> → CH<sub>3</sub>OH (alcohol) — Đúng.<br>• <b>methyl acetate</b> → CH<sub>3</sub>OH (alcohol) — Đúng.<br>• <b>ethyl formate</b> → C<sub>2</sub>H<sub>5</sub>OH (alcohol) — Đúng.<br>• <b>tripalmitin</b> → C<sub>3</sub>H<sub>5</sub>(OH)<sub>3</sub> (glycerol, alcohol) — Đúng.<br>⇒ Có <b>5</b> chất sinh ra alcohol → chọn <b>D</b>."
   },
@@ -4059,7 +4059,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 173)",
-    "stem": "<p>Thí nghiệm chiết tinh dầu bưởi : – Dụng cụ: Phễu chiết 60 mL, ống đong 50 mL, giá thí nghiệm, bình tam giác 100 mL, bình chứa tinh dầu. – Hóa chất: Hexane, hỗn hợp tinh dầu bưởi và nước. – Tiến hành :</p><p>+ Bước 1: Cho khoảng 30 mL hỗn hợp tinh dầu bưởi và nước vào phễu chiết, thêm tiếp khoảng 15 mL hexane.</p><p>+ Bước 2: Đậy nắp phễu, một tay giữ nắp và một tay giữ phễu, cẩn thận lắc nhẹ và đảo ngược phễu nhiều lần. Đặt phễu vào giá, mở nắp phễu rồi nhanh chóng đậy lại, để yên một thời gian cho hỗn hợp trong phễu tách lớp.</p><p>+ Bước 3: Mở nắp, vặn khóa phễu từ từ cho lớp chất lỏng phía dưới chảy hết vào bình tam giác thì khoá phiễu chiết, lớp chất lỏng ở phía trên lấy ra khỏi phễu bằng cách rót qua cổ phễu vào bình khác.</p><p>+ Bước 4: Làm bay hơi dung môi của dịch chiết để thu được chất cần tách.</p><p>Cho các phát biểu sau :</p><p>(1) Phương pháp chiết trên là chiết lỏng – lỏng.</p><p>(2) Sau bước 3, tách được riêng nước với phần dung dịch tinh dầu bưởi và hexane.</p><p>(3) Sau bước 2, hỗn hợp trong phễu tách lớp, lớp chất lỏng phía trên là nước.</p><p>(4) Sau bước 4, hexane bay hơi hết thu được tinh dầu bưởi.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Thí nghiệm chiết tinh dầu bưởi: – Dụng cụ: Phễu chiết 60 mL, ống đong 50 mL, giá thí nghiệm, bình tam giác 100 mL, bình chứa tinh dầu. – Hóa chất: Hexane, hỗn hợp tinh dầu bưởi và nước. – Tiến hành:</p><p>+ Bước 1: Cho khoảng 30 mL hỗn hợp tinh dầu bưởi và nước vào phễu chiết, thêm tiếp khoảng 15 mL hexane.</p><p>+ Bước 2: Đậy nắp phễu, một tay giữ nắp và một tay giữ phễu, cẩn thận lắc nhẹ và đảo ngược phễu nhiều lần. Đặt phễu vào giá, mở nắp phễu rồi nhanh chóng đậy lại, để yên một thời gian cho hỗn hợp trong phễu tách lớp.</p><p>+ Bước 3: Mở nắp, vặn khóa phễu từ từ cho lớp chất lỏng phía dưới chảy hết vào bình tam giác thì khoá phiễu chiết, lớp chất lỏng ở phía trên lấy ra khỏi phễu bằng cách rót qua cổ phễu vào bình khác.</p><p>+ Bước 4: Làm bay hơi dung môi của dịch chiết để thu được chất cần tách.</p><p>Cho các phát biểu sau:</p><p>(1) Phương pháp chiết trên là chiết lỏng – lỏng.</p><p>(2) Sau bước 3, tách được riêng nước với phần dung dịch tinh dầu bưởi và hexane.</p><p>(3) Sau bước 2, hỗn hợp trong phễu tách lớp, lớp chất lỏng phía trên là nước.</p><p>(4) Sau bước 4, hexane bay hơi hết thu được tinh dầu bưởi.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 4.",
       "B. 1.",
@@ -4083,7 +4083,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 174)",
-    "stem": "<p>Cho các phát biểu sau :</p><p>(1) Glucose tác dụng với CH<sub>3</sub>OH khi có mặt HCl khan tạo thành methyl glucose.</p><p>(2) Saccharose chỉ tồn tại ở dạng mạch vòng, trong khi maltose tồn tại cả ở dạng mở vòng và dạng mạch vòng.</p><p>(3) Maltose được sử dụng làm nguyên liệu sản xuất bia và chất tạo ngọt cho một số loại bánh kẹo.</p><p>(4) Phân tử amylose có cấu tạo phân nhánh, còn phân tử cellulose có cấu tạo không nhánh.</p><p>(5) Fructose, glucose và saccharose đều có khả năng tham gia phản ứng với thuốc thử Tollens.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(1) Glucose tác dụng với CH<sub>3</sub>OH khi có mặt HCl khan tạo thành methyl glucose.</p><p>(2) Saccharose chỉ tồn tại ở dạng mạch vòng, trong khi maltose tồn tại cả ở dạng mở vòng và dạng mạch vòng.</p><p>(3) Maltose được sử dụng làm nguyên liệu sản xuất bia và chất tạo ngọt cho một số loại bánh kẹo.</p><p>(4) Phân tử amylose có cấu tạo phân nhánh, còn phân tử cellulose có cấu tạo không nhánh.</p><p>(5) Fructose, glucose và saccharose đều có khả năng tham gia phản ứng với thuốc thử Tollens.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 5.",
       "B. 4.",
@@ -4107,7 +4107,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 175)",
-    "stem": "<p>Glutamic acid là một amino acid có vai trò quan trọng trong việc trao đổi chất của cơ thể động vật, đây là amino acid mà cơ thể con người có thể tự tổng hợp được. Glutamic acid có công thức cấu tạo như hình bên và có điểm đẳng điện pHI = 3,1 (pHI là giá trị pH mà khi đó amino acid tồn tại chủ yếu ở dạng ion lưỡng cực có tổng điện tích bằng không). Khi pH &lt; pHI thì amino acid tồn tại chủ yếu ở dạng cation, còn khi pH > pHI thì amino acid đó tồn tại chủ yếu ở dạng anion.</p><p>Cho các phát biểu sau :</p><p>(1) Glutamic acid là amino acid thiết yếu thuộc loại hợp chất hữu cơ tạp chức, trong phân tử chứa hai loại nhóm chức.</p><p>(2) Tên thay thế của glutamic acid là 2-aminopentane-1,5-dioic acid.</p><p>(3) Dung dịch glutamic acid làm quỳ tím hoá đỏ.</p><p>(4) Trong dung dịch có pH = 6,0 không thể tách hỗn hợp gồm glutamic acid, glycine (pHI = 6,0) và lysine (pHI = 9,7) bằng phương pháp điện di.</p><p>(5) Glutamic acid có công thức phân tử C<sub>5</sub>H<sub>9</sub>O<sub>4</sub>N.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Glutamic acid là một amino acid có vai trò quan trọng trong việc trao đổi chất của cơ thể động vật, đây là amino acid mà cơ thể con người có thể tự tổng hợp được. Glutamic acid có công thức cấu tạo như hình bên và có điểm đẳng điện pHI = 3,1 (pHI là giá trị pH mà khi đó amino acid tồn tại chủ yếu ở dạng ion lưỡng cực có tổng điện tích bằng không). Khi pH &lt; pHI thì amino acid tồn tại chủ yếu ở dạng cation, còn khi pH > pHI thì amino acid đó tồn tại chủ yếu ở dạng anion.</p><p>Cho các phát biểu sau:</p><p>(1) Glutamic acid là amino acid thiết yếu thuộc loại hợp chất hữu cơ tạp chức, trong phân tử chứa hai loại nhóm chức.</p><p>(2) Tên thay thế của glutamic acid là 2-aminopentane-1,5-dioic acid.</p><p>(3) Dung dịch glutamic acid làm quỳ tím hoá đỏ.</p><p>(4) Trong dung dịch có pH = 6,0 không thể tách hỗn hợp gồm glutamic acid, glycine (pHI = 6,0) và lysine (pHI = 9,7) bằng phương pháp điện di.</p><p>(5) Glutamic acid có công thức phân tử C<sub>5</sub>H<sub>9</sub>O<sub>4</sub>N.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 2.",
       "B. 3.",
@@ -4144,9 +4144,9 @@
       "Bẫy ý (6): chất hoạt động bề mặt làm GIẢM sức căng bề mặt nước!"
     ],
     "hints": [
-      "Bấm máy ý (2): M(triolein) = 884, M(C17H33COOK) = 320 ⇒ m_xà phòng = 480 kg."
+      "Bấm máy ý (2): M(triolein) = 884, M(C₁₇H₃₃COOK) = 320 ⇒ m_xà phòng = 480 kg."
     ],
-    "solution": "• <b>(1) Đúng:</b> Phản ứng xà phòng hóa chất béo tạo muối acid béo và glycerol.<br>• <b>(2) Sai:</b> m<sub>triolein</sub> = 442 × 75% = 331,5 kg ⇒ n<sub>triolein</sub> = 331,5 / 884 = 0,375 kmol.<br>⇒ n<sub>C17H33COOK</sub> = 3 × 0,375 = 1,125 kmol ⇒ m<sub>muối</sub> = 1,125 × 320 = 360 kg ⇒ m<sub>xà phòng (75%)</sub> = 360 / 0,75 = <b>480 kg</b> (không phải 500 kg).<br>• <b>(3) Đúng:</b> Acid béo không no tự nhiên (linoleic acid) có các liên kết đôi C=C ở dạng cis.<br>• <b>(4) Đúng:</b> Chất giặt rửa tổng hợp dùng được với nước cứng; xà phòng tạo kết tủa với Ca²⁺, Mg²⁺.<br>• <b>(5) Sai:</b> Xà phòng và chất giặt rửa tự nhiên <b>dễ</b> bị phân hủy sinh học (thân thiện môi trường).<br>• <b>(6) Sai:</b> Xà phòng/chất giặt rửa làm <b>giảm</b> (không phải tăng/lớn) sức căng bề mặt của nước giúp thấm ướt tốt hơn.<br>⇒ Có <b>3</b> phát biểu đúng: (1), (3), (4) → chọn <b>B</b>."
+    "solution": "• <b>(1) Đúng:</b> Phản ứng xà phòng hóa chất béo tạo muối acid béo và glycerol.<br>• <b>(2) Sai:</b> m<sub>triolein</sub> = 442 × 75% = 331,5 kg ⇒ n<sub>triolein</sub> = 331,5 / 884 = 0,375 kmol.<br>⇒ n<sub>C₁₇H₃₃COOK</sub> = 3 × 0,375 = 1,125 kmol ⇒ m<sub>muối</sub> = 1,125 × 320 = 360 kg ⇒ m<sub>xà phòng (75%)</sub> = 360 / 0,75 = <b>480 kg</b> (không phải 500 kg).<br>• <b>(3) Đúng:</b> Acid béo không no tự nhiên (linoleic acid) có các liên kết đôi C=C ở dạng cis.<br>• <b>(4) Đúng:</b> Chất giặt rửa tổng hợp dùng được với nước cứng; xà phòng tạo kết tủa với Ca²⁺, Mg²⁺.<br>• <b>(5) Sai:</b> Xà phòng và chất giặt rửa tự nhiên <b>dễ</b> bị phân hủy sinh học (thân thiện môi trường).<br>• <b>(6) Sai:</b> Xà phòng/chất giặt rửa làm <b>giảm</b> (không phải tăng/lớn) sức căng bề mặt của nước giúp thấm ướt tốt hơn.<br>⇒ Có <b>3</b> phát biểu đúng: (1), (3), (4) → chọn <b>B</b>."
   },
   {
     "id": "ltdn_177",
@@ -4156,7 +4156,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 177)",
-    "stem": "<p>Amphetamine (còn được gọi là hồng phiến) là một dạng chất ma túy có tác dụng gây kích thích thần kinh, tăng cường sức chịu đựng, tăng cảm giác hưng phấn, nếu sử dụng quá liều sẽ gây nghiện, dẫn đến lạm dụng; ảnh hưởng xấu tới đến hệ thần kinh; gây rối loạn nhịp tim, tăng hoặc giảm huyết áp; gây rối loạn nhịp thở, co giật; suy nhược cơ thể… Amphetamine có cấu tạo như sau:</p><p>Cho các phát biểu sau đây:</p><p>(a) 1 mol amphetamine tối đa 1 mol HCl.</p><p>(b) Amphetamine là amin bậc 1.</p><p>(c) Đốt cháy hoàn toàn 0,1 mol amphetamine thu được 1,0 mol CO<sub>2</sub>.</p><p>(d) Công thức phân tử của amphetamin là C<sub>9</sub>H<sub>13</sub>N.</p><p>(e) Ở điều kiện thích hợp, amphetamine có thể tham gia phản ứng cộng H<sub>2</sub> theo tỉ lệ mol 1 : 3.</p><p>Số phát biểu đúng là</p>",
+    "stem": "<p>Amphetamine (còn được gọi là hồng phiến) là một dạng chất ma túy có tác dụng gây kích thích thần kinh, tăng cường sức chịu đựng, tăng cảm giác hưng phấn, nếu sử dụng quá liều sẽ gây nghiện, dẫn đến lạm dụng; ảnh hưởng xấu tới đến hệ thần kinh; gây rối loạn nhịp tim, tăng hoặc giảm huyết áp; gây rối loạn nhịp thở, co giật; suy nhược cơ thể… Amphetamine có cấu tạo như sau:</p><p>Cho các phát biểu sau đây:</p><p>(a) 1 mol amphetamine tối đa 1 mol HCl.</p><p>(b) Amphetamine là amin bậc 1.</p><p>(c) Đốt cháy hoàn toàn 0,1 mol amphetamine thu được 1,0 mol CO<sub>2</sub>.</p><p>(d) Công thức phân tử của amphetamin là C<sub>9</sub>H<sub>13</sub>N.</p><p>(e) Ở điều kiện thích hợp, amphetamine có thể tham gia phản ứng cộng H<sub>2</sub> theo tỉ lệ mol 1: 3.</p><p>Số phát biểu đúng là</p>",
     "options": [
       "A. 1.",
       "B. 4.",
@@ -4168,9 +4168,9 @@
       "Đếm nhầm số C của amphetamine thành 10 ở ý (c)."
     ],
     "hints": [
-      "Đếm C trên hình: 6 C vòng benzene + 3 C nhánh (-CH2-CH(CH3)-) = 9 C."
+      "Đếm C trên hình: 6 C vòng benzene + 3 C nhánh (-CH2-CH(CH₃)-) = 9 C."
     ],
-    "solution": "Từ công thức cấu tạo Amphetamine (C<sub>6</sub>H<sub>5</sub>–CH<sub>2</sub>–CH(CH<sub>3</sub>)–NH<sub>2</sub>):<br>• <b>(a) Đúng:</b> Có 1 nhóm –NH<sub>2</sub> nên 1 mol tác dụng tối đa 1 mol HCl.<br>• <b>(b) Đúng:</b> Nhóm –NH<sub>2</sub> gắn với 1 gốc hydrocarbon ⇒ amine bậc I.<br>• <b>(c) Sai:</b> CTPT là C<sub>9</sub>H<sub>13</sub>N ⇒ đốt 0,1 mol thu được <b>0,9 mol CO<sub>2</sub></b> (không phải 1,0 mol).<br>• <b>(d) Đúng:</b> CTPT là C<sub>9</sub>H<sub>13</sub>N.<br>• <b>(e) Đúng:</b> Vòng benzene cộng tối đa 3 mol H<sub>2</sub> (tỉ lệ 1 : 3).<br>⇒ Có <b>4</b> phát biểu đúng: (a), (b), (d), (e) → chọn <b>B</b>.",
+    "solution": "Từ công thức cấu tạo Amphetamine (C<sub>6</sub>H<sub>5</sub>–CH<sub>2</sub>–CH(CH<sub>3</sub>)–NH<sub>2</sub>):<br>• <b>(a) Đúng:</b> Có 1 nhóm –NH<sub>2</sub> nên 1 mol tác dụng tối đa 1 mol HCl.<br>• <b>(b) Đúng:</b> Nhóm –NH<sub>2</sub> gắn với 1 gốc hydrocarbon ⇒ amine bậc I.<br>• <b>(c) Sai:</b> CTPT là C<sub>9</sub>H<sub>13</sub>N ⇒ đốt 0,1 mol thu được <b>0,9 mol CO<sub>2</sub></b> (không phải 1,0 mol).<br>• <b>(d) Đúng:</b> CTPT là C<sub>9</sub>H<sub>13</sub>N.<br>• <b>(e) Đúng:</b> Vòng benzene cộng tối đa 3 mol H<sub>2</sub> (tỉ lệ 1: 3).<br>⇒ Có <b>4</b> phát biểu đúng: (a), (b), (d), (e) → chọn <b>B</b>.",
     "image": "images/ltdn_p47_i1.webp"
   },
   {
@@ -4206,7 +4206,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 179)",
-    "stem": "<p>Hằng ngày, cơ thể chúng ta cần cung cấp nhiều thực phẩm có nguồn gốc là carbohydrate như tinh bột, saccharose, glucose, fructose, cellulose (chất xơ), …Cho các phát biểu về các carbohydrate như sau :</p><p>a) Glucose phản ứng với methanol khi có mặt HCl khan tạo thành methyl gluconate.</p><p>b) Cellulose và tinh bột đều là các polysaccharide có phân tử khối rất lớn, nhưng phân tử khối của cellulose lớn hơn nhiều so với tinh bột.</p><p>c) Amylopectin được cấu tạo từ nhiều đơn vị α-glucose liên kết với nhau qua liên kết α-1,4-glycoside và α-1,6- glycoside hình thành cấu trúc mạch phân nhánh.</p><p>d) Phân tử maltose có thể mở vòng trong dung dịch nước để tạo nhóm aldehyde trong khi saccharose không thể mở vòng được do không có nhóm -OH hemiacetal.</p><p>Số phát biểu đúng là :</p>",
+    "stem": "<p>Hằng ngày, cơ thể chúng ta cần cung cấp nhiều thực phẩm có nguồn gốc là carbohydrate như tinh bột, saccharose, glucose, fructose, cellulose (chất xơ), …Cho các phát biểu về các carbohydrate như sau:</p><p>a) Glucose phản ứng với methanol khi có mặt HCl khan tạo thành methyl gluconate.</p><p>b) Cellulose và tinh bột đều là các polysaccharide có phân tử khối rất lớn, nhưng phân tử khối của cellulose lớn hơn nhiều so với tinh bột.</p><p>c) Amylopectin được cấu tạo từ nhiều đơn vị α-glucose liên kết với nhau qua liên kết α-1,4-glycoside và α-1,6- glycoside hình thành cấu trúc mạch phân nhánh.</p><p>d) Phân tử maltose có thể mở vòng trong dung dịch nước để tạo nhóm aldehyde trong khi saccharose không thể mở vòng được do không có nhóm -OH hemiacetal.</p><p>Số phát biểu đúng là:</p>",
     "options": [
       "A. 2.",
       "B. 3.",
@@ -4218,7 +4218,7 @@
       "Nhầm methyl glucoside với methyl gluconate ở ý (a)."
     ],
     "hints": [
-      "Gluconate là muối/ester của gluconic acid (sản phẩm oxi hóa glucose), không phải từ glucose + CH3OH/HCl."
+      "Gluconate là muối/ester của gluconic acid (sản phẩm oxi hóa glucose), không phải từ glucose + CH₃OH/HCl."
     ],
     "solution": "• <b>(a) Sai:</b> Glucose + CH<sub>3</sub>OH / HCl khan tạo <b>methyl glucoside</b> (không phải methyl gluconate).<br>• <b>(b) Đúng:</b> Cả hai là polysaccharide, phân tử khối của cellulose (~1–2 triệu) lớn hơn nhiều so với tinh bột.<br>• <b>(c) Đúng:</b> Amylopectin cấu tạo từ α-glucose nối qua liên kết α-1,4 và α-1,6-glycoside tạo mạch phân nhánh.<br>• <b>(d) Đúng:</b> Maltose có nhóm –OH hemiacetal nên mở vòng tạo –CHO; saccharose không có nhóm –OH hemiacetal nên không mở vòng được.<br>⇒ Có <b>3</b> phát biểu đúng: (b), (c), (d) → chọn <b>B</b>."
   },
@@ -4255,7 +4255,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 181)",
-    "stem": "<p>Trong dung dịch nước của xà phòng có thành phần chính là muối sodium sterate, xảy ra các quá trình sau: C<sub>17</sub>H<sub>35</sub>COONa(aq) → C<sub>17</sub>H<sub>35</sub>COO-(aq) + Na<sup>+</sup>(aq) C<sub>17</sub>H<sub>35</sub>COO-(aq) + H<sub>2</sub>O(l) C<sub>17</sub>H<sub>35</sub>COOH(aq) + OH<sup>−</sup>(aq) Khi trong nước có các cation kim loại có điện tích ≥ 2+, các anion stearate sẽ tạo ra các chất kết tủa và gây ra hiện tượng đóng cục khi giặt rửa.</p><p>Cho các phát biểu:</p><p>a) Muối sodium sterate là chất điện li mạnh và dung dịch xà phòng có môi trường base.</p><p>b) Trong điều kiện không có các ion tạo kết tủa, khả năng giặt rửa của xà phòng trong nước có môi trường acid kém hơn trong nước có môi trường trung tính.</p><p>c) Khi giặt rửa xà phòng trong nước cứng (nước có chứa nhiều Ca<sup>2+</sup>, Mg<sup>2+</sup>) sẽ tiêu tốn xà phòng hơn so với nước mềm (nước chứa ít hoặc không chứa các ion Ca<sup>2+</sup>, Mg<sup>2+</sup>).</p><p>d) Khả năng giặt rửa của dung dịch xà phòng được giải thích là do dung dịch xà phòng sức căng bề mặt lớn hơn nước làm cho nước dễ dàng tiếp xúc với các chất bẩn.</p><p>Số phát biểu đúng là</p>",
+    "stem": "<p>Trong dung dịch nước của xà phòng có thành phần chính là muối sodium sterate, xảy ra các quá trình sau: C<sub>17</sub>H<sub>35</sub>COONa(aq) → C<sub>17</sub>H<sub>35</sub>COO⁻(aq) + Na<sup>+</sup>(aq) C<sub>17</sub>H<sub>35</sub>COO⁻(aq) + H<sub>2</sub>O(l) C<sub>17</sub>H<sub>35</sub>COOH(aq) + OH<sup>−</sup>(aq) Khi trong nước có các cation kim loại có điện tích ≥ 2+, các anion stearate sẽ tạo ra các chất kết tủa và gây ra hiện tượng đóng cục khi giặt rửa.</p><p>Cho các phát biểu:</p><p>a) Muối sodium sterate là chất điện li mạnh và dung dịch xà phòng có môi trường base.</p><p>b) Trong điều kiện không có các ion tạo kết tủa, khả năng giặt rửa của xà phòng trong nước có môi trường acid kém hơn trong nước có môi trường trung tính.</p><p>c) Khi giặt rửa xà phòng trong nước cứng (nước có chứa nhiều Ca<sup>2+</sup>, Mg<sup>2+</sup>) sẽ tiêu tốn xà phòng hơn so với nước mềm (nước chứa ít hoặc không chứa các ion Ca<sup>2+</sup>, Mg<sup>2+</sup>).</p><p>d) Khả năng giặt rửa của dung dịch xà phòng được giải thích là do dung dịch xà phòng sức căng bề mặt lớn hơn nước làm cho nước dễ dàng tiếp xúc với các chất bẩn.</p><p>Số phát biểu đúng là</p>",
     "options": [
       "A. 1.",
       "B. 3.",
@@ -4267,7 +4267,7 @@
       "Bẫy ý (d): xà phòng làm GIẢM sức căng bề mặt nước, không phải làm lớn hơn."
     ],
     "hints": [
-      "Cân bằng thủy phân C17H35COO- + H2O ⇄ C17H35COOH + OH- dịch chuyển mạnh sang phải khi thêm H+."
+      "Cân bằng thủy phân C₁₇H₃₅COO⁻ + H₂O ⇄ C₁₇H₃₅COOH + OH⁻ dịch chuyển mạnh sang phải khi thêm H⁺."
     ],
     "solution": "• <b>(a) Đúng:</b> Muối C<sub>17</sub>H<sub>35</sub>COONa là chất điện li mạnh; gốc C<sub>17</sub>H<sub>35</sub>COO⁻ thủy phân tạo OH⁻ nên dung dịch xà phòng có môi trường base.<br>• <b>(b) Đúng:</b> Trong môi trường acid, H⁺ phản ứng với C<sub>17</sub>H<sub>35</sub>COO⁻ tạo kết tủa acid béo C<sub>17</sub>H<sub>35</sub>COOH không tan, làm giảm khả năng giặt rửa.<br>• <b>(c) Đúng:</b> Trong nước cứng, Ca²⁺, Mg²⁺ kết tủa anion stearate làm tiêu tốn nhiều xà phòng hơn.<br>• <b>(d) Sai:</b> Dung dịch xà phòng có sức căng bề mặt <b>nhỏ hơn</b> nước (giảm sức căng bề mặt giúp nước thấm ướt tốt hơn).<br>⇒ Có <b>3</b> phát biểu đúng: (a), (b), (c) → chọn <b>B</b>."
   },
@@ -4279,7 +4279,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 182)",
-    "stem": "Cho các phức chất: [Cr(en)3]3+ (en là ethylenediamine, H2NCH2CH2NH2), [Ti(H₂O)6]3+, [CoF6]3-. Trong số các phát biểu sau:\n(1) Các nguyên tử trung tâm đều có số oxi hóa +3, là cation kim loại chuyển tiếp dãy thứ nhất.\n(2) Các phối tử đều có dung lượng phối trí bằng 1.\n(3) Các phức chất đều có dạng hình học là bát diện.\n(4) Các nguyên tử trung tâm có số phối trí khác nhau.\n(5) Bản chất của liên kết giữa phối tử và nguyên tử trung tâm đều là liên kết cho − nhận.\n(6) Liên kết cho − nhận là các liên kết σ. Số phát biểu đúng là",
+    "stem": "Cho các phức chất: [Cr(en)3]3+ (en là ethylenediamine, H₂NCH₂CH₂NH₂), [Ti(H₂O)6]3+, [CoF₆]3-. Trong số các phát biểu sau:\n(1) Các nguyên tử trung tâm đều có số oxi hóa +3, là cation kim loại chuyển tiếp dãy thứ nhất.\n(2) Các phối tử đều có dung lượng phối trí bằng 1.\n(3) Các phức chất đều có dạng hình học là bát diện.\n(4) Các nguyên tử trung tâm có số phối trí khác nhau.\n(5) Bản chất của liên kết giữa phối tử và nguyên tử trung tâm đều là liên kết cho − nhận.\n(6) Liên kết cho − nhận là các liên kết σ. Số phát biểu đúng là",
     "options": [
       "A. (1) và (3).",
       "B. (2) và (3).",
@@ -4424,7 +4424,7 @@
     "level": "Thông hiểu",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 188)",
-    "stem": "<p>Trong dung dịch, tồn tại cân bằng hóa học giữa ion lưỡng cực với các dạng ion của amino acid đó. Ví dụ :</p><p>Các amino acid có khả năng di chuyển khác nhau trong điện trường tùy thuộc vào pH của môi trường (tính chất điện di). Cho các nhận định sau :</p><p>(a) Trong môi trường acid mạnh (pH khoảng 1 – 2), glycine tồn tại chủ yếu ở dạng cation, bị di chuyển về phía điện cực âm của điện trường.</p><p>(b) Ở pH khoảng 6, glycine tồn tại chủ yếu ở dạng ion lưỡng cực, không bị di chuyển trong điện trường.</p><p>(c) Ở pH lớn hơn 10, glycine tồn tại chủ yếu ở dạng anion, bị di chuyển về phía điện cực dương của điện trường.</p><p>(d) Ở pH = 6, ion tồn tại chủ yếu đối với Ala là cation. Vì vậy, khi đặt trong điện trường sẽ di chuyển về cực âm.</p><p>Các nhận định đúng là :</p>",
+    "stem": "<p>Trong dung dịch, tồn tại cân bằng hóa học giữa ion lưỡng cực với các dạng ion của amino acid đó. Ví dụ:</p><p>Các amino acid có khả năng di chuyển khác nhau trong điện trường tùy thuộc vào pH của môi trường (tính chất điện di). Cho các nhận định sau:</p><p>(a) Trong môi trường acid mạnh (pH khoảng 1 – 2), glycine tồn tại chủ yếu ở dạng cation, bị di chuyển về phía điện cực âm của điện trường.</p><p>(b) Ở pH khoảng 6, glycine tồn tại chủ yếu ở dạng ion lưỡng cực, không bị di chuyển trong điện trường.</p><p>(c) Ở pH lớn hơn 10, glycine tồn tại chủ yếu ở dạng anion, bị di chuyển về phía điện cực dương của điện trường.</p><p>(d) Ở pH = 6, ion tồn tại chủ yếu đối với Ala là cation. Vì vậy, khi đặt trong điện trường sẽ di chuyển về cực âm.</p><p>Các nhận định đúng là:</p>",
     "options": [
       "A. (a), (b), (c).",
       "B. (a), (c), (d).",
@@ -4436,7 +4436,7 @@
       "Nhầm Alanine có tính base ở pH = 6."
     ],
     "hints": [
-      "Cả Glycine và Alanine (đều có 1 -NH2, 1 -COOH) đều có điểm đẳng điện pI ≈ 6,0."
+      "Cả Glycine và Alanine (đều có 1 -NH₂, 1 -COOH) đều có điểm đẳng điện pI ≈ 6,0."
     ],
     "solution": "• <b>(a) Đúng:</b> pH = 1–2 &lt; pI(Gly) ≈ 6 ⇒ Gly tồn tại chủ yếu dạng cation (+) ⇒ di chuyển về cực âm.<br>• <b>(b) Đúng:</b> pH ≈ 6 ≈ pI(Gly) ⇒ Gly tồn tại chủ yếu dạng ion lưỡng cực (trung hòa điện) ⇒ hầu như không di chuyển.<br>• <b>(c) Đúng:</b> pH &gt; 10 &gt; pI(Gly) ⇒ Gly tồn tại chủ yếu dạng anion (−) ⇒ di chuyển về cực dương.<br>• <b>(d) Sai:</b> Alanine cũng có pI ≈ 6,0 nên ở pH = 6, Ala tồn tại chủ yếu dạng <b>ion lưỡng cực</b> (không phải cation) và hầu như không di chuyển.<br>⇒ Các nhận định đúng là <b>(a), (b), (c)</b> → chọn <b>A</b>.",
     "image": "images/ltdn_p49_i1.webp"
@@ -4458,10 +4458,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Nhầm khối lượng điện cực acquy chì giảm khi xả điện (thực tế cả hai cực đều tăng do tạo PbSO4 bám lên!)."
+      "Nhầm khối lượng điện cực acquy chì giảm khi xả điện (thực tế cả hai cực đều tăng do tạo PbSO₄ bám lên!)."
     ],
     "hints": [
-      "So sánh M(Pb) = 207 < M(PbSO4) = 303 và M(PbO2) = 239 < M(PbSO4) = 303."
+      "So sánh M(Pb) = 207 < M(PbSO₄) = 303 và M(PbO₂) = 239 < M(PbSO₄) = 303."
     ],
     "solution": "Khi acquy chì xả điện: Pb + PbO<sub>2</sub> + 2H<sub>2</sub>SO<sub>4</sub> → 2PbSO<sub>4</sub> + 2H<sub>2</sub>O.<br>• <b>(a) Sai:</b> Tại anode (cực âm), Pb bị <b>oxi hóa</b> (0 → +2, không phải bị khử) thành PbSO<sub>4</sub>.<br>• <b>(b) Sai:</b> Tại cathode (cực dương), PbO<sub>2</sub> bị <b>khử</b> (+4 → +2, không phải bị oxi hóa) thành PbSO<sub>4</sub>.<br>• <b>(c) Sai:</b> Pb (207) và PbO<sub>2</sub> (239) đều chuyển thành PbSO<sub>4</sub> (303) bám hết vào điện cực ⇒ khối lượng cả hai điện cực đều <b>tăng lên</b>.<br>• <b>(d) Đúng:</b> H<sub>2</sub>SO<sub>4</sub> bị tiêu thụ và sinh thêm H<sub>2</sub>O nên nồng độ H<sub>2</sub>SO<sub>4</sub> giảm xuống nhỏ hơn 28%.<br>⇒ Chỉ có <b>1</b> phát biểu đúng: (d) → chọn <b>C</b>.",
     "image": "images/ltdn_p49_i2.webp"
@@ -4510,7 +4510,7 @@
       "Nhầm vai trò điện cực than chì và đồng giữa hai nhóm."
     ],
     "hints": [
-      "Anode bằng Cu là cực dương tan (bù Cu2+); anode bằng than chì là cực trơ (điện phân nước sinh O2 + H+)."
+      "Anode bằng Cu là cực dương tan (bù Cu²⁺); anode bằng than chì là cực trơ (điện phân nước sinh O₂ + H⁺)."
     ],
     "solution": "• Nhóm 1 (anode than chì trơ, cathode Cu): điện phân dd CuSO<sub>4</sub> → Cu↓ (cathode) + ½O<sub>2</sub>↑ + H<sub>2</sub>SO<sub>4</sub> (anode) ⇒ [Cu²⁺] giảm (nhạt màu xanh), pH giảm.<br>• Nhóm 2 (anode Cu tan, cathode than chì): Cu tan ở anode và bám ở cathode ⇒ [Cu²⁺] không đổi (màu xanh không nhạt).<br>Xét 4 nhận định:<br>• <b>(a) Đúng:</b> Nhóm 2 dùng cực dương Cu nên tại anode xảy ra sự oxi hóa Cu → Cu²⁺ + 2e.<br>• <b>(b) Đúng:</b> Cả hai nhóm đều khử Cu²⁺ + 2e → Cu bám lên cathode.<br>• <b>(c) Đúng:</b> Nhóm 1 sinh H<sub>2</sub>SO<sub>4</sub> nên pH dung dịch giảm dần.<br>• <b>(d) Đúng:</b> Giả thuyết 'màu xanh nhạt dần' đúng với nhóm 1 và sai với nhóm 2.<br>⇒ Cả <b>4</b> nhận định (a), (b), (c), (d) đều đúng → chọn <b>D</b>.",
     "image": "images/ltdn_p50_i1.webp"
@@ -4535,7 +4535,7 @@
       "Nhầm loại phản ứng (thế vs cộng) ở ý (a)."
     ],
     "hints": [
-      "Alkene phản ứng đặc trưng với Br2 là phản ứng CỘNG."
+      "Alkene phản ứng đặc trưng với Br₂ là phản ứng CỘNG."
     ],
     "solution": "Quan sát cơ chế phản ứng CH<sub>2</sub>=CH<sub>2</sub> + Br<sub>2</sub> → CH<sub>2</sub>Br–CH<sub>2</sub>Br:<br>• <b>(a) Sai:</b> Đây là phản ứng <b>cộng</b> (cộng electrophile vào nối đôi C=C), không phải phản ứng thế.<br>• <b>(b) Đúng:</b> Giai đoạn 1, liên kết π của nối đôi tấn công tác nhân Br<sup>δ+</sup> tạo phần tử mang điện dương (ion bromonium/carbocation).<br>• <b>(c) Đúng:</b> Giai đoạn 2, anion Br⁻ tấn công phần tử mang điện dương tạo sản phẩm cộng.<br>• <b>(d) Đúng:</b> Hiện tượng là dung dịch bromine bị mất màu.<br>⇒ Có <b>3</b> phát biểu đúng: (b), (c), (d) → chọn <b>C</b>.",
     "image": "images/ltdn_p51_i1.webp"
@@ -4596,7 +4596,7 @@
     "level": "Nhận biết",
     "category": "theory",
     "source": "200 Lý thuyết đếm nâng cao (Câu 196)",
-    "stem": "<p>Theo quy định, tất cả các loại chất lỏng, tinh dầu được coi là chất lỏng dễ cháy và là hàng hoá nguy hiểm nếu có điểm chớp cháy nhỏ hơn 60°C không được vận chuyển qua đường hàng không. Cho điểm chớp cháy của một số loại tinh dầu thường gặp như sau :</p><p>Tinh dầu Trầm hương Quế Đinh hương Tràm gió Oải hương Thông Điểm chớp cháy (°C) 51 87 87 52 68 65</p><p>Trong các tinh dầu trên, theo quy định có bao nhiêu tinh dầu hành khách không được phép mang theo lên máy bay ?</p>",
+    "stem": "<p>Theo quy định, tất cả các loại chất lỏng, tinh dầu được coi là chất lỏng dễ cháy và là hàng hoá nguy hiểm nếu có điểm chớp cháy nhỏ hơn 60°C không được vận chuyển qua đường hàng không. Cho điểm chớp cháy của một số loại tinh dầu thường gặp như sau:</p><p>Tinh dầu Trầm hương Quế Đinh hương Tràm gió Oải hương Thông Điểm chớp cháy (°C) 51 87 87 52 68 65</p><p>Trong các tinh dầu trên, theo quy định có bao nhiêu tinh dầu hành khách không được phép mang theo lên máy bay ?</p>",
     "options": [
       "A. 2.",
       "B. 4.",
@@ -4679,7 +4679,7 @@
     ],
     "answer": "A",
     "traps": [
-      "Quên Al và Fe bị thụ động hóa trong H2SO4 đặc, nguội ở ý (d)."
+      "Quên Al và Fe bị thụ động hóa trong H₂SO₄ đặc, nguội ở ý (d)."
     ],
     "hints": [
       "Thêm dung dịch có nồng độ cao hơn (1M vào 0,5M) làm tăng nồng độ chung ⇒ tăng tốc độ phản ứng."

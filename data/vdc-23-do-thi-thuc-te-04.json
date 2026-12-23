@@ -7,7 +7,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đồ thị – Thực tế Phần 4 (Câu 2)",
-    "stem": "Pin “cúc áo” lithium, được sử dụng để cung cấp năng lượng cho đồng hồ bình thường và máy tính bỏ túi, là một pin sơ cấp chứa kim loại lithium. Pin lithium ion là một pin thứ cấp được sử dụng để cung cấp năng lượng cho máy tính xách tay. Trong pin lithium ion, các ion lithium di chuyển giữa các điện cực khi pin được sạc và xả. Điện cực âm bao gồm graphite đã lithi hóa( LiC6), và điện cực dương bao gồm lithium cobalt oxide (LiCoO2). Các phản ứng hóa học diễn ra trong pin lithium ion rất phức tạp. Các phương trình sau đây trình bày một mô tả đơn giản hóa về các phản ứng xảy ra ở các điện cực khi pin được sạc. Điện cực dương: LiCoO2 → CoO2 + Li⁺ + e⁻ Điện cực âm: 6C + Li⁺ + e⁻ → LiC6",
+    "stem": "Pin “cúc áo” lithium, được sử dụng để cung cấp năng lượng cho đồng hồ bình thường và máy tính bỏ túi, là một pin sơ cấp chứa kim loại lithium. Pin lithium ion là một pin thứ cấp được sử dụng để cung cấp năng lượng cho máy tính xách tay. Trong pin lithium ion, các ion lithium di chuyển giữa các điện cực khi pin được sạc và xả. Điện cực âm bao gồm graphite đã lithi hóa( LiC₆), và điện cực dương bao gồm lithium cobalt oxide (LiCoO₂). Các phản ứng hóa học diễn ra trong pin lithium ion rất phức tạp. Các phương trình sau đây trình bày một mô tả đơn giản hóa về các phản ứng xảy ra ở các điện cực khi pin được sạc. Điện cực dương: LiCoO₂ → CoO₂ + Li⁺ + e⁻ Điện cực âm: 6C + Li⁺ + e⁻ → LiC₆",
     "statements": [
       {
         "label": "a",
@@ -94,13 +94,13 @@
         "label": "a",
         "text": "Ở anode xảy ra quá trình Na<sup>+</sup> + 1e → Na.",
         "ans": false,
-        "trap": "Khử Na+ xảy ra ở cathode; anode xảy ra 2Cl− → Cl2 + 2e."
+        "trap": "Khử Na⁺ xảy ra ở cathode; anode xảy ra 2Cl− → Cl₂ + 2e."
       },
       {
         "label": "b",
         "text": "Điện cực anode làm bằng sắt, điện cực cathode làm bằng than chì.",
         "ans": false,
-        "trap": "Ngược lại: anode làm bằng than chì (trơ với Cl2), cathode làm bằng sắt/thép."
+        "trap": "Ngược lại: anode làm bằng than chì (trơ với Cl₂), cathode làm bằng sắt/thép."
       },
       {
         "label": "c",
@@ -257,7 +257,7 @@
         "label": "a",
         "text": "Bán phản ứng xảy ra ở cực âm (anode) của pin là: ZnO<sub>2</sub><sup>2−</sup> + 2H<sub>2</sub>O + 2e → Zn + 4OH<sup>−</sup>.",
         "ans": false,
-        "trap": "Ở cực âm xảy ra quá trình OXI HÓA Zn: Zn + 4OH− → ZnO2^2− + 2H2O + 2e."
+        "trap": "Ở cực âm xảy ra quá trình OXI HÓA Zn: Zn + 4OH− → ZnO₂^2− + 2H2O + 2e."
       },
       {
         "label": "b",
@@ -279,7 +279,7 @@
       }
     ],
     "hints": [
-      "n(Zn pư) = (0,4875/65) × 80% = 0,006 mol = n(Ag2O) ⇒ m(Ag2O) = 0,006 × 232 = 1,392 g."
+      "n(Zn pư) = (0,4875/65) × 80% = 0,006 mol = n(Ag₂O) ⇒ m(Ag₂O) = 0,006 × 232 = 1,392 g."
     ],
     "solution": "<p><b>a) Sai</b> (phải là chiều oxi hóa Zn). <b>b) Đúng.</b> <b>c) Đúng:</b> n<sub>Zn pư</sub> = 0,006 mol ⇒ m<sub>Ag<sub>2</sub>O</sub> = 0,006 × 232 = 1,392 g. <b>d) Sai:</b> t = 0,012 × 96 500 / (3×10<sup>−5</sup> × 86 400) ≈ 446,8 ngày.</p>"
   },
@@ -376,10 +376,10 @@
     "tolerance": 0.05,
     "unit": "mol",
     "traps": [
-      "Tính hiệu suất theo N2 (chất dư) thay vì theo H2 (chất hết: 4,5/3 = 1,5 < 2)."
+      "Tính hiệu suất theo N₂ (chất dư) thay vì theo H₂ (chất hết: 4,5/3 = 1,5 < 2)."
     ],
     "hints": [
-      "Đọc đường 450 °C tại 250 atm ⇒ H = 40%; H2 hết ⇒ n(NH3) = (2/3) × 4,5 × 40%."
+      "Đọc đường 450 °C tại 250 atm ⇒ H = 40%; H₂ hết ⇒ n(NH₃) = (2/3) × 4,5 × 40%."
     ],
     "solution": "<p>Tại 450 °C và 250 atm, đường cong 450 °C cắt mức hiệu suất H = 40%. Vì 4,5/3 = 1,5 &lt; 2 nên tính theo H<sub>2</sub>:</p><p>n<sub>NH<sub>3</sub></sub> = (2/3) × 4,5 × 40% = <b>1,2 mol</b>.</p>",
     "image": "images/vdc23_q11_nh3_yield.webp"
@@ -392,7 +392,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đồ thị – Thực tế Phần 4 (Câu 16)",
-    "stem": "Tiến hành tách kim loại Ag bằng phương pháp cyanide như sau:\nNghiền nhỏ quặng silver sulfide (chứa Ag₂S, Ag) rồi hoà tan bằng dung dịch NaCN, lọc lấy phần dung dịch chứa phức Na[Ag(CN)2]. Sau đó dùng Zn (dư) để khử ion Ag+ trong phức thu được dung dịch chứa Na2[Zn(CN)4) và chất rắn chứa Ag và Zn. Cuối cùng dùng dung dịch H₂SO₄ (loãng, dư) để hoà tan Zn dư và thu được Ag. Nếu sử dụng 1,50 kg Zn thì sau khi các phản ứng xảy ra hoàn toàn, thu được 4,52 kg chất rắn gồm Ag và Zn dư. Lượng Ag thu được trong quá trình này là bao nhiêu kg?",
+    "stem": "Tiến hành tách kim loại Ag bằng phương pháp cyanide như sau:\nNghiền nhỏ quặng silver sulfide (chứa Ag₂S, Ag) rồi hoà tan bằng dung dịch NaCN, lọc lấy phần dung dịch chứa phức Na[Ag(CN)₂]. Sau đó dùng Zn (dư) để khử ion Ag⁺ trong phức thu được dung dịch chứa Na2[Zn(CN)₄) và chất rắn chứa Ag và Zn. Cuối cùng dùng dung dịch H₂SO₄ (loãng, dư) để hoà tan Zn dư và thu được Ag. Nếu sử dụng 1,50 kg Zn thì sau khi các phản ứng xảy ra hoàn toàn, thu được 4,52 kg chất rắn gồm Ag và Zn dư. Lượng Ag thu được trong quá trình này là bao nhiêu kg?",
     "answer": "4,32",
     "tolerance": 0.02,
     "unit": "kg",
@@ -417,10 +417,10 @@
     "tolerance": 0.1,
     "unit": "g",
     "traps": [
-      "Không kiểm tra chất phản ứng hết — tính theo Fe(HCO3)2 hoặc Ca(HCO3)2 thay vì Cl2 (chất thiếu nhất!)."
+      "Không kiểm tra chất phản ứng hết — tính theo Fe(HCO₃)₂ hoặc Ca(HCO₃)₂ thay vì Cl₂ (chất thiếu nhất!)."
     ],
     "hints": [
-      "So sánh tỉ lệ mol: n(Fe)/2 = 0,1095; n(Cl2)/1 = 0,09859; n(Ca)/1 = 0,10 ⇒ Cl2 hết!"
+      "So sánh tỉ lệ mol: n(Fe)/2 = 0,1095; n(Cl₂)/1 = 0,09859; n(Ca)/1 = 0,10 ⇒ Cl₂ hết!"
     ],
     "solution": "<p>n<sub>Fe(HCO<sub>3</sub>)<sub>2</sub></sub> = 38,982 / 178 = 0,219 mol; n<sub>Cl<sub>2</sub></sub> = 7 / 71 = 0,09859 mol; n<sub>Ca(HCO<sub>3</sub>)<sub>2</sub></sub> = 16,2 / 162 = 0,10 mol.</p><p>So sánh 0,09859 &lt; 0,10 &lt; 0,219/2 ⇒ tính theo Cl<sub>2</sub>: m<sub>Fe(OH)<sub>3</sub></sub> = 2 × 0,09859 × 107 = 21,10 g ≈ <b>21,1 g</b>.</p>"
   },

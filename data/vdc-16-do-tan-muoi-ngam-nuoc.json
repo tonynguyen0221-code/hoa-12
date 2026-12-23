@@ -19,7 +19,7 @@
       "n(Al(NO₃)₃) = 2·n(Al₂O₃) = 0,48 mol (102,24 g) ⇒ m(H₂O trong X) = 228 − 102,24 = 125,76 g.",
       "Đặt x mol tinh thể tách ra: (102,24 − 213x) / (125,76 − 162x) = 75,44 / 100."
     ],
-    "solution": "<p>n(Al(NO<sub>3</sub>)<sub>3</sub>) = 2 × (24,48 / 102) = 0,48 mol ⇒ m<sub>muối</sub> = 102,24 g; m<sub>H2O</sub> = 228 − 102,24 = 125,76 g.<br>Đặt x là số mol Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 375) tách ra:<br>(102,24 − 213x) / (125,76 − 162x) = 0,7544 ⇒ x = 0,08114 mol ⇒ m = 0,08114 × 375 = 30,43 ≈ <strong>30 g</strong>.</p>"
+    "solution": "<p>n(Al(NO<sub>3</sub>)<sub>3</sub>) = 2 × (24,48 / 102) = 0,48 mol ⇒ m<sub>muối</sub> = 102,24 g; m<sub>H₂O</sub> = 228 − 102,24 = 125,76 g.<br>Đặt x là số mol Al(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 375) tách ra:<br>(102,24 − 213x) / (125,76 − 162x) = 0,7544 ⇒ x = 0,08114 mol ⇒ m = 0,08114 × 375 = 30,43 ≈ <strong>30 g</strong>.</p>"
   },
   {
     "id": "vdc16_q2",
@@ -193,7 +193,7 @@
       "Giải hệ 56x + 90y = 14,6 và BTE: 3x + y = 0,4 ⇒ x = y = 0,1 mol ⇒ n(Fe₂(SO₄)₃) = 0,1 mol (40 g).",
       "Tính m(H₂SO₄ 98%) = 50 g ⇒ m(dd X) = 14,6 + 50 − 0,2×64 = 51,8 g ⇒ m(H₂O trong X) = 11,8 g."
     ],
-    "solution": "<p>x = n(Fe) = 0,1 mol; y = n(Fe(OH)<sub>2</sub>) = 0,1 mol ⇒ n(Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>) = 0,1 mol (40 g).<br>n(H<sub>2</sub>SO<sub>4</sub>) = 0,3 + 0,2 = 0,5 mol ⇒ m<sub>dd H2SO4 98%</sub> = 50 g ⇒ m<sub>dd X</sub> = 14,6 + 50 − 12,8 = 51,8 g ⇒ m<sub>H2O</sub> = 11,8 g.<br>Đặt a mol Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 562) tách ra:<br>(40 − 400a) / (11,8 − 162a) = 4,40 ⇒ a = 0,03811 mol ⇒ m = 21,42 ≈ <strong>21 g</strong>.</p>"
+    "solution": "<p>x = n(Fe) = 0,1 mol; y = n(Fe(OH)<sub>2</sub>) = 0,1 mol ⇒ n(Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>) = 0,1 mol (40 g).<br>n(H<sub>2</sub>SO<sub>4</sub>) = 0,3 + 0,2 = 0,5 mol ⇒ m<sub>dd H₂SO₄ 98%</sub> = 50 g ⇒ m<sub>dd X</sub> = 14,6 + 50 − 12,8 = 51,8 g ⇒ m<sub>H₂O</sub> = 11,8 g.<br>Đặt a mol Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·9H<sub>2</sub>O (M = 562) tách ra:<br>(40 − 400a) / (11,8 − 162a) = 4,40 ⇒ a = 0,03811 mol ⇒ m = 21,42 ≈ <strong>21 g</strong>.</p>"
   },
   {
     "id": "vdc16_q10",
@@ -290,7 +290,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-    "stem": "Trong phương pháp phân tích nhiệt, một chất rắn khối lượng m1 được gia nhiệt, thu được chất rắn mới khối lượng m2 và chất khí hoặc hơi. Giản đồ phân tích nhiệt hình bên cho biết sự biến đối khối lượng của canxi oxalat ngậm nước CaC2O4.H₂O trong môi trường khí trơ theo nhiệt độ:\nNhiệt độ 226°C 420°C 840°C Lượng m2 còn lại so với m1 87,7% 68,5% 38,4% Cho các phương trình hóa học (theo đúng tỷ lệ mol) ứng với ba giai đoạn phân ứng có kèm theo thay đổi khối lượng của các chất rắn như sau:\n(1) CaC2O4.H₂O (t°) → R1 + K1\n(2) R1 (t°) → R2 + K2\n(3) R2 (t°) → R3 + K3 Ký hiệu R cho các chất rắn, K cho các chất khí hoặc hơi. Trong các phát biểu sau, phát biểu nào đúng?",
+    "stem": "Trong phương pháp phân tích nhiệt, một chất rắn khối lượng m1 được gia nhiệt, thu được chất rắn mới khối lượng m2 và chất khí hoặc hơi. Giản đồ phân tích nhiệt hình bên cho biết sự biến đối khối lượng của canxi oxalat ngậm nước CaC₂O₄.H₂O trong môi trường khí trơ theo nhiệt độ:\nNhiệt độ 226°C 420°C 840°C Lượng m2 còn lại so với m1 87,7% 68,5% 38,4% Cho các phương trình hóa học (theo đúng tỷ lệ mol) ứng với ba giai đoạn phân ứng có kèm theo thay đổi khối lượng của các chất rắn như sau:\n(1) CaC₂O₄.H₂O (t°) → R1 + K1\n(2) R1 (t°) → R2 + K2\n(3) R2 (t°) → R3 + K3 Ký hiệu R cho các chất rắn, K cho các chất khí hoặc hơi. Trong các phát biểu sau, phát biểu nào đúng?",
     "options": [
       "K<sub>2</sub> là oxide acid.",
       "R<sub>2</sub> không tan trong acid.",
@@ -312,7 +312,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Bài toán Độ tan – Muối ngậm nước VDC",
-    "stem": "Trong phương pháp phân tích nhiệt, một chất rắn khối lượng m1 được gia nhiệt, thu được chất rắn mới khối lượng m2 (khối lượng m2 thay đổi theo từng giai đoạn phản ứng) và chất khí hoặc hơi. Giản đồ phân tích nhiệt cho biết sự biến đổi khối lượng của chất rắn theo nhiệt độ: trục tung biểu thị phần trăm khối lượng chất rắn còn lại so với khối lượng ban đầu ( % m = mm . 1 0 0 % ), trục hoành biểu thị nhiệt độ nung. Giản đồ phân tích nhiệt (hình bên) của canxi oxalat ngậm nước CaC2O4∙H₂O trong môi trường khí trơ cho thấy ba giai đoạn phản ứng có kèm theo thay đổi khối lượng của các chất rắn (ứng với các mốc nhiệt độ 2000C; 5100C và 7800C):\nKí hiệu R cho các chất rắn, K cho các chất khí hoặc hơi. Biết tỉ lệ mol các chất trong cả 3 phản ứng đều là 1:1:1. Cho các phát biểu sau:\n(1) R1 là CaC2O4 (2) R2 là CaCO₃\n(3) K2 là CO₂ (4) R3 là CaO Số phát biểu đúng?",
+    "stem": "Trong phương pháp phân tích nhiệt, một chất rắn khối lượng m1 được gia nhiệt, thu được chất rắn mới khối lượng m2 (khối lượng m2 thay đổi theo từng giai đoạn phản ứng) và chất khí hoặc hơi. Giản đồ phân tích nhiệt cho biết sự biến đổi khối lượng của chất rắn theo nhiệt độ: trục tung biểu thị phần trăm khối lượng chất rắn còn lại so với khối lượng ban đầu ( % m = mm . 1 0 0 % ), trục hoành biểu thị nhiệt độ nung. Giản đồ phân tích nhiệt (hình bên) của canxi oxalat ngậm nước CaC₂O₄∙H₂O trong môi trường khí trơ cho thấy ba giai đoạn phản ứng có kèm theo thay đổi khối lượng của các chất rắn (ứng với các mốc nhiệt độ 2000C; 5100C và 7800C):\nKí hiệu R cho các chất rắn, K cho các chất khí hoặc hơi. Biết tỉ lệ mol các chất trong cả 3 phản ứng đều là 1:1:1. Cho các phát biểu sau:\n(1) R1 là CaC₂O₄ (2) R2 là CaCO₃\n(3) K2 là CO₂ (4) R3 là CaO Số phát biểu đúng?",
     "options": [
       "3.",
       "1.",
@@ -491,7 +491,7 @@
     ],
     "answer": "B",
     "hints": [
-      "S = (m_ct / m_H2O) × 100."
+      "S = (m_ct / m_H₂O) × 100."
     ],
     "solution": "<p>S = (53 / 250) × 100 = <strong>21,2 g</strong>.</p>"
   },

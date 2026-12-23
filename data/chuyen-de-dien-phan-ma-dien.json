@@ -12,7 +12,7 @@
     "tolerance": 0.2,
     "unit": "g",
     "traps": [
-      "tổng khối lượng PbSO4 tạo thành ở cả 2 điện cực"
+      "tổng khối lượng PbSO₄ tạo thành ở cả 2 điện cực"
     ],
     "hints": [
       "n<sub>e</sub> = (I·t)/F = (2×7200)/96500.",
@@ -266,7 +266,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "image": "images/vdc_dp_p11_2.webp",
-    "stem": "Al₂O₃ có nhiệt độ nóng chảy rất cao (2050°C) nên việc điện phân nóng chảy Al₂O₃ nguyên chất sẽ khó thực hiện. Hiện nay, theo công nghệ Hall-Héroult, người ta hoà tan Al₂O₃ trong cryolite (Na3AlF6) nóng chảy được hỗn hợp chất điện phân có nhiệt độ nóng chảy thấp hơn (khoảng gần 1000°C). Giải pháp này giúp tiết kiệm năng lượng, đồng thời tạo ra chất lỏng có tính dẫn điện tốt, nhẹ hơn Al và nổi lên phía trên lớp Al lỏng, bảo vệ Al không bị oxi hoá bởi không khí. Sơ đồ thùng điện phân được biểu diễn như hình dưới:\nQuá trình điện phân được tiến hành với dòng điện có hiệu điện thế thấp (U = 5 V) và cường độ dòng điện 100 – 300 kA. Cho biết: Năng lượng điện tiêu thụ theo lí thuyết: . Trong đó mAl là khối lượng Al được điều chế (gam); F là hằng số Faraday (F = 96485 C/mol); U (V) là hiệu điện thế áp đặt vào hai cực của bình điện phân.",
+    "stem": "Al₂O₃ có nhiệt độ nóng chảy rất cao (2050°C) nên việc điện phân nóng chảy Al₂O₃ nguyên chất sẽ khó thực hiện. Hiện nay, theo công nghệ Hall-Héroult, người ta hoà tan Al₂O₃ trong cryolite (Na₃AlF₆) nóng chảy được hỗn hợp chất điện phân có nhiệt độ nóng chảy thấp hơn (khoảng gần 1000°C). Giải pháp này giúp tiết kiệm năng lượng, đồng thời tạo ra chất lỏng có tính dẫn điện tốt, nhẹ hơn Al và nổi lên phía trên lớp Al lỏng, bảo vệ Al không bị oxi hoá bởi không khí. Sơ đồ thùng điện phân được biểu diễn như hình dưới:\nQuá trình điện phân được tiến hành với dòng điện có hiệu điện thế thấp (U = 5 V) và cường độ dòng điện 100 – 300 kA. Cho biết: Năng lượng điện tiêu thụ theo lí thuyết: . Trong đó mAl là khối lượng Al được điều chế (gam); F là hằng số Faraday (F = 96485 C/mol); U (V) là hiệu điện thế áp đặt vào hai cực của bình điện phân.",
     "statements": [
       {
         "label": "a",
@@ -339,7 +339,7 @@
       }
     ],
     "traps": [
-      "ion Na+ bị khử tạo kim loại Na"
+      "ion Na⁺ bị khử tạo kim loại Na"
     ],
     "hints": [
       "Kim loại kiềm (Na, K) không được điều chế bằng điện phân dung dịch."
@@ -1171,7 +1171,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "VDC Điện phân",
-    "stem": "<p>Trong công nghiệp, kim loại nhôm được sản xuất từ quặng bauxite (<strong>Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O</strong>) bằng phương pháp điện phân nóng chảy với điện cực than chì và có mặt cryolite. Giả sử ở cathode thu được kim loại nhôm, ở anode chỉ thu được hỗn hợp khí <strong>CO và CO<sub>2</sub> theo tỉ lệ thể tích 1 : 1</strong>.</p><p class=\"ask-box\">Nếu thu được 99,16 m<sup>3</sup> (ở đkc) hỗn hợp khí ở anode thì khối lượng (kg) quặng bauxite đã sử dụng là bao nhiêu, biết hiệu suất cả quá trình điện phân là 80%? (Làm tròn đến hàng phần mười).</p>",
+    "stem": "<p>Trong công nghiệp, kim loại nhôm được sản xuất từ quặng bauxite (<strong>Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O</strong>) bằng phương pháp điện phân nóng chảy với điện cực than chì và có mặt cryolite. Giả sử ở cathode thu được kim loại nhôm, ở anode chỉ thu được hỗn hợp khí <strong>CO và CO<sub>2</sub> theo tỉ lệ thể tích 1: 1</strong>.</p><p class=\"ask-box\">Nếu thu được 99,16 m<sup>3</sup> (ở đkc) hỗn hợp khí ở anode thì khối lượng (kg) quặng bauxite đã sử dụng là bao nhiêu, biết hiệu suất cả quá trình điện phân là 80%? (Làm tròn đến hàng phần mười).</p>",
     "answer": "345,0",
     "accept": [
       "345,0",
@@ -1596,7 +1596,7 @@
     "category": "vdc",
     "source": "VDC Điện phân",
     "image": "images/vdcdp_c19.webp",
-    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U : hiệu điện thế (V), I : cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm3.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
+    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U: hiệu điện thế (V), I: cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm3.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
     "statements": [
       {
         "label": "a",

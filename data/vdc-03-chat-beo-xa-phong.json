@@ -16,9 +16,9 @@
     ],
     "hints": [
       "n<sub>NaOH tổng</sub> = n<sub>KOH tổng</sub> = 190,96 / 56 mol; n<sub>acid tự do</sub> = 6,16 / 56 mol.",
-      "Bảo toàn khối lượng: m<sub>muối</sub> = 1000 + 40·n<sub>NaOH</sub> − 92·n<sub>glycerol</sub> − 18·n<sub>H2O</sub>."
+      "Bảo toàn khối lượng: m<sub>muối</sub> = 1000 + 40·n<sub>NaOH</sub> − 92·n<sub>glycerol</sub> − 18·n<sub>H₂O</sub>."
     ],
-    "solution": "• Với 1,0 kg E: n<sub>NaOH tổng</sub> = 190,96 / 56 = 3,41 mol; n<sub>H2O</sub> = n<sub>acid tự do</sub> = 6,16 / 56 = 0,11 mol.<br>• n<sub>glycerol</sub> = (3,41 − 0,11) / 3 = 1,10 mol.<br>• Bảo toàn khối lượng: m<sub>muối</sub> = 1000 + 3,41×40 − 1,10×92 − 0,11×18 = 1033,22 g.<br>• Số bánh xà phòng: k = (1033,22 / 0,72) / 90 = 15,94 ≈ <b>16 bánh</b>."
+    "solution": "• Với 1,0 kg E: n<sub>NaOH tổng</sub> = 190,96 / 56 = 3,41 mol; n<sub>H₂O</sub> = n<sub>acid tự do</sub> = 6,16 / 56 = 0,11 mol.<br>• n<sub>glycerol</sub> = (3,41 − 0,11) / 3 = 1,10 mol.<br>• Bảo toàn khối lượng: m<sub>muối</sub> = 1000 + 3,41×40 − 1,10×92 − 0,11×18 = 1033,22 g.<br>• Số bánh xà phòng: k = (1033,22 / 0,72) / 90 = 15,94 ≈ <b>16 bánh</b>."
   },
   {
     "id": "vdc03_q2",
@@ -57,9 +57,9 @@
       "Quên tính lượng H<sub>2</sub>O sinh ra từ phản ứng trung hòa acid béo tự do"
     ],
     "hints": [
-      "n<sub>glycerol</sub> = 58,88 / 92 = 0,64 mol ⇒ n<sub>H2O</sub> = n<sub>KOH</sub> − 3·n<sub>glycerol</sub> = 0,08 mol."
+      "n<sub>glycerol</sub> = 58,88 / 92 = 0,64 mol ⇒ n<sub>H₂O</sub> = n<sub>KOH</sub> − 3·n<sub>glycerol</sub> = 0,08 mol."
     ],
-    "solution": "• n<sub>KOH</sub> = 2,0 mol; n<sub>glycerol</sub> = 58,88 / 92 = 0,64 mol.<br>• n<sub>H2O</sub> = n<sub>acid béo</sub> = 2,0 − 3×0,64 = 0,08 mol.<br>• BTKL: m<sub>muối</sub> = 600,1 + 2,0×56 − 58,88 − 0,08×18 = 651,78 g.<br>• Khối lượng xà phòng: m = 651,78 / 0,75 = 869,04 ≈ <b>869 g</b>."
+    "solution": "• n<sub>KOH</sub> = 2,0 mol; n<sub>glycerol</sub> = 58,88 / 92 = 0,64 mol.<br>• n<sub>H₂O</sub> = n<sub>acid béo</sub> = 2,0 − 3×0,64 = 0,08 mol.<br>• BTKL: m<sub>muối</sub> = 600,1 + 2,0×56 − 58,88 − 0,08×18 = 651,78 g.<br>• Khối lượng xà phòng: m = 651,78 / 0,75 = 869,04 ≈ <b>869 g</b>."
   },
   {
     "id": "vdc03_q4",
@@ -101,7 +101,7 @@
       "m<sub>chất béo sạch</sub> = 91,14 g; n<sub>glycerol</sub> = 0,09 mol.",
       "Đặt n<sub>acid tự do</sub> = x ⇒ BTKL: 91,14 + 40(0,27 + x) = 93,935 + 8,28 + 18x."
     ],
-    "solution": "• Khối lượng triglyceride + acid béo = 100 − 8,86 = 91,14 g; n<sub>glycerol</sub> = 8,28 / 92 = 0,09 mol.<br>• Đặt n<sub>acid béo tự do</sub> = x mol ⇒ n<sub>NaOH</sub> = 3×0,09 + x = 0,27 + x; n<sub>H2O</sub> = x.<br>• BTKL: 91,14 + 40(0,27 + x) = 93,935 + 8,28 + 18x ⇒ 22x = 0,275 ⇒ x = 0,0125 mol.<br>• Chỉ số acid của X = (0,0125 × 56 × 1000) / 100 = <b>7</b>."
+    "solution": "• Khối lượng triglyceride + acid béo = 100 − 8,86 = 91,14 g; n<sub>glycerol</sub> = 8,28 / 92 = 0,09 mol.<br>• Đặt n<sub>acid béo tự do</sub> = x mol ⇒ n<sub>NaOH</sub> = 3×0,09 + x = 0,27 + x; n<sub>H₂O</sub> = x.<br>• BTKL: 91,14 + 40(0,27 + x) = 93,935 + 8,28 + 18x ⇒ 22x = 0,275 ⇒ x = 0,0125 mol.<br>• Chỉ số acid của X = (0,0125 × 56 × 1000) / 100 = <b>7</b>."
   },
   {
     "id": "vdc03_q6",
@@ -122,7 +122,7 @@
       "Tính khối lượng muối sodium tạo ra từ 100 kg chất béo: 81,8208 kg.",
       "Tổng muối cần tạo = 15000 × 0,09 × 0,72 / 0,96 = 1012,5 kg."
     ],
-    "solution": "• Xét 100 kg chất béo:<br>– n<sub>C17H35COONa</sub> = (53,4/890)×3×0,90 + (1,136/284) = 0,162 + 0,004 = 0,166 kmol.<br>– n<sub>C15H31COONa</sub> = (32,24/806)×3×0,88 + (1,536/256) = 0,1056 + 0,006 = 0,1116 kmol.<br>– m<sub>muối</sub> = 0,166×306 + 0,1116×278 = 50,796 + 31,0248 = 81,8208 kg.<br>• Lượng muối cần sản xuất trước khi đóng gói = (15 000 × 0,09 × 0,72) / 0,96 = 1012,5 kg.<br>• Khối lượng chất béo cần dùng: x = 1012,5 / 0,818208 = 1237,46 ≈ <b>1237 kg</b>."
+    "solution": "• Xét 100 kg chất béo:<br>– n<sub>C₁₇H₃₅COONa</sub> = (53,4/890)×3×0,90 + (1,136/284) = 0,162 + 0,004 = 0,166 kmol.<br>– n<sub>C₁₅H₃₁COONa</sub> = (32,24/806)×3×0,88 + (1,536/256) = 0,1056 + 0,006 = 0,1116 kmol.<br>– m<sub>muối</sub> = 0,166×306 + 0,1116×278 = 50,796 + 31,0248 = 81,8208 kg.<br>• Lượng muối cần sản xuất trước khi đóng gói = (15 000 × 0,09 × 0,72) / 0,96 = 1012,5 kg.<br>• Khối lượng chất béo cần dùng: x = 1012,5 / 0,818208 = 1237,46 ≈ <b>1237 kg</b>."
   },
   {
     "id": "vdc03_q7",
@@ -163,7 +163,7 @@
     "hints": [
       "Tính số kmol từng muối từ 100 kg chất béo rồi nhân hiệu suất 80%."
     ],
-    "solution": "• Trong 100 kg chất béo (H = 80%):<br>– n<sub>C17H35COONa</sub> = (44,50/890)×3×0,80 = 0,12 kmol (×306 = 36,72 kg).<br>– n<sub>C15H31COONa</sub> = (24,18/806)×3×0,80 = 0,072 kmol (×278 = 20,016 kg).<br>– n<sub>C17H33COONa</sub> = (26,52/884)×3×0,80 = 0,072 kmol (×304 = 21,888 kg).<br>• Tổng m<sub>muối</sub> = 78,624 kg ⇒ Số bánh = (78,624 / 0,72) / 0,090 = 1213,33 ≈ <b>1213 bánh</b>."
+    "solution": "• Trong 100 kg chất béo (H = 80%):<br>– n<sub>C₁₇H₃₅COONa</sub> = (44,50/890)×3×0,80 = 0,12 kmol (×306 = 36,72 kg).<br>– n<sub>C₁₅H₃₁COONa</sub> = (24,18/806)×3×0,80 = 0,072 kmol (×278 = 20,016 kg).<br>– n<sub>C₁₇H₃₃COONa</sub> = (26,52/884)×3×0,80 = 0,072 kmol (×304 = 21,888 kg).<br>• Tổng m<sub>muối</sub> = 78,624 kg ⇒ Số bánh = (78,624 / 0,72) / 0,090 = 1213,33 ≈ <b>1213 bánh</b>."
   },
   {
     "id": "vdc03_q9",
@@ -178,12 +178,12 @@
     "tolerance": 1,
     "unit": "g",
     "traps": [
-      "Quên tính n<sub>H2O</sub> = n<sub>KOH</sub> − 3·n<sub>glycerol</sub>"
+      "Quên tính n<sub>H₂O</sub> = n<sub>KOH</sub> − 3·n<sub>glycerol</sub>"
     ],
     "hints": [
-      "n<sub>KOH</sub> = 1,0 mol; n<sub>glycerol</sub> = 0,32 mol ⇒ n<sub>H2O</sub> = 0,04 mol."
+      "n<sub>KOH</sub> = 1,0 mol; n<sub>glycerol</sub> = 0,32 mol ⇒ n<sub>H₂O</sub> = 0,04 mol."
     ],
-    "solution": "• n<sub>KOH</sub> = 1,0 mol; n<sub>glycerol</sub> = 29,44 / 92 = 0,32 mol ⇒ n<sub>H2O</sub> = 1,0 − 3×0,32 = 0,04 mol.<br>• BTKL: m<sub>muối</sub> = 300 + 56 − 29,44 − 0,04×18 = 325,84 g.<br>• Khối lượng xà phòng: m = 325,84 / 0,70 = 465,49 ≈ <b>465 g</b>."
+    "solution": "• n<sub>KOH</sub> = 1,0 mol; n<sub>glycerol</sub> = 29,44 / 92 = 0,32 mol ⇒ n<sub>H₂O</sub> = 1,0 − 3×0,32 = 0,04 mol.<br>• BTKL: m<sub>muối</sub> = 300 + 56 − 29,44 − 0,04×18 = 325,84 g.<br>• Khối lượng xà phòng: m = 325,84 / 0,70 = 465,49 ≈ <b>465 g</b>."
   },
   {
     "id": "vdc03_q10",
@@ -202,9 +202,9 @@
     ],
     "hints": [
       "m<sub>chất béo</sub> = 625 × 96% = 600 kg ⇒ n<sub>NaOH</sub> = 600 × 196 / 56 = 2 100 mol.",
-      "n<sub>glycerol</sub> = 687,5 mol ⇒ n<sub>H2O</sub> = 37,5 mol; dùng BTKL tính m<sub>muối</sub>."
+      "n<sub>glycerol</sub> = 687,5 mol ⇒ n<sub>H₂O</sub> = 37,5 mol; dùng BTKL tính m<sub>muối</sub>."
     ],
-    "solution": "• m<sub>chất béo</sub> = 625 × 96% = 600 kg.<br>• n<sub>NaOH</sub> = n<sub>KOH</sub> = (600 000 × 0,196) / 56 = 2 100 mol.<br>• n<sub>glycerol</sub> = 63 250 / 92 = 687,5 mol ⇒ n<sub>H2O</sub> = 2 100 − 3×687,5 = 37,5 mol.<br>• BTKL: m<sub>muối</sub> = 600 + 2,1×40 − 63,25 − 0,0375×18 = 620,075 kg.<br>• Với hao hụt 4%: x = (620,075 × 0,96 / 0,72) / 0,090 = 9186,3 ≈ <b>9186 bánh</b>."
+    "solution": "• m<sub>chất béo</sub> = 625 × 96% = 600 kg.<br>• n<sub>NaOH</sub> = n<sub>KOH</sub> = (600 000 × 0,196) / 56 = 2 100 mol.<br>• n<sub>glycerol</sub> = 63 250 / 92 = 687,5 mol ⇒ n<sub>H₂O</sub> = 2 100 − 3×687,5 = 37,5 mol.<br>• BTKL: m<sub>muối</sub> = 600 + 2,1×40 − 63,25 − 0,0375×18 = 620,075 kg.<br>• Với hao hụt 4%: x = (620,075 × 0,96 / 0,72) / 0,090 = 9186,3 ≈ <b>9186 bánh</b>."
   },
   {
     "id": "vdc03_q11",
@@ -235,12 +235,12 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 03",
-    "stem": "Xà phòng là hỗn hợp muối sodium hoặc potassium của các acid béo và các chất phụ gia. Hỗn hợp X gồm tristearin, tripalmitin, stearic acid và palmitic acid (tỉ lệ mol ntristearin : ntripalmitin = 1 : 1 và n palmitic acid : n stearic acid = 2 : 1). Để sản xuất b bánh xà phòng (mỗi bánh đều nặng 75 gam và chứa 75% muối của các acid béo theo khối lượng), người ta cho 863,92 gam hỗn hợp X tác dụng vừa đủ với 306 gam dung dịch NaOH 40%, đun nóng. Biết hiệu suất toàn bộ quá trình sản xuất xà phòng là 100%. Tính giá trị của b (làm tròn đến hàng đơn vị).",
+    "stem": "Xà phòng là hỗn hợp muối sodium hoặc potassium của các acid béo và các chất phụ gia. Hỗn hợp X gồm tristearin, tripalmitin, stearic acid và palmitic acid (tỉ lệ mol ntristearin: ntripalmitin = 1: 1 và n palmitic acid: n stearic acid = 2: 1). Để sản xuất b bánh xà phòng (mỗi bánh đều nặng 75 gam và chứa 75% muối của các acid béo theo khối lượng), người ta cho 863,92 gam hỗn hợp X tác dụng vừa đủ với 306 gam dung dịch NaOH 40%, đun nóng. Biết hiệu suất toàn bộ quá trình sản xuất xà phòng là 100%. Tính giá trị của b (làm tròn đến hàng đơn vị).",
     "answer": "16",
     "tolerance": 0,
     "unit": "bánh",
     "traps": [
-      "Đặt sai tỉ lệ mol 2 : 1 giữa palmitic acid và stearic acid"
+      "Đặt sai tỉ lệ mol 2: 1 giữa palmitic acid và stearic acid"
     ],
     "hints": [
       "Đặt n<sub>tristearin</sub> = n<sub>tripalmitin</sub> = a; n<sub>stearic</sub> = b, n<sub>palmitic</sub> = 2b.",

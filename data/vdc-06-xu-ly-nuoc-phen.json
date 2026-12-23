@@ -15,10 +15,10 @@
       "Không so sánh chất phản ứng hết mà tính trực tiếp theo Fe(HCO<sub>3</sub>)<sub>2</sub>"
     ],
     "hints": [
-      "Tính số mol cả 3 chất: n<sub>Cl2</sub> = 7/71 = 0,09859; n<sub>Fe(HCO3)2</sub> = 38,982/178 = 0,219; n<sub>Ca(HCO3)2</sub> = 16,2/162 = 0,100.",
+      "Tính số mol cả 3 chất: n<sub>Cl₂</sub> = 7/71 = 0,09859; n<sub>Fe(HCO₃)₂</sub> = 38,982/178 = 0,219; n<sub>Ca(HCO₃)₂</sub> = 16,2/162 = 0,100.",
       "Cl<sub>2</sub> phản ứng hết (0,09859 &lt; 0,100 &lt; 0,1095)."
     ],
-    "solution": "• n<sub>Cl2</sub> = 7,00 / 71 = 0,09859 mol; n<sub>Fe(HCO3)2</sub> = 38,982 / 178 = 0,219 mol; n<sub>Ca(HCO3)2</sub> = 16,2 / 162 = 0,100 mol.<br>• So sánh tỉ lệ theo phương trình: 0,09859/1 &lt; 0,100/1 &lt; 0,219/2 ⇒ Cl<sub>2</sub> phản ứng hết.<br>• n<sub>Fe(OH)3</sub> = 2·n<sub>Cl2</sub> = 0,19718 mol ⇒ m<sub>Fe(OH)3</sub> = 0,19718 × 107 = 21,10 ≈ <b>21,1 g</b>."
+    "solution": "• n<sub>Cl₂</sub> = 7,00 / 71 = 0,09859 mol; n<sub>Fe(HCO₃)₂</sub> = 38,982 / 178 = 0,219 mol; n<sub>Ca(HCO₃)₂</sub> = 16,2 / 162 = 0,100 mol.<br>• So sánh tỉ lệ theo phương trình: 0,09859/1 &lt; 0,100/1 &lt; 0,219/2 ⇒ Cl<sub>2</sub> phản ứng hết.<br>• n<sub>Fe(OH)₃</sub> = 2·n<sub>Cl₂</sub> = 0,19718 mol ⇒ m<sub>Fe(OH)₃</sub> = 0,19718 × 107 = 21,10 ≈ <b>21,1 g</b>."
   },
   {
     "id": "vdc06_q2",
@@ -28,7 +28,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Tôm thẻ chân trắng là loài thủy sản mang lại thu nhập cao cho người nuôi tôm. Tuy nhiên hiện nay với việc mật độ nuôi ngày càng tăng, chất lượng nước ngày càng bị suy giảm, các thông số môi trường đã trở nên cực kỳ quan trọng đối với sức khỏe tôm. Một trong những chỉ tiêu mà bà con rất ít quan tâm đến nhưng lại có sự ảnh hưởng xuyên suốt từ đầu vụ đến cuối vụ nuôi là pH, pH là chỉ tiêu đo độ hoạt động của ion hydrogen trong nước (H+) hay thể hiện tính acid hay base của nước. Khi pH vượt ngưỡng có ảnh hưởng bất lợi trên tôm như làm tôm chậm lột, suy giảm miễn dịch, stress. Mất cân bằng áp suất thẩm thấu, … Nồng độ pH phù hợp với độ pH máu của tôm, cá để chúng sinh sống và phát triển tốt nhất khi giá trị pH của nước dao động từ 7,5 – 8,5. Do sụp tảo, mưa nhiều, rửa trôi phèn vào ao nuôi cũng làm giảm pH xuống 4. Lượng vôi sống cần thiết để điều chỉnh pH của nước về 8 khi xử lí 100 m³ nước là m gam. Tính giá trị của m. (Làm tròn kết quả đến hàng phần mười)",
+    "stem": "Tôm thẻ chân trắng là loài thủy sản mang lại thu nhập cao cho người nuôi tôm. Tuy nhiên hiện nay với việc mật độ nuôi ngày càng tăng, chất lượng nước ngày càng bị suy giảm, các thông số môi trường đã trở nên cực kỳ quan trọng đối với sức khỏe tôm. Một trong những chỉ tiêu mà bà con rất ít quan tâm đến nhưng lại có sự ảnh hưởng xuyên suốt từ đầu vụ đến cuối vụ nuôi là pH, pH là chỉ tiêu đo độ hoạt động của ion hydrogen trong nước (H⁺) hay thể hiện tính acid hay base của nước. Khi pH vượt ngưỡng có ảnh hưởng bất lợi trên tôm như làm tôm chậm lột, suy giảm miễn dịch, stress. Mất cân bằng áp suất thẩm thấu, … Nồng độ pH phù hợp với độ pH máu của tôm, cá để chúng sinh sống và phát triển tốt nhất khi giá trị pH của nước dao động từ 7,5 – 8,5. Do sụp tảo, mưa nhiều, rửa trôi phèn vào ao nuôi cũng làm giảm pH xuống 4. Lượng vôi sống cần thiết để điều chỉnh pH của nước về 8 khi xử lí 100 m³ nước là m gam. Tính giá trị của m. (Làm tròn kết quả đến hàng phần mười)",
     "answer": "282,8",
     "tolerance": 0.1,
     "unit": "g",
@@ -79,9 +79,9 @@
     ],
     "hints": [
       "2M<sup>3+</sup> + 3CO<sub>3</sub><sup>2−</sup> + 3H<sub>2</sub>O → 2M(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑.",
-      "Tổng n<sub>Na2CO3</sub> = (0,01 + 0,008 + 1,5×0,004 + 1,5×0,006) × 2000 = 66 mol."
+      "Tổng n<sub>Na₂CO₃</sub> = (0,01 + 0,008 + 1,5×0,004 + 1,5×0,006) × 2000 = 66 mol."
     ],
-    "solution": "• (1) <b>Đúng</b>: tạo kết tủa CaCO<sub>3</sub>, MgCO<sub>3</sub>.<br>• (2), (4) <b>Đúng</b>: 2M<sup>3+</sup> + 3CO<sub>3</sub><sup>2−</sup> + 3H<sub>2</sub>O → 2M(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑.<br>• (3) <b>Sai</b>: Trong 2000 L có 20 mol Ca<sup>2+</sup>, 16 mol Mg<sup>2+</sup>, 8 mol Fe<sup>3+</sup>, 12 mol Al<sup>3+</sup> ⇒ n<sub>Na2CO3</sub> = 20 + 16 + 1,5×(8 + 12) = 66 mol ⇒ m = 66 × 106 = 6 996 g (≠ 6 696 g).<br>⇒ Đáp số: <b>124</b>."
+    "solution": "• (1) <b>Đúng</b>: tạo kết tủa CaCO<sub>3</sub>, MgCO<sub>3</sub>.<br>• (2), (4) <b>Đúng</b>: 2M<sup>3+</sup> + 3CO<sub>3</sub><sup>2−</sup> + 3H<sub>2</sub>O → 2M(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑.<br>• (3) <b>Sai</b>: Trong 2000 L có 20 mol Ca<sup>2+</sup>, 16 mol Mg<sup>2+</sup>, 8 mol Fe<sup>3+</sup>, 12 mol Al<sup>3+</sup> ⇒ n<sub>Na₂CO₃</sub> = 20 + 16 + 1,5×(8 + 12) = 66 mol ⇒ m = 66 × 106 = 6 996 g (≠ 6 696 g).<br>⇒ Đáp số: <b>124</b>."
   },
   {
     "id": "vdc06_q5",
@@ -91,7 +91,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Phương pháp trao đổi ion để làm mềm nước cứng dựa trên sự thay thế các ion Mg2+ và Ca²+ trong nước cứng (kí hiệu chung là M²+) bằng các cation Na+, H+ có trong các gốc –SO3Na hoặc -SO3H được gắn vào trong nhựa trao đổi ion. Khi nước cứng đi qua nhựa, các ion Ca2+, Mg2+ sẽ được giữ lại và các ion H+, Na+ từ nhựa sẽ đi vào nước theo phản ứng:\nM²+ + 2-SO3X → (-SO₃)2M + 2X+ (X+ là H⁺ hoặc Na+). Một loại nhựa cationite có % khối lượng lượng sulfur là 8,05% được sử dụng để loại bỏ các ion Mg2+, Ca2+ trong nước cứng. Nếu khối lượng nhựa cationite đó là 500 gam thì tổng số mol Mg2+, Ca2+ tối đa có thể được loại bỏ là x mol. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm)",
+    "stem": "Phương pháp trao đổi ion để làm mềm nước cứng dựa trên sự thay thế các ion Mg²⁺ và Ca²+ trong nước cứng (kí hiệu chung là M²+) bằng các cation Na⁺, H⁺ có trong các gốc –SO₃Na hoặc -SO₃H được gắn vào trong nhựa trao đổi ion. Khi nước cứng đi qua nhựa, các ion Ca²⁺, Mg²⁺ sẽ được giữ lại và các ion H⁺, Na⁺ từ nhựa sẽ đi vào nước theo phản ứng:\nM²+ + 2-SO3X → (-SO₃)2M + 2X+ (X+ là H⁺ hoặc Na⁺). Một loại nhựa cationite có % khối lượng lượng sulfur là 8,05% được sử dụng để loại bỏ các ion Mg²⁺, Ca²⁺ trong nước cứng. Nếu khối lượng nhựa cationite đó là 500 gam thì tổng số mol Mg²⁺, Ca²⁺ tối đa có thể được loại bỏ là x mol. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm)",
     "answer": "0,63",
     "tolerance": 0.01,
     "unit": "mol",
@@ -112,7 +112,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Copper (II) sulfate pentahydrate được sử dụng làm thuốc diệt nấm, diệt khuẩn và cung cấp ion Cu2+ trong công nghiệp xi mạ. Copper (II) sulfate pentahydrate được sản xuất từ kim loại đồng theo hai giai đoạn sau:\nGiai đoạn 1: Ngâm bột đồng trong dung dịch sulfuric acid loãng và sục dòng khí oxygen liên tục đến khi bột đồng tan hết.\nGiai đoạn 2: Kết tinh dung dịch sau giai đoạn 1 để thu được copper (II) sulfate pentahydrate. Cho các phát biểu sau:\n(1) Phương trình phản ứng ở giai đoạn 1 là 2Cu(s)+ 2H2SO4 (aq) + O₂(g) ⎯ ⎯→ 2CuSO4(aq) + 2H2O(l)\n(2) Từ 1,6 tấn đồng tái chế chứa 76,8% đồng kim loại, còn lại là tạp chất không chứa đồng và hợp chất của đồng, thực hiện theo quy trình trên có thể sản xuất được 4,8 tấn copper (II) sulfate pentahydrate, biết hiệu suất của quá trình sản xuất trên đạt 80%.\n(3) Hiện tượng phú duỡng là hiện tượng dư thừa chất dinh dưỡng chứa nguyên tố nitrogen lớn hơn 300𝜇 g/l và nguyên tố phosphorus 20𝜇 g/, nên các loại tảo, rong, rêu phát triển gây mất cân bằng lượng oxygen hoà tan trong nước. Một ao nuôi thuý sản có diện tích bề mặt nước là 6000 m2, chiều sâu của nước có trong ao là 2,0 m đang bị hiện tượng phú dưỡng. Theo tư vấn của các nhà khoa học cứ 1000 m3 nước ao sẽ phải sử dụng 0,5 kilogam CuSO₄;30 kilogam CaO cho mỗi lần và cần thực hiện 3 lần trong 15 ngày để xử lý hết hiện tượng này. Khối lượng CuSO₄.5H2O và khối lượng CaO cần dùng để xử lý hết hiện tượng phú dưỡng với ao nuôi trên lần lượt là 28,125 kg và 1080 kg\n(4) Ngoài phương pháp sản xuất Copper (II) sulfate pentahydrate theo cách của đề bài đã cho, ta còn có cách sử dụng phản ứng trực tiếp của đồng với dung dịch sulfuric acid đặc sẽ tiết kiệm được lượng H₂SO₄ hơn và góp phần bảo vệ môi trường. Liệt kê các phát biểu đúng tăng dần:",
+    "stem": "Copper (II) sulfate pentahydrate được sử dụng làm thuốc diệt nấm, diệt khuẩn và cung cấp ion Cu²⁺ trong công nghiệp xi mạ. Copper (II) sulfate pentahydrate được sản xuất từ kim loại đồng theo hai giai đoạn sau:\nGiai đoạn 1: Ngâm bột đồng trong dung dịch sulfuric acid loãng và sục dòng khí oxygen liên tục đến khi bột đồng tan hết.\nGiai đoạn 2: Kết tinh dung dịch sau giai đoạn 1 để thu được copper (II) sulfate pentahydrate. Cho các phát biểu sau:\n(1) Phương trình phản ứng ở giai đoạn 1 là 2Cu(s)+ 2H2SO4 (aq) + O₂(g) ⎯ ⎯→ 2CuSO4(aq) + 2H2O(l)\n(2) Từ 1,6 tấn đồng tái chế chứa 76,8% đồng kim loại, còn lại là tạp chất không chứa đồng và hợp chất của đồng, thực hiện theo quy trình trên có thể sản xuất được 4,8 tấn copper (II) sulfate pentahydrate, biết hiệu suất của quá trình sản xuất trên đạt 80%.\n(3) Hiện tượng phú duỡng là hiện tượng dư thừa chất dinh dưỡng chứa nguyên tố nitrogen lớn hơn 300𝜇 g/l và nguyên tố phosphorus 20𝜇 g/, nên các loại tảo, rong, rêu phát triển gây mất cân bằng lượng oxygen hoà tan trong nước. Một ao nuôi thuý sản có diện tích bề mặt nước là 6000 m2, chiều sâu của nước có trong ao là 2,0 m đang bị hiện tượng phú dưỡng. Theo tư vấn của các nhà khoa học cứ 1000 m3 nước ao sẽ phải sử dụng 0,5 kilogam CuSO₄;30 kilogam CaO cho mỗi lần và cần thực hiện 3 lần trong 15 ngày để xử lý hết hiện tượng này. Khối lượng CuSO₄.5H2O và khối lượng CaO cần dùng để xử lý hết hiện tượng phú dưỡng với ao nuôi trên lần lượt là 28,125 kg và 1080 kg\n(4) Ngoài phương pháp sản xuất Copper (II) sulfate pentahydrate theo cách của đề bài đã cho, ta còn có cách sử dụng phản ứng trực tiếp của đồng với dung dịch sulfuric acid đặc sẽ tiết kiệm được lượng H₂SO₄ hơn và góp phần bảo vệ môi trường. Liệt kê các phát biểu đúng tăng dần:",
     "answer": "13",
     "tolerance": 0,
     "unit": "",
@@ -122,9 +122,9 @@
     ],
     "hints": [
       "(2): m = 1,6 × 0,768 / 64 × 250 × 0,80 = 3,84 tấn.",
-      "(3): V = 12 000 m<sup>3</sup> ⇒ m<sub>CuSO4</sub> = 12×0,5×3 = 18 kg ⇒ m<sub>CuSO4·5H2O</sub> = 18×250/160 = 28,125 kg."
+      "(3): V = 12 000 m<sup>3</sup> ⇒ m<sub>CuSO₄</sub> = 12×0,5×3 = 18 kg ⇒ m<sub>CuSO₄·5H2O</sub> = 18×250/160 = 28,125 kg."
     ],
-    "solution": "• (1) <b>Đúng</b>.<br>• (2) <b>Sai</b>: m<sub>CuSO4·5H2O</sub> = (1,6 × 76,8% / 64) × 250 × 80% = 3,84 tấn (≠ 4,8 tấn).<br>• (3) <b>Đúng</b>: V = 6000 × 2,0 = 12 000 m<sup>3</sup> ⇒ m<sub>CuSO4</sub> = 12 × 0,5 × 3 = 18 kg ⇒ m<sub>CuSO4·5H2O</sub> = 18 × (250/160) = 28,125 kg; m<sub>CaO</sub> = 12 × 30 × 3 = 1 080 kg.<br>• (4) <b>Sai</b>: Cu + 2H<sub>2</sub>SO<sub>4</sub> đặc → CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O tốn gấp đôi H<sub>2</sub>SO<sub>4</sub> và thải khí độc SO<sub>2</sub>.<br>⇒ Đáp số: <b>13</b>."
+    "solution": "• (1) <b>Đúng</b>.<br>• (2) <b>Sai</b>: m<sub>CuSO₄·5H2O</sub> = (1,6 × 76,8% / 64) × 250 × 80% = 3,84 tấn (≠ 4,8 tấn).<br>• (3) <b>Đúng</b>: V = 6000 × 2,0 = 12 000 m<sup>3</sup> ⇒ m<sub>CuSO₄</sub> = 12 × 0,5 × 3 = 18 kg ⇒ m<sub>CuSO₄·5H2O</sub> = 18 × (250/160) = 28,125 kg; m<sub>CaO</sub> = 12 × 30 × 3 = 1 080 kg.<br>• (4) <b>Sai</b>: Cu + 2H<sub>2</sub>SO<sub>4</sub> đặc → CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O tốn gấp đôi H<sub>2</sub>SO<sub>4</sub> và thải khí độc SO<sub>2</sub>.<br>⇒ Đáp số: <b>13</b>."
   },
   {
     "id": "vdc06_q7",
@@ -142,10 +142,10 @@
       "Quên hệ số 2 nguyên tử Fe trong 1 phân tử Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>"
     ],
     "hints": [
-      "Đặt n<sub>Fe2(SO4)3</sub> = a, n<sub>FeSO4</sub> = 8a ⇒ n<sub>Ca(OH)2</sub> = 3a + 8a = 11a = 122,1/74 = 1,65 mol.",
+      "Đặt n<sub>Fe₂(SO₄)₃</sub> = a, n<sub>FeSO₄</sub> = 8a ⇒ n<sub>Ca(OH)₂</sub> = 3a + 8a = 11a = 122,1/74 = 1,65 mol.",
       "Tổng n<sub>Fe</sub> = 10a = 1,5 mol trong 10 000 L."
     ],
-    "solution": "• Đặt n<sub>Fe2(SO4)3</sub> = a, n<sub>FeSO4</sub> = 8a ⇒ n<sub>Ca(OH)2</sub> = 3a + 8a = 11a = 122,1 / 74 = 1,65 mol ⇒ a = 0,15 mol.<br>• Tổng n<sub>Fe</sub> = 2a + 8a = 10a = 1,5 mol ⇒ m<sub>Fe</sub> = 1,5 × 56 = 84 g = 84 000 mg.<br>• Hàm lượng sắt = 84 000 / 10 000 = <b>8,4 mg/L</b>."
+    "solution": "• Đặt n<sub>Fe₂(SO₄)₃</sub> = a, n<sub>FeSO₄</sub> = 8a ⇒ n<sub>Ca(OH)₂</sub> = 3a + 8a = 11a = 122,1 / 74 = 1,65 mol ⇒ a = 0,15 mol.<br>• Tổng n<sub>Fe</sub> = 2a + 8a = 10a = 1,5 mol ⇒ m<sub>Fe</sub> = 1,5 × 56 = 84 g = 84 000 mg.<br>• Hàm lượng sắt = 84 000 / 10 000 = <b>8,4 mg/L</b>."
   },
   {
     "id": "vdc06_q8",
@@ -155,7 +155,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Copper (II) sulfate pentahydrate được sử dụng làm thuốc diệt nấm, diệt khuẩn và cung cấp ion Cu2+ trong công nghiệp xi mạ. Copper (II) sulfate pentahydrate được sản xuất từ kim loại đồng theo hai giai đoạn sau:\nGiai đoạn 1: Ngâm bột đồng trong dung dịch sulfuric acid loãng và sục dòng khí oxygen liên tục đến khi bột đồng tan hết.\nGiai đoạn 2: Kết tinh dung dịch sau giai đoạn 1 để thu được copper (II) sulfate pentahydrate. Cho các phát biểu sau:\n(1) Phương trình phản ứng ở giai đoạn 1 là 2Cu(s)+ 2H2SO4 (aq) + O₂(g) — → 2CuSO4(aq) + 2H2O(l)\n(2) Từ 1,6 tấn đồng tái chế chứa 76,8% đồng kim loại, còn lại là tạp chất không chứa đồng và hợp chất của đồng, thực hiện theo quy trình trên có thể sản xuất được 4,8 tấn copper (II) sulfate pentahydrate, biết hiệu suất của quá trình sản xuất trên đạt 80%.\n(3) Hiện tượng phú duỡng là hiện tượng dư thừa chất dinh dưỡng chứa nguyên tố nitrogen lớn hơn 300𝜇 g/l và nguyên tố phosphorus 20𝜇 g/, nên các loại tảo, rong, rêu phát triển gây mất cân bằng lượng oxygen hoà tan trong nước. Một ao nuôi thuý sản có diện tích bề mặt nước là 6000 m2, chiều sâu của nước có trong ao là 2,0 m đang bị hiện tượng phú dưỡng. Theo tư vấn của các nhà khoa học cứ 1000 m3 nước ao sẽ phải sử dụng 0,5 kilogam CuSO₄;30 kilogam CaO cho mỗi lần và cần thực hiện 3 lần trong 15 ngày để xử lý hết hiện tượng này. Khối lượng CuSO₄.5H2O và khối lượng CaO cần dùng để xử lý hết hiện tượng phú dưỡng với ao nuôi trên lần lượt là 28,125 kg và 1080 kg\n(4) Ngoài phương pháp sản xuất Copper (II) sulfate pentahydrate theo cách của đề bài đã cho, ta còn có cách sử dụng phản ứng trực tiếp của đồng với dung dịch sulfuric acid đặc sẽ tiết kiệm được lượng H₂SO₄ hơn và góp phần bảo vệ môi trường. Liệt kê các phát biểu đúng tăng dần:",
+    "stem": "Copper (II) sulfate pentahydrate được sử dụng làm thuốc diệt nấm, diệt khuẩn và cung cấp ion Cu²⁺ trong công nghiệp xi mạ. Copper (II) sulfate pentahydrate được sản xuất từ kim loại đồng theo hai giai đoạn sau:\nGiai đoạn 1: Ngâm bột đồng trong dung dịch sulfuric acid loãng và sục dòng khí oxygen liên tục đến khi bột đồng tan hết.\nGiai đoạn 2: Kết tinh dung dịch sau giai đoạn 1 để thu được copper (II) sulfate pentahydrate. Cho các phát biểu sau:\n(1) Phương trình phản ứng ở giai đoạn 1 là 2Cu(s)+ 2H2SO4 (aq) + O₂(g) — → 2CuSO4(aq) + 2H2O(l)\n(2) Từ 1,6 tấn đồng tái chế chứa 76,8% đồng kim loại, còn lại là tạp chất không chứa đồng và hợp chất của đồng, thực hiện theo quy trình trên có thể sản xuất được 4,8 tấn copper (II) sulfate pentahydrate, biết hiệu suất của quá trình sản xuất trên đạt 80%.\n(3) Hiện tượng phú duỡng là hiện tượng dư thừa chất dinh dưỡng chứa nguyên tố nitrogen lớn hơn 300𝜇 g/l và nguyên tố phosphorus 20𝜇 g/, nên các loại tảo, rong, rêu phát triển gây mất cân bằng lượng oxygen hoà tan trong nước. Một ao nuôi thuý sản có diện tích bề mặt nước là 6000 m2, chiều sâu của nước có trong ao là 2,0 m đang bị hiện tượng phú dưỡng. Theo tư vấn của các nhà khoa học cứ 1000 m3 nước ao sẽ phải sử dụng 0,5 kilogam CuSO₄;30 kilogam CaO cho mỗi lần và cần thực hiện 3 lần trong 15 ngày để xử lý hết hiện tượng này. Khối lượng CuSO₄.5H2O và khối lượng CaO cần dùng để xử lý hết hiện tượng phú dưỡng với ao nuôi trên lần lượt là 28,125 kg và 1080 kg\n(4) Ngoài phương pháp sản xuất Copper (II) sulfate pentahydrate theo cách của đề bài đã cho, ta còn có cách sử dụng phản ứng trực tiếp của đồng với dung dịch sulfuric acid đặc sẽ tiết kiệm được lượng H₂SO₄ hơn và góp phần bảo vệ môi trường. Liệt kê các phát biểu đúng tăng dần:",
     "answer": "1,05",
     "tolerance": 0.01,
     "unit": "kg",
@@ -180,12 +180,12 @@
     "tolerance": 0,
     "unit": "g",
     "traps": [
-      "Quên chia đôi n<sub>H+</sub> khi tính n<sub>CaO</sub> (1 CaO cung cấp 2 OH<sup>−</sup>)"
+      "Quên chia đôi n<sub>H⁺</sub> khi tính n<sub>CaO</sub> (1 CaO cung cấp 2 OH<sup>−</sup>)"
     ],
     "hints": [
-      "n<sub>H+</sub> = 3 000 × 10<sup>−3</sup> = 3 mol ⇒ n<sub>CaO</sub> = 1,5 mol."
+      "n<sub>H⁺</sub> = 3 000 × 10<sup>−3</sup> = 3 mol ⇒ n<sub>CaO</sub> = 1,5 mol."
     ],
-    "solution": "• 3 m<sup>3</sup> = 3 000 L; pH = 3 ⇒ [H<sup>+</sup>] = 10<sup>−3</sup> M ⇒ n<sub>H+</sub> = 3,0 mol.<br>• CaO + 2H<sup>+</sup> → Ca<sup>2+</sup> + H<sub>2</sub>O ⇒ n<sub>CaO</sub> = 1,5 mol.<br>• m = 1,5 × 56 = <b>84 g</b>."
+    "solution": "• 3 m<sup>3</sup> = 3 000 L; pH = 3 ⇒ [H<sup>+</sup>] = 10<sup>−3</sup> M ⇒ n<sub>H⁺</sub> = 3,0 mol.<br>• CaO + 2H<sup>+</sup> → Ca<sup>2+</sup> + H<sub>2</sub>O ⇒ n<sub>CaO</sub> = 1,5 mol.<br>• m = 1,5 × 56 = <b>84 g</b>."
   },
   {
     "id": "vdc06_q10",
@@ -195,7 +195,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "<p>Theo QCVN 01-1:2018/BYT, hàm lượng sắt trong nước sinh hoạt không vượt quá 0,3 mg/L. Một mẫu nước nhiễm phèn sắt có hàm lượng sắt cao gấp 44,8 lần ngưỡng cho phép, tồn tại ở dạng FeSO<sub>4</sub> và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> với tỉ lệ mol 8 : 1. Tính khối lượng (gam, làm tròn đến hàng đơn vị) Ca(OH)<sub>2</sub> ít nhất cần dùng để xử lí sắt trong 10 m<sup>3</sup> mẫu nước trên <b>về giới hạn cho phép</b> (0,3 mg/L), biết sắt tách ra dưới dạng Fe(OH)<sub>3</sub>.</p>",
+    "stem": "<p>Theo QCVN 01-1:2018/BYT, hàm lượng sắt trong nước sinh hoạt không vượt quá 0,3 mg/L. Một mẫu nước nhiễm phèn sắt có hàm lượng sắt cao gấp 44,8 lần ngưỡng cho phép, tồn tại ở dạng FeSO<sub>4</sub> và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> với tỉ lệ mol 8: 1. Tính khối lượng (gam, làm tròn đến hàng đơn vị) Ca(OH)<sub>2</sub> ít nhất cần dùng để xử lí sắt trong 10 m<sup>3</sup> mẫu nước trên <b>về giới hạn cho phép</b> (0,3 mg/L), biết sắt tách ra dưới dạng Fe(OH)<sub>3</sub>.</p>",
     "answer": "191",
     "tolerance": 1,
     "unit": "g",
@@ -204,9 +204,9 @@
     ],
     "hints": [
       "Lượng Fe cần loại bỏ = (44,8 − 1) × 0,3 mg/L × 10 000 L = 131,4 g.",
-      "Với tỉ lệ mol FeSO<sub>4</sub> : Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> = 8 : 1 thì n<sub>Ca(OH)2</sub> = 1,1 × n<sub>Fe</sub>."
+      "Với tỉ lệ mol FeSO<sub>4</sub>: Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> = 8: 1 thì n<sub>Ca(OH)₂</sub> = 1,1 × n<sub>Fe</sub>."
     ],
-    "solution": "• Hàm lượng Fe cần loại bỏ = (44,8 − 1) × 0,3 = 13,14 mg/L ⇒ trong 10 m<sup>3</sup> cần loại 131,4 g Fe (n<sub>Fe</sub> = 131,4/56 = 2,3464 mol).<br>• Đặt n<sub>Fe2(SO4)3</sub> = a, n<sub>FeSO4</sub> = 8a ⇒ tổng n<sub>Fe</sub> = 10a và n<sub>Ca(OH)2</sub> = 3a + 8a = 11a = 1,1·n<sub>Fe</sub>.<br>• n<sub>Ca(OH)2</sub> = 1,1 × 2,3464 = 2,5811 mol ⇒ m<sub>Ca(OH)2</sub> = 2,5811 × 74 = <b>191 g</b>."
+    "solution": "• Hàm lượng Fe cần loại bỏ = (44,8 − 1) × 0,3 = 13,14 mg/L ⇒ trong 10 m<sup>3</sup> cần loại 131,4 g Fe (n<sub>Fe</sub> = 131,4/56 = 2,3464 mol).<br>• Đặt n<sub>Fe₂(SO₄)₃</sub> = a, n<sub>FeSO₄</sub> = 8a ⇒ tổng n<sub>Fe</sub> = 10a và n<sub>Ca(OH)₂</sub> = 3a + 8a = 11a = 1,1·n<sub>Fe</sub>.<br>• n<sub>Ca(OH)₂</sub> = 1,1 × 2,3464 = 2,5811 mol ⇒ m<sub>Ca(OH)₂</sub> = 2,5811 × 74 = <b>191 g</b>."
   },
   {
     "id": "vdc06_q11a",
@@ -221,12 +221,12 @@
     "tolerance": 1,
     "unit": "kg",
     "traps": [
-      "Dùng M<sub>CuSO4</sub> = 160 thay vì M<sub>CuSO4·5H2O</sub> = 250"
+      "Dùng M<sub>CuSO₄</sub> = 160 thay vì M<sub>CuSO₄·5H2O</sub> = 250"
     ],
     "hints": [
       "n<sub>Cu</sub> = 960 / 64 = 15 kmol; m = 15 × 250 × 80%."
     ],
-    "solution": "• m<sub>Cu</sub> = 1 000 × 96% = 960 kg ⇒ n<sub>Cu</sub> = 960 / 64 = 15 kmol.<br>• m<sub>CuSO4·5H2O</sub> = 15 × 250 × 80% = <b>3000 kg</b>."
+    "solution": "• m<sub>Cu</sub> = 1 000 × 96% = 960 kg ⇒ n<sub>Cu</sub> = 960 / 64 = 15 kmol.<br>• m<sub>CuSO₄·5H2O</sub> = 15 × 250 × 80% = <b>3000 kg</b>."
   },
   {
     "id": "vdc06_q11b",
@@ -266,7 +266,7 @@
     "hints": [
       "n = 0,5 × 10<sup>−4</sup> = 5×10<sup>−5</sup> mol ⇒ m = 5×10<sup>−5</sup> × 250 g = 12,5 mg."
     ],
-    "solution": "• n<sub>CuSO4·5H2O</sub> = n<sub>CuSO4</sub> = 0,5 × 10<sup>−4</sup> = 5×10<sup>−5</sup> mol.<br>• m = 5×10<sup>−5</sup> × 250 × 1000 = 12,5 mg ≈ <b>13 mg</b>."
+    "solution": "• n<sub>CuSO₄·5H2O</sub> = n<sub>CuSO₄</sub> = 0,5 × 10<sup>−4</sup> = 5×10<sup>−5</sup> mol.<br>• m = 5×10<sup>−5</sup> × 250 × 1000 = 12,5 mg ≈ <b>13 mg</b>."
   },
   {
     "id": "vdc06_q12",
@@ -276,7 +276,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Một trong các phương pháp dùng để loại bỏ ion iron trong nguồn nước nhiễm iron là sử dụng lượng vôi tôi vừa đủ để tăng pH của nước nhằm kết tủa ion iron khi có mặt oxygen, theo sơ đồ phản ứng:\nFe3+ + OH- → Fe(OH)₃ Fe2+ + OH- + O₂ + H₂O → Fe(OH)₃ Một mẫu nước có hàm lượng iron cao gấp n lần so với ngưỡng cho phép quy định là 0,30 mg/L (theo QCVN01- 1:2018/BYT). Giả thiết iron trong mẫu nước trên chỉ tồn tại ở hai dạng là Fe3+ và Fe2+ với tỉ lệ mol Fe3+: Fe2+ = 1 : 3. Cần tối thiểu 149,85 gam Ca(OH)₂ để kết tủa hoàn toàn lượng iron trong 8 m3 mẫu nước trên. Giá trị của n là bao nhiêu?",
+    "stem": "Một trong các phương pháp dùng để loại bỏ ion iron trong nguồn nước nhiễm iron là sử dụng lượng vôi tôi vừa đủ để tăng pH của nước nhằm kết tủa ion iron khi có mặt oxygen, theo sơ đồ phản ứng:\nFe³⁺ + OH⁻ → Fe(OH)₃ Fe²⁺ + OH⁻ + O₂ + H₂O → Fe(OH)₃ Một mẫu nước có hàm lượng iron cao gấp n lần so với ngưỡng cho phép quy định là 0,30 mg/L (theo QCVN01- 1:2018/BYT). Giả thiết iron trong mẫu nước trên chỉ tồn tại ở hai dạng là Fe³⁺ và Fe²⁺ với tỉ lệ mol Fe³⁺: Fe²⁺ = 1: 3. Cần tối thiểu 149,85 gam Ca(OH)₂ để kết tủa hoàn toàn lượng iron trong 8 m3 mẫu nước trên. Giá trị của n là bao nhiêu?",
     "answer": "42",
     "tolerance": 0,
     "unit": "",
@@ -284,8 +284,8 @@
       "Tính nhầm số mol OH<sup>−</sup> cần cho Fe<sup>2+</sup> là 3 mol thay vì 2 mol (vì 4Fe<sup>2+</sup> + 8OH<sup>−</sup> + O<sub>2</sub> + 2H<sub>2</sub>O → 4Fe(OH)<sub>3</sub>)"
     ],
     "hints": [
-      "Đặt n<sub>Fe3+</sub> = a, n<sub>Fe2+</sub> = 3a ⇒ n<sub>OH−</sub> = 3a + 6a = 9a ⇒ n<sub>Ca(OH)2</sub> = 4,5a = 149,85/74."
+      "Đặt n<sub>Fe³⁺</sub> = a, n<sub>Fe²⁺</sub> = 3a ⇒ n<sub>OH−</sub> = 3a + 6a = 9a ⇒ n<sub>Ca(OH)₂</sub> = 4,5a = 149,85/74."
     ],
-    "solution": "• 4Fe<sup>2+</sup> + 8OH<sup>−</sup> + O<sub>2</sub> + 2H<sub>2</sub>O → 4Fe(OH)<sub>3</sub>↓; Fe<sup>3+</sup> + 3OH<sup>−</sup> → Fe(OH)<sub>3</sub>↓.<br>• Đặt n<sub>Fe3+</sub> = a, n<sub>Fe2+</sub> = 3a ⇒ n<sub>OH−</sub> = 3a + 2(3a) = 9a ⇒ n<sub>Ca(OH)2</sub> = 4,5a = 149,85 / 74 = 2,025 mol ⇒ a = 0,45 mol.<br>• Tổng n<sub>Fe</sub> = 4a = 1,8 mol ⇒ m<sub>Fe</sub> = 1,8 × 56 = 100,8 g trong 8 000 L ⇒ C<sub>Fe</sub> = 12,6 mg/L.<br>• n = 12,6 / 0,30 = <b>42</b>."
+    "solution": "• 4Fe<sup>2+</sup> + 8OH<sup>−</sup> + O<sub>2</sub> + 2H<sub>2</sub>O → 4Fe(OH)<sub>3</sub>↓; Fe<sup>3+</sup> + 3OH<sup>−</sup> → Fe(OH)<sub>3</sub>↓.<br>• Đặt n<sub>Fe³⁺</sub> = a, n<sub>Fe²⁺</sub> = 3a ⇒ n<sub>OH−</sub> = 3a + 2(3a) = 9a ⇒ n<sub>Ca(OH)₂</sub> = 4,5a = 149,85 / 74 = 2,025 mol ⇒ a = 0,45 mol.<br>• Tổng n<sub>Fe</sub> = 4a = 1,8 mol ⇒ m<sub>Fe</sub> = 1,8 × 56 = 100,8 g trong 8 000 L ⇒ C<sub>Fe</sub> = 12,6 mg/L.<br>• n = 12,6 / 0,30 = <b>42</b>."
   }
 ]

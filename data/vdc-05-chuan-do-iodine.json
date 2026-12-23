@@ -12,13 +12,13 @@
     "tolerance": 0.01,
     "unit": "M",
     "traps": [
-      "Quên tỉ lệ 1 I<sub>2</sub> : 2 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> khi tính I<sub>2</sub> dư"
+      "Quên tỉ lệ 1 I<sub>2</sub>: 2 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> khi tính I<sub>2</sub> dư"
     ],
     "hints": [
-      "n<sub>I2 ban đầu</sub> = 7 mmol; n<sub>I2 dư</sub> = ½·n<sub>Na2S2O3</sub> = 1,5 mmol.",
-      "n<sub>glucose</sub> = n<sub>I2 phản ứng</sub> = 5,5 mmol trong 10 mL."
+      "n<sub>I₂ ban đầu</sub> = 7 mmol; n<sub>I₂ dư</sub> = ½·n<sub>Na₂S₂O₃</sub> = 1,5 mmol.",
+      "n<sub>glucose</sub> = n<sub>I₂ phản ứng</sub> = 5,5 mmol trong 10 mL."
     ],
-    "solution": "• Các phản ứng: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + I<sub>2</sub> + H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>7</sub> + 2HI; I<sub>2</sub> + 2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> → 2NaI + Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub>.<br>• V<sub>tb(Na2S2O3)</sub> = (29,9 + 30,0 + 30,1)/3 = 30,0 mL ⇒ n<sub>I2 dư</sub> = ½ × 30,0 × 0,1 = 1,5 mmol.<br>• n<sub>glucose</sub> = n<sub>I2 phản ứng</sub> = 70 × 0,1 − 1,5 = 5,5 mmol.<br>• C<sub>M(glucose)</sub> = 5,5 / 10 = <b>0,55 M</b>.<br><i>(Lưu ý: Cơm giàu tinh bột thủy phân thành glucose nên bệnh nhân tiểu đường vẫn cần kiểm soát khẩu phần cơm; X là hồ tinh bột làm chất chỉ thị màu xanh tím với I<sub>2</sub>.)</i>"
+    "solution": "• Các phản ứng: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + I<sub>2</sub> + H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>7</sub> + 2HI; I<sub>2</sub> + 2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> → 2NaI + Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub>.<br>• V<sub>tb(Na₂S₂O₃)</sub> = (29,9 + 30,0 + 30,1)/3 = 30,0 mL ⇒ n<sub>I₂ dư</sub> = ½ × 30,0 × 0,1 = 1,5 mmol.<br>• n<sub>glucose</sub> = n<sub>I₂ phản ứng</sub> = 70 × 0,1 − 1,5 = 5,5 mmol.<br>• C<sub>M(glucose)</sub> = 5,5 / 10 = <b>0,55 M</b>.<br><i>(Lưu ý: Cơm giàu tinh bột thủy phân thành glucose nên bệnh nhân tiểu đường vẫn cần kiểm soát khẩu phần cơm; X là hồ tinh bột làm chất chỉ thị màu xanh tím với I<sub>2</sub>.)</i>"
   },
   {
     "id": "vdc05_q2",
@@ -28,7 +28,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Trong danh mục tiêu chuẩn chất lượng sản phẩm có chỉ tiêu về dư lượng chlorine không vượt quá 1 mg/L (chlorine sử dụng trong quá trình sơ chế nguyên liệu để diệt vi sinh vật). Phương pháp chuẩn độ iodine-thiosulfate được dùng để xác định dư lượng chlorine trong thực phẩm theo phương trình: Cl₂ + 2KI 2KCl + I₂.\n- Lượng I₂ sau đó được được nhận biết bằng hồ tinh bột, I₂ bị khử bởi dung dịch chuẩn sodium thiosulfate theo phương trình: I₂ + 2Na2S2O3 2NaI + Na2S4O6. Dựa vào thể tích dung dịch Na₂S₂O₃ đã phản ứng, tính được lượng dư chlorine trong dung dịch mẫu. Tiến hành chuẩn độ 100 mL dung dịch mẫu bằng dung dịch Na₂S₂O₃ 0,01M thì thể tích Na₂S₂O₃ đã dùng trong lần chuẩn độ lần lượt như sau:\nLần 1 2 3 Thể tích Na₂S₂O₃ đã dùng (mL) 12,65 12,6 12,6 (dụng cụ chứa dung dịch chuẩn Na₂S₂O₃ là loại buret 25 mL, vạch chia 0,1 mL). Khối lượng Cl₂ trong mẫu sản phẩm đã đem chuẩn độ ở trên là bao nhiêu mg? (Kết quả làm tròn đến hàng phần trăm). Đáp án:…………….",
+    "stem": "Trong danh mục tiêu chuẩn chất lượng sản phẩm có chỉ tiêu về dư lượng chlorine không vượt quá 1 mg/L (chlorine sử dụng trong quá trình sơ chế nguyên liệu để diệt vi sinh vật). Phương pháp chuẩn độ iodine-thiosulfate được dùng để xác định dư lượng chlorine trong thực phẩm theo phương trình: Cl₂ + 2KI 2KCl + I₂.\n- Lượng I₂ sau đó được được nhận biết bằng hồ tinh bột, I₂ bị khử bởi dung dịch chuẩn sodium thiosulfate theo phương trình: I₂ + 2Na2S2O3 2NaI + Na₂S₄O₆. Dựa vào thể tích dung dịch Na₂S₂O₃ đã phản ứng, tính được lượng dư chlorine trong dung dịch mẫu. Tiến hành chuẩn độ 100 mL dung dịch mẫu bằng dung dịch Na₂S₂O₃ 0,01M thì thể tích Na₂S₂O₃ đã dùng trong lần chuẩn độ lần lượt như sau:\nLần 1 2 3 Thể tích Na₂S₂O₃ đã dùng (mL) 12,65 12,6 12,6 (dụng cụ chứa dung dịch chuẩn Na₂S₂O₃ là loại buret 25 mL, vạch chia 0,1 mL). Khối lượng Cl₂ trong mẫu sản phẩm đã đem chuẩn độ ở trên là bao nhiêu mg? (Kết quả làm tròn đến hàng phần trăm). Đáp án:…………….",
     "answer": "15,3",
     "tolerance": 0.1,
     "unit": "mg/L",
@@ -36,9 +36,9 @@
       "Quên nhân 10 để quy đổi từ 100 mL sang 1 lít"
     ],
     "hints": [
-      "n<sub>Cl2</sub> = n<sub>I2</sub> = ½·n<sub>Na2S2O3</sub>."
+      "n<sub>Cl₂</sub> = n<sub>I₂</sub> = ½·n<sub>Na₂S₂O₃</sub>."
     ],
-    "solution": "• Trong 100 mL mẫu: n<sub>Cl2</sub> = ½·n<sub>Na2S2O3</sub> = ½ × 4,3·10<sup>−3</sup> × 0,01 = 2,15·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu: m<sub>Cl2</sub> = 2,15·10<sup>−4</sup> × 71 × 1000 = 15,265 ≈ <b>15,3 mg/L</b>."
+    "solution": "• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½·n<sub>Na₂S₂O₃</sub> = ½ × 4,3·10<sup>−3</sup> × 0,01 = 2,15·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu: m<sub>Cl₂</sub> = 2,15·10<sup>−4</sup> × 71 × 1000 = 15,265 ≈ <b>15,3 mg/L</b>."
   },
   {
     "id": "vdc05_q3",
@@ -56,10 +56,10 @@
       "Quên hệ số pha loãng 10 lần (chỉ chuẩn độ 10 mL trong 100 mL X)"
     ],
     "hints": [
-      "n<sub>NaClO(10 mL X)</sub> = ½·n<sub>S2O3</sub> = 1,1125·10<sup>−3</sup> mol ⇒ trong 100 mL X là 0,011125 mol.",
+      "n<sub>NaClO(10 mL X)</sub> = ½·n<sub>S₂O₃</sub> = 1,1125·10<sup>−3</sup> mol ⇒ trong 100 mL X là 0,011125 mol.",
       "m<sub>dd Javel</sub> = 7,50 × 1,15 = 8,625 g."
     ],
-    "solution": "• Trong 10,00 mL X: n<sub>ClO−</sub> = n<sub>I2</sub> = ½ × 0,02225 × 0,10 = 1,1125·10<sup>−3</sup> mol.<br>• Trong 100,00 mL X (ứng với 7,50 mL Javel): n<sub>NaClO</sub> = 0,011125 mol ⇒ m<sub>NaClO</sub> = 0,011125 × 74,5 = 0,82881 g.<br>• m<sub>dd Javel</sub> = 7,50 × 1,15 = 8,625 g.<br>• C%<sub>NaClO</sub> = (0,82881 / 8,625) × 100% = 9,609% ≈ <b>9,61%</b>."
+    "solution": "• Trong 10,00 mL X: n<sub>ClO−</sub> = n<sub>I₂</sub> = ½ × 0,02225 × 0,10 = 1,1125·10<sup>−3</sup> mol.<br>• Trong 100,00 mL X (ứng với 7,50 mL Javel): n<sub>NaClO</sub> = 0,011125 mol ⇒ m<sub>NaClO</sub> = 0,011125 × 74,5 = 0,82881 g.<br>• m<sub>dd Javel</sub> = 7,50 × 1,15 = 8,625 g.<br>• C%<sub>NaClO</sub> = (0,82881 / 8,625) × 100% = 9,609% ≈ <b>9,61%</b>."
   },
   {
     "id": "vdc05_q4",
@@ -69,17 +69,17 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "C60600 là hợp kim của copper (Cu) và aluminium (Al). Phản ứng sau đây có thể được sử dụng để xác định hàm lượng Cu trong C60600. 2Cu2+(aq) + 4I-(aq) → 2CuI(s) + I₂(aq) Quy trình thực hiện thí nghiệm như sau:\n• Bước 1: Hòa tan 0,5 gam mẫu hợp kim C60600 trong sulfuric acid đặc, rồi pha loãng bằng nước.\n• Bước 2: Thêm dung dịch I- đến dư.\n• Bước 3: Thêm dần dung dịch S2O32- 0,50 M để phản ứng iodine theo phản ứng sau:\nI₂(aq) + 2S2O32-(aq) → 2I-(aq) + S4O62-(aq) Thể tích dung dịch S2O32- (aq) cần để phản ứng trên xảy ra vừa đủ là 14,85 mL. Tính hàm lượng % khối lượng Cu trong mẫu hợp kim C60600? (Làm tròn kết quả đến hàng đơn vị) Đáp án:…………….",
+    "stem": "C60600 là hợp kim của copper (Cu) và aluminium (Al). Phản ứng sau đây có thể được sử dụng để xác định hàm lượng Cu trong C60600. 2Cu2+(aq) + 4I-(aq) → 2CuI(s) + I₂(aq) Quy trình thực hiện thí nghiệm như sau:\n• Bước 1: Hòa tan 0,5 gam mẫu hợp kim C60600 trong sulfuric acid đặc, rồi pha loãng bằng nước.\n• Bước 2: Thêm dung dịch I⁻ đến dư.\n• Bước 3: Thêm dần dung dịch S₂O₃²⁻ 0,50 M để phản ứng iodine theo phản ứng sau:\nI₂(aq) + 2S2O32-(aq) → 2I-(aq) + S₄O₆₂-(aq) Thể tích dung dịch S₂O₃²⁻ (aq) cần để phản ứng trên xảy ra vừa đủ là 14,85 mL. Tính hàm lượng % khối lượng Cu trong mẫu hợp kim C60600? (Làm tròn kết quả đến hàng đơn vị) Đáp án:…………….",
     "answer": "95",
     "tolerance": 1,
     "unit": "%",
     "traps": [
-      "Nhầm tỉ lệ mol n<sub>Cu2+</sub> = ½·n<sub>S2O3</sub> (đúng là tỉ lệ 1 : 1)"
+      "Nhầm tỉ lệ mol n<sub>Cu²⁺</sub> = ½·n<sub>S₂O₃</sub> (đúng là tỉ lệ 1: 1)"
     ],
     "hints": [
-      "2Cu<sup>2+</sup> → 1 I<sub>2</sub> → 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>Cu</sub> = n<sub>S2O3</sub>."
+      "2Cu<sup>2+</sup> → 1 I<sub>2</sub> → 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>Cu</sub> = n<sub>S₂O₃</sub>."
     ],
-    "solution": "• Từ các phương trình: n<sub>Cu2+</sub> = 2·n<sub>I2</sub> = n<sub>S2O3 2−</sub> = 14,85·10<sup>−3</sup> × 0,50 = 7,425·10<sup>−3</sup> mol.<br>• m<sub>Cu</sub> = 7,425·10<sup>−3</sup> × 64 = 0,4752 g.<br>• %Cu = (0,4752 / 0,5) × 100% = 95,04% ≈ <b>95%</b>."
+    "solution": "• Từ các phương trình: n<sub>Cu²⁺</sub> = 2·n<sub>I₂</sub> = n<sub>S₂O₃ 2−</sub> = 14,85·10<sup>−3</sup> × 0,50 = 7,425·10<sup>−3</sup> mol.<br>• m<sub>Cu</sub> = 7,425·10<sup>−3</sup> × 64 = 0,4752 g.<br>• %Cu = (0,4752 / 0,5) × 100% = 95,04% ≈ <b>95%</b>."
   },
   {
     "id": "vdc05_q5",
@@ -89,17 +89,17 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Để xác định hàm lượng oxygen (O₂) tan trong nước, người ta lấy 100,0 mL nước rồi cho ngay manganese sulphate (MnSO4, dư) và sodium hydroxide (NaOH) vào nước. Sau khi lắc kĩ (không cho tiếp xúc với không khí), manganese(II) hydroxide (Mn(OH)2) bị O₂ oxi hóa thành manganese oxohydroxide (MnO(OH)2). Thêm acid (dư) và cho tiếp potassium iodide (KI, dư) vào hỗn hợp, thì ion idodine (I-) bị MnO(OH)2 oxi hóa thành ioddine (I₂). Lượng I₂ sinh ra phản ứng vừa đủ với 10,5 ml dung dịch Na₂S₂O₃ 0,01M (sodium thiosulphate). Biết các phản ứng xảy ra như sau:\nMn2+ + OH- → Mn(OH)2 (1) Mn(OH)2 + O₂ → MnO(OH)2 (2) MnO(OH)2 + I- + H+ → Mn2+ + I₂ + H₂O (3) I₂ + Na₂S₂O₃ → Na2S4O6 + NaI (4) Hàm lượng O₂ tan trong nước (tính theo mg O₂/1L) là a. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
+    "stem": "Để xác định hàm lượng oxygen (O₂) tan trong nước, người ta lấy 100,0 mL nước rồi cho ngay manganese sulphate (MnSO₄, dư) và sodium hydroxide (NaOH) vào nước. Sau khi lắc kĩ (không cho tiếp xúc với không khí), manganese(II) hydroxide (Mn(OH)₂) bị O₂ oxi hóa thành manganese oxohydroxide (MnO(OH)₂). Thêm acid (dư) và cho tiếp potassium iodide (KI, dư) vào hỗn hợp, thì ion idodine (I⁻) bị MnO(OH)₂ oxi hóa thành ioddine (I₂). Lượng I₂ sinh ra phản ứng vừa đủ với 10,5 ml dung dịch Na₂S₂O₃ 0,01M (sodium thiosulphate). Biết các phản ứng xảy ra như sau:\nMn²⁺ + OH⁻ → Mn(OH)₂ (1) Mn(OH)₂ + O₂ → MnO(OH)₂ (2) MnO(OH)₂ + I⁻ + H⁺ → Mn²⁺ + I₂ + H₂O (3) I₂ + Na₂S₂O₃ → Na₂S₄O₆ + NaI (4) Hàm lượng O₂ tan trong nước (tính theo mg O₂/1L) là a. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
     "answer": "8,4",
     "tolerance": 0.1,
     "unit": "mg/L",
     "traps": [
-      "Nhầm hệ số tỉ lệ 1 O<sub>2</sub> : 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> thay vì 1 : 4"
+      "Nhầm hệ số tỉ lệ 1 O<sub>2</sub>: 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> thay vì 1: 4"
     ],
     "hints": [
-      "1 O<sub>2</sub> → 2 MnO(OH)<sub>2</sub> → 2 I<sub>2</sub> → 4 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>O2</sub> = ¼·n<sub>S2O3</sub>."
+      "1 O<sub>2</sub> → 2 MnO(OH)<sub>2</sub> → 2 I<sub>2</sub> → 4 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>O₂</sub> = ¼·n<sub>S₂O₃</sub>."
     ],
-    "solution": "• Theo bảo toàn electron: O<sub>2</sub> + 4e → 2O<sup>2−</sup> và 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → S<sub>4</sub>O<sub>6</sub><sup>2−</sup> + 2e ⇒ n<sub>O2</sub> = ¼·n<sub>Na2S2O3</sub>.<br>• Trong 100,0 mL nước: n<sub>O2</sub> = ¼ × 10,5·10<sup>−3</sup> × 0,01 = 2,625·10<sup>−5</sup> mol.<br>• Trong 1 L nước: m<sub>O2</sub> = 2,625·10<sup>−4</sup> × 32 × 1000 = <b>8,4 mg/L</b>."
+    "solution": "• Theo bảo toàn electron: O<sub>2</sub> + 4e → 2O<sup>2−</sup> và 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → S<sub>4</sub>O<sub>6</sub><sup>2−</sup> + 2e ⇒ n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub>.<br>• Trong 100,0 mL nước: n<sub>O₂</sub> = ¼ × 10,5·10<sup>−3</sup> × 0,01 = 2,625·10<sup>−5</sup> mol.<br>• Trong 1 L nước: m<sub>O₂</sub> = 2,625·10<sup>−4</sup> × 32 × 1000 = <b>8,4 mg/L</b>."
   },
   {
     "id": "vdc05_q6",
@@ -109,7 +109,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Để xác định hàm lượng khí độc CO trong không khí người ta làm như sau: Lấy 23,0 Lít không khí (có khối lượng riêng d = 1,2 g/L). Dẫn toàn bộ mẫu khí đó đi từ từ qua thiết bị có ống đựng với lượng dư I2O5 được đốt nóng để oxi hóa toàn bộ lượng CO có trong mẫu thành CO₂ và I₂, lượng I₂ thành hơi và được hấp thụ hết vào bình đựng lượng dư KI tạo ra phức chất KI3. Sau đó chuẩn độ KI3 bằng Na₂S₂O₃ thì cần vừa đủ 11,0 mL dung dịch Na₂S₂O₃ 0,002M. Theo các phương trình hóa học sau:\n5CO + I2O5 → I₂ + 5CO2 KI + I₂ → KI3 I3- + 2S2O32- → 3I- + S4O62- Biết rằng ppm là số microgam (10-6 gam) chất trong 1 gam mẫu. Hàm lượng CO trong mẫu không khí trên theo số ppm CO là bao nhiêu? (Làm tròn kết quả đến hàng phần mười). Đáp án:…………….",
+    "stem": "Để xác định hàm lượng khí độc CO trong không khí người ta làm như sau: Lấy 23,0 Lít không khí (có khối lượng riêng d = 1,2 g/L). Dẫn toàn bộ mẫu khí đó đi từ từ qua thiết bị có ống đựng với lượng dư I₂O₅ được đốt nóng để oxi hóa toàn bộ lượng CO có trong mẫu thành CO₂ và I₂, lượng I₂ thành hơi và được hấp thụ hết vào bình đựng lượng dư KI tạo ra phức chất KI₃. Sau đó chuẩn độ KI₃ bằng Na₂S₂O₃ thì cần vừa đủ 11,0 mL dung dịch Na₂S₂O₃ 0,002M. Theo các phương trình hóa học sau:\n5CO + I₂O₅ → I₂ + 5CO2 KI + I₂ → KI₃ I³⁻ + 2S2O32- → 3I- + S₄O₆₂- Biết rằng ppm là số microgam (10-6 gam) chất trong 1 gam mẫu. Hàm lượng CO trong mẫu không khí trên theo số ppm CO là bao nhiêu? (Làm tròn kết quả đến hàng phần mười). Đáp án:…………….",
     "answer": "55,8",
     "tolerance": 0.1,
     "unit": "ppm",
@@ -117,10 +117,10 @@
       "Quên hệ số 5 trong phản ứng 5CO + I<sub>2</sub>O<sub>5</sub> → I<sub>2</sub> + 5CO<sub>2</sub>"
     ],
     "hints": [
-      "n<sub>I2</sub> = ½·n<sub>S2O3</sub> = 1,1·10<sup>−5</sup> mol ⇒ n<sub>CO</sub> = 5·n<sub>I2</sub> = 5,5·10<sup>−5</sup> mol.",
+      "n<sub>I₂</sub> = ½·n<sub>S₂O₃</sub> = 1,1·10<sup>−5</sup> mol ⇒ n<sub>CO</sub> = 5·n<sub>I₂</sub> = 5,5·10<sup>−5</sup> mol.",
       "m<sub>không khí</sub> = 23,0 × 1,2 = 27,6 g."
     ],
-    "solution": "• n<sub>I2</sub> = ½ × 11,0·10<sup>−3</sup> × 0,002 = 1,1·10<sup>−5</sup> mol ⇒ n<sub>CO</sub> = 5×1,1·10<sup>−5</sup> = 5,5·10<sup>−5</sup> mol.<br>• m<sub>CO</sub> = 5,5·10<sup>−5</sup> × 28 = 1,54·10<sup>−3</sup> g = 1 540 μg.<br>• Khối lượng mẫu không khí = 23,0 × 1,2 = 27,6 g.<br>• Hàm lượng CO = 1 540 / 27,6 = 55,797 ≈ <b>55,8 ppm</b>."
+    "solution": "• n<sub>I₂</sub> = ½ × 11,0·10<sup>−3</sup> × 0,002 = 1,1·10<sup>−5</sup> mol ⇒ n<sub>CO</sub> = 5×1,1·10<sup>−5</sup> = 5,5·10<sup>−5</sup> mol.<br>• m<sub>CO</sub> = 5,5·10<sup>−5</sup> × 28 = 1,54·10<sup>−3</sup> g = 1 540 μg.<br>• Khối lượng mẫu không khí = 23,0 × 1,2 = 27,6 g.<br>• Hàm lượng CO = 1 540 / 27,6 = 55,797 ≈ <b>55,8 ppm</b>."
   },
   {
     "id": "vdc05_q7",
@@ -130,7 +130,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Lượng glucose trong máu có thể được định lượng theo phương pháp Hagedorn - Jensen theo các bước sau:\n- Tiến hành lấy 0,1 mL máu (pH = 7,4) cho vào bình tam giác rồi thêm tiếp 2 mL dung dịch sodium hexacyanoferrate (III) (Na3[Fe(CN)6]) 5,015 mmol/L vào bình và sau đó đun cách thủy.\n- Làm nguội và sau đó thêm lần lượt lượng dư kẽm chlorid khan, potassium iodide và acetic acid vào bình.\n- Chuẩn độ hết lượng potassium triioiodide sinh ra bằng dung dịch sodium thiosulfate 5 mmol/L thì thấy dùng hết 1,31 mL. Cho các phương trình xảy ra như sau:\n(1) C₆H₁₂O₆ + 2[Fe(CN)6]3- + 3OH- ⎯ ⎯→ C5H11O5COO- + 2 [Fe(CN)6]4- + 2H2O\n(2) 4K+ + 2Zn2+ + 2[Fe(CN)6]3- + 3I- ⎯ ⎯→ 2K2Zn[Fe(CN)6] + I3-\n(3) I3- + 2S2O32- ⎯ ⎯→ 3I- + S4O62- Acetic acid được thêm vào để tạo môi trường acid và trung hòa lượng OH- còn dư. Nồng độ của glucose trong mẫu máu trên (theo g/L) bằng bao nhiêu (làm tròn đáp án đến hàng phần trăm) ? Đáp án:……………. BÀI TẬP TỰ LUYỆN",
+    "stem": "Lượng glucose trong máu có thể được định lượng theo phương pháp Hagedorn - Jensen theo các bước sau:\n- Tiến hành lấy 0,1 mL máu (pH = 7,4) cho vào bình tam giác rồi thêm tiếp 2 mL dung dịch sodium hexacyanoferrate (III) (Na₃[Fe(CN)₆]) 5,015 mmol/L vào bình và sau đó đun cách thủy.\n- Làm nguội và sau đó thêm lần lượt lượng dư kẽm chlorid khan, potassium iodide và acetic acid vào bình.\n- Chuẩn độ hết lượng potassium triioiodide sinh ra bằng dung dịch sodium thiosulfate 5 mmol/L thì thấy dùng hết 1,31 mL. Cho các phương trình xảy ra như sau:\n(1) C₆H₁₂O₆ + 2[Fe(CN)₆]3- + 3OH- ⎯ ⎯→ C₅H₁₁O₅COO⁻ + 2 [Fe(CN)₆]4- + 2H2O\n(2) 4K+ + 2Zn2+ + 2[Fe(CN)₆]3- + 3I- ⎯ ⎯→ 2K2Zn[Fe(CN)₆] + I³⁻\n(3) I³⁻ + 2S2O32- ⎯ ⎯→ 3I- + S₄O₆₂- Acetic acid được thêm vào để tạo môi trường acid và trung hòa lượng OH⁻ còn dư. Nồng độ của glucose trong mẫu máu trên (theo g/L) bằng bao nhiêu (làm tròn đáp án đến hàng phần trăm) ? Đáp án:……………. BÀI TẬP TỰ LUYỆN",
     "answer": "3,13",
     "tolerance": 0.01,
     "unit": "g/L",
@@ -138,10 +138,10 @@
       "Quên hệ số 2 khi chuyển từ số mol [Fe(CN)<sub>6</sub>]<sup>3−</sup> phản ứng sang số mol glucose"
     ],
     "hints": [
-      "n<sub>[Fe(CN)6]3− dư</sub> = n<sub>S2O3</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.",
+      "n<sub>[Fe(CN)₆]3− dư</sub> = n<sub>S₂O₃</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.",
       "n<sub>glucose</sub> = ½·(10,03 − 6,55)·10<sup>−3</sup> mmol trong 0,1 mL máu."
     ],
-    "solution": "• n<sub>[Fe(CN)6]3− ban đầu</sub> = 2 × 5,015·10<sup>−3</sup> = 10,03·10<sup>−3</sup> mmol.<br>• n<sub>[Fe(CN)6]3− dư</sub> = n<sub>S2O3 2−</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.<br>• n<sub>glucose</sub> = ½ × (10,03 − 6,55)·10<sup>−3</sup> = 1,74·10<sup>−3</sup> mmol (trong 0,1 mL máu).<br>• C<sub>M(glucose)</sub> = 1,74·10<sup>−3</sup> / 0,1·10<sup>−3</sup> = 17,4 mmol/L ⇒ C = 17,4·10<sup>−3</sup> × 180 = 3,132 ≈ <b>3,13 g/L</b>."
+    "solution": "• n<sub>[Fe(CN)₆]3− ban đầu</sub> = 2 × 5,015·10<sup>−3</sup> = 10,03·10<sup>−3</sup> mmol.<br>• n<sub>[Fe(CN)₆]3− dư</sub> = n<sub>S₂O₃ 2−</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.<br>• n<sub>glucose</sub> = ½ × (10,03 − 6,55)·10<sup>−3</sup> = 1,74·10<sup>−3</sup> mmol (trong 0,1 mL máu).<br>• C<sub>M(glucose)</sub> = 1,74·10<sup>−3</sup> / 0,1·10<sup>−3</sup> = 17,4 mmol/L ⇒ C = 17,4·10<sup>−3</sup> × 180 = 3,132 ≈ <b>3,13 g/L</b>."
   },
   {
     "id": "vdc05_q8",
@@ -151,7 +151,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Trong danh mục tiêu chuẩn chất lượng sản phẩm có chỉ tiêu về dư lượng chlorine không vượt quá 1 mg/L (chlorine sử dụng trong quá trình sơ chế nguyên liệu để diệt vi sinh vật). Phương pháp chuẩn độ iodine-thiosulfate được dùng để xác định dư lượng chlorine trong thực phẩm theo phương trình: Cl₂ + 2KI 2KCl + I₂.\n- Lượng I₂ sau đó được được nhận biết bằng hồ tinh bột, I₂ bị khử bởi dung dịch chuẩn sodium thiosulfate theo phương trình: I₂ + 2Na2S2O3 2NaI + Na2S4O6. Dựa vào thể tích dung dịch Na₂S₂O₃ đã phản ứng, tính được lượng dư chlorine trong dung dịch mẫu. Tiến hành chuẩn độ 100 mL dung dịch mẫu bằng dung dịch Na₂S₂O₃ 0,01M thì thể tích Na₂S₂O₃ đã dùng trong lần chuẩn độ lần lượt như sau:\nLần 1 2 3 Thể tích Na₂S₂O₃ đã dùng (mL) 12,65 12,6 12,6 (dụng cụ chứa dung dịch chuẩn Na₂S₂O₃ là loại buret 25 mL, vạch chia 0,1 mL). Khối lượng Cl₂ trong mẫu sản phẩm đã đem chuẩn độ ở trên là bao nhiêu mg? (Kết quả làm tròn đến hàng phần trăm). Đáp án:…………….",
+    "stem": "Trong danh mục tiêu chuẩn chất lượng sản phẩm có chỉ tiêu về dư lượng chlorine không vượt quá 1 mg/L (chlorine sử dụng trong quá trình sơ chế nguyên liệu để diệt vi sinh vật). Phương pháp chuẩn độ iodine-thiosulfate được dùng để xác định dư lượng chlorine trong thực phẩm theo phương trình: Cl₂ + 2KI 2KCl + I₂.\n- Lượng I₂ sau đó được được nhận biết bằng hồ tinh bột, I₂ bị khử bởi dung dịch chuẩn sodium thiosulfate theo phương trình: I₂ + 2Na2S2O3 2NaI + Na₂S₄O₆. Dựa vào thể tích dung dịch Na₂S₂O₃ đã phản ứng, tính được lượng dư chlorine trong dung dịch mẫu. Tiến hành chuẩn độ 100 mL dung dịch mẫu bằng dung dịch Na₂S₂O₃ 0,01M thì thể tích Na₂S₂O₃ đã dùng trong lần chuẩn độ lần lượt như sau:\nLần 1 2 3 Thể tích Na₂S₂O₃ đã dùng (mL) 12,65 12,6 12,6 (dụng cụ chứa dung dịch chuẩn Na₂S₂O₃ là loại buret 25 mL, vạch chia 0,1 mL). Khối lượng Cl₂ trong mẫu sản phẩm đã đem chuẩn độ ở trên là bao nhiêu mg? (Kết quả làm tròn đến hàng phần trăm). Đáp án:…………….",
     "answer": "9,94",
     "tolerance": 0.01,
     "unit": "mg/L",
@@ -159,9 +159,9 @@
       "Quên hệ số ½ giữa Cl<sub>2</sub> và Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>"
     ],
     "hints": [
-      "n<sub>Cl2</sub>(1 L) = 10 × ½ × 2,8·10<sup>−3</sup> × 0,01 mol."
+      "n<sub>Cl₂</sub>(1 L) = 10 × ½ × 2,8·10<sup>−3</sup> × 0,01 mol."
     ],
-    "solution": "• Trong 100 mL mẫu A: n<sub>Cl2</sub> = ½ × 2,8·10<sup>−3</sup> × 0,01 = 1,4·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu A: m<sub>Cl2</sub> = 1,4·10<sup>−4</sup> × 71 × 1000 = <b>9,94 mg/L</b>."
+    "solution": "• Trong 100 mL mẫu A: n<sub>Cl₂</sub> = ½ × 2,8·10<sup>−3</sup> × 0,01 = 1,4·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu A: m<sub>Cl₂</sub> = 1,4·10<sup>−4</sup> × 71 × 1000 = <b>9,94 mg/L</b>."
   },
   {
     "id": "vdc05_q9",
@@ -179,10 +179,10 @@
       "Cân bằng sai phản ứng IO<sub>3</sub><sup>−</sup> + 5I<sup>−</sup> + 6H<sup>+</sup> → 3I<sub>2</sub> + 3H<sub>2</sub>O (1 IO<sub>3</sub><sup>−</sup> sinh 3 I<sub>2</sub>)"
     ],
     "hints": [
-      "n<sub>I2 ban đầu</sub> = 3 × (0,065 / 214) = 9,112·10<sup>−4</sup> mol.",
-      "n<sub>I2 dư</sub> = ½ × 0,0135 × 0,1 = 6,75·10<sup>−4</sup> mol."
+      "n<sub>I₂ ban đầu</sub> = 3 × (0,065 / 214) = 9,112·10<sup>−4</sup> mol.",
+      "n<sub>I₂ dư</sub> = ½ × 0,0135 × 0,1 = 6,75·10<sup>−4</sup> mol."
     ],
-    "solution": "• Trong 10 mL X có n<sub>KIO3</sub> = (6,50 / 214) × 0,01 = 3,0374·10<sup>−4</sup> mol ⇒ n<sub>I2 sinh ra</sub> = 3·n<sub>KIO3</sub> = 9,1121·10<sup>−4</sup> mol.<br>• n<sub>I2 dư</sub> = ½ × 13,5·10<sup>−3</sup> × 0,1 = 6,75·10<sup>−4</sup> mol.<br>• n<sub>H2S</sub> (trong 10 mL) = 9,1121·10<sup>−4</sup> − 6,75·10<sup>−4</sup> = 2,3621·10<sup>−4</sup> mol.<br>• Hàm lượng H<sub>2</sub>S = 2,3621·10<sup>−4</sup> × 100 × 34 = 0,803 ≈ <b>0,8 g/L</b>."
+    "solution": "• Trong 10 mL X có n<sub>KIO₃</sub> = (6,50 / 214) × 0,01 = 3,0374·10<sup>−4</sup> mol ⇒ n<sub>I₂ sinh ra</sub> = 3·n<sub>KIO₃</sub> = 9,1121·10<sup>−4</sup> mol.<br>• n<sub>I₂ dư</sub> = ½ × 13,5·10<sup>−3</sup> × 0,1 = 6,75·10<sup>−4</sup> mol.<br>• n<sub>H₂S</sub> (trong 10 mL) = 9,1121·10<sup>−4</sup> − 6,75·10<sup>−4</sup> = 2,3621·10<sup>−4</sup> mol.<br>• Hàm lượng H<sub>2</sub>S = 2,3621·10<sup>−4</sup> × 100 × 34 = 0,803 ≈ <b>0,8 g/L</b>."
   },
   {
     "id": "vdc05_q10",
@@ -192,7 +192,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,08125 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H₂SO₄ 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na₂S₂O₃) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau:\nLần chuẩn độ Lần 1 Lần 2 Lần 3 Thể tích dung dịch Na₂S₂O₃ 0,1 M (mL) 17,9 18,1 18,0 Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau:\nI₂ + 2OH– → I– + IO– + H₂O CH2OH[CHOH]4–CHO + IO– → CH2OH[CHOH]4–COOH + I– I₂ + 2Na2S2O3 → 2NaI + Na2S4O6. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị).",
+    "stem": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,08125 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H₂SO₄ 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na₂S₂O₃) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau:\nLần chuẩn độ Lần 1 Lần 2 Lần 3 Thể tích dung dịch Na₂S₂O₃ 0,1 M (mL) 17,9 18,1 18,0 Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau:\nI₂ + 2OH– → I– + IO– + H₂O CH₂OH[CHOH]₄–CHO + IO– → CH₂OH[CHOH]₄–COOH + I– I₂ + 2Na2S2O3 → 2NaI + Na₂S₄O₆. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị).",
     "answer": "96",
     "tolerance": 0,
     "unit": "%",
@@ -200,10 +200,10 @@
       "Quên hệ số ½ giữa I<sub>2</sub> và Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>"
     ],
     "hints": [
-      "V<sub>tb</sub> = 18,0 mL ⇒ n<sub>I2 dư</sub> = 0,9 mmol.",
+      "V<sub>tb</sub> = 18,0 mL ⇒ n<sub>I₂ dư</sub> = 0,9 mmol.",
       "n<sub>glucose</sub> = 12 − 0,9 = 11,1 mmol."
     ],
-    "solution": "• n<sub>I2 ban đầu</sub> = 0,12 × 0,1 = 0,012 mol; V<sub>tb(Na2S2O3)</sub> = 18,0 mL ⇒ n<sub>I2 dư</sub> = ½ × 0,018 × 0,1 = 0,0009 mol.<br>• n<sub>glucose</sub> = n<sub>I2 phản ứng</sub> = 0,012 − 0,0009 = 0,0111 mol ⇒ m<sub>glucose</sub> = 0,0111 × 180 = 1,998 g.<br>• %glucose = (1,998 / 2,08125) × 100% = <b>96%</b>."
+    "solution": "• n<sub>I₂ ban đầu</sub> = 0,12 × 0,1 = 0,012 mol; V<sub>tb(Na₂S₂O₃)</sub> = 18,0 mL ⇒ n<sub>I₂ dư</sub> = ½ × 0,018 × 0,1 = 0,0009 mol.<br>• n<sub>glucose</sub> = n<sub>I₂ phản ứng</sub> = 0,012 − 0,0009 = 0,0111 mol ⇒ m<sub>glucose</sub> = 0,0111 × 180 = 1,998 g.<br>• %glucose = (1,998 / 2,08125) × 100% = <b>96%</b>."
   },
   {
     "id": "vdc05_q11",
@@ -213,7 +213,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Trong danh mục tiêu chuẩn chất lượng sản phẩm có chỉ tiêu về dư lượng chlorine không vượt quá 1 mg/L (chlorine sử dụng trong quá trình sơ chế nguyên liệu để diệt vi sinh vật). Phương pháp chuẩn độ iodine-thiosulfate được dùng để xác định dư lượng chlorine trong thực phẩm theo phương trình: Cl₂ + 2KI→KCl + I₂.\n- Lượng I₂ sau đó được được nhận biết bằng hồ tinh bột, I₂ bị khử bởi dung dịch chuẩn sodium thiosulfate theo phương trình: I₂ + 2Na2S2O3 — → 2NaI + Na2S4O6. Dựa vào thể tích dung dịch Na₂S₂O₃ đã phản ứng, tính được dư lượng chlorine trong dung dịch mẫu. Tiến hành chuẩn độ 100 mL dung dịch mẫu bằng dung dịch Na₂S₂O₃ 0,01M thì thể tích Na₂S₂O₃ đã dùng trong lần chuẩn độ lần lượt như sau Lần 1 2 3 Thể tích Na₂S₂O₃ đã dùng (mL) 12,65 12,6 12,6 (dụng cụ chứa dung dịch chuẩn Na₂S₂O₃ là loại buret 25 mL, vạch chia 0,1 mL). Tính lượng Cl₂ trong mẫu sản phẩm trên. (chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
+    "stem": "Trong danh mục tiêu chuẩn chất lượng sản phẩm có chỉ tiêu về dư lượng chlorine không vượt quá 1 mg/L (chlorine sử dụng trong quá trình sơ chế nguyên liệu để diệt vi sinh vật). Phương pháp chuẩn độ iodine-thiosulfate được dùng để xác định dư lượng chlorine trong thực phẩm theo phương trình: Cl₂ + 2KI→KCl + I₂.\n- Lượng I₂ sau đó được được nhận biết bằng hồ tinh bột, I₂ bị khử bởi dung dịch chuẩn sodium thiosulfate theo phương trình: I₂ + 2Na2S2O3 — → 2NaI + Na₂S₄O₆. Dựa vào thể tích dung dịch Na₂S₂O₃ đã phản ứng, tính được dư lượng chlorine trong dung dịch mẫu. Tiến hành chuẩn độ 100 mL dung dịch mẫu bằng dung dịch Na₂S₂O₃ 0,01M thì thể tích Na₂S₂O₃ đã dùng trong lần chuẩn độ lần lượt như sau Lần 1 2 3 Thể tích Na₂S₂O₃ đã dùng (mL) 12,65 12,6 12,6 (dụng cụ chứa dung dịch chuẩn Na₂S₂O₃ là loại buret 25 mL, vạch chia 0,1 mL). Tính lượng Cl₂ trong mẫu sản phẩm trên. (chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
     "answer": "44,8",
     "tolerance": 0.1,
     "unit": "mg/L",
@@ -222,9 +222,9 @@
     ],
     "hints": [
       "V<sub>tb</sub> = (12,65 + 12,6 + 12,6)/3 = 12,6167 mL.",
-      "m<sub>Cl2</sub>(mg/L) = 10 × ½ × V<sub>tb</sub> × 0,01 × 71."
+      "m<sub>Cl₂</sub>(mg/L) = 10 × ½ × V<sub>tb</sub> × 0,01 × 71."
     ],
-    "solution": "• V<sub>tb</sub> = (12,65 + 12,6 + 12,6) / 3 = 12,6167 mL.<br>• Trong 100 mL mẫu: n<sub>Cl2</sub> = ½ × 12,6167·10<sup>−3</sup> × 0,01 = 6,3083·10<sup>−5</sup> mol.<br>• Dư lượng Cl<sub>2</sub> = 6,3083·10<sup>−4</sup> × 71 × 1000 = 44,789 ≈ <b>44,8 mg/L</b>."
+    "solution": "• V<sub>tb</sub> = (12,65 + 12,6 + 12,6) / 3 = 12,6167 mL.<br>• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½ × 12,6167·10<sup>−3</sup> × 0,01 = 6,3083·10<sup>−5</sup> mol.<br>• Dư lượng Cl<sub>2</sub> = 6,3083·10<sup>−4</sup> × 71 × 1000 = 44,789 ≈ <b>44,8 mg/L</b>."
   },
   {
     "id": "vdc05_q12",
@@ -234,7 +234,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,103 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H₂SO₄ 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na₂S₂O₃) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau:\nLần chuẩn độ Lần 1 Lần 2 Lần 3 Thể tích dung dịch Na₂S₂O₃ 0,1 M (mL) 27,0 27,1 27,1 Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau:\nI₂ + 2OH– ⎯→ I– + IO– + H₂O CH2OH[CHOH]4–CHO + IO– ⎯ → CH2OH[CHOH]4–COOH +I– I₂ + 2Na2S2O3 ⎯→ 2NaI + Na2S4O6. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị).",
+    "stem": "Hàm lượng glucose có trong một mẫu dược phẩm có thể được xác định bằng phương pháp chuẩn độ iodine như sau: Cân 2,103 g mẫu hòa tan vào 100 mL nước, thêm tiếp 120 mL nước iodine 0,1 M (dư) và 10 mL dung dịch NaOH 5% để tạo môi trường kiềm, lắc, trộn đều. Đậy nút bình và để vào chỗ tối trong khoảng 20 phút. Lấy bình ra, thêm từ từ 15 mL H₂SO₄ 10%, lắc nhẹ. Sau đó, thêm vào dung dịch sau phản ứng vài giọt dung dịch hồ tinh bột, rồi vừa lắc vừa nhỏ từ từ dung dịch sodium thiosulfate (Na₂S₂O₃) 0,1 M vào dung dịch ở trên đến khi mất màu xanh thì dừng lại. Kết quả thể tích dung dịch sodium thiosulfate đã tiêu tốn sau 3 lần chuẩn độ được ghi lại ở bảng sau:\nLần chuẩn độ Lần 1 Lần 2 Lần 3 Thể tích dung dịch Na₂S₂O₃ 0,1 M (mL) 27,0 27,1 27,1 Biết rằng, phản ứng giữa glucose với iodine và phản ứng giữa iodine với sodium thiosulfate xảy ra như sau:\nI₂ + 2OH– ⎯→ I– + IO– + H₂O CH₂OH[CHOH]₄–CHO + IO– ⎯ → CH₂OH[CHOH]₄–COOH +I– I₂ + 2Na2S2O3 ⎯→ 2NaI + Na₂S₄O₆. Phần trăm khối lượng glucose trong mẫu dược phẩm ban đầu là x%. Tính x (làm tròn đến hàng đơn vị).",
     "answer": "91",
     "tolerance": 1,
     "unit": "%",
@@ -242,10 +242,10 @@
       "Quên trừ lượng I<sub>2</sub> dư từ kết quả chuẩn độ"
     ],
     "hints": [
-      "V<sub>tb</sub> = 27,067 mL ⇒ n<sub>I2 dư</sub> = 1,3533 mmol.",
+      "V<sub>tb</sub> = 27,067 mL ⇒ n<sub>I₂ dư</sub> = 1,3533 mmol.",
       "n<sub>glucose</sub> = 12 − 1,3533 = 10,6467 mmol."
     ],
-    "solution": "• V<sub>tb</sub> = (27,0 + 27,1 + 27,1) / 3 = 27,0667 mL ⇒ n<sub>I2 dư</sub> = ½ × 0,0270667 × 0,1 = 0,0013533 mol.<br>• n<sub>glucose</sub> = 0,012 − 0,0013533 = 0,0106467 mol ⇒ m<sub>glucose</sub> = 0,0106467 × 180 = 1,9164 g.<br>• %glucose = (1,9164 / 2,103) × 100% = 91,13% ≈ <b>91%</b>."
+    "solution": "• V<sub>tb</sub> = (27,0 + 27,1 + 27,1) / 3 = 27,0667 mL ⇒ n<sub>I₂ dư</sub> = ½ × 0,0270667 × 0,1 = 0,0013533 mol.<br>• n<sub>glucose</sub> = 0,012 − 0,0013533 = 0,0106467 mol ⇒ m<sub>glucose</sub> = 0,0106467 × 180 = 1,9164 g.<br>• %glucose = (1,9164 / 2,103) × 100% = 91,13% ≈ <b>91%</b>."
   },
   {
     "id": "vdc05_q13",
@@ -255,7 +255,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Để xác định hàm lượng khí oxygen tan trong nước, một kĩ thuật viên đã tiến hành thí nghiệm sau:\nBước 1: Lấy 100,0 mL nước cho vào bình tam giác rồi cho ngay MnSO4 (dư) và NaOH vào tạo kết tủa Mn(OH)2. Sau khi lắc kĩ (không để tiếp xúc với không khí), Mn(OH)2 sinh ra trong bình sẽ bị oxi hóa bởi khí oxygen hòa tan trong nước thành MnO(OH)2.\nBước 2: Thêm lượng dư dung dịch H₂SO₄ loãng vào bình rồi thêm tiếp KI dư; MnO(OH)2 phản ứng với H₂SO₄ loãng và KI tạo ra I₂ và MnSO4.\nBước 3: Chuẩn độ ngay toàn bộ lượng I₂ sinh ra bằng dung dịch Na₂S₂O₃ 0,0098M theo phương trình sau:\nI\n+ 2 N a S O → 2 N a I + N a S O Biết thể tích dung dịch Na S O 0,0098M cần dùng là 2 2 3 1 0 , 5 m L , tính hàm lượng ( m m o l . L − 1 ) oxygen trong mẫu nước trên (các kết quả làm tròn đến chữ số thập phân thứ hai).",
+    "stem": "Để xác định hàm lượng khí oxygen tan trong nước, một kĩ thuật viên đã tiến hành thí nghiệm sau:\nBước 1: Lấy 100,0 mL nước cho vào bình tam giác rồi cho ngay MnSO₄ (dư) và NaOH vào tạo kết tủa Mn(OH)₂. Sau khi lắc kĩ (không để tiếp xúc với không khí), Mn(OH)₂ sinh ra trong bình sẽ bị oxi hóa bởi khí oxygen hòa tan trong nước thành MnO(OH)₂.\nBước 2: Thêm lượng dư dung dịch H₂SO₄ loãng vào bình rồi thêm tiếp KI dư; MnO(OH)₂ phản ứng với H₂SO₄ loãng và KI tạo ra I₂ và MnSO₄.\nBước 3: Chuẩn độ ngay toàn bộ lượng I₂ sinh ra bằng dung dịch Na₂S₂O₃ 0,0098M theo phương trình sau:\nI\n+ 2 N a S O → 2 N a I + N a S O Biết thể tích dung dịch Na S O 0,0098M cần dùng là 2 2 3 1 0 , 5 m L , tính hàm lượng ( m m o l . L − 1 ) oxygen trong mẫu nước trên (các kết quả làm tròn đến chữ số thập phân thứ hai).",
     "answer": "0,26",
     "tolerance": 0.01,
     "unit": "mmol/L",
@@ -263,10 +263,10 @@
       "Tính ra mg/L thay vì mmol/L như đề yêu cầu"
     ],
     "hints": [
-      "n<sub>O2</sub> = ¼·n<sub>Na2S2O3</sub>.",
+      "n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub>.",
       "Chia cho 0,1 L để ra đơn vị mmol/L."
     ],
-    "solution": "• Trong 100,0 mL nước: n<sub>O2</sub> = ¼ × 10,5 × 0,0098 = 0,025725 mmol.<br>• Nồng độ O<sub>2</sub> = 0,025725 / 0,1 = 0,25725 ≈ <b>0,26 mmol/L</b>."
+    "solution": "• Trong 100,0 mL nước: n<sub>O₂</sub> = ¼ × 10,5 × 0,0098 = 0,025725 mmol.<br>• Nồng độ O<sub>2</sub> = 0,025725 / 0,1 = 0,25725 ≈ <b>0,26 mmol/L</b>."
   },
   {
     "id": "vdc05_q14",
@@ -276,17 +276,17 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Để xác định hàm lượng oxygen tan trong nước người ta tiến hành theo các bước sau:\n- Bước 1: Thêm MnSO4 dư vào 100,00mL nước, sau đó thêm tiếp dung dịch kiềm iodide vào, đậy nút và để yên cho kết tủa lắng.\n- Bước 2: Thêm H₂SO₄ đặc, đậy nút chai lắc kĩ để kết tủa tan.\n- Bước 3: Chuẩn độ dung dịch thu được bằng Na₂S₂O₃ thấy vừa hết 10,5 mL Na₂S₂O₃ 9,8.10-3M. Biết các phản ứng xảy ra theo sơ đồ sau:\nMn(OH)2 + O₂ ⎯→ MnO(OH)2 MnO(OH)2 + H+ + Mn2+ ⎯→ Mn3+ + H₂O Mn3+ + I- ⎯ → Mn2+ + I3- I3- + S2O32- ⎯→ I- + S4O62- Hàm lượng (mg/L) của oxygen tan trong nước là? (chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
+    "stem": "Để xác định hàm lượng oxygen tan trong nước người ta tiến hành theo các bước sau:\n- Bước 1: Thêm MnSO₄ dư vào 100,00mL nước, sau đó thêm tiếp dung dịch kiềm iodide vào, đậy nút và để yên cho kết tủa lắng.\n- Bước 2: Thêm H₂SO₄ đặc, đậy nút chai lắc kĩ để kết tủa tan.\n- Bước 3: Chuẩn độ dung dịch thu được bằng Na₂S₂O₃ thấy vừa hết 10,5 mL Na₂S₂O₃ 9,8.10-3M. Biết các phản ứng xảy ra theo sơ đồ sau:\nMn(OH)₂ + O₂ ⎯→ MnO(OH)₂ MnO(OH)₂ + H⁺ + Mn²⁺ ⎯→ Mn³⁺ + H₂O Mn³⁺ + I⁻ ⎯ → Mn²⁺ + I³⁻ I³⁻ + S₂O₃²⁻ ⎯→ I⁻ + S₄O₆₂- Hàm lượng (mg/L) của oxygen tan trong nước là? (chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
     "answer": "8,2",
     "tolerance": 0.1,
     "unit": "mg/L",
     "traps": [
-      "Quên nhân M<sub>O2</sub> = 32 khi đổi từ mmol/L sang mg/L"
+      "Quên nhân M<sub>O₂</sub> = 32 khi đổi từ mmol/L sang mg/L"
     ],
     "hints": [
-      "C<sub>M(O2)</sub> = 0,25725 mmol/L ⇒ m<sub>O2</sub> = 0,25725 × 32 mg/L."
+      "C<sub>M(O₂)</sub> = 0,25725 mmol/L ⇒ m<sub>O₂</sub> = 0,25725 × 32 mg/L."
     ],
-    "solution": "• Theo bảo toàn electron: n<sub>O2</sub> = ¼·n<sub>Na2S2O3</sub> = ¼ × 10,5 × 9,8·10<sup>−3</sup> = 0,025725 mmol (trong 0,1 L).<br>• Hàm lượng O<sub>2</sub> = (0,025725 / 0,1) × 32 = 8,232 ≈ <b>8,2 mg/L</b>."
+    "solution": "• Theo bảo toàn electron: n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub> = ¼ × 10,5 × 9,8·10<sup>−3</sup> = 0,025725 mmol (trong 0,1 L).<br>• Hàm lượng O<sub>2</sub> = (0,025725 / 0,1) × 32 = 8,232 ≈ <b>8,2 mg/L</b>."
   },
   {
     "id": "vdc05_q15",
@@ -301,11 +301,11 @@
     "tolerance": 0.02,
     "unit": "%",
     "traps": [
-      "Nhầm tỉ lệ mol n(Fe3+) = 2·n(Na2S2O3) thay vì tỉ lệ 1 : 1.",
+      "Nhầm tỉ lệ mol n(Fe³⁺) = 2·n(Na₂S₂O₃) thay vì tỉ lệ 1: 1.",
       "Quên đổi 15,00 mL sang lít (0,015 L) khi tính số mol."
     ],
     "hints": [
-      "Từ hai phương trình: 2Fe3+ → 1 I2 → 2 S2O3^2−, suy ra n(Fe3+) = n(Na2S2O3).",
+      "Từ hai phương trình: 2Fe3+ → 1 I₂ → 2 S₂O₃^2−, suy ra n(Fe³⁺) = n(Na₂S₂O₃).",
       "Tính m(Fe) = n(Fe) × 56 rồi chia cho 2,32 g."
     ],
     "solution": "<p><b>Bước 1:</b> Lập tỉ lệ mol theo chuỗi phản ứng:</p><p>2Fe<sup>3+</sup> → I<sub>2</sub> → 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>Fe</sub> = n<sub>Fe<sup>3+</sup></sub> = n<sub>Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub></sub> = 0,015 × 0,05 = 7,5×10<sup>−4</sup> mol.</p><p><b>Bước 2:</b> Tính phần trăm khối lượng Fe trong quặng:</p><p>%m<sub>Fe</sub> = (7,5×10<sup>−4</sup> × 56 / 2,32) × 100% ≈ <b>1,81%</b>.</p>"
@@ -327,7 +327,7 @@
       "Quên đổi đơn vị từ gam sang miligam (×1000)."
     ],
     "hints": [
-      "Theo phương trình, n(vitamin C trong 25 mL) = n(I2) = 0,02925 × 0,00125 mol.",
+      "Theo phương trình, n(vitamin C trong 25 mL) = n(I₂) = 0,02925 × 0,00125 mol.",
       "Nhân với 176 × 1000 để ra mg trong 25 mL, rồi nhân 350/25 = 14."
     ],
     "solution": "<p><b>Bước 1:</b> Tính số mol vitamin C trong 25 mL mẫu:</p><p>n<sub>C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> (25 mL)</sub> = n<sub>I<sub>2</sub></sub> = 29,25×10<sup>−3</sup> × 0,00125 = 3,65625×10<sup>−5</sup> mol.</p><p><b>Bước 2:</b> Quy đổi sang chai 350 mL (gấp 350/25 = 14 lần):</p><p>m<sub>vitamin C (350 mL)</sub> = 3,65625×10<sup>−5</sup> × 14 × 176 × 1000 = 90,09 mg ≈ <b>90 mg</b>.</p>"

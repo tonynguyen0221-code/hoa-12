@@ -73,11 +73,11 @@
         "label": "d",
         "text": "Trong A và trong B đều có hai loại phối tử.",
         "ans": false,
-        "trap": "A có 2 loại phối tử (NH3, NO2−) nhưng B chỉ có 1 loại phối tử vòng porphyrin"
+        "trap": "A có 2 loại phối tử (NH₃, NO₂−) nhưng B chỉ có 1 loại phối tử vòng porphyrin"
       }
     ],
     "hints": [
-      "A là [Co(NH3)4(NO2)2]+ (bát diện); B là phức chlorophyll có nhân Mg (vuông phẳng, 1 phối tử vòng porphyrin)."
+      "A là [Co(NH₃)₄(NO₂)₂]+ (bát diện); B là phức chlorophyll có nhân Mg (vuông phẳng, 1 phối tử vòng porphyrin)."
     ],
     "solution": "<b>a) Sai:</b> Phức A có nguyên tử trung tâm là Co (kim loại chuyển tiếp), nhưng phức B có nguyên tử trung tâm là Mg (kim loại kiềm thổ, nhóm IIA, không phải kim loại chuyển tiếp).<br><b>b) Sai:</b> Phức B chỉ có <b>1 phối tử</b> vòng lớn (porphyrin, phối tử 4 càng) liên kết với Mg qua 4 nguyên tử N.<br><b>c) Đúng:</b> Phức A có dạng hình học <b>bát diện</b>, còn phức B có dạng <b>vuông phẳng</b>.<br><b>d) Sai:</b> A có 2 loại phối tử (NH<sub>3</sub> và NO<sub>2</sub><sup>−</sup>), nhưng B chỉ có 1 phối tử duy nhất."
   },
@@ -95,7 +95,7 @@
         "label": "a",
         "text": "Các hợp chất cho trong bảng đều là hợp chất hữu cơ.",
         "ans": false,
-        "trap": "KOH và CaCl2 là hợp chất vô cơ"
+        "trap": "KOH và CaCl₂ là hợp chất vô cơ"
       },
       {
         "label": "b",
@@ -117,7 +117,7 @@
       }
     ],
     "hints": [
-      "Phân biệt hợp chất hữu cơ (chứa C) và vô cơ (KOH, CaCl2)."
+      "Phân biệt hợp chất hữu cơ (chứa C) và vô cơ (KOH, CaCl₂)."
     ],
     "solution": "<b>a) Sai:</b> KOH và CaCl<sub>2</sub> là hợp chất vô cơ.<br><b>b) Đúng:</b> CH<sub>2</sub>Cl<sub>2</sub> (dẫn xuất halogen) và C<sub>2</sub>H<sub>5</sub>OH (alcohol) đều là dẫn xuất của hydrocarbon.<br><b>c) Đúng:</b> C<sub>2</sub>H<sub>5</sub>OH có nhiệt độ sôi (78,3 °C) thấp hơn nước (100 °C) nên tách được bằng chưng cất khi nấu rượu.<br><b>d) Sai:</b> Từ bảng số liệu thấy hợp chất hữu cơ (C<sub>2</sub>H<sub>5</sub>OH, CH<sub>2</sub>Cl<sub>2</sub>) có nhiệt độ nóng chảy <b>thấp hơn rất nhiều</b> so với hợp chất vô cơ ion (KOH, CaCl<sub>2</sub>)."
   },
@@ -188,7 +188,7 @@
         "label": "c",
         "text": "Tất cả các HX đều có tính khử mạnh, có thể tác dụng với dung dịch H<sub>2</sub>SO<sub>4</sub> đặc tạo thành X<sub>2</sub>.",
         "ans": false,
-        "trap": "HF và HCl không bị H2SO4 đặc oxi hóa thành X2; chỉ có HBr và HI"
+        "trap": "HF và HCl không bị H₂SO₄ đặc oxi hóa thành X2; chỉ có HBr và HI"
       },
       {
         "label": "d",
@@ -198,7 +198,7 @@
       }
     ],
     "hints": [
-      "Tính khử tăng dần HF < HCl < HBr < HI; H2SO4 đặc chỉ oxi hóa được HBr và HI."
+      "Tính khử tăng dần HF < HCl < HBr < HI; H₂SO₄ đặc chỉ oxi hóa được HBr và HI."
     ],
     "solution": "<b>a) Đúng:</b> Độ bền liên kết H–X giảm dần từ HF đến HI nên khả năng phân li H<sup>+</sup> tăng dần: HF (yếu) &lt; HCl &lt; HBr &lt; HI.<br><b>b) Đúng:</b> CaF<sub>2</sub>(s) + H<sub>2</sub>SO<sub>4</sub>(đặc) → CaSO<sub>4</sub> + 2HF↑ (đun nóng).<br><b>c) Sai:</b> Chỉ có HBr và HI có tính khử đủ mạnh để khử H<sub>2</sub>SO<sub>4</sub> đặc tạo Br<sub>2</sub>, I<sub>2</sub>; HF và HCl không bị H<sub>2</sub>SO<sub>4</sub> đặc oxi hóa.<br><b>d) Đúng:</b> Mg + 2HCl → MgCl<sub>2</sub> + H<sub>2</sub>↑; H<sup>+</sup> giảm số oxi hóa từ +1 xuống 0 nên HCl thể hiện tính oxi hóa."
   },
@@ -223,23 +223,23 @@
         "label": "b",
         "text": "Phản ứng xảy ra trong quá trình Solvay đơn giản là: NaOH + CO<sub>2</sub> → NaHCO<sub>3</sub>.",
         "ans": false,
-        "trap": "Phản ứng chính là NaCl + NH3 + CO2 + H2O ⇌ NaHCO3↓ + NH4Cl"
+        "trap": "Phản ứng chính là NaCl + NH₃ + CO₂ + H₂O ⇌ NaHCO₃↓ + NH₄Cl"
       },
       {
         "label": "c",
         "text": "Trong quá trình Solvay, ammonia được quay vòng lại chu trình phản ứng nhờ phản ứng: NH<sub>4</sub>Cl → NH<sub>3</sub> + HCl (t°).",
         "ans": false,
-        "trap": "NH3 được tái sinh bằng cách cho NH4Cl tác dụng với Ca(OH)2 (từ CaO + H2O)"
+        "trap": "NH₃ được tái sinh bằng cách cho NH₄Cl tác dụng với Ca(OH)₂ (từ CaO + H₂O)"
       },
       {
         "label": "d",
         "text": "Quá trình đun nóng NaHCO<sub>3</sub> để tạo Na<sub>2</sub>CO<sub>3</sub> cần phải kiểm soát tốt nhiệt độ và thời gian đun để tránh phản ứng: Na<sub>2</sub>CO<sub>3</sub> → Na<sub>2</sub>O + CO<sub>2</sub> (t°).",
         "ans": false,
-        "trap": "Na2CO3 bền nhiệt, không bị nhiệt phân ở nhiệt độ nung NaHCO3"
+        "trap": "Na₂CO₃ bền nhiệt, không bị nhiệt phân ở nhiệt độ nung NaHCO₃"
       }
     ],
     "hints": [
-      "Nhớ phản ứng tái sinh NH3 bằng Ca(OH)2 và tính bền nhiệt của Na2CO3."
+      "Nhớ phản ứng tái sinh NH₃ bằng Ca(OH)₂ và tính bền nhiệt của Na₂CO₃."
     ],
     "solution": "<b>a) Đúng:</b> Quá trình Solvay sản xuất trực tiếp NaHCO<sub>3</sub> (baking soda) rồi nhiệt phân thành Na<sub>2</sub>CO<sub>3</sub> (soda).<br><b>b) Sai:</b> Quá trình Solvay không dùng NaOH mà dùng nước muối bão hòa NaCl: NaCl + NH<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O ⇌ NaHCO<sub>3</sub>↓ + NH<sub>4</sub>Cl.<br><b>c) Sai:</b> NH<sub>3</sub> được tái sinh bằng phản ứng 2NH<sub>4</sub>Cl + Ca(OH)<sub>2</sub> → CaCl<sub>2</sub> + 2NH<sub>3</sub>↑ + 2H<sub>2</sub>O (không dùng nhiệt phân NH<sub>4</sub>Cl vì NH<sub>3</sub> và HCl dễ kết hợp lại).<br><b>d) Sai:</b> Na<sub>2</sub>CO<sub>3</sub> là muối carbonate của kim loại kiềm nên rất bền nhiệt, không bị nhiệt phân thành Na<sub>2</sub>O + CO<sub>2</sub>."
   },
@@ -275,11 +275,11 @@
         "label": "d",
         "text": "Một bạn học sinh làm thí nghiệm với H<sub>2</sub>SO<sub>4</sub> đặc, không cẩn thận nên đổ một ít acid vào tay. Cách sơ cứu tốt nhất là rửa bằng dung dịch nước muối NaCl rồi rửa lại bằng nước.",
         "ans": false,
-        "trap": "Phải rửa ngay dưới vòi nước sạch chảy mạnh nhiều lần, sau đó mới trung hòa nhẹ bằng NaHCO3 loãng (không dùng NaCl)"
+        "trap": "Phải rửa ngay dưới vòi nước sạch chảy mạnh nhiều lần, sau đó mới trung hòa nhẹ bằng NaHCO₃ loãng (không dùng NaCl)"
       }
     ],
     "hints": [
-      "Quy tắc an toàn pha loãng và sơ cứu bỏng H2SO4 đặc."
+      "Quy tắc an toàn pha loãng và sơ cứu bỏng H₂SO₄ đặc."
     ],
     "solution": "<b>a) Sai:</b> Để pha loãng an toàn phải rót từ từ <b>H<sub>2</sub>SO<sub>4</sub> đặc vào nước</b> và khuấy nhẹ; rót nước vào acid đặc sẽ gây sôi mạnh, bắn acid nguy hiểm.<br><b>b) Đúng:</b> Khi tác dụng với base, oxide base (ở mức oxi hóa cao nhất) hoặc muối không có tính khử, H<sub>2</sub>SO<sub>4</sub> đặc đóng vai trò acid mạnh.<br><b>c) Đúng:</b> H<sub>2</sub>SO<sub>4</sub> đặc háo nước mạnh, có khả năng than hóa chất hữu cơ và gây bỏng hóa chất rất nặng.<br><b>d) Sai:</b> Cách sơ cứu đúng là rửa ngay lập tức dưới vòi nước sạch chảy liên tục trong 15–20 phút để loại bỏ và pha loãng acid, sau đó có thể trung hòa bằng dung dịch NaHCO<sub>3</sub> loãng (không rửa bằng nước muối NaCl)."
   },
@@ -297,7 +297,7 @@
         "label": "a",
         "text": "Công thức phân tử của phenolphthalein là C<sub>20</sub>H<sub>14</sub>O<sub>2</sub>.",
         "ans": false,
-        "trap": "Tính ra 4 nguyên tử O -> C20H14O4"
+        "trap": "Tính ra 4 nguyên tử O -> C₂₀H₁₄O₄"
       },
       {
         "label": "b",
@@ -307,21 +307,21 @@
       },
       {
         "label": "c",
-        "text": "Tỉ lệ số nguyên tử C : H trong phenolphthalein là 7 : 10.",
+        "text": "Tỉ lệ số nguyên tử C: H trong phenolphthalein là 7: 10.",
         "ans": false,
-        "trap": "C : H = 20 : 14 = 10 : 7 (đảo ngược tỉ lệ!)"
+        "trap": "C: H = 20: 14 = 10: 7 (đảo ngược tỉ lệ!)"
       },
       {
         "label": "d",
         "text": "Cho các dung dịch: Ca(OH)<sub>2</sub>, NH<sub>3</sub>, HCl, NaCl, CH<sub>3</sub>COONa, NH<sub>4</sub>NO<sub>3</sub>, HNO<sub>3</sub>, K<sub>2</sub>CO<sub>3</sub>, Na<sub>2</sub>S, H<sub>2</sub>SO<sub>4</sub>, KHSO<sub>4</sub>. Trong các dung dịch trên, số dung dịch có thể làm đổi màu phenolphthalein là 4.",
         "ans": false,
-        "trap": "Có 5 dung dịch có môi trường base: Ca(OH)2, NH3, CH3COONa, K2CO3, Na2S"
+        "trap": "Có 5 dung dịch có môi trường base: Ca(OH)₂, NH₃, CH₃COONa, K₂CO₃, Na₂S"
       }
     ],
     "hints": [
       "Tính số nguyên tử C, H, O từ M = 318; đếm các dung dịch có môi trường kiềm (pH > 8,2)."
     ],
-    "solution": "<b>a) Sai:</b> Số C = 318×75,47% / 12 ≈ 20; số H = 318×4,40% / 1 ≈ 14; số O = 318×20,13% / 16 ≈ 4 → CTPT là <b>C<sub>20</sub>H<sub>14</sub>O<sub>4</sub></b>.<br><b>b) Đúng:</b> Peak ion phân tử [M<sup>+</sup>] có <i>m/z</i> lớn nhất bằng phân tử khối M = 318.<br><b>c) Sai:</b> Tỉ lệ C : H = 20 : 14 = <b>10 : 7</b> (không phải 7 : 10).<br><b>d) Sai:</b> Các dung dịch có môi trường kiềm làm phenolphthalein hóa hồng gồm <b>5 dung dịch</b>: Ca(OH)<sub>2</sub>, NH<sub>3</sub>, CH<sub>3</sub>COONa, K<sub>2</sub>CO<sub>3</sub> và Na<sub>2</sub>S (quên tính CH<sub>3</sub>COONa hoặc Na<sub>2</sub>S là bẫy)."
+    "solution": "<b>a) Sai:</b> Số C = 318×75,47% / 12 ≈ 20; số H = 318×4,40% / 1 ≈ 14; số O = 318×20,13% / 16 ≈ 4 → CTPT là <b>C<sub>20</sub>H<sub>14</sub>O<sub>4</sub></b>.<br><b>b) Đúng:</b> Peak ion phân tử [M<sup>+</sup>] có <i>m/z</i> lớn nhất bằng phân tử khối M = 318.<br><b>c) Sai:</b> Tỉ lệ C: H = 20: 14 = <b>10: 7</b> (không phải 7: 10).<br><b>d) Sai:</b> Các dung dịch có môi trường kiềm làm phenolphthalein hóa hồng gồm <b>5 dung dịch</b>: Ca(OH)<sub>2</sub>, NH<sub>3</sub>, CH<sub>3</sub>COONa, K<sub>2</sub>CO<sub>3</sub> và Na<sub>2</sub>S (quên tính CH<sub>3</sub>COONa hoặc Na<sub>2</sub>S là bẫy)."
   },
   {
     "id": "ds19_q9",
@@ -343,7 +343,7 @@
         "label": "b",
         "text": "Nồng độ [OH<sup>−</sup>] trong mẫu đất trên bằng khoảng 3,16·10<sup>−6</sup> M.",
         "ans": false,
-        "trap": "3,16·10−6 M là [H+], còn [OH−] = 10−8,5 ≈ 3,16·10−9 M"
+        "trap": "3,16·10−6 M là [H⁺], còn [OH−] = 10−8,5 ≈ 3,16·10−9 M"
       },
       {
         "label": "c",
@@ -355,7 +355,7 @@
         "label": "d",
         "text": "Anh nông dân có thể làm tăng giá trị pH của đất trồng bằng cách bổ sung các chất như: phân đạm ammonium như NH<sub>4</sub>Cl, phèn chua (KAl(SO<sub>4</sub>)<sub>2</sub>·12H<sub>2</sub>O),...",
         "ans": false,
-        "trap": "NH4Cl và phèn chua thủy phân tạo môi trường acid làm đất càng chua hơn; cần bón vôi (CaO, Ca(OH)2, CaCO3)"
+        "trap": "NH₄Cl và phèn chua thủy phân tạo môi trường acid làm đất càng chua hơn; cần bón vôi (CaO, Ca(OH)₂, CaCO₃)"
       }
     ],
     "hints": [
@@ -372,7 +372,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q10.webp",
-    "stem": "Pin lithium–ion đã trở thành nguồn năng lượng chủ yếu cho các thiết bị điện tử di động ngày nay. Hơn thế nữa, nhờ những ưu điểm nổi bật so với các loại pin khác – đơn cử như mật độ lưu trữ năng lượng vượt trội – chúng đã mở đường cho sự phát triển của hàng loạt ứng dụng, vượt xa khỏi phạm vi công nghệ cốt lõi ban đầu, nổi bật là ứng dụng cho xe hybrid và xe điện. Cấu tạo của pin: Điện cực iron phosphate (FePO4), ở ngăn 1 có khối lượng mFePO4 = 4,7 kg. Khi pin được sạc đầy, điện cực ở ngăn 2 được bao phủ bởi một lớp vật liệu carbon đã lithium hóa (công thức LiC6) nặng 1,1 kg. Các điện cực này được nhúng trong chất điện li hữu cơ dạng ion có chứa ion lithium và hai ngăn được phân cách bởi một màng ngăn.\n- Để khởi động, chiếc xe ô tô cần điện lượng là qo = 45 Ah.\n- Trong quá trình phóng điện của pin, các phản ứng hóa học tại các điện cực được mô tả như sau:\nGiải phóng lithium tại ngăn 2 :\nLiC6(s) → 6C(s) + Li+(aq) + e Hình thành lithium iron phosphate có công thức LiFePO4. Li+(aq) + e + FePO4(s) → LiFePO4(s) Một học sinh vẽ lại sơ đồ pin trong quá trình phóng điện như sau :\nCho biết: Điện lượng: q = ne.F. Trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, F = 96485 C/mol, 1 C = 1 As.",
+    "stem": "Pin lithium–ion đã trở thành nguồn năng lượng chủ yếu cho các thiết bị điện tử di động ngày nay. Hơn thế nữa, nhờ những ưu điểm nổi bật so với các loại pin khác – đơn cử như mật độ lưu trữ năng lượng vượt trội – chúng đã mở đường cho sự phát triển của hàng loạt ứng dụng, vượt xa khỏi phạm vi công nghệ cốt lõi ban đầu, nổi bật là ứng dụng cho xe hybrid và xe điện. Cấu tạo của pin: Điện cực iron phosphate (FePO₄), ở ngăn 1 có khối lượng mFePO4 = 4,7 kg. Khi pin được sạc đầy, điện cực ở ngăn 2 được bao phủ bởi một lớp vật liệu carbon đã lithium hóa (công thức LiC₆) nặng 1,1 kg. Các điện cực này được nhúng trong chất điện li hữu cơ dạng ion có chứa ion lithium và hai ngăn được phân cách bởi một màng ngăn.\n- Để khởi động, chiếc xe ô tô cần điện lượng là qo = 45 Ah.\n- Trong quá trình phóng điện của pin, các phản ứng hóa học tại các điện cực được mô tả như sau:\nGiải phóng lithium tại ngăn 2:\nLiC₆(s) → 6C(s) + Li⁺(aq) + e Hình thành lithium iron phosphate có công thức LiFePO₄. Li⁺(aq) + e + FePO₄(s) → LiFePO₄(s) Một học sinh vẽ lại sơ đồ pin trong quá trình phóng điện như sau:\nCho biết: Điện lượng: q = ne.F. Trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, F = 96485 C/mol, 1 C = 1 As.",
     "statements": [
       {
         "label": "a",
@@ -418,7 +418,7 @@
         "label": "a",
         "text": "Phản ứng chuẩn độ ở trên xảy ra trong môi trường acid nên có thể thay dung dịch H<sub>2</sub>SO<sub>4</sub> bằng dung dịch HCl đặc.",
         "ans": false,
-        "trap": "KMnO4 oxi hóa được Cl− trong HCl tạo khí Cl2 gây sai lệch kết quả"
+        "trap": "KMnO₄ oxi hóa được Cl− trong HCl tạo khí Cl₂ gây sai lệch kết quả"
       },
       {
         "label": "b",
@@ -480,7 +480,7 @@
       }
     ],
     "hints": [
-      "Na + H2O → NaOH + 1/2 H2; mức độ phản ứng với nước tăng từ Li đến Cs."
+      "Na + H₂O → NaOH + 1/2 H₂; mức độ phản ứng với nước tăng từ Li đến Cs."
     ],
     "solution": "<b>a) Sai:</b> Mẩu Na nguyên chất phản ứng trực tiếp với H<sub>2</sub>O, không hình thành cặp điện cực nên là <b>ăn mòn hóa học</b> (không phải ăn mòn điện hóa).<br><b>b) Đúng:</b> Phản ứng sinh ra NaOH làm dung dịch có môi trường kiềm nên phenolphthalein hóa hồng.<br><b>c) Đúng:</b> Khí thoát ra là H<sub>2</sub>, rất dễ cháy.<br><b>d) Đúng:</b> Từ Li đến Cs, tính khử và mức độ mãnh liệt của phản ứng với nước tăng dần nên Li phản ứng chậm hơn Na."
   },
@@ -504,7 +504,7 @@
         "label": "b",
         "text": "Dẫn X vào ống nghiệm đựng dung dịch AgNO<sub>3</sub>/NH<sub>3</sub> thì khi kết thúc thí nghiệm thu được 1 chất kết tủa màu vàng nhạt là AgC≡CAg.",
         "ans": false,
-        "trap": "Alkene không phản ứng với AgNO3/NH3 (chỉ alk-1-yne)"
+        "trap": "Alkene không phản ứng với AgNO₃/NH₃ (chỉ alk-1-yne)"
       },
       {
         "label": "c",
@@ -520,7 +520,7 @@
       }
     ],
     "hints": [
-      "14n = 42 → n = 3 → X là propene (C3H6)."
+      "14n = 42 → n = 3 → X là propene (C₃H₆)."
     ],
     "solution": "Alkene X (C<sub>n</sub>H<sub>2n</sub>) có 14n = 42 ⇒ n = 3 ⇒ X là <b>propene</b> (CH<sub>2</sub>=CH–CH<sub>3</sub>).<br><b>a) Sai:</b> Nguyên tử C số 1 liên kết với 2 nguyên tử H giống nhau nên propene không có đồng phân hình học.<br><b>b) Sai:</b> Alkene không có liên kết ba đầu mạch nên không phản ứng với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>.<br><b>c) Đúng:</b> Do có liên kết đôi C=C nên propene làm mất màu dung dịch Br<sub>2</sub> và dung dịch KMnO<sub>4</sub>.<br><b>d) Đúng:</b> Các alkene từ C<sub>2</sub> đến C<sub>4</sub> ở điều kiện thường là chất khí, hầu như không tan trong nước."
   },
@@ -545,23 +545,23 @@
         "label": "b",
         "text": "Mỗi nguyên tử Fe tạo được 4 liên kết cho nhận và 2 liên kết ion với 6 phối tử CN<sup>−</sup>.",
         "ans": false,
-        "trap": "Cả 6 liên kết giữa Fe2+ và 6 phối tử CN− đều là liên kết cho – nhận (phối trí)"
+        "trap": "Cả 6 liên kết giữa Fe²⁺ và 6 phối tử CN− đều là liên kết cho – nhận (phối trí)"
       },
       {
         "label": "c",
         "text": "Khi kết hợp ion phức với ion K<sup>+</sup> tạo thành hợp chất có công thức K<sub>2</sub>[Fe(CN)<sub>6</sub>].",
         "ans": false,
-        "trap": "Ion phức mang điện tích 4− nên cần 4 ion K+ -> K4[Fe(CN)6]"
+        "trap": "Ion phức mang điện tích 4− nên cần 4 ion K⁺ -> K₄[Fe(CN)₆]"
       },
       {
         "label": "d",
         "text": "Trong phức chất [Fe(CN)<sub>6</sub>]<sup>n−</sup>, n luôn nhận giá trị là 4.",
         "ans": false,
-        "trap": "Còn tồn tại ion phức [Fe(CN)6]3− (với Fe3+, n = 3)"
+        "trap": "Còn tồn tại ion phức [Fe(CN)₆]3− (với Fe³⁺, n = 3)"
       }
     ],
     "hints": [
-      "Fe có cả số oxi hóa +2 và +3 nên tạo được [Fe(CN)6]4− và [Fe(CN)6]3−."
+      "Fe có cả số oxi hóa +2 và +3 nên tạo được [Fe(CN)₆]4− và [Fe(CN)₆]3−."
     ],
     "solution": "<b>a) Đúng:</b> x + 6×(−1) = −4 ⇒ x = +2 (Fe<sup>2+</sup>).<br><b>b) Sai:</b> Cả 6 phối tử CN<sup>−</sup> đều liên kết với nguyên tử trung tâm Fe<sup>2+</sup> bằng <b>6 liên kết cho–nhận</b> (liên kết phối trí).<br><b>c) Sai:</b> Để trung hòa điện tích 4− của ion phức cần 4 ion K<sup>+</sup> ⇒ công thức là <b>K<sub>4</sub>[Fe(CN)<sub>6</sub>]</b>.<br><b>d) Sai:</b> Với nguyên tử trung tâm Fe<sup>3+</sup> còn tạo được ion phức [Fe(CN)<sub>6</sub>]<sup>3−</sup> (n = 3)."
   },
@@ -573,7 +573,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
-    "stem": "<p>Trong tự nhiên, nguyên tố sulfur tồn tại 3 đồng vị bền là <sup>32</sup>S, <sup>33</sup>S, <sup>34</sup>S với tỉ lệ phần trăm số nguyên tử tương ứng là 95 : 0,8 : 4,2. Một loại phèn có công thức dạng: <i>a</i>K<sub>2</sub>SO<sub>4</sub>·Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·<i>b</i>H<sub>2</sub>O. Khi phân tích phèn trên cho kết quả % khối lượng của Al là 5,694% và của S là 13,536%. (Cho: K = 39,000; Al = 27,000; O = 16,000; H = 1,000).</p>",
+    "stem": "<p>Trong tự nhiên, nguyên tố sulfur tồn tại 3 đồng vị bền là <sup>32</sup>S, <sup>33</sup>S, <sup>34</sup>S với tỉ lệ phần trăm số nguyên tử tương ứng là 95: 0,8: 4,2. Một loại phèn có công thức dạng: <i>a</i>K<sub>2</sub>SO<sub>4</sub>·Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>·<i>b</i>H<sub>2</sub>O. Khi phân tích phèn trên cho kết quả % khối lượng của Al là 5,694% và của S là 13,536%. (Cho: K = 39,000; Al = 27,000; O = 16,000; H = 1,000).</p>",
     "statements": [
       {
         "label": "a",
@@ -591,7 +591,7 @@
         "label": "c",
         "text": "Tổng số nguyên tử oxygen trong một phân tử phèn trên là 28.",
         "ans": false,
-        "trap": "Công thức là K2SO4·Al2(SO4)3·24H2O -> tổng số O = 4 + 12 + 24 = 40"
+        "trap": "Công thức là K₂SO₄·Al₂(SO₄)₃·24H2O -> tổng số O = 4 + 12 + 24 = 40"
       },
       {
         "label": "d",
@@ -638,11 +638,11 @@
         "label": "d",
         "text": "Giai đoạn 1 nguyên liệu có thể thay sulfur bằng quặng pyrite. Từ 3,2 tấn quặng pyrite chứa 40% tạp chất điều chế được 1,544 tấn sulfuric acid (với hiệu suất cả quá trình phản ứng là 80%).",
         "ans": false,
-        "trap": "Tính ra 2,5088 tấn H2SO4 nguyên chất (hoặc 2,56 tấn dung dịch 98%), không phải 1,544 tấn"
+        "trap": "Tính ra 2,5088 tấn H₂SO₄ nguyên chất (hoặc 2,56 tấn dung dịch 98%), không phải 1,544 tấn"
       }
     ],
     "hints": [
-      "FeS2 → 2H2SO4; chú ý 40% tạp chất nên còn 60% FeS2 nguyên chất."
+      "FeS₂ → 2H2SO4; chú ý 40% tạp chất nên còn 60% FeS₂ nguyên chất."
     ],
     "solution": "<b>a) Đúng:</b> Dùng H<sub>2</sub>SO<sub>4</sub> đặc (X) hấp thụ SO<sub>3</sub> tạo oleum H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> (Y), sau đó pha loãng bằng nước thu H<sub>2</sub>SO<sub>4</sub> 98%.<br><b>b) Sai:</b> Phản ứng thuận làm giảm số mol khí (3 mol → 2 mol) nên muốn tăng hiệu suất tạo SO<sub>3</sub> phải <b>tăng áp suất</b>.<br><b>c) Sai:</b> Chất xúc tác V<sub>2</sub>O<sub>5</sub> chỉ làm tăng tốc độ phản ứng (nhanh đạt cân bằng), <b>không</b> làm chuyển dịch cân bằng.<br><b>d) Sai:</b> m<sub>FeS<sub>2</sub></sub> = 3,2 × 60% = 1,92 tấn. Theo bảo toàn S: FeS<sub>2</sub> (120) → 2H<sub>2</sub>SO<sub>4</sub> (196) ⇒ m<sub>H<sub>2</sub>SO<sub>4</sub></sub> = (1,92 / 120) × 196 × 80% = <b>2,5088 tấn</b> (nếu tính dung dịch 98% là 2,56 tấn), không phải 1,544 tấn."
   },
@@ -660,7 +660,7 @@
         "label": "a",
         "text": "Các phương trình phản ứng xảy ra như sau:<br>(1) 2CaCO<sub>3</sub> + 2HCl → Ca(HCO<sub>3</sub>)<sub>2</sub> + CaCl<sub>2</sub><br>(2) NaOH + HCl → NaCl + H<sub>2</sub>O",
         "ans": false,
-        "trap": "HCl dư nên phản ứng (1) là CaCO3 + 2HCl -> CaCl2 + CO2↑ + H2O"
+        "trap": "HCl dư nên phản ứng (1) là CaCO₃ + 2HCl -> CaCl₂ + CO₂↑ + H₂O"
       },
       {
         "label": "b",
@@ -706,13 +706,13 @@
         "label": "b",
         "text": "Trong phép phân tích trên, có thể thay NaHCO<sub>3</sub> bằng Na<sub>2</sub>CO<sub>3</sub>.",
         "ans": false,
-        "trap": "Phenol cũng phản ứng được với Na2CO3 tạo C6H5ONa tan vào pha nước, không tách được khỏi benzoic acid"
+        "trap": "Phenol cũng phản ứng được với Na₂CO₃ tạo C₆H₅ONa tan vào pha nước, không tách được khỏi benzoic acid"
       },
       {
         "label": "c",
         "text": "Hexane thêm vào để hòa tan phenol.",
         "ans": false,
-        "trap": "Phần dung dịch chỉ chứa C6H5COONa; thêm HCl tái tạo benzoic acid nên hexane hòa tan benzoic acid"
+        "trap": "Phần dung dịch chỉ chứa C₆H₅COONa; thêm HCl tái tạo benzoic acid nên hexane hòa tan benzoic acid"
       },
       {
         "label": "d",
@@ -735,7 +735,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q20.webp",
-    "stem": "Khi sản xuất sữa chua, việc làm lạnh có thể bắt đầu khi quá trình acid hóa đạt giá trị pH từ 4,4 đến 4,6. Một nhóm học sinh làm sữa chua, để xác định độ pH của một mẫu sữa chua này, nhóm chuẩn bị đủ các dụng cụ cần thiết, hóa chất gồm dung dịch NạOH 0,01 M, phenolphtalein. Kỹ thuật viên tiến hành thí nghiệm theo các bước sau:\nBước 1: Lấy 10 mL mẫu sữa chua cho vào bình tam giác, thêm vào bình 1-2 giọt phenolphthalein.\nBước 2: Cho vào burette 25 mL dung dịch NaOH 0,01 M, điều chỉnh burette về mức 0 và lắp các dụng cụ như hình vẽ.\nBước 3: Mở khóa burette, nhỏ từng giọt dung dịch NaOH xuống bình tam giác (lắc đều trong quá trình chuẩn độ) đến khi dung dịch xuất hiện màu hồng nhạt bền trong khoảng 10 giây thì dừng chuẩn độ. Ghi lại thể tích dung dịch NaOH đã dùng. Tiến hành chuẩn độ 3 lần, khi kết thúc chuẩn độ thì thể tích NaOH được ghi lại như bảng sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 Thể tích dung dịch NaOH (mL) 7,70 7,69 7,71 Cho biết trong sữa chua chỉ chứa thành phần acid là lactic acid, các acid khác không đáng kể; Ka của lactic acid là 1,4.10-4. Phương trình điện li của lactic acid như sau:\nCH₃-CH(OH)-COOH (aq) ⇌ ⇌ ⇌ CH₃-CH(OH)-COO- (aq) + H+ (aq)",
+    "stem": "Khi sản xuất sữa chua, việc làm lạnh có thể bắt đầu khi quá trình acid hóa đạt giá trị pH từ 4,4 đến 4,6. Một nhóm học sinh làm sữa chua, để xác định độ pH của một mẫu sữa chua này, nhóm chuẩn bị đủ các dụng cụ cần thiết, hóa chất gồm dung dịch NạOH 0,01 M, phenolphtalein. Kỹ thuật viên tiến hành thí nghiệm theo các bước sau:\nBước 1: Lấy 10 mL mẫu sữa chua cho vào bình tam giác, thêm vào bình 1-2 giọt phenolphthalein.\nBước 2: Cho vào burette 25 mL dung dịch NaOH 0,01 M, điều chỉnh burette về mức 0 và lắp các dụng cụ như hình vẽ.\nBước 3: Mở khóa burette, nhỏ từng giọt dung dịch NaOH xuống bình tam giác (lắc đều trong quá trình chuẩn độ) đến khi dung dịch xuất hiện màu hồng nhạt bền trong khoảng 10 giây thì dừng chuẩn độ. Ghi lại thể tích dung dịch NaOH đã dùng. Tiến hành chuẩn độ 3 lần, khi kết thúc chuẩn độ thì thể tích NaOH được ghi lại như bảng sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 Thể tích dung dịch NaOH (mL) 7,70 7,69 7,71 Cho biết trong sữa chua chỉ chứa thành phần acid là lactic acid, các acid khác không đáng kể; Ka của lactic acid là 1,4.10-4. Phương trình điện li của lactic acid như sau:\nCH₃-CH(OH)-COOH (aq) ⇌ ⇌ ⇌ CH₃-CH(OH)-COO⁻ (aq) + H⁺ (aq)",
     "statements": [
       {
         "label": "a",
@@ -857,7 +857,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q23.webp",
-    "stem": "Cho mô hình cấu tạo nguyên tử sodium (Na) và chlorine (Cl) như sau:\nMột cách đơn giản, xét trên mặt phẳng, hợp chất ion NaCl ở trên gồm các ion Na+ và ion Cl- được sắp xếp theo trật tự như hình sau đây:\nCác ion cùng dấu không tiếp xúc nhau, ion ngược dấu tiếp xúc nhau. Sự sắp xếp tuần tự, lặp đi lặp lại như trên tạo thành khối tinh thể NaCl. Coi mỗi hình vuông ABCD là một ô đơn vị của tinh thể (trong đó các điểm A, B, C, D là tâm của các nguyên tử). Cho bán kính của ion Na+ và Cl- là 0,095 nm và 0,181 nm. Cho số 𝜋= 3,14.",
+    "stem": "Cho mô hình cấu tạo nguyên tử sodium (Na) và chlorine (Cl) như sau:\nMột cách đơn giản, xét trên mặt phẳng, hợp chất ion NaCl ở trên gồm các ion Na⁺ và ion Cl⁻ được sắp xếp theo trật tự như hình sau đây:\nCác ion cùng dấu không tiếp xúc nhau, ion ngược dấu tiếp xúc nhau. Sự sắp xếp tuần tự, lặp đi lặp lại như trên tạo thành khối tinh thể NaCl. Coi mỗi hình vuông ABCD là một ô đơn vị của tinh thể (trong đó các điểm A, B, C, D là tâm của các nguyên tử). Cho bán kính của ion Na⁺ và Cl⁻ là 0,095 nm và 0,181 nm. Cho số 𝜋= 3,14.",
     "statements": [
       {
         "label": "a",
@@ -869,7 +869,7 @@
         "label": "b",
         "text": "Liên kết trong phân tử NaCl được hình thành do sự góp chung electron.",
         "ans": false,
-        "trap": "NaCl là hợp chất ion (lực hút tĩnh điện giữa Na+ và Cl−), không phải góp chung electron"
+        "trap": "NaCl là hợp chất ion (lực hút tĩnh điện giữa Na⁺ và Cl−), không phải góp chung electron"
       },
       {
         "label": "c",
@@ -885,7 +885,7 @@
       }
     ],
     "hints": [
-      "Hạt mang điện gồm cả proton và electron (2Z); xét cạnh AB đi qua Cl− – Na+ – Cl−."
+      "Hạt mang điện gồm cả proton và electron (2Z); xét cạnh AB đi qua Cl− – Na⁺ – Cl−."
     ],
     "solution": "<b>a) Sai:</b> Nguyên tử Cl (Z = 17) có 34 hạt mang điện (17p + 17e); nguyên tử Na (Z = 11) có 22 hạt mang điện (11p + 11e) ⇒ Cl hơn Na là 34 − 22 = <b>12 hạt</b>.<br><b>b) Sai:</b> Liên kết trong tinh thể NaCl là <b>liên kết ion</b>, hình thành bởi lực hút tĩnh điện giữa Na<sup>+</sup> và Cl<sup>−</sup>.<br><b>c) Sai:</b> Trên mỗi cạnh AB có 1 ion Na<sup>+</sup> nằm giữa và tiếp xúc với 2 ion Cl<sup>−</sup> ở 2 đỉnh ⇒ Cạnh ô đơn vị a = 2(r<sub>Na<sup>+</sup></sub> + r<sub>Cl<sup>−</sup></sub>) = 2×(0,095 + 0,181) = <b>0,552 nm</b> (0,276 nm mới chỉ là nửa cạnh).<br><b>d) Đúng:</b> Trong ô vuông ABCD có 4×(1/4) + 1 = 2 ion Cl<sup>−</sup> và 4×(1/2) = 2 ion Na<sup>+</sup> ⇒ S<sub>ion</sub> = 2π(0,095<sup>2</sup> + 0,181<sup>2</sup>) ≈ 0,2624 nm<sup>2</sup>; S<sub>ô</sub> = 0,552<sup>2</sup> ≈ 0,3047 nm<sup>2</sup> ⇒ %S = (0,2624 / 0,3047)×100% ≈ <b>86,1% ≈ 86%</b>."
   },
@@ -897,7 +897,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
-    "stem": "Chất béo trong tự nhiên có thành phần chính là các triglyceride (triester của acid béo với glycerol) và một lượng nhỏ acid béo tự do. Để đánh giá lượng acid béo tự do có trong chất béo người ta sử dụng đại lượng chỉ số acid (là số mg KOH dùng để trung hoà lượng acid béo tự do có trong 1 gam chất béo). Chỉ số acid là một thông số quan trọng để đánh giá chất lượng của chất béo. Ví dụ: dầu ăn đạt tiêu chuẩn thường có chỉ số acid nhỏ hơn 4. Một thí nghiệm xác định chỉ số acid của một loại chất béo được thực hiện như sau :\n• Bước 1: Cân chính xác khoảng 2,500 gam mẫu chất béo vào bình tam giác (khối lượng mẫu càng lớn nếu chỉ số acid càng nhỏ).\n• Bước 2: Thêm khoảng 50,00 mL hỗn hợp ethanol-diethyl ether (tỉ lệ thể tích 1 : 1) vào bình tam giác chứa mẫu. Lắc nhẹ hoặc đun nóng nhẹ trên bếp điện (dưới tủ hút) nếu cần để hòa tan hoàn toàn chất béo, thêm tiếp 2–3 giọt dung dịch chỉ thị phenolphthalein vào hỗn hợp.\n• Bước 3: Nhỏ từ từ dung dịch KOH 0,010M từ burette vào bình tam giác, vừa nhỏ vừa lắc đều bình tam giác. Dùng chuẩn độ khi dung dịch trong bình chuyển sang màu hồng nhạt và giữ màu trong khoảng 30 giây. Thể tích trung bình của dung dịch KOH sau ba lần chuẩn độ là 17,50 mL.",
+    "stem": "Chất béo trong tự nhiên có thành phần chính là các triglyceride (triester của acid béo với glycerol) và một lượng nhỏ acid béo tự do. Để đánh giá lượng acid béo tự do có trong chất béo người ta sử dụng đại lượng chỉ số acid (là số mg KOH dùng để trung hoà lượng acid béo tự do có trong 1 gam chất béo). Chỉ số acid là một thông số quan trọng để đánh giá chất lượng của chất béo. Ví dụ: dầu ăn đạt tiêu chuẩn thường có chỉ số acid nhỏ hơn 4. Một thí nghiệm xác định chỉ số acid của một loại chất béo được thực hiện như sau:\n• Bước 1: Cân chính xác khoảng 2,500 gam mẫu chất béo vào bình tam giác (khối lượng mẫu càng lớn nếu chỉ số acid càng nhỏ).\n• Bước 2: Thêm khoảng 50,00 mL hỗn hợp ethanol-diethyl ether (tỉ lệ thể tích 1: 1) vào bình tam giác chứa mẫu. Lắc nhẹ hoặc đun nóng nhẹ trên bếp điện (dưới tủ hút) nếu cần để hòa tan hoàn toàn chất béo, thêm tiếp 2–3 giọt dung dịch chỉ thị phenolphthalein vào hỗn hợp.\n• Bước 3: Nhỏ từ từ dung dịch KOH 0,010M từ burette vào bình tam giác, vừa nhỏ vừa lắc đều bình tam giác. Dùng chuẩn độ khi dung dịch trong bình chuyển sang màu hồng nhạt và giữ màu trong khoảng 30 giây. Thể tích trung bình của dung dịch KOH sau ba lần chuẩn độ là 17,50 mL.",
     "statements": [
       {
         "label": "a",
@@ -966,7 +966,7 @@
       }
     ],
     "hints": [
-      "[Ni(CO)4] trung hòa điện tích (0); [Co(CN)6]3− và [Co(NH3)6]3+ có điện tích đối nhau."
+      "[Ni(CO)₄] trung hòa điện tích (0); [Co(CN)₆]3− và [Co(NH₃)₆]3+ có điện tích đối nhau."
     ],
     "solution": "<b>a) Đúng:</b> Cả hai ion phức đều có số phối trí 6 và dạng hình học bát diện.<br><b>b) Đúng:</b> Trong [Co(CN)<sub>6</sub>]<sup>3−</sup>: x − 6 = −3 ⇒ x = +3; trong [Co(NH<sub>3</sub>)<sub>6</sub>]<sup>3+</sup>: y + 0 = +3 ⇒ y = +3.<br><b>c) Đúng:</b> Phức [Ni(CO)<sub>4</sub>] trung hòa điện (điện tích = 0). Để hợp chất trung hòa điện thì (−3)·a + (+3)·b = 0 ⇒ <b>a = b</b>.<br><b>d) Sai:</b> Màu sắc của phức chất phụ thuộc vào cả nguyên tử trung tâm lẫn <b>bản chất phối tử</b> (như CN<sup>−</sup> khác NH<sub>3</sub>)."
   },
@@ -1003,11 +1003,11 @@
         "label": "d",
         "text": "Thủy phân hoàn toàn 1 mol X<sub>4</sub> bằng dung dịch NaOH dư thu được 1 mol X<sub>5</sub>.",
         "ans": false,
-        "trap": "X4 là diester (C17H35COO)2C3H5OH nên thủy phân thu được 2 mol X5 (C17H35COONa)"
+        "trap": "X4 là diester (C₁₇H₃₅COO)₂C₃H₅OH nên thủy phân thu được 2 mol X5 (C₁₇H₃₅COONa)"
       }
     ],
     "hints": [
-      "Triolein là C57H104O6; so sánh với X3 (C57H108O6) và X4 (C39H76O5)."
+      "Triolein là C₅₇H₁₀₄O₆; so sánh với X3 (C₅₇H₁₀₈O₆) và X4 (C₃₉H₇₆O₅)."
     ],
     "solution": "Triolein X có CTPT là C<sub>57</sub>H<sub>104</sub>O<sub>6</sub>.<br>• Từ (a) và (d) đều tạo sản phẩm chung X<sub>2</sub> ⇒ <b>X<sub>2</sub> là glycerol</b> C<sub>3</sub>H<sub>5</sub>(OH)<sub>3</sub>; X<sub>1</sub> là C<sub>17</sub>H<sub>33</sub>COONa.<br>• X<sub>3</sub> là C<sub>57</sub>H<sub>108</sub>O<sub>6</sub> ⇒ X đã cộng 4 nguyên tử H = <b>2 phân tử H<sub>2</sub></b> (tạo 2 gốc stearic C<sub>17</sub>H<sub>35</sub>COO– và còn 1 gốc oleic C<sub>17</sub>H<sub>33</sub>COO– ở C2).<br>• Enzyme β-lipase cắt gốc oleic ở C2 ⇒ X<sub>4</sub> là (C<sub>17</sub>H<sub>35</sub>COO)<sub>2</sub>C<sub>3</sub>H<sub>5</sub>OH (C<sub>39</sub>H<sub>76</sub>O<sub>5</sub>), có cả nhóm chức ester và nhóm –OH (tạp chức).<br><b>a) Sai:</b> X<sub>2</sub> mới là glycerol.<br><b>b) Đúng:</b> Cần 2 phân tử H<sub>2</sub>.<br><b>c) Đúng:</b> X<sub>4</sub> chứa nhóm –COO– và nhóm –OH.<br><b>d) Sai:</b> 1 mol X<sub>4</sub> thủy phân bằng NaOH dư thu được <b>2 mol</b> X<sub>5</sub> (C<sub>17</sub>H<sub>35</sub>COONa)."
   },
@@ -1060,7 +1060,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q28.webp",
-    "stem": "Nước là chất điện li yếu: H₂O ⇌ H+ +OH− Tích số nồng độ các ion H+ và OH− trong nước nguyên chất ở mỗi nhiệt độ là một hằng số, gọi là tích số ion của nước, kí hiệu 𝐾𝑤 (Kw = [H+][OH−]). Độ acid và độ kiềm của dung dịch có thể được đánh giá bằng nồng độ H+ hoặc quy về một giá trị gọi là pH với quy ước như sau: pH = −lg [H+]. Hình bên biểu diễn sự thay đổi pH của nước tinh khiệt theo nhiệt độ:",
+    "stem": "Nước là chất điện li yếu: H₂O ⇌ H⁺ +OH− Tích số nồng độ các ion H⁺ và OH− trong nước nguyên chất ở mỗi nhiệt độ là một hằng số, gọi là tích số ion của nước, kí hiệu 𝐾𝑤 (Kw = [H⁺][OH−]). Độ acid và độ kiềm của dung dịch có thể được đánh giá bằng nồng độ H⁺ hoặc quy về một giá trị gọi là pH với quy ước như sau: pH = −lg [H⁺]. Hình bên biểu diễn sự thay đổi pH của nước tinh khiệt theo nhiệt độ:",
     "statements": [
       {
         "label": "a",
@@ -1088,9 +1088,9 @@
       }
     ],
     "hints": [
-      "Đọc trực tiếp đồ thị pH giảm khi T tăng → [H+] tăng → cân bằng chuyển dịch theo chiều thuận (thu nhiệt)."
+      "Đọc trực tiếp đồ thị pH giảm khi T tăng → [H⁺] tăng → cân bằng chuyển dịch theo chiều thuận (thu nhiệt)."
     ],
-    "solution": "<b>a) Đúng:</b> Nước phân li tỉ lệ 1 : 1 thành H<sup>+</sup> và OH<sup>−</sup> nên nước tinh khiết luôn trung tính với [H<sup>+</sup>] = [OH<sup>−</sup>] ở mọi nhiệt độ.<br><b>b) Đúng:</b> Khi tăng nhiệt độ, pH giảm ⇒ [H<sup>+</sup>] tăng ⇒ cân bằng điện li của nước chuyển dịch theo chiều thuận ⇒ chiều thuận là quá trình <b>thu nhiệt</b> (ΔH &gt; 0).<br><b>c) Đúng:</b> Quan sát đồ thị tại 25 °C (At Standard Conditions), pH = 7,00.<br><b>d) Đúng:</b> Đường đồ thị đi xuống từ ~7,5 (ở 0 °C) xuống ~6,14 (ở 100 °C)."
+    "solution": "<b>a) Đúng:</b> Nước phân li tỉ lệ 1: 1 thành H<sup>+</sup> và OH<sup>−</sup> nên nước tinh khiết luôn trung tính với [H<sup>+</sup>] = [OH<sup>−</sup>] ở mọi nhiệt độ.<br><b>b) Đúng:</b> Khi tăng nhiệt độ, pH giảm ⇒ [H<sup>+</sup>] tăng ⇒ cân bằng điện li của nước chuyển dịch theo chiều thuận ⇒ chiều thuận là quá trình <b>thu nhiệt</b> (ΔH &gt; 0).<br><b>c) Đúng:</b> Quan sát đồ thị tại 25 °C (At Standard Conditions), pH = 7,00.<br><b>d) Đúng:</b> Đường đồ thị đi xuống từ ~7,5 (ở 0 °C) xuống ~6,14 (ở 100 °C)."
   },
   {
     "id": "ds19_q29",
@@ -1129,7 +1129,7 @@
       }
     ],
     "hints": [
-      "S rắn màu vàng, hơi I2 màu tím; NaBr khử S(+6) xuống +4 (SO2), NaI khử S(+6) xuống 0 (S) hoặc −2 (H2S)."
+      "S rắn màu vàng, hơi I₂ màu tím; NaBr khử S(+6) xuống +4 (SO₂), NaI khử S(+6) xuống 0 (S) hoặc −2 (H₂S)."
     ],
     "solution": "<b>a) Đúng:</b> Thí nghiệm (3) tạo lưu huỳnh S (chất rắn màu vàng) và hơi I<sub>2</sub> (màu tím).<br><b>b) Đúng:</b> Br<sup>−</sup> tăng số oxi hóa từ −1 lên 0 (Br<sub>2</sub>) nên NaBr là chất khử; S<sup>+6</sup> giảm xuống +4 (SO<sub>2</sub>) nên H<sub>2</sub>SO<sub>4</sub> đặc là chất oxi hóa.<br><b>c) Đúng:</b> Khí Y ở thí nghiệm (1) là HCl, tan trong nước tạo dung dịch acid làm quỳ tím ẩm hóa đỏ.<br><b>d) Đúng:</b> NaCl chỉ xảy ra phản ứng trao đổi (không khử được S<sup>+6</sup>); NaBr khử S<sup>+6</sup> xuống S<sup>+4</sup>, còn NaI khử S<sup>+6</sup> xuống tận S<sup>0</sup> (hoặc S<sup>−2</sup>) ⇒ tính khử tăng: NaCl &lt; NaBr &lt; NaI."
   },
@@ -1154,13 +1154,13 @@
         "label": "b",
         "text": "Quả trứng chui vào bình (b) vì NH<sub>3</sub> tan nhiều trong nước làm áp suất trong bình tăng gây ra lực hút quả trứng chui vào bình.",
         "ans": false,
-        "trap": "NH3 tan nhiều làm áp suất trong bình GIẢM xuống thấp hơn áp suất khí quyển bên ngoài đẩy trứng vào"
+        "trap": "NH₃ tan nhiều làm áp suất trong bình GIẢM xuống thấp hơn áp suất khí quyển bên ngoài đẩy trứng vào"
       },
       {
         "label": "c",
         "text": "Một học sinh đề xuất thí nghiệm “trứng chui vào bình” bằng cách cho khoảng 200 mL dung dịch ammonia đặc vào bình tam giác rồi tiến hành như hình (c). Đổ một ít nước nóng vào chậu thì nước đá khô thăng hoa nhanh, một lúc sau trứng cũng chui vào bình. Điều này được giải thích là do khi nước đá khô thăng hoa thì tỏa nhiệt làm khí NH<sub>3</sub> tan nhiều hơn, áp suất trong bình giảm làm quả trứng chui vào bình.",
         "ans": false,
-        "trap": "Nước đá khô (CO2 rắn) thăng hoa là quá trình THU nhiệt (làm lạnh bình), không phải tỏa nhiệt"
+        "trap": "Nước đá khô (CO₂ rắn) thăng hoa là quá trình THU nhiệt (làm lạnh bình), không phải tỏa nhiệt"
       },
       {
         "label": "d",
@@ -1170,7 +1170,7 @@
       }
     ],
     "hints": [
-      "Sự hòa tan khí NH3 và sự thăng hoa của nước đá khô (thu nhiệt) làm giảm nhiệt độ và tăng độ tan NH3."
+      "Sự hòa tan khí NH₃ và sự thăng hoa của nước đá khô (thu nhiệt) làm giảm nhiệt độ và tăng độ tan NH₃."
     ],
     "solution": "<b>a) Đúng:</b> NH<sub>3</sub> có tính base yếu làm quỳ tím ẩm hóa xanh; khi đầy bình, khí NH<sub>3</sub> tràn ra miệng bình làm quỳ ẩm đổi màu xanh.<br><b>b) Sai:</b> NH<sub>3</sub> tan rất nhiều trong nước làm lượng khí giảm mạnh ⇒ áp suất trong bình <b>giảm</b> (thấp hơn áp suất khí quyển bên ngoài nên áp suất ngoài đẩy quả trứng vào trong).<br><b>c) Sai:</b> Nước đá khô (CO<sub>2</sub> rắn) thăng hoa là quá trình <b>thu nhiệt</b> (làm lạnh mạnh bình tam giác), khiến độ tan của khí NH<sub>3</sub> tăng và áp suất trong bình giảm.<br><b>d) Đúng:</b> Nước đá làm giảm nhiệt độ, giúp giảm tốc độ phân hủy urea và tăng độ tan của khí NH<sub>3</sub> trong nước nên hạn chế bay hơi gây mùi khai."
   },
@@ -1188,7 +1188,7 @@
         "label": "a",
         "text": "Đối với môi trường, sulfur dioxide gây ra hiện tượng hiệu ứng nhà kính.",
         "ans": false,
-        "trap": "SO2 là nguyên nhân chính gây mưa acid (không phải khí nhà kính chính như CO2, CH4)"
+        "trap": "SO₂ là nguyên nhân chính gây mưa acid (không phải khí nhà kính chính như CO₂, CH4)"
       },
       {
         "label": "b",
@@ -1210,7 +1210,7 @@
       }
     ],
     "hints": [
-      "n_SO2 = 495800 / 24,79 = 20000 mol; V_mưa = 50·10^6 m² × 0,020 m = 10^6 m³ = 10^9 L."
+      "n_SO₂ = 495800 / 24,79 = 20000 mol; V_mưa = 50·10^6 m² × 0,020 m = 10^6 m³ = 10^9 L."
     ],
     "solution": "<b>a) Sai:</b> SO<sub>2</sub> là tác nhân chính gây <b>mưa acid</b> (khí gây hiệu ứng nhà kính chủ yếu là CO<sub>2</sub>, CH<sub>4</sub>, N<sub>2</sub>O...).<br><b>b) Sai:</b> Mưa acid bổ sung H<sup>+</sup> làm <b>giảm pH</b> của đất và nguồn nước.<br><b>c) Đúng:</b> Sử dụng năng lượng tái tạo và nhiên liệu sạch không chứa lưu huỳnh giúp giảm phát thải SO<sub>2</sub>.<br><b>d) Đúng:</b> n<sub>SO<sub>2</sub></sub> = 495,8×10<sup>3</sup> / 24,79 = 20 000 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 20 000 × 80% = 16 000 mol. Thể tích nước mưa V = 50×10<sup>6</sup> m<sup>2</sup> × 0,020 m = 10<sup>6</sup> m<sup>3</sup> = 10<sup>9</sup> L ⇒ C<sub>M</sub> = 16 000 / 10<sup>9</sup> = <b>1,6·10<sup>−5</sup> M</b>."
   },
@@ -1234,11 +1234,11 @@
         "label": "b",
         "text": "NH<sub>3</sub> là một chất khí màu nâu, mùi khai, làm xanh giấy quỳ tím ẩm.",
         "ans": false,
-        "trap": "NH3 là chất khí KHÔNG MÀU (khí màu nâu là NO2)"
+        "trap": "NH₃ là chất khí KHÔNG MÀU (khí màu nâu là NO₂)"
       },
       {
         "label": "c",
-        "text": "Thực hiện phản ứng giữa H<sub>2</sub> và N<sub>2</sub> (tỉ lệ mol tương ứng 4 : 1) trong bình kín có xúc tác, thu được hỗn hợp khí có áp suất bằng 4/5 so với ban đầu (trong cùng điều kiện). Hiệu suất phản ứng là 50%.",
+        "text": "Thực hiện phản ứng giữa H<sub>2</sub> và N<sub>2</sub> (tỉ lệ mol tương ứng 4: 1) trong bình kín có xúc tác, thu được hỗn hợp khí có áp suất bằng 4/5 so với ban đầu (trong cùng điều kiện). Hiệu suất phản ứng là 50%.",
         "ans": true,
         "trap": ""
       },
@@ -1250,7 +1250,7 @@
       }
     ],
     "hints": [
-      "Đặt n_H2 = 4, n_N2 = 1 → tính hiệu suất theo N2 (vì 1/1 < 4/3)."
+      "Đặt n_H₂ = 4, n_N₂ = 1 → tính hiệu suất theo N₂ (vì 1/1 < 4/3)."
     ],
     "solution": "<b>a) Đúng:</b> Δ<sub>r</sub>H°<sub>298</sub> = −92 kJ &lt; 0 nên phản ứng tỏa nhiệt.<br><b>b) Sai:</b> NH<sub>3</sub> là chất khí <b>không màu</b>, mùi khai, nhẹ hơn không khí.<br><b>c) Đúng:</b> Xét 1 mol N<sub>2</sub> và 4 mol H<sub>2</sub> (n<sub>đầu</sub> = 5 mol; hiệu suất tính theo N<sub>2</sub> vì 1/1 &lt; 4/3). Gọi x là số mol N<sub>2</sub> phản ứng ⇒ n<sub>sau</sub> = 5 − 2x. Ta có (5 − 2x)/5 = 4/5 ⇒ x = 0,5 mol ⇒ H = (0,5 / 1)×100% = <b>50%</b>.<br><b>d) Sai:</b> Chiều thuận tỏa nhiệt và giảm số mol khí nên để cân bằng chuyển dịch theo chiều thuận phải <b>giảm nhiệt độ</b> và <b>tăng áp suất</b>."
   },
@@ -1290,7 +1290,7 @@
       }
     ],
     "hints": [
-      "Đặt x (g) là khối lượng acetone trong pha CHCl3, (55 − x) g trong pha nước rồi giải phương trình K = 1,72."
+      "Đặt x (g) là khối lượng acetone trong pha CHCl₃, (55 − x) g trong pha nước rồi giải phương trình K = 1,72."
     ],
     "solution": "<b>a) Đúng:</b> Dùng dung môi lỏng (hexane) tách tinh dầu từ pha lỏng (nước) là chiết lỏng–lỏng.<br><b>b) Đúng:</b> Dùng dung môi lỏng hòa tan dư lượng thuốc bảo vệ thực vật từ mẫu rắn (rau, củ, quả) là chiết lỏng–rắn.<br><b>c) Đúng:</b> Ngâm hoa quả (rắn) với nước đường (lỏng) chiết lấy hương vị, chất màu là chiết lỏng–rắn.<br><b>d) Sai:</b> Gọi x (g) là khối lượng acetone trong pha hữu cơ (CHCl<sub>3</sub>) ⇒ pha nước chứa (55 − x) g.<br>Ta có: [x / (225 + x)] / [(55 − x) / (145 + 55 − x)] = 1,72 ⇔ x(200 − x) = 1,72(55 − x)(225 + x) ⇒ 0,72x<sup>2</sup> + 492,4x − 21285 = 0 ⇒ x ≈ <b>40,79 gam</b> (&lt; 41 gam)."
   },
@@ -1390,19 +1390,19 @@
         "label": "a",
         "text": "Nước bên anode bị điện phân trước so với bên cathode.",
         "ans": false,
-        "trap": "Tổng n(Cl−) = n(NaCl) + n(HCl) + 2n(CuCl2) > n(H+) + 2n(Cu2+) nên nước ở CATHODE điện phân trước"
+        "trap": "Tổng n(Cl−) = n(NaCl) + n(HCl) + 2n(CuCl₂) > n(H⁺) + 2n(Cu²⁺) nên nước ở CATHODE điện phân trước"
       },
       {
         "label": "b",
         "text": "Trong quá trình điện phân, pH của dung dịch giảm dần.",
         "ans": false,
-        "trap": "H+ bị khử dần ở cathode rồi H2O điện phân sinh OH− nên pH tăng dần"
+        "trap": "H⁺ bị khử dần ở cathode rồi H₂O điện phân sinh OH− nên pH tăng dần"
       },
       {
         "label": "c",
         "text": "Khi nước bắt đầu điện phân ở anode thì dừng điện phân, lúc đó hỗn hợp khí thu được gồm ba khí.",
         "ans": false,
-        "trap": "Trước khi nước điện phân ở anode, chỉ thu được 2 khí là Cl2 (anode) và H2 (cathode)"
+        "trap": "Trước khi nước điện phân ở anode, chỉ thu được 2 khí là Cl₂ (anode) và H₂ (cathode)"
       },
       {
         "label": "d",
@@ -1412,7 +1412,7 @@
       }
     ],
     "hints": [
-      "So sánh số mol electron trao đổi của (Cu2+, H+) với Cl− để biết nước bên nào điện phân trước."
+      "So sánh số mol electron trao đổi của (Cu²⁺, H⁺) với Cl− để biết nước bên nào điện phân trước."
     ],
     "solution": "<b>a) Sai:</b> Tổng n<sub>Cl<sup>−</sup></sub> = n<sub>NaCl</sub> + n<sub>HCl</sub> + 2n<sub>CuCl<sub>2</sub></sub> &gt; n<sub>H<sup>+</sup></sub> + 2n<sub>Cu<sup>2+</sup></sub>. Do đó khi Cu<sup>2+</sup> và H<sup>+</sup> bị khử hết ở cathode thì Cl<sup>−</sup> vẫn còn dư ⇒ <b>nước bên cathode bị điện phân trước</b>.<br><b>b) Sai:</b> H<sup>+</sup> bị tiêu thụ dần và sau đó sinh thêm OH<sup>−</sup> nên pH dung dịch <b>tăng dần</b>.<br><b>c) Sai:</b> Khi nước bắt đầu điện phân ở anode thì dừng lại ⇒ chưa tạo khí O<sub>2</sub>, chỉ có <b>2 khí</b> là Cl<sub>2</sub> (anode) và H<sub>2</sub> (cathode).<br><b>d) Đúng:</b> Ban đầu có HCl nên phenolphthalein không màu; sau khi H<sup>+</sup> hết và nước điện phân ở cathode tạo NaOH, dung dịch chuyển môi trường kiềm nên hóa màu hồng."
   },
@@ -1430,7 +1430,7 @@
         "label": "a",
         "text": "Theo thời gian, ở cả hai cách điện phân trên, nồng độ cation Na<sup>+</sup> không thay đổi.",
         "ans": false,
-        "trap": "Số mol Na+ không đổi nhưng khối lượng/thể tích nước giảm dần do điện phân nên nồng độ Na+ tăng lên"
+        "trap": "Số mol Na⁺ không đổi nhưng khối lượng/thể tích nước giảm dần do điện phân nên nồng độ Na⁺ tăng lên"
       },
       {
         "label": "b",
@@ -1452,7 +1452,7 @@
       }
     ],
     "hints": [
-      "Phương trình tổng quát điều chế Javel: NaCl + H2O → NaClO + H2↑; nhớ cộng m_H2 vào m_dd ban đầu."
+      "Phương trình tổng quát điều chế Javel: NaCl + H₂O → NaClO + H₂↑; nhớ cộng m_H₂ vào m_dd ban đầu."
     ],
     "solution": "<b>a) Sai:</b> Số mol Na<sup>+</sup> không đổi nhưng nước bị tiêu thụ trong quá trình điện phân nên nồng độ Na<sup>+</sup> tăng dần.<br><b>b) Đúng:</b> Điện phân có màng ngăn tạo NaOH (pH &gt; 7); không màng ngăn tạo NaClO (ion ClO<sup>−</sup> thủy phân tạo môi trường kiềm, pH &gt; 7), nên pH đều tăng so với NaCl trung tính.<br><b>c) Đúng:</b> Tại anode luôn xảy ra quá trình oxi hóa: 2Cl<sup>−</sup> → Cl<sub>2</sub> + 2e.<br><b>d) Sai:</b> m<sub>dd sau</sub> = 1000 × 1,15 = 1150 g ⇒ n<sub>NaClO</sub> = (1150 × 12,96%) / 74,5 ≈ 2,00 mol; n<sub>NaCl dư</sub> = (1150 × 15,26%) / 58,5 ≈ 3,00 mol. Theo PT tổng quát NaCl + H<sub>2</sub>O → NaClO + H<sub>2</sub>↑ ⇒ n<sub>NaCl bđ</sub> = 2 + 3 = 5,00 mol (m = 292,5 g); n<sub>H<sub>2</sub></sub> = 2,00 mol (m = 4,0 g) ⇒ m<sub>dd bđ</sub> = 1150 + 4 = 1154 g ⇒ C%<sub>NaCl bđ</sub> = (292,5 / 1154)×100% ≈ <b>25,3%</b> (không phải 23,5%)."
   },
@@ -1524,7 +1524,7 @@
         "label": "c",
         "text": "Mỗi lần đến mô, một phân tử hemoglobin có thể đem đến cho mô tối đa 1 phân tử oxygen.",
         "ans": false,
-        "trap": "Mỗi hemoglobin có 4 nhóm heme B nên vận chuyển tối đa 4 phân tử O2"
+        "trap": "Mỗi hemoglobin có 4 nhóm heme B nên vận chuyển tối đa 4 phân tử O₂"
       },
       {
         "label": "d",
@@ -1534,7 +1534,7 @@
       }
     ],
     "hints": [
-      "1 hemoglobin có 4 heme B → gắn tối đa 4 O2; Fe tạo liên kết cho–nhận với 4 nguyên tử N."
+      "1 hemoglobin có 4 heme B → gắn tối đa 4 O₂; Fe tạo liên kết cho–nhận với 4 nguyên tử N."
     ],
     "solution": "<b>a) Đúng:</b> Nguyên tử trung tâm là Fe (kim loại chuyển tiếp nhóm VIIIB).<br><b>b) Sai:</b> Giữa nguyên tử trung tâm Fe và 4 nguyên tử N là <b>liên kết cho – nhận</b> (phối trí), không phải liên kết ion.<br><b>c) Sai:</b> Mỗi phân tử hemoglobin chứa 4 nhóm heme B, mỗi heme B gắn được 1 phân tử O<sub>2</sub> nên 1 phân tử hemoglobin vận chuyển tối đa <b>4 phân tử O<sub>2</sub></b>.<br><b>d) Sai:</b> Cặp electron hóa trị riêng của các nguyên tử N trong vòng porphyrin đã được dùng để tạo liên kết cho–nhận với nguyên tử trung tâm Fe (và tham gia hệ liên hợp vòng)."
   }

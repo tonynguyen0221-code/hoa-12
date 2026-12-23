@@ -7,7 +7,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Một số dạng toán N–S (Dạng 1 – Câu 3)",
-    "stem": "<p>Điều chế NH<sub>3</sub> từ hỗn hợp gồm N<sub>2</sub> và H<sub>2</sub> (tỉ lệ mol tương ứng là 1 : 3). Tỉ khối của hỗn hợp trước so với hỗn hợp sau phản ứng là 0,6. Hiệu suất phản ứng là</p>",
+    "stem": "<p>Điều chế NH<sub>3</sub> từ hỗn hợp gồm N<sub>2</sub> và H<sub>2</sub> (tỉ lệ mol tương ứng là 1: 3). Tỉ khối của hỗn hợp trước so với hỗn hợp sau phản ứng là 0,6. Hiệu suất phản ứng là</p>",
     "options": [
       "75%.",
       "60%.",
@@ -22,7 +22,7 @@
       "Chọn 1 mol N<sub>2</sub> và 3 mol H<sub>2</sub> (n<sub>T</sub> = 4 mol). Theo BTKL: n<sub>S</sub>/n<sub>T</sub> = M̄<sub>T</sub>/M̄<sub>S</sub> = 0,6.",
       "n<sub>N<sub>2</sub> pư</sub> = (n<sub>T</sub> − n<sub>S</sub>)/2."
     ],
-    "solution": "<p>Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 3 mol ⇒ n<sub>T</sub> = 4 mol.<br>Do tỉ lệ đúng hệ số (1 : 3) nên hiệu suất tính theo N<sub>2</sub> hay H<sub>2</sub> đều như nhau.<br>Theo BTKL: n<sub>S</sub>/n<sub>T</sub> = M̄<sub>T</sub>/M̄<sub>S</sub> = 0,6 ⇒ n<sub>S</sub> = 4 × 0,6 = 2,4 mol.<br>n<sub>khí giảm</sub> = 4 − 2,4 = 1,6 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 1,6 / 2 = 0,8 mol.<br>H% = (0,8 / 1) × 100% = <strong>80%</strong> → Chọn <strong>D</strong>.</p>"
+    "solution": "<p>Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 3 mol ⇒ n<sub>T</sub> = 4 mol.<br>Do tỉ lệ đúng hệ số (1: 3) nên hiệu suất tính theo N<sub>2</sub> hay H<sub>2</sub> đều như nhau.<br>Theo BTKL: n<sub>S</sub>/n<sub>T</sub> = M̄<sub>T</sub>/M̄<sub>S</sub> = 0,6 ⇒ n<sub>S</sub> = 4 × 0,6 = 2,4 mol.<br>n<sub>khí giảm</sub> = 4 − 2,4 = 1,6 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 1,6 / 2 = 0,8 mol.<br>H% = (0,8 / 1) × 100% = <strong>80%</strong> → Chọn <strong>D</strong>.</p>"
   },
   {
     "id": "vdc24_q2",
@@ -44,7 +44,7 @@
       "Tính hiệu suất theo H<sub>2</sub> (chất dư) thay vì theo N<sub>2</sub> (chất hết)."
     ],
     "hints": [
-      "M̄<sub>X</sub> = 1,8 × 4 = 7,2 → quy tắc đường chéo tìm tỉ lệ n(N<sub>2</sub>) : n(H<sub>2</sub>) = 1 : 4.",
+      "M̄<sub>X</sub> = 1,8 × 4 = 7,2 → quy tắc đường chéo tìm tỉ lệ n(N<sub>2</sub>): n(H<sub>2</sub>) = 1: 4.",
       "Hiệu suất tính theo N<sub>2</sub> vì 1/1 < 4/3."
     ],
     "solution": "<p>M̄<sub>X</sub> = 1,8 × 4 = 7,2; M̄<sub>Y</sub> = 2 × 4 = 8.<br>Quy tắc đường chéo: n<sub>N<sub>2</sub></sub> / n<sub>H<sub>2</sub></sub> = (7,2 − 2) / (28 − 7,2) = 5,2 / 20,8 = 1/4.<br>Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 4 mol (n<sub>X</sub> = 5 mol). Vì 1/1 < 4/3 nên hiệu suất tính theo N<sub>2</sub>.<br>n<sub>Y</sub> = 5 × (7,2 / 8) = 4,5 mol ⇒ n<sub>giảm</sub> = 0,5 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,25 mol.<br>H% = (0,25 / 1) × 100% = <strong>25%</strong> → Chọn <strong>A</strong>.</p>"
@@ -66,13 +66,13 @@
     ],
     "answer": "D",
     "traps": [
-      "Lấy luôn 8% × 2 = 16% mà quên tỉ lệ mol ban đầu N<sub>2</sub> : H<sub>2</sub> = 1 : 4 (tổng 5 mol)."
+      "Lấy luôn 8% × 2 = 16% mà quên tỉ lệ mol ban đầu N<sub>2</sub>: H<sub>2</sub> = 1: 4 (tổng 5 mol)."
     ],
     "hints": [
       "M̄<sub>X</sub> = 7,2 ⇒ chọn 1 mol N<sub>2</sub> và 4 mol H<sub>2</sub> (tổng 5 mol).",
       "n<sub>giảm</sub> = 5 × 8% = 0,4 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,2 mol."
     ],
-    "solution": "<p>M̄<sub>X</sub> = 3,6 × 2 = 7,2 ⇒ n<sub>N<sub>2</sub></sub> : n<sub>H<sub>2</sub></sub> = 1 : 4. Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 4 mol (n<sub>X</sub> = 5 mol).<br>Số mol khí giảm: n<sub>giảm</sub> = 5 × 8% = 0,4 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,4 / 2 = 0,2 mol.<br>Vì 1/1 < 4/3 nên tính theo N<sub>2</sub>: H% = (0,2 / 1) × 100% = <strong>20%</strong> → Chọn <strong>D</strong>.</p>"
+    "solution": "<p>M̄<sub>X</sub> = 3,6 × 2 = 7,2 ⇒ n<sub>N<sub>2</sub></sub>: n<sub>H<sub>2</sub></sub> = 1: 4. Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 4 mol (n<sub>X</sub> = 5 mol).<br>Số mol khí giảm: n<sub>giảm</sub> = 5 × 8% = 0,4 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,4 / 2 = 0,2 mol.<br>Vì 1/1 < 4/3 nên tính theo N<sub>2</sub>: H% = (0,2 / 1) × 100% = <strong>20%</strong> → Chọn <strong>D</strong>.</p>"
   },
   {
     "id": "vdc24_q4",
@@ -316,10 +316,10 @@
     ],
     "answer": "C",
     "traps": [
-      "Tính hiệu suất 40% theo N<sub>2</sub> thay vì theo H<sub>2</sub> (vì N<sub>2</sub> : H<sub>2</sub> = 2 : 3 nên H<sub>2</sub> thiếu)."
+      "Tính hiệu suất 40% theo N<sub>2</sub> thay vì theo H<sub>2</sub> (vì N<sub>2</sub>: H<sub>2</sub> = 2: 3 nên H<sub>2</sub> thiếu)."
     ],
     "hints": [
-      "Đường chéo: n(N<sub>2</sub>) : n(H<sub>2</sub>) = (12,4 − 2) : (28 − 12,4) = 2 : 3.",
+      "Đường chéo: n(N<sub>2</sub>): n(H<sub>2</sub>) = (12,4 − 2): (28 − 12,4) = 2: 3.",
       "n(H<sub>2</sub> pư) = 3 × 0,4 = 1,2 mol ⇒ n<sub>giảm</sub> = 0,8 mol ⇒ n<sub>Y</sub> = 4,2 mol."
     ],
     "solution": "<p>Quy tắc đường chéo: n<sub>N<sub>2</sub></sub> / n<sub>H<sub>2</sub></sub> = (12,4 − 2)/(28 − 12,4) = 10,4 / 15,6 = 2/3.<br>Chọn 2 mol N<sub>2</sub> và 3 mol H<sub>2</sub> (n<sub>X</sub> = 5 mol). Vì 3/3 < 2/1 nên H = 40% tính theo H<sub>2</sub>.<br>n<sub>H<sub>2</sub> pư</sub> = 3 × 0,4 = 1,2 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,4 mol ⇒ n<sub>giảm</sub> = 0,8 mol.<br>n<sub>Y</sub> = 5 − 0,8 = 4,2 mol ⇒ M̄<sub>Y</sub> = (5 × 12,4) / 4,2 ≈ <strong>14,76</strong> → Chọn <strong>C</strong>.</p>"
@@ -353,7 +353,7 @@
     "level": "Cơ bản",
     "category": "calc",
     "source": "Một số dạng toán N–S (Dạng 1 – Câu 19)",
-    "stem": "Hiện nay người ta sản xuất ammonia bằng cách chuyển hoá có xúc tác một hỗn hợp gồm không khí, hơi nước và khí methane (thành phần chính của khí thiên nhiên). Phản ứng điều chế H₂: CH₄ + 2H2O ⇌ t ⇌ 0, ⇌ xt ⇌ CO₂ + 4H2 (1) Phản ứng loại O₂ để thu N₂: CH₄ + 2O2 — 0t→ CO₂ + 2H2O (2) Phản ứng tổng hợp NH₃: N₂ + 3H2 ⇌ ⇌ 0t ⇌ ,x ⇌ t,p ⇌ 2NH3 (3) Để sản xuất khí ammonia, nếu lấy 841,7 m3 không khí (chứa 21,03% O₂; 78,02% N₂, còn lại là khí hiếm theo thể tích), thì cần phải lấy bao nhiêu m3 khí methane và bao nhiêu m3 hơi nước để có đủ lượng N₂ và H₂ theo tỉ lệ 1 : 3 về thể tích dùng cho phản ứng tổng hợp ammonia. Giả thiết các phản ứng (1), (2) đều xảy ra hoàn toàn và các thể tích khí đo ở cùng điều kiện. DẠNG 2: BÀI TOÁN ĐIỀU CHẾ VÀ TỔNG HỢP CÁC CHẤT LÝ THUYẾT VÀ PHƯƠNG PHÁP GIẢI ♦ Sơ đồ điều chế các chất\n- Điều chế SO₂: S + O₂ —t—o→ SO₂; 4FeS2 + 11O2 —t—o→ 2Fe2O3 + 8SO2; ZnS + O₂ → ZnO + SO₂\n- Điều chế HNO₃: N H 3 — +— O 0 ,t —2 ,x t→ N O — +— O → 2 N O 2 — +— O 2 +— H O—2 → H N O 3\n- Điều chế H₂SO₄: F e S — +— o O ,t— 2 (1 ) → S O — +— O 2 (2 o ,t—) → S O — +— H O— 2 (3 ) → H S O\n- Điều chế phân bón:\n+ Phân amophos: NH₃ + H₃PO₄ → NH4H2PO4 2NH3 + H₃PO₄ → (NH₄)2 HPO4\n+ Phân superphosphate kép: Ca (PO ) + 3H SO →2H PO + 3CaSO 3 4 2 2 4 3 4 4 C a ( P O )\n+ 4 H P O — → 3 C a ( H P O ) ♦ Phương pháp\n- Đối với quá trình điều chế có 1 phản ứng: Viết phương trình, tính theo phương trình.\n- Đối với quá trình trải qua nhiều giai đoạn: Viết sơ đồ và dùng bảo toàn nguyên tố.\n- Công thức tính hiệu suất: H % (c h Ê t p ­ ) = n n p b ® ­ Ç u . 1 0 0 % ; H % (s¶ n p h È m ) = n n lÝ th th u ù y c Õ tÕ th u t(tÝn h ® ­ î c th e o P T ) . 1 0 0 % .\n- Khi đề bài cho H% và yêu cầu tính các đại lượng: Chú ý PHẢI NHÂN – TRÁI CHIA (Chất cần tính nằm ở bên phải mũi tên thì nhân với H%, chất cần tính nằm ở bên trái mũi tên thì chia cho H%) ❖ VÍ DỤ MINH HỌA",
+    "stem": "Hiện nay người ta sản xuất ammonia bằng cách chuyển hoá có xúc tác một hỗn hợp gồm không khí, hơi nước và khí methane (thành phần chính của khí thiên nhiên). Phản ứng điều chế H₂: CH₄ + 2H2O ⇌ t ⇌ 0, ⇌ xt ⇌ CO₂ + 4H2 (1) Phản ứng loại O₂ để thu N₂: CH₄ + 2O2 — 0t→ CO₂ + 2H2O (2) Phản ứng tổng hợp NH₃: N₂ + 3H2 ⇌ ⇌ 0t ⇌ ,x ⇌ t,p ⇌ 2NH3 (3) Để sản xuất khí ammonia, nếu lấy 841,7 m3 không khí (chứa 21,03% O₂; 78,02% N₂, còn lại là khí hiếm theo thể tích), thì cần phải lấy bao nhiêu m3 khí methane và bao nhiêu m3 hơi nước để có đủ lượng N₂ và H₂ theo tỉ lệ 1: 3 về thể tích dùng cho phản ứng tổng hợp ammonia. Giả thiết các phản ứng (1), (2) đều xảy ra hoàn toàn và các thể tích khí đo ở cùng điều kiện. DẠNG 2: BÀI TOÁN ĐIỀU CHẾ VÀ TỔNG HỢP CÁC CHẤT LÝ THUYẾT VÀ PHƯƠNG PHÁP GIẢI ♦ Sơ đồ điều chế các chất\n- Điều chế SO₂: S + O₂ —t—o→ SO₂; 4FeS2 + 11O2 —t—o→ 2Fe2O3 + 8SO2; ZnS + O₂ → ZnO + SO₂\n- Điều chế HNO₃: N H 3 — +— O 0 ,t —2 ,x t→ N O — +— O → 2 N O 2 — +— O 2 +— H O—2 → H N O 3\n- Điều chế H₂SO₄: F e S — +— o O ,t— 2 (1 ) → S O — +— O 2 (2 o ,t—) → S O — +— H O— 2 (3 ) → H S O\n- Điều chế phân bón:\n+ Phân amophos: NH₃ + H₃PO₄ → NH₄H₂PO₄ 2NH3 + H₃PO₄ → (NH₄)2 HPO₄\n+ Phân superphosphate kép: Ca (PO ) + 3H SO →2H PO + 3CaSO 3 4 2 2 4 3 4 4 C a ( P O )\n+ 4 H P O — → 3 C a ( H P O ) ♦ Phương pháp\n- Đối với quá trình điều chế có 1 phản ứng: Viết phương trình, tính theo phương trình.\n- Đối với quá trình trải qua nhiều giai đoạn: Viết sơ đồ và dùng bảo toàn nguyên tố.\n- Công thức tính hiệu suất: H % (c h Ê t p ­ ) = n n p b ® ­ Ç u . 1 0 0 % ; H % (s¶ n p h È m ) = n n lÝ th th u ù y c Õ tÕ th u t(tÝn h ® ­ î c th e o P T ) . 1 0 0 % .\n- Khi đề bài cho H% và yêu cầu tính các đại lượng: Chú ý PHẢI NHÂN – TRÁI CHIA (Chất cần tính nằm ở bên phải mũi tên thì nhân với H%, chất cần tính nằm ở bên trái mũi tên thì chia cho H%) ❖ VÍ DỤ MINH HỌA",
     "answer": "8",
     "tolerance": 0.05,
     "unit": "lít",
@@ -421,10 +421,10 @@
     "tolerance": 0.1,
     "unit": "%",
     "traps": [
-      "Tính hiệu suất theo N<sub>2</sub> (1/3 = 33,3%) thay vì theo H<sub>2</sub> (vì N<sub>2</sub> : H<sub>2</sub> = 3 : 7 nên H<sub>2</sub> thiếu)."
+      "Tính hiệu suất theo N<sub>2</sub> (1/3 = 33,3%) thay vì theo H<sub>2</sub> (vì N<sub>2</sub>: H<sub>2</sub> = 3: 7 nên H<sub>2</sub> thiếu)."
     ],
     "hints": [
-      "M̄<sub>T</sub> = 9,8 ⇒ đường chéo cho n(N<sub>2</sub>) : n(H<sub>2</sub>) = 3 : 7.",
+      "M̄<sub>T</sub> = 9,8 ⇒ đường chéo cho n(N<sub>2</sub>): n(H<sub>2</sub>) = 3: 7.",
       "M̄<sub>S</sub> = 12,25 ⇒ n<sub>S</sub>/n<sub>T</sub> = 9,8/12,25 = 0,8 ⇒ n<sub>giảm</sub> = 2 mol (nếu chọn 10 mol T)."
     ],
     "solution": "<p>M̄<sub>T</sub> = 4,9 × 2 = 9,8; M̄<sub>S</sub> = 6,125 × 2 = 12,25.<br>Đường chéo: n<sub>N<sub>2</sub></sub> / n<sub>H<sub>2</sub></sub> = (9,8 − 2)/(28 − 9,8) = 7,8/18,2 = 3/7.<br>Chọn 3 mol N<sub>2</sub> và 7 mol H<sub>2</sub> (n<sub>T</sub> = 10 mol). Vì 7/3 < 3/1 nên H% tính theo H<sub>2</sub>.<br>n<sub>S</sub> = 10 × (9,8 / 12,25) = 8 mol ⇒ n<sub>giảm</sub> = 2 mol ⇒ n<sub>H<sub>2</sub> pư</sub> = (3/2) × 2 = 3 mol.<br>H% = (3 / 7) × 100% ≈ <strong>42,9%</strong>.</p>"
@@ -436,7 +436,7 @@
     "type": "mcq",
     "level": "VDC",
     "category": "calc",
-    "source": "Hiệu suất tổng hợp NH3, SO3 (Phần B – Câu 16)",
+    "source": "Hiệu suất tổng hợp NH₃, SO₃ (Phần B – Câu 16)",
     "stem": "<p>Urea là loại phân đạm tốt nhất hiện nay. Một nhà máy sản xuất urea với nguyên liệu ban đầu là N<sub>2</sub>, H<sub>2</sub> và CO<sub>2</sub> trải qua hai giai đoạn như sau:</p><ul><li>Giai đoạn tổng hợp NH<sub>3</sub> từ N<sub>2</sub> và H<sub>2</sub> (hiệu suất 40%): N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub></li><li>Giai đoạn điều chế urea từ NH<sub>3</sub> và CO<sub>2</sub> (hiệu suất 45%): 2NH<sub>3</sub> + CO<sub>2</sub> → (NH<sub>2</sub>)<sub>2</sub>CO + H<sub>2</sub>O</li></ul><p>Để sản xuất 1,05 tấn phân urea có độ dinh dưỡng là 46%, cần dùng tối thiểu V m³ (đkc) khí nguyên liệu (N<sub>2</sub>, H<sub>2</sub> và CO<sub>2</sub>). Giá trị gần nhất của V là</p>",
     "options": [
       "8586.",
@@ -543,10 +543,10 @@
     "tolerance": 0.05,
     "unit": "tấn",
     "traps": [
-      "Nhầm tỉ lệ 3 H<sub>2</sub>SO<sub>4</sub> : 3 Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> thay vì 6 H<sub>2</sub>SO<sub>4</sub> : 3 Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> (tức 2 : 1)."
+      "Nhầm tỉ lệ 3 H<sub>2</sub>SO<sub>4</sub>: 3 Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> thay vì 6 H<sub>2</sub>SO<sub>4</sub>: 3 Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> (tức 2: 1)."
     ],
     "hints": [
-      "Nhân PT(1) với 2 rồi cộng PT(2) ⇒ 6H<sub>2</sub>SO<sub>4</sub> → 3Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub>, tức tỉ lệ 2 : 1.",
+      "Nhân PT(1) với 2 rồi cộng PT(2) ⇒ 6H<sub>2</sub>SO<sub>4</sub> → 3Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub>, tức tỉ lệ 2: 1.",
       "m<sub>dd</sub> = m<sub>ct</sub> / (0,8 × 0,7)."
     ],
     "solution": "<p>Cộng 2×PT(1) + PT(2): 6H<sub>2</sub>SO<sub>4</sub> → 3Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 2·n<sub>Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub></sub>.<br>M<sub>Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub></sub> = 234 g/mol.<br>Khối lượng H<sub>2</sub>SO<sub>4</sub> lý thuyết = (1 / 234) × 2 × 98 = 0,8376 tấn.<br>Với H = 80% và C% = 70%: m<sub>dd H<sub>2</sub>SO<sub>4</sub></sub> = 0,8376 / (0,8 × 0,7) ≈ <strong>1,5 tấn</strong>.</p>"
@@ -601,7 +601,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Một số dạng toán N–S (Dạng 2 – Câu 12)",
-    "stem": "Khi đốt cháy các hợp chất hữu cơ có chứa sulfur thì thu được sản phẩm cháy có chứa khí sulfur dioxide. Lượng khí SO₂ này có thể được xác định bằng phản ứng với hydrogen peroxide: H2O2 + SO₂ → H₂SO₄. Sau đó, H₂SO₄ được chuẩn độ với dung dịch NaOH: H₂SO₄ + 2NaOH → Na₂SO₄ + H₂O. Nếu đốt cháy hoàn toàn 1,302 gam mẫu than, sau đó dẫn sản phẩm cháy qua dung dịch hydrogen peroxide. Kết thúc phản ứng, lấy dung dịch thu được đem chuẩn độ, kết quả thấy vừa hết 28,44 mL dung dịch NaOH 0,1M. Tính % khối lượng sulfur có trong mẫu than. Kết quả làm tròn đến hàng phần mười. DẠNG 3: BÀI TOÁN VỀ PHẢN ỨNG TRAO ĐỔI ION TRONG DUNG DỊCH LÝ THUYẾT VÀ PHƯƠNG PHÁP GIẢI ♦ Điều kiện để phản ứng trao đổi ion xảy ra\n+ Phản ứng tạo kết tủa: Ba2+ + SO42- → BaSO₄↓ Mg2+ + 2OH- → Mg(OH)₂↓ Ag+ + Cl- → AgCl↓ Fe2+ + 2OH- → Fe(OH)₂↓ Ca2+ + CO32- → CaCO₃↓ Fe3+ + 3OH- → Fe(OH)₃↓\n+ Phản ứng tạo khí: NH₄+ + OH- → NH₃↑ + H₂O CO32- + 2H+ → CO₂↑ + H₂O HCO₃- + H+ → CO₂↑ + H₂O\n+ Phản ứng tạo chất điện li yếu: H+ + F- → HF PO43- + 3H+ → H₃PO₄ ♦ Phương pháp\n- Viết phương trình, tính theo phương trình.\n- Sử dụng định luật bảo toàn điện tích: n ® tÝc h (+ ) = n ® tÝc h (-) (mol điện tích = số mol x điện tích)\n- Bảo toàn khối lượng: mmuối = m io n\n- Đối với bài toán cốc cân thăng bằng dùng BTKL: mcốc tăng = mban đầu - mkhí ❖ BÀI TẬP TỰ LUYỆN",
+    "stem": "Khi đốt cháy các hợp chất hữu cơ có chứa sulfur thì thu được sản phẩm cháy có chứa khí sulfur dioxide. Lượng khí SO₂ này có thể được xác định bằng phản ứng với hydrogen peroxide: H₂O₂ + SO₂ → H₂SO₄. Sau đó, H₂SO₄ được chuẩn độ với dung dịch NaOH: H₂SO₄ + 2NaOH → Na₂SO₄ + H₂O. Nếu đốt cháy hoàn toàn 1,302 gam mẫu than, sau đó dẫn sản phẩm cháy qua dung dịch hydrogen peroxide. Kết thúc phản ứng, lấy dung dịch thu được đem chuẩn độ, kết quả thấy vừa hết 28,44 mL dung dịch NaOH 0,1M. Tính % khối lượng sulfur có trong mẫu than. Kết quả làm tròn đến hàng phần mười. DẠNG 3: BÀI TOÁN VỀ PHẢN ỨNG TRAO ĐỔI ION TRONG DUNG DỊCH LÝ THUYẾT VÀ PHƯƠNG PHÁP GIẢI ♦ Điều kiện để phản ứng trao đổi ion xảy ra\n+ Phản ứng tạo kết tủa: Ba²⁺ + SO₄²⁻ → BaSO₄↓ Mg²⁺ + 2OH- → Mg(OH)₂↓ Ag⁺ + Cl⁻ → AgCl↓ Fe²⁺ + 2OH- → Fe(OH)₂↓ Ca²⁺ + CO₃²⁻ → CaCO₃↓ Fe³⁺ + 3OH- → Fe(OH)₃↓\n+ Phản ứng tạo khí: NH₄⁺ + OH⁻ → NH₃↑ + H₂O CO₃²⁻ + 2H+ → CO₂↑ + H₂O HCO₃⁻ + H⁺ → CO₂↑ + H₂O\n+ Phản ứng tạo chất điện li yếu: H⁺ + F⁻ → HF PO₄³⁻ + 3H+ → H₃PO₄ ♦ Phương pháp\n- Viết phương trình, tính theo phương trình.\n- Sử dụng định luật bảo toàn điện tích: n ® tÝc h (+ ) = n ® tÝc h (-) (mol điện tích = số mol x điện tích)\n- Bảo toàn khối lượng: mmuối = m io n\n- Đối với bài toán cốc cân thăng bằng dùng BTKL: mcốc tăng = mban đầu - mkhí ❖ BÀI TẬP TỰ LUYỆN",
     "answer": "3,5",
     "tolerance": 0.1,
     "unit": "%",

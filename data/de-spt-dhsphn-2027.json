@@ -7,7 +7,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Để xác định hàm lượng sắt trong một mẫu khoáng vật, bằng phương pháp xử lí mẫu thích hợp người ta chuyển toàn bộ lượng sắt về dạng ion Fe2+ trong dung dịch sulfuric acid loãng dư, thu được dung dịch X. Tiến hành chuẩn độ Fe2+ bằng dung dịch thuốc tím KMnO₄ 0,04 M chứa trong burette. Phát biểu nào sau đây đúng về thực nghiệm chuẩn độ này?",
+    "stem": "Để xác định hàm lượng sắt trong một mẫu khoáng vật, bằng phương pháp xử lí mẫu thích hợp người ta chuyển toàn bộ lượng sắt về dạng ion Fe²⁺ trong dung dịch sulfuric acid loãng dư, thu được dung dịch X. Tiến hành chuẩn độ Fe²⁺ bằng dung dịch thuốc tím KMnO₄ 0,04 M chứa trong burette. Phát biểu nào sau đây đúng về thực nghiệm chuẩn độ này?",
     "options": [
       "A. Cần phải thêm một chất chỉ thị màu hữu cơ phù hợp vào bình tam giác để xác định điểm tương đương.",
       "B. Tại thời điểm kết thúc chuẩn độ, màu của dung dịch trong bình tam giác đột ngột chuyển từ hồng sang không màu.",
@@ -16,7 +16,7 @@
     ],
     "answer": "C",
     "hints": [
-      "KMnO4 tự làm chất chỉ thị (không màu → hồng nhạt bền)."
+      "KMnO₄ tự làm chất chỉ thị (không màu → hồng nhạt bền)."
     ],
     "solution": "KMnO<sub>4</sub> đóng vai trò dung dịch chuẩn tự chỉ thị, được nhỏ từ từ từ burette xuống bình tam giác chứa Fe<sup>2+</sup> đến khi xuất hiện màu hồng nhạt bền → chọn <b>C</b>."
   },
@@ -58,7 +58,7 @@
     ],
     "answer": "C",
     "hints": [
-      "Ái lực của CO với Fe2+ trong hemoglobin cao gấp ~200 lần O2."
+      "Ái lực của CO với Fe²⁺ trong hemoglobin cao gấp ~200 lần O₂."
     ],
     "solution": "Phối tử CO tạo phức với Fe<sup>2+</sup> bền vững hơn rất nhiều so với O<sub>2</sub>, chiếm chỗ vận chuyển O<sub>2</sub> → chọn <b>C</b>."
   },
@@ -142,7 +142,7 @@
     ],
     "answer": "A",
     "hints": [
-      "Al(OH)3 lưỡng tính tan trong dung dịch Ca(OH)2 dư."
+      "Al(OH)₃ lưỡng tính tan trong dung dịch Ca(OH)₂ dư."
     ],
     "solution": "Al(OH)<sub>3</sub> tan trong kiềm dư tạo [Al(OH)<sub>4</sub>]<sup>−</sup>; chất rắn còn lại là <b>Fe(OH)<sub>3</sub> và Cu(OH)<sub>2</sub></b> → chọn <b>A</b>."
   },
@@ -163,7 +163,7 @@
     ],
     "answer": "C",
     "hints": [
-      "Phối tử H2O cho cặp electron chưa liên kết trên nguyên tử O vào orbital trống của Cu2+."
+      "Phối tử H₂O cho cặp electron chưa liên kết trên nguyên tử O vào orbital trống của Cu²⁺."
     ],
     "solution": "Liên kết phối trí hình thành do nguyên tử <b>O trong H<sub>2</sub>O cho cặp electron chưa liên kết</b> vào orbital trống của Cu<sup>2+</sup> → chọn <b>C</b>."
   },
@@ -184,7 +184,7 @@
     ],
     "answer": "B",
     "hints": [
-      "Độ dinh dưỡng của đạm (%N), lân (%P2O5), kali (%K2O)."
+      "Độ dinh dưỡng của đạm (%N), lân (%P₂O₅), kali (%K₂O)."
     ],
     "solution": "Chỉ số NPK thể hiện lần lượt <b>%N nguyên tố, %P<sub>2</sub>O<sub>5</sub> và %K<sub>2</sub>O</b> → chọn <b>B</b>."
   },
@@ -205,7 +205,7 @@
     ],
     "answer": "C",
     "hints": [
-      "CO2 không duy trì sự cháy và nặng hơn không khí nên cách li chất cháy khỏi O2."
+      "CO₂ không duy trì sự cháy và nặng hơn không khí nên cách li chất cháy khỏi O₂."
     ],
     "solution": "CO<sub>2</sub> nặng hơn không khí và không duy trì sự cháy, phủ kín bề mặt vật cháy để <b>ngăn cách với oxygen</b> → chọn <b>C</b>."
   },
@@ -218,7 +218,7 @@
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
     "image": "images/spt_q11.webp",
-    "stem": "Trong một dự án khoa học, một nhóm học sinh tiến hành tách biệt được hợp chất hữu cơ X có mùi thơm dịu nhẹ từ quả kiwi vàng (Actinidia chinensis) theo các bước sau:\nBước 1: Xay quả kiwi vàng, đun nóng hỗn hợp sau khi xay rồi dẫn các chất hữu cơ bay hơi qua ống sinh hàn, thu được một hỗn hợp chất lỏng.\nBước 2: Tách biệt hợp chất X khỏi hỗn hợp chất lỏng ở trên bằng phương pháp sắc kí.\nBước 3: Gửi mẫu hợp chất X đi phân tích nguyên tố, kết quả cho thấy X có thành phần gồm C, H, O với tỉ lệ khối lượng mC : mH : mO = 6 : 1 : 4. Sau bước 3, nhóm học sinh đưa ra nhận định X là ester tạo bởi acetic acid và ethyl alcohol. Đề minh họa SPT-Đại học sư phạm Hà Nội 2026-2027 Trang 3\nBước 4: Gửi mẫu chất X đi đo phổ hồng ngoại và phổ khối lượng, thu được kết quả sau:\nTrên phổ khối lượng, giá trị m/z = 29 và 57 lần lượt ứng với mảnh ion [C₂H₅]+ và [C2H5CO]+. Chọn nhận xét không đúng:",
+    "stem": "Trong một dự án khoa học, một nhóm học sinh tiến hành tách biệt được hợp chất hữu cơ X có mùi thơm dịu nhẹ từ quả kiwi vàng (Actinidia chinensis) theo các bước sau:\nBước 1: Xay quả kiwi vàng, đun nóng hỗn hợp sau khi xay rồi dẫn các chất hữu cơ bay hơi qua ống sinh hàn, thu được một hỗn hợp chất lỏng.\nBước 2: Tách biệt hợp chất X khỏi hỗn hợp chất lỏng ở trên bằng phương pháp sắc kí.\nBước 3: Gửi mẫu hợp chất X đi phân tích nguyên tố, kết quả cho thấy X có thành phần gồm C, H, O với tỉ lệ khối lượng mC: mH: mO = 6: 1: 4. Sau bước 3, nhóm học sinh đưa ra nhận định X là ester tạo bởi acetic acid và ethyl alcohol. Đề minh họa SPT-Đại học sư phạm Hà Nội 2026-2027 Trang 3\nBước 4: Gửi mẫu chất X đi đo phổ hồng ngoại và phổ khối lượng, thu được kết quả sau:\nTrên phổ khối lượng, giá trị m/z = 29 và 57 lần lượt ứng với mảnh ion [C₂H₅]+ và [C₂H₅CO]+. Chọn nhận xét không đúng:",
     "options": [
       "A. Tổng số nguyên tử trong một phân tử X là 14.",
       "B. X dễ bay hơi và tan kém trong nước.",
@@ -227,9 +227,9 @@
     ],
     "answer": "D",
     "hints": [
-      "Mảnh [C2H5CO]+ (m/z = 57) chứng tỏ X là C2H5COOCH3 (methyl propionate), không phải ethyl acetate!"
+      "Mảnh [C₂H₅CO]+ (m/z = 57) chứng tỏ X là C₂H₅COOCH₃ (methyl propionate), không phải ethyl acetate!"
     ],
-    "solution": "Từ m<sub>C</sub> : m<sub>H</sub> : m<sub>O</sub> = 6 : 1 : 4 và M = 88 ⇒ CTPT là C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> (14 nguyên tử). Phổ MS có mảnh [C<sub>2</sub>H<sub>5</sub>CO]<sup>+</sup> (m/z = 57) chứng tỏ X là <b>methyl propionate</b> (C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>), bác bỏ nhận định ethyl acetate ở bước 3 → chọn <b>D</b>."
+    "solution": "Từ m<sub>C</sub>: m<sub>H</sub>: m<sub>O</sub> = 6: 1: 4 và M = 88 ⇒ CTPT là C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> (14 nguyên tử). Phổ MS có mảnh [C<sub>2</sub>H<sub>5</sub>CO]<sup>+</sup> (m/z = 57) chứng tỏ X là <b>methyl propionate</b> (C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>), bác bỏ nhận định ethyl acetate ở bước 3 → chọn <b>D</b>."
   },
   {
     "id": "spt_q12",
@@ -239,7 +239,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Một pentapeptide mạch hở X được cấu tạo từ các đơn vị glycine (Gly), alanine (Ala) và valine (Val) theo tỉ lệ số mắt xích tương ứng trong phân tử là Gly : Ala : Val = 2 : 1 : 2. Tiến hành thủy phân hoàn toàn m gam X bằng dung dịch NaOH vừa đủ, sau khi phản ứng kết thúc thu được hỗn hợp sản phẩm chứa muối của alanine, valine và 0,20 mol muối của glycine. Số mol NaOH đã tham gia phản ứng thủy phân lượng peptide trên là",
+    "stem": "Một pentapeptide mạch hở X được cấu tạo từ các đơn vị glycine (Gly), alanine (Ala) và valine (Val) theo tỉ lệ số mắt xích tương ứng trong phân tử là Gly: Ala: Val = 2: 1: 2. Tiến hành thủy phân hoàn toàn m gam X bằng dung dịch NaOH vừa đủ, sau khi phản ứng kết thúc thu được hỗn hợp sản phẩm chứa muối của alanine, valine và 0,20 mol muối của glycine. Số mol NaOH đã tham gia phản ứng thủy phân lượng peptide trên là",
     "options": [
       "A. 0,20.",
       "B. 0,50.",
@@ -269,7 +269,7 @@
     ],
     "answer": "D",
     "hints": [
-      "Cathode khử Cu2+; anode oxi hóa H2O vì NO3− không bị điện phân."
+      "Cathode khử Cu²⁺; anode oxi hóa H₂O vì NO₃− không bị điện phân."
     ],
     "solution": "Tại cathode xảy ra sự khử ion <b>Cu<sup>2+</sup></b>; tại anode xảy ra sự oxi hóa <b>H<sub>2</sub>O</b> → chọn <b>D</b>."
   },
@@ -281,7 +281,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Điện phân 500 mL dung dịch CuSO₄ bằng dòng điện một chiều cường độ không đổi I = 5,0 A (hiệu suất dòng điện đạt 100%) với điện cực trơ. Sau thời gian t giây, ion Cu2+ vừa bị điện phân hết, thu được dung dịch X và kim loại Cu bám ở cathode. Cho bột sắt (iron) dư vào dung dịch X, sau phản ứng thu được 1,2395 lít khí H₂ (đkc). Biết ne = I·t/F (F là hằng số Faraday, F = 96500, ne là số mol electron trao đổi, I là cường độ dòng điện tính bằng ampere, t là thời gian điện phân tính bằng giây). Giá trị của t là",
+    "stem": "Điện phân 500 mL dung dịch CuSO₄ bằng dòng điện một chiều cường độ không đổi I = 5,0 A (hiệu suất dòng điện đạt 100%) với điện cực trơ. Sau thời gian t giây, ion Cu²⁺ vừa bị điện phân hết, thu được dung dịch X và kim loại Cu bám ở cathode. Cho bột sắt (iron) dư vào dung dịch X, sau phản ứng thu được 1,2395 lít khí H₂ (đkc). Biết ne = I·t/F (F là hằng số Faraday, F = 96500, ne là số mol electron trao đổi, I là cường độ dòng điện tính bằng ampere, t là thời gian điện phân tính bằng giây). Giá trị của t là",
     "options": [
       "A. 3860.",
       "B. 2000.",
@@ -290,7 +290,7 @@
     ],
     "answer": "D",
     "hints": [
-      "Dung dịch X là H2SO4; n_e = n_H+ = 2·n_H2 = 0,10 mol."
+      "Dung dịch X là H₂SO₄; n_e = n_H⁺ = 2·n_H₂ = 0,10 mol."
     ],
     "solution": "n<sub>H<sub>2</sub></sub> = 1,2395 / 24,79 = 0,05 mol ⇒ n<sub>H<sup>+</sup></sub> = 0,10 mol = n<sub>e</sub>.<br>t = n<sub>e</sub>·F / I = (0,10 × 96500) / 5,0 = <b>1930 giây</b> → chọn <b>D</b>."
   },
@@ -302,7 +302,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Một pin điện hóa được thiết lập ở điều kiện chuẩn từ hai cặp oxi hóa – khử: Zn2+/Zn (E° = –0,76 V) và Cu2+/Cu (E° = +0,34 V). Khi pin hoạt động ổn định sinh ra dòng điện, phát biểu nào sau đây đúng về bản chất xảy ra tại các điện cực?",
+    "stem": "Một pin điện hóa được thiết lập ở điều kiện chuẩn từ hai cặp oxi hóa – khử: Zn²⁺/Zn (E° = –0,76 V) và Cu²⁺/Cu (E° = +0,34 V). Khi pin hoạt động ổn định sinh ra dòng điện, phát biểu nào sau đây đúng về bản chất xảy ra tại các điện cực?",
     "options": [
       "A. Tại cực dương (cathode), nguyên tử Cu bị oxi hóa làm thanh đồng tăng khối lượng.",
       "B. Tại cực âm (anode), ion Cu<sup>2+</sup> bị oxi hóa giải phóng kim loại Cu bám vào điện cực.",
@@ -417,7 +417,7 @@
     ],
     "answer": "B",
     "hints": [
-      "E là ethyl acetate (CH3COOC2H5), Y là ethanol; điều chế ester cần acid nguyên chất, alcohol khan và H2SO4 đặc."
+      "E là ethyl acetate (CH₃COOC₂H₅), Y là ethanol; điều chế ester cần acid nguyên chất, alcohol khan và H₂SO₄ đặc."
     ],
     "solution": "E là CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>, X là CH<sub>3</sub>COOH, Y là C<sub>2</sub>H<sub>5</sub>OH. Điều chế ethyl acetate cần dùng acetic acid nguyên chất, ethanol nồng độ cao và xúc tác H<sub>2</sub>SO<sub>4</sub> đặc — <b>không</b> dùng giấm ăn và dung dịch loãng của Y vì nước dư làm cân bằng chuyển dịch theo chiều nghịch → chọn <b>B</b>."
   },
@@ -430,7 +430,7 @@
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
     "image": "images/spt_tf21.webp",
-    "stem": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống, aspirin bị thủy phân trong cơ thể tạo thành salicylic acid, chất này làm ức chế quá trình sinh tổng hợp prostaglandin (chất gây đau, sốt và viêm khi nồng độ trong máu cao hơn mức bình thường). Trong môi trường acid, aspirin bị thủy phân theo phản ứng:\nMột nhóm học sinh muốn tìm hiểu sự biến đổi nồng độ aspirin theo thời gian. Nhóm chuẩn bị các mẫu phản ứng có cùng thể tích, cùng nồng độ aspirin ban đầu là 0,100 mol/L và cùng nồng độ H+. Tất cả các mẫu được duy trì nhiệt độ ở 37° C. Tại mỗi thời điểm khảo sát, nhóm sử dụng cùng một phương pháp phân tích để xác định nồng độ aspirin còn lại trong mẫu. Kết quả xác định nồng độ aspirin theo thời gian được thể hiện ở bảng dưới đây:\nThời gian (phút) 0 15 30 45 60 75 90 120 150 180 Nồng độ aspirin (mol/L) 0,100 0,085 0,072 0,060 0,051 0,044 0,039 0,034 0,032 0,032",
+    "stem": "Aspirin được sử dụng làm thuốc giảm đau, hạ sốt. Sau khi uống, aspirin bị thủy phân trong cơ thể tạo thành salicylic acid, chất này làm ức chế quá trình sinh tổng hợp prostaglandin (chất gây đau, sốt và viêm khi nồng độ trong máu cao hơn mức bình thường). Trong môi trường acid, aspirin bị thủy phân theo phản ứng:\nMột nhóm học sinh muốn tìm hiểu sự biến đổi nồng độ aspirin theo thời gian. Nhóm chuẩn bị các mẫu phản ứng có cùng thể tích, cùng nồng độ aspirin ban đầu là 0,100 mol/L và cùng nồng độ H⁺. Tất cả các mẫu được duy trì nhiệt độ ở 37° C. Tại mỗi thời điểm khảo sát, nhóm sử dụng cùng một phương pháp phân tích để xác định nồng độ aspirin còn lại trong mẫu. Kết quả xác định nồng độ aspirin theo thời gian được thể hiện ở bảng dưới đây:\nThời gian (phút) 0 15 30 45 60 75 90 120 150 180 Nồng độ aspirin (mol/L) 0,100 0,085 0,072 0,060 0,051 0,044 0,039 0,034 0,032 0,032",
     "statements": [
       {
         "label": "a",
@@ -530,7 +530,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Anethole có thành phần phần trăm các nguyên tố: 81,08% C; 8,11% H; 10,81% O. Trên phổ khối lượng của anethole có pic ion phân tử M+ bằng 148. Cho biết:\n– Cho anethole tác dụng với dung dịch KMnO₄ loãng, thu được chất hữu cơ có chứa nhóm –CH(OH)–CH(OH)–. – Cho anethole tác dụng với dung dịch KMnO₄ đun nóng, sau đó acid hóa sản phẩm, thu được một dẫn xuất của benzoic acid có gắn nhóm CH3O– ở vị trí para. Số đồng phân hình học của anethole là x, số liên kết Cno–H trong phân tử anethole là y. Xác định số xy gồm hai chữ số.",
+    "stem": "Anethole có thành phần phần trăm các nguyên tố: 81,08% C; 8,11% H; 10,81% O. Trên phổ khối lượng của anethole có pic ion phân tử M+ bằng 148. Cho biết:\n– Cho anethole tác dụng với dung dịch KMnO₄ loãng, thu được chất hữu cơ có chứa nhóm –CH(OH)–CH(OH)–. – Cho anethole tác dụng với dung dịch KMnO₄ đun nóng, sau đó acid hóa sản phẩm, thu được một dẫn xuất của benzoic acid có gắn nhóm CH₃O– ở vị trí para. Số đồng phân hình học của anethole là x, số liên kết Cno–H trong phân tử anethole là y. Xác định số xy gồm hai chữ số.",
     "answer": "26",
     "tolerance": 0,
     "unit": "",
@@ -538,7 +538,7 @@
       "Chỉ đếm liên kết C_no–H ở 2 nhóm –CH3 (không đếm H vòng benzene hay H nối đôi C=C)"
     ],
     "hints": [
-      "Anethole là p-CH3O–C6H4–CH=CH–CH3."
+      "Anethole là p-CH₃O–C₆H₄–CH=CH–CH3."
     ],
     "solution": "CTPT anethole là C<sub>10</sub>H<sub>12</sub>O, cấu tạo là <b>p-CH<sub>3</sub>O–C<sub>6</sub>H<sub>4</sub>–CH=CH–CH<sub>3</sub></b>.<br>• Có 1 nối đôi –CH=CH– khác nhóm thế mỗi đầu ⇒ x = <b>2</b> đồng phân hình học (cis, trans).<br>• Các nguyên tử C no (sp<sup>3</sup>) là hai nhóm –CH<sub>3</sub> (trong –OCH<sub>3</sub> và –CH=CH–CH<sub>3</sub>) ⇒ y = 3 + 3 = <b>6</b> liên kết C<sub>no</sub>–H.<br>Số <i>xy</i> là <b>26</b>."
   },
@@ -551,7 +551,7 @@
     "category": "theory",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
     "image": "images/spt_sa25.webp",
-    "stem": "DHA là viết tắt của docosahexaenoic acid, là một loại acid béo không no cần thiết mà cơ thể không tự tổng hợp được nên phải đưa vào từ nguồn thực phẩm như dầu cá. Công thức hóa học của DHA như sau:\nCho các phát biểu sau về DHA:\n(a) DHA thuộc loại acid béo omega-3. (b) DHA có công thức phân tử là C22H32O2. (c) Trong phân tử DHA có 6 liên kết π. (d) Trong một phân tử DHA có 9 nhóm methylene (–CH₂–). (e) Khi để lâu ngày trong không khí, DHA bị oxi hóa chậm ở các liên kết C=C. Số phát biểu đúng là bao nhiêu? Đề minh họa SPT-Đại học sư phạm Hà Nội 2026-2027 Trang 7",
+    "stem": "DHA là viết tắt của docosahexaenoic acid, là một loại acid béo không no cần thiết mà cơ thể không tự tổng hợp được nên phải đưa vào từ nguồn thực phẩm như dầu cá. Công thức hóa học của DHA như sau:\nCho các phát biểu sau về DHA:\n(a) DHA thuộc loại acid béo omega-3. (b) DHA có công thức phân tử là C₂₂H₃₂O₂. (c) Trong phân tử DHA có 6 liên kết π. (d) Trong một phân tử DHA có 9 nhóm methylene (–CH₂–). (e) Khi để lâu ngày trong không khí, DHA bị oxi hóa chậm ở các liên kết C=C. Số phát biểu đúng là bao nhiêu? Đề minh họa SPT-Đại học sư phạm Hà Nội 2026-2027 Trang 7",
     "answer": "3",
     "tolerance": 0,
     "unit": "phát biểu",
@@ -579,7 +579,7 @@
       "Giữ dấu âm (−) và nhân đôi phản ứng (2)"
     ],
     "hints": [
-      "(1) + 2×(2) − (3) ra phương trình tạo thành Ca(NO3)2(s) từ các đơn chất."
+      "(1) + 2×(2) − (3) ra phương trình tạo thành Ca(NO₃)₂(s) từ các đơn chất."
     ],
     "solution": "Δ<sub>f</sub>H°<sub>298</sub>(Ca(NO<sub>3</sub>)<sub>2</sub>) = Δ<sub>r</sub>H°(1) + 2·Δ<sub>r</sub>H°(2) − Δ<sub>r</sub>H°(3) = −634,9 + 2×33,1 − 369,5 = −938,2 ≈ <b>−938 kJ·mol<sup>−1</sup></b>."
   },
@@ -596,10 +596,10 @@
     "tolerance": 0,
     "unit": "phản ứng",
     "traps": [
-      "Phản ứng (1) là NH4+ cho H+, OH− nhận H+; chỉ phản ứng (2) NH3 nhận H+ từ HCl"
+      "Phản ứng (1) là NH₄⁺ cho H⁺, OH− nhận H⁺; chỉ phản ứng (2) NH₃ nhận H⁺ từ HCl"
     ],
     "hints": [
-      "Viết 3 phương trình: (1) NH4+ + OH− → NH3 + H2O; (2) NH3 + H+ → NH4+; (3) H+ + OH− → H2O."
+      "Viết 3 phương trình: (1) NH₄⁺ + OH− → NH₃ + H₂O; (2) NH₃ + H⁺ → NH₄⁺; (3) H⁺ + OH− → H₂O."
     ],
     "solution": "Chỉ có <b>1 phản ứng</b> là phản ứng (2): NH<sub>3</sub> + H<sup>+</sup> → NH<sub>4</sub><sup>+</sup> (NH<sub>3</sub> nhận proton H<sup>+</sup> thể hiện tính base Brønsted – Lowry)."
   },
@@ -616,7 +616,7 @@
     "tolerance": 0.1,
     "unit": "%",
     "traps": [
-      "n_N = n_NH3 = n_HCl bđ − n_NaOH"
+      "n_N = n_NH₃ = n_HCl bđ − n_NaOH"
     ],
     "hints": [
       "n_N = (400 − 221,43)×10−3 × 0,1000 = 0,017857 mol."
@@ -656,7 +656,7 @@
     "tolerance": 0.01,
     "unit": "gam",
     "traps": [
-      "Melamine C3H6N6 (M = 126) chứa 84/126 = 2/3 khối lượng là N"
+      "Melamine C₃H₆N₆ (M = 126) chứa 84/126 = 2/3 khối lượng là N"
     ],
     "hints": [
       "m_N = 3,1875 / 6,38 g → m_melamine = m_N / (84/126)."

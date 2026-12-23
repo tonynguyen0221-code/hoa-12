@@ -15,10 +15,10 @@
       "Quên rằng 2 kg H<sub>2</sub>O trong dung dịch H<sub>2</sub>SO<sub>4</sub> 98% sẽ phản ứng với SO<sub>3</sub> tạo thêm H<sub>2</sub>SO<sub>4</sub> trước khi tạo oleum"
     ],
     "hints": [
-      "Tính khối lượng H<sub>2</sub>O trong 100 kg dung dịch 98%: 2 kg → n<sub>H2O</sub> = 2000/18 mol.",
-      "m<sub>SO3 dư trong Z</sub> = 30000 − (2000/18)×80 (g); tổng khối lượng Z = 130 kg."
+      "Tính khối lượng H<sub>2</sub>O trong 100 kg dung dịch 98%: 2 kg → n<sub>H₂O</sub> = 2000/18 mol.",
+      "m<sub>SO₃ dư trong Z</sub> = 30000 − (2000/18)×80 (g); tổng khối lượng Z = 130 kg."
     ],
-    "solution": "Trong 100 kg dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 98 kg H<sub>2</sub>SO<sub>4</sub> và 2 kg H<sub>2</sub>O.<br>• Phản ứng: SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub>.<br>• n<sub>SO3 phản ứng</sub> = n<sub>H2O</sub> = 2/18 = 1/9 (kmol) ⇒ m<sub>SO3 phản ứng</sub> = (1/9)×80 = 80/9 ≈ 8,889 kg.<br>• Khối lượng SO<sub>3</sub> còn lại trong oleum Z: m<sub>SO3 dư</sub> = 30 − 80/9 = 190/9 ≈ 21,111 kg.<br>• Khối lượng oleum Z = 100 + 30 = 130 kg.<br>• %m<sub>SO3</sub> = (190/9) / 130 × 100% = 16,239% ≈ <b>16,2%</b>."
+    "solution": "Trong 100 kg dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 98 kg H<sub>2</sub>SO<sub>4</sub> và 2 kg H<sub>2</sub>O.<br>• Phản ứng: SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub>.<br>• n<sub>SO₃ phản ứng</sub> = n<sub>H₂O</sub> = 2/18 = 1/9 (kmol) ⇒ m<sub>SO₃ phản ứng</sub> = (1/9)×80 = 80/9 ≈ 8,889 kg.<br>• Khối lượng SO<sub>3</sub> còn lại trong oleum Z: m<sub>SO₃ dư</sub> = 30 − 80/9 = 190/9 ≈ 21,111 kg.<br>• Khối lượng oleum Z = 100 + 30 = 130 kg.<br>• %m<sub>SO₃</sub> = (190/9) / 130 × 100% = 16,239% ≈ <b>16,2%</b>."
   },
   {
     "id": "vdc01_q2",
@@ -36,10 +36,10 @@
       "Không bảo toàn H khi tính từ dung dịch H<sub>2</sub>SO<sub>4</sub> 98% (cả H<sub>2</sub>SO<sub>4</sub> và H<sub>2</sub>O đều chuyển thành H<sub>2</sub>SO<sub>4</sub> trong oleum)"
     ],
     "hints": [
-      "Tính V<sub>tb</sub> = (11,7 + 11,8 + 11,7)/3 = 11,733 mL ⇒ n<sub>H2SO4</sub> trong 1000 mL X.",
-      "Trong 5,0 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>: 98x + 80y = 5,0 và x + y = n<sub>H2SO4(X)</sub>. Bảo toàn nguyên tố H để tìm m tấn dung dịch 98%."
+      "Tính V<sub>tb</sub> = (11,7 + 11,8 + 11,7)/3 = 11,733 mL ⇒ n<sub>H₂SO₄</sub> trong 1000 mL X.",
+      "Trong 5,0 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>: 98x + 80y = 5,0 và x + y = n<sub>H₂SO₄(X)</sub>. Bảo toàn nguyên tố H để tìm m tấn dung dịch 98%."
     ],
-    "solution": "• V<sub>NaOH trung bình</sub> = (11,7 + 11,8 + 11,7)/3 = 35,2/3 (mL).<br>• Trong 10,0 mL X: n<sub>H2SO4</sub> = ½·n<sub>NaOH</sub> = ½ × 0,1 × (35,2/3)·10<sup>−3</sup> ⇒ trong 1000 mL X có n<sub>H2SO4(X)</sub> = 0,058667 mol.<br>• Coi 5,0 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>:<br>98x + 80y = 5,0 và x + y = 0,058667 ⇒ 18x = 5,0 − 80×0,058667 = 0,30667 ⇒ x = 0,017037 mol.<br>• Trong 15 tấn oleum có n<sub>H2SO4</sub> = 15 × (0,017037 / 5,0) = 0,051111 Mmol.<br>• Trong m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 0,98m tấn H<sub>2</sub>SO<sub>4</sub> và 0,02m tấn H<sub>2</sub>O; bảo toàn H: n<sub>H2SO4(oleum)</sub> = 0,98m/98 + 0,02m/18 = m×(0,01 + 1/900) = m/90.<br>• Suy ra m = 0,051111 × 90 = <b>4,6 tấn</b>."
+    "solution": "• V<sub>NaOH trung bình</sub> = (11,7 + 11,8 + 11,7)/3 = 35,2/3 (mL).<br>• Trong 10,0 mL X: n<sub>H₂SO₄</sub> = ½·n<sub>NaOH</sub> = ½ × 0,1 × (35,2/3)·10<sup>−3</sup> ⇒ trong 1000 mL X có n<sub>H₂SO₄(X)</sub> = 0,058667 mol.<br>• Coi 5,0 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>:<br>98x + 80y = 5,0 và x + y = 0,058667 ⇒ 18x = 5,0 − 80×0,058667 = 0,30667 ⇒ x = 0,017037 mol.<br>• Trong 15 tấn oleum có n<sub>H₂SO₄</sub> = 15 × (0,017037 / 5,0) = 0,051111 Mmol.<br>• Trong m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 0,98m tấn H<sub>2</sub>SO<sub>4</sub> và 0,02m tấn H<sub>2</sub>O; bảo toàn H: n<sub>H₂SO₄(oleum)</sub> = 0,98m/98 + 0,02m/18 = m×(0,01 + 1/900) = m/90.<br>• Suy ra m = 0,051111 × 90 = <b>4,6 tấn</b>."
   },
   {
     "id": "vdc01_q3",
@@ -61,7 +61,7 @@
       "H<sub>chung</sub> = 0,9 × 0,9 = 81%.",
       "Δ<sub>r</sub>H° = 2×(−393,5) + 3×(−241,8) − (−277,6) = −1234,8 kJ/mol."
     ],
-    "solution": "• (1) <b>Sai</b>: H<sub>chung</sub> = 90% × 90% = 81%.<br>• (2) <b>Đúng</b>: n<sub>cellulose</sub> = 1620/162 = 10 kmol ⇒ n<sub>C2H5OH</sub> = 10 × 2 × 0,81 = 16,2 kmol ⇒ m = 16,2 × 46 = 745,2 kg ⇒ V = 745,2 / 0,8 = 931,5 L.<br>• (3) <b>Đúng</b>: C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(g) có Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−241,8) − (−277,6) = −1234,8 kJ/mol ⇒ Năng suất tỏa nhiệt = 1234,8 / 46 × 1000 = 26 843,5 ≈ 26 843 kJ/kg.<br>• (4) <b>Sai</b>: 1 L xăng E5 chứa 0,05 L = 0,04 kg ethanol ⇒ Q = 0,04 × 26 843,5 = 1073,7 kJ (≠ 1470 kJ).<br>⇒ Các phát biểu đúng: <b>23</b>."
+    "solution": "• (1) <b>Sai</b>: H<sub>chung</sub> = 90% × 90% = 81%.<br>• (2) <b>Đúng</b>: n<sub>cellulose</sub> = 1620/162 = 10 kmol ⇒ n<sub>C₂H₅OH</sub> = 10 × 2 × 0,81 = 16,2 kmol ⇒ m = 16,2 × 46 = 745,2 kg ⇒ V = 745,2 / 0,8 = 931,5 L.<br>• (3) <b>Đúng</b>: C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(g) có Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−241,8) − (−277,6) = −1234,8 kJ/mol ⇒ Năng suất tỏa nhiệt = 1234,8 / 46 × 1000 = 26 843,5 ≈ 26 843 kJ/kg.<br>• (4) <b>Sai</b>: 1 L xăng E5 chứa 0,05 L = 0,04 kg ethanol ⇒ Q = 0,04 × 26 843,5 = 1073,7 kJ (≠ 1470 kJ).<br>⇒ Các phát biểu đúng: <b>23</b>."
   },
   {
     "id": "vdc01_q4",
@@ -71,7 +71,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "Chuỗi live VDC Số 01",
-    "stem": "Liên kết đôi C=C bị oxi hóa bằng phản ứng ozone phân khử hoặc ozone phân oxi hóa tạo ra các sản phẩm hữu cơ chứa oxygen. Nếu thực hiện ozone phân rồi và khử ngay bằng chất khử êm dịu như dimethyl sulfide (CH₃)2S thì thu được sản phẩm theo sơ đồ sau :\nCòn nếu thực hiện ozone phân và oxi hóa ngay bằng chất oxi hóa như H2O2 thì khi đó nhóm chức aldehyde sinh ra sẽ bị oxi hóa thành nhóm caborxylic acid còn nhóm chức ketone không bị oxi hóa vì vậy sản phẩm thu được cuối cùng là carboxylic acid và ketone theo sơ đồ sau :\nThực hiện phản ứng ozone phân theo sơ đồ :\nCho các phát biểu:\n(1) X có tên thường gọi là acetone.\n(2) Dung dịch Y có nồng độ từ 2-5% được gọi là giấm ăn.\n(3) Nếu chất đầu là but-2-ene, thực hiện ozone phân và oxi hóa ngay bằng chất oxi hóa như H2O2 sẽ tạo thành chất Y.\n(4) Nếu chất đầu là but-2-ene, thực hiện ozone phân rồi và khử ngay bằng chất khử êm dịu như dimethyl sulfide (CH₃)2S thì thu được acetaldehyde. Liệt kê các phát biểu đúng theo thứ tự tăng dần",
+    "stem": "Liên kết đôi C=C bị oxi hóa bằng phản ứng ozone phân khử hoặc ozone phân oxi hóa tạo ra các sản phẩm hữu cơ chứa oxygen. Nếu thực hiện ozone phân rồi và khử ngay bằng chất khử êm dịu như dimethyl sulfide (CH₃)2S thì thu được sản phẩm theo sơ đồ sau:\nCòn nếu thực hiện ozone phân và oxi hóa ngay bằng chất oxi hóa như H₂O₂ thì khi đó nhóm chức aldehyde sinh ra sẽ bị oxi hóa thành nhóm caborxylic acid còn nhóm chức ketone không bị oxi hóa vì vậy sản phẩm thu được cuối cùng là carboxylic acid và ketone theo sơ đồ sau:\nThực hiện phản ứng ozone phân theo sơ đồ:\nCho các phát biểu:\n(1) X có tên thường gọi là acetone.\n(2) Dung dịch Y có nồng độ từ 2-5% được gọi là giấm ăn.\n(3) Nếu chất đầu là but-2-ene, thực hiện ozone phân và oxi hóa ngay bằng chất oxi hóa như H₂O₂ sẽ tạo thành chất Y.\n(4) Nếu chất đầu là but-2-ene, thực hiện ozone phân rồi và khử ngay bằng chất khử êm dịu như dimethyl sulfide (CH₃)2S thì thu được acetaldehyde. Liệt kê các phát biểu đúng theo thứ tự tăng dần",
     "answer": "1234",
     "tolerance": 0,
     "unit": "",
@@ -149,7 +149,7 @@
       "Ghép 3 mảnh tại vị trí C=O: (CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>2</sub>–CH=CH–CH<sub>2</sub>–CH<sub>3</sub>.",
       "Cộng 2 phân tử Br<sub>2</sub> vào 2 nối đôi → 2,3,5,6-tetrabromo-2-methyloctane."
     ],
-    "solution": "• Ghép các mảnh carbonyl bằng liên kết đôi C=C:<br>(CH<sub>3</sub>)<sub>2</sub>C=O + O=CH–CH<sub>2</sub>–CH=O + O=CH–CH<sub>2</sub>–CH<sub>3</sub><br>⇒ X là (CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>2</sub>–CH=CH–CH<sub>2</sub>–CH<sub>3</sub> (2-methylocta-2,5-diene).<br>• Cộng Br<sub>2</sub> dư thu được Y: CH<sub>3</sub>–C(CH<sub>3</sub>)(Br)–CH(Br)–CH<sub>2</sub>–CH(Br)–CH(Br)–CH<sub>2</sub>–CH<sub>3</sub>.<br>• Đánh số từ đầu trái (ưu tiên tổng chỉ số vị trí nhỏ nhất): C1–C2(CH<sub>3</sub>,Br)–C3(Br)–C4–C5(Br)–C6(Br)–C7–C8.<br>• Tên IUPAC của Y: 2,3,5,6-tetrabromo-2-methyloctane.<br>• Tổng chỉ số vị trí nhánh và nhóm thế = 2 + 3 + 5 + 6 + 2 = <b>18</b>.",
+    "solution": "• Ghép các mảnh carbonyl bằng liên kết đôi C=C:<br>(CH<sub>3</sub>)<sub>2</sub>C=O + O=CH–CH<sub>2</sub>–CH=O + O=CH–CH<sub>2</sub>–CH<sub>3</sub><br>⇒ X là (CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>2</sub>–CH=CH–CH<sub>2</sub>–CH<sub>3</sub> (2-methylocta-2,5-diene).<br>• Cộng Br<sub>2</sub> dư thu được Y: CH<sub>3</sub>–C(CH<sub>3</sub>)(Br)–CH(Br)–CH<sub>2</sub>–CH(Br)–CH(Br)–CH<sub>2</sub>–CH<sub>3</sub>.<br>• Đánh số từ đầu trái (ưu tiên tổng chỉ số vị trí nhỏ nhất): C1–C2(CH<sub>3</sub>,Br)–C₃(Br)–C4–C₅(Br)–C₆(Br)–C7–C8.<br>• Tên IUPAC của Y: 2,3,5,6-tetrabromo-2-methyloctane.<br>• Tổng chỉ số vị trí nhánh và nhóm thế = 2 + 3 + 5 + 6 + 2 = <b>18</b>.",
     "image": "images/vdc01_q7_ozone.webp"
   },
   {
@@ -168,10 +168,10 @@
       "Quên trừ lượng SO<sub>3</sub> đã phản ứng với 2 kg H<sub>2</sub>O trong dung dịch H<sub>2</sub>SO<sub>4</sub> 98%"
     ],
     "hints": [
-      "m<sub>SO3 phản ứng</sub> = (2/18)×80 = 80/9 kg.",
+      "m<sub>SO₃ phản ứng</sub> = (2/18)×80 = 80/9 kg.",
       "b = (25 − 80/9) / 125 × 100%."
     ],
-    "solution": "• Trong 100 kg dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 2 kg H<sub>2</sub>O.<br>• SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub> ⇒ m<sub>SO3 phản ứng</sub> = (2/18)×80 = 80/9 kg.<br>• m<sub>SO3 dư trong Z</sub> = 25 − 80/9 = 145/9 kg; tổng khối lượng oleum Z = 100 + 25 = 125 kg.<br>• b = (145/9) / 125 × 100% = 12,889% ≈ <b>12,9%</b>."
+    "solution": "• Trong 100 kg dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 2 kg H<sub>2</sub>O.<br>• SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub> ⇒ m<sub>SO₃ phản ứng</sub> = (2/18)×80 = 80/9 kg.<br>• m<sub>SO₃ dư trong Z</sub> = 25 − 80/9 = 145/9 kg; tổng khối lượng oleum Z = 100 + 25 = 125 kg.<br>• b = (145/9) / 125 × 100% = 12,889% ≈ <b>12,9%</b>."
   },
   {
     "id": "vdc01_q9",
@@ -210,9 +210,9 @@
       "Không tính đúng lượng H<sub>2</sub>SO<sub>4</sub> ban đầu trong oleum trước khi bảo toàn H"
     ],
     "hints": [
-      "V<sub>NaOH tb</sub> = 12,0 mL ⇒ n<sub>H2SO4(X)</sub> = 0,06 mol.",
+      "V<sub>NaOH tb</sub> = 12,0 mL ⇒ n<sub>H₂SO₄(X)</sub> = 0,06 mol.",
       "Giải hệ 98x + 80y = 5,16 và x + y = 0,06 ⇒ x = 0,02 mol (oleum là H<sub>2</sub>SO<sub>4</sub>·2SO<sub>3</sub>)."
     ],
-    "solution": "• V<sub>NaOH tb</sub> = (12,1 + 12,0 + 11,9)/3 = 12,0 mL ⇒ trong 1000 mL X có n<sub>H2SO4</sub> = 100 × ½ × 0,1 × 0,012 = 0,06 mol.<br>• Trong 5,16 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>:<br>98x + 80y = 5,16 và x + y = 0,06 ⇒ x = 0,02 mol; y = 0,04 mol (H<sub>2</sub>SO<sub>4</sub>·2SO<sub>3</sub>, M = 258).<br>• Trong 20 tấn oleum có n<sub>H2SO4</sub> = 20 × (0,02 / 5,16) = 20 / 258 (Mmol).<br>• Bảo toàn H với m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98%: m/90 = 20/258 ⇒ m = 1800 / 258 = 6,9767 ≈ <b>6,98 tấn</b>."
+    "solution": "• V<sub>NaOH tb</sub> = (12,1 + 12,0 + 11,9)/3 = 12,0 mL ⇒ trong 1000 mL X có n<sub>H₂SO₄</sub> = 100 × ½ × 0,1 × 0,012 = 0,06 mol.<br>• Trong 5,16 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>:<br>98x + 80y = 5,16 và x + y = 0,06 ⇒ x = 0,02 mol; y = 0,04 mol (H<sub>2</sub>SO<sub>4</sub>·2SO<sub>3</sub>, M = 258).<br>• Trong 20 tấn oleum có n<sub>H₂SO₄</sub> = 20 × (0,02 / 5,16) = 20 / 258 (Mmol).<br>• Bảo toàn H với m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98%: m/90 = 20/258 ⇒ m = 1800 / 258 = 6,9767 ≈ <b>6,98 tấn</b>."
   }
 ]

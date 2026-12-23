@@ -32,12 +32,12 @@
     "tolerance": 0.001,
     "unit": "M",
     "traps": [
-      "Tính thẳng n<sub>NH3</sub> = n<sub>NaOH</sub> thay vì lấy n<sub>HCl ban đầu</sub> − n<sub>NaOH</sub>"
+      "Tính thẳng n<sub>NH₃</sub> = n<sub>NaOH</sub> thay vì lấy n<sub>HCl ban đầu</sub> − n<sub>NaOH</sub>"
     ],
     "hints": [
-      "n<sub>HCl bđ</sub> = 2,0 mmol; n<sub>HCl dư</sub> = 1,02 mmol ⇒ n<sub>NH3</sub> = 0,98 mmol."
+      "n<sub>HCl bđ</sub> = 2,0 mmol; n<sub>HCl dư</sub> = 1,02 mmol ⇒ n<sub>NH₃</sub> = 0,98 mmol."
     ],
-    "solution": "• n<sub>HCl ban đầu</sub> = 10 × 0,2 = 2,0 mmol; n<sub>HCl dư</sub> = n<sub>NaOH</sub> = 10,2 × 0,1 = 1,02 mmol.<br>• n<sub>NH3</sub> = 2,0 − 1,02 = 0,98 mmol ⇒ C<sub>M(NH3)</sub> = 0,98 / 5 = <b>0,196 M</b>."
+    "solution": "• n<sub>HCl ban đầu</sub> = 10 × 0,2 = 2,0 mmol; n<sub>HCl dư</sub> = n<sub>NaOH</sub> = 10,2 × 0,1 = 1,02 mmol.<br>• n<sub>NH₃</sub> = 2,0 − 1,02 = 0,98 mmol ⇒ C<sub>M(NH₃)</sub> = 0,98 / 5 = <b>0,196 M</b>."
   },
   {
     "id": "vdc10_q3",
@@ -47,7 +47,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Bài tập Chuẩn độ Acid–Base VDC",
-    "stem": "Một mẫu dung dịch H₂SO₄ (gọi là mẫu A) được phân tích bằng cách thêm 50,0 mL dung dịch NaOH 0,213 M vào 100 mL dung dịch mẫu A rồi lắc đều. Sau khi phản ứng xảy ra, người ta thấy trong hỗn hợp dung dịch còn dư ion OH-. Phần ion dư này cần 13,21 mL HCl 0,103 M để trung hòa. Nồng độ mol.L-1 của mẫu A bằng bao nhiêu? Kết quả làm tròn đến hàng phần trăm.",
+    "stem": "Một mẫu dung dịch H₂SO₄ (gọi là mẫu A) được phân tích bằng cách thêm 50,0 mL dung dịch NaOH 0,213 M vào 100 mL dung dịch mẫu A rồi lắc đều. Sau khi phản ứng xảy ra, người ta thấy trong hỗn hợp dung dịch còn dư ion OH⁻. Phần ion dư này cần 13,21 mL HCl 0,103 M để trung hòa. Nồng độ mol.L-1 của mẫu A bằng bao nhiêu? Kết quả làm tròn đến hàng phần trăm.",
     "answer": "0,05",
     "tolerance": 0.01,
     "unit": "M",
@@ -55,10 +55,10 @@
       "Quên chia đôi số mol OH<sup>−</sup> đã phản ứng vì H<sub>2</sub>SO<sub>4</sub> là diacid"
     ],
     "hints": [
-      "n<sub>OH− pư H2SO4</sub> = 50×0,213 − 13,21×0,103 = 9,2894 mmol.",
-      "n<sub>H2SO4</sub> = ½·n<sub>OH− pư</sub>."
+      "n<sub>OH− pư H₂SO₄</sub> = 50×0,213 − 13,21×0,103 = 9,2894 mmol.",
+      "n<sub>H₂SO₄</sub> = ½·n<sub>OH− pư</sub>."
     ],
-    "solution": "• n<sub>NaOH bđ</sub> = 50,0 × 0,213 = 10,65 mmol; n<sub>OH− dư</sub> = 13,21 × 0,103 = 1,3606 mmol.<br>• n<sub>H2SO4</sub> = ½ × (10,65 − 1,3606) = 4,6447 mmol (trong 100 mL).<br>• C<sub>M(H2SO4)</sub> = 4,6447 / 100 = 0,04645 ≈ <b>0,05 M</b>."
+    "solution": "• n<sub>NaOH bđ</sub> = 50,0 × 0,213 = 10,65 mmol; n<sub>OH− dư</sub> = 13,21 × 0,103 = 1,3606 mmol.<br>• n<sub>H₂SO₄</sub> = ½ × (10,65 − 1,3606) = 4,6447 mmol (trong 100 mL).<br>• C<sub>M(H₂SO₄)</sub> = 4,6447 / 100 = 0,04645 ≈ <b>0,05 M</b>."
   },
   {
     "id": "vdc10_q4",
@@ -88,7 +88,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "Bài tập Chuẩn độ Acid–Base VDC",
-    "stem": "Một học sinh tiến hành 2 thí nghiệm:\n- Thí nghiệm 1: chuẩn độ dung dịch HCl bằng dung dịch NaOH.\n- Thí nghiệm 2: chuẩn độ dung dịch CH₃COOH bằng dung dịch NaOH. Hóa chất: dung dịch HCl và dung dịch CH₃COOH (cùng nồng độ mol/L); dung dịch NaOH 0,10M; chất chỉ thị acid-base phù hợp. Dụng cụ: pipette, burette, bình tam giác. Các bước tiến hành:\nBước 1: Dùng pipette lấy 10,0 mL dung dịch acid cho vào bình tam giác, nhỏ thêm 2 đến 3 giọt chất chỉ thị vào, lắc đều.\nBước 2: Lấy dung dịch NaOH 0,10M vào burette (loại 25 mL) và điều chỉnh dung dịch trong burette ở mức 0.\nBước 3: Mở khoá burette, nhỏ từ từ dung dịch NaOH vào bình tam giác đựng mẫu acid (lắc đều bình trong quá trình chuẩn độ), đến khi dung dịch chuyển màu đột ngột thì dừng lại, ghi thể tích dung dịch NaOH 0,10M trong burette đã dùng. Xét các phát biểu sau:\n(1) Để tránh sai số, cần tráng rửa dụng cụ trước khi tiến hành thí nghiệm như sau Dụng cụ Dung dịch tráng lần 1 Dung dịch tráng lần 2 Pipette nước cất dung dịch acid cần chuẩn độ Burette nước cất dung dịch NaOH Bình tam giác nước cất dung dịch acid cần chuẩn độ\n(2) Ở bước 1, sau khi cho mẫu acid vào bình tam giác, ở đầu pipette vẫn còn đọng lại 1 lượng nhỏ dung dịch. Để tránh thất thoát mẫu, ta dùng quả bóp cao su để đẩy hết phần thừa này vào bình tam giác.\n(3) Do [H+] của dung dịch CH₃COOH nhỏ hơn [H+] của dung dịch HCl, nên để đạt đến điểm tương đương, ở thí nghiệm 2 cần ít dung dịch NaOH hơn ở thí nghiệm 1.\n(4) Với cả hai thí nghiệm, để xác định đúng điểm tương đương, chất chỉ thị acid-base phù hợp là methyl da cam (chuyển từ màu đỏ sang màu vàng khi pH tăng từ 3,1 đến 4,4). Những nhận định sai là (theo thứ tự tăng dần)",
+    "stem": "Một học sinh tiến hành 2 thí nghiệm:\n- Thí nghiệm 1: chuẩn độ dung dịch HCl bằng dung dịch NaOH.\n- Thí nghiệm 2: chuẩn độ dung dịch CH₃COOH bằng dung dịch NaOH. Hóa chất: dung dịch HCl và dung dịch CH₃COOH (cùng nồng độ mol/L); dung dịch NaOH 0,10M; chất chỉ thị acid-base phù hợp. Dụng cụ: pipette, burette, bình tam giác. Các bước tiến hành:\nBước 1: Dùng pipette lấy 10,0 mL dung dịch acid cho vào bình tam giác, nhỏ thêm 2 đến 3 giọt chất chỉ thị vào, lắc đều.\nBước 2: Lấy dung dịch NaOH 0,10M vào burette (loại 25 mL) và điều chỉnh dung dịch trong burette ở mức 0.\nBước 3: Mở khoá burette, nhỏ từ từ dung dịch NaOH vào bình tam giác đựng mẫu acid (lắc đều bình trong quá trình chuẩn độ), đến khi dung dịch chuyển màu đột ngột thì dừng lại, ghi thể tích dung dịch NaOH 0,10M trong burette đã dùng. Xét các phát biểu sau:\n(1) Để tránh sai số, cần tráng rửa dụng cụ trước khi tiến hành thí nghiệm như sau Dụng cụ Dung dịch tráng lần 1 Dung dịch tráng lần 2 Pipette nước cất dung dịch acid cần chuẩn độ Burette nước cất dung dịch NaOH Bình tam giác nước cất dung dịch acid cần chuẩn độ\n(2) Ở bước 1, sau khi cho mẫu acid vào bình tam giác, ở đầu pipette vẫn còn đọng lại 1 lượng nhỏ dung dịch. Để tránh thất thoát mẫu, ta dùng quả bóp cao su để đẩy hết phần thừa này vào bình tam giác.\n(3) Do [H⁺] của dung dịch CH₃COOH nhỏ hơn [H⁺] của dung dịch HCl, nên để đạt đến điểm tương đương, ở thí nghiệm 2 cần ít dung dịch NaOH hơn ở thí nghiệm 1.\n(4) Với cả hai thí nghiệm, để xác định đúng điểm tương đương, chất chỉ thị acid-base phù hợp là methyl da cam (chuyển từ màu đỏ sang màu vàng khi pH tăng từ 3,1 đến 4,4). Những nhận định sai là (theo thứ tự tăng dần)",
     "answer": "124",
     "tolerance": 0,
     "unit": "",
@@ -98,7 +98,7 @@
     "hints": [
       "CH<sub>3</sub>COOH là acid yếu nên pH ban đầu cao hơn HCl và tại điểm tương đương CH<sub>3</sub>COONa thủy phân tạo pH &gt; 7."
     ],
-    "solution": "• (1) <b>Sai</b>: HCl mạnh nên [H<sup>+</sup>] lớn hơn ⇒ pH<sub>HCl</sub> &lt; pH<sub>CH3COOH</sub>.<br>• (2) <b>Sai</b>: Điểm tương đương của CH<sub>3</sub>COOH + NaOH tạo CH<sub>3</sub>COONa có pH &gt; 7.<br>• (3) <b>Đúng</b>: Cùng số mol acid đơn chức nên cùng V<sub>NaOH</sub>.<br>• (4) <b>Sai</b>: CH<sub>3</sub>COOH tạo hệ đệm nên đường cong pH khác HCl.<br>⇒ Các phát biểu không đúng: <b>124</b>."
+    "solution": "• (1) <b>Sai</b>: HCl mạnh nên [H<sup>+</sup>] lớn hơn ⇒ pH<sub>HCl</sub> &lt; pH<sub>CH₃COOH</sub>.<br>• (2) <b>Sai</b>: Điểm tương đương của CH<sub>3</sub>COOH + NaOH tạo CH<sub>3</sub>COONa có pH &gt; 7.<br>• (3) <b>Đúng</b>: Cùng số mol acid đơn chức nên cùng V<sub>NaOH</sub>.<br>• (4) <b>Sai</b>: CH<sub>3</sub>COOH tạo hệ đệm nên đường cong pH khác HCl.<br>⇒ Các phát biểu không đúng: <b>124</b>."
   },
   {
     "id": "vdc10_q6",
@@ -116,10 +116,10 @@
       "Quên nhân hệ số 30 (300 mL / 10 mL)"
     ],
     "hints": [
-      "V<sub>tb</sub> = 40,0 mL ⇒ n<sub>H2SO4(300 mL)</sub> = 30 × ½ × 0,04 × 0,25 = 0,15 mol.",
+      "V<sub>tb</sub> = 40,0 mL ⇒ n<sub>H₂SO₄(300 mL)</sub> = 30 × ½ × 0,04 × 0,25 = 0,15 mol.",
       "Giải 12,675/(98 + 80n) × (n + 1) = 0,15 ⇒ n = 3."
     ],
-    "solution": "• V<sub>tb</sub> = 40,0 mL ⇒ trong 10 mL Y có n<sub>H2SO4</sub> = ½ × 0,04 × 0,25 = 0,005 mol ⇒ trong 300 mL Y có 0,15 mol H<sub>2</sub>SO<sub>4</sub>.<br>• 12,675 × (n + 1) / (98 + 80n) = 0,15 ⇒ 12,675n + 12,675 = 14,7 + 12n ⇒ n = 3 (H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>).<br>• M<sub>oleum</sub> = 98 + 3×80 = <b>338 amu</b>."
+    "solution": "• V<sub>tb</sub> = 40,0 mL ⇒ trong 10 mL Y có n<sub>H₂SO₄</sub> = ½ × 0,04 × 0,25 = 0,005 mol ⇒ trong 300 mL Y có 0,15 mol H<sub>2</sub>SO<sub>4</sub>.<br>• 12,675 × (n + 1) / (98 + 80n) = 0,15 ⇒ 12,675n + 12,675 = 14,7 + 12n ⇒ n = 3 (H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>).<br>• M<sub>oleum</sub> = 98 + 3×80 = <b>338 amu</b>."
   },
   {
     "id": "vdc10_q7",
@@ -137,9 +137,9 @@
       "Quên hệ số 100 (1000 mL / 10 mL)"
     ],
     "hints": [
-      "n<sub>H2SO4(1 L)</sub> = 100 × ½ × 0,018 × 0,10 = 0,09 mol."
+      "n<sub>H₂SO₄(1 L)</sub> = 100 × ½ × 0,018 × 0,10 = 0,09 mol."
     ],
-    "solution": "• V<sub>tb</sub> = 18,0 mL ⇒ trong 1,0 L X có n<sub>H2SO4</sub> = 100 × ½ × 0,018 × 0,10 = 0,09 mol.<br>• 7,605 × (n + 1) / (98 + 80n) = 0,09 ⇒ 0,405n = 1,215 ⇒ n = 3.<br>• M<sub>oleum</sub> = 98 + 3×80 = <b>338 amu</b>."
+    "solution": "• V<sub>tb</sub> = 18,0 mL ⇒ trong 1,0 L X có n<sub>H₂SO₄</sub> = 100 × ½ × 0,018 × 0,10 = 0,09 mol.<br>• 7,605 × (n + 1) / (98 + 80n) = 0,09 ⇒ 0,405n = 1,215 ⇒ n = 3.<br>• M<sub>oleum</sub> = 98 + 3×80 = <b>338 amu</b>."
   },
   {
     "id": "vdc10_q8",
@@ -149,7 +149,7 @@
     "level": "VDC",
     "category": "theory",
     "source": "Bài tập Chuẩn độ Acid–Base VDC",
-    "stem": "Một học sinh tiến hành 2 thí nghiệm:\n- Thí nghiệm 1: chuẩn độ dung dịch HCl bằng dung dịch NaOH.\n- Thí nghiệm 2: chuẩn độ dung dịch CH₃COOH bằng dung dịch NaOH. Hóa chất: dung dịch HCl và dung dịch CH₃COOH (cùng nồng độ mol/L); dung dịch NaOH 0,10M; chất chỉ thị acid-base phù hợp. Dụng cụ: pipette, burette, bình tam giác. Các bước tiến hành:\nBước 1: Dùng pipette lấy 10,0 mL dung dịch acid cho vào bình tam giác, nhỏ thêm 2 đến 3 giọt chất chỉ thị vào, lắc đều.\nBước 2: Lấy dung dịch NaOH 0,10M vào burette (loại 25 mL) và điều chỉnh dung dịch trong burette ở mức 0.\nBước 3: Mở khoá burette, nhỏ từ từ dung dịch NaOH vào bình tam giác đựng mẫu acid (lắc đều bình trong quá trình chuẩn độ), đến khi dung dịch chuyển màu đột ngột thì dừng lại, ghi thể tích dung dịch NaOH 0,10M trong burette đã dùng. Xét các phát biểu sau:\n(1) Để tránh sai số, cần tráng rửa dụng cụ trước khi tiến hành thí nghiệm như sau Dụng cụ Dung dịch tráng lần 1 Dung dịch tráng lần 2 Pipette nước cất dung dịch acid cần chuẩn độ Burette nước cất dung dịch NaOH Bình tam giác nước cất dung dịch acid cần chuẩn độ\n(2) Ở bước 1, sau khi cho mẫu acid vào bình tam giác, ở đầu pipette vẫn còn đọng lại 1 lượng nhỏ dung dịch. Để tránh thất thoát mẫu, ta dùng quả bóp cao su để đẩy hết phần thừa này vào bình tam giác.\n(3) Do [H+] của dung dịch CH₃COOH nhỏ hơn [H+] của dung dịch HCl, nên để đạt đến điểm tương đương, ở thí nghiệm 2 cần ít dung dịch NaOH hơn ở thí nghiệm 1.\n(4) Với cả hai thí nghiệm, để xác định đúng điểm tương đương, chất chỉ thị acid-base phù hợp là methyl da cam (chuyển từ màu đỏ sang màu vàng khi pH tăng từ 3,1 đến 4,4). Những nhận định sai là (theo thứ tự tăng dần)",
+    "stem": "Một học sinh tiến hành 2 thí nghiệm:\n- Thí nghiệm 1: chuẩn độ dung dịch HCl bằng dung dịch NaOH.\n- Thí nghiệm 2: chuẩn độ dung dịch CH₃COOH bằng dung dịch NaOH. Hóa chất: dung dịch HCl và dung dịch CH₃COOH (cùng nồng độ mol/L); dung dịch NaOH 0,10M; chất chỉ thị acid-base phù hợp. Dụng cụ: pipette, burette, bình tam giác. Các bước tiến hành:\nBước 1: Dùng pipette lấy 10,0 mL dung dịch acid cho vào bình tam giác, nhỏ thêm 2 đến 3 giọt chất chỉ thị vào, lắc đều.\nBước 2: Lấy dung dịch NaOH 0,10M vào burette (loại 25 mL) và điều chỉnh dung dịch trong burette ở mức 0.\nBước 3: Mở khoá burette, nhỏ từ từ dung dịch NaOH vào bình tam giác đựng mẫu acid (lắc đều bình trong quá trình chuẩn độ), đến khi dung dịch chuyển màu đột ngột thì dừng lại, ghi thể tích dung dịch NaOH 0,10M trong burette đã dùng. Xét các phát biểu sau:\n(1) Để tránh sai số, cần tráng rửa dụng cụ trước khi tiến hành thí nghiệm như sau Dụng cụ Dung dịch tráng lần 1 Dung dịch tráng lần 2 Pipette nước cất dung dịch acid cần chuẩn độ Burette nước cất dung dịch NaOH Bình tam giác nước cất dung dịch acid cần chuẩn độ\n(2) Ở bước 1, sau khi cho mẫu acid vào bình tam giác, ở đầu pipette vẫn còn đọng lại 1 lượng nhỏ dung dịch. Để tránh thất thoát mẫu, ta dùng quả bóp cao su để đẩy hết phần thừa này vào bình tam giác.\n(3) Do [H⁺] của dung dịch CH₃COOH nhỏ hơn [H⁺] của dung dịch HCl, nên để đạt đến điểm tương đương, ở thí nghiệm 2 cần ít dung dịch NaOH hơn ở thí nghiệm 1.\n(4) Với cả hai thí nghiệm, để xác định đúng điểm tương đương, chất chỉ thị acid-base phù hợp là methyl da cam (chuyển từ màu đỏ sang màu vàng khi pH tăng từ 3,1 đến 4,4). Những nhận định sai là (theo thứ tự tăng dần)",
     "answer": "1234",
     "tolerance": 0,
     "unit": "",
@@ -198,9 +198,9 @@
       "Quên hệ số 50 (500 mL / 10 mL) khi tính tổng HCl dư"
     ],
     "hints": [
-      "n<sub>HCl bđ</sub> = 0,05 mol; n<sub>HCl dư</sub> = 50 × 0,004 × 0,10 = 0,02 mol ⇒ n<sub>CaCO3</sub> = 0,015 mol."
+      "n<sub>HCl bđ</sub> = 0,05 mol; n<sub>HCl dư</sub> = 50 × 0,004 × 0,10 = 0,02 mol ⇒ n<sub>CaCO₃</sub> = 0,015 mol."
     ],
-    "solution": "• V<sub>tb</sub> = 4,0 mL ⇒ trong 500 mL X có n<sub>HCl dư</sub> = 50 × 4,0·10<sup>−3</sup> × 0,10 = 0,02 mol.<br>• n<sub>HCl phản ứng</sub> = 0,5 × 0,1 − 0,02 = 0,03 mol ⇒ n<sub>CaCO3</sub> = 0,015 mol ⇒ m<sub>CaCO3</sub> = 1,5 g.<br>• %CaCO<sub>3</sub> = (1,5 / 2,0) × 100% = <b>75%</b>."
+    "solution": "• V<sub>tb</sub> = 4,0 mL ⇒ trong 500 mL X có n<sub>HCl dư</sub> = 50 × 4,0·10<sup>−3</sup> × 0,10 = 0,02 mol.<br>• n<sub>HCl phản ứng</sub> = 0,5 × 0,1 − 0,02 = 0,03 mol ⇒ n<sub>CaCO₃</sub> = 0,015 mol ⇒ m<sub>CaCO₃</sub> = 1,5 g.<br>• %CaCO<sub>3</sub> = (1,5 / 2,0) × 100% = <b>75%</b>."
   },
   {
     "id": "vdc10_q12",
@@ -218,9 +218,9 @@
       "Bỏ sót câu hỏi của HS4 cũng biểu thị hàm lượng CaCO<sub>3</sub> (g CaCO<sub>3</sub>/g vỏ trứng)"
     ],
     "hints": [
-      "(1): n<sub>HCl dư</sub> = 5 × 1,0 = 5 mmol ⇒ n<sub>CaCO3</sub> = 22,5 mmol = 2,25 g ⇒ 75% (không phải 81,67%)."
+      "(1): n<sub>HCl dư</sub> = 5 × 1,0 = 5 mmol ⇒ n<sub>CaCO₃</sub> = 22,5 mmol = 2,25 g ⇒ 75% (không phải 81,67%)."
     ],
-    "solution": "• (1) <b>Sai</b>: n<sub>HCl dư</sub> = 5 × (10,0·10<sup>−3</sup> × 0,1) = 0,005 mol ⇒ n<sub>HCl pư</sub> = 0,05 − 0,005 = 0,045 mol ⇒ n<sub>CaCO3</sub> = 0,0225 mol = 2,25 g ⇒ %CaCO<sub>3</sub> = 75,00% (≠ 81,67%).<br>• (2) <b>Sai</b>: Giọt treo chưa rơi xuống bình, không cộng thêm.<br>• (3) <b>Đúng</b>.<br>• (4) <b>Sai</b>: Câu hỏi của HS4 cũng phù hợp mục tiêu xác định hàm lượng CaCO<sub>3</sub>.<br>⇒ Các phát biểu sai: <b>124</b>."
+    "solution": "• (1) <b>Sai</b>: n<sub>HCl dư</sub> = 5 × (10,0·10<sup>−3</sup> × 0,1) = 0,005 mol ⇒ n<sub>HCl pư</sub> = 0,05 − 0,005 = 0,045 mol ⇒ n<sub>CaCO₃</sub> = 0,0225 mol = 2,25 g ⇒ %CaCO<sub>3</sub> = 75,00% (≠ 81,67%).<br>• (2) <b>Sai</b>: Giọt treo chưa rơi xuống bình, không cộng thêm.<br>• (3) <b>Đúng</b>.<br>• (4) <b>Sai</b>: Câu hỏi của HS4 cũng phù hợp mục tiêu xác định hàm lượng CaCO<sub>3</sub>.<br>⇒ Các phát biểu sai: <b>124</b>."
   },
   {
     "id": "vdc10_q13",
@@ -238,9 +238,9 @@
       "Quên rằng NaHCO<sub>3</sub> trong môi trường NaOH dư ở TN2 cũng chuyển thành CO<sub>3</sub><sup>2−</sup> tạo kết tủa BaCO<sub>3</sub>"
     ],
     "hints": [
-      "Trong 10 mL Y đặt n<sub>Na2CO3</sub> = a, n<sub>NaHCO3</sub> = b: 2a + b = 0,020 và a + b = 0,011."
+      "Trong 10 mL Y đặt n<sub>Na₂CO₃</sub> = a, n<sub>NaHCO₃</sub> = b: 2a + b = 0,020 và a + b = 0,011."
     ],
-    "solution": "• Trong 10,0 mL Y đặt n<sub>Na2CO3</sub> = a, n<sub>NaHCO3</sub> = b.<br>• TN1: n<sub>HCl pư</sub> = 0,025×1 − 0,025×0,2 = 0,020 mol ⇒ 2a + b = 0,020.<br>• TN2: bảo toàn C ⇒ n<sub>BaCO3</sub> = a + b = 0,011.<br>• Giải hệ: a = 0,009 mol; b = 0,002 mol.<br>• %Na<sub>2</sub>CO<sub>3</sub> chuyển hóa = b / (a + b) × 100% = (0,002 / 0,011) × 100% = 18,18% ≈ <b>18%</b>."
+    "solution": "• Trong 10,0 mL Y đặt n<sub>Na₂CO₃</sub> = a, n<sub>NaHCO₃</sub> = b.<br>• TN1: n<sub>HCl pư</sub> = 0,025×1 − 0,025×0,2 = 0,020 mol ⇒ 2a + b = 0,020.<br>• TN2: bảo toàn C ⇒ n<sub>BaCO₃</sub> = a + b = 0,011.<br>• Giải hệ: a = 0,009 mol; b = 0,002 mol.<br>• %Na<sub>2</sub>CO<sub>3</sub> chuyển hóa = b / (a + b) × 100% = (0,002 / 0,011) × 100% = 18,18% ≈ <b>18%</b>."
   },
   {
     "id": "vdc10_q14",
@@ -291,7 +291,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Bài tập Chuẩn độ Acid–Base VDC",
-    "stem": "Sulfuric acid là một trong những hóa chất quan trọng nhất được sử dụng trong công nghiệp; được sản xuất hàng trăm triệu tấn mỗi năm, chiếm nhiều nhất trong ngành công nghiệp hóa chất. Phương pháp sản xuất sulfuric acid phổ biến nhất là phương pháp tiếp xúc, theo đó acid có thể được sản xuất từ quặng pyrite qua các giai đoạn theo sơ đồ sau :\n(1) FeS₂(s) + O₂(g) → Fe₂O₃(s) + SO₂(g)\n(2) 2SO2(g) + O₂(g) ⇌ 2SO3(g) ΔrH2 0 98 = -197,8 kJ\n(3) H₂SO₄(aq) + SO₃(g) → H₂SO₄.nSO3(l)\n(4) H₂SO₄.nSO3(l) + H₂O(l) → H₂SO₄(aq) Dùng sulfuric acid 98% hấp thụ SO₃(g) trong giai đoạn (3), quá trình này được thực hiện trong tháp tiếp xúc. Để xác định công thức của oleum H₂SO₄.nSO3 thu được, người ta pha loãng 6,3375 gam oleum vào nước thành 1,0 lít dung dịch sulfuric acid, sau đó tiến hành chuẩn độ 10,00 mL dung dịch acid này bằng dung dịch chuẩn NaOH 0,10 M. Thể tích NaOH trung bình cần sử dụng để chuẩn độ là 15 mL. a. Cân bằng các phản ứng. Cho biết các biện pháp có thể áp dụng để tăng hiệu suất cân bằng (2) và giải thích. b. Xác định công thức của oleum.",
+    "stem": "Sulfuric acid là một trong những hóa chất quan trọng nhất được sử dụng trong công nghiệp; được sản xuất hàng trăm triệu tấn mỗi năm, chiếm nhiều nhất trong ngành công nghiệp hóa chất. Phương pháp sản xuất sulfuric acid phổ biến nhất là phương pháp tiếp xúc, theo đó acid có thể được sản xuất từ quặng pyrite qua các giai đoạn theo sơ đồ sau:\n(1) FeS₂(s) + O₂(g) → Fe₂O₃(s) + SO₂(g)\n(2) 2SO2(g) + O₂(g) ⇌ 2SO3(g) ΔrH2 0 98 = -197,8 kJ\n(3) H₂SO₄(aq) + SO₃(g) → H₂SO₄.nSO3(l)\n(4) H₂SO₄.nSO3(l) + H₂O(l) → H₂SO₄(aq) Dùng sulfuric acid 98% hấp thụ SO₃(g) trong giai đoạn (3), quá trình này được thực hiện trong tháp tiếp xúc. Để xác định công thức của oleum H₂SO₄.nSO3 thu được, người ta pha loãng 6,3375 gam oleum vào nước thành 1,0 lít dung dịch sulfuric acid, sau đó tiến hành chuẩn độ 10,00 mL dung dịch acid này bằng dung dịch chuẩn NaOH 0,10 M. Thể tích NaOH trung bình cần sử dụng để chuẩn độ là 15 mL. a. Cân bằng các phản ứng. Cho biết các biện pháp có thể áp dụng để tăng hiệu suất cân bằng (2) và giải thích. b. Xác định công thức của oleum.",
     "answer": "3",
     "tolerance": 0,
     "unit": "",
@@ -299,10 +299,10 @@
       "Quên hệ số 100 (1000 mL / 10 mL)"
     ],
     "hints": [
-      "n<sub>H2SO4(1 L)</sub> = 100 × ½ × 0,015 × 0,10 = 0,075 mol.",
+      "n<sub>H₂SO₄(1 L)</sub> = 100 × ½ × 0,015 × 0,10 = 0,075 mol.",
       "Giải 6,3375 × (n + 1) / (98 + 80n) = 0,075."
     ],
-    "solution": "• Trong 1,0 L dung dịch: n<sub>H2SO4</sub> = 100 × ½ × 0,015 × 0,10 = 0,075 mol.<br>• 6,3375 × (n + 1) / (98 + 80n) = 0,075 ⇒ 6,3375n + 6,3375 = 7,35 + 6n ⇒ 0,3375n = 1,0125 ⇒ <b>n = 3</b> (H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>).<br><i>(Biện pháp tăng hiệu suất cân bằng 2SO<sub>2</sub> + O<sub>2</sub> ⇌ 2SO<sub>3</sub>, Δ<sub>r</sub>H° = −197,8 kJ: tăng nồng độ O<sub>2</sub> (dùng dư không khí), tăng áp suất, giữ nhiệt độ tối ưu ~450 °C cùng xúc tác V<sub>2</sub>O<sub>5</sub>.)</i>"
+    "solution": "• Trong 1,0 L dung dịch: n<sub>H₂SO₄</sub> = 100 × ½ × 0,015 × 0,10 = 0,075 mol.<br>• 6,3375 × (n + 1) / (98 + 80n) = 0,075 ⇒ 6,3375n + 6,3375 = 7,35 + 6n ⇒ 0,3375n = 1,0125 ⇒ <b>n = 3</b> (H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>).<br><i>(Biện pháp tăng hiệu suất cân bằng 2SO<sub>2</sub> + O<sub>2</sub> ⇌ 2SO<sub>3</sub>, Δ<sub>r</sub>H° = −197,8 kJ: tăng nồng độ O<sub>2</sub> (dùng dư không khí), tăng áp suất, giữ nhiệt độ tối ưu ~450 °C cùng xúc tác V<sub>2</sub>O<sub>5</sub>.)</i>"
   },
   {
     "id": "vdc10_q17",
@@ -323,6 +323,6 @@
       "V<sub>tb</sub> = 11,733 mL ⇒ trong 5 g oleum có x = 0,017037 mol H<sub>2</sub>SO<sub>4</sub>.",
       "Bảo toàn H: m/90 = 10 × (0,017037 / 5,0)."
     ],
-    "solution": "• V<sub>tb</sub> = (11,7 + 11,8 + 11,7)/3 = 35,2/3 mL ⇒ n<sub>H2SO4(1 L X)</sub> = 0,058667 mol.<br>• Trong 5,0 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>: 98x + 80y = 5,0 và x + y = 0,058667 ⇒ x = 0,017037 mol.<br>• Trong 10 tấn oleum có n<sub>H2SO4</sub> = 10 × (0,017037 / 5,0) = 0,034074 Mmol.<br>• Bảo toàn H với m tấn H<sub>2</sub>SO<sub>4</sub> 98%: m/90 = 0,034074 ⇒ m = 3,0667 ≈ <b>3,07 tấn</b>.<br><i>(Lưu ý thí nghiệm: Tráng lại burette bằng NaOH chuẩn để tránh nước cất làm loãng dung dịch chuẩn; cho phenolphthalein vào bình tam giác để quan sát sự chuyển từ không màu sang hồng nhạt rõ nét hơn.)</i>"
+    "solution": "• V<sub>tb</sub> = (11,7 + 11,8 + 11,7)/3 = 35,2/3 mL ⇒ n<sub>H₂SO₄(1 L X)</sub> = 0,058667 mol.<br>• Trong 5,0 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>: 98x + 80y = 5,0 và x + y = 0,058667 ⇒ x = 0,017037 mol.<br>• Trong 10 tấn oleum có n<sub>H₂SO₄</sub> = 10 × (0,017037 / 5,0) = 0,034074 Mmol.<br>• Bảo toàn H với m tấn H<sub>2</sub>SO<sub>4</sub> 98%: m/90 = 0,034074 ⇒ m = 3,0667 ≈ <b>3,07 tấn</b>.<br><i>(Lưu ý thí nghiệm: Tráng lại burette bằng NaOH chuẩn để tránh nước cất làm loãng dung dịch chuẩn; cho phenolphthalein vào bình tam giác để quan sát sự chuyển từ không màu sang hồng nhạt rõ nét hơn.)</i>"
   }
 ]

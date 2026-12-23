@@ -13,7 +13,7 @@
     "unit": "mol/L",
     "traps": [
       "Quên nhân hệ số pha loãng 50/10 = 5 lần",
-      "Quên hệ số tỉ lệ 5Fe²⁺ : 1MnO₄⁻"
+      "Quên hệ số tỉ lệ 5Fe²⁺: 1MnO₄⁻"
     ],
     "hints": [
       "Áp dụng bảo toàn electron: n(Fe²⁺) = 5·n(KMnO₄).",
@@ -41,7 +41,7 @@
       "Chỉ có Fe²⁺ phản ứng với MnO₄⁻; Fe³⁺ đã ở mức oxi hóa cao nhất nên không phản ứng.",
       "C(FeSO₄) = 5·C(KMnO₄)·V(KMnO₄) / V(mẫu)."
     ],
-    "solution": "<p>Chỉ có FeSO<sub>4</sub> phản ứng với KMnO<sub>4</sub> theo tỉ lệ mol 5 : 1.<br>n(FeSO<sub>4</sub> trong 5,00 mL) = 5 × 0,00420 × 0,02 = 4,2×10<sup>−4</sup> mol.<br>C<sub>M</sub>(FeSO<sub>4</sub>) = 4,2×10<sup>−4</sup> / 0,005 = 0,084 M = <strong>8,4</strong>·10<sup>−2</sup> mol/L.<br>⇒ a = <strong>8,4</strong>.</p>"
+    "solution": "<p>Chỉ có FeSO<sub>4</sub> phản ứng với KMnO<sub>4</sub> theo tỉ lệ mol 5: 1.<br>n(FeSO<sub>4</sub> trong 5,00 mL) = 5 × 0,00420 × 0,02 = 4,2×10<sup>−4</sup> mol.<br>C<sub>M</sub>(FeSO<sub>4</sub>) = 4,2×10<sup>−4</sup> / 0,005 = 0,084 M = <strong>8,4</strong>·10<sup>−2</sup> mol/L.<br>⇒ a = <strong>8,4</strong>.</p>"
   },
   {
     "id": "vdc11_q3",
@@ -51,7 +51,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-    "stem": "Chuẩn độ hàm lượng ion Fe2+ trong môi trường acid (chứa trong bình tam giác) bằng dung dịch KMnO₄ đã biết nồng độ (chứa trên burette). Trong quá trình chuẩn độ, nếu dung dịch trên burette được thêm vào bình tam giác quá nhanh thì trong bình sẽ xuất hiện kết tủa nâu MnO₂ theo phương trình hóa học dưới đây, dẫn đến sai lệch kết quả chuẩn độ:\nMnO₄-(aq) + H+(aq) + Fe2+(aq) → MnO₂(s) + Fe3+ + H₂O(l) Giả sử một học sinh thao tác chuẩn độ sai, làm 55% lượng MnO₄- chuẩn độ chuyển thành MnO₂ (phần còn lại vẫn phản ứng tạo Mn2+), tổng lượng Fe2+ bị oxi hóa là 2,4 mmol. Thể tích dung dịch KMnO₄ 0,02M đã dùng tăng bao nhiêu mL so với khi chuẩn độ với thao tác phù hợp? (Kết quả làm tròn đến hàng phần trăm) n F e +2 = 5 n K M n O 4 h a y n F e S O 4 = 5 n K M n O 4 . 2. Chuẩn độ Fe2+ bằng K₂Cr₂O₇ 6FeSO4 + K₂Cr₂O₇ + 7H2SO4→ 3Fe2(SO₄)3 + K2SO4 + Cr2(SO₄)3 + 7H2O 3. Chuẩn độ oxalic acid (H2C2O4) bằng KMnO₄ 5H2C2O4 + 2KMnO4 + 3 H₂SO₄ —t—o→ 10CO2 + K2SO4 + 2MnSO4 + 8H2O 4. Chuẩn độ I₂ bằng Na₂S₂O₃ 2Na2S2O3 + I₂ → Na2S4O6 + 2NaI Phương pháp giải: Viết phương trình tính theo phương trình, bảo toàn electron, bảo toàn nguyên tố.",
+    "stem": "Chuẩn độ hàm lượng ion Fe²⁺ trong môi trường acid (chứa trong bình tam giác) bằng dung dịch KMnO₄ đã biết nồng độ (chứa trên burette). Trong quá trình chuẩn độ, nếu dung dịch trên burette được thêm vào bình tam giác quá nhanh thì trong bình sẽ xuất hiện kết tủa nâu MnO₂ theo phương trình hóa học dưới đây, dẫn đến sai lệch kết quả chuẩn độ:\nMnO₄⁻(aq) + H⁺(aq) + Fe²⁺(aq) → MnO₂(s) + Fe³⁺ + H₂O(l) Giả sử một học sinh thao tác chuẩn độ sai, làm 55% lượng MnO₄⁻ chuẩn độ chuyển thành MnO₂ (phần còn lại vẫn phản ứng tạo Mn²⁺), tổng lượng Fe²⁺ bị oxi hóa là 2,4 mmol. Thể tích dung dịch KMnO₄ 0,02M đã dùng tăng bao nhiêu mL so với khi chuẩn độ với thao tác phù hợp? (Kết quả làm tròn đến hàng phần trăm) n F e +2 = 5 n K M n O 4 h a y n F e S O 4 = 5 n K M n O 4 . 2. Chuẩn độ Fe²⁺ bằng K₂Cr₂O₇ 6FeSO4 + K₂Cr₂O₇ + 7H2SO4→ 3Fe2(SO₄)3 + K₂SO₄ + Cr2(SO₄)3 + 7H2O 3. Chuẩn độ oxalic acid (H₂C₂O₄) bằng KMnO₄ 5H2C2O4 + 2KMnO4 + 3 H₂SO₄ —t—o→ 10CO2 + K₂SO₄ + 2MnSO4 + 8H2O 4. Chuẩn độ I₂ bằng Na₂S₂O₃ 2Na2S2O3 + I₂ → Na₂S₄O₆ + 2NaI Phương pháp giải: Viết phương trình tính theo phương trình, bảo toàn electron, bảo toàn nguyên tố.",
     "answer": "6,77",
     "tolerance": 0.02,
     "unit": "mL",
@@ -151,7 +151,7 @@
       "Trong muối FeSO₄·7H₂O ban đầu, n(Fe tổng) = n(SO₄²⁻ trong X) = n(BaSO₄ tổng) − n(H₂SO₄ thêm vào).",
       "Nhớ quy đổi cả hai thí nghiệm từ 25 mL lên 100 mL (×4)."
     ],
-    "solution": "<p><strong>Thí nghiệm 1 (quy về 100 mL Y):</strong><br>n(BaSO<sub>4</sub>) = 4 × (4,66 / 233) = 0,08 mol.<br>Do toàn bộ Fe ban đầu đều ở dạng FeSO<sub>4</sub>·7H<sub>2</sub>O (tỉ lệ Fe : SO<sub>4</sub><sup>2−</sup> = 1 : 1), nên:<br>n(Fe<sub>tổng</sub>) = n(SO<sub>4</sub><sup>2−</sup> trong X) = 0,08 − 0,05 = 0,03 mol.</p><p><strong>Thí nghiệm 2 (quy về 100 mL Y):</strong><br>n(Fe<sup>2+</sup> còn lại) = 4 × 5 × (0,0135 × 0,1) = 0,027 mol.</p><p><strong>Phần trăm Fe(II) đã bị oxi hóa:</strong><br>%Fe(II)<sub>oxi hóa</sub> = [(0,03 − 0,027) / 0,03] × 100% = <strong>10%</strong>.</p>"
+    "solution": "<p><strong>Thí nghiệm 1 (quy về 100 mL Y):</strong><br>n(BaSO<sub>4</sub>) = 4 × (4,66 / 233) = 0,08 mol.<br>Do toàn bộ Fe ban đầu đều ở dạng FeSO<sub>4</sub>·7H<sub>2</sub>O (tỉ lệ Fe: SO<sub>4</sub><sup>2−</sup> = 1: 1), nên:<br>n(Fe<sub>tổng</sub>) = n(SO<sub>4</sub><sup>2−</sup> trong X) = 0,08 − 0,05 = 0,03 mol.</p><p><strong>Thí nghiệm 2 (quy về 100 mL Y):</strong><br>n(Fe<sup>2+</sup> còn lại) = 4 × 5 × (0,0135 × 0,1) = 0,027 mol.</p><p><strong>Phần trăm Fe(II) đã bị oxi hóa:</strong><br>%Fe(II)<sub>oxi hóa</sub> = [(0,03 − 0,027) / 0,03] × 100% = <strong>10%</strong>.</p>"
   },
   {
     "id": "vdc11_q8",
@@ -276,7 +276,7 @@
     "unit": "M",
     "traps": [
       "Quên chia 10 khi lấy 25 mL từ 250 mL",
-      "Quên chia 5 cho tỉ lệ KMnO₄ : Fe²⁺ = 1 : 5"
+      "Quên chia 5 cho tỉ lệ KMnO₄: Fe²⁺ = 1: 5"
     ],
     "hints": [
       "M(muối Mohr) = 392 g/mol ⇒ n(muối Mohr tổng) = 9,8 / 392 = 0,025 mol.",
@@ -314,7 +314,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-    "stem": "<p>Muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O. Để xác định độ tinh khiết của một loại muối Mohr (chỉ gồm muối kép ngậm nước và tạp chất trơ), một học sinh cân chính xác 9,81 gam muối Mohr, pha thành 200 mL dung dịch X. Lấy chính xác 10 mL dung dịch X, thêm 10 mL H<sub>2</sub>SO<sub>4</sub> 10% được dung dịch Y rồi chuẩn độ bằng KMnO<sub>4</sub> 0,02 M qua 3 lần:</p><table class='data-table'><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO4</sub> (mL)</td><td>12,5</td><td>12,0</td><td>12,2</td></tr></table><p>Độ tinh khiết (% khối lượng (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O) của mẫu muối Mohr là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+    "stem": "<p>Muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O. Để xác định độ tinh khiết của một loại muối Mohr (chỉ gồm muối kép ngậm nước và tạp chất trơ), một học sinh cân chính xác 9,81 gam muối Mohr, pha thành 200 mL dung dịch X. Lấy chính xác 10 mL dung dịch X, thêm 10 mL H<sub>2</sub>SO<sub>4</sub> 10% được dung dịch Y rồi chuẩn độ bằng KMnO<sub>4</sub> 0,02 M qua 3 lần:</p><table class='data-table'><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO₄</sub> (mL)</td><td>12,5</td><td>12,0</td><td>12,2</td></tr></table><p>Độ tinh khiết (% khối lượng (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O) của mẫu muối Mohr là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
     "answer": "97,8",
     "tolerance": 0.1,
     "unit": "%",
@@ -407,7 +407,7 @@
     "unit": "",
     "traps": [
       "Viết ngược thứ tự yx (9774) thay vì xy (7497)",
-      "Nhầm tỉ lệ mol Cr₂O₃ : K₂Cr₂O₇ là 1 : 2 thay vì 1 : 1"
+      "Nhầm tỉ lệ mol Cr₂O₃: K₂Cr₂O₇ là 1: 2 thay vì 1: 1"
     ],
     "hints": [
       "Tính độ tinh khiết y% từ Bước 4: n(K₂Cr₂O₇ trong 12,60 mL Y) = (1/6)·n(FeSO₄).",
@@ -428,7 +428,7 @@
     "tolerance": 0.01,
     "unit": "",
     "traps": [
-      "Nhầm tỉ lệ mol H₂C₂O₄ : KMnO₄ là 5 : 1 thay vì 5 : 2",
+      "Nhầm tỉ lệ mol H₂C₂O₄: KMnO₄ là 5: 1 thay vì 5: 2",
       "Quên chuyển sang dạng a·10⁻²"
     ],
     "hints": [
@@ -451,7 +451,7 @@
     "unit": "mg/100 mL",
     "traps": [
       "Quên quy đổi từ 1 mL mẫu lên 100 mL mẫu",
-      "Nhầm tỉ lệ 5CaC₂O₄ : 2KMnO₄"
+      "Nhầm tỉ lệ 5CaC₂O₄: 2KMnO₄"
     ],
     "hints": [
       "5CaC₂O₄ + 2KMnO₄ + 8H₂SO₄ → 5CaSO₄ + K₂SO₄ + 2MnSO₄ + 8H₂O + 10CO₂.",
@@ -476,7 +476,7 @@
       "Quên nhân hệ số 3 cho n(C₂H₅OH)"
     ],
     "hints": [
-      "C₂H₅OH → CH₃CHO + 2H⁺ + 2e (nhường 2e); Cr₂O₇²⁻ nhận 6e ⇒ 3C₂H₅OH : 1K₂Cr₂O₇."
+      "C₂H₅OH → CH₃CHO + 2H⁺ + 2e (nhường 2e); Cr₂O₇²⁻ nhận 6e ⇒ 3C₂H₅OH: 1K₂Cr₂O₇."
     ],
     "solution": "<p>Phương trình ion: 3C<sub>2</sub>H<sub>5</sub>OH + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 8H<sup>+</sup> → 3CH<sub>3</sub>CHO + 2Cr<sup>3+</sup> + 7H<sub>2</sub>O.<br>n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 0,020 × 0,02 = 4×10<sup>−4</sup> mol.<br>n(C<sub>2</sub>H<sub>5</sub>OH) = 3 × 4×10<sup>−4</sup> = 1,2×10<sup>−3</sup> mol.<br>m(C<sub>2</sub>H<sub>5</sub>OH) = 1,2×10<sup>−3</sup> × 46 = 0,0552 g.<br>%m = (0,0552 / 45) × 100% = 0,12267% ≈ <strong>0,123%</strong>.</p>"
   },
@@ -488,7 +488,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuẩn độ Oxi hóa – Khử Nâng cao",
-    "stem": "<p>Thép thường (thép carbon) là hợp kim của Fe và C (≤ 2%). Để xác định hàm lượng Fe trong một mẫu thép chứa Fe, C và Si, người ta cân 10,00 gam mẫu thép cho vào 200 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M đến khi phản ứng hoàn toàn thu được 200,0 mL dung dịch X. Lấy 10,0 mL dung dịch X vào cốc thủy tinh, thêm tiếp H<sub>2</sub>SO<sub>4</sub> 1 M (dư) rồi chuẩn độ bằng KMnO<sub>4</sub> 0,1 M qua 3 lần thu được:</p><table class='data-table'><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO4</sub> (mL)</td><td>17,6</td><td>17,4</td><td>17,5</td></tr></table>",
+    "stem": "<p>Thép thường (thép carbon) là hợp kim của Fe và C (≤ 2%). Để xác định hàm lượng Fe trong một mẫu thép chứa Fe, C và Si, người ta cân 10,00 gam mẫu thép cho vào 200 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M đến khi phản ứng hoàn toàn thu được 200,0 mL dung dịch X. Lấy 10,0 mL dung dịch X vào cốc thủy tinh, thêm tiếp H<sub>2</sub>SO<sub>4</sub> 1 M (dư) rồi chuẩn độ bằng KMnO<sub>4</sub> 0,1 M qua 3 lần thu được:</p><table class='data-table'><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr><tr><td>V<sub>KMnO₄</sub> (mL)</td><td>17,6</td><td>17,4</td><td>17,5</td></tr></table>",
     "statements": [
       {
         "label": "a",
@@ -598,7 +598,7 @@
       }
     ],
     "hints": [
-      "Kiểm tra tỉ lệ FeSO₄ : KMnO₄ phải là 10 : 2 (tức 5 : 1) và sản phẩm là MnSO₄.",
+      "Kiểm tra tỉ lệ FeSO₄: KMnO₄ phải là 10: 2 (tức 5: 1) và sản phẩm là MnSO₄.",
       "Tính m(Fe²⁺) trong cả 100 mL dung dịch X (nhân 10)."
     ],
     "solution": "<p>• <strong>a) Sai:</strong> Phương trình đúng là 10FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 8H<sub>2</sub>SO<sub>4</sub> → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 8H<sub>2</sub>O.<br>• <strong>b) Đúng:</strong> Dấu hiệu kết thúc chuẩn độ permanganate là màu hồng nhạt bền khoảng 20 giây.<br>• <strong>c) Đúng:</strong> Muối Mohr dễ hút ẩm và Fe<sup>2+</sup> bị oxi hóa dần bởi O<sub>2</sub> không khí.<br>• <strong>d) Sai:</strong> n(Fe<sup>2+</sup> trong 100 mL X) = 10 × 5 × (0,010 × 0,02) = 0,01 mol ⇒ m(Fe<sup>2+</sup>) = 0,56 g ⇒ %Fe<sup>2+</sup> = (0,56 / 5,00) × 100% = <strong>11,2%</strong> (không phải 1,12%).</p>",
@@ -864,7 +864,7 @@
         "label": "a",
         "text": "Phương trình phản ứng chuẩn độ: 6FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 4H<sub>2</sub>SO<sub>4</sub> → 3Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnO<sub>2</sub> + 4H<sub>2</sub>O.",
         "ans": false,
-        "trap": "Trong môi trường acid, MnO₄⁻ bị khử về MnSO₄ (tỉ lệ 10FeSO₄ : 2KMnO₄), không tạo MnO₂"
+        "trap": "Trong môi trường acid, MnO₄⁻ bị khử về MnSO₄ (tỉ lệ 10FeSO₄: 2KMnO₄), không tạo MnO₂"
       },
       {
         "label": "b",
@@ -889,7 +889,7 @@
       "Cả NH₄⁺ và Fe²⁺ đều bị thủy phân tạo H⁺ trong nước nên dung dịch muối Mohr có môi trường acid.",
       "n(Fe trong 200 mL) = 20 × 5·n(KMnO₄)."
     ],
-    "solution": "<p>• <strong>a) Sai:</strong> Phản ứng chuẩn độ trong môi trường H<sub>2</sub>SO<sub>4</sub> tạo MnSO<sub>4</sub> theo tỉ lệ 10FeSO<sub>4</sub> : 2KMnO<sub>4</sub>.<br>• <strong>b) Đúng:</strong> Điểm kết thúc khi xuất hiện màu hồng nhạt bền khoảng 20 giây.<br>• <strong>c) Đúng:</strong> Cả ion NH<sub>4</sub><sup>+</sup> và Fe<sup>2+</sup> đều bị thủy phân nhẹ tạo môi trường acid (pH &lt; 7).<br>• <strong>d) Sai:</strong> n(Fe trong 200 mL) = 20 × 5 × (0,005 × 0,02) = 0,01 mol ⇒ m(Fe) = 0,56 g ⇒ %Fe = (0,56 / 5,00) × 100% = <strong>11,2%</strong> (không phải 1,12%).</p>"
+    "solution": "<p>• <strong>a) Sai:</strong> Phản ứng chuẩn độ trong môi trường H<sub>2</sub>SO<sub>4</sub> tạo MnSO<sub>4</sub> theo tỉ lệ 10FeSO<sub>4</sub>: 2KMnO<sub>4</sub>.<br>• <strong>b) Đúng:</strong> Điểm kết thúc khi xuất hiện màu hồng nhạt bền khoảng 20 giây.<br>• <strong>c) Đúng:</strong> Cả ion NH<sub>4</sub><sup>+</sup> và Fe<sup>2+</sup> đều bị thủy phân nhẹ tạo môi trường acid (pH &lt; 7).<br>• <strong>d) Sai:</strong> n(Fe trong 200 mL) = 20 × 5 × (0,005 × 0,02) = 0,01 mol ⇒ m(Fe) = 0,56 g ⇒ %Fe = (0,56 / 5,00) × 100% = <strong>11,2%</strong> (không phải 1,12%).</p>"
   },
   {
     "id": "vdc11_q37",

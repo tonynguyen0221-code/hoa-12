@@ -15,10 +15,10 @@
       "Quên trừ khối lượng carbon đã bị oxi hóa ra khỏi tổng khối lượng thép thu được"
     ],
     "hints": [
-      "2C + 1,5 O<sub>2</sub> → CO + CO<sub>2</sub> ⇒ n<sub>C pư</sub> = (4/3)·n<sub>O2</sub>.",
+      "2C + 1,5 O<sub>2</sub> → CO + CO<sub>2</sub> ⇒ n<sub>C pư</sub> = (4/3)·n<sub>O₂</sub>.",
       "m<sub>thép</sub> = m<sub>Fe</sub> + m<sub>C còn lại</sub>."
     ],
-    "solution": "• n<sub>O2</sub> = 2,88 / 32 = 0,09 Mmol.<br>• Vì n<sub>CO</sub> = n<sub>CO2</sub> = a nên bảo toàn O: a + 2a = 2×0,09 ⇒ a = 0,06 Mmol ⇒ n<sub>C pư</sub> = 2a = 0,12 Mmol ⇒ m<sub>C pư</sub> = 0,12 × 12 = 1,44 tấn.<br>• m<sub>C ban đầu</sub> = 45,0 × 4,60% = 2,07 tấn; m<sub>Fe</sub> = 45,0 − 2,07 = 42,93 tấn.<br>• m<sub>C còn lại</sub> = 2,07 − 1,44 = 0,63 tấn.<br>• w = 0,63 / (42,93 + 0,63) × 100% = 1,4463% ≈ <b>1,45%</b>."
+    "solution": "• n<sub>O₂</sub> = 2,88 / 32 = 0,09 Mmol.<br>• Vì n<sub>CO</sub> = n<sub>CO₂</sub> = a nên bảo toàn O: a + 2a = 2×0,09 ⇒ a = 0,06 Mmol ⇒ n<sub>C pư</sub> = 2a = 0,12 Mmol ⇒ m<sub>C pư</sub> = 0,12 × 12 = 1,44 tấn.<br>• m<sub>C ban đầu</sub> = 45,0 × 4,60% = 2,07 tấn; m<sub>Fe</sub> = 45,0 − 2,07 = 42,93 tấn.<br>• m<sub>C còn lại</sub> = 2,07 − 1,44 = 0,63 tấn.<br>• w = 0,63 / (42,93 + 0,63) × 100% = 1,4463% ≈ <b>1,45%</b>."
   },
   {
     "id": "vdc02_q2",
@@ -81,7 +81,7 @@
       "m<sub>Al trong 5000 nồi</sub> = 5000 × 0,8 × 0,99 × 0,806 (kg).",
       "m<sub>quặng</sub> = m<sub>Al</sub> / 0,90 × (102/54) / 0,75 / 0,40."
     ],
-    "solution": "• Khối lượng Al trong 5 000 ruột nồi: m<sub>Al (SP)</sub> = 5000 × 0,8 × 99% × 80,6% = 3191,76 kg.<br>• Khối lượng Al cần điều chế: m<sub>Al</sub> = 3191,76 / 0,90 = 3546,4 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al2O3</sub> = 3546,4 × (102 / 54) / 0,75 = 8931,67 kg.<br>• Khối lượng quặng bauxite: m = 8931,67 / 0,40 = 22 329,2 kg ≈ <b>22,3 tấn</b>."
+    "solution": "• Khối lượng Al trong 5 000 ruột nồi: m<sub>Al (SP)</sub> = 5000 × 0,8 × 99% × 80,6% = 3191,76 kg.<br>• Khối lượng Al cần điều chế: m<sub>Al</sub> = 3191,76 / 0,90 = 3546,4 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al₂O₃</sub> = 3546,4 × (102 / 54) / 0,75 = 8931,67 kg.<br>• Khối lượng quặng bauxite: m = 8931,67 / 0,40 = 22 329,2 kg ≈ <b>22,3 tấn</b>."
   },
   {
     "id": "vdc02_q5",
@@ -102,7 +102,7 @@
       "n<sub>X</sub> = 0,02 mol, n<sub>Cu</sub> = 0,04 mol ⇒ X là Cu<sub>2</sub>S.",
       "1 mol Cu<sub>2</sub>S → 2 mol CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250)."
     ],
-    "solution": "• n<sub>X</sub> = 3,2 / 160 = 0,02 mol; n<sub>Cu</sub> = 2,56 / 64 = 0,04 mol ⇒ có 2 nguyên tử Cu trong X ⇒ X là Cu<sub>2</sub>S.<br>• n<sub>Cu2S</sub> = (2000 × 96%) / 160 = 12 kmol.<br>• Bảo toàn Cu: n<sub>CuSO4·5H2O</sub> = 2 × 12 × 85% = 20,4 kmol.<br>• m = 20,4 × 250 = <b>5100 kg</b>."
+    "solution": "• n<sub>X</sub> = 3,2 / 160 = 0,02 mol; n<sub>Cu</sub> = 2,56 / 64 = 0,04 mol ⇒ có 2 nguyên tử Cu trong X ⇒ X là Cu<sub>2</sub>S.<br>• n<sub>Cu₂S</sub> = (2000 × 96%) / 160 = 12 kmol.<br>• Bảo toàn Cu: n<sub>CuSO₄·5H2O</sub> = 2 × 12 × 85% = 20,4 kmol.<br>• m = 20,4 × 250 = <b>5100 kg</b>."
   },
   {
     "id": "vdc02_q6",
@@ -117,13 +117,13 @@
     "tolerance": 0,
     "unit": "tấn",
     "traps": [
-      "Giả định nhầm E là malachite Cu<sub>2</sub>(OH)<sub>2</sub>CO<sub>3</sub> mà không kiểm tra tỉ lệ m<sub>E</sub>/n<sub>CO2</sub>"
+      "Giả định nhầm E là malachite Cu<sub>2</sub>(OH)<sub>2</sub>CO<sub>3</sub> mà không kiểm tra tỉ lệ m<sub>E</sub>/n<sub>CO₂</sub>"
     ],
     "hints": [
       "Khí G là CO<sub>2</sub>. Xét E dạng xCuCO<sub>3</sub>·yCu(OH)<sub>2</sub>: M<sub>E</sub> / x = 3,76 / 0,024 = 470 / 3.",
       "Thử x = 3 ⇒ M<sub>E</sub> = 470 = 3×124 + 1×98 ⇒ E là 3CuCO<sub>3</sub>·Cu(OH)<sub>2</sub> hay Cu<sub>4</sub>(OH)<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub>."
     ],
-    "solution": "• Khí G là CO<sub>2</sub> (M = 44 &gt; 29), F là CuO. Đặt E là xCuCO<sub>3</sub>·yCu(OH)<sub>2</sub> (M<sub>E</sub> = 124x + 98y &lt; 690).<br>• Tỉ lệ: M<sub>E</sub> / x = 3,76 / 0,024 = 470 / 3 ⇒ với x = 3 thì M<sub>E</sub> = 470 ⇒ y = (470 − 3×124)/98 = 1.<br>• Vậy E là Cu<sub>4</sub>(OH)<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub> (M = 470, chứa 4 Cu).<br>• n<sub>CuSO4·5H2O</sub> = 10 / 250 = 0,04 Mmol ⇒ n<sub>E lý thuyết</sub> = 0,04 / 4 = 0,01 Mmol.<br>• Với H = 94%: m<sub>E cần dùng</sub> = (0,01 × 470) / 0,94 = <b>5 tấn</b>."
+    "solution": "• Khí G là CO<sub>2</sub> (M = 44 &gt; 29), F là CuO. Đặt E là xCuCO<sub>3</sub>·yCu(OH)<sub>2</sub> (M<sub>E</sub> = 124x + 98y &lt; 690).<br>• Tỉ lệ: M<sub>E</sub> / x = 3,76 / 0,024 = 470 / 3 ⇒ với x = 3 thì M<sub>E</sub> = 470 ⇒ y = (470 − 3×124)/98 = 1.<br>• Vậy E là Cu<sub>4</sub>(OH)<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub> (M = 470, chứa 4 Cu).<br>• n<sub>CuSO₄·5H2O</sub> = 10 / 250 = 0,04 Mmol ⇒ n<sub>E lý thuyết</sub> = 0,04 / 4 = 0,01 Mmol.<br>• Với H = 94%: m<sub>E cần dùng</sub> = (0,01 × 470) / 0,94 = <b>5 tấn</b>."
   },
   {
     "id": "vdc02_q7",
@@ -144,7 +144,7 @@
       "Số lon bia = 78 343,2 / 52 × 10 = 15 066 lon ⇒ m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.",
       "m<sub>phế thải</sub> = 502,2 × (102/54) / 0,93 / 0,98 (kg)."
     ],
-    "solution": "• Số lon bia tương ứng: 78 343,2 / 52 × 10 = 15 066 lon.<br>• Khối lượng Al thu được: m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al2O3</sub> = 502,2 × (102/54) / 0,93 = 1020 kg.<br>• Khối lượng phế thải: m = 1020 / 0,98 = 1040,82 kg ≈ <b>1,04 tấn</b>."
+    "solution": "• Số lon bia tương ứng: 78 343,2 / 52 × 10 = 15 066 lon.<br>• Khối lượng Al thu được: m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al₂O₃</sub> = 502,2 × (102/54) / 0,93 = 1020 kg.<br>• Khối lượng phế thải: m = 1020 / 0,98 = 1040,82 kg ≈ <b>1,04 tấn</b>."
   },
   {
     "id": "vdc02_q8",
@@ -165,7 +165,7 @@
       "Tính tổng m<sub>Fe</sub> = 96 + 0,49m + (168/232)·0,5m và m<sub>C còn</sub> = 4 + 0,01m − (24/232)·0,5m.",
       "Đặt m<sub>C còn</sub> / m<sub>Fe</sub> = 1 / 99 rồi giải tìm m."
     ],
-    "solution": "• Phản ứng: Fe<sub>3</sub>O<sub>4</sub> + 2C → 3Fe + 2CO<sub>2</sub>.<br>• Trong m tấn sắt phế liệu có n<sub>Fe3O4</sub> = 0,5m/232 (Mmol) ⇒ m<sub>C pư</sub> = 12m/232 tấn; m<sub>Fe tạo ra</sub> = 84m/232 tấn.<br>• Tổng m<sub>Fe</sub> = 96 + 0,49m + 84m/232; tổng m<sub>C còn</sub> = 4 + 0,01m − 12m/232.<br>• Vì thép chứa 1% C và 99% Fe: 99(4 + 0,01m − 12m/232) = 96 + 0,49m + 84m/232<br>⇔ 300 = 4,98276m ⇒ m = 60,208 ≈ <b>60,2 tấn</b>."
+    "solution": "• Phản ứng: Fe<sub>3</sub>O<sub>4</sub> + 2C → 3Fe + 2CO<sub>2</sub>.<br>• Trong m tấn sắt phế liệu có n<sub>Fe₃O₄</sub> = 0,5m/232 (Mmol) ⇒ m<sub>C pư</sub> = 12m/232 tấn; m<sub>Fe tạo ra</sub> = 84m/232 tấn.<br>• Tổng m<sub>Fe</sub> = 96 + 0,49m + 84m/232; tổng m<sub>C còn</sub> = 4 + 0,01m − 12m/232.<br>• Vì thép chứa 1% C và 99% Fe: 99(4 + 0,01m − 12m/232) = 96 + 0,49m + 84m/232<br>⇔ 300 = 4,98276m ⇒ m = 60,208 ≈ <b>60,2 tấn</b>."
   },
   {
     "id": "vdc02_q9",
@@ -287,9 +287,9 @@
       "Chia cho 45,0 tấn ban đầu thay vì khối lượng thép sau khi mất carbon"
     ],
     "hints": [
-      "n<sub>C pư</sub> = (4/3)·n<sub>O2</sub> = 0,12 Mmol ⇒ m<sub>C pư</sub> = 1,44 tấn.",
+      "n<sub>C pư</sub> = (4/3)·n<sub>O₂</sub> = 0,12 Mmol ⇒ m<sub>C pư</sub> = 1,44 tấn.",
       "m<sub>C còn</sub> = 1,80 − 1,44 = 0,36 tấn."
     ],
-    "solution": "• n<sub>O2</sub> = 2,88 / 32 = 0,09 Mmol ⇒ n<sub>C pư</sub> = (4/3)×0,09 = 0,12 Mmol ⇒ m<sub>C pư</sub> = 1,44 tấn.<br>• m<sub>C ban đầu</sub> = 45,0 × 4% = 1,80 tấn; m<sub>Fe</sub> = 43,20 tấn.<br>• m<sub>C còn lại</sub> = 1,80 − 1,44 = 0,36 tấn.<br>• w = 0,36 / (43,20 + 0,36) × 100% = 0,8264% ≈ <b>0,83%</b>."
+    "solution": "• n<sub>O₂</sub> = 2,88 / 32 = 0,09 Mmol ⇒ n<sub>C pư</sub> = (4/3)×0,09 = 0,12 Mmol ⇒ m<sub>C pư</sub> = 1,44 tấn.<br>• m<sub>C ban đầu</sub> = 45,0 × 4% = 1,80 tấn; m<sub>Fe</sub> = 43,20 tấn.<br>• m<sub>C còn lại</sub> = 1,80 − 1,44 = 0,36 tấn.<br>• w = 0,36 / (43,20 + 0,36) × 100% = 0,8264% ≈ <b>0,83%</b>."
   }
 ]

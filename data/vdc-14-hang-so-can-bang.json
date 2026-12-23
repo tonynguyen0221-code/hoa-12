@@ -68,7 +68,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Bài tập VDC Hằng số Cân bằng",
-    "stem": "Trong quy trình sản xuất sulfuric acid (H₂SO₄) có giai đoạn dùng dung dịch H₂SO₄ 98% hấp thụ sulfur trioxide (SO₃) thu được oleum ( H₂SO₄.SO₃). Sulfur trioxide được tạo thành bằng cách oxi hóa sulfur dioxide bằng oxygen hoặc lượng dư không khí ở nhiệt độ 4500C – 5000C, chất xúc tác vanadium(V) oxide (V2O5 ) theo phương trình hóa học:\n2 S O ( g ) + O ( g ) —← V— O₂ ,4 —5— 0 5 0— C −— 5 0 0 0— C →— 2 S O ( g ) r H 02 9 8 = − 1 9 8 , 4 k J Nếu nồng độ ban đầu của SO₂ và O₂ tương ứng là 4M và 2M thì hiệu suất phản ứng tổng hợp SO₃ đạt 80%. Để tăng hiệu suất phản ứng tổng hợp SO₃ lên 90% thì cần cho SO₂ nồng độ ban đầu 4M phản ứng với O₂ có nồng độ x M. Tính giá trị lớn nhất của x? (Lấy kết quả đến hàng phần trăm)",
+    "stem": "Trong quy trình sản xuất sulfuric acid (H₂SO₄) có giai đoạn dùng dung dịch H₂SO₄ 98% hấp thụ sulfur trioxide (SO₃) thu được oleum ( H₂SO₄.SO₃). Sulfur trioxide được tạo thành bằng cách oxi hóa sulfur dioxide bằng oxygen hoặc lượng dư không khí ở nhiệt độ 4500C – 5000C, chất xúc tác vanadium(V) oxide (V₂O₅ ) theo phương trình hóa học:\n2 S O ( g ) + O ( g ) —← V— O₂ ,4 —5— 0 5 0— C −— 5 0 0 0— C →— 2 S O ( g ) r H 02 9 8 = − 1 9 8 , 4 k J Nếu nồng độ ban đầu của SO₂ và O₂ tương ứng là 4M và 2M thì hiệu suất phản ứng tổng hợp SO₃ đạt 80%. Để tăng hiệu suất phản ứng tổng hợp SO₃ lên 90% thì cần cho SO₂ nồng độ ban đầu 4M phản ứng với O₂ có nồng độ x M. Tính giá trị lớn nhất của x? (Lấy kết quả đến hàng phần trăm)",
     "answer": "3,83",
     "tolerance": 0.02,
     "unit": "M",
@@ -157,10 +157,10 @@
     "tolerance": 0.01,
     "unit": "",
     "traps": [
-      "Xác định sai hệ số tối giản a : b : c : d từ độ biến thiên nồng độ"
+      "Xác định sai hệ số tối giản a: b: c: d từ độ biến thiên nồng độ"
     ],
     "hints": [
-      "Từ đồ thị: Δ[A] = 0,7 − 0,5 = 0,2; Δ[B] = 0,6 − 0,4 = 0,2; Δ[C] = 0,4; Δ[D] = 0,2 ⇒ tỉ lệ 1 : 1 : 2 : 1."
+      "Từ đồ thị: Δ[A] = 0,7 − 0,5 = 0,2; Δ[B] = 0,6 − 0,4 = 0,2; Δ[C] = 0,4; Δ[D] = 0,2 ⇒ tỉ lệ 1: 1: 2: 1."
     ],
     "solution": "<p>Độ biến thiên nồng độ: Δ[A] = 0,2; Δ[B] = 0,2; Δ[C] = 0,4; Δ[D] = 0,2 ⇒ phương trình: A + B ⇌ 2C + D.<br>Tại cân bằng: [A] = 0,5 M; [B] = 0,4 M; [C] = 0,4 M; [D] = 0,2 M.<br>K<sub>C</sub> = (0,4<sup>2</sup> × 0,2) / (0,5 × 0,4) = <strong>0,16</strong>.</p>",
     "image": "images/vdc14_q8_graph.webp"
@@ -183,7 +183,7 @@
     "hints": [
       "Δ[A] = 0,7 − 0,3 = 0,4; Δ[B] = 0,6 − 0,4 = 0,2; Δ[C] = 0,4; Δ[D] = 0,2 ⇒ 2A + B ⇌ 2C + D."
     ],
-    "solution": "<p>Từ đồ thị: [A] giảm 0,7 → 0,3 (Δ = 0,4); [B] giảm 0,6 → 0,4 (Δ = 0,2); [C] tăng 0 → 0,4; [D] tăng 0 → 0,2.<br>Tỉ lệ a : b : c : d = 2 : 1 : 2 : 1 ⇒ 2A + B ⇌ 2C + D.<br>K<sub>C</sub> = (0,4<sup>2</sup> × 0,2) / (0,3<sup>2</sup> × 0,4) = 8/9 ≈ <strong>0,89</strong>.</p>",
+    "solution": "<p>Từ đồ thị: [A] giảm 0,7 → 0,3 (Δ = 0,4); [B] giảm 0,6 → 0,4 (Δ = 0,2); [C] tăng 0 → 0,4; [D] tăng 0 → 0,2.<br>Tỉ lệ a: b: c: d = 2: 1: 2: 1 ⇒ 2A + B ⇌ 2C + D.<br>K<sub>C</sub> = (0,4<sup>2</sup> × 0,2) / (0,3<sup>2</sup> × 0,4) = 8/9 ≈ <strong>0,89</strong>.</p>",
     "image": "images/vdc14_q9_graph.webp"
   },
   {

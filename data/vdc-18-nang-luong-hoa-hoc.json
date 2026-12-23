@@ -91,13 +91,13 @@
     "level": "VDC",
     "category": "calc",
     "source": "VDC Năng lượng hóa học (Câu 5)",
-    "stem": "Dolomite là khoáng vật phổ biến trong tự nhiên, có độ cứng từ 3,5 – 4 và khối lượng riêng là 2,85 ± 0,01 g/cm3. Trong công nghiệp, dolomite là nguyên liệu sản xuất magnesium oxide (MgO, thành phần chính của gạch chịu lửa) theo phản ứng:\nCaCO₃.MgCO3(s) — ot→ CaO(s) + MgO(s) + 2 CO₂(g) Cho nhiệt tạo thành chuẩn (kJ/mol) của CaCO₃.MgCO3(s), CaO(s), MgO(s) và CO₂(g) lần lượt là -2326,3; - 634,9; -601,6 và -393,5. Quá trình phân hủy hoàn toàn 1 kg dolomite theo phản ứng trên đã hấp thụ a kJ nhiệt. Giá trị của a là bao nhiêu? (Chỉ lấy phần số nguyên trong kết quả.)",
+    "stem": "Dolomite là khoáng vật phổ biến trong tự nhiên, có độ cứng từ 3,5 – 4 và khối lượng riêng là 2,85 ± 0,01 g/cm3. Trong công nghiệp, dolomite là nguyên liệu sản xuất magnesium oxide (MgO, thành phần chính của gạch chịu lửa) theo phản ứng:\nCaCO₃.MgCO₃(s) — ot→ CaO(s) + MgO(s) + 2 CO₂(g) Cho nhiệt tạo thành chuẩn (kJ/mol) của CaCO₃.MgCO₃(s), CaO(s), MgO(s) và CO₂(g) lần lượt là -2326,3; - 634,9; -601,6 và -393,5. Quá trình phân hủy hoàn toàn 1 kg dolomite theo phản ứng trên đã hấp thụ a kJ nhiệt. Giá trị của a là bao nhiêu? (Chỉ lấy phần số nguyên trong kết quả.)",
     "answer": "1645",
     "tolerance": 1,
     "unit": "kJ",
     "traps": [
-      "Quên hệ số 2 trước CO2 khi tính ΔrH°.",
-      "Tính sai M(CaCO3·MgCO3) = 100 + 84 = 184."
+      "Quên hệ số 2 trước CO₂ khi tính ΔrH°.",
+      "Tính sai M(CaCO₃·MgCO₃) = 100 + 84 = 184."
     ],
     "hints": [
       "ΔrH° = −634,9 − 601,6 + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.",
@@ -165,7 +165,7 @@
     ],
     "hints": [
       "Năng lượng từ chuyển hóa tạo lactic acid = 250 × 2% × 4,184 = 20,92 kJ.",
-      "n(glucose) = 20,92 / 150 mol ⇒ n(lactic acid) = 2·n(glucose); M(C3H6O3) = 90."
+      "n(glucose) = 20,92 / 150 mol ⇒ n(lactic acid) = 2·n(glucose); M(C₃H₆O₃) = 90."
     ],
     "solution": "<p><b>Bước 1:</b> Năng lượng do quá trình tạo lactic acid cung cấp: Q = 250 × 2% × 4,184 = 20,92 kJ.</p><p><b>Bước 2:</b> n<sub>glucose</sub> = 20,92 / 150 mol ⇒ n<sub>lactic acid</sub> = 2 × (20,92 / 150) ≈ 0,27893 mol.</p><p><b>Bước 3:</b> m<sub>lactic acid</sub> = 0,27893 × 90 = 25,104 g ≈ <b>25,1 g</b>.</p>"
   },
@@ -177,15 +177,15 @@
     "level": "VDC",
     "category": "calc",
     "source": "VDC Năng lượng hóa học (Câu 9)",
-    "stem": "<p>Phản ứng nhiệt nhôm dùng hỗn hợp thermite (Al và Fe<sub>2</sub>O<sub>3</sub>) để hàn đường ray tàu hỏa: 2Al(s) + Fe<sub>2</sub>O<sub>3</sub>(s) → 2Fe(s) + Al<sub>2</sub>O<sub>3</sub>(s). Cho Δ<sub>f</sub>H°<sub>298</sub>(Al<sub>2</sub>O<sub>3</sub>(s)) = −1675,7 kJ/mol và Δ<sub>f</sub>H°<sub>298</sub>(Fe<sub>2</sub>O<sub>3</sub>(s)) = −824,2 kJ/mol. Khi cho 42,8 gam hỗn hợp Al và Fe<sub>2</sub>O<sub>3</sub> (tỉ lệ mol tương ứng 2 : 1) phản ứng hoàn toàn thì lượng nhiệt tỏa ra bằng bao nhiêu kJ? (Làm tròn đến hàng đơn vị)</p>",
+    "stem": "<p>Phản ứng nhiệt nhôm dùng hỗn hợp thermite (Al và Fe<sub>2</sub>O<sub>3</sub>) để hàn đường ray tàu hỏa: 2Al(s) + Fe<sub>2</sub>O<sub>3</sub>(s) → 2Fe(s) + Al<sub>2</sub>O<sub>3</sub>(s). Cho Δ<sub>f</sub>H°<sub>298</sub>(Al<sub>2</sub>O<sub>3</sub>(s)) = −1675,7 kJ/mol và Δ<sub>f</sub>H°<sub>298</sub>(Fe<sub>2</sub>O<sub>3</sub>(s)) = −824,2 kJ/mol. Khi cho 42,8 gam hỗn hợp Al và Fe<sub>2</sub>O<sub>3</sub> (tỉ lệ mol tương ứng 2: 1) phản ứng hoàn toàn thì lượng nhiệt tỏa ra bằng bao nhiêu kJ? (Làm tròn đến hàng đơn vị)</p>",
     "answer": "170",
     "tolerance": 0.5,
     "unit": "kJ",
     "traps": [
-      "Tính sai số mol hỗn hợp: 2·M(Al) + M(Fe2O3) = 54 + 160 = 214 g cho mỗi mol phản ứng."
+      "Tính sai số mol hỗn hợp: 2·M(Al) + M(Fe₂O₃) = 54 + 160 = 214 g cho mỗi mol phản ứng."
     ],
     "hints": [
-      "ΔrH° = −1675,7 − (−824,2) = −851,5 kJ cho 1 mol Fe2O3 (214 g hỗn hợp).",
+      "ΔrH° = −1675,7 − (−824,2) = −851,5 kJ cho 1 mol Fe₂O₃ (214 g hỗn hợp).",
       "42,8 / 214 = 0,2 mol phản ứng."
     ],
     "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = −1675,7 − (−824,2) = −851,5 kJ.</p><p>Đặt n<sub>Fe<sub>2</sub>O<sub>3</sub></sub> = x ⇒ n<sub>Al</sub> = 2x ⇒ 160x + 27×2x = 42,8 ⇒ 214x = 42,8 ⇒ x = 0,2 mol.</p><p>Lượng nhiệt tỏa ra: Q = 0,2 × 851,5 = 170,3 kJ ≈ <b>170 kJ</b>.</p>"
@@ -203,12 +203,12 @@
     "tolerance": 0.2,
     "unit": "g",
     "traps": [
-      "Đếm thiếu số liên kết C–C (C3H8 có 2, C4H10 có 3) hoặc nhân sai số liên kết C=O (mỗi CO2 có 2 liên kết C=O).",
+      "Đếm thiếu số liên kết C–C (C₃H₈ có 2, C₄H₁₀ có 3) hoặc nhân sai số liên kết C=O (mỗi CO₂ có 2 liên kết C=O).",
       "Nhân 0,71 thay vì chia 0,71 khi tính nhiệt lượng cần đốt."
     ],
     "hints": [
-      "ΔrH°(C3H8) = 2×347 + 8×414 + 5×498 − (6×736 + 8×469) = −1672 kJ/mol.",
-      "ΔrH°(C4H10) = 3×347 + 10×414 + 6,5×498 − (8×736 + 10×469) = −2160 kJ/mol.",
+      "ΔrH°(C₃H₈) = 2×347 + 8×414 + 5×498 − (6×736 + 8×469) = −1672 kJ/mol.",
+      "ΔrH°(C₄H₁₀) = 3×347 + 10×414 + 6,5×498 − (8×736 + 10×469) = −2160 kJ/mol.",
       "Q(nước) = 2 × 4,2 × 75 = 630 kJ ⇒ Q(đốt) = 630 / 0,71 kJ."
     ],
     "solution": "<p><b>Bước 1:</b> Tính nhiệt đốt cháy theo năng lượng liên kết:</p><p>• C<sub>3</sub>H<sub>8</sub> + 5O<sub>2</sub> → 3CO<sub>2</sub> + 4H<sub>2</sub>O: Δ<sub>r</sub>H°<sub>1</sub> = 2×347 + 8×414 + 5×498 − (6×736 + 8×469) = −1672 kJ/mol.</p><p>• C<sub>4</sub>H<sub>10</sub> + 6,5O<sub>2</sub> → 4CO<sub>2</sub> + 5H<sub>2</sub>O: Δ<sub>r</sub>H°<sub>2</sub> = 3×347 + 10×414 + 6,5×498 − (8×736 + 10×469) = −2160 kJ/mol.</p><p><b>Bước 2:</b> Nhiệt lượng nước cần hấp thụ: Q<sub>thu</sub> = 2 × 4,2 × (100 − 25) = 630 kJ ⇒ Q<sub>tỏa</sub> = 630 / 0,71 ≈ 887,32 kJ.</p><p><b>Bước 3:</b> Đặt n<sub>C<sub>3</sub>H<sub>8</sub></sub> = x, n<sub>C<sub>4</sub>H<sub>10</sub></sub> = 2x ⇒ x(1672 + 2×2160) = 887,32 ⇒ x = 0,14808 mol.</p><p>m<sub>gas</sub> = 0,14808 × (44 + 2×58) = 23,69 g ≈ <b>23,7 g</b>.</p>"
@@ -252,7 +252,7 @@
     ],
     "hints": [
       "ΔrH°(1) = +205,9 kJ/mol; ΔrH°(2) = −802,5 kJ/mol.",
-      "0,30 tấn H2 = 0,15 triệu mol ⇒ n(CH4 ở 1) = 0,05 triệu mol (0,80 tấn).",
+      "0,30 tấn H₂ = 0,15 triệu mol ⇒ n(CH4 ở 1) = 0,05 triệu mol (0,80 tấn).",
       "n(CH4 ở 2) = (0,05 × 205,9) / (0,90 × 802,5) triệu mol."
     ],
     "solution": "<p><b>Bước 1:</b> Δ<sub>r</sub>H°<sub>(1)</sub> = −110,5 − (−74,6 − 241,8) = +205,9 kJ; Δ<sub>r</sub>H°<sub>(2)</sub> = −393,5 + 2×(−241,8) − (−74,6) = −802,5 kJ.</p><p><b>Bước 2:</b> n<sub>H<sub>2</sub></sub> = 0,30 / 2 = 0,15 Mmol ⇒ n<sub>CH<sub>4</sub>(1)</sub> = 0,05 Mmol.</p><p><b>Bước 3:</b> Lượng CH<sub>4</sub> đốt ở (2): n<sub>CH<sub>4</sub>(2)</sub> = (0,05 × 205,9) / (0,90 × 802,5) ≈ 0,014254 Mmol.</p><p>Tổng m<sub>CH<sub>4</sub></sub> = (0,05 + 0,014254) × 16 = 1,028 tấn ≈ <b>1,03 tấn</b>.</p>"
@@ -274,7 +274,7 @@
     ],
     "hints": [
       "ΔrH°(1) = +179,2 kJ/mol; 280 tấn CaO = 5 triệu mol ⇒ Q cần = 896 triệu kJ.",
-      "Theo Eb: ΔrH°(CH4) = −802 kJ/mol; ΔrH°(C2H6) = −1406 kJ/mol."
+      "Theo Eb: ΔrH°(CH4) = −802 kJ/mol; ΔrH°(C₂H₆) = −1406 kJ/mol."
     ],
     "solution": "<p><b>Bước 1:</b> Δ<sub>r</sub>H°<sub>(1)</sub> = −634,9 − 393,5 − (−1207,6) = +179,2 kJ/mol. Với 280 tấn CaO (5 Mmol): Q<sub>cần</sub> = 5 × 179,2 = 896×10<sup>6</sup> kJ.</p><p><b>Bước 2:</b> Nhiệt đốt cháy tính theo E<sub>b</sub>: Δ<sub>r</sub>H°(CH<sub>4</sub>) = 4×414 + 2×498 − (2×799 + 4×464) = −802 kJ/mol; Δ<sub>r</sub>H°(C<sub>2</sub>H<sub>6</sub>) = 347 + 6×414 + 3,5×498 − (4×799 + 6×464) = −1406 kJ/mol.</p><p><b>Bước 3:</b> 1 mol LNG tỏa: 0,96×802 + 0,04×1406 = 826,16 kJ ⇒ n<sub>LNG</sub> = 896 / (0,95 × 826,16) = 1,14162 Mmol.</p><p>m<sub>LNG</sub> = 1,14162 × (0,96×16 + 0,04×30) = 18,91 tấn ≈ <b>18,9 tấn</b>.</p>"
   },
