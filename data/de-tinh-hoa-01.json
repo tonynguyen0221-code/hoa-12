@@ -1,0 +1,674 @@
+[
+  {
+    "id": "th1_q1",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Số liên kết peptide trong hợp chất có công thức cấu tạo như hình dưới là:</p>",
+    "options": [
+      "A. 5.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "D",
+    "hints": [
+      "Đếm số nhóm –CO–NH– nối giữa các đơn vị α-amino acid."
+    ],
+    "solution": "Hợp chất là pentapeptide tạo từ 5 gốc α-amino acid ⇒ có <b>4 liên kết peptide</b> (–CO–NH–). Chọn <b>D</b>.",
+    "image": "images/th1_q1.webp"
+  },
+  {
+    "id": "th1_q2",
+    "grade": "12",
+    "chapter": "Nhiệt hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Phản ứng cháy của cồn (ethanol): C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(g). Biết Δ<sub>f</sub>H°<sub>298</sub> của C<sub>2</sub>H<sub>5</sub>OH(l), CO<sub>2</sub>(g), H<sub>2</sub>O(g) lần lượt là −277,69; −393,51; −241,82 kJ/mol. Lượng nhiệt tỏa ra khi bình cồn 70° bốc cháy là 7516,167 kJ (d<sub>ethanol</sub> = 0,8 g/mL). Thể tích cồn 70° chứa trong bình là bao nhiêu mL? <i>(Làm tròn đến hàng đơn vị)</i></p>",
+    "options": [
+      "A. 500.",
+      "B. 600.",
+      "C. 300.",
+      "D. 250."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tính Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,51) + 3(−241,82) − (−277,69)."
+    ],
+    "solution": "Δ<sub>r</sub>H°<sub>298</sub> = −1234,79 kJ/mol.<br>n<sub>ethanol</sub> = 7516,167 / 1234,79 = 6,087 mol ⇒ m = 280 g ⇒ V<sub>nguyên chất</sub> = 280 / 0,8 = 350 mL.<br>V<sub>cồn 70°</sub> = 350 / 0,7 = <b>500 mL</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "th1_q3",
+    "grade": "12",
+    "chapter": "Alcohol",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Ở điều kiện thường, hợp chất hữu cơ X tồn tại ở trạng thái lỏng có %C = 60,00%; %H = 13,33%; %O = 26,67%. Cho các nhận định sau về X:<br>(1) Công thức phân tử của X là C<sub>3</sub>H<sub>8</sub>O.<br>(2) X tạo được liên kết hydrogen với nước.<br>(3) Oxi hóa X bằng CuO luôn cho sản phẩm có phản ứng với thuốc thử Tollens.<br>(4) X là alcohol.<br>Hãy sắp xếp các nhận định đúng theo thứ tự tăng dần:</p>",
+    "options": [
+      "A. 13.",
+      "B. 124.",
+      "C. 123.",
+      "D. 134."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tỉ lệ C : H : O = 3 : 8 : 1 ⇒ C<sub>3</sub>H<sub>8</sub>O. Do ở trạng thái lỏng nên X là alcohol (C<sub>3</sub>H<sub>7</sub>OH), không phải ether (CH<sub>3</sub>OC<sub>2</sub>H<sub>5</sub> sôi ở 7,4°C là chất khí)."
+    ],
+    "solution": "C : H : O = 5 : 13,33 : 1,667 = 3 : 8 : 1 ⇒ CTPT là <b>C<sub>3</sub>H<sub>8</sub>O</b> ((1) đúng). Vì X ở trạng thái lỏng ở điều kiện thường nên X là <b>alcohol</b> ((4) đúng, loại ether CH<sub>3</sub>OC<sub>2</sub>H<sub>5</sub> ở thể khí), tạo liên kết hydrogen với nước ((2) đúng). Nếu X là propan-2-ol thì oxi hóa bằng CuO tạo acetone không phản ứng với Tollens ((3) sai). Chọn <b>B (124)</b>."
+  },
+  {
+    "id": "th1_q4",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Cho các tính chất sau: (1) Phản ứng với thuốc thử Tollens; (2) Tạo dung dịch màu xanh lam với Cu(OH)<sub>2</sub>/OH<sup>−</sup> ở nhiệt độ thường; (3) Tham gia phản ứng thủy phân; (4) Tan tốt trong nước; (5) Làm mất màu dung dịch bromine; (6) Lên men thành ethyl alcohol, lactic acid...; (7) Có vị ngọt. Số tính chất <strong>đúng</strong> với glucose là:</p>",
+    "options": [
+      "A. 6.",
+      "B. 4.",
+      "C. 5.",
+      "D. 7."
+    ],
+    "answer": "A",
+    "hints": [
+      "Glucose là monosaccharide nên không tham gia phản ứng thủy phân."
+    ],
+    "solution": "Trừ (3) sai vì glucose là monosaccharide không bị thủy phân, cả 6 tính chất còn lại đều đúng. Chọn <b>A (6)</b>."
+  },
+  {
+    "id": "th1_q5",
+    "grade": "12",
+    "chapter": "Cân bằng hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Xét phản ứng A<sub>2</sub>(g) + B<sub>2</sub>(g) ⇌ 2AB(g) có hằng số cân bằng K<sub>C</sub> = 1,5. Các sơ đồ (i), (ii), (iii) biểu diễn hỗn hợp chứa A<sub>2</sub> (đỏ), B<sub>2</sub> (xanh lam) và AB như hình dưới.<br>Cho các phát biểu:<br>(1) Hỗn hợp (i) ở trạng thái cân bằng.<br>(2) Hỗn hợp (ii) chưa cân bằng, cần chuyển dịch sang phải.<br>(3) Hỗn hợp (i) chưa cân bằng, cần chuyển dịch sang trái.<br>(4) Hỗn hợp (ii) ở trạng thái cân bằng.<br>(5) Hỗn hợp (iii) chưa cân bằng, cần chuyển dịch sang phải.<br>Liệt kê phát biểu đúng theo thứ tự tăng dần:</p>",
+    "options": [
+      "A. 235.",
+      "B. 12.",
+      "C. 34.",
+      "D. 345."
+    ],
+    "answer": "D",
+    "hints": [
+      "Đếm số phân tử mỗi loại để tính Q<sub>C</sub> = [AB]<sup>2</sup> / ([A<sub>2</sub>][B<sub>2</sub>]) và so sánh với K<sub>C</sub> = 1,5."
+    ],
+    "solution": "• (i): 1 A<sub>2</sub>, 2 B<sub>2</sub>, 4 AB ⇒ Q<sub>C</sub> = 4<sup>2</sup>/(1×2) = 8 > 1,5 ⇒ chuyển dịch sang trái → <b>(3) đúng</b>.<br>• (ii): 2 A<sub>2</sub>, 3 B<sub>2</sub>, 3 AB ⇒ Q<sub>C</sub> = 3<sup>2</sup>/(2×3) = 1,5 = K<sub>C</sub> ⇒ cân bằng → <b>(4) đúng</b>.<br>• (iii): 2 A<sub>2</sub>, 2 B<sub>2</sub>, 2 AB ⇒ Q<sub>C</sub> = 2<sup>2</sup>/(2×2) = 1,0 < 1,5 ⇒ chuyển dịch sang phải → <b>(5) đúng</b>.<br>Chọn <b>D (345)</b>.",
+    "image": "images/th1_q5.webp"
+  },
+  {
+    "id": "th1_q6",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Một đoạn polymer X (do hai monomer tạo nên từ phản ứng trùng ngưng sinh ra X và nước) có cấu tạo như hình dưới. Để sản xuất được 1 tấn X cần bao nhiêu kg monomer có phân tử khối lớn hơn? Biết hiệu suất của quá trình là 80%.</p>",
+    "options": [
+      "A. 821.",
+      "B. 824.",
+      "C. 823.",
+      "D. 825."
+    ],
+    "answer": "D",
+    "hints": [
+      "Xác định 2 monomer: glutaric acid HOOC–(CH<sub>2</sub>)<sub>3</sub>–COOH (M = 132) và neopentyl glycol HO–CH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>–OH (M = 104)."
+    ],
+    "solution": "Mắt xích X: –CO–(CH<sub>2</sub>)<sub>3</sub>–CO–O–CH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>–O– có M = 132 + 104 − 36 = 200.<br>Monomer có M lớn hơn là glutaric acid (M = 132).<br>m = 1000 × (132 / 200) / 0,8 = <b>825 kg</b>. Chọn <b>D</b>.",
+    "image": "images/th1_q6.webp"
+  },
+  {
+    "id": "th1_q7",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Dựa vào thông tin về tinh bột kháng (resistant starch): xuất hiện tự nhiên trong khoai tây, yến mạch, đu đủ, chuối xanh; cơm nguội có hàm lượng tinh bột kháng cao hơn cơm nóng; lên men trong ruột già tạo acid béo chuỗi ngắn giúp ổn định đường huyết. Cho các phát biểu:<br>(1) Chuối xanh, yến mạch, đu đủ, khoai tây có hàm lượng tinh bột kháng cao.<br>(2) Cơm nóng có hàm lượng tinh bột kháng cao hơn cơm nguội.<br>(3) Tinh bột kháng tạo ra ít năng lượng hơn tinh bột bình thường, giúp hạn chế béo phì và ổn định đường huyết.<br>(4) Tinh bột kháng giúp ruột kết khỏe mạnh nhờ vi khuẩn tốt biến đổi thành các acid béo chuỗi ngắn.<br>(5) Để nguội cơm, mì trong tủ lạnh qua đêm hoặc bổ sung men maltogenic amylase giúp tăng lượng tinh bột kháng.<br>Số phát biểu <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. 5.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "D",
+    "hints": [
+      "Kiểm tra phát biểu (2): cơm nguội có hàm lượng tinh bột kháng cao hơn cơm nóng."
+    ],
+    "solution": "Các phát biểu đúng là (1), (3), (4), (5) → <b>4 phát biểu đúng</b>. Phát biểu (2) sai vì cơm nguội giàu tinh bột kháng hơn cơm nóng. Chọn <b>D</b>."
+  },
+  {
+    "id": "th1_q8",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Trypsin là enzyme tiêu hóa xúc tác thủy phân liên kết peptide ở phía carboxyl của các amino acid arginine (Arg) và lysine (Lys). Thủy phân peptide: Ala–Phe–Lys–Val–Met–Tyr–Gly–Arg–Ser–Trp–Leu–His bằng enzyme trypsin thu được tối đa bao nhiêu peptide có mạch ngắn hơn?</p>",
+    "options": [
+      "A. 2.",
+      "B. 5.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [
+      "Cắt sau mỗi vị trí Lys và Arg."
+    ],
+    "solution": "Trypsin cắt ở 2 vị trí (sau Lys và sau Arg) tạo thành <b>3 đoạn peptide</b>: (1) Ala–Phe–Lys, (2) Val–Met–Tyr–Gly–Arg, (3) Ser–Trp–Leu–His. Chọn <b>C</b>."
+  },
+  {
+    "id": "th1_q9",
+    "grade": "12",
+    "chapter": "Hóa vô cơ ứng dụng",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Calcium hydroxyl-apatite [Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub>] được tổng hợp theo sơ đồ: CaCO<sub>3</sub> → Ca(NO<sub>3</sub>)<sub>2</sub>·4H<sub>2</sub>O → Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub>. Một nhà máy sản xuất 1 triệu tuýp kem đánh răng (75 g/tuýp) chứa 7% Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub>. Tính khối lượng (tấn) đá vôi (chứa 1% tạp chất trơ) cần dùng, biết hiệu suất cả quá trình là 88%? <i>(Làm tròn đến hàng đơn vị)</i></p>",
+    "options": [
+      "A. 6.",
+      "B. 7.",
+      "C. 5.",
+      "D. 4."
+    ],
+    "answer": "A",
+    "hints": [
+      "Bảo toàn Ca: 10 CaCO<sub>3</sub> (1000) → 1 Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub> (1004)."
+    ],
+    "solution": "m<sub>apatite</sub> = 10<sup>6</sup> × 75 g × 7% = 5,25 tấn.<br>m<sub>CaCO3</sub> = 5,25 × (1000/1004) / 0,88 = 5,942 tấn ⇒ m<sub>đá vôi</sub> = 5,942 / 0,99 = 6,002 ≈ <b>6 tấn</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "th1_q10",
+    "grade": "12",
+    "chapter": "Chuẩn độ acid–base",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Một viên thuốc 1,00 g chứa morphine (M = 285,34, monobase có acid liên hợp pK<sub>a</sub> = 8,21) và chất trơ. Hòa tan viên thuốc trong 50,0 mL HCl 0,1000 M rồi chuẩn độ ngược acid dư bằng NaOH 0,1000 M.<br><b>(I)</b> Nếu viên thuốc chỉ chứa morphine thì cần 35,0 mL NaOH để đạt điểm cuối.<br><b>(II)</b> Methyl đỏ (đổi màu trong khoảng pH = 4,4 – 6,2) là chất chỉ thị thích hợp cho chuẩn độ này.<br>Câu nào sau đây là đúng?</p>",
+    "options": [
+      "A. Chỉ (I).",
+      "B. Chỉ (II).",
+      "C. Cả (I) và (II).",
+      "D. Không phải (I) và không phải (II)."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tính n<sub>morphine</sub> = 1/285,34 = 3,505 mmol; n<sub>HCl</sub> = 5,0 mmol ⇒ V<sub>NaOH</sub> ≈ 15,0 mL."
+    ],
+    "solution": "• <b>(I) Sai:</b> n<sub>morphine</sub> = 1,00/285,34 = 3,505 mmol ⇒ n<sub>HCl dư</sub> = 5,00 − 3,505 = 1,495 mmol ⇒ V<sub>NaOH</sub> ≈ <b>15,0 mL</b> (không phải 35,0 mL).<br>• <b>(II) Đúng:</b> Tại điểm tương đương, dung dịch chứa muối BH<sup>+</sup> (pK<sub>a</sub> = 8,21, C ≈ 0,054 M) có pH ≈ ½(8,21 − lg 0,054) ≈ 4,74 nằm trong khoảng đổi màu 4,4–6,2 của methyl đỏ. Chọn <b>B</b>.",
+    "image": "images/th1_q10.webp"
+  },
+  {
+    "id": "th1_q11",
+    "grade": "12",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Ethephon là chất điều hòa sinh trưởng thực vật làm trái cây nhanh chín, có công thức như hình bên. Phản ứng: Ethephon + H<sub>2</sub>O → X + H<sub>3</sub>PO<sub>4</sub> + HCl. Tên của X là:</p>",
+    "options": [
+      "A. ethylene.",
+      "B. methane.",
+      "C. acetylene.",
+      "D. formaldehyde."
+    ],
+    "answer": "A",
+    "hints": [
+      "Ethephon là Cl–CH<sub>2</sub>–CH<sub>2</sub>–PO(OH)<sub>2</sub>."
+    ],
+    "solution": "Cl–CH<sub>2</sub>–CH<sub>2</sub>–PO(OH)<sub>2</sub> + H<sub>2</sub>O → <b>CH<sub>2</sub>=CH<sub>2</sub> (ethylene)</b> + H<sub>3</sub>PO<sub>4</sub> + HCl. Chọn <b>A</b>.",
+    "image": "images/th1_q11.webp"
+  },
+  {
+    "id": "th1_q12",
+    "grade": "12",
+    "chapter": "Đại cương Hóa hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Trong quá trình tinh chế benzoic acid bằng phương pháp kết tinh lại: hòa tan benzoic acid thô trong dung môi ở nhiệt độ cao, sau đó tiến hành ...(1)... để loại bỏ tạp chất không tan; để nguội từ từ rồi làm lạnh để ...(2)... benzoic acid. Nội dung phù hợp trong (1) và (2) lần lượt là:</p>",
+    "options": [
+      "A. kết tinh – bay hơi.",
+      "B. lọc nóng – trung hòa.",
+      "C. làm lạnh – kết tinh.",
+      "D. lọc nóng – kết tinh."
+    ],
+    "answer": "D",
+    "hints": [
+      "Lọc khi dung dịch còn nóng để loại tạp chất không tan, rồi làm lạnh để kết tinh."
+    ],
+    "solution": "Quy trình kết tinh lại: hòa tan nóng → <b>lọc nóng</b> → làm lạnh để <b>kết tinh</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "th1_q13",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Xăng sinh học E5 chứa 5% thể tích ethanol. Dùng toàn bộ lượng ethanol lên men từ 1 tấn củ sắn khô (40% tinh bột) với hiệu suất toàn bộ quá trình 82% để pha chế xăng E5 (d<sub>ethanol</sub> = 0,8 kg/L) thu được V lít xăng E5. Giá trị của V là: <i>(Làm tròn đến hàng đơn vị)</i></p>",
+    "options": [
+      "A. 4657.",
+      "B. 11641.",
+      "C. 5679.",
+      "D. 4934."
+    ],
+    "answer": "A",
+    "hints": [
+      "m<sub>tinh bột</sub> = 400 kg ⇒ n<sub>C6H10O5</sub> = 400/162 kmol ⇒ n<sub>C2H5OH</sub> = 2 × (400/162) × 0,82."
+    ],
+    "solution": "m<sub>ethanol</sub> = (400/162) × 2 × 46 × 0,82 = 186,27 kg ⇒ V<sub>ethanol</sub> = 186,27 / 0,8 = 232,84 L.<br>V<sub>E5</sub> = 232,84 / 0,05 = 4656,8 ≈ <b>4657 lít</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "th1_q14",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Bậc của amine trong phân tử cocaine (công thức như hình dưới) là:</p>",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [
+      "Đếm số gốc hydrocarbon liên kết trực tiếp với nguyên tử N."
+    ],
+    "solution": "Nguyên tử N trong cocaine liên kết với 3 nguyên tử carbon (1 nhóm –CH<sub>3</sub> và 2 nguyên tử C trong vòng) ⇒ amine <b>bậc 3</b>. Chọn <b>C</b>.",
+    "image": "images/th1_q14.webp"
+  },
+  {
+    "id": "th1_q15",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Đường nghịch chuyển là hỗn hợp đồng mol của glucose và fructose thu được từ thủy phân saccharose (xúc tác acid, đun nóng). Cho các phát biểu:<br>(a) Phương trình: C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> + H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (glucose) + C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (fructose).<br>(b) Đường nghịch chuyển ngọt hơn saccharose vì chứa fructose.<br>(c) Khi chế biến mứt, đường nghịch chuyển hình thành nhờ xúc tác acid trong trái cây và nhiệt độ đun nóng.<br>(d) Từ 20 tấn saccharose thu được tối đa 21,05 tấn đường nghịch chuyển.<br>Có bao nhiêu phát biểu <strong>đúng</strong>?</p>",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 1.",
+      "D. 4."
+    ],
+    "answer": "D",
+    "hints": [
+      "Kiểm tra ý (d): 20 × (360 / 342) = 21,05 tấn."
+    ],
+    "solution": "Cả 4 phát biểu (a), (b), (c), (d) đều <b>đúng</b> (ý d: m = 20 × 360/342 = 21,05 tấn). Chọn <b>D</b>."
+  },
+  {
+    "id": "th1_q16",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Cho sơ đồ phản ứng (đúng tỉ lệ mol): X (+ 2NaOH) → Y (+ H<sub>2</sub>SO<sub>4</sub>) → Z → tơ nylon-6,6. Biết X có CTPT C<sub>9</sub>H<sub>16</sub>O<sub>4</sub>. Số công thức cấu tạo của X thỏa mãn sơ đồ trên là:</p>",
+    "options": [
+      "A. 6.",
+      "B. 4.",
+      "C. 3.",
+      "D. 2."
+    ],
+    "answer": "C",
+    "hints": [
+      "Z là adipic acid HOOC–(CH<sub>2</sub>)<sub>4</sub>–COOH (6 C). Còn lại 3 C cho các gốc R<sub>1</sub>, R<sub>2</sub>."
+    ],
+    "solution": "Z là HOOC–(CH<sub>2</sub>)<sub>4</sub>–COOH. X là R<sub>1</sub>OOC–(CH<sub>2</sub>)<sub>4</sub>–COOR<sub>2</sub> với tổng số C của R<sub>1</sub> + R<sub>2</sub> = 3:<br>• CH<sub>3</sub>OOC–(CH<sub>2</sub>)<sub>4</sub>–COOC<sub>2</sub>H<sub>5</sub> (1 chất).<br>• HOOC–(CH<sub>2</sub>)<sub>4</sub>–COOC<sub>3</sub>H<sub>7</sub> (2 chất: propyl và isopropyl).<br>Tổng cộng <b>3 CTCT</b>. Chọn <b>C</b>."
+  },
+  {
+    "id": "th1_q17",
+    "grade": "12",
+    "chapter": "Cân bằng hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Theo dõi số mol các chất trong bình 1 L: ban đầu (t<sub>0</sub>) có 1,0 mol H<sub>2</sub>, 1,0 mol I<sub>2</sub>, 0 mol HI; tại t<sub>1</sub> còn 0,6 mol H<sub>2</sub>, 0,6 mol I<sub>2</sub>, a mol HI; tại t<sub>4</sub> (cân bằng) còn 0,2 mol H<sub>2</sub>, 0,2 mol I<sub>2</sub>, 1,6 mol HI; từ t<sub>5</sub> trở đi HI giữ nguyên bằng b.<br>Cho các phát biểu:<br>(1) Phản ứng thuận nghịch là: 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g).<br>(2) Hằng số cân bằng K<sub>C</sub> bằng 64.<br>(3) Từ t<sub>4</sub>, phản ứng thuận và nghịch xảy ra với tốc độ khác nhau.<br>(4) Giá trị của a và b lần lượt bằng 0,8 và 1,6.<br>Liệt kê phát biểu <strong>đúng</strong> theo thứ tự tăng dần:</p>",
+    "options": [
+      "A. 23.",
+      "B. 14.",
+      "C. 24.",
+      "D. 124."
+    ],
+    "answer": "C",
+    "hints": [
+      "H<sub>2</sub> và I<sub>2</sub> giảm dần còn HI tăng dần ⇒ chiều thuận là H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI."
+    ],
+    "solution": "• (1) Sai: Chiều thuận là H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g).<br>• (2) <b>Đúng</b>: K<sub>C</sub> = 1,6<sup>2</sup> / (0,2 × 0,2) = <b>64</b>.<br>• (3) Sai: Tại cân bằng (từ t<sub>4</sub>), v<sub>thuận</sub> = v<sub>nghịch</sub>.<br>• (4) <b>Đúng</b>: a = 2×(1,0 − 0,6) = 0,8; b = 1,6.<br>Chọn <b>C (24)</b>."
+  },
+  {
+    "id": "th1_q18",
+    "grade": "12",
+    "chapter": "Tốc độ phản ứng",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Xét phản ứng: S<sub>2</sub>O<sub>8</sub><sup>2−</sup> + 3I<sup>−</sup> → 2SO<sub>4</sub><sup>2−</sup> + I<sub>3</sub><sup>−</sup> có v = k·[S<sub>2</sub>O<sub>8</sub><sup>2−</sup>]<sup>n</sup>·[I<sup>−</sup>]<sup>m</sup>. Kết quả 4 thí nghiệm: TN1 ([0,018; 0,036] → v = 2,6×10<sup>−6</sup> M/s); TN2 ([0,027; 0,036] → 3,9×10<sup>−6</sup>); TN3 ([0,036; 0,054] → 7,8×10<sup>−6</sup>); TN4 ([0,050; 0,072] → 1,4×10<sup>−5</sup>).<br>(I) n = 1; m = 3.<br>(II) n = 1; m = 1.<br>(III) Giá trị trung bình k = 4·10<sup>−3</sup> M·s.<br>Phát biểu nào <strong>đúng</strong>?</p>",
+    "options": [
+      "A. Chỉ (I).",
+      "B. Chỉ (II).",
+      "C. Cả (II) và (III).",
+      "D. Cả (I) và (III)."
+    ],
+    "answer": "B",
+    "hints": [
+      "Kiểm tra đơn vị của hằng số tốc độ k cho phản ứng bậc 2!"
+    ],
+    "solution": "• TN1→TN2: [S<sub>2</sub>O<sub>8</sub><sup>2−</sup>] tăng 1,5 lần, v tăng 1,5 lần ⇒ n = 1.<br>• TN2→TN3: [S<sub>2</sub>O<sub>8</sub><sup>2−</sup>] tăng 4/3 lần, [I<sup>−</sup>] tăng 1,5 lần, v tăng 2 lần = (4/3)×1,5 ⇒ m = 1 → <b>(II) đúng</b>.<br>• (III) Sai ở <b>đơn vị</b>: k = v/(M<sup>2</sup>) có đơn vị là <b>M<sup>−1</sup>·s<sup>−1</sup></b> (không phải M·s). Chọn <b>B</b>."
+  },
+  {
+    "id": "th1_tf1",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Lactose là disaccharide gồm galactose và glucose nối qua liên kết β-1,4-glycoside, được thủy phân nhờ enzyme lactase ở ruột non (pH 5–7). Hình dưới biểu diễn cấu tạo lactose và ảnh hưởng của pH đến hoạt độ enzyme lactase:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Lactose chứa liên kết β-1,4-glycoside hình thành giữa nhóm hydroxyl trên C-1 của galactose và C-4 của glucose.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Lactose có thể tồn tại cả dạng vòng và dạng mở vòng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Enzyme lactase hoạt động tối ưu ở pH gần bằng 6. Nếu pH dưới 5 hoặc trên 7 thì hoạt động của enzyme lactase giảm mạnh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Những người gặp phải tình trạng không dung nạp lactose sẽ vĩnh viễn không sử dụng được sữa.",
+        "ans": false,
+        "trap": "Có thể dùng sữa không lactose hoặc bổ sung chế phẩm enzyme lactase"
+      }
+    ],
+    "hints": [
+      "Đọc kĩ đoạn văn: các chế phẩm thương mại cho phép người không dung nạp lactose vẫn sử dụng sản phẩm sữa bình thường."
+    ],
+    "solution": "<b>a) Đúng.</b><br><b>b) Đúng:</b> Đơn vị glucose còn nhóm –OH hemiacetal tự do nên mở vòng được.<br><b>c) Đúng:</b> Theo đồ thị, hoạt độ đạt đỉnh 100% tại pH ≈ 6 và giảm mạnh khi pH < 5 hoặc pH > 7.<br><b>d) Sai:</b> Có thể dùng chế phẩm bổ sung enzyme lactase hoặc sữa tách lactose.",
+    "image": "images/th1_tf1.webp"
+  },
+  {
+    "id": "th1_tf2",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Aniline (t°<sub>nc</sub> = −6,3°C; t°<sub>s</sub> = 184,13°C; độ tan 3,6 g/100 g nước ở 20°C) được điều chế trong phòng thí nghiệm bằng cách khử nitrobenzene bằng Zn trong dung dịch HCl (phản ứng 1), rồi kiềm hóa bằng NaOH dư (sơ đồ hình dưới).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Độ tan của aniline trong nước lớn hơn độ tan của aniline trong dung dịch acid và dung dịch kiềm.",
+        "ans": false,
+        "trap": "Aniline tan rất tốt trong dung dịch acid do tạo muối C6H5NH3+"
+      },
+      {
+        "label": "b",
+        "text": "Quá trình điều chế aniline từ nitrobenzene biểu diễn được bằng sơ đồ phản ứng như hình dưới.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong phản ứng khử nitrobenzene bằng Zn (phản ứng 1), số mol HCl phản ứng gấp 7 lần số mol nitrobenzene.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phương pháp có thể sử dụng để tách aniline ra khỏi hỗn hợp sau kiềm hóa là phương pháp chiết lỏng – lỏng vì độ tan của aniline nhỏ hơn 3,6 g/100 g dung dịch.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Cân bằng phản ứng (1): C<sub>6</sub>H<sub>5</sub>NO<sub>2</sub> + 3Zn + 7HCl → C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub>Cl + 3ZnCl<sub>2</sub> + 2H<sub>2</sub>O."
+    ],
+    "solution": "<b>a) Sai:</b> Aniline ít tan trong nước nhưng tan tốt trong dung dịch acid (tạo muối ammonium tan).<br><b>b) Đúng.</b><br><b>c) Đúng:</b> C<sub>6</sub>H<sub>5</sub>NO<sub>2</sub> + 3Zn + <b>7HCl</b> → C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub>Cl + 3ZnCl<sub>2</sub> + 2H<sub>2</sub>O.<br><b>d) Đúng:</b> Aniline ít tan trong nước, tách lớp nên có thể tách bằng phương pháp chiết lỏng – lỏng.",
+    "image": "images/th1_tf2.webp"
+  },
+  {
+    "id": "th1_tf3",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Tylenol 500 mg (thành phần chính là Paracetamol / acetaminophen) được điều chế từ <i>p</i>-aminophenol và acetic anhydride theo sơ đồ hình dưới:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tylenol chứa liên kết peptide.",
+        "ans": false,
+        "trap": "Là liên kết amide (-CO-NH-), không phải liên kết peptide giữa hai α-amino acid"
+      },
+      {
+        "label": "b",
+        "text": "1 mol Tylenol phản ứng với tối đa 2 mol NaOH.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng điều chế Tylenol là phản ứng ester hóa.",
+        "ans": false,
+        "trap": "Là phản ứng acyl hóa nhóm -NH2 tạo amide"
+      },
+      {
+        "label": "d",
+        "text": "Để sản xuất 10 nghìn hộp thuốc, mỗi hộp chứa 325 viên Tylenol 500 mg cần 1564 kg p-aminophenol (hiệu suất cả quá trình 75%).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "M(Tylenol) = 151; M(p-aminophenol) = 109. Kiểm tra phản ứng của Tylenol với NaOH đun nóng (nhóm –OH phenol + nhóm amide)."
+    ],
+    "solution": "<b>a) Sai:</b> Liên kết –CO–NH– trong Tylenol là liên kết <b>amide</b> (không phải liên kết peptide).<br><b>b) Đúng:</b> 1 nhóm –OH phenol (1 NaOH) + thủy phân nhóm –NH–COCH<sub>3</sub> (1 NaOH) = tối đa 2 mol NaOH.<br><b>c) Sai:</b> Là phản ứng tạo amide.<br><b>d) Đúng:</b> m<sub>Tylenol</sub> = 10 000 × 325 × 0,5 g = 1625 kg ⇒ m<sub>p-aminophenol</sub> = 1625 × (109/151) / 0,75 = <b>1564 kg</b>.",
+    "image": "images/th1_tf3.webp"
+  },
+  {
+    "id": "th1_tf4",
+    "grade": "12",
+    "chapter": "Nhiệt hóa học",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Ở áp suất 1 bar và 25°C, enthalpy phân hủy trinitroglycerin (C<sub>3</sub>H<sub>5</sub>N<sub>3</sub>O<sub>9</sub>, M = 227) thành N<sub>2</sub>(g), CO<sub>2</sub>(g), H<sub>2</sub>O(l) và O<sub>2</sub>(g) là −1541,4 kJ/mol. Cho Δ<sub>f</sub>H°<sub>298</sub> của CO<sub>2</sub>(g), H<sub>2</sub>O(l) lần lượt là −393,5 và −285,8 kJ/mol.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phương trình hóa học của quá trình phân hủy: 4C<sub>3</sub>H<sub>5</sub>N<sub>3</sub>O<sub>9</sub>(l) → 6N<sub>2</sub>(g) + 12CO<sub>2</sub>(g) + 10H<sub>2</sub>O(l) + O<sub>2</sub>(g).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Nhiệt tạo thành tiêu chuẩn của trinitroglycerin là −353,6 kJ/mol.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Liều tiêu chuẩn 0,60 mg trinitroglycerin giải phóng năng lượng 4,1 J ở điều kiện chuẩn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Để sản xuất 1 tấn thuốc nổ (chứa 90,8% trinitroglycerin) với hiệu suất 80% cần 460 kg glycerol.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Tính Δ<sub>f</sub>H°(TNG) từ Δ<sub>r</sub>H° = 3(−393,5) + 2,5(−285,8) − Δ<sub>f</sub>H°(TNG) = −1541,4."
+    ],
+    "solution": "<b>a) Đúng.</b><br><b>b) Đúng:</b> Δ<sub>f</sub>H° = 3(−393,5) + 2,5(−285,8) + 1541,4 = <b>−353,6 kJ/mol</b>.<br><b>c) Đúng:</b> Q = (0,60×10<sup>−3</sup> / 227) × 1541,4 × 10<sup>3</sup> = 4,07 ≈ <b>4,1 J</b>.<br><b>d) Đúng:</b> n<sub>TNG</sub> = 908 / 227 = 4 kmol ⇒ m<sub>glycerol</sub> = 4 × 92 / 0,8 = <b>460 kg</b>."
+  },
+  {
+    "id": "th1_sa1",
+    "grade": "12",
+    "chapter": "Cấu tạo nguyên tử",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Phóng các chùm hạt: electron (1), neutron (2), hạt nhân nguyên tử helium (3) qua tụ điện phẳng có bản âm ở trên, bản dương ở dưới như Hình 2. Gán số thứ tự các loại hạt tương ứng với chùm (a), (b), (c) thành dãy ba số:</p>",
+    "answer": "123",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "bản âm ở trên nên hạt dương (He2+) lệch lên trên, hạt âm (e-) lệch xuống dưới"
+    ],
+    "hints": [
+      "Quan sát dấu điện tích của 2 bản tụ trên Hình 2: bản trên mang dấu (−), bản dưới mang dấu (+)."
+    ],
+    "solution": "Bản trên tích điện âm (−), bản dưới tích điện dương (+):<br>• Chùm (a) lệch về bản dương (+) ⇒ mang điện âm → <b>electron (1)</b>.<br>• Chùm (b) đi thẳng ⇒ không mang điện → <b>neutron (2)</b>.<br>• Chùm (c) lệch về bản âm (−) ⇒ mang điện dương → <b>hạt nhân He (3)</b>.<br>Đáp số: <b>123</b>.",
+    "image": "images/th1_sa1.webp"
+  },
+  {
+    "id": "th1_sa2",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Cho dạng tồn tại và sự điện di của hỗn hợp Lysine, Glutamic acid và Glycine ở pH = 7 như hình dưới.<br>(1) Dạng (1) là dạng cation của Lysine.<br>(2) Dạng (2) là dạng cation của Glycine.<br>(3) Dạng (3) là dạng anion của Glutamic acid.<br>(4) Vị trí ứng với A<sup>+</sup>, B, C<sup>−</sup> lần lượt là Lysine, Glycine và Glutamic acid.<br>(5) Trật tự về điểm đẳng điện (pI) của Glutamic acid, Glycine và Lysine tăng dần.<br>(6) Nếu cho Arginine vào hỗn hợp ở pH = 7 thì Arginine di chuyển về cực dương của điện trường.<br>Tính <strong>tổng số thứ tự</strong> các phát biểu đúng?</p>",
+    "answer": "13",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "đề hỏi TỔNG số thứ tự các phát biểu đúng (1 + 3 + 4 + 5 = 13), không phải ghép số!"
+    ],
+    "hints": [
+      "Kiểm tra từng phát biểu rồi CỘNG các số thứ tự đúng lại."
+    ],
+    "solution": "• (1) <b>Đúng</b> (điện tích +1). • (2) Sai (dạng ion lưỡng cực, điện tích 0). • (3) <b>Đúng</b> (điện tích −1).<br>• (4) <b>Đúng</b> (A<sup>+</sup> về cực âm là Lys, B đứng yên là Gly, C<sup>−</sup> về cực dương là Glu).<br>• (5) <b>Đúng</b> (pI: Glu ≈ 3,2 < Gly ≈ 6,0 < Lys ≈ 9,7).<br>• (6) Sai (Arginine có tính base mạnh, pI ≈ 10,8 > 7 nên mang điện dương → về cực âm).<br>Tổng số thứ tự đúng = 1 + 3 + 4 + 5 = <b>13</b>.",
+    "image": "images/th1_sa2.webp"
+  },
+  {
+    "id": "th1_sa3",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Thuốc Chlorpheniramine 4 mg được tổng hợp từ pyridine và 4-chlorobenzylchloride qua hai giai đoạn như sơ đồ hình dưới. Để sản xuất 100 000 hộp thuốc, mỗi hộp 28 viên nén 4 mg cần bao nhiêu kg 4-chlorobenzylchloride? Biết hiệu suất mỗi giai đoạn đạt 80% và quá trình đóng gói hao hụt 4%. <i>(Làm tròn đến hàng phần mười)</i></p>",
+    "answer": "10.7",
+    "tolerance": 0.1,
+    "unit": "kg",
+    "traps": [
+      "tính đúng CTPT: 4-chlorobenzylchloride C7H6Cl2 (M=161), Chlorpheniramine C16H19ClN2 (M=274,5)"
+    ],
+    "hints": [
+      "Hiệu suất tổng = 0,8 × 0,8 × 0,96 = 0,6144."
+    ],
+    "solution": "m<sub>Chlorpheniramine</sub> = 100 000 × 28 × 4 mg = 11,2 kg (M = 274,5).<br>M(4-chlorobenzylchloride, C<sub>7</sub>H<sub>6</sub>Cl<sub>2</sub>) = 161.<br>m = 11,2 × (161 / 274,5) / (0,8 × 0,8 × 0,96) = 10,69 ≈ <b>10,7 kg</b>.",
+    "image": "images/th1_sa3.webp"
+  },
+  {
+    "id": "th1_sa4",
+    "grade": "12",
+    "chapter": "Chuẩn độ acid–base",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Chuẩn hóa dung dịch NaOH bằng 10,00 mL oxalic acid 0,0250 M. Kết quả 3 lần chuẩn độ hết V<sub>NaOH</sub> lần lượt là 8,55; 8,50; 8,55 mL.<br>(1) Phản ứng: H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2NaOH → Na<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + 2H<sub>2</sub>O.<br>(2) Khối lượng H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O cần pha 100,0 mL dung dịch 0,0250 M là 0,315 g.<br>(3) Chất chỉ thị phù hợp là phenolphthalein.<br>(4) Màu đặc trưng khi kết thúc chuẩn độ là màu vàng.<br>(5) Nồng độ NaOH là 0,0586 M.<br>Liệt kê phát biểu <strong>đúng</strong> theo thứ tự tăng dần:</p>",
+    "answer": "1235",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "phenolphthalein chuyển từ không màu sang màu hồng (không phải vàng)"
+    ],
+    "hints": [
+      "V<sub>tb</sub> = 8,533 mL; M(H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O) = 126."
+    ],
+    "solution": "• (1) <b>Đúng</b>. • (2) <b>Đúng</b>: 0,1 × 0,025 × 126 = 0,315 g.<br>• (3) <b>Đúng</b>: Acid yếu + base mạnh có điểm tương đương pH > 7 → dùng phenolphthalein.<br>• (4) Sai: Phenolphthalein chuyển sang <b>màu hồng</b>.<br>• (5) <b>Đúng</b>: C<sub>NaOH</sub> = 2 × 10 × 0,025 / 8,5333 = <b>0,0586 M</b>.<br>Đáp số: <b>1235</b>."
+  },
+  {
+    "id": "th1_sa5",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Trùng hợp hỗn hợp hai hydrocarbon X và Y (M<sub>X</sub> < M<sub>Y</sub>) thu được polymer T có đoạn mạch đại diện như hình dưới. Để điều chế 1 tấn polymer T với hiệu suất 80% thì lượng X cần dùng tối thiểu là bao nhiêu kg? <i>(Làm tròn đến hàng đơn vị)</i></p>",
+    "answer": "637",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "tỉ lệ mắt xích butadiene : styrene trong hình là 2 : 1 (M đơn vị = 2×54 + 104 = 212)"
+    ],
+    "hints": [
+      "Quan sát đoạn lặp lại: 2 mắt xích buta-1,3-diene (X, M = 54) ứng với 1 mắt xích styrene (Y, M = 104)."
+    ],
+    "solution": "Đơn vị lặp lại gồm 2 mắt xích buta-1,3-diene (X, M = 54) và 1 mắt xích styrene (Y, M = 104) ⇒ M<sub>đơn vị</sub> = 2×54 + 104 = 212.<br>m<sub>X</sub> = 1000 × (108 / 212) / 0,8 = 636,79 ≈ <b>637 kg</b>.",
+    "image": "images/th1_sa5.webp"
+  },
+  {
+    "id": "th1_sa6",
+    "grade": "12",
+    "chapter": "Hóa sinh – Hợp chất hữu cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+    "stem": "<p>Quan sát sơ đồ chuyển hóa β-carotene → Vitamin A (retinol) → 11-<i>cis</i>-retinal → Rhodopsin như hình dưới.<br>(1) β-carotene có CTPT là C<sub>40</sub>H<sub>56</sub>.<br>(2) Vitamin A có CTPT là C<sub>20</sub>H<sub>30</sub>O.<br>(3) Tất cả các liên kết đôi trong β-carotene đều ở dạng trans.<br>(4) 11-<i>cis</i>-retinal chứa một nhóm chức aldehyde.<br>(5) Khi tạo 11-<i>cis</i>-retinal từ Vitamin A, một liên kết đôi đồng phân hóa từ trans thành cis.<br>(6) Rhodopsin hấp thụ photon ánh sáng làm quang đồng phân hóa liên kết đôi cis thành trans.<br>Tính <strong>tổng số thứ tự</strong> các phát biểu đúng?</p>",
+    "answer": "18",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "liên kết đôi trong 2 vòng 6 cạnh của β-carotene ở dạng cis (không phải tất cả đều trans!)"
+    ],
+    "hints": [
+      "Kiểm tra phát biểu (3): hai liên kết đôi nằm trong hai vòng 6 cạnh không ở dạng trans."
+    ],
+    "solution": "Các phát biểu đúng: (1), (2), (4), (5), (6). Phát biểu (3) sai vì các liên kết đôi trong vòng 6 cạnh không có cấu hình <i>trans</i> (và cũng không có đồng phân hình học tự do như mạch hở).<br>Tổng số thứ tự đúng = 1 + 2 + 4 + 5 + 6 = <b>18</b>.",
+    "image": "images/th1_sa6.webp"
+  }
+]

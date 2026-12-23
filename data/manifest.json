@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 3321,
-  "totalImages": 545,
+  "totalQuestions": 3595,
+  "totalImages": 602,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -2503,7 +2503,262 @@
         "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
       ],
       "sizeKB": 21.9
+    },
+    {
+      "id": "de-on-tap-tong-hop-01",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp — Số 01",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-on-tap-tong-hop-01.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 10,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Đại cương Hóa hữu cơ"
+      ],
+      "sizeKB": 31.6
+    },
+    {
+      "id": "de-on-tap-tong-hop-03",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp — Số 03",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-on-tap-tong-hop-03.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 8
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Đại cương Hóa hữu cơ"
+      ],
+      "sizeKB": 31.2
+    },
+    {
+      "id": "de-on-tap-tong-hop-04",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp — Số 04",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-on-tap-tong-hop-04.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 27.5
+    },
+    {
+      "id": "de-tinh-hoa-01",
+      "title": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-tinh-hoa-01.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 7,
+        "Vận dụng": 17,
+        "VDC": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Chuẩn độ acid–base",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử",
+        "Hydrocarbon",
+        "Hóa sinh – Hợp chất hữu cơ",
+        "Hóa vô cơ ứng dụng",
+        "Nhiệt hóa học",
+        "Tốc độ phản ứng",
+        "Tổng hợp hữu cơ",
+        "Đại cương Hóa hữu cơ"
+      ],
+      "sizeKB": 39.3
+    },
+    {
+      "id": "de-tinh-hoa-03",
+      "title": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 03",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-tinh-hoa-03.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "VDC": 11,
+        "Cơ bản": 4,
+        "Vận dụng": 13
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chuẩn độ acid–base",
+        "Chuẩn độ oxi hóa – khử",
+        "Chương 1: Ester – Lipid",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 6: Đại cương kim loại",
+        "Hydrocarbon",
+        "Hóa học thực tiễn",
+        "Hóa môi trường – Anammox",
+        "Hóa vô cơ ứng dụng",
+        "Nhiệt hóa học",
+        "Nhiệt hóa học – Xăng sinh học",
+        "Phổ MS – IR & Nhiệt hóa học",
+        "Phổ hồng ngoại IR",
+        "Sulfuric acid",
+        "Tốc độ phản ứng",
+        "Ăn mòn kim loại",
+        "Điện phân – Công nghiệp chlorine-kiềm",
+        "Độ tan – Muối ngậm nước"
+      ],
+      "sizeKB": 39.1
+    },
+    {
+      "id": "de-tinh-hoa-05",
+      "title": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-tinh-hoa-05.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 11,
+        "Cơ bản": 3,
+        "VDC": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phản ứng iodoform",
+        "Chuẩn độ acid–base",
+        "Chuẩn độ oxi hóa – khử",
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 8: Kim loại chuyển tiếp và phức chất",
+        "Hydrocarbon – Cơ chế phản ứng",
+        "Liên kết hóa học",
+        "Liên kết ion – Mạng tinh thể",
+        "Nhiệt hóa học",
+        "Nitrogen – Phân đạm",
+        "Phân tích định lượng",
+        "Tách và tinh chế chất hữu cơ",
+        "Tốc độ phản ứng",
+        "Tổng hợp Lý thuyết Hữu cơ",
+        "Tổng hợp hữu cơ",
+        "Điện phân – Công nghiệp chlorine-kiềm",
+        "Độ tan – Muối ngậm nước"
+      ],
+      "sizeKB": 41.8
+    },
+    {
+      "id": "sa-vo-co-09",
+      "title": "Trả Lời Ngắn Hóa Vô Cơ — Số 09 (52 câu chọn lọc)",
+      "group": "Chuyên đề nâng cao",
+      "count": 52,
+      "path": "data/sa-vo-co-09.json",
+      "byType": {
+        "sa": 52
+      },
+      "byLevel": {
+        "Cơ bản": 37,
+        "Vận dụng": 13,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Hóa vô cơ tổng hợp",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Kim loại nhóm IA & IIA",
+        "Pin điện và điện phân",
+        "Tốc độ & Cân bằng hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 65.6
+    },
+    {
+      "id": "sa-vo-co-10",
+      "title": "Trả Lời Ngắn Hóa Vô Cơ — Số 10 (54 câu chọn lọc)",
+      "group": "Chuyên đề nâng cao",
+      "count": 54,
+      "path": "data/sa-vo-co-10.json",
+      "byType": {
+        "sa": 54
+      },
+      "byLevel": {
+        "Cơ bản": 36,
+        "Vận dụng": 16,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Hóa vô cơ tổng hợp",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Kim loại nhóm IA & IIA",
+        "Pin điện và điện phân",
+        "Tốc độ & Cân bằng hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 68.9
     }
   ],
-  "totalBanks": 88
+  "totalBanks": 96
 }

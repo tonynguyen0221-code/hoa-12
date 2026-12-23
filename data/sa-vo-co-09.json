@@ -1,0 +1,941 @@
+[
+  {
+    "id": "vc9_q1",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Quá trình hoà tan bột đồng bởi dung dịch sulfuric acid đặc sẽ sinh ra khí sulfur dioxide. Nhằm hạn chế phát tán sulfur dioxide ra môi trường, một số hoá chất có thể sử dụng để hấp thụ khí này. Trong các dung dịch: sodium hydroxide, nước vôi trong, hydrochloric acid, bromine, có bao nhiêu dung dịch hấp thụ hoàn toàn được sulfur dioxide?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "dung dịch",
+    "traps": [],
+    "hints": [
+      "Xét tính chất acidic oxide và tính khử của SO₂."
+    ],
+    "solution": "<p>SO<sub>2</sub> là acidic oxide và có tính khử, nên bị hấp thụ hoàn toàn bởi <b>3 dung dịch</b>:</p><ul><li><b>NaOH</b>: SO<sub>2</sub> + 2NaOH → Na<sub>2</sub>SO<sub>3</sub> + H<sub>2</sub>O</li><li><b>Ca(OH)<sub>2</sub></b> (nước vôi trong): SO<sub>2</sub> + Ca(OH)<sub>2</sub> → CaSO<sub>3</sub>↓ + H<sub>2</sub>O</li><li><b>Dung dịch Br<sub>2</sub></b>: SO<sub>2</sub> + Br<sub>2</sub> + 2H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub> + 2HBr</li></ul><p>Dung dịch HCl không phản ứng với SO<sub>2</sub>.</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc9_q2",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Điện phân dung dịch CuSO<sub>4</sub> 0,02 mol/L bằng các điện cực trơ ở hiệu điện thế thích hợp đến khi ở cathode bắt đầu sủi bọt khí thì dừng lại, thu được dung dịch X có nồng độ ion H<sup>+</sup> là x mol/L. Coi thể tích dung dịch thay đổi không đáng kể. Giá trị của x là bao nhiêu?",
+    "answer": "0.04",
+    "tolerance": 0.001,
+    "unit": "mol/L",
+    "traps": [],
+    "hints": [
+      "H₂SO₄ là acid mạnh hai nấc, nên [H⁺] = 2[H₂SO₄]."
+    ],
+    "solution": "<p>Cathode bắt đầu sủi bọt khí (H<sub>2</sub>) khi Cu<sup>2+</sup> vừa bị điện phân hết:</p><p>2CuSO<sub>4</sub> + 2H<sub>2</sub>O → 2Cu + O<sub>2</sub>↑ + 2H<sub>2</sub>SO<sub>4</sub></p><p>Từ PTHH: [H<sub>2</sub>SO<sub>4</sub>] = [CuSO<sub>4</sub>] = 0,02 M ⇒ [H<sup>+</sup>] = 2 × 0,02 = <b>0,04 mol/L</b>.</p><p><b>Đáp số: 0.04</b></p>"
+  },
+  {
+    "id": "vc9_q3",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho biết giá trị thế điện cực chuẩn của các cặp oxi hoá – khử: E°(Cu<sup>2+</sup>/Cu) = +0,340 V; E°(Zn<sup>2+</sup>/Zn) = −0,763 V; E°(Fe<sup>2+</sup>/Fe) = −0,440 V; E°(Ni<sup>2+</sup>/Ni) = −0,257 V; E°(2H<sup>+</sup>/H<sub>2</sub>) = 0,000 V. Số kim loại trong dãy Zn, Ni, Fe, Cu phản ứng được với dung dịch HCl ở điều kiện chuẩn là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "kim loại",
+    "traps": [],
+    "hints": [
+      "So sánh E° của từng cặp kim loại với E°(2H⁺/H₂) = 0 V."
+    ],
+    "solution": "<p>Kim loại phản ứng được với dung dịch HCl (H<sup>+</sup>) khi có E°(M<sup>n+</sup>/M) &lt; E°(2H<sup>+</sup>/H<sub>2</sub>) = 0 V.</p><p>Các kim loại thoả mãn: <b>Zn (−0,763 V), Fe (−0,440 V), Ni (−0,257 V)</b> → có <b>3 kim loại</b>. Cu (+0,340 V) không phản ứng.</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc9_q4",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "M là nguyên tố kim loại chuyển tiếp dãy thứ nhất, có một số đặc điểm sau:<br>• Dung dịch muối của M(II) có tính khử nên phản ứng được với dung dịch thuốc tím.<br>• Ion M<sup>3+</sup> có 5 electron độc thân.<br>• Là nguyên tố kim loại thuộc nhóm nguyên tố hóa học phổ biến trong tự nhiên.<br>Số hiệu nguyên tử (Z) của M là bao nhiêu?",
+    "answer": "26",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Cấu hình ion M³⁺ có 5e độc thân là [Ar]3d⁵."
+    ],
+    "solution": "<p>Ion M<sup>3+</sup> có 5 electron độc thân ⇒ cấu hình [Ar]3d<sup>5</sup> ⇒ M là <b>Fe (Z = 26)</b>: [Ar]3d<sup>6</sup>4s<sup>2</sup>.</p><p>Kiểm tra: Fe<sup>2+</sup> làm mất màu dung dịch KMnO<sub>4</sub>/H<sup>+</sup> và Fe là kim loại phổ biến đứng thứ 2 trong vỏ Trái Đất.</p><p><b>Đáp số: 26</b></p>"
+  },
+  {
+    "id": "vc9_q5",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các hiện tượng sau:<br>(1) Bức tượng bằng đồng chuyển sang màu xanh (CuCO<sub>3</sub>·Cu(OH)<sub>2</sub>) khi để lâu ngoài không khí.<br>(2) Giấy \"bạc\" được sản xuất bằng cách nấu chảy nhôm rồi đúc phôi và cán mỏng.<br>(3) Cánh cửa bằng thép lâu ngày chuyển từ màu xám thành màu nâu.<br>(4) Miếng Ag sử dụng khi đánh cảm chuyển từ màu sáng sang màu đen.<br>(5) Khi mài dao trên đá mài thì tại chỗ mài chuyển từ màu tối sang màu sáng.<br>Sắp xếp theo chiều tăng dần số thứ tự những hiện tượng tương ứng với quá trình ăn mòn kim loại (ví dụ: 124, 135,...).",
+    "answer": "134",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Phân biệt ăn mòn hóa học/điện hóa với biến đổi vật lí hoặc mài mòn cơ học."
+    ],
+    "solution": "<p>Ăn mòn kim loại là sự phá huỷ kim loại hoặc hợp kim do tác dụng của các chất trong môi trường (biến đổi hoá học):</p><ul><li><b>(1) Đúng</b>: đồng bị ăn mòn thành lớp gỉ xanh CuCO<sub>3</sub>·Cu(OH)<sub>2</sub>.</li><li>(2) Sai: quá trình biến đổi vật lí (nóng chảy, cán mỏng).</li><li><b>(3) Đúng</b>: thép bị ăn mòn điện hoá tạo gỉ sắt màu nâu đỏ.</li><li><b>(4) Đúng</b>: Ag bị ăn mòn hoá học bởi H<sub>2</sub>S tạo Ag<sub>2</sub>S màu đen.</li><li>(5) Sai: mài mòn cơ học.</li></ul><p><b>Đáp số: 134</b></p>"
+  },
+  {
+    "id": "vc9_q7",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho 3,2 gam một kim loại M (thuộc nhóm IIA) tác dụng với khí chlorine dư. Sau phản ứng hoàn toàn thu được 8,88 gam muối chloride. Nguyên tử khối của kim loại M có giá trị bằng bao nhiêu? (Làm tròn kết quả đến hàng đơn vị).",
+    "answer": "40",
+    "tolerance": 0,
+    "unit": "g/mol",
+    "traps": [],
+    "hints": [
+      "Dùng bảo toàn khối lượng tìm n(Cl₂) = n(M)."
+    ],
+    "solution": "<p>M + Cl<sub>2</sub> → MCl<sub>2</sub></p><p>Bảo toàn khối lượng: m<sub>Cl2</sub> = 8,88 − 3,2 = 5,68 g ⇒ n<sub>Cl2</sub> = 5,68 / 71 = 0,08 mol.</p><p>n<sub>M</sub> = n<sub>Cl2</sub> = 0,08 mol ⇒ M = 3,2 / 0,08 = <b>40</b> (Ca).</p><p><b>Đáp số: 40</b></p>"
+  },
+  {
+    "id": "vc9_q8",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Tiến hành các thí nghiệm sau:<br>(a) Nhúng thanh đồng nguyên chất vào dung dịch FeCl<sub>3</sub>.<br>(b) Cắt miếng sắt tây (sắt tráng thiếc), để trong không khí ẩm.<br>(c) Nhúng thanh kẽm vào dung dịch H<sub>2</sub>SO<sub>4</sub> loãng có nhỏ vài giọt dung dịch CuSO<sub>4</sub>.<br>(d) Quấn sợi dây đồng vào đinh sắt rồi nhúng vào cốc nước muối.<br>Trong các thí nghiệm trên, số thí nghiệm <b>chỉ</b> xảy ra ăn mòn hóa học là bao nhiêu?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "thí nghiệm",
+    "traps": [],
+    "hints": [
+      "Ăn mòn điện hóa cần 2 điện cực khác bản chất tiếp xúc nhau trong dung dịch điện li."
+    ],
+    "solution": "<ul><li><b>(a) Chỉ ăn mòn hoá học</b>: Cu + 2FeCl<sub>3</sub> → CuCl<sub>2</sub> + 2FeCl<sub>2</sub> (không tạo cặp điện cực).</li><li>(b) Ăn mòn điện hoá (cặp Fe–Sn trong không khí ẩm).</li><li>(c) Ăn mòn điện hoá (cặp Zn–Cu trong H<sub>2</sub>SO<sub>4</sub> loãng).</li><li>(d) Ăn mòn điện hoá (cặp Fe–Cu trong dung dịch NaCl).</li></ul><p>Chỉ có <b>1 thí nghiệm</b> là (a).</p><p><b>Đáp số: 1</b></p>"
+  },
+  {
+    "id": "vc9_q10",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Theo QCVN 01-1:2018/BYT, hàm lượng sắt tối đa cho phép trong nước sinh hoạt là 0,3 mg/L. Một mẫu nước có sắt tồn tại ở dạng Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> và FeSO<sub>4</sub> với tỉ lệ mol tương ứng là 1 : 8. Để tách loại sắt trong 10 m<sup>3</sup> mẫu nước, người ta dùng 122,1 gam vôi tôi (vừa đủ) để tăng pH, sau đó sục không khí theo sơ đồ:<br>Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Ca(OH)<sub>2</sub> → Fe(OH)<sub>3</sub> + CaSO<sub>4</sub> (1)<br>FeSO<sub>4</sub> + Ca(OH)<sub>2</sub> + O<sub>2</sub> + H<sub>2</sub>O → Fe(OH)<sub>3</sub> + CaSO<sub>4</sub> (2)<br>Giả thiết vôi tôi chỉ chứa Ca(OH)<sub>2</sub>. Hàm lượng sắt trong mẫu nước cao gấp bao nhiêu lần so với ngưỡng cho phép?",
+    "answer": "28",
+    "tolerance": 0,
+    "unit": "lần",
+    "traps": [],
+    "hints": [
+      "Bảo toàn gốc SO₄²⁻: toàn bộ SO₄²⁻ chuyển vào CaSO₄ nên n(Ca(OH)₂) = n(SO₄²⁻)."
+    ],
+    "solution": "<p>Đặt n<sub>Fe2(SO4)3</sub> = a mol ⇒ n<sub>FeSO4</sub> = 8a mol.</p><p>Bảo toàn nhóm SO<sub>4</sub><sup>2−</sup>: n<sub>Ca(OH)2</sub> = n<sub>CaSO4</sub> = 3a + 8a = 11a.</p><p>n<sub>Ca(OH)2</sub> = 122,1 / 74 = 1,65 mol ⇒ 11a = 1,65 ⇒ a = 0,15 mol.</p><p>Tổng n<sub>Fe</sub> = 2a + 8a = 10a = 1,5 mol ⇒ m<sub>Fe</sub> = 1,5 × 56 = 84 g = 84 000 mg.</p><p>Thể tích nước = 10 m<sup>3</sup> = 10 000 L ⇒ C<sub>Fe</sub> = 84 000 / 10 000 = 8,4 mg/L.</p><p>Tỉ lệ so với ngưỡng cho phép: 8,4 / 0,3 = <b>28 lần</b>.</p><p><b>Đáp số: 28</b></p>"
+  },
+  {
+    "id": "vc9_q11",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Tiến hành các thí nghiệm sau:<br>(a) Cho dung dịch Fe(NO<sub>3</sub>)<sub>2</sub> vào dung dịch AgNO<sub>3</sub>.<br>(b) Cho Ba vào dung dịch FeSO<sub>4</sub>.<br>(c) Cho dung dịch Ba(OH)<sub>2</sub> vào dung dịch Ca(HCO<sub>3</sub>)<sub>2</sub>.<br>(d) Đun nóng nước cứng tạm thời.<br>(e) Cho dung dịch FeCl<sub>3</sub> vào dung dịch AgNO<sub>3</sub> dư.<br>Sau khi các phản ứng xảy ra hoàn toàn, số thí nghiệm thu được kết tủa gồm hai chất là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "thí nghiệm",
+    "traps": [],
+    "hints": [
+      "Nước cứng tạm thời chứa cả Ca(HCO₃)₂ và Mg(HCO₃)₂."
+    ],
+    "solution": "<ul><li>(a) Chỉ có 1 kết tủa: Ag.</li><li><b>(b) 2 kết tủa</b>: BaSO<sub>4</sub> và Fe(OH)<sub>2</sub> (hoặc Fe(OH)<sub>3</sub> nếu có O<sub>2</sub>).</li><li><b>(c) 2 kết tủa</b>: BaCO<sub>3</sub> và CaCO<sub>3</sub>.</li><li><b>(d) 2 kết tủa</b>: CaCO<sub>3</sub> và MgCO<sub>3</sub> (nước cứng tạm thời chứa Ca(HCO<sub>3</sub>)<sub>2</sub> và Mg(HCO<sub>3</sub>)<sub>2</sub>).</li><li>(e) Chỉ có 1 kết tủa: AgCl.</li></ul><p>Có <b>3 thí nghiệm</b>: (b), (c), (d).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc9_q12",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Thực hiện các thí nghiệm sau:<br>(1) Đun nóng nước cứng tạm thời.<br>(2) Cho kim loại Na vào dung dịch CuSO<sub>4</sub>.<br>(3) Cho kim loại Al vào dung dịch NaOH dư.<br>(4) Cho dung dịch KHSO<sub>4</sub> vào dung dịch Ba(HCO<sub>3</sub>)<sub>2</sub>.<br>(5) Cho dung dịch NH<sub>4</sub>HCO<sub>3</sub> vào dung dịch Ba(OH)<sub>2</sub>.<br>(6) Cho dung dịch H<sub>2</sub>SO<sub>4</sub> vào dung dịch Ba(HCO<sub>3</sub>)<sub>2</sub>.<br>Sau khi các phản ứng kết thúc, số thí nghiệm thu được cả kết tủa và chất khí là bao nhiêu?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "thí nghiệm",
+    "traps": [],
+    "hints": [
+      "Kiểm tra từng phản ứng xem có đồng thời tạo kết tủa và khí hay không."
+    ],
+    "solution": "<ul><li><b>(1)</b> Kết tủa CaCO<sub>3</sub>, MgCO<sub>3</sub> + khí CO<sub>2</sub>.</li><li><b>(2)</b> Khí H<sub>2</sub> + kết tủa Cu(OH)<sub>2</sub>.</li><li>(3) Chỉ có khí H<sub>2</sub> (không có kết tủa).</li><li><b>(4)</b> Kết tủa BaSO<sub>4</sub> + khí CO<sub>2</sub>.</li><li><b>(5)</b> Kết tủa BaCO<sub>3</sub> + khí NH<sub>3</sub>.</li><li><b>(6)</b> Kết tủa BaSO<sub>4</sub> + khí CO<sub>2</sub>.</li></ul><p>Có <b>5 thí nghiệm</b>: (1), (2), (4), (5), (6).</p><p><b>Đáp số: 5</b></p>"
+  },
+  {
+    "id": "vc9_q13",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Đồ thị dưới đây biểu diễn kết quả thực nghiệm độ giảm khối lượng của tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O theo sự tăng dần nhiệt độ nung. Từ kết quả thực nghiệm, phân tử khối của muối thu được phù hợp nhất tại 220°C là bao nhiêu?",
+    "answer": "178",
+    "tolerance": 0,
+    "unit": "g/mol",
+    "traps": [],
+    "hints": [
+      "M(CuSO₄·5H₂O) = 250; mỗi phân tử H₂O tách ra làm giảm 18/250 = 7,2% khối lượng."
+    ],
+    "solution": "<p>Tại 220°C, độ giảm khối lượng là ~28,8% (ứng với tách 4 phân tử H<sub>2</sub>O: 4×18 / 250 = 28,8%).</p><p>Muối còn lại là <b>CuSO<sub>4</sub>·H<sub>2</sub>O</b>, có phân tử khối M = 160 + 18 = <b>178</b>.</p><p><b>Đáp số: 178</b></p>",
+    "image": "images/vc9_q13.webp"
+  },
+  {
+    "id": "vc9_q14",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các phương trình phản ứng hoá học sau:<br>(a) N<sub>2</sub>(g) + O<sub>2</sub>(g) → 2NO(g)<br>(b) 2Mg(s) + O<sub>2</sub>(g) → 2MgO(s)<br>(c) CaCO<sub>3</sub>(s) + 2HCl(aq) → CaCl<sub>2</sub>(aq) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l)<br>(d) BaCl<sub>2</sub>(aq) + Na<sub>2</sub>SO<sub>4</sub>(aq) → BaSO<sub>4</sub>(s) + 2NaCl(aq)<br>Khi tăng diện tích tiếp xúc thì số phản ứng có tốc độ phản ứng tăng là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phản ứng",
+    "traps": [],
+    "hints": [
+      "Diện tích tiếp xúc chỉ tác động lên chất tham gia ở trạng thái rắn."
+    ],
+    "solution": "<p>Diện tích tiếp xúc chỉ ảnh hưởng đến tốc độ phản ứng có <b>chất phản ứng ở thể rắn (s)</b>:</p><ul><li><b>(b)</b> Có chất rắn Mg(s) tham gia.</li><li><b>(c)</b> Có chất rắn CaCO<sub>3</sub>(s) tham gia.</li></ul><p>(a) chỉ có chất khí; (d) các chất phản ứng đều ở dạng dung dịch (aq).</p><p>Có <b>2 phản ứng</b>.</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc9_q16",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các cân bằng sau:<br>(1) 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) (Δ<sub>r</sub>H°<sub>298</sub> &lt; 0)<br>(2) N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) (Δ<sub>r</sub>H°<sub>298</sub> &lt; 0)<br>(3) C(s) + H<sub>2</sub>O(g) ⇌ CO(g) + H<sub>2</sub>(g) (Δ<sub>r</sub>H°<sub>298</sub> &gt; 0)<br>(4) 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g) (Δ<sub>r</sub>H°<sub>298</sub> &gt; 0)<br>(5) CO<sub>2</sub>(g) + C(s) ⇌ 2CO(g) (Δ<sub>r</sub>H°<sub>298</sub> &gt; 0)<br>Khi tăng áp suất hoặc giảm nhiệt độ cân bằng đều chuyển dịch theo chiều thuận. Số cân bằng hoá học thỏa mãn đặc điểm trên là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "cân bằng",
+    "traps": [],
+    "hints": [
+      "Áp dụng nguyên lí Le Chatelier: tăng P → giảm mol khí; giảm T → chiều tỏa nhiệt (ΔH < 0)."
+    ],
+    "solution": "<p>Điều kiện thoả mãn:</p><ul><li>Tăng áp suất chuyển dịch theo chiều thuận ⇒ chiều thuận <b>giảm số mol khí</b> (Δn<sub>khí</sub> &lt; 0).</li><li>Giảm nhiệt độ chuyển dịch theo chiều thuận ⇒ chiều thuận <b>toả nhiệt</b> (Δ<sub>r</sub>H° &lt; 0).</li></ul><p>Chỉ có <b>(1)</b> (3 → 2 mol khí, ΔH &lt; 0) và <b>(2)</b> (4 → 2 mol khí, ΔH &lt; 0) thoả mãn ⇒ <b>2 cân bằng</b>.</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc9_q19",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Giá trị pH của dung dịch NaOH 0,1 M ở 25°C là bao nhiêu?",
+    "answer": "13",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "pH = 14 − pOH = 14 + log[OH⁻]."
+    ],
+    "solution": "<p>[OH<sup>−</sup>] = 0,1 M = 10<sup>−1</sup> M ⇒ pOH = 1 ⇒ pH = 14 − 1 = <b>13</b>.</p><p><b>Đáp số: 13</b></p>"
+  },
+  {
+    "id": "vc9_q20",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Để xác định nồng độ của một dung dịch NaOH, người ta tiến hành chuẩn độ bằng dung dịch HCl 0,1 M. Để chuẩn độ 10 mL dung dịch NaOH này cần 12 mL dung dịch HCl. Nồng độ của dung dịch NaOH trên là bao nhiêu mol/L?",
+    "answer": "0.12",
+    "tolerance": 0.001,
+    "unit": "mol/L",
+    "traps": [],
+    "hints": [
+      "Dùng công thức C₁V₁ = C₂V₂."
+    ],
+    "solution": "<p>Tại điểm tương đương: C<sub>NaOH</sub> × V<sub>NaOH</sub> = C<sub>HCl</sub> × V<sub>HCl</sub></p><p>⇒ C<sub>NaOH</sub> = (0,1 × 12) / 10 = <b>0,12 M</b>.</p><p><b>Đáp số: 0.12</b></p>"
+  },
+  {
+    "id": "vc9_q21",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Nabica (thành phần chính là NaHCO<sub>3</sub>) được dùng để trung hoà bớt lượng HCl dư trong dạ dày theo phản ứng: NaHCO<sub>3</sub> + HCl → NaCl + CO<sub>2</sub> + H<sub>2</sub>O. Giả sử một bệnh nhân uống 0,42 gam bột NaHCO<sub>3</sub> và NaHCO<sub>3</sub> chỉ phản ứng với HCl theo phản ứng trên. Số mol HCl đã được trung hòa là bao nhiêu?",
+    "answer": "0.005",
+    "tolerance": 0.0001,
+    "unit": "mol",
+    "traps": [],
+    "hints": [
+      "M(NaHCO₃) = 84 g/mol, tỉ lệ mol 1 : 1."
+    ],
+    "solution": "<p>n<sub>HCl</sub> = n<sub>NaHCO3</sub> = 0,42 / 84 = <b>0,005 mol</b>.</p><p><b>Đáp số: 0.005</b></p>"
+  },
+  {
+    "id": "vc9_q22",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Tính pH của dung dịch HCN 0,20 M. Biết hằng số acid K<sub>a</sub> đối với HCN là 4,9 × 10<sup>−10</sup> (làm tròn kết quả đến hàng đơn vị).",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Với acid yếu có Ka ≪ C, [H⁺] ≈ √(Ka·C)."
+    ],
+    "solution": "<p>HCN ⇌ H<sup>+</sup> + CN<sup>−</sup>, vì K<sub>a</sub> ≪ C nên [H<sup>+</sup>] ≈ √(K<sub>a</sub> · C) = √(4,9 × 10<sup>−10</sup> × 0,20) = √(9,8 × 10<sup>−11</sup>) ≈ 9,90 × 10<sup>−6</sup> M.</p><p>pH = −log(9,90 × 10<sup>−6</sup>) ≈ 5,004 ≈ <b>5</b>.</p><p><b>Đáp số: 5</b></p>"
+  },
+  {
+    "id": "vc9_q23",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Đồng vị <sup>232</sup><sub>90</sub>Th trải qua chuỗi phân rã phóng xạ gồm x lần phát hạt α và y lần phát hạt β<sup>−</sup> tạo hạt nhân bền <sup>208</sup><sub>82</sub>Pb:<br><sup>232</sup><sub>90</sub>Th → <sup>208</sup><sub>82</sub>Pb + x <sup>4</sup><sub>2</sub>He + y <sup>0</sup><sub>−1</sub>β<sup>−</sup><br>Giá trị của y là bao nhiêu?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Bảo toàn số khối tìm x, sau đó bảo toàn điện tích tìm y."
+    ],
+    "solution": "<p>Bảo toàn số khối: 232 = 208 + 4x ⇒ x = 6.</p><p>Bảo toàn điện tích hạt nhân: 90 = 82 + 2x − y ⇒ y = 82 + 12 − 90 = <b>4</b>.</p><p><b>Đáp số: 4</b></p>"
+  },
+  {
+    "id": "vc9_q24",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho phương trình hóa học của các phản ứng:<br>(1) 2NaCl → 2Na + Cl<sub>2</sub><br>(2) Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub><br>(3) Fe + CuSO<sub>4</sub> → FeSO<sub>4</sub> + Cu<br>(4) 4AgNO<sub>3</sub> + 2H<sub>2</sub>O → 4Ag + O<sub>2</sub> + 4HNO<sub>3</sub><br>Gán số thứ tự phương trình hóa học theo đúng trình tự các phương pháp tách kim loại: <i>nhiệt luyện, thủy luyện, điện phân nóng chảy, điện phân dung dịch</i> thành dãy bốn số (ví dụ: 1234).",
+    "answer": "2314",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Xác định đúng phương pháp điều chế tương ứng từng PTHH rồi ghép theo thứ tự đề yêu cầu."
+    ],
+    "solution": "<ul><li>Nhiệt luyện: <b>(2)</b> Fe<sub>2</sub>O<sub>3</sub> + 3CO → 2Fe + 3CO<sub>2</sub></li><li>Thủy luyện: <b>(3)</b> Fe + CuSO<sub>4</sub> → FeSO<sub>4</sub> + Cu</li><li>Điện phân nóng chảy: <b>(1)</b> 2NaCl → 2Na + Cl<sub>2</sub></li><li>Điện phân dung dịch: <b>(4)</b> 4AgNO<sub>3</sub> + 2H<sub>2</sub>O → 4Ag + O<sub>2</sub> + 4HNO<sub>3</sub></li></ul><p><b>Đáp số: 2314</b></p>"
+  },
+  {
+    "id": "vc9_q25",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Dựa vào công thức cấu tạo của dithionic acid (H<sub>2</sub>S<sub>2</sub>O<sub>6</sub>) trong hình, số oxi hóa của S trong dithionic acid là bao nhiêu?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Tính số oxi hóa trung bình của S trong H₂S₂O₆."
+    ],
+    "solution": "<p>Trong phân tử H<sub>2</sub>S<sub>2</sub>O<sub>6</sub> có 1 liên kết S–S không phân cực; tổng số oxi hoá: 2(+1) + 2x + 6(−2) = 0 ⇒ x = <b>+5</b>.</p><p><b>Đáp số: 5</b></p>",
+    "image": "images/vc9_q25.webp"
+  },
+  {
+    "id": "vc9_q26",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Phức chất [MA<sub>x</sub>B<sub>y</sub>] có dạng hình học vuông phẳng (M là nguyên tử trung tâm, x và y là số phối tử đơn càng của A và B). Nếu y = 1 thì giá trị của x là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Phức vuông phẳng có tổng số phối tử đơn càng bằng 4."
+    ],
+    "solution": "<p>Phức chất vuông phẳng có số phối trí bằng 4 ⇒ x + y = 4.</p><p>Với y = 1 ⇒ x = 4 − 1 = <b>3</b>.</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc9_q27",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho E°(Zn<sup>2+</sup>/Zn) = −0,763 V và E°(Fe<sup>2+</sup>/Fe) = −0,440 V. Sức điện động chuẩn của pin Galvani tạo thành từ hai cặp oxi hoá – khử Zn<sup>2+</sup>/Zn và Fe<sup>2+</sup>/Fe là bao nhiêu V? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0.32",
+    "tolerance": 0.005,
+    "unit": "V",
+    "traps": [],
+    "hints": [
+      "E°pin = E°(lớn hơn) − E°(nhỏ hơn)."
+    ],
+    "solution": "<p>E°<sub>pin</sub> = E°<sub>cathode</sub> − E°<sub>anode</sub> = (−0,440) − (−0,763) = 0,323 V ≈ <b>0,32 V</b>.</p><p><b>Đáp số: 0.32</b></p>"
+  },
+  {
+    "id": "vc9_q30",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Trong dung dịch muối CoCl<sub>2</sub> tồn tại cân bằng hoá học sau:<br>[Co(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> (màu hồng) + 4Cl<sup>−</sup> ⇌ [CoCl<sub>4</sub>]<sup>2−</sup> (màu xanh) + 6H<sub>2</sub>O &nbsp; (Δ<sub>r</sub>H°<sub>298</sub> &gt; 0)<br>Cho các phát biểu sau:<br>(1) Thêm từ từ HCl đặc vào hệ, dung dịch chuyển dần sang màu hồng.<br>(2) Ngâm ống nghiệm vào cốc nước nóng, dung dịch chuyển dần sang màu xanh.<br>(3) Thêm một vài giọt dung dịch AgNO<sub>3</sub>, dung dịch chuyển dần sang màu xanh.<br>(4) Ngâm ống nghiệm vào cốc nước lạnh, dung dịch chuyển dần sang màu hồng.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Chú ý ΔH > 0 (chiều thuận thu nhiệt) và tác dụng kết tủa Cl⁻ của Ag⁺."
+    ],
+    "solution": "<ul><li>(1) Sai: thêm HCl đặc làm tăng [Cl<sup>−</sup>], cân bằng chuyển dịch theo chiều thuận (màu xanh).</li><li><b>(2) Đúng</b>: chiều thuận thu nhiệt (ΔH &gt; 0), tăng nhiệt độ → chiều thuận (màu xanh).</li><li>(3) Sai: Ag<sup>+</sup> kết tủa Cl<sup>−</sup> (AgCl) làm giảm [Cl<sup>−</sup>] → chiều nghịch (màu hồng).</li><li><b>(4) Đúng</b>: giảm nhiệt độ → chiều nghịch (tỏa nhiệt, màu hồng).</li></ul><p>Có <b>2 phát biểu đúng</b>: (2), (4).</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc9_q31",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Việc khử SO<sub>2</sub> trong khí thải theo quy trình Wellman–Lord dùng dung dịch hấp thụ Na<sub>2</sub>SO<sub>3</sub> gồm các phản ứng:<br>(1) Na<sub>2</sub>SO<sub>3</sub>(aq) + SO<sub>2</sub>(g) + H<sub>2</sub>O(l) → 2NaHSO<sub>3</sub>(aq)<br>(2) 2NaHSO<sub>3</sub>(aq) → Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>(s) + H<sub>2</sub>O(l)<br>(3) Na<sub>2</sub>S<sub>2</sub>O<sub>5</sub>(s) + H<sub>2</sub>O(l) —t°→ 2NaHSO<sub>3</sub>(aq)<br>(4) 2NaHSO<sub>3</sub>(aq) —t°→ Na<sub>2</sub>SO<sub>3</sub>(aq) + SO<sub>2</sub>(g) + H<sub>2</sub>O(l)<br>Cho các phát biểu:<br>(1) Phản ứng (1) đóng vai trò hấp thụ SO<sub>2</sub> trong khí thải.<br>(2) Trong quy trình không có phản ứng oxi hoá – khử xảy ra.<br>(3) Hạn chế của quy trình là sản phẩm cuối cùng vẫn là khí SO<sub>2</sub> ban đầu.<br>(4) Chỉ có Na<sub>2</sub>SO<sub>3</sub> là chất được tái chế trong quy trình.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Kiểm tra số oxi hóa của S trong Na₂SO₃, NaHSO₃, Na₂S₂O₅ (đều là +4)."
+    ],
+    "solution": "<ul><li><b>(1) Đúng</b>: Na<sub>2</sub>SO<sub>3</sub> hấp thụ SO<sub>2</sub> thành NaHSO<sub>3</sub>.</li><li><b>(2) Đúng</b>: số oxi hoá của S (+4) và mọi nguyên tố đều không thay đổi trong cả 4 phản ứng.</li><li>(3) Sai: SO<sub>2</sub> thu được ở bước (4) là SO<sub>2</sub> tinh khiết, nồng độ cao (dùng để sản xuất H<sub>2</sub>SO<sub>4</sub> hoặc S), đây là ưu điểm của quy trình, không phải hạn chế.</li><li>(4) Sai: cả Na<sub>2</sub>SO<sub>3</sub> và H<sub>2</sub>O đều được tuần hoàn/tái chế.</li></ul><p>Có <b>2 phát biểu đúng</b>: (1), (2).</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc9_q32",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Lớp men răng là hợp chất Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH được tạo thành theo cân bằng:<br>5Ca<sup>2+</sup> + 3PO<sub>4</sub><sup>3−</sup> + OH<sup>−</sup> ⇌ Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH (1)<br>Cho các phát biểu:<br>(1) Để bảo vệ men răng con người phải ăn những thức ăn có độ chua nhiều, ít đường.<br>(2) Sau bữa ăn nếu không vệ sinh răng, vi khuẩn tạo acid hữu cơ làm pH tăng, dễ hoà tan Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH.<br>(3) Thức ăn nhiều đường tạo điều kiện sản sinh acid, pH tăng, cân bằng (1) chuyển dịch theo chiều nghịch.<br>(4) Hợp chất Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F thay thế một phần cho Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>OH nên trong kem đánh răng trộn thêm NaF theo phản ứng: 5Ca<sup>2+</sup> + 3PO<sub>4</sub><sup>3−</sup> + F<sup>−</sup> ⇌ Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Acid sinh ra làm giảm pH (tăng [H⁺], giảm [OH⁻])."
+    ],
+    "solution": "<ul><li>(1) Sai: thức ăn chua nhiều (giàu acid) làm mòn men răng.</li><li>(2) Sai: tạo acid hữu cơ làm <b>pH giảm</b> (không phải tăng).</li><li>(3) Sai: tạo acid làm <b>pH giảm</b> (không phải tăng).</li><li><b>(4) Đúng</b>: F<sup>−</sup> tạo fluoroapatite Ca<sub>5</sub>(PO<sub>4</sub>)<sub>3</sub>F bền hơn trước acid.</li></ul><p>Chỉ có <b>1 phát biểu đúng</b>: (4).</p><p><b>Đáp số: 1</b></p>"
+  },
+  {
+    "id": "vc9_q33",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Một học sinh thực hiện thí nghiệm mạ bạc lên một chiếc nhẫn bằng sắt, chuẩn bị chiếc nhẫn, thỏi kim loại bạc và dung dịch chứa ion Fe<sup>2+</sup>, Ag<sup>+</sup>. Cho các phát biểu:<br>(a) Cần đánh sạch chiếc nhẫn bằng giấy nhám cho hết gỉ sắt.<br>(b) Nhẫn bằng sắt gắn với cực dương còn kim loại bạc gắn với cực âm của bình điện phân.<br>(c) Nhẫn bằng sắt gắn với cực âm còn kim loại bạc gắn với cực dương của bình điện phân cùng nhúng vào dung dịch chứa ion Ag<sup>+</sup>.<br>(d) Nối nhẫn với cực âm của bình điện phân chứa dung dịch có ion Ag<sup>+</sup>. Khi có dòng điện chạy qua, ở cực dương, Ag bị oxi hóa chuyển thành ion Ag<sup>+</sup>, còn ở cực âm Ag<sup>+</sup> bị khử bám vào nhẫn.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Trong mạ điện: vật cần mạ là cathode (−), kim loại dùng để mạ là anode (+)."
+    ],
+    "solution": "<ul><li><b>(a) Đúng</b>: làm sạch bề mặt giúp lớp mạ bám đều, bền.</li><li>(b) Sai: vật cần mạ phải gắn với <b>cực âm (cathode)</b>, kim loại mạ (Ag) gắn với <b>cực dương (anode)</b>.</li><li><b>(c) Đúng</b>.</li><li><b>(d) Đúng</b>: anode tan Ag → Ag<sup>+</sup> + e; cathode Ag<sup>+</sup> + e → Ag bám lên nhẫn.</li></ul><p>Có <b>3 phát biểu đúng</b>: (a), (c), (d).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc9_q35",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Hàm lượng ion nitrate (NO<sub>3</sub><sup>−</sup>) trong một mẫu nước mưa là 62 mg/L. Biết rằng trong 1 giờ có 5 m<sup>3</sup> nước mưa rơi xuống một thửa ruộng. Hãy cho biết khối lượng nguyên tố nitrogen (gam) mà thửa ruộng đó nhận được khi cơn mưa kéo dài 12 giờ?",
+    "answer": "840",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "1 m³ = 1000 L; M(NO₃⁻) = 62 g/mol."
+    ],
+    "solution": "<p>Tổng thể tích nước mưa trong 12 giờ: V = 12 × 5 = 60 m<sup>3</sup> = 60 000 L.</p><p>Khối lượng NO<sub>3</sub><sup>−</sup>: m = 60 000 × 62 mg = 3 720 000 mg = 3 720 g.</p><p>n<sub>N</sub> = n<sub>NO3−</sub> = 3 720 / 62 = 60 mol ⇒ m<sub>N</sub> = 60 × 14 = <b>840 g</b>.</p><p><b>Đáp số: 840</b></p>"
+  },
+  {
+    "id": "vc9_q36",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Xét hệ cân bằng: 2NO<sub>2</sub>(g, nâu đỏ) ⇌ N<sub>2</sub>O<sub>4</sub>(g, không màu) với Δ<sub>r</sub>H°<sub>298</sub> &lt; 0. Chuẩn bị 3 ống nghiệm kín giống nhau chứa hỗn hợp khí cân bằng: ống (1) để so sánh; ống (2) ngâm nước đá; ống (3) ngâm nước nóng.<br>Cho các phát biểu:<br>(1) Sau một thời gian, màu sắc trong ống nghiệm (2) đậm dần lên.<br>(2) Sau một thời gian, màu sắc trong ống nghiệm (3) nhạt dần đi.<br>(3) Để cân bằng trên chuyển dịch theo chiều nghịch cần tăng nhiệt độ của hệ.<br>(4) Trong thí nghiệm trên, NO<sub>2</sub> là khí độc nên chú ý nút kín ống nghiệm.<br>Có bao nhiêu phát biểu đúng?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "ΔH < 0 nghĩa là chiều thuận tỏa nhiệt (ưu tiên khi làm lạnh), chiều nghịch thu nhiệt (ưu tiên khi đun nóng)."
+    ],
+    "solution": "<ul><li>(1) Sai: ngâm nước đá (giảm T) → chiều thuận (tỏa nhiệt) → tạo N<sub>2</sub>O<sub>4</sub> không màu → màu <b>nhạt dần</b>.</li><li>(2) Sai: ngâm nước nóng (tăng T) → chiều nghịch (thu nhiệt) → tạo NO<sub>2</sub> nâu đỏ → màu <b>đậm dần</b>.</li><li><b>(3) Đúng</b>: tăng nhiệt độ chuyển dịch theo chiều nghịch (thu nhiệt).</li><li><b>(4) Đúng</b>: NO<sub>2</sub> là khí độc.</li></ul><p>Có <b>2 phát biểu đúng</b>: (3), (4).</p><p><b>Đáp số: 2</b></p>",
+    "image": "images/vc9_q36.webp"
+  },
+  {
+    "id": "vc9_q37",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Nguyên tố magnesium (Mg) có số hiệu nguyên tử là 12. Ở trạng thái cơ bản, cấu hình electron của ion Mg<sup>2+</sup> có bao nhiêu electron lớp ngoài cùng?",
+    "answer": "8",
+    "tolerance": 0,
+    "unit": "electron",
+    "traps": [],
+    "hints": [
+      "Viết cấu hình electron của Mg rồi bỏ đi 2e ở phân lớp 3s."
+    ],
+    "solution": "<p>Mg (Z = 12): 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup> ⇒ Mg<sup>2+</sup>: 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>.</p><p>Lớp ngoài cùng là lớp thứ 2 (2s<sup>2</sup>2p<sup>6</sup>) có <b>8 electron</b>.</p><p><b>Đáp số: 8</b></p>"
+  },
+  {
+    "id": "vc9_q39",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các phát biểu về tách và tái chế kim loại:<br>(a) Nguyên tắc chung điều chế kim loại là khử ion kim loại thành nguyên tử.<br>(b) Để điều chế các kim loại hoạt động mạnh như K, Na, Mg, Al,... người ta sử dụng phương pháp điện phân nóng chảy muối chloride của chúng.<br>(c) Để tách kim loại Cu ra khỏi dung dịch CuSO<sub>4</sub> có thể dùng điện phân dung dịch hoặc thủy luyện.<br>(d) Tái chế kim loại giúp ngăn chặn khai thác cạn kiệt mỏ quặng và hạn chế phát thải ra môi trường.<br>(e) So với phương pháp nhiệt luyện thì phương pháp điện phân thu được kim loại có độ tinh khiết cao hơn.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Chú ý nguyên liệu điện phân nóng chảy để điều chế Al là Al₂O₃, không phải muối chloride."
+    ],
+    "solution": "<ul><li><b>(a) Đúng</b>.</li><li>(b) Sai: điều chế <b>Al</b> bằng điện phân nóng chảy <b>Al<sub>2</sub>O<sub>3</sub></b> (không phải AlCl<sub>3</sub>, vì AlCl<sub>3</sub> thăng hoa).</li><li><b>(c) Đúng</b>.</li><li><b>(d) Đúng</b>.</li><li><b>(e) Đúng</b>.</li></ul><p>Có <b>4 phát biểu đúng</b>: (a), (c), (d), (e).</p><p><b>Đáp số: 4</b></p>"
+  },
+  {
+    "id": "vc9_q40",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các kim loại sau: Ca, Pb, Mg, Fe, Cu, Al, K, Zn. Số kim loại được điều chế trong công nghiệp bằng phương pháp nhiệt luyện là bao nhiêu?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "kim loại",
+    "traps": [],
+    "hints": [
+      "Nhiệt luyện áp dụng cho các kim loại đứng sau Al."
+    ],
+    "solution": "<p>Phương pháp nhiệt luyện điều chế các kim loại trung bình và yếu (sau Al trong dãy hoạt động hoá học): <b>Pb, Fe, Cu, Zn</b> → có <b>4 kim loại</b>.</p><p>(Ca, Mg, Al, K điều chế bằng điện phân nóng chảy).</p><p><b>Đáp số: 4</b></p>"
+  },
+  {
+    "id": "vc9_q41",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Để xác định hàm lượng sắt trong quặng magnetite (thành phần chính là Fe<sub>3</sub>O<sub>4</sub>), cân chính xác 5,0 gam mẫu quặng nghiền mịn, hoà tan hoàn toàn bằng H<sub>2</sub>SO<sub>4</sub> loãng dư, lọc bỏ phần không tan và định mức thành 100 mL dung dịch. Hút 10,00 mL dung dịch sau định mức (thêm H<sub>2</sub>SO<sub>4</sub> loãng và H<sub>3</sub>PO<sub>4</sub>) rồi chuẩn độ bằng dung dịch KMnO<sub>4</sub> 0,02 M, thể tích trung bình sau 3 lần chuẩn độ là 20,04 mL. Phần trăm khối lượng Fe trong quặng là bao nhiêu %? (Làm tròn đến hàng phần mười). Biết: 10FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 8H<sub>2</sub>SO<sub>4</sub> → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 2MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + 8H<sub>2</sub>O.",
+    "answer": "67.3",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [],
+    "hints": [
+      "Lưu ý Fe₃O₄ tan trong H₂SO₄ loãng tạo 1 mol Fe²⁺ và 2 mol Fe³⁺; KMnO₄ chỉ chuẩn độ Fe²⁺ nên tổng n(Fe) = 3·n(Fe²⁺)."
+    ],
+    "solution": "<p>Trong 10 mL dung dịch: n<sub>KMnO4</sub> = 0,02 × 0,02004 = 4,008 × 10<sup>−4</sup> mol.</p><p>n<sub>FeSO4 (10 mL)</sub> = 5 × n<sub>KMnO4</sub> = 2,004 × 10<sup>−3</sup> mol ⇒ trong 100 mL: n<sub>FeSO4</sub> = 0,02004 mol.</p><p>Vì Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub>SO<sub>4</sub> → FeSO<sub>4</sub> + Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 4H<sub>2</sub>O ⇒ n<sub>Fe3O4</sub> = n<sub>FeSO4</sub> = 0,02004 mol.</p><p>Tổng n<sub>Fe</sub> = 3 × n<sub>Fe3O4</sub> = 0,06012 mol ⇒ m<sub>Fe</sub> = 0,06012 × 56 = 3,36672 g.</p><p>%m<sub>Fe</sub> = (3,36672 / 5,0) × 100% = 67,334% ≈ <b>67,3%</b>.</p><p><b>Đáp số: 67.3</b></p>"
+  },
+  {
+    "id": "vc9_q42",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Phức chất cisplatin dùng làm thuốc chữa bệnh ung thư có công thức [PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>]. Số phối tử trong phức chất cisplatin là bao nhiêu?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "phối tử",
+    "traps": [],
+    "hints": [
+      "Đếm tổng số phối tử Cl⁻ và NH₃ gắn với Pt."
+    ],
+    "solution": "<p>Trong [PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>] có 2 phối tử Cl<sup>−</sup> và 2 phối tử NH<sub>3</sub> ⇒ tổng số phối tử là 2 + 2 = <b>4</b>.</p><p><b>Đáp số: 4</b></p>"
+  },
+  {
+    "id": "vc9_q43",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Công đoạn chính của công nghiệp chlorine – kiềm là điện phân dung dịch sodium chloride bão hòa trong bể điện phân có màng ngăn xốp. Cho các phát biểu sau:<br>(a) Anion Cl<sup>−</sup> bị khử thành khí chlorine tại anode.<br>(b) Tại cathode, thu được đồng thời dung dịch bão hòa và tinh thể sodium hydroxide.<br>(c) Nếu không có màng ngăn xốp, nước Javel được hình thành trong bể điện phân.<br>(d) Hydrogen cũng là một sản phẩm có giá trị của công nghiệp chlorine – kiềm.<br>Có bao nhiêu phát biểu đúng?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Tại anode luôn xảy ra quá trình oxi hóa."
+    ],
+    "solution": "<ul><li>(a) Sai: tại anode, Cl<sup>−</sup> bị <b>oxi hóa</b> (2Cl<sup>−</sup> → Cl<sub>2</sub> + 2e).</li><li>(b) Sai: tại cathode thu được dung dịch NaOH (và khí H<sub>2</sub>), không tạo tinh thể NaOH trực tiếp.</li><li><b>(c) Đúng</b>: Cl<sub>2</sub> + 2NaOH → NaCl + NaClO + H<sub>2</sub>O (nước Javel).</li><li><b>(d) Đúng</b>: H<sub>2</sub> dùng sản xuất HCl, NH<sub>3</sub> hoặc làm nhiên liệu.</li></ul><p>Có <b>2 phát biểu đúng</b>: (c), (d).</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc9_q47",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các phát biểu sau:<br>(1) Điện phân dung dịch NaCl có màng ngăn xốp thu được NaOH, H<sub>2</sub>, O<sub>2</sub>.<br>(2) NaHCO<sub>3</sub> là hợp chất lưỡng tính.<br>(3) Na<sub>2</sub>CO<sub>3</sub> là nguyên liệu sản xuất thủy tinh.<br>(4) Phương pháp Solvay sản xuất NaHCO<sub>3</sub> từ nguyên liệu chính là đá vôi, muối ăn, ammonia và nước.<br>Ghi thứ tự các phát biểu đúng từ nhỏ đến lớn (ví dụ: 123).",
+    "answer": "234",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Điện phân dung dịch NaCl có màng ngăn sinh Cl₂ ở anode."
+    ],
+    "solution": "<ul><li>(1) Sai: thu được NaOH, H<sub>2</sub> và <b>Cl<sub>2</sub></b> (không phải O<sub>2</sub>).</li><li><b>(2) Đúng</b>: NaHCO<sub>3</sub> phản ứng được với cả acid và base.</li><li><b>(3) Đúng</b>.</li><li><b>(4) Đúng</b>.</li></ul><p>Các phát biểu đúng theo thứ tự tăng dần: <b>234</b>.</p><p><b>Đáp số: 234</b></p>"
+  },
+  {
+    "id": "vc9_q48",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Khi bảo quản, muối Mohr (FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O) hút ẩm và bị oxi hóa một phần thành hỗn hợp X. Hòa tan hoàn toàn 2,656 gam X trong nước rồi pha thành 100,0 mL dung dịch Y. Chuẩn độ 10,00 mL dung dịch Y (trong môi trường H<sub>2</sub>SO<sub>4</sub> loãng dư) bằng dung dịch KMnO<sub>4</sub> 0,012 M đến màu hồng nhạt, thể tích trung bình sau 3 lần chuẩn độ là 9,72 mL. Phần trăm khối lượng của muối Mohr trong X là a%. Tính a (làm tròn đến hàng phần mười).",
+    "answer": "86.1",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [],
+    "hints": [
+      "M(muối Mohr) = 392 g/mol; n(Fe²⁺) = 5·n(KMnO₄)."
+    ],
+    "solution": "<p>Trong 10 mL Y: n<sub>KMnO4</sub> = 0,012 × 0,00972 = 1,1664 × 10<sup>−4</sup> mol.</p><p>n<sub>Fe2+ (10 mL)</sub> = 5 × n<sub>KMnO4</sub> = 5,832 × 10<sup>−4</sup> mol ⇒ trong 100 mL Y: n<sub>Mohr</sub> = 5,832 × 10<sup>−3</sup> mol.</p><p>M<sub>Mohr</sub> = 152 + 132 + 108 = 392 g/mol ⇒ m<sub>Mohr</sub> = 5,832 × 10<sup>−3</sup> × 392 = 2,286144 g.</p><p>a = (2,286144 / 2,656) × 100% = 86,075% ≈ <b>86,1%</b>.</p><p><b>Đáp số: 86.1</b></p>"
+  },
+  {
+    "id": "vc9_q49",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Ghép các tính chất vật lí ở cột A với giải thích ở cột B:<br>Cột A: (a) Tính dẻo; (b) Tính dẫn điện; (c) Tính dẫn nhiệt; (d) Tính ánh kim.<br>Cột B:<br>(1) Dưới tác dụng của điện trường, các electron tự do trong tinh thể kim loại chuyển động có hướng tạo nên dòng điện.<br>(2) Các electron tự do phản xạ được những tia sáng nhìn thấy.<br>(3) Do các electron tự do trong mạng tinh thể kim loại chuyển động, liên kết các ion kim loại lại với nhau.<br>(4) Các electron ở vùng có nhiệt độ cao truyền năng lượng cho ion dương và electron khác trong toàn khối kim loại.<br>Hãy sắp xếp thứ tự các số ở cột B tương ứng với (a), (b), (c), (d) của cột A thành dãy 4 chữ số.",
+    "answer": "3142",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Ghép đúng từng tính chất vật lí chung với cơ chế của electron tự do."
+    ],
+    "solution": "<ul><li>(a) Tính dẻo → <b>(3)</b></li><li>(b) Tính dẫn điện → <b>(1)</b></li><li>(c) Tính dẫn nhiệt → <b>(4)</b></li><li>(d) Tính ánh kim → <b>(2)</b></li></ul><p><b>Đáp số: 3142</b></p>"
+  },
+  {
+    "id": "vc9_q50",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho phức chất có công thức [Fe(H<sub>2</sub>O)<sub>6</sub>](NO<sub>3</sub>)<sub>3</sub>·3H<sub>2</sub>O. Số phối tử của phức chất trên là bao nhiêu?",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "phối tử",
+    "traps": [],
+    "hints": [
+      "Chỉ đếm các phối tử nằm bên trong dấu ngoặc vuông (cầu nội)."
+    ],
+    "solution": "<p>Phối tử nằm trong cầu nội [Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>3+</sup> gồm <b>6 phân tử H<sub>2</sub>O</b> (3 H<sub>2</sub>O ngoài cầu là nước kết tinh, không phải phối tử).</p><p><b>Đáp số: 6</b></p>"
+  },
+  {
+    "id": "vc9_q51",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Số nguyên tố kim loại chuyển tiếp dãy thứ nhất (từ Sc đến Cu) có phân lớp ngoài cùng 4s<sup>1</sup> ở trạng thái cơ bản là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "nguyên tố",
+    "traps": [],
+    "hints": [
+      "Nhớ 2 trường hợp nhảy electron từ 4s sang 3d là Cr và Cu."
+    ],
+    "solution": "<p>Trong dãy kim loại chuyển tiếp thứ nhất (Z = 21 → 29), có <b>2 nguyên tố</b> có cấu hình bão hòa/bán bão hòa phân lớp 3d với phân lớp 4s<sup>1</sup>:</p><ul><li><b>Cr (Z = 24)</b>: [Ar]3d<sup>5</sup>4s<sup>1</sup></li><li><b>Cu (Z = 29)</b>: [Ar]3d<sup>10</sup>4s<sup>1</sup></li></ul><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc9_q52",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các chất và vật liệu sau: Ca(OH)<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>, Na<sub>3</sub>PO<sub>4</sub>, HCl, NaCl, nhựa cationite. Số chất, vật liệu có thể làm mềm nước có tính cứng vĩnh cửu là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "chất",
+    "traps": [],
+    "hints": [
+      "Nước cứng vĩnh cửu được làm mềm bằng Na₂CO₃, Na₃PO₄ hoặc phương pháp trao đổi ion."
+    ],
+    "solution": "<p>Các chất/vật liệu làm mềm được nước cứng vĩnh cửu (chứa Ca<sup>2+</sup>, Mg<sup>2+</sup>, Cl<sup>−</sup>, SO<sub>4</sub><sup>2−</sup>): <b>Na<sub>2</sub>CO<sub>3</sub>, Na<sub>3</sub>PO<sub>4</sub> và nhựa cationite</b> (trao đổi ion) → có <b>3 chất/vật liệu</b>.</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc9_q53",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Kim loại X tác dụng với H<sub>2</sub>SO<sub>4</sub> loãng cho khí H<sub>2</sub>. Mặt khác, oxide của X bị H<sub>2</sub> khử thành kim loại ở nhiệt độ cao. Có bao nhiêu kim loại trong số các kim loại sau: K, Zn, Cu, Fe, Mg, Ag, Al phù hợp với X?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "kim loại",
+    "traps": [],
+    "hints": [
+      "Kim loại cần đứng sau Al và trước H trong dãy hoạt động hóa học."
+    ],
+    "solution": "<ul><li>Tác dụng H<sub>2</sub>SO<sub>4</sub> loãng sinh H<sub>2</sub> ⇒ đứng trước H (loại Cu, Ag).</li><li>Oxide bị H<sub>2</sub> khử ở nhiệt độ cao ⇒ đứng sau Al (loại K, Mg, Al).</li></ul><p>Các kim loại thoả mãn: <b>Zn, Fe</b> → có <b>2 kim loại</b>.</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc9_q54",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các kim loại được đánh số thứ tự: (1) Au; (2) Al; (3) Ag; (4) Cu; (5) Cr. Kim loại có độ cứng cao nhất là kim loại số mấy?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Nhớ các kỷ lục vật lí của kim loại: cứng nhất là Cr, mềm nhất là Cs."
+    ],
+    "solution": "<p><b>Chromium (Cr)</b> là kim loại cứng nhất (độ cứng Mohs ~ 8,5–9, có thể cắt được thủy tinh) ⇒ số <b>5</b>.</p><p><b>Đáp số: 5</b></p>"
+  },
+  {
+    "id": "vc9_q55",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Có bao nhiêu ion kim loại bị Fe khử thành kim loại trong các ion sau: Fe<sup>3+</sup>, Cu<sup>2+</sup>, Mg<sup>2+</sup>, Pb<sup>2+</sup>, Ag<sup>+</sup>, Na<sup>+</sup>, Sn<sup>2+</sup>, Al<sup>3+</sup>?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "ion",
+    "traps": [],
+    "hints": [
+      "Cẩn thận bẫy Fe³⁺: Fe + 2Fe³⁺ → 3Fe²⁺ (không tạo đơn chất kim loại)."
+    ],
+    "solution": "<p>Fe khử được ion kim loại đứng sau Fe<sup>2+</sup>/Fe thành kim loại tự do: <b>Cu<sup>2+</sup>, Pb<sup>2+</sup>, Ag<sup>+</sup>, Sn<sup>2+</sup></b> → <b>4 ion</b>.</p><p>(Lưu ý: Fe khử Fe<sup>3+</sup> thành Fe<sup>2+</sup>, không thành kim loại Fe).</p><p><b>Đáp số: 4</b></p>"
+  },
+  {
+    "id": "vc9_q56",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Thả một mẩu sodium (Na) vào cốc đựng 500 mL H<sub>2</sub>O, thu được 4,958 lít khí H<sub>2</sub> (đkc). Tính nồng độ C<sub>M</sub> của dung dịch thu được nếu xem thể tích nước không đổi (làm tròn đến hàng phần chục).",
+    "answer": "0.8",
+    "tolerance": 0.05,
+    "unit": "mol/L",
+    "traps": [],
+    "hints": [
+      "Ở đkc (25°C, 1 bar), V = 24,79·n."
+    ],
+    "solution": "<p>n<sub>H2</sub> = 4,958 / 24,79 = 0,2 mol.</p><p>2Na + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>↑ ⇒ n<sub>NaOH</sub> = 2 × 0,2 = 0,4 mol.</p><p>C<sub>M</sub> = 0,4 / 0,5 = <b>0,8 M</b>.</p><p><b>Đáp số: 0.8</b></p>"
+  },
+  {
+    "id": "vc9_q57",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Trong đời sống, người ta dùng baking soda (thành phần chính là một hợp chất X của sodium) để làm bánh, khử mùi hôi, tẩy vết ố,... Phân tử khối của X bằng bao nhiêu?",
+    "answer": "84",
+    "tolerance": 0,
+    "unit": "g/mol",
+    "traps": [],
+    "hints": [
+      "Baking soda là sodium hydrogencarbonate (NaHCO₃)."
+    ],
+    "solution": "<p>Baking soda là <b>NaHCO<sub>3</sub></b>, có phân tử khối M = 23 + 1 + 12 + 48 = <b>84</b>.</p><p><b>Đáp số: 84</b></p>"
+  },
+  {
+    "id": "vc9_q58",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Cho các chất sau: CaCO<sub>3</sub>, MgCO<sub>3</sub>, BaSO<sub>4</sub>, CaCl<sub>2</sub>, Ca(NO<sub>3</sub>)<sub>2</sub>, BaCl<sub>2</sub>, MgSO<sub>4</sub>. Có bao nhiêu chất không tan trong nước?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "chất",
+    "traps": [],
+    "hints": [
+      "Kiểm tra bảng tính tan của muối carbonate và sulfate của kim loại nhóm IIA."
+    ],
+    "solution": "<p>Các chất không tan trong nước: <b>CaCO<sub>3</sub>, MgCO<sub>3</sub>, BaSO<sub>4</sub></b> → <b>3 chất</b>.</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc9_q59",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Nhiệt phân 1 tấn đá vôi có chứa 80% CaCO<sub>3</sub> với hiệu suất 75% thì thu được tối đa bao nhiêu kg CaO? (Làm tròn kết quả đến hàng đơn vị).",
+    "answer": "336",
+    "tolerance": 0,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "Tính m(CaCO₃) nguyên chất rồi nhân tỉ lệ 56/100 và hiệu suất 75%."
+    ],
+    "solution": "<p>m<sub>CaCO3</sub> = 1000 × 80% = 800 kg ⇒ n<sub>CaCO3</sub> = 800 / 100 = 8 kmol.</p><p>CaCO<sub>3</sub> —t°→ CaO + CO<sub>2</sub> (H = 75%)</p><p>m<sub>CaO</sub> = 8 × 75% × 56 = <b>336 kg</b>.</p><p><b>Đáp số: 336</b></p>"
+  },
+  {
+    "id": "vc9_q60",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Chlorine trong công nghiệp được điều chế bằng cách điện phân dung dịch NaCl bão hòa có màng ngăn. Muối ăn sử dụng chứa 90% NaCl về khối lượng, hiệu suất điện phân đạt 95%. Tính số tấn muối ăn cần dùng để sản xuất được 50 tấn chlorine lỏng (làm tròn đến hàng phần mười).",
+    "answer": "96.4",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [],
+    "hints": [
+      "Tính ngược từ Cl₂ về NaCl nên chia cho hiệu suất 0,95 và chia cho độ tinh khiết 0,90."
+    ],
+    "solution": "<p>2NaCl + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>↑ + Cl<sub>2</sub>↑</p><p>n<sub>Cl2</sub> = 50 / 71 (tấn-mol) ⇒ n<sub>NaCl lí thuyết</sub> = 2 × 50 / 71 = 100 / 71.</p><p>m<sub>NaCl thực tế</sub> = (100 / 71) × 58,5 / 0,95 = 86,731 tấn.</p><p>m<sub>muối ăn</sub> = 86,731 / 0,90 = 96,368 tấn ≈ <b>96,4 tấn</b>.</p><p><b>Đáp số: 96.4</b></p>"
+  },
+  {
+    "id": "vc9_q61",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Một học sinh đưa ra các phương án điều chế copper (Cu):<br>(1) Điện phân dung dịch CuSO<sub>4</sub>.<br>(2) Dùng potassium (K) cho vào dung dịch CuSO<sub>4</sub>.<br>(3) Dùng carbon khử CuO ở nhiệt độ cao.<br>(4) Dùng CO khử CuO ở nhiệt độ cao.<br>Có bao nhiêu phương án có thể áp dụng để điều chế copper?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phương án",
+    "traps": [],
+    "hints": [
+      "Kim loại kiềm (K, Na) không đẩy được kim loại yếu hơn ra khỏi dung dịch muối."
+    ],
+    "solution": "<ul><li><b>(1) Đúng</b>: điện phân dung dịch thu Cu ở cathode.</li><li>(2) Sai: K phản ứng với nước tạo KOH, sau đó tạo kết tủa Cu(OH)<sub>2</sub>, không thu được Cu.</li><li><b>(3) Đúng</b>: 2CuO + C —t°→ 2Cu + CO<sub>2</sub>.</li><li><b>(4) Đúng</b>: CuO + CO —t°→ Cu + CO<sub>2</sub>.</li></ul><p>Có <b>3 phương án</b>: (1), (3), (4).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc9_q65",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Dùng dung dịch H<sub>2</sub>SO<sub>4</sub> 98% hấp thụ hoàn toàn SO<sub>3</sub> tạo oleum (H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>). Lấy 5,0 gam oleum pha loãng thành 1000 mL dung dịch X. Hút 10,0 mL dung dịch X chuẩn độ bằng NaOH 0,1 M (chỉ thị phenolphthalein), thể tích NaOH qua 3 lần chuẩn độ là 11,7 mL; 11,8 mL; 11,7 mL. Để sản xuất 15 tấn oleum trên cần dùng m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98%. Tính m (làm tròn đến hàng phần mười).",
+    "answer": "4.6",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [],
+    "hints": [
+      "Đừng quên 2% nước trong H₂SO₄ 98% cũng tác dụng với SO₃ tạo thêm H₂SO₄ trước khi tạo oleum."
+    ],
+    "solution": "<p>V<sub>NaOH TB</sub> = (11,7 + 11,8 + 11,7) / 3 = 11,733 mL ⇒ n<sub>NaOH</sub> = 1,1733 × 10<sup>−3</sup> mol.</p><p>Trong 1000 mL X: n<sub>H2SO4</sub> = (1/2) × 100 × 1,1733 × 10<sup>−3</sup> = 0,05867 mol.</p><p>Khi pha 5,0 g oleum vào nước: H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> + nH<sub>2</sub>O → (n+1)H<sub>2</sub>SO<sub>4</sub></p><p>⇒ 5,0 × (n + 1) / (98 + 80n) = 0,05867 ⇒ n ≈ 2,447.</p><p>Trong 100 g dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 98 g H<sub>2</sub>SO<sub>4</sub> (1 mol) và 2 g H<sub>2</sub>O (1/9 mol).</p><p>H<sub>2</sub>O hấp thụ SO<sub>3</sub> tạo thêm 1/9 mol H<sub>2</sub>SO<sub>4</sub> ⇒ tổng số mol H<sub>2</sub>SO<sub>4</sub> nền là 10/9 mol, tạo thành 10/9 mol oleum (M = 98 + 80n ≈ 293,76 g/mol) nặng 326,4 g.</p><p>Vậy m<sub>dd H2SO4 98%</sub> = 15 × (100 / 326,4) ≈ <b>4,6 tấn</b>.</p><p><b>Đáp số: 4.6</b></p>"
+  },
+  {
+    "id": "vc9_q67",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Một mẫu nước thải chứa ion cyanide (CN<sup>−</sup>) với hàm lượng x mg/L. Để giảm hàm lượng CN<sup>−</sup> xuống 0,12 mg/L, người ta sục khí Cl<sub>2</sub> vào nước thải ở pH = 9 theo sơ đồ:<br>CN<sup>−</sup> + OH<sup>−</sup> + Cl<sub>2</sub> → CO<sub>2</sub> + Cl<sup>−</sup> + H<sub>2</sub>O + N<sub>2</sub><br>Biết thể tích khí Cl<sub>2</sub> (đkc) cần thiết để xử lí 1000 m<sup>3</sup> nước thải trên là 232,40625 m<sup>3</sup>. Giá trị của x là bao nhiêu? (Làm tròn đến hàng phần mười).",
+    "answer": "97.6",
+    "tolerance": 0.1,
+    "unit": "mg/L",
+    "traps": [],
+    "hints": [
+      "Cân bằng chuẩn: 2 CN⁻ phản ứng với 5 Cl₂ (mỗi CN⁻ nhường 5e)."
+    ],
+    "solution": "<p>Cân bằng phản ứng (thăng bằng e): C<sup>+2</sup> → C<sup>+4</sup> (+2e), N<sup>−3</sup> → N<sup>0</sup> (+3e) ⇒ 1 CN<sup>−</sup> nhường 5e; 1 Cl<sub>2</sub> nhận 2e.</p><p>2CN<sup>−</sup> + 10OH<sup>−</sup> + 5Cl<sub>2</sub> → 2CO<sub>2</sub> + 10Cl<sup>−</sup> + 5H<sub>2</sub>O + N<sub>2</sub></p><p>n<sub>Cl2</sub> = 232 406,25 / 24,79 = 9 375 mol ⇒ n<sub>CN− bị xử lí</sub> = (2/5) × 9 375 = 3 750 mol.</p><p>m<sub>CN− bị xử lí</sub> = 3 750 × 26 = 97 500 g = 97 500 000 mg trong 10<sup>6</sup> L nước ⇒ ΔC = 97,5 mg/L.</p><p>x = 97,5 + 0,12 = 97,62 ≈ <b>97,6 mg/L</b>.</p><p><b>Đáp số: 97.6</b></p>"
+  },
+  {
+    "id": "vc9_q68",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
+    "stem": "Hòa tan 0,800 g mẫu huy chương đồng vào HNO<sub>3</sub> đặc nóng. Sau khi làm nguội và pha loãng, thêm dư KI rồi định mức thành 250,0 mL. Lấy 25,00 mL dung dịch này chuẩn độ vừa đủ với 12,20 mL dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,100 M theo các phương trình:<br>2Cu<sup>2+</sup>(aq) + 4I<sup>−</sup>(aq) → 2CuI(s) + I<sub>2</sub>(aq)<br>I<sub>2</sub>(aq) + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup>(aq) → 2I<sup>−</sup>(aq) + S<sub>4</sub>O<sub>6</sub><sup>2−</sup>(aq)<br>Tính phần trăm khối lượng Cu trong huy chương (làm tròn đến hàng phần mười).",
+    "answer": "97.6",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [],
+    "hints": [
+      "Tỉ lệ mol tổng quát: n(Cu²⁺) = n(S₂O₃²⁻)."
+    ],
+    "solution": "<p>Theo 2 PTHH: 2Cu<sup>2+</sup> → I<sub>2</sub> → 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>Cu2+</sub> = n<sub>S2O3 2−</sub>.</p><p>Trong 25 mL: n<sub>Cu2+</sub> = 0,01220 × 0,100 = 1,22 × 10<sup>−3</sup> mol.</p><p>Trong 250 mL: n<sub>Cu</sub> = 10 × 1,22 × 10<sup>−3</sup> = 0,0122 mol ⇒ m<sub>Cu</sub> = 0,0122 × 64 = 0,7808 g.</p><p>%m<sub>Cu</sub> = (0,7808 / 0,800) × 100% = <b>97,6%</b>.</p><p><b>Đáp số: 97.6</b></p>"
+  }
+]

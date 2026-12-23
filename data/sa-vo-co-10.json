@@ -1,0 +1,980 @@
+[
+  {
+    "id": "vc10_q1",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Ở trạng thái cơ bản, nguyên tử kim loại kiềm thổ (nhóm IIA) có số electron hoá trị là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "electron",
+    "traps": [],
+    "hints": [
+      "Kim loại kiềm thổ thuộc nhóm IIA."
+    ],
+    "solution": "<p>Nguyên tử kim loại nhóm IIA có cấu hình lớp ngoài cùng ns<sup>2</sup> ⇒ có <b>2 electron hoá trị</b>.</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc10_q2",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Số trường hợp xảy ra sự ăn mòn điện hóa trong các thí nghiệm sau là bao nhiêu?<br>(1) Cho lá sắt vào dung dịch HCl có thêm vài giọt CuSO<sub>4</sub>.<br>(2) Cho lá sắt vào dung dịch FeCl<sub>3</sub>.<br>(3) Cho lá thép vào dung dịch CuSO<sub>4</sub>.<br>(4) Cho lá sắt vào dung dịch CuSO<sub>4</sub>.<br>(5) Cho lá kẽm vào dung dịch HCl.",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "trường hợp",
+    "traps": [],
+    "hints": [
+      "Cần có 2 điện cực khác bản chất tiếp xúc nhau trong dung dịch chất điện li."
+    ],
+    "solution": "<ul><li><b>(1) Có</b>: tạo cặp Fe–Cu trong dung dịch HCl.</li><li>(2) Không: Fe + 2FeCl<sub>3</sub> → 3FeCl<sub>2</sub> (chỉ ăn mòn hoá học).</li><li><b>(3) Có</b>: thép (Fe–C) và Cu bám lên tạo pin điện hoá.</li><li><b>(4) Có</b>: Fe đẩy Cu bám lên tạo cặp Fe–Cu trong dung dịch điện li.</li><li>(5) Không: Zn nguyên chất + HCl chỉ ăn mòn hoá học.</li></ul><p>Có <b>3 trường hợp</b>: (1), (3), (4).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q3",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho dãy các kim loại: Fe, Na, K, Cu, Mg, Ba, Be, Ca, Sn. Số kim loại trong dãy phản ứng mạnh với nước ở nhiệt độ thường là bao nhiêu?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "kim loại",
+    "traps": [],
+    "hints": [
+      "Chọn các kim loại nhóm IA và Ca, Sr, Ba."
+    ],
+    "solution": "<p>Các kim loại phản ứng mạnh với nước ở nhiệt độ thường gồm nhóm IA và Ca, Sr, Ba của nhóm IIA: <b>Na, K, Ba, Ca</b> → <b>4 kim loại</b>.</p><p>(Be không phản ứng với nước; Mg phản ứng rất chậm ở nhiệt độ thường).</p><p><b>Đáp số: 4</b></p>"
+  },
+  {
+    "id": "vc10_q4",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Dược phẩm Nabica (NaHCO<sub>3</sub>) được dùng để giảm bớt lượng hydrochloric acid dư thừa trong dạ dày. Tính thể tích (mL) dung dịch HCl 0,035 M được trung hòa khi uống 0,336 gam NaHCO<sub>3</sub> (làm tròn đến hàng đơn vị).",
+    "answer": "114",
+    "tolerance": 0,
+    "unit": "mL",
+    "traps": [],
+    "hints": [
+      "V = n / C_M rồi đổi từ lít sang mL."
+    ],
+    "solution": "<p>n<sub>HCl</sub> = n<sub>NaHCO3</sub> = 0,336 / 84 = 0,004 mol.</p><p>V<sub>HCl</sub> = 0,004 / 0,035 = 0,11428 L ≈ <b>114 mL</b>.</p><p><b>Đáp số: 114</b></p>"
+  },
+  {
+    "id": "vc10_q5",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho dung dịch chứa FeCl<sub>2</sub> và ZnCl<sub>2</sub> tác dụng với dung dịch NaOH dư, lấy kết tủa nung trong không khí đến khối lượng không đổi, chất rắn thu được gồm mấy oxide?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "oxide",
+    "traps": [],
+    "hints": [
+      "Zn(OH)₂ là hydroxide lưỡng tính nên tan trong NaOH dư."
+    ],
+    "solution": "<p>Với NaOH dư, Zn(OH)<sub>2</sub> tan hết tạo Na<sub>2</sub>[Zn(OH)<sub>4</sub>], chỉ còn kết tủa Fe(OH)<sub>2</sub>.</p><p>Nung Fe(OH)<sub>2</sub> trong không khí đến khối lượng không đổi chỉ thu được <b>1 oxide</b> duy nhất là Fe<sub>2</sub>O<sub>3</sub>.</p><p><b>Đáp số: 1</b></p>"
+  },
+  {
+    "id": "vc10_q6",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Có 4 cốc thủy tinh chứa lần lượt các dung dịch: (1) HCl, (2) ZnCl<sub>2</sub>, (3) CuCl<sub>2</sub>, (4) NiCl<sub>2</sub>. Cho vào mỗi cốc một thanh sắt (Fe) nguyên chất. Số trường hợp xảy ra ăn mòn điện hoá là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "trường hợp",
+    "traps": [],
+    "hints": [
+      "Fe chỉ đẩy được Cu²⁺ và Ni²⁺ (đứng sau Fe trong dãy điện hóa)."
+    ],
+    "solution": "<p>Fe đẩy được kim loại đứng sau nó tạo cặp điện cực: <b>(3) CuCl<sub>2</sub></b> (cặp Fe–Cu) và <b>(4) NiCl<sub>2</sub></b> (cặp Fe–Ni) → <b>2 trường hợp</b>.</p><p>(1) chỉ ăn mòn hoá học; (2) không phản ứng.</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc10_q7",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Thủy tinh thông thường được sản xuất theo phương trình: 6SiO<sub>2</sub> + CaCO<sub>3</sub> + Na<sub>2</sub>CO<sub>3</sub> —t°→ Na<sub>2</sub>O·CaO·6SiO<sub>2</sub> + 2CO<sub>2</sub>. Từ 1,06 tấn soda khan (Na<sub>2</sub>CO<sub>3</sub>), cát và đá vôi lấy đúng tỉ lệ thích hợp, biết hiệu suất quá trình đạt 90%, sản xuất được bao nhiêu tấn thủy tinh? (Làm tròn đến hàng phần mười).",
+    "answer": "4.3",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [],
+    "hints": [
+      "Tính M(Na₂O·CaO·6SiO₂) = 478 rồi nhân số mol và hiệu suất 90%."
+    ],
+    "solution": "<p>n<sub>Na2CO3</sub> = 1,06 / 106 = 0,01 tấn-mol.</p><p>M<sub>thủy tinh</sub> = 62 + 56 + 6 × 60 = 478 g/mol.</p><p>m<sub>thủy tinh</sub> = 0,01 × 478 × 90% = 4,302 tấn ≈ <b>4,3 tấn</b>.</p><p><b>Đáp số: 4.3</b></p>"
+  },
+  {
+    "id": "vc10_q8",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Theo khuyến cáo của Viện Dinh dưỡng Quốc gia, mỗi ngày cơ thể cần khoảng 500 mg calcium dưới dạng ion Ca<sup>2+</sup>. Một loại sữa có hàm lượng calcium trong 100 mL sữa là 100 mg (hình bên). Để đáp ứng nhu cầu calcium trong 1 ngày, một người cần uống ít nhất bao nhiêu lít sữa trên? (Làm tròn đến hàng phần mười).",
+    "answer": "0.5",
+    "tolerance": 0.05,
+    "unit": "lít",
+    "traps": [],
+    "hints": [
+      "100 mL cung cấp 100 mg Ca²⁺ ⇒ 500 mg cần 500 mL = 0,5 L."
+    ],
+    "solution": "<p>Thể tích sữa cần uống: V = (500 / 100) × 100 mL = 500 mL = <b>0,5 lít</b>.</p><p><b>Đáp số: 0.5</b></p>",
+    "image": "images/vc10_q8.webp"
+  },
+  {
+    "id": "vc10_q9",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các kim loại sau: Na, Ca, Cu, Ag, Au. Có bao nhiêu kim loại phản ứng được với dung dịch HCl?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "kim loại",
+    "traps": [],
+    "hints": [
+      "Chọn các kim loại đứng trước H trong dãy hoạt động."
+    ],
+    "solution": "<p>Các kim loại đứng trước H phản ứng với dung dịch HCl: <b>Na, Ca</b> → <b>2 kim loại</b>. (Cu, Ag, Au đứng sau H không phản ứng).</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc10_q10",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Sản xuất ammonium sulfate (đạm một lá) qua 2 giai đoạn:<br>• Giai đoạn 1 (H = 95%): 2NH<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O → (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub><br>• Giai đoạn 2 (H = 93%): (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub> + CaSO<sub>4</sub>·2H<sub>2</sub>O → (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> + CaCO<sub>3</sub> + 2H<sub>2</sub>O<br>Để điều chế được 7 tấn (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> cần dùng x m<sup>3</sup> khí NH<sub>3</sub> (đkc). Giá trị của x là bao nhiêu? (Làm tròn đến hàng đơn vị).",
+    "answer": "2976",
+    "tolerance": 1,
+    "unit": "m³",
+    "traps": [],
+    "hints": [
+      "Tỉ lệ 2 NH₃ → 1 (NH₄)₂SO₄; chia cho hiệu suất tổng 0,95 × 0,93."
+    ],
+    "solution": "<p>n<sub>(NH4)2SO4</sub> = 7 × 10<sup>6</sup> / 132 = 53 030,30 mol.</p><p>Hiệu suất chung H = 0,95 × 0,93 = 0,8835.</p><p>n<sub>NH3 cần</sub> = 2 × 53 030,30 / 0,8835 = 120 045,96 mol.</p><p>V<sub>NH3</sub> = 120 045,96 × 24,79 / 1000 = 2975,94 m<sup>3</sup> ≈ <b>2976 m<sup>3</sup></b>.</p><p><b>Đáp số: 2976</b></p>"
+  },
+  {
+    "id": "vc10_q11",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Một nhà máy nhiệt điện cần tẩy 500 kg cáu cặn nồi hơi chứa 82% CaCO<sub>3</sub> (còn lại là tạp chất trơ) bằng oxalic acid khan theo phản ứng: CaCO<sub>3</sub> + H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> → CaC<sub>2</sub>O<sub>4</sub>↓ + CO<sub>2</sub>↑ + H<sub>2</sub>O. Khối lượng oxalic acid khan tối thiểu cần dùng là bao nhiêu kg? (Làm tròn đến hàng đơn vị).",
+    "answer": "369",
+    "tolerance": 0,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "M(H₂C₂O₄) = 90 g/mol, tỉ lệ mol 1 : 1 với CaCO₃."
+    ],
+    "solution": "<p>m<sub>CaCO3</sub> = 500 × 82% = 410 kg ⇒ n<sub>CaCO3</sub> = 410 / 100 = 4,1 kmol.</p><p>n<sub>H2C2O4</sub> = 4,1 kmol ⇒ m<sub>H2C2O4</sub> = 4,1 × 90 = <b>369 kg</b>.</p><p><b>Đáp số: 369</b></p>"
+  },
+  {
+    "id": "vc10_q13",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Trong các thí nghiệm sau:<br>(1) Cho dung dịch H<sub>2</sub>SO<sub>4</sub> vào dung dịch Ba(HCO<sub>3</sub>)<sub>2</sub>.<br>(2) Cho dung dịch Na<sub>2</sub>CO<sub>3</sub> vào dung dịch AlCl<sub>3</sub>.<br>(3) Cho Ba vào dung dịch NaHSO<sub>3</sub>.<br>(4) Cho Mg vào dung dịch NaHSO<sub>4</sub>.<br>(5) Cho dung dịch NaHCO<sub>3</sub> vào dung dịch Ca(OH)<sub>2</sub>.<br>(6) Cho Na vào dung dịch CuSO<sub>4</sub>.<br>Số thí nghiệm vừa có khí bay ra vừa có kết tủa là bao nhiêu?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "thí nghiệm",
+    "traps": [],
+    "hints": [
+      "Chú ý phản ứng thủy phân kép giữa Al³⁺ và CO₃²⁻ tạo Al(OH)₃↓ + CO₂↑."
+    ],
+    "solution": "<ul><li><b>(1)</b> Kết tủa BaSO<sub>4</sub> + khí CO<sub>2</sub>.</li><li><b>(2)</b> Kết tủa Al(OH)<sub>3</sub> + khí CO<sub>2</sub> (thủy phân kép).</li><li><b>(3)</b> Khí H<sub>2</sub> + kết tủa BaSO<sub>3</sub>.</li><li>(4) Chỉ có khí H<sub>2</sub> (không kết tủa).</li><li>(5) Chỉ có kết tủa CaCO<sub>3</sub> (không khí).</li><li><b>(6)</b> Khí H<sub>2</sub> + kết tủa Cu(OH)<sub>2</sub>.</li></ul><p>Có <b>4 thí nghiệm</b>: (1), (2), (3), (6).</p><p><b>Đáp số: 4</b></p>"
+  },
+  {
+    "id": "vc10_q15",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho vào bình kín dung tích 2 lít 1 mol H<sub>2</sub> và 1 mol I<sub>2</sub>, thực hiện phản ứng ở 350°C – 500°C: H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g). Ở trạng thái cân bằng thấy tạo thành 1,6 mol HI. Tính hằng số cân bằng K<sub>C</sub> của phản ứng trên.",
+    "answer": "64",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Lập bảng Ban đầu – Phản ứng – Cân bằng; vì Δn = 0, thể tích 2 L tự triệt tiêu."
+    ],
+    "solution": "<p>Tại cân bằng: n<sub>HI</sub> = 1,6 mol ⇒ n<sub>H2</sub> = n<sub>I2</sub> = 1 − 0,8 = 0,2 mol.</p><p>Vì Δn<sub>khí</sub> = 0 nên K<sub>C</sub> = (n<sub>HI</sub>)<sup>2</sup> / (n<sub>H2</sub> · n<sub>I2</sub>) = 1,6<sup>2</sup> / (0,2 × 0,2) = 2,56 / 0,04 = <b>64</b>.</p><p><b>Đáp số: 64</b></p>"
+  },
+  {
+    "id": "vc10_q16",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Ở trạng thái cân bằng, [NH<sub>3</sub>] = 0,30 mol/L, [N<sub>2</sub>] = 0,50 mol/L và [H<sub>2</sub>] = 0,25 mol/L. Hằng số cân bằng K<sub>C</sub> của phản ứng là bao nhiêu? (Làm tròn đến hàng phần mười).",
+    "answer": "11.5",
+    "tolerance": 0.1,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Áp dụng đúng số mũ theo hệ số cân bằng: [NH₃]² / ([N₂][H₂]³)."
+    ],
+    "solution": "<p>K<sub>C</sub> = [NH<sub>3</sub>]<sup>2</sup> / ([N<sub>2</sub>] · [H<sub>2</sub>]<sup>3</sup>) = 0,30<sup>2</sup> / (0,50 × 0,25<sup>3</sup>) = 0,09 / 0,0078125 = 11,52 ≈ <b>11,5</b>.</p><p><b>Đáp số: 11.5</b></p>"
+  },
+  {
+    "id": "vc10_q17",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho cân bằng hoá học: 3H<sub>2</sub>(g) + N<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g); ΔH &lt; 0.<br>Cho các biện pháp: (1) tăng nhiệt độ, (2) tăng nồng độ H<sub>2</sub>, (3) hạ nhiệt độ, (4) dùng thêm chất xúc tác Fe, (5) giảm nồng độ NH<sub>3</sub>, (6) giảm áp suất chung của hệ. Có bao nhiêu biện pháp làm tăng hiệu suất phản ứng?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "biện pháp",
+    "traps": [],
+    "hints": [
+      "Chất xúc tác chỉ tăng tốc độ đạt cân bằng, không làm thay đổi hiệu suất."
+    ],
+    "solution": "<p>Các biện pháp làm cân bằng chuyển dịch theo chiều thuận (tăng hiệu suất): <b>(2) tăng [H<sub>2</sub>], (3) hạ nhiệt độ (vì ΔH &lt; 0), (5) giảm [NH<sub>3</sub>]</b> → <b>3 biện pháp</b>.</p><p>(Xúc tác Fe không làm chuyển dịch cân bằng; tăng T và giảm P làm giảm hiệu suất).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q18",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Trong xử lí nước sinh hoạt, ion NH<sub>4</sub><sup>+</sup> được loại bỏ qua 2 bước:<br>• Nitrate hóa (H = 95%): NH<sub>4</sub><sup>+</sup> + 2O<sub>2</sub> → NO<sub>3</sub><sup>−</sup> + 2H<sup>+</sup> + H<sub>2</sub>O<br>• Khử nitrate (H = 90%): 2NO<sub>3</sub><sup>−</sup> + 10e + 12H<sup>+</sup> → N<sub>2</sub> + 6H<sub>2</sub>O<br>Một bể chứa 500 m<sup>3</sup> nước nhiễm NH<sub>4</sub><sup>+</sup> với nồng độ 56 mg/L được xử lí theo quy trình trên. Lượng O<sub>2</sub> tối thiểu cần cung cấp là a kg, lượng N<sub>2</sub> tạo thành là b kg. Tính tổng a + b (làm tròn đến hàng đơn vị).",
+    "answer": "118",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "Tính n(NH₄⁺) trong 500 000 L nước, sau đó tính lần lượt O₂ và N₂ theo hiệu suất từng giai đoạn."
+    ],
+    "solution": "<p>m<sub>NH4+</sub> = 500 000 L × 56 mg/L = 28 000 g = 28 kg ⇒ n<sub>NH4+</sub> = 28 000 / 18 = 1 555,56 mol.</p><p>Bước 1 (H = 95%): n<sub>NH4+ phản ứng</sub> = 1 555,56 × 0,95 = 1 477,78 mol.</p><p>Lượng O<sub>2</sub> tối thiểu cho bước 1: n<sub>O2</sub> = 2 × 1 477,78 = 2 955,56 mol ⇒ a = 2 955,56 × 32 / 1000 = 94,58 kg (hoặc nếu tính O<sub>2</sub> theo toàn bộ NH<sub>4</sub><sup>+</sup> ban đầu: 99,56 kg; lưu ý theo công thức chuẩn bộ đề: n<sub>O2</sub> = 2 × n<sub>NH4+ ban đầu</sub> = 3111,11 mol ⇒ a = 99,56 kg).</p><p>Bước 2 (H = 90%): n<sub>N2</sub> = (1/2) × 1 477,78 × 0,90 = 665,0 mol ⇒ b = 665,0 × 28 / 1000 = 18,62 kg.</p><p>a + b = 99,56 + 18,62 = 118,18 ≈ <b>118</b>.</p><p><b>Đáp số: 118</b></p>"
+  },
+  {
+    "id": "vc10_q19",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Hỗn hợp thermite gồm Al và Fe<sub>3</sub>O<sub>4</sub> phản ứng hàn đường ray: 8Al(s) + 3Fe<sub>3</sub>O<sub>4</sub>(s) → 4Al<sub>2</sub>O<sub>3</sub>(s) + 9Fe(s). Biết Δ<sub>f</sub>H°<sub>298</sub>(Al<sub>2</sub>O<sub>3</sub>) = −1675,7 kJ/mol; Δ<sub>f</sub>H°<sub>298</sub>(Fe<sub>3</sub>O<sub>4</sub>) = −1121,0 kJ/mol. Khi cho 45,6 gam hỗn hợp Al và Fe<sub>3</sub>O<sub>4</sub> (tỉ lệ mol 8 : 3) phản ứng hoàn toàn thì lượng nhiệt toả ra bằng bao nhiêu kJ? (Làm tròn đến hàng đơn vị).",
+    "answer": "167",
+    "tolerance": 1,
+    "unit": "kJ",
+    "traps": [],
+    "hints": [
+      "Tính ΔrH° cho 1 phương trình (8 mol Al + 3 mol Fe₃O₄ = 912 g), rồi nhân tỉ lệ 45,6 / 912."
+    ],
+    "solution": "<p>8 mol Al + 3 mol Fe<sub>3</sub>O<sub>4</sub> có khối lượng: 8 × 27 + 3 × 232 = 912 g.</p><p>Δ<sub>r</sub>H°<sub>298</sub> (cho 912 g hỗn hợp) = 4(−1675,7) − 3(−1121,0) = −6702,8 + 3363,0 = −3339,8 kJ.</p><p>Với 45,6 g (= 0,05 lần 912 g), nhiệt lượng tỏa ra: Q = 0,05 × 3339,8 = 166,99 ≈ <b>167 kJ</b>.</p><p><b>Đáp số: 167</b></p>"
+  },
+  {
+    "id": "vc10_q20",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Một lò nung vôi công nghiệp có công suất 42 tấn vôi sống (CaO)/ngày. Để phân hủy 1 kg đá vôi (giả thiết chỉ chứa CaCO<sub>3</sub>) cần cung cấp 1800 kJ. Đốt cháy 1 kg than đá tỏa ra 27 000 kJ, hiệu suất hấp thụ nhiệt cho phản ứng nung vôi là 50%. Tổng khối lượng đá vôi và than đá sử dụng mỗi ngày là m tấn. Giá trị của m là bao nhiêu?",
+    "answer": "85",
+    "tolerance": 0,
+    "unit": "tấn",
+    "traps": [],
+    "hints": [
+      "Tính riêng khối lượng đá vôi (75 tấn) và khối lượng than đá (10 tấn) rồi cộng lại."
+    ],
+    "solution": "<p>n<sub>CaO</sub> = 42 / 56 = 0,75 tấn-mol ⇒ m<sub>CaCO3</sub> = 0,75 × 100 = 75 tấn = 75 000 kg.</p><p>Nhiệt lượng cần cung cấp: Q<sub>cần</sub> = 75 000 × 1800 = 1,35 × 10<sup>8</sup> kJ.</p><p>Nhiệt lượng than tỏa ra: Q<sub>than</sub> = 1,35 × 10<sup>8</sup> / 0,50 = 2,70 × 10<sup>8</sup> kJ.</p><p>m<sub>than</sub> = 2,70 × 10<sup>8</sup> / 27 000 = 10 000 kg = 10 tấn.</p><p>Tổng m = 75 + 10 = <b>85 tấn</b>.</p><p><b>Đáp số: 85</b></p>"
+  },
+  {
+    "id": "vc10_q21",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Thu hồi vàng bằng phương pháp cyanide gồm 2 giai đoạn:<br>(1) 4Au(s) + 8KCN(aq) + O<sub>2</sub>(g) + 2H<sub>2</sub>O(l) → 4K[Au(CN)<sub>2</sub>](aq) + 4KOH(aq)<br>(2) Zn(s) + 2K[Au(CN)<sub>2</sub>](aq) → K<sub>2</sub>[Zn(CN)<sub>4</sub>](aq) + 2Au(s)<br>Giả sử hiệu suất chung cả quá trình là 92%, tính khối lượng vàng (kg) thu hồi được từ 13 kg KCN (làm tròn đến hàng phần mười).",
+    "answer": "18.1",
+    "tolerance": 0.1,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "M(KCN) = 65; M(Au) = 197; tỉ lệ mol Au : KCN = 1 : 2."
+    ],
+    "solution": "<p>n<sub>KCN</sub> = 13 000 / 65 = 200 mol.</p><p>Theo sơ đồ: 2KCN → 1Au ⇒ n<sub>Au lí thuyết</sub> = 100 mol.</p><p>m<sub>Au thực tế</sub> = 100 × 197 × 92% = 18 124 g = 18,124 kg ≈ <b>18,1 kg</b>.</p><p><b>Đáp số: 18.1</b></p>"
+  },
+  {
+    "id": "vc10_q22",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Một nhà máy luyện kim sản xuất nhôm bằng cách điện phân nóng chảy 20 tấn quặng bauxite (chứa 47% Al<sub>2</sub>O<sub>3</sub>, hiệu suất quá trình đạt 85%). Toàn bộ lượng nhôm tạo ra được đúc thành k thanh nhôm hình hộp chữ nhật kích thước 110 cm × 20 cm × 10 cm. Biết khối lượng riêng của nhôm là 2,7 g/cm<sup>3</sup>. Giá trị của k là bao nhiêu? (Làm tròn đến hàng đơn vị).",
+    "answer": "71",
+    "tolerance": 0,
+    "unit": "thanh",
+    "traps": [],
+    "hints": [
+      "Tính m(Al) thu được rồi chia cho khối lượng 1 thanh nhôm (V × D)."
+    ],
+    "solution": "<p>m<sub>Al2O3</sub> = 20 × 47% = 9,4 tấn ⇒ m<sub>Al</sub> = 9,4 × (54 / 102) × 85% = 4,23 tấn = 4 230 000 g.</p><p>Khối lượng 1 thanh nhôm: m<sub>1 thanh</sub> = (110 × 20 × 10) × 2,7 = 59 400 g.</p><p>k = 4 230 000 / 59 400 = 71,21 ≈ <b>71 thanh</b>.</p><p><b>Đáp số: 71</b></p>"
+  },
+  {
+    "id": "vc10_q30",
+    "grade": "12",
+    "chapter": "Tốc độ & Cân bằng hóa học",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Giả sử dịch vị dạ dày một người bệnh chứa 1,5 lít dung dịch có 0,09125 gam HCl. Nếu khả năng tiêu thụ baking soda (NaHCO<sub>3</sub>) của cơ thể người bệnh là 65% thì khối lượng baking soda (gam) cần đưa vào cơ thể để duy trì pH trong dạ dày ở mức 3 là bao nhiêu? (Làm tròn đến 2 chữ số thập phân).",
+    "answer": "0.13",
+    "tolerance": 0.01,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Chỉ trung hòa phần HCl dư so với mức pH = 3 ([H⁺] = 10⁻³ M), rồi chia cho hiệu suất 65%."
+    ],
+    "solution": "<p>n<sub>HCl ban đầu</sub> = 0,09125 / 36,5 = 2,5 × 10<sup>−3</sup> mol.</p><p>Để pH = 3 ⇒ [H<sup>+</sup>]<sub>dư</sub> = 10<sup>−3</sup> M ⇒ n<sub>HCl dư</sub> = 1,5 × 10<sup>−3</sup> mol.</p><p>n<sub>HCl cần trung hòa</sub> = 2,5 × 10<sup>−3</sup> − 1,5 × 10<sup>−3</sup> = 1,0 × 10<sup>−3</sup> mol = n<sub>NaHCO3 phản ứng</sub>.</p><p>Do hiệu suất tiêu thụ 65%: m<sub>NaHCO3</sub> = (1,0 × 10<sup>−3</sup> × 84) / 0,65 = 0,1292 g ≈ <b>0,13 g</b>.</p><p><b>Đáp số: 0.13</b></p>"
+  },
+  {
+    "id": "vc10_q31",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Thực hiện các thí nghiệm sau:<br>(a) Cho CuS vào dung dịch H<sub>2</sub>SO<sub>4</sub> loãng.<br>(b) Đun nóng tinh thể NaCl với dung dịch H<sub>2</sub>SO<sub>4</sub> đặc.<br>(c) Cho CaOCl<sub>2</sub> vào dung dịch HCl đặc.<br>(d) Cho (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub> vào dung dịch Ca(OH)<sub>2</sub> dư.<br>(e) Cho K<sub>2</sub>S vào dung dịch AlCl<sub>3</sub>.<br>Có bao nhiêu thí nghiệm tạo ra chất khí sau phản ứng?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "thí nghiệm",
+    "traps": [],
+    "hints": [
+      "CuS không tan trong HCl, H₂SO₄ loãng."
+    ],
+    "solution": "<ul><li>(a) Không phản ứng (CuS không tan trong acid loãng).</li><li><b>(b) Khí HCl</b>: NaCl(s) + H<sub>2</sub>SO<sub>4</sub> đặc —t°→ NaHSO<sub>4</sub> + HCl↑.</li><li><b>(c) Khí Cl<sub>2</sub></b>: CaOCl<sub>2</sub> + 2HCl → CaCl<sub>2</sub> + Cl<sub>2</sub>↑ + H<sub>2</sub>O.</li><li><b>(d) Khí NH<sub>3</sub></b> (và kết tủa CaCO<sub>3</sub>).</li><li><b>(e) Khí H<sub>2</sub>S</b> (và kết tủa Al(OH)<sub>3</sub> do thủy phân kép).</li></ul><p>Có <b>4 thí nghiệm</b>: (b), (c), (d), (e).</p><p><b>Đáp số: 4</b></p>"
+  },
+  {
+    "id": "vc10_q32",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Xét thiết bị pin sơ cấp kẽm – đồng (Zn–Cu) như hình vẽ. Cho các phát biểu sau:<br>(a) Quá trình oxi hóa xảy ra trên điện cực đồng (Cu).<br>(b) Dòng điện chạy từ tấm kẽm (Zn) sang tấm đồng (Cu).<br>(c) Ion potassium (K<sup>+</sup>) trong cầu muối di chuyển về phía cực âm.<br>(d) Phản ứng trên điện cực kẽm: Zn → Zn<sup>2+</sup> + 2e.<br>(e) Zn đóng vai trò cực âm (cathode), Cu đóng vai trò cực dương (anode).<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Phân biệt chiều dòng electron (âm → dương) và chiều dòng điện (dương → âm); anode là cực âm của pin."
+    ],
+    "solution": "<ul><li>(a) Sai: quá trình oxi hóa xảy ra trên điện cực Zn (anode).</li><li>(b) Sai: dòng electron chạy từ Zn → Cu, nên chiều <b>dòng điện</b> quy ước chạy từ <b>Cu → Zn</b>.</li><li>(c) Sai: cation K<sup>+</sup> di chuyển về phía <b>cực dương (Cu)</b>.</li><li><b>(d) Đúng</b>.</li><li>(e) Sai: Zn là cực âm (<b>anode</b>), Cu là cực dương (<b>cathode</b>).</li></ul><p>Chỉ có <b>1 phát biểu đúng</b>: (d).</p><p><b>Đáp số: 1</b></p>",
+    "image": "images/vc10_q32.webp"
+  },
+  {
+    "id": "vc10_q33",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Sulfuric acid (H<sub>2</sub>SO<sub>4</sub>) được sản xuất bằng phương pháp tiếp xúc qua 3 giai đoạn:<br>(a) S(s) + O<sub>2</sub>(g) → SO<sub>2</sub>(g)<br>(b) 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) (Δ<sub>r</sub>H°<sub>298</sub> = −197,6 kJ)<br>(c) nSO<sub>3</sub>(g) + H<sub>2</sub>SO<sub>4</sub>(aq) → H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>(l)<br>Cho các phát biểu:<br>(1) Ở giai đoạn (b), cần dùng xúc tác để cân bằng chuyển dịch sang phải.<br>(2) Ở giai đoạn (b), khi giảm nhiệt độ thì cân bằng dịch chuyển về phía tạo thành SO<sub>3</sub>.<br>(3) Nhiệt độ ở giai đoạn (b) không được quá thấp vì ảnh hưởng đến tốc độ phản ứng.<br>(4) Sử dụng nhiên liệu hoá thạch cung cấp năng lượng cho sản xuất H<sub>2</sub>SO<sub>4</sub> có thể gây ô nhiễm môi trường.<br>(5) Ở giai đoạn (c), người ta dùng nước cất hấp thụ trực tiếp SO<sub>3</sub> để thu H<sub>2</sub>SO<sub>4</sub> loãng.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Xúc tác không làm chuyển dịch cân bằng; SO₃ được hấp thụ bằng H₂SO₄ đặc chứ không phải nước."
+    ],
+    "solution": "<ul><li>(1) Sai: chất xúc tác (V<sub>2</sub>O<sub>5</sub>) không làm chuyển dịch cân bằng.</li><li><b>(2) Đúng</b>: ΔH &lt; 0 nên giảm nhiệt độ chuyển dịch theo chiều thuận.</li><li><b>(3) Đúng</b>: quá thấp thì tốc độ phản ứng quá chậm (chọn ~450°C).</li><li><b>(4) Đúng</b>.</li><li>(5) Sai: dùng H<sub>2</sub>SO<sub>4</sub> 98% hấp thụ SO<sub>3</sub> tạo oleum (dùng nước trực tiếp tạo mù acid khó thu hồi).</li></ul><p>Có <b>3 phát biểu đúng</b>: (2), (3), (4).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q34",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Tổng nồng độ Ca<sup>2+</sup> và Mg<sup>2+</sup> trong mẫu nước cứng được xác định bằng chuẩn độ 0,100 L nước với dung dịch EDTA<sup>4−</sup> 0,0104 M (tỉ lệ mol 1 : 1), tốn 31,5 mL. Một mẫu thứ hai 0,100 L được kết tủa hết Ca<sup>2+</sup> dưới dạng CaSO<sub>4</sub>, sau đó chuẩn độ Mg<sup>2+</sup> tốn 18,7 mL dung dịch EDTA<sup>4−</sup> 0,0104 M. Tính nồng độ Ca<sup>2+</sup> trong nước cứng theo mg/L (làm tròn tới hàng phần trăm).",
+    "answer": "53.25",
+    "tolerance": 0.02,
+    "unit": "mg/L",
+    "traps": [],
+    "hints": [
+      "Lấy hiệu thể tích EDTA (31,5 − 18,7 mL) để tính riêng số mol Ca²⁺ trong 0,1 L nước."
+    ],
+    "solution": "<p>Thể tích EDTA phản ứng với Ca<sup>2+</sup>: V<sub>Ca</sub> = 31,5 − 18,7 = 12,8 mL = 0,0128 L.</p><p>n<sub>Ca2+</sub> = 0,0128 × 0,0104 = 1,3312 × 10<sup>−4</sup> mol (trong 0,100 L).</p><p>Trong 1 L: n<sub>Ca2+</sub> = 1,3312 × 10<sup>−3</sup> mol ⇒ m<sub>Ca2+</sub> = 1,3312 × 10<sup>−3</sup> × 40 = 0,053248 g = 53,248 mg ≈ <b>53,25 mg/L</b>.</p><p><b>Đáp số: 53.25</b></p>"
+  },
+  {
+    "id": "vc10_q35",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Dựa vào đồ thị độ tan của các chất rắn trong nước ở hình bên, xét các phát biểu:<br>(1) Ở 10°C, NaNO<sub>3</sub> có độ tan lớn nhất, KNO<sub>3</sub> có độ tan thấp nhất.<br>(2) Ở 20°C, dung dịch Na<sub>2</sub>SO<sub>4</sub> bão hòa có nồng độ lớn hơn ở 30°C.<br>(3) Đa số các chất rắn có độ tan tăng dần theo chiều tăng nhiệt độ.<br>(4) Hạ nhiệt độ các dung dịch bão hòa cùng khối lượng của KBr và NaCl từ 60°C xuống 10°C thì lượng KBr tách ra nhiều hơn NaCl.<br>(5) Đa số các muối của kim loại kiềm đều tan tốt trong nước.<br>(6) Trong số các chất trên, NaCl có độ tan ít thay đổi theo nhiệt độ nhất.<br>(7) Ở 20°C, dung dịch KBr bão hòa có nồng độ lớn hơn 30%.<br>(8) Có thể tách riêng các muối bằng phương pháp chưng cất.<br>Tính <b>tổng số thứ tự</b> các phát biểu đúng.",
+    "answer": "28",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu: tính TỔNG các số thứ tự phát biểu đúng (1+2+3+4+5+6+7)."
+    ],
+    "solution": "<p>Từ đồ thị:</p><ul><li><b>(1) Đúng</b>: tại 10°C, NaNO<sub>3</sub> (~62) cao nhất, KNO<sub>3</sub> (~18) thấp nhất.</li><li><b>(2) Đúng</b>: đường Na<sub>2</sub>SO<sub>4</sub> đi xuống nhẹ từ 20°C (~43) sang 30°C (~41).</li><li><b>(3) Đúng</b>: 4/5 muối tăng độ tan khi tăng nhiệt độ.</li><li><b>(4) Đúng</b>: đường KBr dốc mạnh hơn nhiều so với NaCl.</li><li><b>(5) Đúng</b>.</li><li><b>(6) Đúng</b>: đường NaCl gần như nằm ngang.</li><li><b>(7) Đúng</b>: tại 20°C, S(KBr) ≈ 52 g/100 g H<sub>2</sub>O ⇒ C% ≈ 52/152 ≈ 34,2% &gt; 30%.</li><li>(8) Sai: tách các muối dựa vào độ tan bằng phương pháp <b>kết tinh phân đoạn</b>, không phải chưng cất.</li></ul><p>Tổng số thứ tự: 1 + 2 + 3 + 4 + 5 + 6 + 7 = <b>28</b>.</p><p><b>Đáp số: 28</b></p>",
+    "image": "images/vc10_q35.webp"
+  },
+  {
+    "id": "vc10_q36",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho phản ứng: Zn(s) + CuSO<sub>4</sub>(aq) → ZnSO<sub>4</sub>(aq) + Cu(s). Biết Δ<sub>f</sub>H°<sub>298</sub> của CuSO<sub>4</sub>(aq) và ZnSO<sub>4</sub>(aq) lần lượt là −772,8 kJ/mol và −982,8 kJ/mol. Cho các phát biểu:<br>(1) Zn bị oxi hóa.<br>(2) Phản ứng trên tỏa nhiệt.<br>(3) Biến thiên enthalpy của phản ứng tạo thành 3,84 g Cu là +12,6 kJ.<br>(4) Trong quá trình phản ứng, nhiệt độ hỗn hợp tăng lên.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Phản ứng tỏa nhiệt có biến thiên enthalpy mang dấu âm (−)."
+    ],
+    "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = (−982,8) − (−772,8) = −210,0 kJ &lt; 0 (tỏa nhiệt).</p><ul><li><b>(1) Đúng</b>: Zn → Zn<sup>2+</sup> + 2e.</li><li><b>(2) Đúng</b>: Δ<sub>r</sub>H° &lt; 0.</li><li>(3) Sai: n<sub>Cu</sub> = 3,84 / 64 = 0,06 mol ⇒ Δ<sub>r</sub>H = 0,06 × (−210) = <b>−12,6 kJ</b> (dấu âm, không phải +12,6 kJ).</li><li><b>(4) Đúng</b>: phản ứng tỏa nhiệt làm nhiệt độ hỗn hợp tăng lên.</li></ul><p>Có <b>3 phát biểu đúng</b>: (1), (2), (4).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q38",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Một nhóm học sinh thực hiện các thí nghiệm điều chế và thử tính chất của ammonia như hình vẽ (a), (b), (c). Xét các phát biểu:<br>(1) Phương trình ở thí nghiệm (a): 2KClO<sub>3</sub> —t°→ 2KCl + 3O<sub>2</sub>; 4NH<sub>3</sub> + 3O<sub>2</sub> —t°→ 2N<sub>2</sub> + 6H<sub>2</sub>O.<br>(2) Khi thu khí NH<sub>3</sub> như hình (b), đặt giấy quỳ tím ẩm vào miệng bình, nếu quỳ tím hóa xanh thì khí đã đầy bình.<br>(3) Quả trứng chui vào bình (b) vì NH<sub>3</sub> tan nhiều trong nước làm áp suất trong bình tăng gây lực hút.<br>(4) Ở hình (c), đổ nước nóng làm nước đá khô thăng hoa tỏa nhiệt giúp NH<sub>3</sub> tan nhiều hơn làm giảm áp suất.<br>(5) Vào mùa hè, cho nước đá vào bồn tiểu nhà vệ sinh công cộng giúp làm giảm mùi khai.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "125",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Nước đá khô thăng hoa thu nhiệt; NH₃ tan nhiều làm giảm áp suất trong bình."
+    ],
+    "solution": "<ul><li><b>(1) Đúng</b>: NH<sub>3</sub> cháy trong O<sub>2</sub> không xúc tác tạo N<sub>2</sub> và H<sub>2</sub>O.</li><li><b>(2) Đúng</b>: NH<sub>3</sub> có tính base làm xanh quỳ tím ẩm.</li><li>(3) Sai: NH<sub>3</sub> tan nhiều làm áp suất trong bình <b>giảm</b> (áp suất khí quyển bên ngoài đẩy trứng vào).</li><li>(4) Sai: nước đá khô thăng hoa là quá trình <b>thu nhiệt</b> (làm lạnh bình, tăng độ tan khí NH<sub>3</sub>, giảm áp suất).</li><li><b>(5) Đúng</b>: làm lạnh hạn chế quá trình phân hủy urea và giảm bay hơi NH<sub>3</sub>.</li></ul><p><b>Đáp số: 125</b></p>",
+    "image": "images/vc10_q38.webp"
+  },
+  {
+    "id": "vc10_q39",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Một pin điện hoá Zn–H<sub>2</sub> được thiết lập ở điều kiện chuẩn như hình vẽ (vôn kế chỉ 0,762 V). Nếu thay vôn kế bằng bóng đèn, bóng đèn sáng và điện cực Zn tan dần. Cho các phát biểu:<br>(a) Có thể thay điện cực Pt bằng điện cực Fe để tăng khả năng hấp phụ khí H<sub>2</sub>.<br>(b) Quá trình khử xảy ra ở cathode là: Zn → Zn<sup>2+</sup> + 2e.<br>(c) Phản ứng hoá học xảy ra trong pin là: Zn + 2H<sup>+</sup> → Zn<sup>2+</sup> + H<sub>2</sub>.<br>(d) Giá trị thế điện cực chuẩn của cặp Zn<sup>2+</sup>/Zn là −0,762 V.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Điện cực hydrogen chuẩn dùng bản Pt trơ; Zn tan dần nên Zn là anode."
+    ],
+    "solution": "<ul><li>(a) Sai: Fe không trơ (phản ứng với H<sup>+</sup>) và không thay được điện cực Pt.</li><li>(b) Sai: Zn → Zn<sup>2+</sup> + 2e là quá trình <b>oxi hoá</b> ở <b>anode</b>.</li><li><b>(c) Đúng</b>.</li><li><b>(d) Đúng</b>: Zn là cực âm so với điện cực hydrogen chuẩn (0 V) nên E°(Zn<sup>2+</sup>/Zn) = −0,762 V.</li></ul><p>Có <b>2 phát biểu đúng</b>: (c), (d).</p><p><b>Đáp số: 2</b></p>",
+    "image": "images/vc10_q39.webp"
+  },
+  {
+    "id": "vc10_q40",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho E°(Zn<sup>2+</sup>/Zn) = −0,76 V; E°(Ag<sup>+</sup>/Ag) = +0,80 V. Sức điện động chuẩn của pin điện hoá tạo bởi hai cặp Zn<sup>2+</sup>/Zn và Ag<sup>+</sup>/Ag là bao nhiêu volt (V)?",
+    "answer": "1.56",
+    "tolerance": 0.01,
+    "unit": "V",
+    "traps": [],
+    "hints": [
+      "E°pin = E°cathode − E°anode."
+    ],
+    "solution": "<p>E°<sub>pin</sub> = E°(Ag<sup>+</sup>/Ag) − E°(Zn<sup>2+</sup>/Zn) = 0,80 − (−0,76) = <b>1,56 V</b>.</p><p><b>Đáp số: 1.56</b></p>"
+  },
+  {
+    "id": "vc10_q41",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Trong công nghiệp, nhôm được sản xuất bằng điện phân nóng chảy Al<sub>2</sub>O<sub>3</sub> với hiệu suất 95,4%. Để sản xuất 2,7 tấn Al cần sử dụng bao nhiêu tấn nguyên liệu Al<sub>2</sub>O<sub>3</sub>? (Làm tròn đến hàng phần trăm).",
+    "answer": "5.35",
+    "tolerance": 0.01,
+    "unit": "tấn",
+    "traps": [],
+    "hints": [
+      "2Al₂O₃ → 4Al + 3O₂; tính khối lượng nguyên liệu nên chia cho hiệu suất."
+    ],
+    "solution": "<p>n<sub>Al</sub> = 2,7 / 27 = 0,1 tấn-mol ⇒ n<sub>Al2O3 lí thuyết</sub> = 0,05 tấn-mol.</p><p>m<sub>Al2O3 thực tế</sub> = (0,05 × 102) / 0,954 = 5,3459 tấn ≈ <b>5,35 tấn</b>.</p><p><b>Đáp số: 5.35</b></p>"
+  },
+  {
+    "id": "vc10_q42",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Điện phân dung dịch hỗn hợp gồm: NaCl, Mg(NO<sub>3</sub>)<sub>2</sub>, ZnCl<sub>2</sub>, CuSO<sub>4</sub> và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> với điện cực trơ, có thể thu được tối đa bao nhiêu chất rắn ở cathode?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "chất rắn",
+    "traps": [],
+    "hints": [
+      "Trong điện phân dung dịch, chỉ các cation kim loại đứng sau Al mới bị khử tạo kim loại."
+    ],
+    "solution": "<p>Các ion kim loại đứng sau Al bị khử ở cathode thành kim loại rắn (theo thứ tự): <b>Cu, Fe, Zn</b> → tối đa <b>3 chất rắn</b>.</p><p>(Na<sup>+</sup> và Mg<sup>2+</sup> không bị khử trong dung dịch nước).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q43",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các phát biểu về nước cứng:<br>(a) Có thể dùng Na<sub>3</sub>PO<sub>4</sub> để làm mềm nước có tính cứng vĩnh cửu.<br>(b) Nấu ăn bằng nước cứng làm thực phẩm lâu chín, giảm mùi vị.<br>(c) Nước tự nhiên có chứa ion Ca<sup>2+</sup>, Mg<sup>2+</sup>, Cl<sup>−</sup>, SO<sub>4</sub><sup>2−</sup> gọi là nước có tính cứng tạm thời.<br>(d) Nước không chứa hoặc chứa ít các ion Ca<sup>2+</sup> và Mg<sup>2+</sup> được gọi là nước mềm.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Nước cứng tạm thời chứa HCO₃⁻; nước cứng vĩnh cửu chứa Cl⁻, SO₄²⁻."
+    ],
+    "solution": "<ul><li><b>(a) Đúng</b>.</li><li><b>(b) Đúng</b>.</li><li>(c) Sai: chứa Cl<sup>−</sup>, SO<sub>4</sub><sup>2−</sup> là nước có tính cứng <b>vĩnh cửu</b>.</li><li><b>(d) Đúng</b>.</li></ul><p>Có <b>3 phát biểu đúng</b>: (a), (b), (d).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q44",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Trong công nghiệp, NaHCO<sub>3</sub> và Na<sub>2</sub>CO<sub>3</sub> được sản xuất theo phương pháp Solvay:<br>(1) CO<sub>2</sub> + H<sub>2</sub>O + NH<sub>3</sub> + NaCl → NH<sub>4</sub>Cl + NaHCO<sub>3</sub>↓<br>(2) 2NaHCO<sub>3</sub> —t°→ Na<sub>2</sub>CO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O<br>(3) 2NH<sub>4</sub>Cl + CaO → 2NH<sub>3</sub> + CaCl<sub>2</sub> + H<sub>2</sub>O<br>Cho các phát biểu:<br>(a) Nguyên liệu chính của phương pháp Solvay là muối ăn, đá vôi, nước và ammonia.<br>(b) NaHCO<sub>3</sub> được ứng dụng làm bột nở, làm giảm chứng đau dạ dày do thừa acid.<br>(c) Trong sản xuất, đun nóng hỗn hợp các chất tham gia phản ứng (1) để thu được Na<sub>2</sub>CO<sub>3</sub> ngay.<br>(d) Khi làm lạnh, NaHCO<sub>3</sub> kết tinh và được lọc, tách ra khỏi hệ phản ứng.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [],
+    "hints": [
+      "Bước (1) cần làm lạnh để NaHCO₃ kết tinh; chỉ nhiệt phân NaHCO₃ sau khi đã lọc tách."
+    ],
+    "solution": "<ul><li><b>(a) Đúng</b>.</li><li><b>(b) Đúng</b>.</li><li>(c) Sai: nếu đun nóng hỗn hợp (1), NH<sub>3</sub> và CO<sub>2</sub> sẽ bay hơi, không kết tinh được NaHCO<sub>3</sub>.</li><li><b>(d) Đúng</b>: NaHCO<sub>3</sub> ít tan ở nhiệt độ thấp nên kết tinh tách ra.</li></ul><p>Có <b>3 phát biểu đúng</b>: (a), (b), (d).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q45",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các thí nghiệm:<br>(a) Cho một mảnh Cu vào dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M (loãng).<br>(b) Cho một mảnh Cu vào dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M (loãng) và sục khí O<sub>2</sub> vào.<br>(c) Cho một mảnh Cu vào dung dịch Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 1 M.<br>(d) Cho một mảnh Cu vào dung dịch H<sub>2</sub>SO<sub>4</sub> đặc (98%), đun nóng.<br>Số thí nghiệm mà Cu đã phản ứng là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "thí nghiệm",
+    "traps": [],
+    "hints": [
+      "Cu phản ứng được với H₂SO₄ loãng khi có mặt O₂."
+    ],
+    "solution": "<ul><li>(a) Không phản ứng (Cu đứng sau H).</li><li><b>(b) Có</b>: 2Cu + O<sub>2</sub> + 2H<sub>2</sub>SO<sub>4</sub> → 2CuSO<sub>4</sub> + 2H<sub>2</sub>O.</li><li><b>(c) Có</b>: Cu + Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → CuSO<sub>4</sub> + 2FeSO<sub>4</sub>.</li><li><b>(d) Có</b>: Cu + 2H<sub>2</sub>SO<sub>4</sub> đặc —t°→ CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O.</li></ul><p>Có <b>3 thí nghiệm</b>: (b), (c), (d).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q46",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Một thanh Mg nặng 293 gam được gắn vào đường ống thép chôn dưới đất ẩm để chống ăn mòn, sinh ra dòng điện cường độ không đổi I = 0,025 A. Khi lượng Mg còn lại 2% so với ban đầu thì cần thay thế. Biết n<sub>e</sub> = I·t / F (F = 96 500 C/mol). Sau bao nhiêu ngày thì thanh Mg cần thay thế? (Làm tròn đến hàng đơn vị).",
+    "answer": "1069",
+    "tolerance": 1,
+    "unit": "ngày",
+    "traps": [],
+    "hints": [
+      "Mg bị ăn mòn 98%, mỗi mol Mg nhường 2 mol electron; chia t (giây) cho 86 400 để ra ngày."
+    ],
+    "solution": "<p>Lượng Mg bị oxi hóa (98%): m<sub>Mg</sub> = 293 × 0,98 = 287,14 g ⇒ n<sub>Mg</sub> = 287,14 / 24 = 11,9642 mol.</p><p>n<sub>e</sub> = 2 × n<sub>Mg</sub> = 23,9283 mol.</p><p>t = (n<sub>e</sub> × F) / I = (23,9283 × 96 500) / 0,025 = 92 363 366,7 s.</p><p>Đổi sang ngày (1 ngày = 86 400 s): 92 363 366,7 / 86 400 = 1069,02 ≈ <b>1069 ngày</b>.</p><p><b>Đáp số: 1069</b></p>"
+  },
+  {
+    "id": "vc10_q47",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Sản xuất chromium từ quặng chromite (FeCr<sub>2</sub>O<sub>4</sub>) qua chuỗi phản ứng:<br>4FeCr<sub>2</sub>O<sub>4</sub> + 8Na<sub>2</sub>CO<sub>3</sub> + 7O<sub>2</sub> → 8Na<sub>2</sub>CrO<sub>4</sub> + 2Fe<sub>2</sub>O<sub>3</sub> + 8CO<sub>2</sub><br>2Na<sub>2</sub>CrO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> → Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + Na<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O<br>Na<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> + 2C → Cr<sub>2</sub>O<sub>3</sub> + Na<sub>2</sub>CO<sub>3</sub> + CO<br>Cr<sub>2</sub>O<sub>3</sub> + 2Al → Al<sub>2</sub>O<sub>3</sub> + 2Cr<br>Tính khối lượng Cr (kg) thu được từ 2,1 tấn quặng chứa 72% FeCr<sub>2</sub>O<sub>4</sub>, biết hiệu suất cả quá trình là 60% (làm tròn đến hàng đơn vị).",
+    "answer": "421",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "Dùng bảo toàn nguyên tố Cr: 1 mol FeCr₂O₄ → 2 mol Cr."
+    ],
+    "solution": "<p>Bảo toàn nguyên tố Cr: FeCr<sub>2</sub>O<sub>4</sub> (M = 56 + 104 + 64 = 224) → 2Cr (2 × 52 = 104).</p><p>m<sub>FeCr2O4</sub> = 2100 × 72% = 1512 kg ⇒ n<sub>FeCr2O4</sub> = 1512 / 224 = 6,75 kmol.</p><p>m<sub>Cr</sub> = 6,75 × 2 × 52 × 60% = 421,2 kg ≈ <b>421 kg</b>.</p><p><b>Đáp số: 421</b></p>"
+  },
+  {
+    "id": "vc10_q49",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Phức chất có công thức [Co(NH<sub>3</sub>)<sub>6</sub>]Cl<sub>3</sub>. Nguyên tử trung tâm cobalt có số oxi hoá +x. Giá trị của x là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Tổng số oxi hóa trong phân tử trung hòa bằng 0."
+    ],
+    "solution": "<p>NH<sub>3</sub> là phối tử trung hòa (0), 3 ion Cl<sup>−</sup> có tổng điện tích −3 ⇒ số oxi hoá của Co là <b>+3</b> (x = 3).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q50",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Trong các kim loại: Cu, Na, Fe, Ba và Ag, số kim loại điều chế được bằng phương pháp điện phân dung dịch (điện cực trơ) là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "kim loại",
+    "traps": [],
+    "hints": [
+      "Điện phân dung dịch áp dụng cho các kim loại đứng sau Al."
+    ],
+    "solution": "<p>Các kim loại đứng sau Al điều chế được bằng điện phân dung dịch: <b>Cu, Fe, Ag</b> → <b>3 kim loại</b>. (Na, Ba dùng điện phân nóng chảy).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q51",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các thí nghiệm sau:<br>(a) Kim loại Cu nhúng trong dung dịch ZnSO<sub>4</sub>.<br>(b) Kim loại Zn nhúng trong dung dịch AgNO<sub>3</sub>.<br>(c) Thả một mẩu Na vào dung dịch CuSO<sub>4</sub>.<br>(d) Rắc bột sulfur (S) lên mercury (Hg) chảy ra từ nhiệt kế bị vỡ.<br>(e) Thả một mẩu Mg nóng đỏ vào nước.<br>Số phản ứng hóa học xảy ra ở <b>điều kiện chuẩn</b> (nhiệt độ thường) là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "thí nghiệm",
+    "traps": [],
+    "hints": [
+      "Chú ý điều kiện chuẩn (25°C): Hg phản ứng với S ngay ở nhiệt độ thường, còn (e) cần Mg nóng đỏ."
+    ],
+    "solution": "<ul><li>(a) Không xảy ra (Cu yếu hơn Zn).</li><li><b>(b) Xảy ra ở đkc</b>: Zn + 2AgNO<sub>3</sub> → Zn(NO<sub>3</sub>)<sub>2</sub> + 2Ag.</li><li><b>(c) Xảy ra ở đkc</b>: Na phản ứng với H<sub>2</sub>O, sau đó NaOH + CuSO<sub>4</sub> → Cu(OH)<sub>2</sub>↓.</li><li><b>(d) Xảy ra ở đkc</b>: Hg + S → HgS (phản ứng ở ngay nhiệt độ thường).</li><li>(e) Cần nhiệt độ cao (Mg nóng đỏ), không phải điều kiện chuẩn.</li></ul><p>Có <b>3 thí nghiệm</b>: (b), (c), (d).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q52",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các phản ứng sau:<br>(1) 2[Au(CN)<sub>2</sub>]<sup>−</sup> + Zn → [Zn(CN)<sub>4</sub>]<sup>2−</sup> + 2Au<br>(2) 2[Fe(CN)<sub>6</sub>]<sup>4−</sup> + Cl<sub>2</sub> → 2[Fe(CN)<sub>6</sub>]<sup>3−</sup> + 2Cl<sup>−</sup><br>(3) [Ag(NH<sub>3</sub>)<sub>2</sub>]<sup>+</sup> + 2H<sup>+</sup> + Cl<sup>−</sup> → AgCl + 2NH<sub>4</sub><sup>+</sup><br>(4) [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> + 3F<sup>−</sup> → [Fe(OH<sub>2</sub>)<sub>3</sub>F<sub>3</sub>] + 3H<sub>2</sub>O<br>(5) [Cr(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> + 6OH<sup>−</sup> → [Cr(OH)<sub>6</sub>]<sup>3−</sup> + 6H<sub>2</sub>O<br>Liệt kê các phản ứng xảy ra <b>sự thay thế phối tử</b> theo thứ tự tăng dần.",
+    "answer": "45",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Phản ứng thế phối tử giữ nguyên nguyên tử trung tâm và thay một phần hoặc toàn bộ phối tử trong cầu nội."
+    ],
+    "solution": "<ul><li>(1) Phản ứng oxi hóa – khử (đổi nguyên tử trung tâm).</li><li>(2) Phản ứng oxi hóa – khử (phối tử CN<sup>−</sup> không đổi).</li><li>(3) Phản ứng phá vỡ phức chất tạo kết tủa AgCl.</li><li><b>(4) Thay thế phối tử</b>: 3 F<sup>−</sup> thay thế 3 H<sub>2</sub>O.</li><li><b>(5) Thay thế phối tử</b>: 6 OH<sup>−</sup> thay thế 6 H<sub>2</sub>O.</li></ul><p><b>Đáp số: 45</b></p>"
+  },
+  {
+    "id": "vc10_q53",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các thí nghiệm sau:<br>(1) Cho Mg vào lượng dư dung dịch FeCl<sub>3</sub>.<br>(2) Cho Ba vào lượng dư dung dịch CuSO<sub>4</sub>.<br>(3) Cho Zn vào dung dịch CuSO<sub>4</sub>.<br>(4) Cho dung dịch Fe(NO<sub>3</sub>)<sub>2</sub> vào dung dịch AgNO<sub>3</sub>.<br>Liệt kê các thí nghiệm thu được kim loại theo thứ tự tăng dần.",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Chú ý ở (1) dung dịch FeCl₃ dư nên chỉ khử đến Fe²⁺."
+    ],
+    "solution": "<ul><li>(1) FeCl<sub>3</sub> dư ⇒ Mg + 2FeCl<sub>3</sub> → MgCl<sub>2</sub> + 2FeCl<sub>2</sub> (không tạo Fe).</li><li>(2) Ba + 2H<sub>2</sub>O → Ba(OH)<sub>2</sub> + H<sub>2</sub>; Ba(OH)<sub>2</sub> + CuSO<sub>4</sub> → BaSO<sub>4</sub>↓ + Cu(OH)<sub>2</sub>↓ (không tạo kim loại).</li><li><b>(3) Tạo Cu</b>: Zn + CuSO<sub>4</sub> → ZnSO<sub>4</sub> + Cu.</li><li><b>(4) Tạo Ag</b>: Fe<sup>2+</sup> + Ag<sup>+</sup> → Fe<sup>3+</sup> + Ag↓.</li></ul><p><b>Đáp số: 34</b></p>"
+  },
+  {
+    "id": "vc10_q54",
+    "grade": "12",
+    "chapter": "Hóa vô cơ tổng hợp",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Vùng đất Draconia có diện tích 65 300 km<sup>2</sup> phát thải 96 000 tấn SO<sub>2</sub> trong 1 năm. Lượng mưa trung bình năm là 600 mm. Giả sử toàn bộ SO<sub>2</sub> chuyển hóa thành H<sub>2</sub>SO<sub>4</sub> và hòa tan vào nước mưa. Khối lượng H<sub>2</sub>SO<sub>4</sub> trong mỗi lít nước mưa là x mg/L (làm tròn đến hàng phần trăm). Tính x.",
+    "answer": "3.75",
+    "tolerance": 0.02,
+    "unit": "mg/L",
+    "traps": [],
+    "hints": [
+      "1 km² = 10⁶ m²; lượng mưa 600 mm = 0,6 m; 1 m³ = 1000 L."
+    ],
+    "solution": "<p>Thể tích nước mưa: V = (65 300 × 10<sup>6</sup> m<sup>2</sup>) × 0,6 m = 3,918 × 10<sup>10</sup> m<sup>3</sup> = 3,918 × 10<sup>13</sup> L.</p><p>m<sub>H2SO4</sub> = (96 000 / 64) × 98 = 147 000 tấn = 1,47 × 10<sup>14</sup> mg.</p><p>x = (1,47 × 10<sup>14</sup>) / (3,918 × 10<sup>13</sup>) = 3,7519 ≈ <b>3,75 mg/L</b>.</p><p><b>Đáp số: 3.75</b></p>"
+  },
+  {
+    "id": "vc10_q55",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Nguyên tử chromium (Cr) có cấu hình electron 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>5</sup>4s<sup>1</sup>. Số electron độc thân trong nguyên tử Cr là bao nhiêu?",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "electron",
+    "traps": [],
+    "hints": [
+      "Cộng số e độc thân ở phân lớp 3d⁵ (5) và 4s¹ (1)."
+    ],
+    "solution": "<p>Phân lớp 3d<sup>5</sup> có 5 electron độc thân và phân lớp 4s<sup>1</sup> có 1 electron độc thân ⇒ tổng cộng <b>6 electron độc thân</b>.</p><p><b>Đáp số: 6</b></p>"
+  },
+  {
+    "id": "vc10_q56",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Mạ chromium từ dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> với hiệu điện thế U = 110 V. Vật cần mạ có diện tích bề mặt 10 m<sup>2</sup>, độ dày lớp mạ 10 μm. Tính điện năng tiêu thụ (kWh, làm tròn đến hàng đơn vị). Biết M<sub>Cr</sub> = 52; D<sub>Cr</sub> = 7,2 g/cm<sup>3</sup>; hiệu suất 100%; 1 kWh = 3,6 × 10<sup>6</sup> J; F = 96 500 C/mol.",
+    "answer": "245",
+    "tolerance": 1,
+    "unit": "kWh",
+    "traps": [],
+    "hints": [
+      "Đổi diện tích và độ dày sang cm để tính V (cm³); trong K₂Cr₂O₇, Cr có số oxi hóa +6 (nhận 6e)."
+    ],
+    "solution": "<p>Thể tích lớp mạ: V = (10 × 10<sup>4</sup> cm<sup>2</sup>) × (10 × 10<sup>−4</sup> cm) = 100 cm<sup>3</sup>.</p><p>m<sub>Cr</sub> = 100 × 7,2 = 720 g ⇒ n<sub>Cr</sub> = 720 / 52 = 13,8462 mol.</p><p>Cr<sup>+6</sup> + 6e → Cr ⇒ n<sub>e</sub> = 6 × 13,8462 = 83,0769 mol.</p><p>q = I·t = 83,0769 × 96 500 = 8,01692 × 10<sup>6</sup> C.</p><p>Điện năng A = U·q = 110 × 8,01692 × 10<sup>6</sup> = 8,8186 × 10<sup>8</sup> J = 244,96 kWh ≈ <b>245 kWh</b>.</p><p><b>Đáp số: 245</b></p>"
+  },
+  {
+    "id": "vc10_q59",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các nguyên tố: Ca, Sr, Li, Ni, Rb. Có bao nhiêu nguyên tố là kim loại nhóm IA?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "nguyên tố",
+    "traps": [],
+    "hints": [
+      "Nhóm IA gồm: Li, Na, K, Rb, Cs, Fr."
+    ],
+    "solution": "<p>Các kim loại nhóm IA (kim loại kiềm) là <b>Li, Rb</b> → <b>2 nguyên tố</b>. (Ca, Sr thuộc nhóm IIA; Ni là kim loại chuyển tiếp).</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc10_q60",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Trong nghiên cứu sự hình thành thạch nhũ tại Vườn Quốc gia Phong Nha – Kẻ Bàng, giá trị đồng vị δ<sup>13</sup>C của đá vôi gốc khoảng −0,47‰ (gần nguồn vô cơ 0‰ đến +2‰), còn các mẫu thạch nhũ có giá trị âm hơn nhiều (từ −9,94‰ đến −10,96‰, gần nguồn CO<sub>2</sub> sinh học −10‰ đến −30‰). Xét các phát biểu:<br>(1) Phương trình Ca(HCO<sub>3</sub>)<sub>2</sub> ⇌ CaCO<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O giải thích sự hình thành thạch nhũ.<br>(2) Tăng khí CO<sub>2</sub> do hoạt động du lịch sẽ làm giảm khả năng kết tủa tạo thạch nhũ.<br>(3) Nếu hang động có nhiều nguồn làm tăng CO<sub>2</sub> sinh học thì giá trị δ<sup>13</sup>C của thạch nhũ sẽ giảm xuống (âm hơn).<br>(4) Kết quả δ<sup>13</sup>C trong thạch nhũ âm hơn nhiều so với đá gốc chứng minh CO<sub>2</sub> sinh học không ảnh hưởng đến sự hình thành thạch nhũ.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "123",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Tăng nồng độ CO₂ làm cân bằng Ca(HCO₃)₂ ⇌ CaCO₃ + CO₂ + H₂O chuyển dịch theo chiều nghịch."
+    ],
+    "solution": "<ul><li><b>(1) Đúng</b>.</li><li><b>(2) Đúng</b>: tăng CO<sub>2</sub> đẩy cân bằng (1) sang trái (hòa tan CaCO<sub>3</sub>).</li><li><b>(3) Đúng</b>: nguồn CO<sub>2</sub> sinh học có δ<sup>13</sup>C rất âm (−10‰ đến −30‰).</li><li>(4) Sai: δ<sup>13</sup>C âm hơn nhiều chính là bằng chứng cho thấy CO<sub>2</sub> sinh học <b>ảnh hưởng mạnh</b> đến sự hình thành thạch nhũ.</li></ul><p><b>Đáp số: 123</b></p>"
+  },
+  {
+    "id": "vc10_q61",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho luồng khí CO dư qua hỗn hợp các oxide CuO, Fe<sub>2</sub>O<sub>3</sub>, Al<sub>2</sub>O<sub>3</sub>, MgO nung nóng ở nhiệt độ cao. Sau phản ứng, hỗn hợp chất rắn thu được chứa bao nhiêu đơn chất?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "đơn chất",
+    "traps": [],
+    "hints": [
+      "CO chỉ khử được các oxide kim loại sau Al."
+    ],
+    "solution": "<p>CO chỉ khử được oxide của kim loại đứng sau Al: CuO → <b>Cu</b>, Fe<sub>2</sub>O<sub>3</sub> → <b>Fe</b>. (Al<sub>2</sub>O<sub>3</sub> và MgO không bị khử).</p><p>Hỗn hợp rắn thu được có <b>2 đơn chất</b> (Cu, Fe).</p><p><b>Đáp số: 2</b></p>"
+  },
+  {
+    "id": "vc10_q62",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các thí nghiệm sau:<br>(1) Nối một thanh Zn với một thanh Fe rồi để trong không khí ẩm.<br>(2) Thả một viên Fe vào dung dịch CuSO<sub>4</sub>.<br>(3) Thả một viên Fe vào dung dịch chứa ZnSO<sub>4</sub> và H<sub>2</sub>SO<sub>4</sub> loãng.<br>(4) Thả một viên Fe vào dung dịch H<sub>2</sub>SO<sub>4</sub> loãng.<br>(5) Thả một viên Fe vào dung dịch chứa CuSO<sub>4</sub> và H<sub>2</sub>SO<sub>4</sub> loãng.<br>Liệt kê theo thứ tự tăng dần các thí nghiệm trong đó <b>Fe bị ăn mòn điện hóa</b>.",
+    "answer": "25",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Để Fe bị ăn mòn điện hóa, Fe phải là kim loại mạnh hơn (anode) trong cặp điện cực."
+    ],
+    "solution": "<ul><li>(1) Zn mạnh hơn Fe nên <b>Zn</b> bị ăn mòn trước (Fe được bảo vệ).</li><li><b>(2) Fe bị ăn mòn điện hóa</b> (cặp Fe–Cu trong dung dịch điện li).</li><li>(3) Fe không đẩy được Zn<sup>2+</sup> ⇒ chỉ ăn mòn hoá học bởi H<sub>2</sub>SO<sub>4</sub>.</li><li>(4) Chỉ ăn mòn hoá học.</li><li><b>(5) Fe bị ăn mòn điện hóa</b> (cặp Fe–Cu trong dung dịch acid).</li></ul><p><b>Đáp số: 25</b></p>"
+  },
+  {
+    "id": "vc10_q63",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Phân tích một mẫu nước ngầm ở tỉnh Phú Thọ có nồng độ Ca<sup>2+</sup> là 3,0 × 10<sup>−3</sup> mol/L và Mg<sup>2+</sup> là 1,2 × 10<sup>−4</sup> mol/L. Tính khối lượng Na<sub>2</sub>CO<sub>3</sub> (gam) cần dùng để loại bỏ hoàn toàn Ca<sup>2+</sup>, Mg<sup>2+</sup> trong 1 m<sup>3</sup> nước ngầm trên (làm tròn đến hàng đơn vị).",
+    "answer": "331",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Mỗi mol Ca²⁺ hoặc Mg²⁺ cần 1 mol CO₃²⁻ để kết tủa hoàn toàn."
+    ],
+    "solution": "<p>Trong 1 m<sup>3</sup> = 1000 L: tổng n(Ca<sup>2+</sup> + Mg<sup>2+</sup>) = 1000 × (3,0 × 10<sup>−3</sup> + 1,2 × 10<sup>−4</sup>) = 3,12 mol.</p><p>n<sub>Na2CO3</sub> = n<sub>CO3 2−</sub> = 3,12 mol ⇒ m<sub>Na2CO3</sub> = 3,12 × 106 = 330,72 ≈ <b>331 g</b>.</p><p><b>Đáp số: 331</b></p>"
+  },
+  {
+    "id": "vc10_q64",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Ion Na<sup>+</sup> (Z = 11) là ion thiết yếu trong máu và dịch ngoại bào. Tổng số hạt proton và electron của ion Na<sup>+</sup> là bao nhiêu?",
+    "answer": "21",
+    "tolerance": 0,
+    "unit": "hạt",
+    "traps": [],
+    "hints": [
+      "Na nhường 1 electron tạo Na⁺ nên có 11p và 10e."
+    ],
+    "solution": "<p>Ion Na<sup>+</sup> có 11 proton và 10 electron ⇒ tổng số hạt proton và electron là 11 + 10 = <b>21</b>.</p><p><b>Đáp số: 21</b></p>"
+  },
+  {
+    "id": "vc10_q65",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Phức chất của Ni<sup>2+</sup> với dimethylglyoxime (DMG) có màu đỏ tươi, không tan, cấu trúc vuông phẳng, tạo thành theo phương trình ở hình vẽ. Cho các phát biểu:<br>(1) X là phức chất aqua của Ni<sup>2+</sup>, có dạng hình học bát diện.<br>(2) Phức chất Y bền hơn phức chất X.<br>(3) Y chứa liên kết hydrogen giữa nguyên tử trung tâm và phối tử.<br>(4) Y là phức chất có công thức hoá học là [Ni(DMG)<sub>2</sub>]<sup>2+</sup>.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "12",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Quan sát kỹ hình vẽ: liên kết H nằm giữa hai nhóm –OH/–O⁻ của hai phối tử, và có 2OH⁻ tham gia phản ứng."
+    ],
+    "solution": "<ul><li><b>(1) Đúng</b>: X là [Ni(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> (phức aqua bát diện).</li><li><b>(2) Đúng</b>: phản ứng thế phối tử tạo phức chelate Y bền hơn.</li><li>(3) Sai: nhìn hình vẽ, liên kết hydrogen (O···H–O) hình thành giữa <b>hai phối tử</b> với nhau, không phải giữa Ni và phối tử.</li><li>(4) Sai: mỗi phối tử DMG đã mất 1 H<sup>+</sup> (tác dụng với OH<sup>−</sup>) nên phức Y trung hòa điện tích, không mang điện 2+.</li></ul><p><b>Đáp số: 12</b></p>",
+    "image": "images/vc10_q65.webp"
+  },
+  {
+    "id": "vc10_q66",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA & IIA",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho các nhận định sau về kim loại nhóm IA và IIA:<br>(a) Là các nguyên tố họ s.<br>(b) Có tính khử mạnh.<br>(c) Các kim loại nhóm IIA có bán kính nguyên tử lớn hơn bán kính nguyên tử kim loại nhóm IA trong cùng chu kì.<br>(d) Các kim loại nhóm IIA có nhiệt độ nóng chảy và khối lượng riêng biến đổi không theo xu hướng rõ rệt như nhóm IA.<br>Có bao nhiêu nhận định đúng?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "nhận định",
+    "traps": [],
+    "hints": [
+      "Trong cùng chu kì, bán kính nguyên tử giảm dần từ nhóm IA sang IIA."
+    ],
+    "solution": "<ul><li><b>(a) Đúng</b>: cấu hình ngoài cùng ns<sup>1</sup> hoặc ns<sup>2</sup>.</li><li><b>(b) Đúng</b>.</li><li>(c) Sai: trong cùng chu kì, đi từ trái sang phải bán kính nguyên tử giảm ⇒ r(IIA) &lt; r(IA).</li><li><b>(d) Đúng</b>: do kim loại nhóm IIA có các kiểu mạng tinh thể khác nhau.</li></ul><p>Có <b>3 nhận định đúng</b>: (a), (b), (d).</p><p><b>Đáp số: 3</b></p>"
+  },
+  {
+    "id": "vc10_q67",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
+    "stem": "Cho nhiệt độ nóng chảy của một số kim loại: (1) Titanium: 1541°C; (2) Vanadium: 1917°C; (3) Manganese: 1244°C; (4) Đồng: 1084°C. Số thứ tự của kim loại thích hợp nhất để chế tạo hợp kim chịu nhiệt là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Chọn kim loại có nhiệt độ nóng chảy cao nhất trong bảng."
+    ],
+    "solution": "<p><b>Vanadium (2)</b> có nhiệt độ nóng chảy cao nhất (1917°C) nên thích hợp nhất để chế tạo hợp kim chịu nhiệt.</p><p><b>Đáp số: 2</b></p>"
+  }
+]

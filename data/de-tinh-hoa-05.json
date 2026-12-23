@@ -1,0 +1,671 @@
+[
+  {
+    "id": "th5_q1",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Trong phản ứng ester hóa giữa ethanoic acid (cả hai nguyên tử O đều là đồng vị <sup>18</sup>O) và ethanol (chứa <sup>16</sup>O), phân tích sản phẩm ester bằng phổ khối (MS) xuất hiện tín hiệu m/z cực đại là:</p>",
+    "options": [
+      "A. 76.",
+      "B. 88.",
+      "C. 92.",
+      "D. 90."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ester giữ lại 1 nguyên tử <sup>18</sup>O (từ C=O của acid) và 1 nguyên tử <sup>16</sup>O (từ alcohol)."
+    ],
+    "solution": "CH<sub>3</sub>C(<sup>18</sup>O)–<sup>18</sup>OH + H<sup>16</sup>OC<sub>2</sub>H<sub>5</sub> ⇌ CH<sub>3</sub>C(<sup>18</sup>O)–<sup>16</sup>OC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub><sup>18</sup>O.<br>M<sub>ester</sub> = 4×12 + 8 + 18 + 16 = <b>90</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "th5_q2",
+    "grade": "12",
+    "chapter": "Liên kết hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Trong số các hợp chất: KCl, CO<sub>2</sub>, CH<sub>4</sub>, H<sub>2</sub>S, hợp chất có nhiệt độ nóng chảy cao nhất là:</p>",
+    "options": [
+      "A. KCl.",
+      "B. H<sub>2</sub>S.",
+      "C. CH<sub>4</sub>.",
+      "D. CO<sub>2</sub>."
+    ],
+    "answer": "A",
+    "hints": [
+      "Hợp chất ion có nhiệt độ nóng chảy cao hơn nhiều so với các phân tử cộng hóa trị."
+    ],
+    "solution": "<b>KCl</b> là hợp chất ion (tinh thể ion bền vững) nên có nhiệt độ nóng chảy cao nhất. Chọn <b>A</b>."
+  },
+  {
+    "id": "th5_q3",
+    "grade": "12",
+    "chapter": "Tốc độ phản ứng",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Một loại thuốc X chuyển hóa theo phản ứng bậc 1. Biết sau 4h, 50% lượng X đã chuyển hóa. % lượng chất X chưa chuyển hóa sau 12h là:</p>",
+    "options": [
+      "A. 12,5%.",
+      "B. 6,25%.",
+      "C. 25,0%.",
+      "D. 10,0%."
+    ],
+    "answer": "A",
+    "hints": [
+      "Chu kì bán hủy t<sub>1/2</sub> = 4h ⇒ 12h = 3 chu kì bán hủy."
+    ],
+    "solution": "Sau 3 chu kì bán hủy (12h), % lượng X còn lại = 100% / 2<sup>3</sup> = <b>12,5%</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "th5_q4",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Pin dòng oxi hóa – khử hữu cơ (hình dưới) hoạt động phóng điện theo phản ứng: BQDS + H<sub>2</sub>AQS → H<sub>2</sub>BQDS + AQS.<br>(1) Bán phản ứng của cặp BQDS/H<sub>2</sub>BQDS là: BQDS + 2H<sup>+</sup> + 2e ⇌ H<sub>2</sub>BQDS.<br>(2) Dung dịch BQDS là chất điện giải 1 (bên cực dương).<br>(3) Các ion H<sup>+</sup> di chuyển từ chất điện giải 1 sang chất điện giải 2 qua màng ngăn.<br>(4) Để tạo dòng 250 A trong 6,0 giờ dùng BQDS và H<sub>2</sub>AQS 1,0 M (H = 70%), tổng thể tích hai chất điện giải cần dùng là 140 L.<br>Số phát biểu <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 4.",
+      "D. 3."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cực dương (+) là nơi nhận e (BQDS → H<sub>2</sub>BQDS, tiêu thụ H<sup>+</sup>) nên H<sup>+</sup> đi từ 2 sang 1; kiểm tra tổng V = 80 L."
+    ],
+    "solution": "• (1) <b>Đúng</b>; (2) <b>Đúng</b> (BQDS bị khử ở cực dương là chất điện giải 1).<br>• (3) Sai: H<sup>+</sup> sinh ra ở cực âm (2) và di chuyển sang cực dương (1).<br>• (4) Sai: n<sub>e</sub> = 250×6×3600/96500 = 55,96 mol ⇒ n<sub>mỗi chất</sub> = 27,98 / 0,7 = 40 mol ⇒ tổng V = <b>80 L</b> (không phải 140 L).<br>Có <b>2 phát biểu đúng</b>. Chọn <b>A</b>.",
+    "image": "images/th5_q4.webp"
+  },
+  {
+    "id": "th5_q5",
+    "grade": "12",
+    "chapter": "Tách và tinh chế chất hữu cơ",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Cân 20,00 g hỗn hợp A (benzoic acid và phenol) cho vào NaHCO<sub>3</sub> dư, tách riêng phần dung dịch rồi thêm HCl dư, làm lạnh và chiết bằng 20 mL hexane (D = 0,66 g/mL). Lớp hữu cơ phía trên nặng 18,24 g.<br>(1) Tính acid giảm dần: Hydrochloric acid > benzoic acid > carbonic acid.<br>(2) Có thể thay NaHCO<sub>3</sub> bằng Na<sub>2</sub>CO<sub>3</sub>.<br>(3) Hexane thêm vào để hòa tan phenol.<br>(4) %m benzoic acid trong A là dưới 25,5%.<br>Số phát biểu <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 4.",
+      "D. 3."
+    ],
+    "answer": "A",
+    "hints": [
+      "Na<sub>2</sub>CO<sub>3</sub> phản ứng được với cả phenol (tạo C<sub>6</sub>H<sub>5</sub>ONa + NaHCO<sub>3</sub>) nên không thay thế được!"
+    ],
+    "solution": "• (1) <b>Đúng</b>.<br>• (2) Sai: Phenol tác dụng được với Na<sub>2</sub>CO<sub>3</sub> nên không tách riêng được benzoic acid.<br>• (3) Sai: Hexane hòa tan <b>benzoic acid</b> tái tạo sau khi acid hóa.<br>• (4) <b>Đúng</b>: m<sub>hexane</sub> = 20×0,66 = 13,2 g ⇒ m<sub>benzoic acid</sub> = 18,24 − 13,2 = 5,04 g ⇒ %m = <b>25,2%</b> < 25,5%.<br>Có <b>2 phát biểu đúng</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "th5_q6",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Lactose có cấu tạo như hình bên. Cho các phát biểu:<br>(a) Lactose có phản ứng với thuốc thử Tollens khi đun nóng.<br>(b) Thủy phân 1 phân tử lactose trong môi trường acid thu được 2 phân tử glucose.<br>(c) Trong phân tử lactose chứa liên kết β-1,2-glycoside.<br>(d) Làm nguội 274,4 g dung dịch lactose bão hòa ở 60°C (độ tan a) xuống 25°C (S = 18,9) tách ra 36,6 g lactose. Giá trị a = 37,2.<br>(e) CTPT của lactose là C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>.<br>Số phát biểu <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 4.",
+      "D. 3."
+    ],
+    "answer": "D",
+    "hints": [
+      "Lactose gồm galactose + glucose qua liên kết β-1,4-glycoside."
+    ],
+    "solution": "• (a) <b>Đúng</b>; (d) <b>Đúng</b> (m<sub>dd 25°C</sub> = 237,8 g ⇒ m<sub>H2O</sub> = 200 g ⇒ m<sub>lactose 60°C</sub> = 74,4 g ⇒ a = 37,2); (e) <b>Đúng</b>.<br>• (b) Sai (1 glucose + 1 galactose); (c) Sai (liên kết β-1,4-glycoside).<br>Có <b>3 phát biểu đúng</b>. Chọn <b>D</b>.",
+    "image": "images/th5_q6.webp"
+  },
+  {
+    "id": "th5_q7",
+    "grade": "12",
+    "chapter": "Phân tích định lượng",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Thủy phân 1,00 g mẫu tóc, chuyển S thành BaSO<sub>4</sub> trong tổng thể tích 2,50 dm<sup>3</sup>. Lọc ở 20°C thu được 260 mg BaSO<sub>4</sub> khô. Biết độ tan của BaSO<sub>4</sub> ở 20°C là 2,40 mg·dm<sup>−3</sup>. Hàm lượng lưu huỳnh trong mẫu tóc (có xét đến độ tan) là a%. Giá trị của a là: <i>(Làm tròn đến hàng phần trăm)</i></p>",
+    "options": [
+      "A. 3,65.",
+      "B. 3,57.",
+      "C. 4,12.",
+      "D. 4,08."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tổng khối lượng BaSO<sub>4</sub> = 260 + 2,50 × 2,40 = 266 mg."
+    ],
+    "solution": "m<sub>BaSO4 tổng</sub> = 260 + 2,50 × 2,40 = 266 mg.<br>m<sub>S</sub> = 266 × (32 / 233) = 36,53 mg ⇒ %S = 36,53 / 1000 × 100% = <b>3,65%</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "th5_q8",
+    "grade": "12",
+    "chapter": "Chuẩn độ acid–base",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Chuẩn độ 10 mL mẫu sữa chua (chứa lactic acid, K<sub>a</sub> = 1,4×10<sup>−4</sup>) bằng dung dịch NaOH 0,01 M với chỉ thị phenolphthalein. Thể tích NaOH 3 lần: 7,70; 7,69; 7,71 mL (hình bên). Biết sữa chua đạt chuẩn khi pH từ 4,4 đến 4,6.<br>(1) Lactic acid là hợp chất tạp chức, có peak ion phân tử m/z = 90.<br>(2) Trong quá trình chuẩn độ, tốc độ chảy từ burette được giữ không đổi.<br>(3) Nồng độ lactic acid trong mẫu sữa chua là 0,077 M.<br>(4) Mẫu sữa chua có giá trị pH đạt tiêu chuẩn.<br>Số nhận định <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. 3.",
+      "B. 1.",
+      "C. 4.",
+      "D. 2."
+    ],
+    "answer": "B",
+    "hints": [
+      "C<sub>acid</sub> = 7,70 × 0,01 / 10 = 0,0077 M (không phải 0,077 M); tính pH từ K<sub>a</sub> = 1,4×10<sup>−4</sup>."
+    ],
+    "solution": "• (1) <b>Đúng</b> (CH<sub>3</sub>CH(OH)COOH, M = 90).<br>• (2) Sai (gần điểm tương đương phải nhỏ từng giọt chậm).<br>• (3) Sai: C = 0,01 × 7,70 / 10 = <b>0,0077 M</b>.<br>• (4) Sai: [H<sup>+</sup>] ≈ 9,71×10<sup>−4</sup> M ⇒ pH ≈ <b>3,01</b> (không nằm trong 4,4–4,6).<br>Chỉ có <b>1 nhận định đúng</b>. Chọn <b>B</b>.",
+    "image": "images/th5_q8.webp"
+  },
+  {
+    "id": "th5_q9",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Raffinose là trisaccharide cấu thành từ α-galactose, α-glucose và β-fructose qua liên kết α-1,6-glycoside và α-1,2-glycoside (hình dưới).<br>(1) Dạng vòng α-galactose như hình (1).<br>(2) Raffinose có công thức cấu tạo như hình (2).<br>(3) Raffinose không có tính khử như glucose.<br>(4) Có thể dùng thuốc thử Tollens hoặc dung dịch Br<sub>2</sub> để phân biệt raffinose với maltose.<br>Phát biểu <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. (1), (2) và (3).",
+      "B. (2), (3) và (4).",
+      "C. (1) và (4).",
+      "D. (3) và (4)."
+    ],
+    "answer": "D",
+    "hints": [
+      "Trong α-D-galactose, nhóm –OH ở C4 hướng LÊN (vì công thức Fischer ở C4 nhóm –OH bên trái); ở hình (1) và (2) vẽ sai cấu hình C4/C1."
+    ],
+    "solution": "• (1) Sai: Ở C4 của galactose nhóm –OH phải hướng lên trên (hình vẽ hướng xuống là glucose).<br>• (2) Sai: Liên kết ở hình (2) không đúng cấu hình α-galactose.<br>• (3) <b>Đúng</b>: Không còn nhóm –OH hemiacetal tự do.<br>• (4) <b>Đúng</b>: Maltose có tính khử (tráng bạc và làm mất màu nước Br<sub>2</sub>), raffinose thì không.<br>Chọn <b>D ((3) và (4))</b>.",
+    "image": "images/th5_q9.webp"
+  },
+  {
+    "id": "th5_q10",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Thủy phân cocaine tạo thành ecgonin (hình dưới), alcohol no A và monocarboxylic acid thơm B. Oxi hóa một lượng A thu được 75,0 g aldehyde hoặc 115,0 g acid. Trung hòa 18,3 g B cần 20,0 g dung dịch NaOH 30,0%. Tổng số nguyên tử carbon có trong phân tử cocaine, A, B cộng lại là:</p>",
+    "options": [
+      "A. 18.",
+      "B. 24.",
+      "C. 17.",
+      "D. 25."
+    ],
+    "answer": "D",
+    "hints": [
+      "n<sub>A</sub> = (115 − 75) / 16 = 2,5 mol ⇒ M<sub>aldehyde</sub> = 30 (HCHO) ⇒ A là CH<sub>3</sub>OH (1 C); B là C<sub>6</sub>H<sub>5</sub>COOH (7 C)."
+    ],
+    "solution": "• A: n<sub>A</sub> = (115 − 75)/16 = 2,5 mol ⇒ M<sub>aldehyde</sub> = 75/2,5 = 30 (HCHO) ⇒ A là CH<sub>3</sub>OH (<b>1 C</b>).<br>• B: n<sub>NaOH</sub> = 0,15 mol ⇒ M<sub>B</sub> = 18,3/0,15 = 122 ⇒ B là C<sub>6</sub>H<sub>5</sub>COOH (<b>7 C</b>).<br>• Ecgonin có 9 C ⇒ Cocaine có 9 + 1 + 7 = <b>17 C</b>.<br>Tổng C (cocaine + A + B) = 17 + 1 + 7 = <b>25</b>. Chọn <b>D</b>.",
+    "image": "images/th5_q10.webp"
+  },
+  {
+    "id": "th5_q11",
+    "grade": "12",
+    "chapter": "Nhiệt hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Gói tạo nhiệt chứa CaO tác dụng với H<sub>2</sub>O tạo chất X duy nhất. Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): CaO(s) = −635,09; H<sub>2</sub>O(l) = −285,83; X(aq) = −1002,82.<br>(1) Chất X là Ca(OH)<sub>2</sub>.<br>(2) Lượng nhiệt tỏa ra khi cho 1,0 mol CaO tác dụng với nước là 89,1 kJ.<br>(3) Để đun sôi 500 g nước từ 25°C lên 100°C cần 84 g CaO (C<sub>H2O</sub> = 4,2 J/g·°C).<br>(4) Phản ứng tỏa nhiệt.<br>Phát biểu <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. (1) và (2).",
+      "B. (2) và (3).",
+      "C. (1) và (4).",
+      "D. (3) và (4)."
+    ],
+    "answer": "C",
+    "hints": [
+      "Δ<sub>r</sub>H° = −1002,82 − (−635,09 − 285,83) = −81,9 kJ/mol."
+    ],
+    "solution": "• (1) <b>Đúng</b>; (4) <b>Đúng</b>.<br>• (2) Sai: Δ<sub>r</sub>H° = <b>−81,9 kJ/mol</b> (không phải 89,1 kJ).<br>• (3) Sai: Q = 500×4,2×75 = 157,5 kJ ⇒ m<sub>CaO</sub> = (157,5/81,9)×56 = <b>107,7 g</b> (không phải 84 g). Chọn <b>C</b>."
+  },
+  {
+    "id": "th5_q12",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Pin Ni–Cd có thế điện cực chuẩn E°(Cd(OH)<sub>2</sub>/Cd) = −0,67 V và E°(NiO<sub>2</sub>/Ni(OH)<sub>2</sub>) = +0,49 V. Phát biểu nào sau đây <strong>không đúng</strong>?</p>",
+    "options": [
+      "A. Quá trình khử xảy ra ở cathode: NiO<sub>2</sub> + 2H<sub>2</sub>O + 2e → Ni(OH)<sub>2</sub> + 2OH<sup>−</sup>.",
+      "B. Pin Ni–Cd khi hết hạn sử dụng ít gây ô nhiễm môi trường.",
+      "C. Quá trình oxi hóa xảy ra ở anode: Cd + 2OH<sup>−</sup> → Cd(OH)<sub>2</sub> + 2e.",
+      "D. Sức điện động chuẩn của pin là 1,16 V."
+    ],
+    "answer": "B",
+    "hints": [
+      "Cadmium (Cd) là kim loại nặng rất độc hại với môi trường."
+    ],
+    "solution": "Cadmium (Cd) là kim loại nặng rất độc nên pin Ni–Cd khi thải bỏ <b>gây ô nhiễm môi trường nghiêm trọng</b>. Phát biểu B sai. Chọn <b>B</b>."
+  },
+  {
+    "id": "th5_q13",
+    "grade": "12",
+    "chapter": "Alcohol – Phản ứng iodoform",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Cho 6 alcohol có công thức cấu tạo (1)–(6) như hình dưới. Số alcohol bị oxi hóa bằng CuO đun nóng tạo sản phẩm có phản ứng iodoform là:</p>",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 1.",
+      "D. 2."
+    ],
+    "answer": "D",
+    "hints": [
+      "Alcohol bậc 2 có nhóm CH<sub>3</sub>–CH(OH)– (hoặc ethanol) khi oxi hóa tạo nhóm CH<sub>3</sub>–CO– có phản ứng iodoform."
+    ],
+    "solution": "Chỉ có <b>(2)</b> (propan-2-ol → acetone) và <b>(4)</b> (butan-2-ol → butanone) bị oxi hóa tạo methyl ketone có phản ứng iodoform. (1), (3), (5) là alcohol bậc 1 tạo aldehyde ≥ 3 C; (6) là alcohol bậc 3 không bị oxi hóa bởi CuO. Chọn <b>D (2)</b>.",
+    "image": "images/th5_q13.webp"
+  },
+  {
+    "id": "th5_q14",
+    "grade": "12",
+    "chapter": "Nitrogen – Phân đạm",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Hai loại phân đạm E và F được điều chế từ N<sub>2</sub> theo sơ đồ hình dưới (X = NH<sub>3</sub>, E = NH<sub>4</sub>Cl, F = NH<sub>4</sub>NO<sub>3</sub>).<br>(1) CTPT của E và F lần lượt là NH<sub>4</sub>Cl và NH<sub>4</sub>NO<sub>3</sub>.<br>(2) Biến thiên enthalpy chuẩn của phản ứng nhiệt phân E(s) → NH<sub>3</sub>(g) + HCl(g) là −176,69 kJ/mol.<br>(3) Phân biệt E và F bằng dung dịch NaOH đun nhẹ.<br>(4) E và F thích hợp để cải tạo đất chua.<br>(5) Trong sơ đồ trên có 4 phản ứng oxi hóa – khử.<br>(6) Tổng khối lượng E và F (tỉ lệ khối lượng 1 : 2) cần lấy để có lượng N bằng 1 bao đạm 50 kg (46% N) là 71,75 kg.<br>Số nhận định <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. 3.",
+      "B. 5.",
+      "C. 4.",
+      "D. 2."
+    ],
+    "answer": "A",
+    "hints": [
+      "Kiểm tra số phản ứng oxi hóa – khử trong sơ đồ: N<sub>2</sub>→NH<sub>3</sub>, NH<sub>3</sub>→NO, NO→NO<sub>2</sub>, NO<sub>2</sub>→HNO<sub>3</sub> (4 phản ứng!)."
+    ],
+    "solution": "• (1) <b>Đúng</b>; (5) <b>Đúng</b> (4 phản ứng: N<sub>2</sub>→NH<sub>3</sub>→NO→NO<sub>2</sub>→HNO<sub>3</sub>); (6) <b>Đúng</b> (x·14/53,5 + 2x·28/80 = 23 ⇒ 3x = 71,75 kg).<br>• (2) Sai (ΔH<sub>1</sub> = +176,69 kJ/mol, thu nhiệt); (3) Sai (cả hai đều sinh khí NH<sub>3</sub>); (4) Sai (cả hai đều có môi trường acid).<br>Có <b>3 nhận định đúng</b>. Chọn <b>A</b>.",
+    "image": "images/th5_q14.webp"
+  },
+  {
+    "id": "th5_q15",
+    "grade": "12",
+    "chapter": "Chuẩn độ acid–base",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Xác định hàm lượng H<sub>3</sub>PO<sub>4</sub> trong Coca-Cola: chuẩn hóa NaOH bằng 10,0 mL H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 0,0060 M hết V<sub>1</sub> = 11,35; 11,40; 11,30 mL. Chuẩn độ 10,0 mL Coca-Cola (đã loại CO<sub>2</sub> và màu, chỉ thị methyl da cam, tạo NaH<sub>2</sub>PO<sub>4</sub>) hết V<sub>2</sub> = 5,40; 5,40; 5,35 mL. Hàm lượng phosphorus (mg/L) trong Coca-Cola là: <i>(Làm tròn đến hàng đơn vị)</i></p>",
+    "options": [
+      "A. 175.",
+      "B. 176.",
+      "C. 177.",
+      "D. 178."
+    ],
+    "answer": "B",
+    "hints": [
+      "V<sub>1 tb</sub> = 11,35 mL ⇒ C<sub>NaOH</sub> = 2×10×0,0060 / 11,35; V<sub>2 tb</sub> = 5,3833 mL."
+    ],
+    "solution": "C<sub>NaOH</sub> = 0,12 / 11,35 = 0,010573 M.<br>C<sub>H3PO4</sub> = 5,3833 × 0,010573 / 10 = 0,005692 M.<br>Hàm lượng P = 0,005692 × 31 × 1000 = 176,4 ≈ <b>176 mg/L</b>. Chọn <b>B</b>."
+  },
+  {
+    "id": "th5_q16",
+    "grade": "12",
+    "chapter": "Chương 8: Kim loại chuyển tiếp và phức chất",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Cho các cân bằng phức chất của Fe<sup>3+</sup>: (1) tạo [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> (vàng nâu); (2) thế 1 SCN<sup>−</sup> tạo [Fe(OH<sub>2</sub>)<sub>5</sub>(SCN)]<sup>2+</sup> (đỏ, K<sub>C</sub> = 1,4×10<sup>2</sup>); (3) thế 1 F<sup>−</sup> tạo [Fe(OH<sub>2</sub>)<sub>5</sub>F]<sup>2+</sup> (không màu, K<sub>C</sub> = 2,0×10<sup>5</sup>).<br>(a) Mỗi phối tử H<sub>2</sub>O, SCN<sup>−</sup>, F<sup>−</sup> đều cho 1 cặp electron hóa trị riêng vào orbital trống của Fe<sup>3+</sup>.<br>(b) [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> là phức chất aqua của ion kim loại chuyển tiếp.<br>(c) So với F<sup>−</sup>, SCN<sup>−</sup> dễ thay thế H<sub>2</sub>O hơn.<br>(d) Cho KSCN vào dung dịch quá trình (3) sẽ chuyển sang màu đỏ.<br>(e) Trong [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> có 6 liên kết sigma.<br>Số phát biểu <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 3.",
+      "D. 5."
+    ],
+    "answer": "A",
+    "hints": [
+      "K<sub>C</sub>(3) >> K<sub>C</sub>(2) nên phức với F<sup>−</sup> bền hơn nhiều; [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> có 6 + 12 = 18 liên kết sigma."
+    ],
+    "solution": "• (a) <b>Đúng</b>; (b) <b>Đúng</b>.<br>• (c) Sai (F<sup>−</sup> có K<sub>C</sub> lớn hơn nên thế dễ hơn); (d) Sai (phức F<sup>−</sup> bền hơn nên SCN<sup>−</sup> khó đẩy F<sup>−</sup> ra); (e) Sai (có 6 liên kết cho–nhận Fe←O và 12 liên kết O–H ⇒ 18 liên kết σ).<br>Có <b>2 phát biểu đúng</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "th5_q17",
+    "grade": "12",
+    "chapter": "Hydrocarbon – Cơ chế phản ứng",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Phản ứng cộng phân tử XY vào liên kết đôi alkene xảy ra qua 2 giai đoạn như hình dưới. Cho ethylene tác dụng với dung dịch HBr có hòa tan NaCl theo cơ chế trên.<br>(a) Giai đoạn 1 tạo thành CH<sub>3</sub>CH<sub>2</sub><sup>+</sup>.<br>(b) Phản ứng thuộc loại phản ứng cộng.<br>(c) Giai đoạn 1 có sự phá vỡ liên kết σ.<br>(d) Sản phẩm có thể chứa CH<sub>3</sub>CH<sub>2</sub>Cl.<br>Các phát biểu <strong>đúng</strong> là:</p>",
+    "options": [
+      "A. (a), (c), (d).",
+      "B. (a), (b), (c).",
+      "C. (a), (b), (d).",
+      "D. (a), (b), (c), (d)."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ở giai đoạn 1, liên kết π của C=C và liên kết σ của H–Br đều bị phá vỡ; Cl<sup>−</sup> từ NaCl có thể tấn công vào carbocation CH<sub>3</sub>CH<sub>2</sub><sup>+</sup>."
+    ],
+    "solution": "Cả 4 phát biểu (a), (b), (c), (d) đều <b>đúng</b> (giai đoạn 1 phá vỡ cả liên kết π trong C=C và liên kết σ trong H–Br; ở giai đoạn 2, cả Br<sup>−</sup> và Cl<sup>−</sup> đều có thể kết hợp với CH<sub>3</sub>CH<sub>2</sub><sup>+</sup> tạo CH<sub>3</sub>CH<sub>2</sub>Cl). Chọn <b>D</b>.",
+    "image": "images/th5_q17.webp"
+  },
+  {
+    "id": "th5_q18",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Máy tạo oxygen y tế điện phân nước (H = 100%) tạo 1 L O<sub>2</sub> (đkc) mỗi phút; hoạt động 30 lần/ngày, mỗi lần 15 phút (d<sub>H2O</sub> = 1 g/mL). Cứ 10 lần hoạt động, lượng nước còn 20% so với ban đầu nên cần đổ thêm đầy về mức ban đầu. Tổng lượng nước cần dùng để vận hành máy trong 1 ngày là bao nhiêu mL? <i>(Làm tròn đến hàng đơn vị)</i></p>",
+    "options": [
+      "A. 762.",
+      "B. 708.",
+      "C. 817.",
+      "D. 653."
+    ],
+    "answer": "B",
+    "hints": [
+      "Lượng nước điện phân trong 10 lần (150 L O<sub>2</sub>) chiếm 80% bình V<sub>0</sub>; cả ngày gồm V<sub>0</sub> ban đầu + 2 lần châm thêm 0,8V<sub>0</sub>."
+    ],
+    "solution": "Trong 10 lần: V<sub>O2</sub> = 150 L ⇒ n<sub>H2O đp</sub> = 2 × (150/24,79) = 12,102 mol ⇒ V<sub>đp (10 lần)</sub> = 217,83 mL = 80% V<sub>0</sub> ⇒ V<sub>0</sub> = 272,29 mL.<br>Trong 1 ngày (30 lần): đổ ban đầu V<sub>0</sub> + châm thêm 2 lần (sau lần 10 và lần 20) ⇒ V<sub>tổng</sub> = 272,29 + 2 × 217,83 = 707,95 ≈ <b>708 mL</b>. Chọn <b>B</b>."
+  },
+  {
+    "id": "th5_tf1",
+    "grade": "12",
+    "chapter": "Liên kết ion – Mạng tinh thể",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Cho mô hình nguyên tử Na (Z = 11), Cl (Z = 17) và mặt phẳng tinh thể NaCl với ô đơn vị hình vuông ABCD (bán kính r<sub>Na+</sub> = 0,095 nm; r<sub>Cl−</sub> = 0,181 nm; π = 3,14) như hình dưới:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Số hạt mang điện của nguyên tử Cl hơn nguyên tử Na là 6 hạt.",
+        "ans": false,
+        "trap": "Số hạt mang điện = 2Z ⇒ 2×17 − 2×11 = 12 hạt"
+      },
+      {
+        "label": "b",
+        "text": "Liên kết trong phân tử NaCl được hình thành do sự góp chung electron.",
+        "ans": false,
+        "trap": "Là liên kết ion (lực hút tĩnh điện giữa Na+ và Cl-)"
+      },
+      {
+        "label": "c",
+        "text": "Chiều dài một cạnh ô đơn vị tinh thể là 0,276 nm.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phần trăm diện tích ion chiếm trong ô đơn vị tinh thể là 86%.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Cạnh a = r<sub>Na+</sub> + r<sub>Cl−</sub> = 0,276 nm; trong ô vuông ABCD có 2×¼ = ½ hình tròn Na<sup>+</sup> và ½ hình tròn Cl<sup>−</sup>."
+    ],
+    "solution": "<b>a) Sai:</b> Hơn 2×(17 − 11) = <b>12 hạt</b> mang điện.<br><b>b) Sai:</b> Liên kết ion.<br><b>c) Đúng:</b> a = 0,095 + 0,181 = <b>0,276 nm</b>.<br><b>d) Đúng:</b> %S = 0,5 × 3,14 × (0,095<sup>2</sup> + 0,181<sup>2</sup>) / 0,276<sup>2</sup> × 100% = 86,12% ≈ <b>86%</b>.",
+    "image": "images/th5_tf1.webp"
+  },
+  {
+    "id": "th5_tf2",
+    "grade": "12",
+    "chapter": "Chuẩn độ oxi hóa – khử",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Phân tích formaldehyde trong 5,12 g mực khô: chiết trong đệm acetate (pH ≈ 3,5), thêm 20,00 mL I<sub>2</sub> 0,05 M dư (HCHO + I<sub>2</sub> + H<sub>2</sub>O → HCOOH + 2HI), chuẩn độ I<sub>2</sub> dư bằng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,06 M. Mẫu trắng tiêu tốn trung bình 33,187 mL; mẫu mực khô tiêu tốn trung bình 21,607 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng giữa I<sub>2</sub> và HCHO xảy ra thuận lợi trong môi trường acid yếu.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Biết giới hạn cho phép là 5 mg/kg. Hàm lượng formaldehyde trong mẫu mực khô vượt ngưỡng hơn 400 lần.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Ở bước 4, khi dung dịch chuyển màu vàng rơm là I<sub>2</sub> đã được chuẩn độ hết.",
+        "ans": false,
+        "trap": "Màu vàng rơm là dấu hiệu I2 còn ít để thêm chỉ thị hồ tinh bột"
+      },
+      {
+        "label": "d",
+        "text": "Trong chuẩn độ ngược iodine–thiosulfate, mẫu trắng luôn tiêu tốn Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> nhiều hơn mẫu phân tích nếu trong mẫu có formaldehyde.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "ΔV = 33,187 − 21,607 = 11,58 mL; n<sub>HCHO</sub> = ½ n<sub>Na2S2O3 chênh lệch</sub>."
+    ],
+    "solution": "<b>a) Đúng.</b><br><b>b) Đúng:</b> n<sub>HCHO</sub> = 0,5 × 11,58 × 0,06 = 0,3474 mmol ⇒ m<sub>HCHO</sub> = 10,422 mg ⇒ hàm lượng = 10,422 / 0,00512 = 2035,5 mg/kg (gấp <b>407 lần</b> > 400 lần).<br><b>c) Sai:</b> Màu vàng rơm nghĩa là I<sub>2</sub> còn ít (chưa hết).<br><b>d) Đúng.</b>"
+  },
+  {
+    "id": "th5_tf3",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Xác định chỉ số acid (mg KOH trung hòa acid béo tự do trong 1 g chất béo): hòa tan 2,500 g chất béo trong 50 mL hỗn hợp ethanol–diethyl ether (1:1), chuẩn độ bằng KOH 0,010 M (chỉ thị phenolphthalein) hết trung bình 17,50 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sử dụng dung môi ethanol–diethyl ether mà không dùng nước vì chất béo là phân tử phân cực nên không tan trong nước.",
+        "ans": false,
+        "trap": "Chất béo là phân tử KHÔNG phân cực nên không tan trong nước"
+      },
+      {
+        "label": "b",
+        "text": "Ở bước 3 đã xảy ra phản ứng trung hòa giữa acid béo và KOH.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trước khi chuẩn độ nên tráng sạch burette bằng nước cất sau đó mới đổ đầy dung dịch KOH 0,010 M vào.",
+        "ans": false,
+        "trap": "Phải tráng lại burette bằng chính dung dịch KOH 0,010 M để tránh bị pha loãng"
+      },
+      {
+        "label": "d",
+        "text": "Chỉ số acid của chất béo trên là 3,9.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Chỉ số acid = (17,50 × 0,010 × 56) / 2,500."
+    ],
+    "solution": "<b>a) Sai:</b> Chất béo hầu như <b>không phân cực</b> nên không tan trong nước.<br><b>b) Đúng.</b><br><b>c) Sai:</b> Sau khi rửa nước cất phải tráng lại burette bằng chính dung dịch KOH 0,010 M.<br><b>d) Đúng:</b> Chỉ số acid = 17,50 × 0,010 × 56 / 2,500 = 3,92 ≈ <b>3,9</b>."
+  },
+  {
+    "id": "th5_tf4",
+    "grade": "12",
+    "chapter": "Chuẩn độ acid–base",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Đánh giá độ tinh khiết mẫu NaOH rắn E (có tạp chất Na<sub>2</sub>CO<sub>3</sub> và H<sub>2</sub>O):<br>• Bước 1: Đun nóng 12 g mẫu E đến 200°C trong chân không còn 10,13 g rắn.<br>• Bước 2: Hòa tan 10,13 g rắn vào 400 mL HCl 1M, đun nóng nhẹ thu 400 mL dung dịch Y.<br>• Bước 3: Chuẩn độ 10 mL dung dịch Y bằng NaOH 0,25 M (chỉ thị phenolphthalein) hết trung bình 15 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong bước 1, khối lượng chất rắn giảm tương ứng với lượng nước đã bay hơi.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Trong bước 2, đun nóng nhẹ nhằm làm phản ứng xảy ra nhanh hơn (và đuổi CO<sub>2</sub> hòa tan).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong bước 3, màu hồng chỉ xuất hiện khi HCl trong dung dịch đã hết.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Hàm lượng NaOH trong mẫu rắn E là 80%.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Giải hệ 40x + 106y = 10,13 và x + 2y = 0,40 − 0,15 = 0,25."
+    ],
+    "solution": "<b>a) Đúng.</b><br><b>b) Đúng.</b><br><b>c) Đúng.</b><br><b>d) Đúng:</b> n<sub>HCl dư trong 400 mL</sub> = 40 × 0,015 × 0,25 = 0,15 mol ⇒ n<sub>HCl pư</sub> = 0,25 mol = x + 2y; 40x + 106y = 10,13 ⇒ x = 0,24 mol NaOH (9,6 g), y = 0,005 mol Na<sub>2</sub>CO<sub>3</sub> ⇒ %NaOH = 9,6 / 12 = <b>80%</b>."
+  },
+  {
+    "id": "th5_sa1",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Cho sơ đồ chuyển hóa từ triolein (X) như hình dưới (X<sub>1</sub>, X<sub>2</sub>, X<sub>5</sub> đơn/đa chức thuần; X<sub>3</sub> có CTPT C<sub>57</sub>H<sub>108</sub>O<sub>6</sub>; enzyme β-lipase chỉ thủy phân nhóm ester ở vị trí C2 của glycerol tạo X<sub>4</sub> có CTPT C<sub>39</sub>H<sub>76</sub>O<sub>5</sub>).<br>(1) X<sub>1</sub> là glycerol.<br>(2) Phân tử X<sub>2</sub> có 17 nguyên tử carbon.<br>(3) Để tạo thành X<sub>3</sub>, 1 phân tử X cần phản ứng với 2 phân tử H<sub>2</sub>.<br>(4) X<sub>4</sub> là hợp chất tạp chức.<br>(5) Thủy phân hoàn toàn 1 mol X<sub>4</sub> bằng NaOH dư thu được 1 mol X<sub>5</sub>.<br>Liệt kê các phát biểu <strong>đúng</strong> theo thứ tự tăng dần:</p>",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "X2 là muối sodium oleate có 18 C (không phải 17 C); X1 là C17H33COONa hoặc glycerol — chú ý X4 (+NaOH) -> X5 + X2 nên X2 là glycerol!"
+    ],
+    "hints": [
+      "X<sub>3</sub> (C<sub>57</sub>H<sub>108</sub>O<sub>6</sub>) nhận 2 H<sub>2</sub> từ triolein (C<sub>57</sub>H<sub>104</sub>O<sub>6</sub>); X<sub>4</sub> (+NaOH) → X<sub>5</sub> + X<sub>2</sub> nên X<sub>2</sub> là glycerol, X<sub>1</sub> là C<sub>17</sub>H<sub>33</sub>COONa, X<sub>5</sub> là C<sub>17</sub>H<sub>35</sub>COONa."
+    ],
+    "solution": "• X (C<sub>57</sub>H<sub>104</sub>O<sub>6</sub>) + 2H<sub>2</sub> → X<sub>3</sub> (C<sub>57</sub>H<sub>108</sub>O<sub>6</sub>) ⇒ <b>(3) Đúng</b>.<br>• X<sub>4</sub> (C<sub>39</sub>H<sub>76</sub>O<sub>5</sub>, diester của glycerol với 2 gốc stearic và 1 nhóm –OH tự do ở C2) ⇒ tạp chức → <b>(4) Đúng</b>.<br>• Thủy phân X<sub>4</sub> tạo 2 mol C<sub>17</sub>H<sub>35</sub>COONa (X<sub>5</sub>) + 1 mol glycerol (X<sub>2</sub>) ⇒ (1), (2), (5) sai.<br>Đáp số: <b>34</b>.",
+    "image": "images/th5_sa1.webp"
+  },
+  {
+    "id": "th5_sa2",
+    "grade": "12",
+    "chapter": "Độ tan – Muối ngậm nước",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Độ tan của oxalic acid (H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>) ở 60°C là 64 g/100 g nước; ở 10°C là 5,72 g/100 g nước. Khối lượng H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O kết tinh từ 164 gam dung dịch bão hòa khi hạ nhiệt độ từ 60°C về 10°C là a gam. Giá trị của a là bao nhiêu? <i>(Làm tròn đến hàng phần mười)</i></p>",
+    "answer": "83.5",
+    "tolerance": 0.2,
+    "unit": "gam",
+    "traps": [
+      "M(H2C2O4) = 90; M(H2C2O4.2H2O) = 126"
+    ],
+    "hints": [
+      "(64 − 90x) / (100 − 36x) = 5,72 / 100."
+    ],
+    "solution": "164 g dung dịch ở 60°C chứa 64 g H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> và 100 g H<sub>2</sub>O.<br>Gọi x là số mol H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O tách ra: (64 − 90x)/(100 − 36x) = 5,72/100 ⇒ x = 0,6627 mol.<br>m = 0,6627 × 126 = <b>83,5 gam</b>."
+  },
+  {
+    "id": "th5_sa3",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Xe điện dùng pin Li-ion dung lượng 60 kWh (anode LiC<sub>6</sub>, cathode LiMnO<sub>2</sub>, sơ đồ hình bên). Hệ thống pin mặt trời tại nhà công suất 5 kW, 6 giờ nắng/ngày, hiệu suất 18%.<br>(1) Thời gian tối thiểu sạc đầy pin bằng hệ thống mặt trời là dưới 6 ngày.<br>(2) Xe điện đi 300 km/lần sạc (0,3 kg CO<sub>2</sub>/kWh); xe xăng đi 300 km tốn 8 L/100 km (0,75 kg/L; 2,3 kg CO<sub>2</sub>/kg xăng). Tỉ lệ giảm phát thải CO<sub>2</sub> của xe điện so với xe xăng khoảng 57%.<br>(3) Phản ứng tại cực dương khi sạc: LiMnO<sub>2</sub> → MnO<sub>2</sub> + Li<sup>+</sup> + e<sup>−</sup>.<br>(4) Phản ứng tại anode khi phóng điện: Li<sup>+</sup> + C<sub>6</sub> + e<sup>−</sup> → LiC<sub>6</sub>.<br>(5) Mối lo ngại về an toàn và thời gian sạc lâu khiến nhiều người chưa ưa chuộng xe điện.<br>Liệt kê phát biểu <strong>đúng</strong> theo thứ tự tăng dần:</p>",
+    "answer": "235",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "khi phóng điện, anode là quá trình oxi hóa LiC6 -> C6 + Li+ + e-"
+    ],
+    "hints": [
+      "Năng lượng mặt trời/ngày = 5 × 6 × 0,18 = 5,4 kWh ⇒ cần 11,1 ngày."
+    ],
+    "solution": "• (1) Sai: Cần 60 / (5×6×0,18) = 11,1 ngày (> 6 ngày).<br>• (2) <b>Đúng</b>: CO<sub>2</sub>(điện) = 18 kg; CO<sub>2</sub>(xăng) = 24×0,75×2,3 = 41,4 kg ⇒ giảm (41,4−18)/41,4 = 56,5% ≈ 57%.<br>• (3) <b>Đúng</b>. • (4) Sai (đó là phản ứng khi sạc). • (5) <b>Đúng</b>.<br>Đáp số: <b>235</b>.",
+    "image": "images/th5_sa3.webp"
+  },
+  {
+    "id": "th5_sa4",
+    "grade": "12",
+    "chapter": "Tổng hợp Lý thuyết Hữu cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Cho các phát biểu sau:<br>(1) C<sub>2</sub>H<sub>2</sub> và C<sub>3</sub>H<sub>4</sub> (mạch hở) cùng thuộc một dãy đồng đẳng.<br>(2) Phân biệt hai đồng phân C<sub>3</sub>H<sub>6</sub>(OH)<sub>2</sub> bằng Cu(OH)<sub>2</sub>.<br>(3) Có tối đa 4 arylamine có CTPT C<sub>7</sub>H<sub>9</sub>N.<br>(4) Phenol phản ứng với Br<sub>2</sub> dễ hơn benzene do ảnh hưởng của nhóm –OH.<br>(5) Nhỏ từ từ đến dư methylamine vào Cu(NO<sub>3</sub>)<sub>2</sub>: kết tủa xanh nhạt rồi tan tạo dung dịch xanh lam.<br>(6) Dãy 4 chất dạng RH<sub>n</sub> đều có 10e (M tăng dần: CH<sub>4</sub>, NH<sub>3</sub>, H<sub>2</sub>O, HF), chỉ có Z và T tạo liên kết hydrogen liên phân tử.<br>(7) Poly(phenol formaldehyde) điều chế bằng phản ứng trùng hợp.<br>(8) Protein có vai trò dinh dưỡng, vận chuyển, duy trì pH máu, bảo vệ cơ thể.<br>Liệt kê các phát biểu <strong>sai</strong> theo thứ tự tăng dần:</p>",
+    "answer": "167",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "đề hỏi phát biểu SAI! (1) C3H4 mạch hở có thể là alkadiene; (6) cả NH3, H2O, HF (Y, Z, T) đều tạo liên kết H; (7) trùng ngưng"
+    ],
+    "hints": [
+      "Kiểm tra kĩ yêu cầu: liệt kê các phát biểu SAI."
+    ],
+    "solution": "• (1) <b>Sai</b>: C<sub>3</sub>H<sub>4</sub> mạch hở có thể là CH<sub>2</sub>=C=CH<sub>2</sub> (alkadiene), không cùng dãy đồng đẳng với C<sub>2</sub>H<sub>2</sub>.<br>• (6) <b>Sai</b>: Y (NH<sub>3</sub>), Z (H<sub>2</sub>O), T (HF) đều tạo liên kết hydrogen liên phân tử.<br>• (7) <b>Sai</b>: PPF điều chế bằng phản ứng <b>trùng ngưng</b>.<br>Các phát biểu (2), (3: 3 toluidine + N-methylaniline = 4), (4), (5), (8) đều đúng. Đáp số: <b>167</b>."
+  },
+  {
+    "id": "th5_sa5",
+    "grade": "12",
+    "chapter": "Chuẩn độ oxi hóa – khử",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Lấy 50 lít không khí (D = 1,29 g/L) nhiễm H<sub>2</sub>S cho qua CdSO<sub>4</sub> dư, acid hóa kết tủa rồi hấp thụ toàn bộ H<sub>2</sub>S vào 12 mL dung dịch I<sub>2</sub> 0,015 M. Lượng I<sub>2</sub> dư chuẩn độ vừa đủ bằng 12,0 mL Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,008 M. Hàm lượng H<sub>2</sub>S trong mẫu không khí (số µg H<sub>2</sub>S trong 1 gam không khí) là bao nhiêu? <i>(Làm tròn đến hàng đơn vị)</i></p>",
+    "answer": "70",
+    "tolerance": 1,
+    "unit": "µg/g",
+    "traps": [
+      "1 g = 10^6 µg; n_I2 dư = 1/2 n_Na2S2O3"
+    ],
+    "hints": [
+      "n<sub>I2 đầu</sub> = 0,18 mmol; n<sub>I2 dư</sub> = 0,5 × 0,096 = 0,048 mmol."
+    ],
+    "solution": "n<sub>H2S</sub> = n<sub>I2 pư</sub> = 0,18 − 0,048 = 0,132 mmol ⇒ m<sub>H2S</sub> = 0,132 × 34 = 4,488 mg = 4488 µg.<br>m<sub>không khí</sub> = 50 × 1,29 = 64,5 g.<br>Hàm lượng = 4488 / 64,5 = 69,58 ≈ <b>70 µg/g</b>."
+  },
+  {
+    "id": "th5_sa6",
+    "grade": "12",
+    "chapter": "Điện phân – Công nghiệp chlorine-kiềm",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+    "stem": "<p>Xét hai quá trình điện phân dung dịch NaCl bão hòa (có màng ngăn tạo NaOH + Cl<sub>2</sub> + H<sub>2</sub>; không màng ngăn tạo nước Javel).<br>(1) Theo thời gian, ở cả hai cách nồng độ cation Na<sup>+</sup> không thay đổi.<br>(2) Khi điều chế nước Javel, số mol NaCl và NaClO luôn bằng nhau.<br>(3) Trong cả hai quá trình, pH của dung dịch đều tăng lên.<br>(4) Tại anode đều xảy ra sự oxi hóa anion Cl<sup>−</sup> thành khí Cl<sub>2</sub>.<br>(5) 1,0 L nước Javel (D = 1,15 g/mL) chứa 12,96% NaClO và 15,26% NaCl ⇒ C% của NaCl trước điện phân là 23,5%.<br>Liệt kê phát biểu <strong>đúng</strong> theo thứ tự tăng dần:</p>",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "(1) thể tích nước giảm do bị điện phân nên [Na+] tăng; (5) C% NaCl ban đầu = 25,3%"
+    ],
+    "hints": [
+      "Kiểm tra C% NaCl ban đầu ở (5): n<sub>NaClO</sub> = 2 mol, n<sub>NaCl dư</sub> = 3 mol ⇒ m<sub>NaCl đầu</sub> = 292,5 g; m<sub>dd đầu</sub> = 1150 + 4 = 1154 g."
+    ],
+    "solution": "• (1) Sai: Nước bị điện phân nên lượng dung môi giảm ⇒ [Na<sup>+</sup>] tăng.<br>• (2) Sai: Còn lượng NaCl ban đầu chưa điện phân hết nên n<sub>NaCl</sub> > n<sub>NaClO</sub>.<br>• (3) <b>Đúng</b> (tạo NaOH hoặc NaClO có tính base).<br>• (4) <b>Đúng</b>.<br>• (5) Sai: C%<sub>NaCl đầu</sub> = 292,5 / (1150 + 4) = <b>25,3%</b> (không phải 23,5%).<br>Đáp số: <b>34</b>."
+  }
+]
