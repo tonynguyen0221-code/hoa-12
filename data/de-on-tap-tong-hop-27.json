@@ -429,7 +429,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 27",
-    "stem": "Khảo sát ảnh hưởng của ion sắt(III) đến khả năng hấp phụ ion phosphate trong nước bằng bùn thải (thành phần chính là Fe(OH)₃) từ quá trình xử lí nước của công ty Huewaco được thể hiện qua bảng sau (hiệu suất hấp phụ % theo C_Fe từ 0 đến 6,00 mg/L):\n- 0 mg/L: 85,3; 85,1; 85,3\n- 1,00 mg/L: 91,4; 90,9; 91,2\n- 2,00 mg/L: 98,6; 98,4; 98,5\n- 3,00 mg/L: 99,3; 99,2; 100\n- 4,00 mg/L: 95,8; 95,2; 95,4\n- 6,00 mg/L: 88,3; 88,7; 88,6",
+    "stem": "Khảo sát ảnh hưởng của ion sắt(III) đến khả năng hấp phụ ion phosphate trong nước bằng bùn thải (thành phần chính là Fe(OH)₃) từ quá trình xử lí nước của công ty Huewaco được thể hiện qua bảng sau (hiệu suất hấp phụ % theo C(Fe) từ 0 đến 6,00 mg/L):\n- 0 mg/L: 85,3; 85,1; 85,3\n- 1,00 mg/L: 91,4; 90,9; 91,2\n- 2,00 mg/L: 98,6; 98,4; 98,5\n- 3,00 mg/L: 99,3; 99,2; 100\n- 4,00 mg/L: 95,8; 95,2; 95,4\n- 6,00 mg/L: 88,3; 88,7; 88,6",
     "statements": [
       {
         "label": "a",
@@ -457,7 +457,7 @@
       }
     ],
     "hints": [
-      "So sánh hiệu suất hấp phụ tại C_Fe = 3,00 mg/L (~99,5%) với các mốc khác."
+      "So sánh hiệu suất hấp phụ tại C(Fe) = 3,00 mg/L (~99,5%) với các mốc khác."
     ],
     "solution": "a) Sai: hiệu suất tăng đến cực đại tại 3,00 mg/L rồi giảm xuống 88,5% tại 6,00 mg/L.\nb) Sai: pH quyết định cân bằng tạo kết tủa Fe(OH)₃ và trạng thái điện tích bề mặt.\nc) Đúng: hiệu suất đạt cao nhất (99,2% – 100%) tại 3,00 mg/L.\nd) Đúng: lượng kết tủa Fe(OH)₃ dư kết tụ che phủ bề mặt hoạt động của bùn làm giảm hiệu suất hấp phụ."
   },
@@ -469,7 +469,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 27",
-    "stem": "Phương pháp cổ điển nhất để điều chế dimethyl oxalate là xuất phát từ oxalic acid và methanol: (COOH)₂ + 2CH₃OH ⇌ (COOCH₃)₂ + 2H₂O. Sau phản ứng, tiến hành loại nước, thu được hỗn hợp chứa 4 chất kí hiệu là OA, MO, DM, MM. Bằng phương pháp X, có thể tách riêng 4 chất, sau đó đo mẫu thu được bảng:\n- OA: M = 90,04; t_s = 365 °C; IR: 1700, 2500–3300 (dải rộng)\n- MO: M = 32,04; t_s = 64,7 °C; IR: 3300\n- DM: M = 118,1; t_s = 163,5 °C; IR: 1750\n- MM: M = 104,06; IR: 2500–3300 (dải rộng), 1700, 1750",
+    "stem": "Phương pháp cổ điển nhất để điều chế dimethyl oxalate là xuất phát từ oxalic acid và methanol: (COOH)₂ + 2CH₃OH ⇌ (COOCH₃)₂ + 2H₂O. Sau phản ứng, tiến hành loại nước, thu được hỗn hợp chứa 4 chất kí hiệu là OA, MO, DM, MM. Bằng phương pháp X, có thể tách riêng 4 chất, sau đó đo mẫu thu được bảng:\n- OA: M = 90,04; t(s) = 365 °C; IR: 1700, 2500–3300 (dải rộng)\n- MO: M = 32,04; t(s) = 64,7 °C; IR: 3300\n- DM: M = 118,1; t(s) = 163,5 °C; IR: 1750\n- MM: M = 104,06; IR: 2500–3300 (dải rộng), 1700, 1750",
     "statements": [
       {
         "label": "a",
@@ -619,7 +619,7 @@
     "hints": [
       "Theo sơ đồ: 1 mol Ag₂S → 2 mol Na[Ag(CN)₂] → cần 1 mol Zn."
     ],
-    "solution": "m(Ag₂S) = 1000 × 0,868 = 868 kg ⇒ n(Ag₂S) = 868 / 248 = 3,5 kmol.\nTheo PTHH: n(Zn pư) = n(Ag₂S) = 3,5 kmol.\nm(Zn cần dùng) = 3,5 × 65 × 1,02 = 232,05 ≈ 232 kg."
+    "solution": "m(Ag₂S) = 10⁰⁰ × 0,868 = 868 kg ⇒ n(Ag₂S) = 868 / 248 = 3,5 kmol.\nTheo PTHH: n(Zn pư) = n(Ag₂S) = 3,5 kmol.\nm(Zn cần dùng) = 3,5 × 65 × 1,02 = 232,05 ≈ 232 kg."
   },
   {
     "id": "th27-sa5",
@@ -629,7 +629,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 27",
-    "stem": "Các pin nhiên liệu chuyển hóa năng lượng hóa học thành năng lượng điện, được quan tâm phát triển vì là nguồn năng lượng không phát thải. Một nhóm các nhà nghiên cứu đã thiết kế ra pin nhiên liệu sử dụng đường mía (sucrose C₁₂H₂₂O₁₁) theo mô hình bên dưới:\nBan đầu, ion vanadyl VO₂⁺ ở hai khoang A và B tồn tại trong môi trường acid mạnh. Trong khoang A1,VO₂⁺ bị khử thành V3+; sucrose bị oxi hóa thành CO₂ và H₂O. Trong khoang B1, không khí được bơm vào để ion vanadyl bị oxi hóa bởi oxygen thành ion pervanadyl VO₂⁺. Tiếp theo, dung dịch với cation V3+ được bơm vào khoang A2 và dung dịch với ion pervanadyl được bơm vào khoang B2. Hệ thống pin ở trung tâm chịu trách nhiệm sản sinh dòng điện gồm các điện cực trơ và màng ngăn xốp kết nối hai khoang A2 và B2.\n- Cho các phản ứng xảy ra ở khoang:\n+ A1: C₁₂H₂₂O₁₁ + VO₂⁺ + H⁺ → CO₂ + H₂O + V3+. (1)\n+ B1: VO₂⁺ + O₂ + H₂O → VO₂⁺ + H⁺ (2)\n+ A2: V3+ + H₂O →VO₂⁺ + 2H⁺ + e (3)\n+ B2: VO₂⁺ + 2H⁺ + e → VO₂⁺ + H₂O (4) Nếu 10,0 gam sucrose được tiêu thụ ở khoang A1. Thể tích không khí (chứa 20% O₂ về thể tích) cần sử dụng ở khoang B1 bằng bao nhiêu lit (làm tròn tới hàng phần mười) ?",
+    "stem": "Các pin nhiên liệu chuyển hóa năng lượng hóa học thành năng lượng điện, được quan tâm phát triển vì là nguồn năng lượng không phát thải. Một nhóm các nhà nghiên cứu đã thiết kế ra pin nhiên liệu sử dụng đường mía (sucrose C₁₂H₂₂O₁₁) theo mô hình bên dưới:\nBan đầu, ion vanadyl VO₂⁺ ở hai khoang A và B tồn tại trong môi trường acid mạnh. Trong khoang A1,VO₂⁺ bị khử thành V3+; sucrose bị oxi hóa thành CO₂ và H₂O. Trong khoang B1, không khí được bơm vào để ion vanadyl bị oxi hóa bởi oxygen thành ion pervanadyl VO₂⁺. Tiếp theo, dung dịch với cation V3+ được bơm vào khoang A2 và dung dịch với ion pervanadyl được bơm vào khoang B2. Hệ thống pin ở trung tâm chịu trách nhiệm sản sinh dòng điện gồm các điện cực trơ và màng ngăn xốp kết nối hai khoang A2 và B2.\n- Cho các phản ứng xảy ra ở khoang:\n+ A1: C₁₂H₂₂O₁₁ + VO₂⁺ + H⁺ → CO₂ + H₂O + V3+. (1)\n+ B1: VO₂⁺ + O₂ + H₂O → VO₂⁺ + H⁺ (2)\n+ A2: V3+ + H₂O →VO₂⁺ + 2H⁺ + e (3)\n+ B2: VO₂⁺ + 2H⁺ + e → VO₂⁺ + H₂O (4) Nếu 10,⁰ gam sucrose được tiêu thụ ở khoang A1. Thể tích không khí (chứa 20% O₂ về thể tích) cần sử dụng ở khoang B1 bằng bao nhiêu lit (làm tròn tới hàng phần mười) ?",
     "answer": "43.5",
     "tolerance": 0.1,
     "unit": "lít",
@@ -639,7 +639,7 @@
     "hints": [
       "Bảo toàn electron tổng quát: C₁₂H₂₂O₁₁ + 12O₂ → 12CO₂ + 11H₂O."
     ],
-    "solution": "Tổng hợp toàn chu trình, hệ VO²⁺/V³⁺/VO₂⁺ chỉ đóng vai trò trung gian truyền electron nên phản ứng tổng là:\nC₁₂H₂₂O₁₁ + 12O₂ → 12CO₂ + 11H₂O.\nn(sucrose) = 10,0 / 342 mol ⇒ n(O₂) = 12 × 10,0 / 342 = 0,35088 mol.\nV(không khí) = (0,35088 × 24,79) / 0,20 = 43,49 ≈ 43,5 lít.",
+    "solution": "Tổng hợp toàn chu trình, hệ VO²⁺/V³⁺/VO₂⁺ chỉ đóng vai trò trung gian truyền electron nên phản ứng tổng là:\nC₁₂H₂₂O₁₁ + 12O₂ → 12CO₂ + 11H₂O.\nn(sucrose) = 10,⁰ / 342 mol ⇒ n(O₂) = 12·10,⁰ / 342 = 0,35088 mol.\nV(không khí) = (0,35088 × 24,79) / 0,20 = 43,49 ≈ 43,5 lít.",
     "image": "images/b12_th27_sa5.webp"
   },
   {

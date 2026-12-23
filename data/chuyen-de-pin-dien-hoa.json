@@ -42,7 +42,7 @@
     "hints": [
       "Tính M(LiCoO<sub>2</sub>) ≈ 97,87 g/mol để kiểm tra số mũ 10<sup>3</sup> hay 10<sup>4</sup>."
     ],
-    "solution": "a) Đúng. b) Sai (đây là phản ứng sạc). c) Sai (q = (10/97,87)×96 485 ≈ <b>9858 C</b> &lt; 9,8×10<sup>4</sup> C). d) Đúng.",
+    "solution": "a) Đúng. b) Sai (đây là phản ứng sạc). c) Sai (q = (10/⁹⁷,87)×96 485 ≈ <b>9858 C</b> &lt; 9,8×10<sup>4</sup> C). d) Đúng.",
     "source": "Pin điện hóa đặc biệt (Phần 1)"
   },
   {
@@ -71,7 +71,7 @@
         "label": "c",
         "text": "Nếu có 10 g Al phản ứng hoàn toàn thì điện lượng chuyển qua dây dẫn vượt quá 10<sup>5</sup> C.",
         "ans": true,
-        "trap": "n<sub>e</sub> = 3×(10/27) = 1,111 mol ⇒ q = 107 206 C &gt; 10<sup>5</sup> C."
+        "trap": "n<sub>e</sub> = 3×(10/²⁷) = 1,111 mol ⇒ q = 107 206 C &gt; 10<sup>5</sup> C."
       },
       {
         "label": "d",
@@ -702,9 +702,9 @@
     ],
     "placeholder": "Nhập đáp số (giờ)...",
     "hints": [
-      "So sánh 2×n(Cd) = 2×(500/112,4) và n(NiO(OH)) = 1000/91,7 để tìm số mol e tối đa."
+      "So sánh 2×n(Cd) = 2×(500/112,4) và n(NiO(OH)) = 10⁰⁰/91,7 để tìm số mol e tối đa."
     ],
-    "solution": "n(Cd) = 500/112,4 = 4,448 mol ⇒ 2n(Cd) = 8,897 mol e.<br/>n(NiO(OH)) = 1000/91,7 = 10,905 mol e.<br/>⇒ n<sub>e</sub> = 8,897 mol ⇒ t = (8,897 × 96 485) / (30 × 3600) = 7,95 giờ ≈ <strong>8 giờ</strong>."
+    "solution": "n(Cd) = 500/112,4 = 4,448 mol ⇒ 2n(Cd) = 8,897 mol e.<br/>n(NiO(OH)) = 10⁰⁰/91,7 = 10,905 mol e.<br/>⇒ n<sub>e</sub> = 8,897 mol ⇒ t = (8,897 × 96 485) / (30 × 3600) = 7,95 giờ ≈ <strong>8 giờ</strong>."
   },
   {
     "id": "pin2_6",
@@ -1002,9 +1002,9 @@
     "statements": [
       {
         "label": "a",
-        "text": "Nếu phản ứng hoàn toàn, lượng Li dư sau phản ứng khoảng 10,7–10,9 mmol.",
+        "text": "Nếu phản ứng hoàn toàn, lượng Li dư sau phản ứng khoảng 10,⁷–10,⁹ mmol.",
         "ans": true,
-        "trap": "Đúng — n(Li) = 20,89 mmol, n(MnO<sub>2</sub>) = 10,01 mmol ⇒ Li dư ≈ 10,88 mmol."
+        "trap": "Đúng — n(Li) = 20,89 mmol, n(MnO<sub>2</sub>) = 10,⁰¹ mmol ⇒ Li dư ≈ 10,⁸⁸ mmol."
       },
       {
         "label": "b",
@@ -1217,7 +1217,7 @@
         "label": "c",
         "text": "Cell pin nặng 40 g (nhiệt dung 1 J/g·°C, hấp thụ 20% nhiệt) khi cháy 4 g EC thì nhiệt độ tăng thêm 250 °C.",
         "ans": true,
-        "trap": "Đúng — Q<sub>hấp thụ</sub> = (4/88)×1100×1000×0,20 = 10 000 J ⇒ ΔT = 10 000 / 40 = <strong>250 °C</strong>."
+        "trap": "Đúng — Q<sub>hấp thụ</sub> = (4/88)×1100·10⁰⁰×0,20 = 10 000 J ⇒ ΔT = 10 000 / 40 = <strong>250 °C</strong>."
       },
       {
         "label": "d",

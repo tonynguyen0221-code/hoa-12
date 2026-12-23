@@ -571,7 +571,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
-    "stem": "Trong công nghiệp, sản xuất nước Javel xảy ra qua hai giai đoạn chính sau:\n- Giai đoạn 1: điện phân dung dịch NaCl bão hòa không có màng ngăn điện cực:\n2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + Cl₂(g)\n- Giai đoạn 2: khí Cl₂ phản ứng với dung dịch NaOH tạo ra nước Javel:\nCl₂(g) + 2NaOH(aq) → NaCl(aq) + NaClO(aq) + H₂O(l) Một loại nước Javel (có khối lượng riêng 1,15 g/cm³) được bán trên thị trường với chai dung tích 1,0 L có nồng độ NaClO, NaCl và NaOH lần lượt là 10%; 8% và 0,8%. Để sản xuất 1000 chai nước Javel ở trên cần bao nhiêu kg dung dịch NaCl 18,5% (làm tròn kết đến hàng đơn vị)? Trang 4",
+    "stem": "Trong công nghiệp, sản xuất nước Javel xảy ra qua hai giai đoạn chính sau:\n- Giai đoạn 1: điện phân dung dịch NaCl bão hòa không có màng ngăn điện cực:\n2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + Cl₂(g)\n- Giai đoạn 2: khí Cl₂ phản ứng với dung dịch NaOH tạo ra nước Javel:\nCl₂(g) + 2NaOH(aq) → NaCl(aq) + NaClO(aq) + H₂O(l) Một loại nước Javel (có khối lượng riêng 1,15 g/cm³) được bán trên thị trường với chai dung tích 1,0 L có nồng độ NaClO, NaCl và NaOH lần lượt là 10%; 8% và 0,8%. Để sản xuất 10⁰⁰ chai nước Javel ở trên cần bao nhiêu kg dung dịch NaCl 18,5% (làm tròn kết đến hàng đơn vị)? Trang 4",
     "answer": "1058",
     "tolerance": 1,
     "unit": "kg",
@@ -579,9 +579,9 @@
       "Dùng bảo toàn nguyên tố Na: toàn bộ Na trong NaClO, NaCl và NaOH đều đi từ NaCl ban đầu!"
     ],
     "hints": [
-      "m(1000 chai) = 1150 kg ⇒ n(NaCl ban đầu) = n(NaClO) + n(NaCl dư) + n(NaOH dư)."
+      "m(10⁰⁰ chai) = 1150 kg ⇒ n(NaCl ban đầu) = n(NaClO) + n(NaCl dư) + n(NaOH dư)."
     ],
-    "solution": "m(1000 chai) = 1000 × 1,0 × 1,15 = 1150 kg.\nTheo bảo toàn Na: n(NaCl ban đầu) = 1150×0,10/74,5 + 1150×0,08/58,5 + 1150×0,008/40 = 1,5436 + 1,5726 + 0,2300 = 3,3463 kmol.\nm(dd NaCl 18,5%) = 3,3463 × 58,5 / 0,185 = 1058,15 ≈ 1058 kg."
+    "solution": "m(10⁰⁰ chai) = 10⁰⁰ × 1,0 × 1,15 = 1150 kg.\nTheo bảo toàn Na: n(NaCl ban đầu) = 1150×0,10/⁷⁴,5 + 1150×0,08/58,5 + 1150×0,008/40 = 1,5436 + 1,5726 + 0,2300 = 3,3463 kmol.\nm(dd NaCl 18,5%) = 3,3463 × 58,5 / 0,185 = 10⁵⁸,15 ≈ 10⁵⁸ kg."
   },
   {
     "id": "b12-th24-25",
@@ -652,7 +652,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
-    "stem": "Một nhà máy nhiệt điện khí có sản lượng điện 106 kWh/ngày (1 kWh = 3600 kJ) sử dụng khí thiên nhiên hóa lỏng LNG làm nhiên liệu đã giảm được x% khí thải CO₂ so với nhà máy nhiệt điện than (sử dụng than đá làm nhiên liệu) có cùng sản lượng điện. Biết rằng:\n- Khí thiên nhiên hóa lỏng LNG chứa 94% CH₄ và 6% C₂H₆ về thể tích. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 mol CH₄ là 890 kJ; 1 mol C₂H₆ là 1560 kJ và có 64% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn LNG được chuyển hóa thành điện năng.\n- Than đá chứa 78% carbon về khối lượng, còn lại là các tạp chất không chứa carbon. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 tấn than đá là 3.107 kJ và chỉ có 40% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn than đá được chuyển hóa thành điện năng. Tính giá trị của x (làm tròn đến hàng phần mười). Trang 5",
+    "stem": "Một nhà máy nhiệt điện khí có sản lượng điện 10⁶ kWh/ngày (1 kWh = 3600 kJ) sử dụng khí thiên nhiên hóa lỏng LNG làm nhiên liệu đã giảm được x% khí thải CO₂ so với nhà máy nhiệt điện than (sử dụng than đá làm nhiên liệu) có cùng sản lượng điện. Biết rằng:\n- Khí thiên nhiên hóa lỏng LNG chứa 94% CH₄ và 6% C₂H₆ về thể tích. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 mol CH₄ là 890 kJ; 1 mol C₂H₆ là 1560 kJ và có 64% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn LNG được chuyển hóa thành điện năng.\n- Than đá chứa 78% carbon về khối lượng, còn lại là các tạp chất không chứa carbon. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 tấn than đá là 3.107 kJ và chỉ có 40% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn than đá được chuyển hóa thành điện năng. Tính giá trị của x (làm tròn đến hàng phần mười). Trang 5",
     "answer": "67.1",
     "tolerance": 0.1,
     "unit": "%",

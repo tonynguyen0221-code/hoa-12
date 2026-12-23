@@ -133,7 +133,7 @@
     "level": "Cơ bản",
     "category": "calc",
     "source": "THPT Quế Võ số 3 – Bắc Ninh (Lần 1, 2025–2026)",
-    "stem": "<p>Nhiệt tạo thành chuẩn (Δ<sub>f</sub>H°<sub>298</sub>) của MgCO<sub>3</sub>(s), MgO(s) và CO<sub>2</sub>(g) lần lượt là −1096,0; −602,0 và −393,5 kJ·mol<sup>−1</sup>. Biến thiên enthalpy chuẩn của phản ứng MgCO<sub>3</sub>(s) → MgO(s) + CO<sub>2</sub>(g) là bao nhiêu?</p>",
+    "stem": "<p>Nhiệt tạo thành chuẩn (Δ<sub>f</sub>H°<sub>298</sub>) của MgCO<sub>3</sub>(s), MgO(s) và CO<sub>2</sub>(g) lần lượt là −10⁹⁶,0; −602,0 và −393,5 kJ·mol<sup>−1</sup>. Biến thiên enthalpy chuẩn của phản ứng MgCO<sub>3</sub>(s) → MgO(s) + CO<sub>2</sub>(g) là bao nhiêu?</p>",
     "options": [
       "A. −494,0 kJ.",
       "B. +494,0 kJ.",
@@ -144,7 +144,7 @@
     "hints": [
       "ΔrH° = ΣΔfH°(sp) − ΣΔfH°(cđ)."
     ],
-    "solution": "Δ<sub>r</sub>H°<sub>298</sub> = (−602,0 − 393,5) − (−1096,0) = <b>+100,5 kJ</b> → chọn <b>D</b>."
+    "solution": "Δ<sub>r</sub>H°<sub>298</sub> = (−602,0 − 393,5) − (−10⁹⁶,0) = <b>+100,5 kJ</b> → chọn <b>D</b>."
   },
   {
     "id": "qv3_q8",
@@ -154,7 +154,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "THPT Quế Võ số 3 – Bắc Ninh (Lần 1, 2025–2026)",
-    "stem": "Cho phản ứng thuận nghịch sau: H₂(g) + I₂ (g) ⇌ t ⇌ ° ⇌ 2HI(g). Ở trạng thái cân bằng, nồng độ (mol·L⁻¹) của H₂(g), I₂(g) và HI(g) được kí hiệu lần lượt là [H₂], [I₂] và [HI]. Biểu thức hằng số cân bằng Kc của phản ứng là",
+    "stem": "Cho phản ứng thuận nghịch sau: H₂(g) + I₂(g) —(t°)⇌ 2HI(g). Ở trạng thái cân bằng, nồng độ (mol·L⁻¹) của H₂(g), I₂(g) và HI(g) được kí hiệu lần lượt là [H₂], [I₂] và [HI]. Biểu thức hằng số cân bằng Kc của phản ứng là",
     "options": [
       "A. K<sub>C</sub> = [HI]<sup>2</sup> / ([H<sub>2</sub>][I<sub>2</sub>]).",
       "B. K<sub>C</sub> = [H<sub>2</sub>][I<sub>2</sub>] / [HI].",
@@ -645,6 +645,6 @@
     "hints": [
       "Lưu ý lượng hơi nước sinh ra ở phản ứng (2) được dùng luôn cho phản ứng (1)."
     ],
-    "solution": "n<sub>NH<sub>3</sub></sub> = 7,65 / 17 = 0,45 Mmol. Với H = 30% ⇒ n<sub>N<sub>2</sub></sub> = 0,45 / (2 × 0,3) = 0,75 Mmol; n<sub>H<sub>2</sub></sub> = 2,25 Mmol.<br>n<sub>O<sub>2</sub></sub> = 0,75 × 21,03 / 78,02 = 0,20216 Mmol.<br>n<sub>CH<sub>4</sub></sub> = 0,5·n<sub>O<sub>2</sub></sub> + n<sub>H<sub>2</sub></sub>/4 = 0,10108 + 0,5625 = 0,66358 Mmol (10,617 tấn).<br>n<sub>H<sub>2</sub>O thêm</sub> = n<sub>H<sub>2</sub></sub>/2 − n<sub>O<sub>2</sub></sub> = 1,125 − 0,20216 = 0,92284 Mmol (16,611 tấn).<br>Tổng khối lượng = 10,617 + 16,611 = <b>27,2 tấn</b>."
+    "solution": "n<sub>NH<sub>3</sub></sub> = 7,65 / 17 = 0,45 Mmol. Với H = 30% ⇒ n<sub>N<sub>2</sub></sub> = 0,45 / (2 × 0,3) = 0,75 Mmol; n<sub>H<sub>2</sub></sub> = 2,25 Mmol.<br>n<sub>O<sub>2</sub></sub> = 0,75 × 21,03 / 78,02 = 0,20216 Mmol.<br>n<sub>CH<sub>4</sub></sub> = 0,5·n<sub>O<sub>2</sub></sub> + n<sub>H<sub>2</sub></sub>/4 = 0,10¹⁰⁸ + 0,5625 = 0,66358 Mmol (10,617 tấn).<br>n<sub>H<sub>2</sub>O thêm</sub> = n<sub>H<sub>2</sub></sub>/2 − n<sub>O<sub>2</sub></sub> = 1,125 − 0,20216 = 0,92284 Mmol (16,611 tấn).<br>Tổng khối lượng = 10,617 + 16,611 = <b>27,2 tấn</b>."
   }
 ]

@@ -14,7 +14,7 @@
       "NaOH chỉ chiếm 95%"
     ],
     "hints": [
-      "n(NaOH) = n(KOH) = (200 × 199 / 1000) / 56 mol."
+      "n(NaOH) = n(KOH) = (200 × 199 / 10⁰⁰) / 56 mol."
     ],
     "solution": "n(NaOH) = 39,8 / 56 = 0,7107 mol ⇒ m<sub>NaOH nguyên chất</sub> = 28,43 g.<br/>m<sub>rắn</sub> = 28,43 / 0,95 = <b>29,9 g</b>.",
     "source": "Sở Bắc Ninh (Mã 104)"
@@ -73,8 +73,8 @@
     "options": [
       "A. 5,7 M",
       "B. 8,3 M",
-      "C. 10^−8,3 M",
-      "D. 10^−5,7 M"
+      "C. 10⁻⁸,3 M",
+      "D. 10⁻⁵,7 M"
     ],
     "answer": "D",
     "hints": [
@@ -615,7 +615,7 @@
     "hints": [
       "1 mol saccharose (342) thủy phân tạo 2 mol hexose (1 glucose + 1 fructose), mỗi mol hexose lên men tạo 2 mol C<sub>2</sub>H<sub>5</sub>OH."
     ],
-    "solution": "<div class=\"eq-box\">m<sub>rỉ đường</sub> = 3000 × 0,04 = 120 tấn = 120 000 kg<br>n<sub>hexose từ sac</sub> = (48 000 / 342) × 2 × 0,90 = 252,632 kmol<br>n<sub>hexose sẵn có</sub> = 18 000 / 180 = 100 kmol<br>m<sub>EtOH</sub> = (252,632 + 100) × 2 × 0,90 × 46 = 29 197,9 kg<br>V<sub>88°</sub> = 29 197,9 / (0,79 × 0,88 × 1000) = <strong>42,00 m³</strong></div>"
+    "solution": "<div class=\"eq-box\">m<sub>rỉ đường</sub> = 3000 × 0,04 = 120 tấn = 120 000 kg<br>n<sub>hexose từ sac</sub> = (48 000 / 342) × 2 × 0,90 = 252,632 kmol<br>n<sub>hexose sẵn có</sub> = 18 000 / 180 = 100 kmol<br>m<sub>EtOH</sub> = (252,632 + 100) × 2 × 0,90 × 46 = 29 197,9 kg<br>V<sub>88°</sub> = 29 197,9 / (0,79 × 0,88·10⁰⁰) = <strong>42,00 m³</strong></div>"
   },
   {
     "id": "bn104_p3c4",

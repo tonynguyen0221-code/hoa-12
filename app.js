@@ -125,13 +125,22 @@
       const parts = String(html).split(/(<[^>]+>)/g);
       for (let i = 0; i < parts.length; i += 2) {
         let t = parts[i];
-        if (!/[→⇌⇋⟶⇄]/.test(t)) continue;
-        // 1. Canonical —(condition)→ and —(condition)⇌ (supports 1 level of nested parens inside condition)
-        t = t.replace(/—\(((?:[^()]+|\([^()]*\))+)\)([→⇌])/g, (_, cond, arr) => makeChemArrow(cond, arr === '⇌'));
-        // 2. Trailing condition right after arrow: ⇌ (xt V₂O₅, 450–500 °C) or → (xt, t°)
-        t = t.replace(/([→⇌])\s*\(((?:xt|t°|nhiệt độ|H₂SO₄|H⁺|OH⁻|NaOH|enzyme|men|ánh sáng|as|Fe|Ni|Pt|Pd|V₂O₅|Al₂O₃|đp)[^()]{0,40})\)/gi, (_, arr, cond) => makeChemArrow(cond, arr === '⇌'));
-        // 3. Preceding condition right before arrow: (xt, t°) → or (H⁺, t°) ⇌
-        t = t.replace(/\(((?:xt|t°|nhiệt độ|H₂SO₄|H⁺|OH⁻|enzyme|men|ánh sáng|as|đp)[^()]{0,35})\)\s*([→⇌])/gi, (_, cond, arr) => makeChemArrow(cond, arr === '⇌'));
+        // Clean textbook thermodynamic subscripts: ΔfH°₂₉₈, ΔᵣH°₂₉₈, ΔᵣS°ₜ, ΔᵣH°ₜ, ΔᵣG°ₜ
+        if (t.includes('Δ')) {
+          t = t.replace(/Δ([rfᵣ])([HSG])°(₂₉₈|298|ₜ|_T)/g, (_, sub1, sym, sub2) => {
+            const s1 = sub1 === 'ᵣ' ? 'r' : sub1;
+            const s2 = (sub2 === 'ₜ' || sub2 === '_T') ? 'T' : '298';
+            return `Δ<sub>${s1}</sub>${sym}°<sub>${s2}</sub>`;
+          });
+        }
+        if (/[→⇌⇋⟶⇄]/.test(t)) {
+          // 1. Canonical —(condition)→ and —(condition)⇌ (supports 1 level of nested parens inside condition)
+          t = t.replace(/—\(((?:[^()]+|\([^()]*\))+)\)([→⇌])/g, (_, cond, arr) => makeChemArrow(cond, arr === '⇌'));
+          // 2. Trailing condition right after arrow: ⇌ (xt V₂O₅, 450–500 °C) or → (xt, t°)
+          t = t.replace(/([→⇌])\s*\(((?:xt|t°|nhiệt độ|H₂SO₄|H⁺|OH⁻|NaOH|enzyme|men|ánh sáng|as|Fe|Ni|Pt|Pd|V₂O₅|Al₂O₃|đp)[^()]{0,40})\)/gi, (_, arr, cond) => makeChemArrow(cond, arr === '⇌'));
+          // 3. Preceding condition right before arrow: (xt, t°) → or (H⁺, t°) ⇌
+          t = t.replace(/\(((?:xt|t°|nhiệt độ|H₂SO₄|H⁺|OH⁻|enzyme|men|ánh sáng|as|đp)[^()]{0,35})\)\s*([→⇌])/gi, (_, cond, arr) => makeChemArrow(cond, arr === '⇌'));
+        }
         parts[i] = t;
       }
       return parts.join('');

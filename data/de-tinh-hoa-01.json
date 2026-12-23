@@ -125,7 +125,7 @@
     "hints": [
       "Xác định 2 monomer: glutaric acid HOOC–(CH<sub>2</sub>)<sub>3</sub>–COOH (M = 132) và neopentyl glycol HO–CH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>–OH (M = 104)."
     ],
-    "solution": "Mắt xích X: –CO–(CH<sub>2</sub>)<sub>3</sub>–CO–O–CH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>–O– có M = 132 + 104 − 36 = 200.<br>Monomer có M lớn hơn là glutaric acid (M = 132).<br>m = 1000 × (132 / 200) / 0,8 = <b>825 kg</b>. Chọn <b>D</b>.",
+    "solution": "Mắt xích X: –CO–(CH<sub>2</sub>)<sub>3</sub>–CO–O–CH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>–O– có M = 132 + 104 − 36 = 200.<br>Monomer có M lớn hơn là glutaric acid (M = 132).<br>m = 10⁰⁰ × (132 / 200) / 0,8 = <b>825 kg</b>. Chọn <b>D</b>.",
     "image": "images/th1_q6.webp"
   },
   {
@@ -187,9 +187,9 @@
     ],
     "answer": "A",
     "hints": [
-      "Bảo toàn Ca: 10 CaCO<sub>3</sub> (1000) → 1 Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub> (1004)."
+      "Bảo toàn Ca: 10 CaCO<sub>3</sub> (10⁰⁰) → 1 Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub> (10⁰⁴)."
     ],
-    "solution": "m<sub>apatite</sub> = 10<sup>6</sup> × 75 g × 7% = 5,25 tấn.<br>m<sub>CaCO₃</sub> = 5,25 × (1000/1004) / 0,88 = 5,942 tấn ⇒ m<sub>đá vôi</sub> = 5,942 / 0,99 = 6,002 ≈ <b>6 tấn</b>. Chọn <b>A</b>."
+    "solution": "m<sub>apatite</sub> = 10<sup>6</sup> × 75 g × 7% = 5,25 tấn.<br>m<sub>CaCO₃</sub> = 5,25 × (10⁰⁰/10⁰⁴) / 0,88 = 5,942 tấn ⇒ m<sub>đá vôi</sub> = 5,942 / 0,99 = 6,002 ≈ <b>6 tấn</b>. Chọn <b>A</b>."
   },
   {
     "id": "th1_q10",
@@ -199,7 +199,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
-    "stem": "Một viên thuốc 1,00 g chứa morphine (M = 285,34), một hợp chất monobase có acid liên hợp có pKa = 8,21, ngoài ra còn có một lượng vật liệu trơ chưa biết. Để phân tích hàm lượng morphine trong viên thuốc, người ta hòa tan nó trong 50,0 mL dung dịch HCl 0,1000 M và acid chưa phản ứng trong dung dịch thu được được chuẩn độ ngược bằng NaOH 0,1000 M. Câu nào sau đây về thí nghiệm này là đúng? (I). Nếu viên thuốc chỉ chứa morphine, thì quá trình chuẩn độ sẽ cần 35,0 mL dung dịch NaOH để đạt đến điểm cuối. (II). Methyl đỏ, đổi màu từ đỏ sang vàng trong khoảng pH = 4,4 và pH = 6,2, sẽ là chất chỉ thị thích hợp cho quá trình chuẩn độ này.",
+    "stem": "Một viên thuốc 1,00 g chứa morphine (M = 285,34), một hợp chất monobase có acid liên hợp có pKa = 8,21, ngoài ra còn có một lượng vật liệu trơ chưa biết. Để phân tích hàm lượng morphine trong viên thuốc, người ta hòa tan nó trong 50,0 mL dung dịch HCl 0,10⁰⁰ M và acid chưa phản ứng trong dung dịch thu được được chuẩn độ ngược bằng NaOH 0,10⁰⁰ M. Câu nào sau đây về thí nghiệm này là đúng? (I). Nếu viên thuốc chỉ chứa morphine, thì quá trình chuẩn độ sẽ cần 35,0 mL dung dịch NaOH để đạt đến điểm cuối. (II). Methyl đỏ, đổi màu từ đỏ sang vàng trong khoảng pH = 4,4 và pH = 6,2, sẽ là chất chỉ thị thích hợp cho quá trình chuẩn độ này.",
     "options": [
       "A. Chỉ (I).",
       "B. Chỉ (II).",
@@ -585,7 +585,7 @@
     "hints": [
       "Kiểm tra từng phát biểu rồi CỘNG các số thứ tự đúng lại."
     ],
-    "solution": "• (1) <b>Đúng</b> (điện tích +1). • (2) Sai (dạng ion lưỡng cực, điện tích 0). • (3) <b>Đúng</b> (điện tích −1).<br>• (4) <b>Đúng</b> (A<sup>+</sup> về cực âm là Lys, B đứng yên là Gly, C<sup>−</sup> về cực dương là Glu).<br>• (5) <b>Đúng</b> (pI: Glu ≈ 3,2 < Gly ≈ 6,0 < Lys ≈ 9,7).<br>• (6) Sai (Arginine có tính base mạnh, pI ≈ 10,8 > 7 nên mang điện dương → về cực âm).<br>Tổng số thứ tự đúng = 1 + 3 + 4 + 5 = <b>13</b>.",
+    "solution": "• (1) <b>Đúng</b> (điện tích +1). • (2) Sai (dạng ion lưỡng cực, điện tích 0). • (3) <b>Đúng</b> (điện tích −1).<br>• (4) <b>Đúng</b> (A<sup>+</sup> về cực âm là Lys, B đứng yên là Gly, C<sup>−</sup> về cực dương là Glu).<br>• (5) <b>Đúng</b> (pI: Glu ≈ 3,2 < Gly ≈ 6,0 < Lys ≈ 9,7).<br>• (6) Sai (Arginine có tính base mạnh, pI ≈ 10,⁸ > 7 nên mang điện dương → về cực âm).<br>Tổng số thứ tự đúng = 1 + 3 + 4 + 5 = <b>13</b>.",
     "image": "images/th1_sa2.webp"
   },
   {
@@ -606,7 +606,7 @@
     "hints": [
       "Hiệu suất tổng = 0,8 × 0,8 × 0,96 = 0,6144."
     ],
-    "solution": "m<sub>Chlorpheniramine</sub> = 100 000 × 28 × 4 mg = 11,2 kg (M = 274,5).<br>M(4-chlorobenzylchloride, C<sub>7</sub>H<sub>6</sub>Cl<sub>2</sub>) = 161.<br>m = 11,2 × (161 / 274,5) / (0,8 × 0,8 × 0,96) = 10,69 ≈ <b>10,7 kg</b>.",
+    "solution": "m<sub>Chlorpheniramine</sub> = 100 000 × 28 × 4 mg = 11,2 kg (M = 274,5).<br>M(4-chlorobenzylchloride, C<sub>7</sub>H<sub>6</sub>Cl<sub>2</sub>) = 161.<br>m = 11,2 × (161 / 274,5) / (0,8 × 0,8 × 0,96) = 10,⁶⁹ ≈ <b>10,⁷ kg</b>.",
     "image": "images/th1_sa3.webp"
   },
   {
@@ -617,7 +617,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
-    "stem": "Dung dịch NaOH thường được pha để làm dung dịch base chuẩn cho các phép chuẩn độ acid base. Tuy nhiên nồng độ NaOH tính từ lượng cân thường không chính xác. Do vậy, sau khi pha xong, người ta thường xác định lại nồng độ NaOH (chuẩn hoá dung dịch NaOH) bằng các dung dịch chất chuẩn như dung dịch oxalic acid, potassium hydrogen phthalate,… Tiến hành chuẩn hoá dung dịch NaOH bằng dung dịch oxalic acid 0,0250 M. Để tiến hành phép chuẩn hoá, tiến hành thí nghiệm như sau:\n– Dùng pipet để lấy chính xác 10,00 mL dung dịch oxalic acid 0,0250 M vào bình tam giác. – Thêm vài giọt chỉ thị phù hợp. – Chuẩn độ bằng dung dịch NaOH cho đến khi dung dịch xuất hiện màu đặc trưng thì dừng. Cho hai chất chỉ thị trong bảng sau:\nChỉ thị pH đổi màu Màu dạng acid Màu dạng base Methyl da cam 4,4 Đỏ Vàng Phenolphthalein 9,0 Không màu Hồng Kết quả 03 lần chuẩn độ được đưa ra trong bảng sau:\nLần Lần 1 Lần 2 Lần 3 Thể tích dung dịch NaOH tiêu tốn (mL) 8,55 8,50 8,55 Coi sai số chuẩn độ không đáng kể. Cho các phát biểu sau:\n(1) Phản ứng chuẩn độ xảy ra như sau: H₂C₂O₄ + 2NaOH → Na₂C₂O₄ + 2H₂O\n(2) Khối lượng tinh thể H₂C₂O₄·2H₂O cần dùng để pha được 100,0 mL dung dịch oxalic acid 0,0250 M là 0,315 gam\n(3) Chất chỉ thị phù hợp là phenolphthalein.\n(4) Màu đặc trưng xuất hiện khi kết thúc chuẩn độ là màu vàng.\n(5) Nồng độ của NaOH trong dung dịch trên là 0,0586 M (làm tròn sau dấu phảy bốn chữ số) Liệt kê phát biểu đúng tăng dần?",
+    "stem": "Dung dịch NaOH thường được pha để làm dung dịch base chuẩn cho các phép chuẩn độ acid base. Tuy nhiên nồng độ NaOH tính từ lượng cân thường không chính xác. Do vậy, sau khi pha xong, người ta thường xác định lại nồng độ NaOH (chuẩn hoá dung dịch NaOH) bằng các dung dịch chất chuẩn như dung dịch oxalic acid, potassium hydrogen phthalate,… Tiến hành chuẩn hoá dung dịch NaOH bằng dung dịch oxalic acid 0,0250 M. Để tiến hành phép chuẩn hoá, tiến hành thí nghiệm như sau:\n– Dùng pipet để lấy chính xác 10,⁰⁰ mL dung dịch oxalic acid 0,0250 M vào bình tam giác. – Thêm vài giọt chỉ thị phù hợp. – Chuẩn độ bằng dung dịch NaOH cho đến khi dung dịch xuất hiện màu đặc trưng thì dừng. Cho hai chất chỉ thị trong bảng sau:\nChỉ thị pH đổi màu Màu dạng acid Màu dạng base Methyl da cam 4,4 Đỏ Vàng Phenolphthalein 9,0 Không màu Hồng Kết quả 03 lần chuẩn độ được đưa ra trong bảng sau:\nLần Lần 1 Lần 2 Lần 3 Thể tích dung dịch NaOH tiêu tốn (mL) 8,55 8,50 8,55 Coi sai số chuẩn độ không đáng kể. Cho các phát biểu sau:\n(1) Phản ứng chuẩn độ xảy ra như sau: H₂C₂O₄ + 2NaOH → Na₂C₂O₄ + 2H₂O\n(2) Khối lượng tinh thể H₂C₂O₄·2H₂O cần dùng để pha được 100,0 mL dung dịch oxalic acid 0,0250 M là 0,315 gam\n(3) Chất chỉ thị phù hợp là phenolphthalein.\n(4) Màu đặc trưng xuất hiện khi kết thúc chuẩn độ là màu vàng.\n(5) Nồng độ của NaOH trong dung dịch trên là 0,0586 M (làm tròn sau dấu phảy bốn chữ số) Liệt kê phát biểu đúng tăng dần?",
     "answer": "1235",
     "tolerance": 0,
     "unit": "",
@@ -647,7 +647,7 @@
     "hints": [
       "Quan sát đoạn lặp lại: 2 mắt xích buta-1,3-diene (X, M = 54) ứng với 1 mắt xích styrene (Y, M = 104)."
     ],
-    "solution": "Đơn vị lặp lại gồm 2 mắt xích buta-1,3-diene (X, M = 54) và 1 mắt xích styrene (Y, M = 104) ⇒ M<sub>đơn vị</sub> = 2×54 + 104 = 212.<br>m<sub>X</sub> = 1000 × (108 / 212) / 0,8 = 636,79 ≈ <b>637 kg</b>.",
+    "solution": "Đơn vị lặp lại gồm 2 mắt xích buta-1,3-diene (X, M = 54) và 1 mắt xích styrene (Y, M = 104) ⇒ M<sub>đơn vị</sub> = 2×54 + 104 = 212.<br>m<sub>X</sub> = 10⁰⁰ × (108 / 212) / 0,8 = 636,79 ≈ <b>637 kg</b>.",
     "image": "images/th1_sa5.webp"
   },
   {

@@ -285,7 +285,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
-    "stem": "Cho phương trình nhiệt hóa học của phản ứng tổng hợp NH₃ như sau:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g). ΔrH0₂₉₈ = a (kJ) Cho biết năng lượng liên kết của một số liên kết hóa học:\nLiên kết N≡N N-H H-H Năng lượng liên kết Eb (kJ/mol) 945 391 432 Giá trị của a là:",
+    "stem": "Cho phương trình nhiệt hóa học của phản ứng tổng hợp NH₃ như sau:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g). ΔᵣH°₂₉₈ = a (kJ) Cho biết năng lượng liên kết của một số liên kết hóa học:\nLiên kết N≡N N-H H-H Năng lượng liên kết Eb (kJ/mol) 945 391 432 Giá trị của a là:",
     "options": [
       "A. -105.",
       "B. +105.",
@@ -572,7 +572,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
-    "stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể. Trung bình 1 gam chất béo cung cấp 37,7 kJ. Mỗi ngày, một học sinh trung học phổ thông cần cung cấp 10000 kJ (trong đó năng lượng từ chất béo đóng góp 20%) thì học sinh đó phải ăn bao nhiêu gam chất béo phù hợp? (Kết quả làm tròn đến hàng đơn vị)",
+    "stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể. Trung bình 1 gam chất béo cung cấp 37,7 kJ. Mỗi ngày, một học sinh trung học phổ thông cần cung cấp 10⁰⁰⁰ kJ (trong đó năng lượng từ chất béo đóng góp 20%) thì học sinh đó phải ăn bao nhiêu gam chất béo phù hợp? (Kết quả làm tròn đến hàng đơn vị)",
     "answer": "53",
     "tolerance": 0,
     "unit": "gam",
@@ -580,9 +580,9 @@
       "Tính 20% của 10000 kJ rồi chia cho 37,7."
     ],
     "hints": [
-      "m = (10000 × 0,20) / 37,7."
+      "m = (10⁰⁰⁰ × 0,20) / 37,7."
     ],
-    "solution": "Năng lượng từ chất béo = 10000 × 0,20 = 2000 kJ ⇒ m = 2000 / 37,7 = 53,05 ≈ 53 gam."
+    "solution": "Năng lượng từ chất béo = 10⁰⁰⁰ × 0,20 = 2000 kJ ⇒ m = 2000 / 37,7 = 53,05 ≈ 53 gam."
   },
   {
     "id": "b12-nvt-25",
@@ -632,7 +632,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
-    "stem": "Khi bảo quản trong phòng thí nghiệm, muối Mohr FeSO₄·(NH₄)₂SO₄·6H₂O hút ẩm và bị oxi hóa một phần bởi O₂ trong không khí thành hỗn hợp X. Để xác định phần trăm khối lượng muối Mohr trong X, tiến hành thí nghiệm theo các bước sau:\nBước 1: Cân chính xác 3,0 gam X, rồi cho vào bình định mức 100 mL, cho nước cất vào, dùng đũa thủy tinh khuấy cho tan hết. Thêm nước cất vào bình định mức đến vạch, lắc đều, thu được 100 mL dung dịch Y.\nBước 2: Lấy 10,00 mL dung dịch Y cho vào bình tam giác, thêm 5 mL sulfuric acid nồng độ 1M. Tiến hành chuẩn độ bằng dung dịch KMnO₄ 0,015M đến khi dung dịch chuyển từ không màu sang màu tím nhạt bền trong 20 giây (đây là điểm tương đương của phép chuẩn độ). Lặp lại thí nghiệm chuẩn độ thêm 2 lần nữa. Kết quả thể tích dung dịch KMnO₄ 0,015M được ghi trong bảng sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 V(KMnO₄) (mL) 9,4 9,2 9,3 Phần trăm khối lượng của muối Mohr trong X là a%. Giá trị của a là bao nhiêu? (làm tròn đến hàng phần mười)",
+    "stem": "Khi bảo quản trong phòng thí nghiệm, muối Mohr FeSO₄·(NH₄)₂SO₄·6H₂O hút ẩm và bị oxi hóa một phần bởi O₂ trong không khí thành hỗn hợp X. Để xác định phần trăm khối lượng muối Mohr trong X, tiến hành thí nghiệm theo các bước sau:\nBước 1: Cân chính xác 3,0 gam X, rồi cho vào bình định mức 100 mL, cho nước cất vào, dùng đũa thủy tinh khuấy cho tan hết. Thêm nước cất vào bình định mức đến vạch, lắc đều, thu được 100 mL dung dịch Y.\nBước 2: Lấy 10,⁰⁰ mL dung dịch Y cho vào bình tam giác, thêm 5 mL sulfuric acid nồng độ 1M. Tiến hành chuẩn độ bằng dung dịch KMnO₄ 0,015M đến khi dung dịch chuyển từ không màu sang màu tím nhạt bền trong 20 giây (đây là điểm tương đương của phép chuẩn độ). Lặp lại thí nghiệm chuẩn độ thêm 2 lần nữa. Kết quả thể tích dung dịch KMnO₄ 0,015M được ghi trong bảng sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 V(KMnO₄) (mL) 9,4 9,2 9,3 Phần trăm khối lượng của muối Mohr trong X là a%. Giá trị của a là bao nhiêu? (làm tròn đến hàng phần mười)",
     "answer": "91.1",
     "tolerance": 0.1,
     "unit": "%",

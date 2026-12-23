@@ -138,9 +138,9 @@
       "Nhớ chia cho hiệu suất H = 0,45 khi tính khối lượng chất đầu!"
     ],
     "hints": [
-      "m(C<sub>2</sub>H<sub>5</sub>OH) = 1000 × 0,40 × 0,8 = 320 g."
+      "m(C<sub>2</sub>H<sub>5</sub>OH) = 10⁰⁰ × 0,40 × 0,8 = 320 g."
     ],
-    "solution": "V<sub>ethanol</sub> = 1000 × 0,40 = 400 mL ⇒ m<sub>ethanol</sub> = 400 × 0,8 = 320 g ⇒ n<sub>ethanol</sub> = 320 / 46 = 6,9565 mol.<br/>n<sub>glucose (lt)</sub> = n<sub>ethanol</sub> / 2 = 3,4783 mol.<br/>m<sub>glucose</sub> = (3,4783 × 180) / 0,45 = <b>1391,3 g ≈ 1391 gam</b> ⇒ chọn <b>B</b>.",
+    "solution": "V<sub>ethanol</sub> = 10⁰⁰ × 0,40 = 400 mL ⇒ m<sub>ethanol</sub> = 400 × 0,8 = 320 g ⇒ n<sub>ethanol</sub> = 320 / 46 = 6,9565 mol.<br/>n<sub>glucose (lt)</sub> = n<sub>ethanol</sub> / 2 = 3,4783 mol.<br/>m<sub>glucose</sub> = (3,4783 × 180) / 0,45 = <b>1391,3 g ≈ 1391 gam</b> ⇒ chọn <b>B</b>.",
     "source": "Chuyên Hạ Long (0304)"
   },
   {
@@ -822,13 +822,13 @@
     "type": "tf",
     "level": "VD",
     "category": "vdc",
-    "stem": "<p>Benzocain là chất gây tê cục bộ. Nó là thành phần hoạt chất trong nhiều loại thuốc mỡ gây tê không kê đơn như các sản phẩm trị loét miệng thương hiệu Orajel. Benzocain được tổng hợp từ nguyên liệu ban đầu là toluidin (H<sub>2</sub>N–C<sub>6</sub>H<sub>4</sub>–CH<sub>3</sub>) qua nhiều phản ứng, đơn giản hoá quá trình theo sơ đồ sau:</p><div class=\"img-box\"><img src=\"images/hlbn_p4_img3.webp\" alt=\"Sơ đồ tổng hợp benzocain từ p-toluidin\"/></div><p>Một nhóm nghiên cứu thực hiện quy trình này trong phòng thí nghiệm. Từ <strong>10,7 gam</strong> p-toluidin, sau khi thực hiện các phản ứng, hiệu suất phản ứng của cả quá trình là h (%), thu được <strong>11,1375 gam</strong> benzocain.</p>",
+    "stem": "<p>Benzocain là chất gây tê cục bộ. Nó là thành phần hoạt chất trong nhiều loại thuốc mỡ gây tê không kê đơn như các sản phẩm trị loét miệng thương hiệu Orajel. Benzocain được tổng hợp từ nguyên liệu ban đầu là toluidin (H<sub>2</sub>N–C<sub>6</sub>H<sub>4</sub>–CH<sub>3</sub>) qua nhiều phản ứng, đơn giản hoá quá trình theo sơ đồ sau:</p><div class=\"img-box\"><img src=\"images/hlbn_p4_img3.webp\" alt=\"Sơ đồ tổng hợp benzocain từ p-toluidin\"/></div><p>Một nhóm nghiên cứu thực hiện quy trình này trong phòng thí nghiệm. Từ <strong>10,⁷ gam</strong> p-toluidin, sau khi thực hiện các phản ứng, hiệu suất phản ứng của cả quá trình là h (%), thu được <strong>11,1375 gam</strong> benzocain.</p>",
     "statements": [
       {
         "label": "a",
         "text": "Giá trị của h là 66,7% (kết quả làm tròn đến hàng phần mười).",
         "ans": false,
-        "trap": "n<sub>p-toluidin</sub> = 10,7/107 = 0,10 mol ⇒ m<sub>benzocain (lt)</sub> = 0,10 × 165 = 16,5 g ⇒ h = 11,1375 / 16,5 = <b>67,5%</b> ≠ 66,7%."
+        "trap": "n<sub>p-toluidin</sub> = 10,⁷/107 = 0,10 mol ⇒ m<sub>benzocain (lt)</sub> = 0,10 × 165 = 16,5 g ⇒ h = 11,1375 / 16,5 = <b>67,5%</b> ≠ 66,7%."
       },
       {
         "label": "b",
@@ -1314,7 +1314,7 @@
     "hints": [
       "CTPT chất béo: (C<sub>17</sub>H<sub>31</sub>COO)<sub>2</sub>(C<sub>17</sub>H<sub>33</sub>COO)C<sub>3</sub>H<sub>5</sub> có M = 880 g/mol."
     ],
-    "solution": "1 g dầu có 0,88 g chất béo (M = 880 g/mol) ⇒ n<sub>chất béo</sub> = 0,88 / 880 = 0,001 mol.<br/>n<sub>KOH</sub> = 3 × n<sub>chất béo</sub> = 0,003 mol.<br/>⇒ Chỉ số ester = 0,003 × 56 × 1000 = <b>168</b>.",
+    "solution": "1 g dầu có 0,88 g chất béo (M = 880 g/mol) ⇒ n<sub>chất béo</sub> = 0,88 / 880 = 0,001 mol.<br/>n<sub>KOH</sub> = 3 × n<sub>chất béo</sub> = 0,003 mol.<br/>⇒ Chỉ số ester = 0,003 × 56·10⁰⁰ = <b>168</b>.",
     "source": "Chuyên Hạ Long (0304)"
   },
   {
@@ -1390,7 +1390,7 @@
     "type": "sa",
     "level": "VDC",
     "category": "vdc",
-    "stem": "Gương chiếu hậu ô tô, gương cầu lồi kích thước 16×26 cm. Để tráng một số lượng gương soi có diện tích bề mặt như trên với độ dày 0,1 µm người ta đun nóng dung dịch chứa 26,77 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,49 g/cm3, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được khoảng bao nhiêu? (Kết quả làm tròn đến hàng đơn vị) CỤM TRƯỜNG THPT NĂM HỌC 2026 - 2027 Ngày: 24/10/2026 MÔN: Hóa học\n-------------------- Thời gian làm bài: 50 phút (Đề thi có 04 trang) (không kể thời gian phát đề) Họ và tên: .............................................................. Số báo danh: ........ Mã đề 3001 Cho nguyên tử khối của nguyên tố: H=1; C=12; N =14; O=16; P =31; K = 39;",
+    "stem": "Gương chiếu hậu ô tô, gương cầu lồi kích thước 16×26 cm. Để tráng một số lượng gương soi có diện tích bề mặt như trên với độ dày 0,1 µm người ta đun nóng dung dịch chứa 26,77 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver là 10,⁴⁹ g/cm3, hiệu suất phản ứng tráng gương là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được khoảng bao nhiêu? (Kết quả làm tròn đến hàng đơn vị) CỤM TRƯỜNG THPT NĂM HỌC 2026 - 2027 Ngày: 24/10/2026 MÔN: Hóa học\n-------------------- Thời gian làm bài: 50 phút (Đề thi có 04 trang) (không kể thời gian phát đề) Họ và tên: .............................................................. Số báo danh: ........ Mã đề 3001 Cho nguyên tử khối của nguyên tố: H=1; C=12; N =14; O=16; P =31; K = 39;",
     "answer": "589",
     "accept": [
       "589"
@@ -1400,9 +1400,9 @@
       "Đổi 0,1 µm = 0,1 × 10<sup>−4</sup> cm = 10<sup>−5</sup> cm."
     ],
     "hints": [
-      "m<sub>Ag / 1 gương</sub> = (16 × 26) × 10<sup>−5</sup> × 10,49 = 0,0436384 g."
+      "m<sub>Ag / 1 gương</sub> = (16 × 26) × 10<sup>−5</sup> × 10,⁴⁹ = 0,0436384 g."
     ],
-    "solution": "– Khối lượng Ag cho 1 gương: m<sub>1</sub> = 16 × 26 × 10<sup>−5</sup> × 10,49 = 0,0436384 g.<br/>– n<sub>glucose</sub> = 26,77 / 180 = 0,14872 mol ⇒ m<sub>Ag (tt)</sub> = 2 × 0,14872 × 0,80 × 108 = 25,6992 g.<br/>– Số gương: N = 25,6992 / 0,0436384 = 588,91 ≈ <b>589</b>.",
+    "solution": "– Khối lượng Ag cho 1 gương: m<sub>1</sub> = 16 × 26 × 10<sup>−5</sup> × 10,⁴⁹ = 0,0436384 g.<br/>– n<sub>glucose</sub> = 26,77 / 180 = 0,14872 mol ⇒ m<sub>Ag (tt)</sub> = 2 × 0,14872 × 0,80 × 108 = 25,6992 g.<br/>– Số gương: N = 25,6992 / 0,0436384 = 588,91 ≈ <b>589</b>.",
     "source": "Chuyên Hạ Long (0304)"
   }
 ]
