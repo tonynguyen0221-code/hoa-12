@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 2787,
-  "totalImages": 441,
+  "totalQuestions": 3321,
+  "totalImages": 545,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -2090,12 +2090,14 @@
       "id": "lt-do-tan-muoi-ngam-nuoc",
       "title": "Bài Toán Độ Tan – Muối Ngậm Nước (Trắc Nghiệm)",
       "group": "Chuyên đề nâng cao",
-      "count": 12,
+      "count": 20,
       "byType": {
+        "sa": 8,
         "mcq": 12
       },
       "byLevel": {
-        "Vận dụng": 6,
+        "Cơ bản": 5,
+        "Vận dụng": 9,
         "VDC": 6
       },
       "grades": [
@@ -2105,7 +2107,7 @@
         "Độ tan & Muối ngậm nước"
       ],
       "path": "data/lt-do-tan-muoi-ngam-nuoc.json",
-      "sizeKB": 17.9
+      "sizeKB": 24.6
     },
     {
       "id": "lt-phuc-chat",
@@ -2267,7 +2269,241 @@
       ],
       "path": "data/ds-dai-cuong-kl-01-02.json",
       "sizeKB": 101.4
+    },
+    {
+      "id": "sa-huu-co-05",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 05",
+      "group": "Chuyên đề nâng cao",
+      "count": 65,
+      "path": "data/sa-huu-co-05.json",
+      "byType": {
+        "sa": 65
+      },
+      "byLevel": {
+        "Cơ bản": 41,
+        "Vận dụng": 22,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Ester – Lipid"
+      ],
+      "sizeKB": 62.4
+    },
+    {
+      "id": "sa-huu-co-06",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 06",
+      "group": "Chuyên đề nâng cao",
+      "count": 63,
+      "path": "data/sa-huu-co-06.json",
+      "byType": {
+        "sa": 63
+      },
+      "byLevel": {
+        "Cơ bản": 45,
+        "Vận dụng": 17,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Ester – Lipid"
+      ],
+      "sizeKB": 61.4
+    },
+    {
+      "id": "sa-huu-co-07",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 07",
+      "group": "Chuyên đề nâng cao",
+      "count": 58,
+      "path": "data/sa-huu-co-07.json",
+      "byType": {
+        "sa": 58
+      },
+      "byLevel": {
+        "Cơ bản": 39,
+        "Vận dụng": 19
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 62.9
+    },
+    {
+      "id": "sa-huu-co-08",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 08",
+      "group": "Chuyên đề nâng cao",
+      "count": 66,
+      "path": "data/sa-huu-co-08.json",
+      "byType": {
+        "sa": 66
+      },
+      "byLevel": {
+        "Cơ bản": 53,
+        "Vận dụng": 12,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 66.7
+    },
+    {
+      "id": "sa-huu-co-09",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 09",
+      "group": "Chuyên đề nâng cao",
+      "count": 52,
+      "path": "data/sa-huu-co-09.json",
+      "byType": {
+        "sa": 52
+      },
+      "byLevel": {
+        "Vận dụng": 9,
+        "Cơ bản": 43
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 55.5
+    },
+    {
+      "id": "sa-huu-co-10",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 10",
+      "group": "Chuyên đề nâng cao",
+      "count": 56,
+      "path": "data/sa-huu-co-10.json",
+      "byType": {
+        "sa": 56
+      },
+      "byLevel": {
+        "Cơ bản": 44,
+        "Vận dụng": 12
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 68.2
+    },
+    {
+      "id": "lt-chuyen-biet-klct-phuc-chat-01",
+      "title": "68 Câu Lý Thuyết Chuyên Biệt KLCT – Phức Chất — Số 01",
+      "group": "Lý thuyết cơ bản",
+      "count": 65,
+      "path": "data/lt-chuyen-biet-klct-phuc-chat-01.json",
+      "byType": {
+        "mcq": 48,
+        "tf": 7,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 61,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
+      ],
+      "sizeKB": 87.1
+    },
+    {
+      "id": "lt-chuyen-biet-klct-phuc-chat-02",
+      "title": "68 Câu Lý Thuyết Chuyên Biệt KLCT – Phức Chất — Số 02",
+      "group": "Lý thuyết cơ bản",
+      "count": 55,
+      "path": "data/lt-chuyen-biet-klct-phuc-chat-02.json",
+      "byType": {
+        "mcq": 37,
+        "tf": 8,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 46,
+        "Vận dụng": 9
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
+      ],
+      "sizeKB": 83.4
+    },
+    {
+      "id": "ds-klct-phuc-chat-01",
+      "title": "Bài Tập Đúng Sai Về KLCT Và Phức Chất",
+      "group": "Chuyên đề nâng cao",
+      "count": 29,
+      "path": "data/ds-klct-phuc-chat-01.json",
+      "byType": {
+        "tf": 29
+      },
+      "byLevel": {
+        "Cơ bản": 26,
+        "Vận dụng": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
+      ],
+      "sizeKB": 59.5
+    },
+    {
+      "id": "sa-chuan-do-sat-ii-01",
+      "title": "Bài Toán Chuẩn Độ Sắt(II) — Bổ Sung 01",
+      "group": "Chuyên đề nâng cao",
+      "count": 17,
+      "path": "data/sa-chuan-do-sat-ii-01.json",
+      "byType": {
+        "sa": 17
+      },
+      "byLevel": {
+        "Cơ bản": 5,
+        "Vận dụng": 11,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
+      ],
+      "sizeKB": 21.9
     }
   ],
-  "totalBanks": 78
+  "totalBanks": 88
 }

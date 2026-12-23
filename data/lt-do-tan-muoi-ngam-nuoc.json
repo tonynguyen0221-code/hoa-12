@@ -1,5 +1,149 @@
 [
   {
+    "id": "dt1_sa1",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "level": "Cơ bản",
+    "stem": "Ở 20°C hòa tan 7,18 gam muối ăn vào 20 gam nước thì thu được dung dịch bão hòa. Tính độ tan của muối ăn (g/100 g nước) ở nhiệt độ đó.",
+    "answer": "35.9",
+    "tolerance": 0.1,
+    "unit": "g",
+    "hints": [
+      "Áp dụng công thức độ tan S = (m chất tan / m nước) × 100."
+    ],
+    "solution": "S = (7,18 / 20) × 100 = <b>35,9</b> g/100 g H<sub>2</sub>O.",
+    "traps": [
+      "Nhầm mẫu số là khối lượng dung dịch (27,18 g) thay vì khối lượng nước (20 g)."
+    ]
+  },
+  {
+    "id": "dt1_sa2",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "level": "Cơ bản",
+    "stem": "Dung dịch bão hòa NaNO<sub>3</sub> ở 10°C có nồng độ 44,44%. Tính độ tan của NaNO<sub>3</sub> (g/100 g nước) ở 10°C (làm tròn đến hàng đơn vị).",
+    "answer": "80",
+    "tolerance": 0.2,
+    "unit": "g",
+    "hints": [
+      "Dùng công thức liên hệ S = 100 × C% / (100 – C%)."
+    ],
+    "solution": "S = 100 × 44,44 / (100 – 44,44) = 79,99 ≈ <b>80</b> g/100 g H<sub>2</sub>O.",
+    "traps": [
+      "Quên trừ C% ở mẫu số khi chuyển từ C% sang độ tan S."
+    ]
+  },
+  {
+    "id": "dt1_sa3",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "level": "Cơ bản",
+    "stem": "Ở 20°C, hòa tan 80 gam KNO<sub>3</sub> vào 190 g nước thì được dung dịch bão hòa. Độ tan của KNO<sub>3</sub> (g/100 g nước) ở 20°C là bao nhiêu (làm tròn đến hàng phần mười)?",
+    "answer": "42.1",
+    "tolerance": 0.1,
+    "unit": "g",
+    "hints": [
+      "S = (m KNO₃ / m H₂O) × 100."
+    ],
+    "solution": "S = (80 / 190) × 100 = 42,11 ≈ <b>42,1</b> g/100 g H<sub>2</sub>O.",
+    "traps": [
+      "Lấy nhầm tổng khối lượng dung dịch 270 g ở mẫu số."
+    ]
+  },
+  {
+    "id": "dt1_sa4",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "level": "Cơ bản",
+    "stem": "Độ tan của muối CuSO<sub>4</sub> ở 25°C là 40 gam. Tính số gam CuSO<sub>4</sub> có trong 280 gam dung dịch CuSO<sub>4</sub> bão hòa ở nhiệt độ trên.",
+    "answer": "80",
+    "tolerance": 0.1,
+    "unit": "g",
+    "hints": [
+      "Trong (100 + S) gam dung dịch bão hòa có S gam chất tan."
+    ],
+    "solution": "m<sub>CuSO<sub>4</sub></sub> = 280 × 40 / (100 + 40) = <b>80</b> g.",
+    "traps": [
+      "Nhân trực tiếp 280 × 40% mà quên chia cho (100 + 40)."
+    ]
+  },
+  {
+    "id": "dt1_sa5",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "level": "Cơ bản",
+    "stem": "Độ tan của muối KCl ở 100°C là 40 gam. Nồng độ phần trăm (%) của dung dịch KCl bão hòa ở nhiệt độ này là bao nhiêu (làm tròn đến hàng phần mười)?",
+    "answer": "28.6",
+    "tolerance": 0.1,
+    "unit": "%",
+    "hints": [
+      "C% = [S / (100 + S)] × 100%."
+    ],
+    "solution": "C% = [40 / (100 + 40)] × 100% = 28,57% ≈ <b>28,6%</b>.",
+    "traps": [
+      "Nhầm độ tan 40 g với nồng độ 40%."
+    ]
+  },
+  {
+    "id": "dt1_sa7",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "level": "Vận dụng",
+    "stem": "Ở 12°C có 1335 g dung dịch CuSO<sub>4</sub> bão hòa. Đun nóng dung dịch lên đến 90°C. Hỏi phải thêm vào dung dịch bao nhiêu gam CuSO<sub>4</sub> để được dung dịch bão hòa ở nhiệt độ này? Biết độ tan của CuSO<sub>4</sub> ở 12°C là 33,5 g và ở 90°C là 80 g.",
+    "answer": "465",
+    "tolerance": 0.5,
+    "unit": "g",
+    "hints": [
+      "Tính khối lượng nước không đổi trong 1335 g dung dịch bão hòa ở 12°C, rồi tính lượng CuSO₄ hòa tan thêm khi lên 90°C."
+    ],
+    "solution": "Trong 1335 g dd bão hòa ở 12°C: m<sub>H<sub>2</sub>O</sub> = 1335 × 100 / 133,5 = 1000 g; m<sub>CuSO<sub>4</sub></sub> = 335 g. Ở 90°C, 1000 g nước hòa tan tối đa 800 g CuSO<sub>4</sub> ⇒ cần thêm 800 – 335 = <b>465</b> g.",
+    "traps": [
+      "Tính sai khối lượng nước trong dung dịch ban đầu."
+    ]
+  },
+  {
+    "id": "dt1_sa8",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "level": "Vận dụng",
+    "stem": "Độ tan của CuSO<sub>4</sub> ở 85°C và 12°C lần lượt là 87,7 g và 35,5 g. Khi làm lạnh 1877 gam dung dịch bão hòa CuSO<sub>4</sub> từ 85°C xuống 12°C thì có bao nhiêu gam tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O tách ra khỏi dung dịch (làm tròn đến hàng phần mười)?",
+    "answer": "1019.1",
+    "tolerance": 0.5,
+    "unit": "g",
+    "hints": [
+      "Đặt số mol tinh thể CuSO₄·5H₂O tách ra là x mol (chứa 160x g CuSO₄ và 90x g H₂O), lập tỉ lệ độ tan ở 12°C cho phần dung dịch còn lại."
+    ],
+    "solution": "Trong 1877 g dd bão hòa ở 85°C: m<sub>H<sub>2</sub>O</sub> = 1000 g; m<sub>CuSO<sub>4</sub></sub> = 877 g. Gọi n<sub>CuSO<sub>4</sub>·5H<sub>2</sub>O</sub> = x mol: (877 – 160x) / (1000 – 90x) = 35,5 / 100 ⇒ 12 805x = 52 200 ⇒ x = 4,07653 mol ⇒ m = 4,07653 × 250 = 1019,13 g ≈ <b>1019,1</b> g.",
+    "traps": [
+      "Quên trừ đi khối lượng nước kết tinh (90x) trong dung dịch còn lại."
+    ]
+  },
+  {
+    "id": "dt1_sa9",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Độ tan & Muối ngậm nước",
+    "level": "Vận dụng",
+    "stem": "Xác định khối lượng (gam) tinh thể MgSO<sub>4</sub>·6H<sub>2</sub>O tách khỏi dung dịch khi hạ nhiệt độ 1642 gam dung dịch bão hòa MgSO<sub>4</sub> ở 80°C xuống 20°C (làm tròn đến hàng phần mười). Biết độ tan của MgSO<sub>4</sub> ở 80°C là 64,2 gam và ở 20°C là 44,5 gam.",
+    "answer": "624.4",
+    "tolerance": 0.5,
+    "unit": "g",
+    "hints": [
+      "Đặt số mol MgSO₄·6H₂O tách ra là x mol (M = 228, gồm 120x g MgSO₄ và 108x g H₂O), lập phương trình độ tan ở 20°C."
+    ],
+    "solution": "Trong 1642 g dd bão hòa ở 80°C: m<sub>H<sub>2</sub>O</sub> = 1000 g; m<sub>MgSO<sub>4</sub></sub> = 642 g. Gọi n<sub>MgSO<sub>4</sub>·6H<sub>2</sub>O</sub> = x mol: (642 – 120x) / (1000 – 108x) = 44,5 / 100 ⇒ 7194x = 19 700 ⇒ x = 2,73839 mol ⇒ m = 2,73839 × 228 = 624,35 g ≈ <b>624,4</b> g.",
+    "traps": [
+      "Nhầm công thức MgSO₄·7H₂O (M = 246) thay vì MgSO₄·6H₂O (M = 228)."
+    ]
+  },
+  {
     "id": "dt1_q1",
     "grade": "12",
     "chapter": "Độ tan & Muối ngậm nước",

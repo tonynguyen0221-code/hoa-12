@@ -1,0 +1,1193 @@
+[
+  {
+    "id": "dskp_q1",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Theo IUPAC, nguyên tố chuyển tiếp là những nguyên tố có phân lớp d chưa được xếp (hoặc điền) đầy electron ở trạng thái nguyên tử hoặc ở trạng thái ion. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Calcium không phải là nguyên tố chuyển tiếp do không có phân lớp d trong cấu hình electron của nguyên tử.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Nguyên tố có Z =30 là nguyên tố chuyển tiếp.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Nguyên tố có Z =29 không phải là nguyên tố chuyển tiếp.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Nguyên tố chuyển tiếp có tính kim loại nên còn được gọi là nguyên tố kim loại chuyển tiếp.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai (Zn Z=30 có 3d<sup>10</sup> đầy ở cả nguyên tử và Zn<sup>2+</sup>); c) Sai (Cu<sup>2+</sup> có 3d<sup>9</sup> chưa đầy nên Cu là KLCT); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q2",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Từ kết quả phân tích phổ phát xạ nguyên tử của chromium (Z = 24) dẫn đến nhận định rằng nguyên từ này phải có 6 electron độc thân. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu nguyên tử chromium có 6 electron độc thân thì nguyên tử này chứa 6 ô orbital nguyên từ mà trong mỗi ô này chỉ có 1 electron.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Theo các quy ước về viết cấu hình electron thì cấu hình electron của nguyên tử chromium là. [Ar]3d34s14p1.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Cấu hình electron của nguyên tử là [Ar]3 d5 4 s1 sẽ phù hợp với nhận định từ phổ phát xạ của nguyên tử chromium.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Cấu hình electron của nguyên tử phải luôn phù hợp với các quy ước về viết cấu hình electron.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai (quy ước điền đầy 4s trước cho [Ar]3d<sup>4</sup>4s<sup>2</sup>); c) Đúng; d) Sai (có ngoại lệ bán bão hòa/bão hòa như Cr, Cu).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q3",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Những đặc điểm nào sau đây là của nguyên tố kim loại chuyển tiếp dãy thứ nhất?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Có các electron hoá trị phân bố cả trên phân lớp 3d và phân lớp 4s.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Từ 21Sc, đến 29Cu , số electron trong phân lớp d có xu hướng tăng dần (trừ trường hợp ngoại lệ).",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Thể hiện nhiều số oxi hoá dương hoặc âm trong các hợp chất.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Tạo nên nhiều cation và anion có điện tích khác nhau.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Đúng; c) Sai (chỉ có số oxi hóa dương); d) Sai (chỉ tạo cation đơn nguyên tử, không tạo anion đơn nguyên tử).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q4",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Hoà tan 0,422g mẫu khoáng vật của sắt trong dung dịch sulfuric acid dư, sao cho tất cả lượng sắt có trong quặng đều chuyển thành Fe<sup>2+</sup>, thu được dung dịch A. Chuẩn độ Fe<sup>2+</sup> trong dung dịch A bằng chất chuẩn là dung dịch thuốc tím KMnO<sub>4</sub> 0,040M. Khi đã sử dụng 23,50mL thì phản ứng vừa qua điểm tương đương. Mỗi phát biểu dưới đây là đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu chỉ có Fe<sup>2+</sup> trong dung dịch A tác dụng được với thuốc tím thì việc chuẩn độ dung dịch A sẽ giúp xác định được lượng nguyên tố sắt trong mẫu khoáng vật. Từ đó tính được % (theo khối lượng) của nguyên tố sắt có trong mẫu khoáng vật là 60,26 %.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Trong quá trình chuẩn độ trên, cần nhỏ từ từ dung dịch thuốc tím từ burette vào bình tam giác chứa dung dịch A.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Cần thêm chất chỉ thị phù hợp vào bình tam giác chứa dung dịch A để xác định được thời điểm kết thúc quá trình chuẩn độ.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Cần lặp lại thí nghiệm chuẩn độ 2 lần để bảo đảm tính chính xác của kết quả.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (n<sub>Fe</sub> = 5×0,0235×0,04 = 4,7×10<sup>–3</sup> mol ⇒ %Fe = 62,37% ≠ 60,26%); b) Đúng; c) Sai (KMnO<sub>4</sub> tự làm chất chỉ thị); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "dskp_q6",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Tiến hành các thí nghiệm xác định hàm lượng iron (II) sulfate bằng phương pháp chuẩn độ thuốc tím trong môi trường sulfuric acid loãng, dư. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thuốc tím phải cho vào burette, không được cho vào bình tam giác",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Cần sử dụng chất chỉ thị để nhận biết điểm kết thúc chuẩn độ",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Iron (II) sulfate là chất khử, thuốc tím là chất oxi hóa.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Phải đun nóng dung dịch trong bình tam giác trước khi chuẩn độ",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai (KMnO<sub>4</sub> tự làm chất chỉ thị); c) Đúng; d) Sai (chuẩn độ ở nhiệt độ thường, không đun nóng).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q7",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Ở điều kiện thường, tinh thể K và tinh thể Cr đều có cấu trúc lập phương tâm khối. Biết một số thông số của kim loại K và Cr được cho ở bảng sau: Tính chất K Cr Bán kính nguyên tử (pm) 227 128 o Nhiệt độ nóng chảy ( C) 63,3 1900 Khối lượng riêng (g/cm ) 0,862 7,19 Độ cứng (kim cương – 10) 0,5 8,5 Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tinh thể Cr có liên kết kim loại mạnh hơn tinh thể K.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Trong cùng một đơn vị thể tích thì khối lượng kim loại trong tinh thể Cr và K bằng nhau.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Nguyên tử Cr có bán kính nhỏ hơn nguyên tử K vì nguyên tử Cr có số lớp electron ít hơn.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "K là kim loại nhẹ và Cr là kim loại nặng",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai (D<sub>Cr</sub> = 7,19 ≫ D<sub>K</sub> = 0,862); c) Sai (cùng có 4 lớp electron); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q8",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Tinh thể Cu có cấu trúc lập phương tâm mặt với cạnh của hình lập phương là 361pm như mô tả trong hình vẽ bên ( biết Cu = 63,54amu, 1amu=1,66.10-24 g) Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Bán kính của nguyên tử Cu là 128pm",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Tổng số nguyên tử Cu có trong một hình lập phương trên bằng 6",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Khối lượng riêng của tinh thể Cu là 8,96g/cm3",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Các quả cầu Cu chiếm 74% thể tích trong tinh thể.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng (r = 361√2/4 ≈ 128 pm); b) Sai (ô mạng FCC có 4 nguyên tử, không phải 6); c) Đúng (D = 4×63,54×1,66×10<sup>–24</sup>/(361×10<sup>–10</sup>)<sup>3</sup> ≈ 8,96 g/cm<sup>3</sup>); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "dskp_q9",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Thí nghiệm xác định nồng độ muối Fe<sup>2+</sup> bằng phương pháp chuẩn độ với dung dịch thuốc tím (KMnO<sub>4</sub>) xảy ra theo phương trình hóa học sau: 10FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 8H<sub>2</sub>SO<sub>4</sub> ⎯⎯ → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO4 + 8H<sub>2</sub>O Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dung dịch thuốc tím được cho vào bình tam giác khi chuẩn độ.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Dung dịch muối Fe<sup>2+</sup> được cho vào burette khi chuẩn độ.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng xảy ra là phản ứng oxi hóa-khử",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Khi kết thúc chuẩn độ, dung dịch trong bình tam giác có màu hồng tồn tại bền trong khoảng 20 giây là của lượng rất nhỏ KMnO<sub>4</sub> dư.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (KMnO<sub>4</sub> trên burette); b) Sai (Fe<sup>2+</sup> trong bình tam giác); c) Đúng; d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q10",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Kim loại chuyển tiếp thứ nhất có nhiều ứng dụng trong cuộc sống và sản xuất như: V được dùng để chế tạo thiết bị làm việc ở nhiệt độ cao; Cr được dùng để chế tạo mũi khoan; Ti được dùng để chế tạo vật liệu hàng không; Cu được dùng để chế tạo dây dẫn điện,... Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "V là kim loại có nhiệt độ nóng chảy cao.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Cr là kim loại cứng nhất trong tất cả các kim loại.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Ti là kim loại nặng.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Cu là kim loại dẫn điện tốt nhất trong tất cả các kim loại.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Đúng; c) Sai (Ti có D = 4,51 g/cm<sup>3</sup> < 5 là kim loại nhẹ); d) Sai (Ag dẫn điện tốt nhất).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q11",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Những phát biểu nào sau đây là đúng hay sai về nguyên tử trung tâm trong phức chất?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nguyên tử trung tâm trong phức chất là cation kim loại hoặc nguyên tử kim loại đã nhận cặp electron hoá trị riêng của phân tử hoặc anion.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Cation tạo nguyên tử trung tâm trong phức chất [Co(OH<sub>2</sub>)6]3+ là Co<sup>3+</sup>.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Nguyên tử trung tâm trong phức chất là các nguyên tố kim loại chuyển tiếp.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Nguyên tử trung tâm trong phức chất [Ni(CO)4] được hình thành từ quá trình cation Ni<sup>2+</sup> sử dụng các orbital trống để nhận các cặp electron hoá trị của các phân tử CO.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Đúng; c) Sai (kim loại nhóm A như Al<sup>3+</sup> cũng tạo phức); d) Sai (nguyên tử Ni có số oxi hóa 0).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q12",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Theo thuyết Liên kết hoá trị, những phát biểu nào sau đây là là đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phối tử là các phân tử hoặc anion đã cho một hoặc một số cặp electron hoá trị riêng.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Các phần tử gồm NH<sub>3</sub>, N<sub>2</sub>, H<sub>2</sub>, OH<sup>−</sup> ,C1- đều có thể trở thành phối tử trong phức chất.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Có phối tử là anion và phối tử là phân tử trong phức chất[Cu(NH<sub>3</sub>)4(OH<sub>2</sub>)2]2+.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Khi tham gia quá trình tạo phức chất, phân tử ethylenediamine H<sub>2</sub>N-CH<sub>2</sub>-CH<sub>2</sub>-NH<sub>2</sub>, sử dụng hai cặp electron hoá trị riêng để tạo 2 liên kết cho - nhận.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai (H<sub>2</sub> không còn cặp electron hóa trị riêng); c) Sai (cả NH<sub>3</sub> và H<sub>2</sub>O đều là phân tử trung hòa); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q13",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Những phát biểu nào sau đây về dạng hình học của phức chất là đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phức chất mà xung quanh nguyên tử trung tâm có 4 liên kết σ thường có dạng hình học là tứ diện hoặc vuông phẳng và được gọi là phức chất tứ diện hoặc phức chất vuông phẳng.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Phức chất mà xung quanh nguyên tử trung tâm có 6 liên kết σ có dạng hình học là bát diện và được gọi là phức chất bát diện.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Hai liên kết Pt-C1 kế cận nhau trong anion [PtCl4]2- tạo thành một góc liên kết. Thực nghiệm xác nhận trong anion [PtCl4]2- có bốn góc liên kết đều có giá trị xấp xỉ 90°. Vì vậy, [PtCl4]2- là phức chất vuông phẳng.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Dạng hình học của phức chất được xác nhận bằng thực nghiệm.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "Cả 4 phát biểu a, b, c, d đều đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q14",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Những phát biểu nào sau đây về phức chất bát diện [Cu(OH<sub>2</sub>)6]2+ là đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nguyên tử trung tâm được hình thành từ quá trình cation Cu<sup>2+</sup> sử dụng 6 orbital trống để nhận các cặp electron hoá trị riêng của các phân tử H<sub>2</sub>O.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Số oxi hoá của nguyên tử trung tâm là +2.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Số liên kết cho - nhận giữa phối tử và nguyên tử trung tâm cũng là hoá trị phổ biến của đồng.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Mỗi phân tử nước chỉ sử dụng 1 trong 2 cặp electron hoá trị riêng của nó để tạo liên kết cho - nhận với cation Cu<sup>2+</sup>.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Đúng; c) Sai (số liên kết là 6, hóa trị phổ biến là II); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q15",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Những phát biểu nào sau đây về phức chất Na3[Co(NO<sub>2</sub>)6] là đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Có liên kết cho − nhận và liên kết ion trong phân tử.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Có anion [Co(NO<sub>2</sub>)6]3- cũng là một phức chất.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Có nguyên tử trung tâm là natri (sodium) và cobalt.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Nguyên tử trung tâm có số oxi hoá là +2.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Đúng; c) Sai (nguyên tử trung tâm chỉ là Co<sup>3+</sup>); d) Sai (số oxi hóa của Co là +3).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q16",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Cho hai phức chất A và B có công thức lần lượt sau: Mỗi phát biểu sau đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nguyên tử trung tâm của hai phức chất đều là nguyên tố kim loại chuyển tiếp.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Trong phức chất B có 4 phối tử.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Hai phức chất A và B có dạng hình học khác nhau.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Trong A và trong B đều có hai loại phối tử.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (B là chlorophyll có Mg không phải KLCT); b) Sai (B chỉ có 1 phối tử đa càng); c) Đúng (A bát diện, B vuông phẳng); d) Sai (B chỉ có 1 loại phối tử).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "image": "images/dskp_q16.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q17",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Xét phức chất [CoCl<sub>2</sub>(NH<sub>3</sub>)4]+ Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nguyên tử trung tâm trong phức chất là Co<sup>2+</sup>.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Các phối tử có trong phức chất là Cl– và NH<sub>3</sub> .",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Số lượng phối tử trong phức chất là 6.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Điện tích của phức chất là +3.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (Co<sup>3+</sup>); b) Đúng; c) Đúng; d) Sai (điện tích +1).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q18",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Xét phức chất [ZnCl4]2+ Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Số lượng phối tử trong phức chất là 2.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Liên kết trong phức chất được hình thành là do phối tử Cl– cho cặp electron chưa liên kết vào nguyên tử trung tâm Zn<sup>2+</sup> .",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Điện tích của phức chất là +3.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Phức chất có thể có dạng hình học bát diện.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (4 phối tử Cl<sup>–</sup>); b) Đúng; c) Sai (điện tích –2); d) Sai (dạng tứ diện).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q19",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Xét phức chất [Ni(NH<sub>3</sub>)6]2+ Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phức chất có thể có dạng hình học tứ diện hoặc vuông phẳng.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Liên kết trong phức chất được hình thành là do phối tử NH<sub>3</sub> cho cặp eletron chưa liên kết vào nguyên tử trung tâm Ni+.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Nguyên tử trung tâm trong phức là Ni<sup>2+</sup>.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Điện tích của phức chất là +2.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (bát diện); b) Sai (nguyên tử trung tâm là Ni<sup>2+</sup>); c) Đúng; d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q20",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Vitamin B12 có công thức cấu tạo được mô tả như hình dưới. Mỗi phát biểu sau đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong công thức cấu tạo có nhiều nhóm chức amide.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Vitamin B12 có nguyên tử trung tâm là Co(0).",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Nguyên tử trung tâm có số phối trí bằng 6.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Vitamin B12 có hàm lượng cao trong các loại rau màu đỏ.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng (nhiều nhóm –CONH<sub>2</sub>); b) Sai (Co<sup>3+</sup>); c) Đúng; d) Sai (vitamin B12 có chủ yếu trong thực phẩm nguồn gốc động vật).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q21",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Có hai thí nghiệm dưới đây. Thí nghiệm 1 ở 0°C: Có một ống nghiệm chứa 1 mL dung dịch copper(II) sulfate 0,5% màu xanh nhạt. Thêm từ từ cho đến hết 2 mL dung dịch hydrochloric acid đặc không màu vào ống nghiệm đó thì thu được dung dịch có màu vàng chanh do có quá trình: acid dac [Cu(OH<sub>2</sub>)6]2+(aq) + 4Cl<sup>−</sup> (aq) [CuCl4]2-(aq) + 6H<sub>2</sub>O(l) KC = 4,18.105 Thí nghiệm 2 ở 20°C: Có một ống nghiệm chứa 1 mL dung dịch copper(II) sulfate 0,5% màu xanh nhạt. Thêm từ từ cho đến hết 2 mL dung dịch sodium chloride bão hoà không màu vào ống nghiệm đó thì thu được dung dịch có màu xanh nhạt hơn so với ban đầu. Mỗi phát biểu sau đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Biểu thức tính hằng số cân bằng của phản ứng ở thí nghiệm 1 là: [[CuCl4 ]2− (aq)].[H 2O(l )]6 KC = [[Cu (OH 2 )6 ]2+ (aq)].[Cl − (aq)]4",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Trong thí nghiệm 1, phản ứng nghịch diễn ra thuận lợi hơn so với phản ứng thuận.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Trong thí nghiệm 1, nồng độ anion Cl<sup>−</sup> càng cao thì phản ứng thuận càng dễ diễn ra.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Trong thí nghiệm 2 không có dấu hiệu của phản ứng hình thành phức chất.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (không viết [H<sub>2</sub>O(l)] trong biểu thức K<sub>C</sub>); b) Sai (K<sub>C</sub> = 4,18×10<sup>5</sup> ≫ 1 nên chiều thuận ưu thế); c) Đúng; d) Đúng (nhạt màu do pha loãng).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q22",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Khi hoà tan một lượng phèn nhôm - kali vào nước thì có các quá trình cơ bản sau diễn ra: Al<sup>3+</sup>(aq) + 6H<sub>2</sub>O(l) ⎯⎯ → [Al(OH<sub>2</sub>)6]3+(aq) (1) [Al(OH<sub>2</sub>)6]3+(aq) + 3H<sub>2</sub>O(l) [Al(OH)<sub>3</sub>(H<sub>2</sub>O)3](s) + 3H<sub>3</sub>O<sup>+</sup>(aq) (2) Mỗi phát biểu sau đây là đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Quá trình (1) là quá trình tạo phức chất aqua của cation Al<sup>3+</sup>. Quá trình này diễn ra rất thuận lợi.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Các quá trình (1) và (2) giúp giải thích vì sao cation Al<sup>3+</sup> là một base trong dung dịch nước theo Bronsted – Lowry.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Ở quá trình (2), các phân tử nước đóng vai trò là dung môi.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Để thu được nhiều kết tủa keo thì cần hoà tan lượng nhỏ phèn trong lượng lớn nước.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai (Al<sup>3+</sup> cho H<sup>+</sup> nên là acid); c) Sai (H<sub>2</sub>O vừa là dung môi vừa là base nhận H<sup>+</sup>); d) Đúng (pha loãng làm cân bằng (2) chuyển dịch sang phải).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q23",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Cho các quá trình tạo phức chất bát diện sau: Fe<sup>3+</sup>(aq) + 6H<sub>2</sub>O(l) ⎯⎯ → [Fe(OH<sub>2</sub>)6]3+(aq) [Fe(OH<sub>2</sub>)6]3+(aq) + SCN- (aq) (I) [Fe(OH<sub>2</sub>)5(SCN)]2+(aq) + H<sub>2</sub>O(l); KC=1,4.102 (II) [Fe(OH<sub>2</sub>)6]3+(aq) + F-(l) [Fe(OH<sub>2</sub>)5F]2+ (aq) + H<sub>2</sub>O(l); KC = 2,0.105 (III) Biết dung dịch [Fe(OH<sub>2</sub>)6]3+ màu vàng nâu, dung dịch [Fe(OH<sub>2</sub>)5(SCN)]2+ có màu đỏ, dung dịch [Fe(OH<sub>2</sub>)5F]2+ và các anion SCN-, F- đều không có màu. Mỗi phát biểu sau đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Quá trình (I) xảy ra khi hoà tan iron(III) chloride trong nước. Kết thúc quá trình này thu được dung dịch có chứa lượng lớn cation Fe<sup>3+</sup> và phức chất aqua [Fe(OH<sub>2</sub>)6]3+.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "So với anion F-, anion SCN- dễ thay thế phối tử H<sub>2</sub>O trong [Fe(OH)6]3+ hơn.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Khi cho từ từ dung dịch KSCN vào dung dịch ở quá trình (III) thì dung dịch này sẽ có màu.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Trong các quá trình (I), (II) và (III), mỗi phân tử H<sub>2</sub>O hoặc anion SCN- hay anion F- đều sử dụng số cặp electron hoá trị riêng như nhau để cho vào orbital trống của cation Fe<sup>3+</sup>.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (chủ yếu tồn tại dạng phức aqua); b) Sai (K<sub>C</sub>(III) > K<sub>C</sub>(II)); c) Sai (phức với F<sup>–</sup> bền hơn nhiều); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "dskp_q24",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Phức chất [Cu(H<sub>2</sub>O)6]2+, [Cu(NH<sub>3</sub>)4(H<sub>2</sub>O)2] và [Co(H<sub>2</sub>O)6]2+ có màu xanh, xanh lam và hồng đỏ. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Các phức chất có cùng nguyên tử trung tâm có màu sắc giống nhau.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Các phức chất có cùng phối tử có màu sắc giống nhau.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Màu sắc của phức chất không phụ thuộc vào bản chất của nguyên tử trung tâm và phối tử.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Màu sắc của phức chất phụ thuộc vào bản chất của nguyên tù' trung tâm và phối tử.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "Màu sắc của phức chất phụ thuộc vào cả bản chất nguyên tử trung tâm và bản chất phối tử ⇒ chỉ d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q25",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Thực hiện thí nghiệm cho dung dịch NH<sub>3</sub> vào ống nghiệm đựng bột Ni(OH)<sub>2</sub> màu xanh lá cây đến dư, thu được phức chất bát diện chỉ chứa phối tử NH<sub>3</sub> có màu xanh dưong. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phức chất [Ni(NH<sub>3</sub>)6]2+ được tạo thành.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Dấu hiệu nhận biết phức chất tạo thành là kết tủa màu xanh lá cây bị tan ra.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Phức chất thu được chứa bốn phối tử NH<sub>3</sub>.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Phức chất thu được có nguyên tử trung tâm là Ni<sup>2+</sup>.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Đúng; c) Sai (6 phối tử NH<sub>3</sub>); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q26",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Cho CuSO<sub>4</sub> khan không màu vào nước được dung dịch phức chất A màu xanh. Nhỏ từ từ dung dịch NH<sub>3</sub> đặc vào dung dịch A, lúc đầu thấy xuất hiện kết tủa phức chất B màu xanh nhạt, sau đó kết tủa tan dần tạo thành dung dịch phức chất C màu xanh lam. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phức chất A là [Cu(H<sub>2</sub>O)6]2+.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Phức chất B là [Cu(NH<sub>3</sub>)4(H<sub>2</sub>O)2]2+.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Phức chất C là [Cu(OH)<sub>2</sub>(H<sub>2</sub>O)4].",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Dấu hiệu nhận biết sự tạo thành phức chất C là: hoà tan kết tủa và đổi màu dung dịch.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai (B là [Cu(OH)<sub>2</sub>(H<sub>2</sub>O)<sub>4</sub>]); c) Sai (C là [Cu(NH<sub>3</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>2</sub>]<sup>2+</sup>); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q27",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Thực hiện haỉ thí nghiệm liên tiếp: (1) nhỏ từ từ dung dịch NaCl vào ống nghiệm đựng dung dịch AgNO<sub>3</sub>; (2) sau đó nhỏ thêm dung dịch NH<sub>3</sub> đến dư vào ống nghiêm. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phức chất AgCl kết tủa trắng được tạo thành ở thí nghiệm (1).",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Phức chất [Ag(NH<sub>3</sub>)2]+ không màu được tạo thành ở thí nghiệm (2).",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Dấu hiệu nhận biết phức chất [Ag(NH<sub>3</sub>)2]+ tạo thành là kết tủa tan.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Phức chất được tạo thành ở thí nghiệm (2) chứa bốn phối tử NH<sub>3</sub>.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (AgCl không phải phức chất); b) Đúng; c) Đúng; d) Sai (chứa 2 phối tử NH<sub>3</sub>).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q28",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Có 4 lọ hóa chất mất nhãn, mỗi lọ đựng dung dịch của một trong các phức chất sau: [Ag(NH<sub>3</sub>)2]+, [CuCl4]2-, [Fe(H<sub>2</sub>O)6]2+, [Cu(NH<sub>3</sub>)4(H<sub>2</sub>O)2]2+. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Lọ không có màu đựng phức chất [Ag(NH<sub>3</sub>)2]+ .",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Lọ có màu da cam đựng phức chất [Fe(H<sub>2</sub>O)6]2+.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Lọ có màu xanh lam đựng phức chất [Cu(NH<sub>3</sub>)4(H<sub>2</sub>O)2]2+.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Lọ có màu xanh nhạt đựng phức chất [CuCl4]2-.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai ([Fe(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> màu lục nhạt); c) Đúng; d) Sai ([CuCl<sub>4</sub>]<sup>2–</sup> màu vàng).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q29",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Xét phản ứng sau: [Cu(H<sub>2</sub>O)6]2+ + NH<sub>3</sub> ⎯⎯ → [Cu(NH<sub>3</sub>)(H<sub>2</sub>O)5]2+ Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng thuộc loại phản ứng oxi hoá - khử.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "1 phối tử nước trong phức chất [Cu(H<sub>2</sub>O)6]2+ đã bị thế bởi 1 phối tử NH<sub>3</sub>.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Dấu hiệu của phức chất [Cu(NH<sub>3</sub>)(H<sub>2</sub>O)5]2+ tạo thành là tạo thành kết tủa.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Phức chất tạo thành có tổng 6 phối tử.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Sai (phản ứng thế phối tử, không thay đổi số oxi hóa); b) Đúng; c) Sai (tạo phức tan); d) Đúng.",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "dskp_q30",
+    "type": "tf",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "stem": "Phức chất có vai trò quan trọng làm xúc tác trong tổng hợp hữu cơ. Minh chứng cho vai trò to lớn đó là giải Nobel được trao cho ba nhà khoa học R. F. Heck, E. Negishi và A. Suzuki năm 2010 về phản ứng ghép mạch C=C sử dụng xúc tác là phức chất [Pd(P(C6H5)3)4], còn được gọi là Tetrakis. Mỗi phát biểu dưới đây đúng hay sai?",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phức chất Tetrakis có 4 phối tử triphenylphosphine (P(C6H5)3).",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "b",
+        "text": "Phức chất Tetrakis có dạng hình học bát diện.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "c",
+        "text": "Trong phức chất Tetrakis, nguyên tử trung tâm Pd đã nhận 4 cặp electron của các phối tử.",
+        "ans": true,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      },
+      {
+        "label": "d",
+        "text": "Nguyên tử trung tâm trong phức chất Tetrakis là Pd2+.",
+        "ans": false,
+        "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
+      }
+    ],
+    "hints": [
+      "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
+    ],
+    "solution": "a) Đúng; b) Sai (dạng tứ diện); c) Đúng; d) Sai (Pd có số oxi hóa 0).",
+    "traps": [
+      "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
+    ],
+    "image": "images/dskp_q30.webp",
+    "level": "Cơ bản"
+  }
+]
