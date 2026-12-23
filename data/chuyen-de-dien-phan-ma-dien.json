@@ -1252,7 +1252,7 @@
     "level": "Vận dụng",
     "category": "vdc",
     "source": "VDC Điện phân",
-    "stem": "<p>Hiện nay mạ điện được sử dụng rộng rãi trong thực tế. Giả sử người ta cần mạ Ag lên <strong>một mặt</strong> của một chiếc đĩa kim loại hình tròn có bán kính <strong>20 cm</strong>, độ dày lớp mạ là <strong>0,01 mm</strong>. Nếu được cung cấp nguồn điện một chiều có cường độ dòng điện <strong>I = 2 A</strong> thì thời gian cần dùng là <em>t</em> giờ.</p><p class=\"note-line\">Biết D<sub>Ag</sub> = 10,⁵ g/cm<sup>3</sup>; π = 3,14; F = 96 500 C/mol; hiệu suất 100%.</p><p class=\"ask-box\">Giá trị của <em>t</em> là bao nhiêu? (Chỉ làm tròn ở phép tính cuối cùng, làm tròn đến hàng phần trăm).</p>",
+    "stem": "<p>Hiện nay mạ điện được sử dụng rộng rãi trong thực tế. Giả sử người ta cần mạ Ag lên <strong>một mặt</strong> của một chiếc đĩa kim loại hình tròn có bán kính <strong>20 cm</strong>, độ dày lớp mạ là <strong>0,01 mm</strong>. Nếu được cung cấp nguồn điện một chiều có cường độ dòng điện <strong>I = 2 A</strong> thì thời gian cần dùng là <em>t</em> giờ.</p><p class=\"note-line\">Biết D<sub>Ag</sub> = 10,5 g/cm<sup>3</sup>; π = 3,14; F = 96 500 C/mol; hiệu suất 100%.</p><p class=\"ask-box\">Giá trị của <em>t</em> là bao nhiêu? (Chỉ làm tròn ở phép tính cuối cùng, làm tròn đến hàng phần trăm).</p>",
     "answer": "1,64",
     "accept": [
       "1,64",
@@ -1262,7 +1262,7 @@
     "hints": [
       "S = πr<sup>2</sup> = 3,14 × 400 = 1256 cm<sup>2</sup>; d = 0,001 cm."
     ],
-    "solution": "m(Ag) = 1256 × 0,001·10,⁵ = 13,188 g.<br/>t = (13,188 / 108) × 96 500 / (2 × 3600) ≈ <strong>1,64 giờ</strong>."
+    "solution": "m(Ag) = 1256 × 0,001·10,5 = 13,188 g.<br/>t = (13,188 / 108) × 96 500 / (2 × 3600) ≈ <strong>1,64 giờ</strong>."
   },
   {
     "id": "vdc_tf_2",
@@ -1354,7 +1354,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "VDC Điện phân",
-    "stem": "<p>Một nhóm học sinh tiến hành thí nghiệm mạ đồng (copper) lên chiếc thìa kim loại với giả thuyết: <em>“Nồng độ CuSO<sub>4</sub> trước và sau quá trình mạ là không đổi”</em> theo các bước:</p><div class=\"step-card\"><strong>Bước 1:</strong> Cân khối lượng ban đầu của chiếc thìa (<strong>10 gam</strong>) và của thanh đồng nguyên chất (<strong>15 gam</strong>).</div><div class=\"step-card\"><strong>Bước 2:</strong> Nối chiếc thìa với 1 điện cực và thanh đồng với điện cực còn lại của nguồn điện một chiều rồi nhúng vào cốc chứa dung dịch CuSO<sub>4</sub>.</div><div class=\"step-card\"><strong>Bước 3:</strong> Sau 15 phút điện phân, lấy ra làm khô cẩn thận rồi cân lại: chiếc thìa nặng <strong>10,³² gam</strong>, thanh đồng nặng <strong>14,68 gam</strong> (hiệu suất 100%).</div>",
+    "stem": "<p>Một nhóm học sinh tiến hành thí nghiệm mạ đồng (copper) lên chiếc thìa kim loại với giả thuyết: <em>“Nồng độ CuSO<sub>4</sub> trước và sau quá trình mạ là không đổi”</em> theo các bước:</p><div class=\"step-card\"><strong>Bước 1:</strong> Cân khối lượng ban đầu của chiếc thìa (<strong>10 gam</strong>) và của thanh đồng nguyên chất (<strong>15 gam</strong>).</div><div class=\"step-card\"><strong>Bước 2:</strong> Nối chiếc thìa với 1 điện cực và thanh đồng với điện cực còn lại của nguồn điện một chiều rồi nhúng vào cốc chứa dung dịch CuSO<sub>4</sub>.</div><div class=\"step-card\"><strong>Bước 3:</strong> Sau 15 phút điện phân, lấy ra làm khô cẩn thận rồi cân lại: chiếc thìa nặng <strong>10,32 gam</strong>, thanh đồng nặng <strong>14,68 gam</strong> (hiệu suất 100%).</div>",
     "statements": [
       {
         "label": "a",

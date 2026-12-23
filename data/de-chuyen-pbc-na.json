@@ -428,7 +428,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuyên Phan Bội Châu – Nghệ An (0301)",
-    "stem": "Một mẫu dung dịch hydrochloric acid công nghiệp (mẫu X) có khối lượng riêng 1,16 g/mL, có nồng độ vào khoảng 32%. Để xác định nồng độ chính xác, bạn Việt tiến hành các bước thí nghiệm sau:\nBước 1: Pha loãng 10,⁰ mL mẫu X trên bằng nước cất, thu được 100,0 mL dung dịch Y.\nBước 2: Lấy burette loại dung tích 25,0 mL, đem rửa sạch bằng nước cất, sau đó tráng lại bằng dung dịch chuẩn NaOH 0,50 M rồi cho dung dịch chuẩn NaOH 0,50 M vào và điều chỉnh dung dịch về vạch số không.\nBước 3: Lấy V1 mL dung dịch Y cho vào bình tam giác (dung tích 100 mL) rồi thêm tiếp vài giọt phenolphtalein và lắc đều. Tiến hành chuẩn độ dung dịch Y ở trong bình tam giác bằng dung dịch chuẩn NaOH 0,50 M ở bước 2 thì thể tích dung dịch chuẩn NaOH sử dụng là V2 mL. Thực hiện lặp đi lặp lại ba lần ở bước 3 và kết quả ba lần chuẩn độ được ghi ở bảng sau:\nLần 1 2 3 V1 (mL) 10,⁰ 10,⁰ 10,⁰ V2 (mL) 20,0 19,8 19,9",
+    "stem": "Một mẫu dung dịch hydrochloric acid công nghiệp (mẫu X) có khối lượng riêng 1,16 g/mL, có nồng độ vào khoảng 32%. Để xác định nồng độ chính xác, bạn Việt tiến hành các bước thí nghiệm sau:\nBước 1: Pha loãng 10,0 mL mẫu X trên bằng nước cất, thu được 100,0 mL dung dịch Y.\nBước 2: Lấy burette loại dung tích 25,0 mL, đem rửa sạch bằng nước cất, sau đó tráng lại bằng dung dịch chuẩn NaOH 0,50 M rồi cho dung dịch chuẩn NaOH 0,50 M vào và điều chỉnh dung dịch về vạch số không.\nBước 3: Lấy V1 mL dung dịch Y cho vào bình tam giác (dung tích 100 mL) rồi thêm tiếp vài giọt phenolphtalein và lắc đều. Tiến hành chuẩn độ dung dịch Y ở trong bình tam giác bằng dung dịch chuẩn NaOH 0,50 M ở bước 2 thì thể tích dung dịch chuẩn NaOH sử dụng là V2 mL. Thực hiện lặp đi lặp lại ba lần ở bước 3 và kết quả ba lần chuẩn độ được ghi ở bảng sau:\n| Lần | 1 | 2 | 3 |\n| V₁ (mL) | 10,0 | 10,0 | 10,0 |\n| V₂ (mL) | 20,0 | 19,8 | 19,9 |",
     "statements": [
       {
         "label": "a",
@@ -458,7 +458,7 @@
     "hints": [
       "V2_tb = 19,9 mL; burette chỉ 25 mL; không bao giờ tráng bình tam giác bằng dung dịch cần chuẩn độ."
     ],
-    "solution": "<b>a) Sai:</b> Với V<sub>1</sub> = 10 mL đã tốn 19,9 mL NaOH; nếu lấy V<sub>1</sub> = 15 mL sẽ cần ~29,85 mL NaOH, vượt quá dung tích burette 25 mL nên phải rót thêm giữa chừng gây tăng sai số.<br><b>b) Đúng:</b> V<sub>2 tb</sub> = 19,9 mL ⇒ C<sub>Y</sub> = 19,9×0,50/10,⁰ = 0,995 M ⇒ C<sub>X</sub> = 9,95 M ⇒ C% = (9,95 × 36,5) / (10⁰⁰ × 1,16) × 100% = <b>31,31% ≈ 31,3%</b>.<br><b>c) Sai:</b> Bình tam giác chỉ tráng bằng nước cất (không ảnh hưởng số mol HCl); nếu tráng bằng dung dịch Y sẽ làm dư HCl bám trên thành bình gây sai số dương.<br><b>d) Đúng:</b> Lặp lại 3 lần lấy trung bình giúp giảm sai số ngẫu nhiên và tăng độ tin cậy."
+    "solution": "<b>a) Sai:</b> Với V<sub>1</sub> = 10 mL đã tốn 19,9 mL NaOH; nếu lấy V<sub>1</sub> = 15 mL sẽ cần ~29,85 mL NaOH, vượt quá dung tích burette 25 mL nên phải rót thêm giữa chừng gây tăng sai số.<br><b>b) Đúng:</b> V<sub>2 tb</sub> = 19,9 mL ⇒ C<sub>Y</sub> = 19,9×0,50/10,0 = 0,995 M ⇒ C<sub>X</sub> = 9,95 M ⇒ C% = (9,95 × 36,5) / (10⁰⁰ × 1,16) × 100% = <b>31,31% ≈ 31,3%</b>.<br><b>c) Sai:</b> Bình tam giác chỉ tráng bằng nước cất (không ảnh hưởng số mol HCl); nếu tráng bằng dung dịch Y sẽ làm dư HCl bám trên thành bình gây sai số dương.<br><b>d) Đúng:</b> Lặp lại 3 lần lấy trung bình giúp giảm sai số ngẫu nhiên và tăng độ tin cậy."
   },
   {
     "id": "pbc_tf3",
@@ -509,7 +509,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuyên Phan Bội Châu – Nghệ An (0301)",
-    "stem": "Khi nghiên cứu ảnh hưởng của nhiệt độ đến hiệu suất tổng hợp ethyl acetate từ acetic acid với ethyl alcohol, một nhóm học sinh đưa ra giả thuyết “Khi nhiệt độ càng cao thì hiệu suất phản ứng tạo ethyl acetate càng lớn”. Để chứng minh giả thuyết nhóm học sinh tiến hành một số thí nghiệm ở các nhiệt độ khác nhau với lượng chất phản ứng không thay đổi là 10 mL CH₃COOH, 10 mL C₂H₅OH và 1 mL xúc tác H₂SO₄ 98%. Các thí nghiệm được thực hiện dưới điều kiện đun hồi lưu liên tục trong thời gian 6 giờ khi đó xảy ra phản ứng: CH₃COOH + C₂H₅OH —(H₂SO₄ đặc, t°)⇌ CH₃COOC₂H₅ + H₂O. Hỗn hợp sau phản ứng của mỗi thí nghiệm được xử lí cùng một quy trình để tách lấy ester. Kết quả lượng ester thu được ở các thí nghiệm ghi ở bảng sau:\n- 50 °C: 6,4 mL | 60 °C: 8,7 mL | 65 °C: 9,9 mL | 70 °C: 10,⁷ mL | 75 °C: 11,1 mL | 80 °C: 11,2 mL | 85 °C: 11,1 mL | 90 °C: 10,⁹ mL | 95 °C: 10,⁵ mL\n Biết khối lượng riêng (g/mL) của ethyl acetate, acetic acid, ethyl alcohol lần lượt là 0,902; 1,049; 0,789 và trong quá trình tiến hành thí nghiệm lượng ester thất thoát không đáng kể.",
+    "stem": "Khi nghiên cứu ảnh hưởng của nhiệt độ đến hiệu suất tổng hợp ethyl acetate từ acetic acid với ethyl alcohol, một nhóm học sinh đưa ra giả thuyết “Khi nhiệt độ càng cao thì hiệu suất phản ứng tạo ethyl acetate càng lớn”. Để chứng minh giả thuyết nhóm học sinh tiến hành một số thí nghiệm ở các nhiệt độ khác nhau với lượng chất phản ứng không thay đổi là 10 mL CH₃COOH, 10 mL C₂H₅OH và 1 mL xúc tác H₂SO₄ 98%. Các thí nghiệm được thực hiện dưới điều kiện đun hồi lưu liên tục trong thời gian 6 giờ khi đó xảy ra phản ứng: CH₃COOH + C₂H₅OH —(H₂SO₄ đặc, t°)⇌ CH₃COOC₂H₅ + H₂O. Hỗn hợp sau phản ứng của mỗi thí nghiệm được xử lí cùng một quy trình để tách lấy ester. Kết quả lượng ester thu được ở các thí nghiệm ghi ở bảng sau:\n- 50 °C: 6,4 mL | 60 °C: 8,7 mL | 65 °C: 9,9 mL | 70 °C: 10,7 mL | 75 °C: 11,1 mL | 80 °C: 11,2 mL | 85 °C: 11,1 mL | 90 °C: 10,9 mL | 95 °C: 10,5 mL\n Biết khối lượng riêng (g/mL) của ethyl acetate, acetic acid, ethyl alcohol lần lượt là 0,902; 1,049; 0,789 và trong quá trình tiến hành thí nghiệm lượng ester thất thoát không đáng kể.",
     "statements": [
       {
         "label": "a",
@@ -521,7 +521,7 @@
         "label": "b",
         "text": "Kết quả thí nghiệm phù hợp với giả thuyết của nhóm học sinh đưa ra ở trên.",
         "ans": false,
-        "trap": "Trên 80 °C, thể tích ester GIẢM dần (11,2 -> 10,⁵ mL), không tăng mãi theo nhiệt độ"
+        "trap": "Trên 80 °C, thể tích ester GIẢM dần (11,2 -> 10,5 mL), không tăng mãi theo nhiệt độ"
       },
       {
         "label": "c",
@@ -539,7 +539,7 @@
     "hints": [
       "Tính hiệu suất theo chất hết trước (C₂H₅OH: 0,17152 mol < CH₃COOH: 0,17483 mol) tại V_max = 11,2 mL."
     ],
-    "solution": "<b>a) Đúng:</b> Đun hồi lưu sử dụng ống sinh hàn lắp thẳng đứng để ngưng tụ hơi rơi trở lại bình cầu.<br><b>b) Sai:</b> Từ 80 °C đến 95 °C, thể tích ester thu được giảm từ 11,2 mL xuống 10,⁵ mL → bác bỏ giả thuyết.<br><b>c) Đúng:</b> Ethyl acetate ít tan và nhẹ hơn nước nên tách thành lớp chất lỏng phía trên.<br><b>d) Đúng:</b> n<sub>CH<sub>3</sub>COOH</sub> = 10,⁴⁹/60 = 0,17483 mol; n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 7,89/46 = 0,17152 mol (hết trước). Tại V<sub>max</sub> = 11,2 mL: n<sub>ester</sub> = (11,2 × 0,902)/88 = 0,1148 mol ⇒ H<sub>max</sub> = (0,1148 / 0,17152)×100% = <b>66,93% ≈ 66,9%</b>."
+    "solution": "<b>a) Đúng:</b> Đun hồi lưu sử dụng ống sinh hàn lắp thẳng đứng để ngưng tụ hơi rơi trở lại bình cầu.<br><b>b) Sai:</b> Từ 80 °C đến 95 °C, thể tích ester thu được giảm từ 11,2 mL xuống 10,5 mL → bác bỏ giả thuyết.<br><b>c) Đúng:</b> Ethyl acetate ít tan và nhẹ hơn nước nên tách thành lớp chất lỏng phía trên.<br><b>d) Đúng:</b> n<sub>CH<sub>3</sub>COOH</sub> = 10,49/60 = 0,17483 mol; n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 7,89/46 = 0,17152 mol (hết trước). Tại V<sub>max</sub> = 11,2 mL: n<sub>ester</sub> = (11,2 × 0,902)/88 = 0,1148 mol ⇒ H<sub>max</sub> = (0,1148 / 0,17152)×100% = <b>66,93% ≈ 66,9%</b>."
   },
   {
     "id": "pbc_sa1",
@@ -579,7 +579,7 @@
     "hints": [
       "Tính m_ammophos từ 15 tấn P₂O₅ và m_KCl từ 15 tấn K₂O trước, rồi lập hệ 2 ẩn cho SA và urea."
     ],
-    "solution": "Trong 100 tấn NPK (15–15–15) cần 15 tấn N, 15 tấn P<sub>2</sub>O<sub>5</sub> và 15 tấn K<sub>2</sub>O.<br>• m<sub>ammophos</sub> = 15 / 0,48 = 31,25 tấn (cung cấp 31,25 × 16% = 5,00 tấn N).<br>• m<sub>phân kali</sub> = 15 / 0,60 = 25,00 tấn.<br>• Khối lượng SA + urea = 98 − 31,25 − 25,00 = 41,75 tấn; lượng N còn thiếu = 15 − 5 = 10,⁰⁰ tấn.<br>Giải hệ: m<sub>SA</sub> + m<sub>urea</sub> = 41,75 và 0,21m<sub>SA</sub> + 0,46m<sub>urea</sub> = 10,⁰⁰ ⇒ m<sub>urea</sub> = <b>4,93 tấn</b>."
+    "solution": "Trong 100 tấn NPK (15–15–15) cần 15 tấn N, 15 tấn P<sub>2</sub>O<sub>5</sub> và 15 tấn K<sub>2</sub>O.<br>• m<sub>ammophos</sub> = 15 / 0,48 = 31,25 tấn (cung cấp 31,25 × 16% = 5,00 tấn N).<br>• m<sub>phân kali</sub> = 15 / 0,60 = 25,00 tấn.<br>• Khối lượng SA + urea = 98 − 31,25 − 25,00 = 41,75 tấn; lượng N còn thiếu = 15 − 5 = 10,00 tấn.<br>Giải hệ: m<sub>SA</sub> + m<sub>urea</sub> = 41,75 và 0,21m<sub>SA</sub> + 0,46m<sub>urea</sub> = 10,00 ⇒ m<sub>urea</sub> = <b>4,93 tấn</b>."
   },
   {
     "id": "pbc_sa3",

@@ -468,9 +468,9 @@
     "statements": [
       {
         "label": "a",
-        "text": "Với H = 54% và hao hụt 6%, thể tích isoamyl acetate thu được là 10,⁸ mL.",
+        "text": "Với H = 54% và hao hụt 6%, thể tích isoamyl acetate thu được là 10,8 mL.",
         "ans": false,
-        "trap": "Sai — n<sub>alc</sub> = 0,1381 &lt; n<sub>acid</sub> = 0,1748 ⇒ V = (0,1381×130×0,54×0,94)/0,876 = <strong>10,⁴ mL</strong> (10,⁸ mL là sai do quên trừ hao hụt!)."
+        "trap": "Sai — n<sub>alc</sub> = 0,1381 &lt; n<sub>acid</sub> = 0,1748 ⇒ V = (0,1381×130×0,54×0,94)/0,876 = <strong>10,4 mL</strong> (10,8 mL là sai do quên trừ hao hụt!)."
       },
       {
         "label": "b",
@@ -585,7 +585,7 @@
     "category": "vdc",
     "source": "Dương Xá – HN",
     "image": "images/dx_p4_titr.webp",
-    "stem": "<p>Để xác định nồng độ acetic acid có trong một mẫu giấm ăn, một nhóm học sinh tiến hành thí nghiệm sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Pha loãng <strong>10,⁰⁰ mL giấm ăn</strong> bằng nước cất trong bình định mức được <strong>100,00 mL dung dịch X</strong>. Dùng pipette lấy <strong>10,⁰⁰ mL dung dịch X</strong> cho vào bình tam giác rồi thêm vài giọt chất chỉ thị phenolphthalein.</div><div class=\"step-card\"><strong>Bước 2:</strong> Tráng sạch burette bằng nước cất, sau đó tráng lại bằng một ít dung dịch <strong>NaOH 0,02 M</strong>. Lắp dụng cụ như hình bên. Cho dung dịch NaOH 0,02 M vào cốc thủy tinh, sau đó rót vào burette (đã khóa) và chỉnh về vạch 0.</div><div class=\"step-card\"><strong>Bước 3:</strong> Vặn khóa burette để dung dịch NaOH trong burette chảy từ từ từng giọt vào bình tam giác đồng thời lắc đều bình. Quan sát đến khi dung dịch trong bình tam giác chuyển từ không màu sang màu hồng bền trong khoảng 20 giây thì dừng lại.</div><div class=\"step-card\"><strong>Bước 4:</strong> Ghi lại thể tích dung dịch NaOH đã dùng. Lặp lại thí nghiệm 3 lần.</div><p>Kết quả của 3 lần chuẩn độ được thể hiện trong bảng sau:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Lần thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td><strong>V<sub>NaOH</sub> (mL)</strong></td><td>37,50</td><td>37,40</td><td>37,60</td></tr></tbody></table></div>",
+    "stem": "<p>Để xác định nồng độ acetic acid có trong một mẫu giấm ăn, một nhóm học sinh tiến hành thí nghiệm sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Pha loãng <strong>10,00 mL giấm ăn</strong> bằng nước cất trong bình định mức được <strong>100,00 mL dung dịch X</strong>. Dùng pipette lấy <strong>10,00 mL dung dịch X</strong> cho vào bình tam giác rồi thêm vài giọt chất chỉ thị phenolphthalein.</div><div class=\"step-card\"><strong>Bước 2:</strong> Tráng sạch burette bằng nước cất, sau đó tráng lại bằng một ít dung dịch <strong>NaOH 0,02 M</strong>. Lắp dụng cụ như hình bên. Cho dung dịch NaOH 0,02 M vào cốc thủy tinh, sau đó rót vào burette (đã khóa) và chỉnh về vạch 0.</div><div class=\"step-card\"><strong>Bước 3:</strong> Vặn khóa burette để dung dịch NaOH trong burette chảy từ từ từng giọt vào bình tam giác đồng thời lắc đều bình. Quan sát đến khi dung dịch trong bình tam giác chuyển từ không màu sang màu hồng bền trong khoảng 20 giây thì dừng lại.</div><div class=\"step-card\"><strong>Bước 4:</strong> Ghi lại thể tích dung dịch NaOH đã dùng. Lặp lại thí nghiệm 3 lần.</div><p>Kết quả của 3 lần chuẩn độ được thể hiện trong bảng sau:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Lần thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td><strong>V<sub>NaOH</sub> (mL)</strong></td><td>37,50</td><td>37,40</td><td>37,60</td></tr></tbody></table></div>",
     "statements": [
       {
         "label": "a",

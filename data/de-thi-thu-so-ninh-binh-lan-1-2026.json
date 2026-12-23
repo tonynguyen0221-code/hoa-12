@@ -590,7 +590,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
-    "stem": "Lên men glucose điều chế ethyl alcohol với hiệu suất phản ứng lên men đạt 60%. Để sản xuất được 10,⁰ L ethyl alcohol (D = 0,8 g/cm³) thì khối lượng glucose (theo kg) để lên men là bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+    "stem": "Lên men glucose điều chế ethyl alcohol với hiệu suất phản ứng lên men đạt 60%. Để sản xuất được 10,0 L ethyl alcohol (D = 0,8 g/cm³) thì khối lượng glucose (theo kg) để lên men là bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
     "answer": "26.1",
     "tolerance": 0.1,
     "unit": "kg",
@@ -600,7 +600,7 @@
     "hints": [
       "m(EtOH) = 8 kg; C₆H₁₂O₆ → 2C₂H₅OH (180 → 92)."
     ],
-    "solution": "m(C₂H₅OH) = 10,⁰ × 0,8 = 8,0 kg.\nm(glucose) = (8,0 / 92) × 180 / 0,60 = 26,087 ≈ 26,1 kg."
+    "solution": "m(C₂H₅OH) = 10,0 × 0,8 = 8,0 kg.\nm(glucose) = (8,0 / 92) × 180 / 0,60 = 26,087 ≈ 26,1 kg."
   },
   {
     "id": "snb1-26-sa4",

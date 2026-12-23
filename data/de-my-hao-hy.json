@@ -713,7 +713,7 @@
     "type": "sa",
     "level": "Vận dụng",
     "category": "calc",
-    "stem": "<p>Tơ acetate thuộc loại tơ nhân tạo, là một trong những loại tơ hóa học đầu tiên được ứng dụng rộng rãi trong dệt may. Tơ acetate là hỗn hợp gồm cellulose triacetate và cellulose diacetate, được điều chế bằng cách cho cellulose tác dụng với anhydride acetic (acetyl hóa cellulose) theo phương trình phản ứng sau:</p><div class=\"eq-box\">[C<sub>6</sub>H<sub>7</sub>O<sub>2</sub>(OH)<sub>3</sub>]<sub>n</sub> + nk(CH<sub>3</sub>CO)<sub>2</sub>O ⟶ [C<sub>6</sub>H<sub>7</sub>O<sub>2</sub>(OH)<sub>3−k</sub>(OOCCH<sub>3</sub>)<sub>k</sub>]<sub>n</sub> + nkCH<sub>3</sub>COOH</div><p>(với hệ số <strong>k = 2,4</strong>).</p><p class=\"ask-box\">Với nguồn nguyên liệu ban đầu có 10,⁰ tấn cellulose thì khối lượng tơ acetate thu được là <em>b</em> tấn. Giá trị của <em>b</em> là bao nhiêu? Biết hiệu suất chuyển hóa đạt 75,0% (chỉ làm tròn kết quả cuối cùng đến hàng phần mười).</p>",
+    "stem": "<p>Tơ acetate thuộc loại tơ nhân tạo, là một trong những loại tơ hóa học đầu tiên được ứng dụng rộng rãi trong dệt may. Tơ acetate là hỗn hợp gồm cellulose triacetate và cellulose diacetate, được điều chế bằng cách cho cellulose tác dụng với anhydride acetic (acetyl hóa cellulose) theo phương trình phản ứng sau:</p><div class=\"eq-box\">[C<sub>6</sub>H<sub>7</sub>O<sub>2</sub>(OH)<sub>3</sub>]<sub>n</sub> + nk(CH<sub>3</sub>CO)<sub>2</sub>O ⟶ [C<sub>6</sub>H<sub>7</sub>O<sub>2</sub>(OH)<sub>3−k</sub>(OOCCH<sub>3</sub>)<sub>k</sub>]<sub>n</sub> + nkCH<sub>3</sub>COOH</div><p>(với hệ số <strong>k = 2,4</strong>).</p><p class=\"ask-box\">Với nguồn nguyên liệu ban đầu có 10,0 tấn cellulose thì khối lượng tơ acetate thu được là <em>b</em> tấn. Giá trị của <em>b</em> là bao nhiêu? Biết hiệu suất chuyển hóa đạt 75,0% (chỉ làm tròn kết quả cuối cùng đến hàng phần mười).</p>",
     "answer": "12,2",
     "accept": [
       "12,2",
@@ -726,7 +726,7 @@
     "hints": [
       "M(mắt xích tơ acetate) = 162 + 2,4 × 42 = 262,8 g/mol."
     ],
-    "solution": "M<sub>tơ acetate</sub> = 162 + 2,4×(43 − 1) = 262,8.<br/>b = 10,⁰ × 0,75 × (262,8 / 162) = 12,1667 ≈ <b>12,2 tấn</b>.",
+    "solution": "M<sub>tơ acetate</sub> = 162 + 2,4×(43 − 1) = 262,8.<br/>b = 10,0 × 0,75 × (262,8 / 162) = 12,1667 ≈ <b>12,2 tấn</b>.",
     "source": "THPT Mỹ Hào – HY"
   },
   {

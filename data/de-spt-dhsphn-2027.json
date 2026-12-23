@@ -102,7 +102,7 @@
     "hints": [
       "n_KOH pư = 12,5 − 2,5 = 10,⁰ mmol."
     ],
-    "solution": "n<sub>KOH pư</sub> = 25×0,50 − 12,5×0,20 = 10,⁰ mmol ⇒ m<sub>KOH</sub> = 10,⁰ × 56 = 560 mg ⇒ Chỉ số ester hóa = 560 / 5,00 = <b>112</b> → chọn <b>D</b>."
+    "solution": "n<sub>KOH pư</sub> = 25×0,50 − 12,5×0,20 = 10,0 mmol ⇒ m<sub>KOH</sub> = 10,0 × 56 = 560 mg ⇒ Chỉ số ester hóa = 560 / 5,00 = <b>112</b> → chọn <b>D</b>."
   },
   {
     "id": "spt_q6",
@@ -470,7 +470,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ Ca(OH)₂ trong dung dịch. Giả thuyết của nhóm học sinh là: “Khi để tiếp xúc với không khí, nồng độ Ca(OH)₂ trong dung dịch nước vôi bão hòa giảm.”\nBước 1: Nhóm học sinh cân 0,403 gam Ca(OH)₂ rồi cho vào cốc chứa 200 mL nước, khuấy đều đến khi chất tan không tan thêm được nữa (bỏ qua sự thay đổi thể tích khi pha chế). Lọc lấy phần dung dịch bão hòa rồi đựng trong chậu thủy tinh (chậu Y) và để tiếp xúc với không khí. Đề minh họa SPT-Đại học sư phạm Hà Nội 2026-2027 Trang 6\nBước 2: Ngay sau khi pha chế, nhóm học sinh lấy 10,⁰⁰ mL dung dịch trong chậu Y cho vào bình tam giác, nhỏ 2 giọt chỉ thị phenolphthalein. Chuẩn độ dung dịch trong bình tam giác bằng dung dịch HCl 6·10–² M đến khi mất màu hồng thì dừng. Lặp lại thí nghiệm chuẩn độ thêm 1 lần. Thể tích trung bình của dung dịch HCl sau 2 lần chuẩn độ là 7,30 mL. Nồng độ của Ca(OH)₂ xác định được là C1 (M).\nBước 3: Sau 8 ngày pha chế, xác định lại hàm lượng Ca(OH)₂ của dung dịch chứa trong chậu Y tương tự như bước 2. Thể tích trung bình của dung dịch HCl 6·10–² M sau 2 lần chuẩn độ là 7,05 mL. Nồng độ của Ca(OH)₂ xác định được là C2 M. Giả thiết toàn bộ quá trình thí nghiệm đều được thực hiện ở nhiệt độ 25 °C.",
+    "stem": "Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ Ca(OH)₂ trong dung dịch. Giả thuyết của nhóm học sinh là: “Khi để tiếp xúc với không khí, nồng độ Ca(OH)₂ trong dung dịch nước vôi bão hòa giảm.”\nBước 1: Nhóm học sinh cân 0,403 gam Ca(OH)₂ rồi cho vào cốc chứa 200 mL nước, khuấy đều đến khi chất tan không tan thêm được nữa (bỏ qua sự thay đổi thể tích khi pha chế). Lọc lấy phần dung dịch bão hòa rồi đựng trong chậu thủy tinh (chậu Y) và để tiếp xúc với không khí. Đề minh họa SPT-Đại học sư phạm Hà Nội 2026-2027 Trang 6\nBước 2: Ngay sau khi pha chế, nhóm học sinh lấy 10,00 mL dung dịch trong chậu Y cho vào bình tam giác, nhỏ 2 giọt chỉ thị phenolphthalein. Chuẩn độ dung dịch trong bình tam giác bằng dung dịch HCl 6·10–² M đến khi mất màu hồng thì dừng. Lặp lại thí nghiệm chuẩn độ thêm 1 lần. Thể tích trung bình của dung dịch HCl sau 2 lần chuẩn độ là 7,30 mL. Nồng độ của Ca(OH)₂ xác định được là C1 (M).\nBước 3: Sau 8 ngày pha chế, xác định lại hàm lượng Ca(OH)₂ của dung dịch chứa trong chậu Y tương tự như bước 2. Thể tích trung bình của dung dịch HCl 6·10–² M sau 2 lần chuẩn độ là 7,05 mL. Nồng độ của Ca(OH)₂ xác định được là C2 M. Giả thiết toàn bộ quá trình thí nghiệm đều được thực hiện ở nhiệt độ 25 °C.",
     "statements": [
       {
         "label": "a",
@@ -500,7 +500,7 @@
     "hints": [
       "C1 = ½ × 7,30 × 0,06 / 10 = 0,0219 M; S = C1 × 74 × 0,1 (g/100 g nước)."
     ],
-    "solution": "<b>a) Sai:</b> Nếu mức đầu cao hơn vạch 0 mà vẫn tính từ 0 thì thể tích HCl đọc được nhỏ hơn lượng thực tế đã chảy ra ⇒ nồng độ Ca(OH)<sub>2</sub> tính được sẽ <b>thấp hơn</b> thực tế.<br><b>b) Đúng:</b> C<sub>1</sub> = (7,30 × 0,06) / (2·10,⁰⁰) = 0,0219 M ⇒ trong 100 mL (~100 g nước) có m<sub>Ca(OH)<sub>2</sub></sub> = 0,0219 × 0,1 × 74 = <b>0,162 gam</b>.<br><b>c) Đúng:</b> C<sub>2</sub> = (7,05 × 0,06) / (2·10,⁰⁰) = 0,02115 ≈ <b>0,021 M</b>.<br><b>d) Đúng:</b> C<sub>2</sub> (0,02115 M) &lt; C<sub>1</sub> (0,0219 M) do Ca(OH)<sub>2</sub> hấp thụ CO<sub>2</sub> trong không khí → phù hợp giả thuyết."
+    "solution": "<b>a) Sai:</b> Nếu mức đầu cao hơn vạch 0 mà vẫn tính từ 0 thì thể tích HCl đọc được nhỏ hơn lượng thực tế đã chảy ra ⇒ nồng độ Ca(OH)<sub>2</sub> tính được sẽ <b>thấp hơn</b> thực tế.<br><b>b) Đúng:</b> C<sub>1</sub> = (7,30 × 0,06) / (2·10,00) = 0,0219 M ⇒ trong 100 mL (~100 g nước) có m<sub>Ca(OH)<sub>2</sub></sub> = 0,0219 × 0,1 × 74 = <b>0,162 gam</b>.<br><b>c) Đúng:</b> C<sub>2</sub> = (7,05 × 0,06) / (2·10,00) = 0,02115 ≈ <b>0,021 M</b>.<br><b>d) Đúng:</b> C<sub>2</sub> (0,02115 M) &lt; C<sub>1</sub> (0,0219 M) do Ca(OH)<sub>2</sub> hấp thụ CO<sub>2</sub> trong không khí → phù hợp giả thuyết."
   },
   {
     "id": "spt_sa23",
@@ -530,7 +530,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Anethole có thành phần phần trăm các nguyên tố: 81,08% C; 8,11% H; 10,⁸¹% O. Trên phổ khối lượng của anethole có pic ion phân tử M+ bằng 148. Cho biết:\n– Cho anethole tác dụng với dung dịch KMnO₄ loãng, thu được chất hữu cơ có chứa nhóm –CH(OH)–CH(OH)–. – Cho anethole tác dụng với dung dịch KMnO₄ đun nóng, sau đó acid hóa sản phẩm, thu được một dẫn xuất của benzoic acid có gắn nhóm CH₃O– ở vị trí para. Số đồng phân hình học của anethole là x, số liên kết Cno–H trong phân tử anethole là y. Xác định số xy gồm hai chữ số.",
+    "stem": "Anethole có thành phần phần trăm các nguyên tố: 81,08% C; 8,11% H; 10,81% O. Trên phổ khối lượng của anethole có pic ion phân tử M+ bằng 148. Cho biết:\n– Cho anethole tác dụng với dung dịch KMnO₄ loãng, thu được chất hữu cơ có chứa nhóm –CH(OH)–CH(OH)–. – Cho anethole tác dụng với dung dịch KMnO₄ đun nóng, sau đó acid hóa sản phẩm, thu được một dẫn xuất của benzoic acid có gắn nhóm CH₃O– ở vị trí para. Số đồng phân hình học của anethole là x, số liên kết Cno–H trong phân tử anethole là y. Xác định số xy gồm hai chữ số.",
     "answer": "26",
     "tolerance": 0,
     "unit": "",

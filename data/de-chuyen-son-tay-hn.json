@@ -500,7 +500,7 @@
         "label": "a",
         "text": "Kết quả lần thứ nhất phù hợp với giả thuyết “1 viên A giảm được nhiều HCl hơn 1 viên B”.",
         "ans": true,
-        "trap": "1 viên A: 10,¹³ mmol HCl; 1 viên B: 5,96 mmol HCl ⇒ A > B."
+        "trap": "1 viên A: 10,13 mmol HCl; 1 viên B: 5,96 mmol HCl ⇒ A > B."
       },
       {
         "label": "b",
@@ -512,7 +512,7 @@
         "label": "c",
         "text": "Theo kết quả lần 1, một viên thuốc A làm giảm tối đa được 1,73 mmol HCl.",
         "ans": false,
-        "trap": "Bẫy cực hay! 1,73 mmol là của mẫu nghiền m1 = 0,256 g. Cả viên m0 = 1,503 g là 1,726 × (1,503/0,256) = 10,¹³ mmol!"
+        "trap": "Bẫy cực hay! 1,73 mmol là của mẫu nghiền m1 = 0,256 g. Cả viên m0 = 1,503 g là 1,726 × (1,503/0,256) = 10,13 mmol!"
       },
       {
         "label": "d",
@@ -524,7 +524,7 @@
     "hints": [
       "Đừng quên nhân tỉ lệ m<sub>0</sub> / m<sub>1</sub> khi quy đổi từ mẫu nghiền về 1 viên thuốc!"
     ],
-    "solution": "<div class=\"eq-box\">n<sub>HCl ban đầu</sub> = 25,0 × 0,10¹⁷ = 2,5425 mmol<br>Thuốc A (m<sub>1</sub> = 0,256 g): 2,5425 − 8,10 × 0,10⁰⁸ = 1,726 mmol ⇒ 1 viên = <strong>10,¹³ mmol</strong><br>Thuốc B (m<sub>1</sub> = 0,259 g): 2,5425 − 4,10 × 0,10⁰⁸ = 2,129 mmol ⇒ 1 viên = <strong>5,96 mmol</strong></div>Đáp án: <strong>a) Đ — b) S — c) S — d) Đ</strong>."
+    "solution": "<div class=\"eq-box\">n<sub>HCl ban đầu</sub> = 25,0 × 0,10¹⁷ = 2,5425 mmol<br>Thuốc A (m<sub>1</sub> = 0,256 g): 2,5425 − 8,10 × 0,10⁰⁸ = 1,726 mmol ⇒ 1 viên = <strong>10,13 mmol</strong><br>Thuốc B (m<sub>1</sub> = 0,259 g): 2,5425 − 4,10 × 0,10⁰⁸ = 2,129 mmol ⇒ 1 viên = <strong>5,96 mmol</strong></div>Đáp án: <strong>a) Đ — b) S — c) S — d) Đ</strong>."
   },
   {
     "id": "st_p2c4",
@@ -613,7 +613,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Chuyên Sơn Tây – HN",
-    "stem": "Cellulose và tinh bột đều có công thức chung là (C₆H₁₀O₅)n. Tinh bột gồm hai thành phần là amylose và amylopectin. Thủy phân hoàn toàn cellulose và tinh bột trong môi trường acid đun nóng, thu được glucose theo phương trình hóa học sau: (C₆H₁₀O₅)n + nH₂O —(H⁺, t°)→ nC₆H₁₂O₆ (1) Cho các phát biểu sau:\n(a) Cellulose và tinh bột đều là polymer tự nhiên (polymer thiên nhiên). (b) Phản ứng thủy phân cellulose và tinh bột theo phương trình (1) là phản ứng tăng mạch polymer. (c) Vì cellulose và tinh bột đều có công thức chung là (C₆H₁₀O₅)n nên phân tử khối của cellulose và tinh bột đều bằng nhau. (d) Cellulose và amylopectin đều cấu tạo từ các đơn vị glucose liên kết với nhau bằng các liên kết glycoside nên chúng đều có cấu tạo mạch polymer phân nhánh. Số nhận định đúng là",
+    "stem": "Cellulose và tinh bột đều có công thức chung là (C₆H₁₀O₅)ₙ. Tinh bột gồm hai thành phần là amylose và amylopectin. Thủy phân hoàn toàn cellulose và tinh bột trong môi trường acid đun nóng, thu được glucose theo phương trình hóa học sau: (C₆H₁₀O₅)ₙ + nH₂O —(H⁺, t°)→ nC₆H₁₂O₆ (1) Cho các phát biểu sau:\n(a) Cellulose và tinh bột đều là polymer tự nhiên (polymer thiên nhiên). (b) Phản ứng thủy phân cellulose và tinh bột theo phương trình (1) là phản ứng tăng mạch polymer. (c) Vì cellulose và tinh bột đều có công thức chung là (C₆H₁₀O₅)ₙ nên phân tử khối của cellulose và tinh bột đều bằng nhau. (d) Cellulose và amylopectin đều cấu tạo từ các đơn vị glucose liên kết với nhau bằng các liên kết glycoside nên chúng đều có cấu tạo mạch polymer phân nhánh. Số nhận định đúng là",
     "answer": "4",
     "accept": [
       "4"

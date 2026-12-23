@@ -175,13 +175,18 @@
       let t = line.trim();
       if (!/[→⇌⇋⟶⇄]/.test(t)) return [t];
 
-      // Case A: Multiple numbered equations on one line: "(1) ... -> ...; (2) ... -> ..."
+      // Case A: Multiple numbered equations on one line — either "(1) eq; (2) eq" OR "eq (1) eq (2) eq (3)"
       if (/\(1\)/.test(t) && /\(2\)/.test(t) && /[→⇌⇋⟶⇄]/.test(t)) {
-        // Split lead-in before (1) if preceded by ":"
-        let s = t.replace(/(:)\s*(\(1\)\s+)/, '$1\n$2');
-        s = s.replace(/[;.]\s*(\(\d+\)\s+)/g, '\n$1');
+        let s = t;
+        if (/^\(1\)|:\s*\(1\)/.test(s)) {
+          s = s.replace(/(:)\s*(\(1\)\s+)/, '$1\n$2');
+          s = s.replace(/[;.]\s*(\(\d+\)\s+)/g, '\n$1');
+        } else {
+          // Equations numbered at the end: "eq1 (1) eq2 (2) eq3 (3) Trailing prose..."
+          s = s.replace(/(\(\d+\))\s+(?=\S)/g, '$1\n');
+        }
         // Split trailing Vietnamese question after the last equation
-        s = s.replace(/([.])\s+((?:Chiều |Số |Nếu |Khi |Trong |Hãy |Phát biểu |Nhận định |Các |Cho |Tính |Biết |Giá trị |Tổng |Ở |Tại |Kết luận |Từ )[^→⇌⇋⟶⇄]+)$/, '$1\n$2');
+        s = s.replace(/([.)])\s+((?:Chiều |Số |Nếu |Khi |Trong |Hãy |Phát biểu |Nhận định |Các |Cho |Tính |Biết |Giá trị |Tổng |Ở |Tại |Kết luận |Từ |Nhằm |Để |Gán |Liệt kê |Xét |Sắp xếp |Xác định )[^→⇌⇋⟶⇄]+)$/, '$1\n$2');
         const out = [];
         s.split('\n').forEach(p => { if (p.trim()) out.push(p.trim()); });
         if (out.length > 1) return out;
@@ -202,7 +207,7 @@
 
       // Case C: Already a standalone equation — check if a Vietnamese prose sentence follows it
       if (isStandaloneEquation(t)) {
-        const mTrail = t.match(/^(.+?[→⇌⇋⟶⇄].+?(?:\.|\)|kJ(?:\/mol)?))\s+((?:Một |Khi |Để |Nếu |Biết |Cho |Có các |Tính |Trong |Sau |Ở |Tại |Giá trị |Khối lượng |Thể tích |Phần trăm |Số |Hiệu suất |Tổng |Giả |Nhiệt |Người ta |Phản ứng |Cần |Hòa tan |Đốt cháy )[^→⇌⇋⟶⇄]+)$/);
+        const mTrail = t.match(/^(.+?[→⇌⇋⟶⇄].+?(?:\.|\)|kJ(?:\/mol)?))\s+((?:Một |Khi |Để |Nhằm |Nếu |Biết |Cho |Có các |Tính |Trong |Sau |Ở |Tại |Giá trị |Khối lượng |Thể tích |Phần trăm |Số |Hiệu suất |Tổng |Giả |Nhiệt |Người ta |Phản ứng |Cần |Hòa tan |Đốt cháy |Gán |Liệt kê |Xét |Sắp xếp |Xác định |Hãy )[^→⇌⇋⟶⇄]+)$/);
         if (mTrail) {
           return [mTrail[1].trim(), mTrail[2].trim()];
         }
@@ -256,7 +261,7 @@
       }
 
       // 3. Break closing question after the last (a)-(g) or (1)-(6) item
-      s = s.replace(/([.?!])\s+((?:Các nhận định (?:không )?đúng|Các nhận định sai|Số nhận định (?:không )?đúng|Số nhận định sai|Các phát biểu (?:không )?đúng|Các phát biểu sai|Số phát biểu (?:không )?đúng|Số phát biểu sai|Phát biểu (?:không )?đúng|Nhận định (?:không )?đúng|Phát biểu nào sau đây|Nhận định nào sau đây|Những phát biểu nào|Những nhận định nào|Tổng số phát biểu|Thứ tự đúng|Cặp nhận định|Số thí nghiệm|Số chất|Số phản ứng|Có bao nhiêu)[^\n]{0,140})$/gm, '$1\n$2');
+      s = s.replace(/([.?!])\s+((?:Các nhận định (?:không )?đúng|Các nhận định sai|Số nhận định (?:không )?đúng|Số nhận định sai|Các phát biểu (?:không )?đúng|Các phát biểu sai|Số phát biểu (?:không )?đúng|Số phát biểu sai|Phát biểu (?:không )?đúng|Nhận định (?:không )?đúng|Phát biểu nào sau đây|Nhận định nào sau đây|Những phát biểu nào|Những nhận định nào|Tổng số phát biểu|Thứ tự đúng|Cặp nhận định|Số thí nghiệm|Số chất|Số phản ứng|Có bao nhiêu|Liệt kê các|Gán số thứ tự)[^\n]{0,140})$/gm, '$1\n$2');
 
       // 4. Split lines and further extract inline chemical equations
       const rawLines = s.split('\n').map(l => l.trim()).filter(Boolean);
@@ -270,17 +275,37 @@
       // 5. Render each line into authentic exam HTML blocks
       const blocks = [];
       let listBuf = [];
+      let mdTableBuf = [];
       const flushList = () => {
         if (listBuf.length) {
           blocks.push(`<div class="exam-list">${listBuf.join('')}</div>`);
           listBuf = [];
         }
       };
+      const flushMdTable = () => {
+        if (mdTableBuf.length) {
+          const rows = mdTableBuf.map(r => r.slice(1, -1).split('|').map(c => formatExamNotes(c.trim())));
+          const head = `<thead><tr>${rows[0].map(c => `<th>${c}</th>`).join('')}</tr></thead>`;
+          const body = rows.length > 1
+            ? `<tbody>${rows.slice(1).map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>`
+            : '';
+          blocks.push(`<div class="table-wrap"><table class="exam-table">${head}${body}</table></div>`);
+          mdTableBuf = [];
+        }
+      };
 
-      const closingRx = /^(?:Các nhận định (?:không )?đúng|Các nhận định sai|Số nhận định (?:không )?đúng|Số nhận định sai|Các phát biểu (?:không )?đúng|Các phát biểu sai|Số phát biểu (?:không )?đúng|Số phát biểu sai|Phát biểu (?:không )?đúng|Nhận định (?:không )?đúng|Phát biểu nào sau đây|Nhận định nào sau đây|Những phát biểu|Những nhận định|Tổng số phát biểu|Thứ tự đúng|Cặp nhận định|Có bao nhiêu phát biểu|Có bao nhiêu nhận định)/i;
+      const closingRx = /^(?:Các nhận định (?:không )?đúng|Các nhận định sai|Số nhận định (?:không )?đúng|Số nhận định sai|Các phát biểu (?:không )?đúng|Các phát biểu sai|Số phát biểu (?:không )?đúng|Số phát biểu sai|Phát biểu (?:không )?đúng|Nhận định (?:không )?đúng|Phát biểu nào sau đây|Nhận định nào sau đây|Những phát biểu|Những nhận định|Tổng số phát biểu|Thứ tự đúng|Cặp nhận định|Có bao nhiêu phát biểu|Có bao nhiêu nhận định|Liệt kê các|Gán số thứ tự)/i;
 
       lines.forEach((line, idx) => {
-        // Pipe-separated mini data table
+        // Multi-row Markdown-style pipe table: | col1 | col2 | ... |
+        if (line.startsWith('|') && line.endsWith('|') && line.split('|').length >= 4) {
+          flushList();
+          mdTableBuf.push(line);
+          return;
+        }
+        flushMdTable();
+
+        // Single-line pipe-separated mini data table
         const tbl = tryParsePipeTable(line);
         if (tbl) {
           flushList();
@@ -335,6 +360,7 @@
       });
 
       flushList();
+      flushMdTable();
       return highlightTraps(renderChemArrows(blocks.join('')), traps, trapOn);
     }
 
