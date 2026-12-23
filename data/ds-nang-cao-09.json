@@ -942,7 +942,7 @@
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 09",
     "image": "images/ds09_q28.webp",
-    "stem": "Điện phân dung dịch NaCl để điều chế Cl₂ và NaOH là một trong những quá trình điện phân quan trọng trong công nghiệp. Trong thực tế, người ta điện phân dung dịch NaCl bão hòa có nồng độ 300 g.L-1 với điện cực trơ, có màng ngăn điện cực. Sau một thời gian điện phân, nồng độ dung dịch NaCl tại anode giảm xuống đến mức 200 g.L-1 gọi là “nước muối nghèo” và được đưa ra khỏi bể điện phân, đồng thời dung dịch NaCl bão hoà mới sẽ được bổ sung vào để tiếp tục quá trình điện phân (Xem sơ đồ bên dưới). Một trong những nguyên nhân được giải thích cho việc đưa “nước muối nghèo” ra khỏi bể điện phân là nếu tiếp tục điện phân với “nước muối nghèo” thì sẽ xảy ra sự oxi hóa H₂O, làm giảm hiệu suất điện phân.",
+    "stem": "Điện phân dung dịch NaCl để điều chế Cl₂ và NaOH là một trong những quá trình điện phân quan trọng trong công nghiệp. Trong thực tế, người ta điện phân dung dịch NaCl bão hòa có nồng độ 300 g·L⁻¹ với điện cực trơ, có màng ngăn điện cực. Sau một thời gian điện phân, nồng độ dung dịch NaCl tại anode giảm xuống đến mức 200 g·L⁻¹ gọi là “nước muối nghèo” và được đưa ra khỏi bể điện phân, đồng thời dung dịch NaCl bão hoà mới sẽ được bổ sung vào để tiếp tục quá trình điện phân (Xem sơ đồ bên dưới). Một trong những nguyên nhân được giải thích cho việc đưa “nước muối nghèo” ra khỏi bể điện phân là nếu tiếp tục điện phân với “nước muối nghèo” thì sẽ xảy ra sự oxi hóa H₂O, làm giảm hiệu suất điện phân.",
     "statements": [
       {
         "label": "a",
@@ -1149,7 +1149,7 @@
         "label": "a",
         "text": "Từ kết quả thí nghiệm, kết luận giả thuyết “nhiệt độ càng cao thì lượng lactic acid thu được càng nhiều” là đúng.",
         "ans": false,
-        "trap": "Ở 45°C lượng NaOH giảm từ 10,⁵ mL xuống 7,0 mL → nhiệt độ quá cao làm giảm hoạt tính vi sinh vật!"
+        "trap": "Ở 45°C lượng NaOH giảm từ 10,5 mL xuống 7,0 mL → nhiệt độ quá cao làm giảm hoạt tính vi sinh vật!"
       },
       {
         "label": "b",
@@ -1173,7 +1173,7 @@
     "hints": [
       "Tính n(lactic acid) trong 5 mL mẫu 3 rồi nhân 40 (= 200/5) và nhân M = 90."
     ],
-    "solution": "<b>a) Sai:</b> Khi tăng từ 37°C lên 45°C, thể tích NaOH giảm mạnh (10,⁵ → 7,0 mL), chứng tỏ giả thuyết sai.<br><b>b) Sai:</b> Mẫu trắng cần 0,0 mL NaOH ⇒ không có lactic acid.<br><b>c) Đúng:</b> Mẫu 3 (37°C) đạt lượng lactic acid lớn nhất (10,⁵ mL NaOH).<br><b>d) Đúng:</b> n<sub>lactic (200 mL)</sub> = (10,⁵·10<sup>−3</sup> × 0,1) × (200 / 5) = 0,042 mol ⇒ m = 0,042 × 90 = <b>3,78 gam</b>."
+    "solution": "<b>a) Sai:</b> Khi tăng từ 37°C lên 45°C, thể tích NaOH giảm mạnh (10,5 → 7,0 mL), chứng tỏ giả thuyết sai.<br><b>b) Sai:</b> Mẫu trắng cần 0,0 mL NaOH ⇒ không có lactic acid.<br><b>c) Đúng:</b> Mẫu 3 (37°C) đạt lượng lactic acid lớn nhất (10,5 mL NaOH).<br><b>d) Đúng:</b> n<sub>lactic (200 mL)</sub> = (10,5·10<sup>−3</sup> × 0,1) × (200 / 5) = 0,042 mol ⇒ m = 0,042 × 90 = <b>3,78 gam</b>."
   },
   {
     "id": "ds09_q34",
@@ -1427,13 +1427,13 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 09",
-    "stem": "Một học sinh thực hiện các thí nghiệm chuẩn độ dung dịch HCl (có nồng độ trong khoảng 0,10M – 0,12M) bằng dung dịch NaOH 0,0985M với chỉ thị phenolphthalein như sau:\n- Thí nghiệm 1: Dung dịch NaOH được cho vào burette (loại 25 mL); bình tam giác (loại 100 mL) chứa 10,⁰ mL dung dịch HCl và 2 giọt chất chỉ thị phenolphtalein. Thể tích dung dịch NaOH trung bình sau 3 lần chuẩn độ là 10,³⁵ mL.\n- Thí nghiệm 2: Dung dịch HCl được cho vào burette (loại 25 mL); bình tam giác (loại 100 mL) chứa 10,⁰ mL dung dịch NaOH và 2 giọt chất chỉ thị phenolphthalein. Thể tích dung dịch HCl trung bình sau 3 lần chuẩn độ là V1 mL.",
+    "stem": "Một học sinh thực hiện các thí nghiệm chuẩn độ dung dịch HCl (có nồng độ trong khoảng 0,10M – 0,12M) bằng dung dịch NaOH 0,0985M với chỉ thị phenolphthalein như sau:\n- Thí nghiệm 1: Dung dịch NaOH được cho vào burette (loại 25 mL); bình tam giác (loại 100 mL) chứa 10,0 mL dung dịch HCl và 2 giọt chất chỉ thị phenolphtalein. Thể tích dung dịch NaOH trung bình sau 3 lần chuẩn độ là 10,35 mL.\n- Thí nghiệm 2: Dung dịch HCl được cho vào burette (loại 25 mL); bình tam giác (loại 100 mL) chứa 10,0 mL dung dịch NaOH và 2 giọt chất chỉ thị phenolphthalein. Thể tích dung dịch HCl trung bình sau 3 lần chuẩn độ là V1 mL.",
     "statements": [
       {
         "label": "a",
         "text": "Nồng độ của dung dịch HCl xác định được từ thí nghiệm 1 là 0,10⁵⁰ M.",
         "ans": false,
-        "trap": "C(HCl) = 10,³⁵ × 0,0985 / 10,⁰ = 0,10¹⁹ M!"
+        "trap": "C(HCl) = 10,35 × 0,0985 / 10,0 = 0,10¹⁹ M!"
       },
       {
         "label": "b",
@@ -1449,14 +1449,14 @@
       },
       {
         "label": "d",
-        "text": "Nếu nồng độ dung dịch HCl xác định được từ TN1 và TN2 là như nhau thì giá trị của V<sub>1</sub> bằng 10,³⁵ mL.",
+        "text": "Nếu nồng độ dung dịch HCl xác định được từ TN1 và TN2 là như nhau thì giá trị của V<sub>1</sub> bằng 10,35 mL.",
         "ans": false,
-        "trap": "V₁ = (10,⁰ × 0,0985) / 0,10¹⁹⁵ = 9,66 mL (vì C_HCl > C_NaOH)!"
+        "trap": "V₁ = (10,0 × 0,0985) / 0,10¹⁹⁵ = 9,66 mL (vì C_HCl > C_NaOH)!"
       }
     ],
     "hints": [
       "Tính C(HCl) = 10,³⁵ × 0,0985 / 10,⁰ rồi suy ra V₁ = 10,⁰ × 0,0985 / C(HCl)."
     ],
-    "solution": "<b>a) Sai:</b> C<sub>HCl</sub> = (10,³⁵ × 0,0985) / 10,⁰ = <b>0,10¹⁹⁵ M</b> (≈ 0,10¹⁹ M, không phải 0,10⁵⁰ M).<br><b>b) Sai:</b> Ở TN1 pH tăng dần từ acid sang kiềm nhẹ; ở TN2 pH giảm dần từ kiềm sang trung tính/acid.<br><b>c) Sai:</b> TN1 (HCl trong bình tam giác) đổi từ <b>không màu → hồng nhạt</b>; TN2 (NaOH trong bình tam giác) mới đổi từ hồng → không màu.<br><b>d) Sai:</b> V<sub>1</sub> = (10,⁰ × 0,0985) / 0,10¹⁹⁵ = <b>9,66 mL</b> (không phải 10,³⁵ mL)."
+    "solution": "<b>a) Sai:</b> C<sub>HCl</sub> = (10,35 × 0,0985) / 10,0 = <b>0,10¹⁹⁵ M</b> (≈ 0,10¹⁹ M, không phải 0,10⁵⁰ M).<br><b>b) Sai:</b> Ở TN1 pH tăng dần từ acid sang kiềm nhẹ; ở TN2 pH giảm dần từ kiềm sang trung tính/acid.<br><b>c) Sai:</b> TN1 (HCl trong bình tam giác) đổi từ <b>không màu → hồng nhạt</b>; TN2 (NaOH trong bình tam giác) mới đổi từ hồng → không màu.<br><b>d) Sai:</b> V<sub>1</sub> = (10,0 × 0,0985) / 0,10¹⁹⁵ = <b>9,66 mL</b> (không phải 10,35 mL)."
   }
 ]

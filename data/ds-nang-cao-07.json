@@ -473,15 +473,15 @@
       },
       {
         "label": "d",
-        "text": "Giá thành mỗi tấm nhôm thành phẩm là 10,⁸ triệu đồng.",
+        "text": "Giá thành mỗi tấm nhôm thành phẩm là 10,8 triệu đồng.",
         "ans": true,
-        "trap": "V = 100×50×10 = 50 000 cm<sup>3</sup> ⇒ m = 50 000 × 2,7 = 135 kg = 0,135 tấn ⇒ Giá = 0,135 × 80 = 10,⁸ triệu đồng."
+        "trap": "V = 100×50×10 = 50 000 cm<sup>3</sup> ⇒ m = 50 000 × 2,7 = 135 kg = 0,135 tấn ⇒ Giá = 0,135 × 80 = 10,8 triệu đồng."
       }
     ],
     "hints": [
       "Chú ý hiệu suất sử dụng điện năng 95%: điện năng cần tiêu thụ thực tế = A<sub>lí thuyết</sub> / 0,95."
     ],
-    "solution": "<b>a) Đúng:</b> Anode than chì bị O<sub>2</sub> đốt cháy ở nhiệt độ cao tạo chủ yếu CO<sub>2</sub> và CO.<br><b>b) Sai:</b> Tại cathode xảy ra sự <b>khử</b> Al<sup>3+</sup> + 3e → Al.<br><b>c) Sai:</b> n<sub>Al</sub> = 10<sup>6</sup> mol ⇒ n<sub>e</sub> = 3×10<sup>6</sup> mol ⇒ A = (4,8 × 3×10<sup>6</sup> × 96494) / 0,95 = 1,4626×10<sup>12</sup> J = 406 290,5 kWh ⇒ Chi phí = 406 290,5 × 1600 ≈ <b>650 triệu đồng</b>.<br><b>d) Đúng:</b> m<sub>1 tấm</sub> = 100×50·10×²,7 = 135 kg = 0,135 tấn ⇒ Giá = 0,135 × 80 = <b>10,⁸ triệu đồng</b>."
+    "solution": "<b>a) Đúng:</b> Anode than chì bị O<sub>2</sub> đốt cháy ở nhiệt độ cao tạo chủ yếu CO<sub>2</sub> và CO.<br><b>b) Sai:</b> Tại cathode xảy ra sự <b>khử</b> Al<sup>3+</sup> + 3e → Al.<br><b>c) Sai:</b> n<sub>Al</sub> = 10<sup>6</sup> mol ⇒ n<sub>e</sub> = 3×10<sup>6</sup> mol ⇒ A = (4,8 × 3×10<sup>6</sup> × 96494) / 0,95 = 1,4626×10<sup>12</sup> J = 406 290,5 kWh ⇒ Chi phí = 406 290,5 × 1600 ≈ <b>650 triệu đồng</b>.<br><b>d) Đúng:</b> m<sub>1 tấm</sub> = 100×50·10×²,7 = 135 kg = 0,135 tấn ⇒ Giá = 0,135 × 80 = <b>10,8 triệu đồng</b>."
   },
   {
     "id": "ds07_q13",
@@ -1221,7 +1221,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 07",
-    "stem": "<p>Một nhóm học sinh mạ đồng lên chiếc chìa khóa thép (35,2 g) dùng cực dương là đồng xu hợp kim Cu–Zn (95% Cu, 10,³ g) trong 300 mL dung dịch CuSO<sub>4</sub> 0,5 M. Cường độ dòng điện ban đầu là 2,0 A; sau mỗi khoảng thời gian x phút lại cân chìa khóa và tăng cường độ dòng thêm 0,5 A:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thời điểm</th><th>Ban đầu</th><th>x phút (I = 2,0 A)</th><th>2x phút (I = 2,5 A)</th><th>3x phút (I = 3,0 A)</th></tr></thead><tbody><tr><td>Khối lượng chìa khóa</td><td>35,2 g</td><td>35,6 g</td><td>36,1 g</td><td>m gam</td></tr></tbody></table></div><p>Dự đoán ban đầu của nhóm: <i>“Khi tăng cường độ dòng điện, lượng đồng bám lên chìa khóa thép trong cùng một khoảng thời gian sẽ tăng”</i>.</p>",
+    "stem": "<p>Một nhóm học sinh mạ đồng lên chiếc chìa khóa thép (35,2 g) dùng cực dương là đồng xu hợp kim Cu–Zn (95% Cu, 10,3 g) trong 300 mL dung dịch CuSO<sub>4</sub> 0,5 M. Cường độ dòng điện ban đầu là 2,0 A; sau mỗi khoảng thời gian x phút lại cân chìa khóa và tăng cường độ dòng thêm 0,5 A:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thời điểm</th><th>Ban đầu</th><th>x phút (I = 2,0 A)</th><th>2x phút (I = 2,5 A)</th><th>3x phút (I = 3,0 A)</th></tr></thead><tbody><tr><td>Khối lượng chìa khóa</td><td>35,2 g</td><td>35,6 g</td><td>36,1 g</td><td>m gam</td></tr></tbody></table></div><p>Dự đoán ban đầu của nhóm: <i>“Khi tăng cường độ dòng điện, lượng đồng bám lên chìa khóa thép trong cùng một khoảng thời gian sẽ tăng”</i>.</p>",
     "statements": [
       {
         "label": "a",
@@ -1319,7 +1319,7 @@
       },
       {
         "label": "c",
-        "text": "Biết d<sub>Ag</sub> = 10,⁴⁹ g/cm<sup>3</sup>, hiệu suất tráng gương 96% và toàn bộ Ag bám hết vào gương: để sản xuất 2 400 tấm gương (40 cm × 60 cm, lớp bạc dày 10<sup>-5</sup> cm) cần dung dịch chứa 524,5 gam glucose.",
+        "text": "Biết d<sub>Ag</sub> = 10,49 g/cm<sup>3</sup>, hiệu suất tráng gương 96% và toàn bộ Ag bám hết vào gương: để sản xuất 2 400 tấm gương (40 cm × 60 cm, lớp bạc dày 10<sup>-5</sup> cm) cần dung dịch chứa 524,5 gam glucose.",
         "ans": true,
         "trap": "V<sub>Ag</sub> = 2400 × 40 × 60 × 10<sup>-5</sup> = 57,6 cm<sup>3</sup> ⇒ m<sub>Ag</sub> = 604,224 g ⇒ m<sub>glucose</sub> = (604,224 / 216) × 180 / 0,96 = 524,5 g."
       },
@@ -1333,7 +1333,7 @@
     "hints": [
       "1 mol glucose (180 g) → 2 mol Ag (216 g); nhớ chia cho hiệu suất 0,96."
     ],
-    "solution": "<b>a) Sai:</b> Ở nhiệt độ thường chỉ tạo phức màu xanh lam (không có sự oxi hóa).<br><b>b) Sai:</b> Ăn nhiều tinh bột vẫn chuyển hóa thành lượng lớn glucose gây tăng đường huyết.<br><b>c) Đúng:</b> m<sub>Ag</sub> = 2400 × 40 × 60 × 10<sup>-5</sup> × 10,⁴⁹ = 604,224 g ⇒ m<sub>glucose</sub> = (604,224 / 216) × 180 / 0,96 = <b>524,5 g</b>.<br><b>d) Sai:</b> Hai dạng vòng phải mở vòng sang dạng mạch hở mới phản ứng với thuốc thử Tollens."
+    "solution": "<b>a) Sai:</b> Ở nhiệt độ thường chỉ tạo phức màu xanh lam (không có sự oxi hóa).<br><b>b) Sai:</b> Ăn nhiều tinh bột vẫn chuyển hóa thành lượng lớn glucose gây tăng đường huyết.<br><b>c) Đúng:</b> m<sub>Ag</sub> = 2400 × 40 × 60 × 10<sup>-5</sup> × 10,49 = 604,224 g ⇒ m<sub>glucose</sub> = (604,224 / 216) × 180 / 0,96 = <b>524,5 g</b>.<br><b>d) Sai:</b> Hai dạng vòng phải mở vòng sang dạng mạch hở mới phản ứng với thuốc thử Tollens."
   },
   {
     "id": "ds07_q37",
@@ -1465,7 +1465,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 07",
     "image": "images/ds07_q40.webp",
-    "stem": "Năm 2025, toàn tỉnh Bắc Ninh có diện tích trồng bưởi khoảng 54000 ha, tập trung tại các xã, phường như: Lục Ngạn, Lục Sơn, Nghĩa Phương, Đông Phú,. sản lượng ước tính đạt 48000 tấn. Trong vỏ quả bưởi có chứa nhiều tinh dầu, có mùi thơm đặc trung và các tác dụng dược lý. Nhóm chất chính trong tinh dầu vỏ bười là một số terpenes (các hydrocarbon có công thức chung là (C₅H₈)n, n ≥ 2). Trong một dự án STEM, một nhóm học sinh đưa ra giả thuyết nghiên cứu: \"Có thể tách được tinh dầu từ vỏ quả bưởi bằng phương pháp chung cất lôi cuốn hơi nước ở khoảng nhiệt độ sôi của nước\". Để kiểm chứng, nhóm tiến hành thí nghiệm theo mô hình như hình vẽ và quy trình sau:\n• Bước 1: Cho một lượng vỏ quả bưởi tươi đã cắt nhỏ vào bình chứa nguyên liệu (4).\n• Bước 2: Lắp đặt hệ thống chưng cất, cho dòng nước làm mát chảy vào từ cửa dưới (6) và chảy ra ở cửa trên (7) của bộ phận ngưng tụ.\n• Bước 3: Đun sôi nước ở bình (2) đề hơi nước (3) đi qua bình chứa vỏ quả bưởi (4).\n• Bước 4: Thu hỗn hợp lỏng ngưng tụ (8) vào bình tách (9) và để yên cho hỗn hợp tách lớp.",
+    "stem": "Năm 2025, toàn tỉnh Bắc Ninh có diện tích trồng bưởi khoảng 54000 ha, tập trung tại các xã, phường như: Lục Ngạn, Lục Sơn, Nghĩa Phương, Đông Phú,. sản lượng ước tính đạt 48000 tấn. Trong vỏ quả bưởi có chứa nhiều tinh dầu, có mùi thơm đặc trung và các tác dụng dược lý. Nhóm chất chính trong tinh dầu vỏ bười là một số terpenes (các hydrocarbon có công thức chung là (C₅H₈)ₙ, n ≥ 2). Trong một dự án STEM, một nhóm học sinh đưa ra giả thuyết nghiên cứu: \"Có thể tách được tinh dầu từ vỏ quả bưởi bằng phương pháp chung cất lôi cuốn hơi nước ở khoảng nhiệt độ sôi của nước\". Để kiểm chứng, nhóm tiến hành thí nghiệm theo mô hình như hình vẽ và quy trình sau:\n• Bước 1: Cho một lượng vỏ quả bưởi tươi đã cắt nhỏ vào bình chứa nguyên liệu (4).\n• Bước 2: Lắp đặt hệ thống chưng cất, cho dòng nước làm mát chảy vào từ cửa dưới (6) và chảy ra ở cửa trên (7) của bộ phận ngưng tụ.\n• Bước 3: Đun sôi nước ở bình (2) đề hơi nước (3) đi qua bình chứa vỏ quả bưởi (4).\n• Bước 4: Thu hỗn hợp lỏng ngưng tụ (8) vào bình tách (9) và để yên cho hỗn hợp tách lớp.",
     "statements": [
       {
         "label": "a",

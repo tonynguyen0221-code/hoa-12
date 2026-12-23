@@ -8,13 +8,13 @@
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 03",
     "image": "images/ds03_q1.webp",
-    "stem": "<p>Vaniline là một dẫn xuất họ phenol – một trong những thành phần dùng để tạo hương vani trong thực phẩm. Một nhóm học sinh xác định độ tinh khiết của vaniline thương mại bằng phương pháp chuẩn độ acid – base: khi chuẩn độ dung dịch chứa đồng thời NaOH và muối của vaniline bằng chỉ thị thymolphthalein và methyl da cam thì dung dịch chuyển từ xanh sang vàng khi NaOH vừa hết, và từ vàng sang đỏ khi muối của vaniline phản ứng vừa hết.</p><p>• <b>Bước 1:</b> Cân 5,050 g vaniline thương mại cho vào bình định mức 500 mL, hòa tan và định mức bằng dung dịch NaOH 0,100 M đến vạch định mức được dung dịch X.<br>• <b>Bước 2:</b> Lấy dung dịch HCl 0,200 M vào burette và 20 mL dung dịch X vào cốc, thêm chỉ thị và chuẩn độ ở 50 °C.<br>• <b>Bước 3:</b> Ghi thể tích HCl khi chuyển xanh → vàng (V<sub>1</sub>) và vàng → đỏ (V<sub>2</sub>) qua 3 lần lặp lại:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td>V<sub>1</sub> (mL)</td><td>3,45</td><td>3,35</td><td>3,40</td></tr><tr><td>V<sub>2</sub> (mL)</td><td>10,¹</td><td>9,9</td><td>10,⁰</td></tr></tbody></table></div><p>Nhóm học sinh đặt giả thuyết: <i>“Dựa vào sự chênh lệch thể tích V<sub>2</sub> với V<sub>1</sub> có thể xác định được hàm lượng vaniline trong mẫu”</i>. Cho công thức cấu tạo của Vaniline như hình bên.</p>",
+    "stem": "<p>Vaniline là một dẫn xuất họ phenol – một trong những thành phần dùng để tạo hương vani trong thực phẩm. Một nhóm học sinh xác định độ tinh khiết của vaniline thương mại bằng phương pháp chuẩn độ acid – base: khi chuẩn độ dung dịch chứa đồng thời NaOH và muối của vaniline bằng chỉ thị thymolphthalein và methyl da cam thì dung dịch chuyển từ xanh sang vàng khi NaOH vừa hết, và từ vàng sang đỏ khi muối của vaniline phản ứng vừa hết.</p><p>• <b>Bước 1:</b> Cân 5,050 g vaniline thương mại cho vào bình định mức 500 mL, hòa tan và định mức bằng dung dịch NaOH 0,100 M đến vạch định mức được dung dịch X.<br>• <b>Bước 2:</b> Lấy dung dịch HCl 0,200 M vào burette và 20 mL dung dịch X vào cốc, thêm chỉ thị và chuẩn độ ở 50 °C.<br>• <b>Bước 3:</b> Ghi thể tích HCl khi chuyển xanh → vàng (V<sub>1</sub>) và vàng → đỏ (V<sub>2</sub>) qua 3 lần lặp lại:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td>V<sub>1</sub> (mL)</td><td>3,45</td><td>3,35</td><td>3,40</td></tr><tr><td>V<sub>2</sub> (mL)</td><td>10,1</td><td>9,9</td><td>10,0</td></tr></tbody></table></div><p>Nhóm học sinh đặt giả thuyết: <i>“Dựa vào sự chênh lệch thể tích V<sub>2</sub> với V<sub>1</sub> có thể xác định được hàm lượng vaniline trong mẫu”</i>. Cho công thức cấu tạo của Vaniline như hình bên.</p>",
     "statements": [
       {
         "label": "a",
         "text": "Hàm lượng vaniline xác định được dựa vào phép chuẩn độ khoảng 99,33%.",
         "ans": true,
-        "trap": "V<sub>tb1</sub> = 3,40 mL; V<sub>tb2</sub> = 10,⁰ mL ⇒ V<sub>2</sub> − V<sub>1</sub> = 6,60 mL. n<sub>vaniline (500 mL)</sub> = 0,200 × 6,60×10<sup>-3</sup> × (500/20) = 0,033 mol ⇒ %m = 0,033 × 152 / 5,050 = 99,33%."
+        "trap": "V<sub>tb1</sub> = 3,40 mL; V<sub>tb2</sub> = 10,0 mL ⇒ V<sub>2</sub> − V<sub>1</sub> = 6,60 mL. n<sub>vaniline (500 mL)</sub> = 0,200 × 6,60×10<sup>-3</sup> × (500/20) = 0,033 mol ⇒ %m = 0,033 × 152 / 5,050 = 99,33%."
       },
       {
         "label": "b",
@@ -38,7 +38,7 @@
     "hints": [
       "Vaniline là C<sub>8</sub>H<sub>8</sub>O<sub>3</sub> (M = 152); thể tích HCl trung hòa muối vaniline là V<sub>2</sub> − V<sub>1</sub>."
     ],
-    "solution": "<b>a) Đúng:</b> V<sub>tb1</sub> = 3,40 mL; V<sub>tb2</sub> = 10,⁰⁰ mL ⇒ ΔV = 6,60 mL. Số mol vaniline trong 500 mL: n = 0,200 × (6,60/10⁰⁰) × (500/20) = 0,033 mol ⇒ m = 0,033 × 152 = 5,016 g ⇒ %m = 5,016 / 5,050 × 100% = <b>99,33%</b>.<br><b>b) Đúng:</b> Rút gọn trực tiếp từ bước tính trên với M(C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>) = 152.<br><b>c) Đúng:</b> HCl trung hòa NaOH dư trước (0 → V<sub>1</sub>), sau đó tái tạo vaniline từ muối (V<sub>1</sub> → V<sub>2</sub>) theo tỉ lệ 1:1.<br><b>d) Sai:</b> Tại điểm chuyển sang màu đỏ, muối sodium của vaniline đã phản ứng hết thành vaniline tự do, chất tan gồm NaCl và vaniline."
+    "solution": "<b>a) Đúng:</b> V<sub>tb1</sub> = 3,40 mL; V<sub>tb2</sub> = 10,00 mL ⇒ ΔV = 6,60 mL. Số mol vaniline trong 500 mL: n = 0,200 × (6,60/10⁰⁰) × (500/20) = 0,033 mol ⇒ m = 0,033 × 152 = 5,016 g ⇒ %m = 5,016 / 5,050 × 100% = <b>99,33%</b>.<br><b>b) Đúng:</b> Rút gọn trực tiếp từ bước tính trên với M(C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>) = 152.<br><b>c) Đúng:</b> HCl trung hòa NaOH dư trước (0 → V<sub>1</sub>), sau đó tái tạo vaniline từ muối (V<sub>1</sub> → V<sub>2</sub>) theo tỉ lệ 1:1.<br><b>d) Sai:</b> Tại điểm chuyển sang màu đỏ, muối sodium của vaniline đã phản ứng hết thành vaniline tự do, chất tan gồm NaCl và vaniline."
   },
   {
     "id": "ds03_q2",
@@ -192,15 +192,15 @@
       },
       {
         "label": "d",
-        "text": "Phân tử α-terpineol có chứa 10,²⁵% oxygen về khối lượng.",
+        "text": "Phân tử α-terpineol có chứa 10,25% oxygen về khối lượng.",
         "ans": false,
-        "trap": "α-terpineol có CTPT C<sub>10</sub>H<sub>18</sub>O (M = 154) ⇒ %O = 16 / 154 × 100% = 10,³⁹% ≠ 10,²⁵%."
+        "trap": "α-terpineol có CTPT C<sub>10</sub>H<sub>18</sub>O (M = 154) ⇒ %O = 16 / 154 × 100% = 10,39% ≠ 10,25%."
       }
     ],
     "hints": [
       "Đếm số C và độ bất bão hòa k (vòng + liên kết π) từ khung carbon trên hình."
     ],
-    "solution": "<b>a) Sai:</b> Menthol chỉ có vòng no, không có liên kết bội nên là alcohol no, đơn chức, mạch vòng.<br><b>b) Đúng:</b> Citronellol (1 π, 0 vòng) và menthol (0 π, 1 vòng) đều có k = 1, cùng CTPT C<sub>10</sub>H<sub>20</sub>O.<br><b>c) Sai:</b> Mạch chính chứa nhóm –OH dài 8C ⇒ tên thay thế đúng là <b>3,7-dimethylocta-2,6-dien-1-ol</b>.<br><b>d) Sai:</b> α-terpineol có 10C, 1 vòng, 1 nối đôi (k = 2) ⇒ C<sub>10</sub>H<sub>18</sub>O (M = 154) ⇒ %O = 16/154 × 100% = <b>10,³⁹%</b>."
+    "solution": "<b>a) Sai:</b> Menthol chỉ có vòng no, không có liên kết bội nên là alcohol no, đơn chức, mạch vòng.<br><b>b) Đúng:</b> Citronellol (1 π, 0 vòng) và menthol (0 π, 1 vòng) đều có k = 1, cùng CTPT C<sub>10</sub>H<sub>20</sub>O.<br><b>c) Sai:</b> Mạch chính chứa nhóm –OH dài 8C ⇒ tên thay thế đúng là <b>3,7-dimethylocta-2,6-dien-1-ol</b>.<br><b>d) Sai:</b> α-terpineol có 10C, 1 vòng, 1 nối đôi (k = 2) ⇒ C<sub>10</sub>H<sub>18</sub>O (M = 154) ⇒ %O = 16/154 × 100% = <b>10,39%</b>."
   },
   {
     "id": "ds03_q6",
@@ -211,7 +211,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 03",
     "image": "images/ds03_q6.webp",
-    "stem": "Một nhóm học sinh tiến hành thí nghiệm mạ đồng (copper) lên chiếc chìa khoá. Giả thuyết được nhóm học sinh này đưa ra là: \"Nồng độ của dung dịch CuSO₄ trước và sau quá trình mạ là không đổi\". Để kiểm chứng giả thuyết, nhóm học sinh tiến hành các bước như sau:\n- Bước 1: Cân để xác định khối lượng ban đầu của chiếc chìa khoá là 10 gam và của thanh đồng nguyên chất là 15 gam.\n- Bước 2: Nối chiếc chìa khoá với 1 điện cực và thanh đồng với điện cực còn lại của nguồn điện một chiều rồi nhúng vào cốc chứa dung dịch CuSO₄ để tiến hành mạ với hiệu điện thế thích hợp (như hình vẽ):\n- Bước 3: Sau thời gian 15 phút điện phân, lấy chiếc chìa khoá và thanh đồng ra khỏi cốc, làm khô cẩn thận, đem cân thì thấy khối lượng của chiếc chìa khoá là 10,³² gam, của thanh đồng là 14,68 gam. Biết hiệu suất của quá trình đạt 100%.",
+    "stem": "Một nhóm học sinh tiến hành thí nghiệm mạ đồng (copper) lên chiếc chìa khoá. Giả thuyết được nhóm học sinh này đưa ra là: \"Nồng độ của dung dịch CuSO₄ trước và sau quá trình mạ là không đổi\". Để kiểm chứng giả thuyết, nhóm học sinh tiến hành các bước như sau:\n- Bước 1: Cân để xác định khối lượng ban đầu của chiếc chìa khoá là 10 gam và của thanh đồng nguyên chất là 15 gam.\n- Bước 2: Nối chiếc chìa khoá với 1 điện cực và thanh đồng với điện cực còn lại của nguồn điện một chiều rồi nhúng vào cốc chứa dung dịch CuSO₄ để tiến hành mạ với hiệu điện thế thích hợp (như hình vẽ):\n- Bước 3: Sau thời gian 15 phút điện phân, lấy chiếc chìa khoá và thanh đồng ra khỏi cốc, làm khô cẩn thận, đem cân thì thấy khối lượng của chiếc chìa khoá là 10,32 gam, của thanh đồng là 14,68 gam. Biết hiệu suất của quá trình đạt 100%.",
     "statements": [
       {
         "label": "a",
@@ -235,13 +235,13 @@
         "label": "d",
         "text": "Sau khi mạ xong, độ giảm khối lượng của thanh đồng bằng độ tăng khối lượng của chiếc chìa khoá.",
         "ans": true,
-        "trap": "Δm<sub>Cu giảm</sub> = 15 − 14,68 = 0,32 g = Δm<sub>chìa khóa tăng</sub> = 10,³² − 10 = 0,32 g."
+        "trap": "Δm<sub>Cu giảm</sub> = 15 − 14,68 = 0,32 g = Δm<sub>chìa khóa tăng</sub> = 10,32 − 10 = 0,32 g."
       }
     ],
     "hints": [
       "Trong mạ điện với anode tan bằng Cu: lượng Cu tan ra đúng bằng lượng Cu bám vào vật cần mạ."
     ],
-    "solution": "<b>a) Sai:</b> Vật cần mạ (chìa khoá) phải nối với cực âm (cathode), thanh đồng nguyên chất nối với cực dương (anode).<br><b>b) Đúng:</b> Cathode: Cu<sup>2+</sup> + 2e → Cu (khử); Anode: Cu → Cu<sup>2+</sup> + 2e (oxi hóa).<br><b>c) Sai:</b> Số mol Cu<sup>2+</sup> sinh ra ở anode bằng số mol Cu<sup>2+</sup> bị khử ở cathode nên nồng độ CuSO<sub>4</sub> không đổi ⇒ giả thuyết đúng.<br><b>d) Đúng:</b> Độ giảm của thanh đồng = 15 − 14,68 = 0,32 g; độ tăng của chìa khóa = 10,³² − 10 = 0,32 g."
+    "solution": "<b>a) Sai:</b> Vật cần mạ (chìa khoá) phải nối với cực âm (cathode), thanh đồng nguyên chất nối với cực dương (anode).<br><b>b) Đúng:</b> Cathode: Cu<sup>2+</sup> + 2e → Cu (khử); Anode: Cu → Cu<sup>2+</sup> + 2e (oxi hóa).<br><b>c) Sai:</b> Số mol Cu<sup>2+</sup> sinh ra ở anode bằng số mol Cu<sup>2+</sup> bị khử ở cathode nên nồng độ CuSO<sub>4</sub> không đổi ⇒ giả thuyết đúng.<br><b>d) Đúng:</b> Độ giảm của thanh đồng = 15 − 14,68 = 0,32 g; độ tăng của chìa khóa = 10,32 − 10 = 0,32 g."
   },
   {
     "id": "ds03_q7",
@@ -372,7 +372,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 03",
-    "stem": "Trong một nghiên cứu nguồn gốc sự biến đổi hàm lượng khí CO₂ và động học quá trình thành tạo nhũ đá trong hệ thống hang động Vườn Quốc gia Phong Nha - Kẻ Bàng phục vụ phát triển du lịch bền vững đã xác định “mối liên hệ giữa sự hình thành thạch nhũ và nguồn gốc CO₂”, được tiến hành như sau:\n• Phân tích mối liên hệ giữa đồng vị δ¹³C thạch nhũ và mẫu đá gốc (là mẫu đá vôi nguyên thủy tại khu vực hang động, chưa bị hòa tan hay tác động bởi dòng nước hoặc sinh học).\n• Phân tích đồng vị δ¹³C là một phương pháp quan trọng trong địa hóa học và môi trường dùng để xác định nguồn gốc carbon trong các vật chất.\n+ Ý nghĩa giá trị đồng vị δ¹³C:\nNguồn Giá trị đồng vị δ¹³C (‰ VPDB) Carbon vô cơ (đá vôi, trầm tích biển) ~0% đến +2% Carbon hữu cơ (thực vật, CO₂ sinh học) -10% đến -30% CO₂ khí quyển khoảng -7% đến -8%\n+ Kết quả phân tích đồng vị δ¹³C của mẫu thạch nhũ và đá gốc (‰ VPDB) trong nghiên cứu:\nHang Thiên Đường Động Phong Nha Hang Tiên Sơn Mẫu thạch nhũ Cửa hang Giữa hang Cuối hang Mẫu đá gốc –0,47 –10,⁹⁶ –9,94 Cho biết mỗi phát biểu sau là đúng hay sai?",
+    "stem": "Trong một nghiên cứu nguồn gốc sự biến đổi hàm lượng khí CO₂ và động học quá trình thành tạo nhũ đá trong hệ thống hang động Vườn Quốc gia Phong Nha - Kẻ Bàng phục vụ phát triển du lịch bền vững đã xác định “mối liên hệ giữa sự hình thành thạch nhũ và nguồn gốc CO₂”, được tiến hành như sau:\n• Phân tích mối liên hệ giữa đồng vị δ¹³C thạch nhũ và mẫu đá gốc (là mẫu đá vôi nguyên thủy tại khu vực hang động, chưa bị hòa tan hay tác động bởi dòng nước hoặc sinh học).\n• Phân tích đồng vị δ¹³C là một phương pháp quan trọng trong địa hóa học và môi trường dùng để xác định nguồn gốc carbon trong các vật chất.\n+ Ý nghĩa giá trị đồng vị δ¹³C:\nNguồn Giá trị đồng vị δ¹³C (‰ VPDB) Carbon vô cơ (đá vôi, trầm tích biển) ~0% đến +2% Carbon hữu cơ (thực vật, CO₂ sinh học) -10% đến -30% CO₂ khí quyển khoảng -7% đến -8%\n+ Kết quả phân tích đồng vị δ¹³C của mẫu thạch nhũ và đá gốc (‰ VPDB) trong nghiên cứu:\nHang Thiên Đường Động Phong Nha Hang Tiên Sơn Mẫu thạch nhũ Cửa hang Giữa hang Cuối hang Mẫu đá gốc –0,47 –10,96 –9,94 Cho biết mỗi phát biểu sau là đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -396,7 +396,7 @@
         "label": "d",
         "text": "Phân tích dữ liệu từ kết quả phân tích cho thấy δ<sup>13</sup>C trong thạch nhũ có giá trị âm hơn rất nhiều so với δ<sup>13</sup>C trong đá gốc, chứng minh rằng CO<sub>2</sub> từ môi trường sinh học không ảnh hưởng đến quá trình hình thành thạch nhũ.",
         "ans": false,
-        "trap": "Ngược lại! Giá trị δ<sup>13</sup>C âm mạnh (−9,94‰ đến −10,⁹⁶‰) chứng tỏ có sự tham gia rất rõ rệt của CO<sub>2</sub> nguồn gốc sinh học."
+        "trap": "Ngược lại! Giá trị δ<sup>13</sup>C âm mạnh (−9,94‰ đến −10,96‰) chứng tỏ có sự tham gia rất rõ rệt của CO<sub>2</sub> nguồn gốc sinh học."
       }
     ],
     "hints": [
@@ -620,7 +620,7 @@
     "statements": [
       {
         "label": "a",
-        "text": "Đốt cháy hoàn toàn 10,⁰ g một mẫu xăng thu được sản phẩm cháy làm mất màu vừa đủ dung dịch chứa 3,5×10<sup>-4</sup> mol KMnO<sub>4</sub>; tính toán cho thấy hàm lượng sulfur trong mẫu xăng này đã gấp 1,5 lần mức cho phép.",
+        "text": "Đốt cháy hoàn toàn 10,0 g một mẫu xăng thu được sản phẩm cháy làm mất màu vừa đủ dung dịch chứa 3,5×10<sup>-4</sup> mol KMnO<sub>4</sub>; tính toán cho thấy hàm lượng sulfur trong mẫu xăng này đã gấp 1,5 lần mức cho phép.",
         "ans": false,
         "trap": "5SO<sub>2</sub> + 2KMnO<sub>4</sub> + 2H<sub>2</sub>O → 2H<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> ⇒ n<sub>SO<sub>2</sub></sub> = 2,5 × 3,5×10<sup>-4</sup> = 8,75×10<sup>-4</sup> mol ⇒ m<sub>S</sub> = 0,028 g ⇒ %S = 0,28% &lt; 0,30% (đạt chuẩn!)."
       },
@@ -646,7 +646,7 @@
     "hints": [
       "Cân bằng phản ứng: 5SO<sub>2</sub> + 2KMnO<sub>4</sub> + 2H<sub>2</sub>O → 2H<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub>."
     ],
-    "solution": "<b>a) Sai:</b> n<sub>SO<sub>2</sub></sub> = (5/2) × 3,5×10<sup>-4</sup> = 8,75×10<sup>-4</sup> mol ⇒ m<sub>S</sub> = 8,75×10<sup>-4</sup> × 32 = 0,028 g ⇒ %m<sub>S</sub> = (0,028/10,⁰)×100% = <b>0,28%</b> (thấp hơn mức cho phép 0,30%).<br><b>b) Đúng:</b> S<sup>+4</sup> → S<sup>+6</sup> + 2e nên SO<sub>2</sub> là chất khử.<br><b>c) Sai:</b> Mn<sup>+7</sup> bị khử về Mn<sup>2+</sup> (MnSO<sub>4</sub> tan, không màu), không tạo kết tủa nâu đen MnO<sub>2</sub>.<br><b>d) Đúng:</b> SO<sub>2</sub> là một trong các tác nhân chính gây mưa acid."
+    "solution": "<b>a) Sai:</b> n<sub>SO<sub>2</sub></sub> = (5/2) × 3,5×10<sup>-4</sup> = 8,75×10<sup>-4</sup> mol ⇒ m<sub>S</sub> = 8,75×10<sup>-4</sup> × 32 = 0,028 g ⇒ %m<sub>S</sub> = (0,028/10,0)×100% = <b>0,28%</b> (thấp hơn mức cho phép 0,30%).<br><b>b) Đúng:</b> S<sup>+4</sup> → S<sup>+6</sup> + 2e nên SO<sub>2</sub> là chất khử.<br><b>c) Sai:</b> Mn<sup>+7</sup> bị khử về Mn<sup>2+</sup> (MnSO<sub>4</sub> tan, không màu), không tạo kết tủa nâu đen MnO<sub>2</sub>.<br><b>d) Đúng:</b> SO<sub>2</sub> là một trong các tác nhân chính gây mưa acid."
   },
   {
     "id": "ds03_q17",
@@ -1061,7 +1061,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 03",
-    "stem": "Trong phương pháp nấu rượu gạo truyền thống, gạo được nấu chín, để nguội, rắc men rồi trộn đều, ủ kín 3 - 5 ngày. Khi ngửi thấy mùi thơm, thêm nước và ủ kín 1 - 2 tuần, thu được hỗn hợp chủ yếu gồm: ethanol, nước và bã rượu. Các phản ứng hóa học xảy ra trong quá trình trên là:\n- Thủy phân tinh bột: (C₆H₁₀O₅)n + nH₂O (enzyme) → nC₆H₁₂O₆\n- Lên men rượu: C₆H₁₂O₆ (enzyme) → 2C₂H₅OH + 2CO₂ (Biết: Độ rượu là % thể tích ethanol trong rượu (hỗn hợp ethanol và nước), khối lượng riêng của ethanol là 0,8 g/mL).",
+    "stem": "Trong phương pháp nấu rượu gạo truyền thống, gạo được nấu chín, để nguội, rắc men rồi trộn đều, ủ kín 3 - 5 ngày. Khi ngửi thấy mùi thơm, thêm nước và ủ kín 1 - 2 tuần, thu được hỗn hợp chủ yếu gồm: ethanol, nước và bã rượu. Các phản ứng hóa học xảy ra trong quá trình trên là:\n- Thủy phân tinh bột: (C₆H₁₀O₅)ₙ + nH₂O (enzyme) → nC₆H₁₂O₆\n- Lên men rượu: C₆H₁₂O₆ (enzyme) → 2C₂H₅OH + 2CO₂ (Biết: Độ rượu là % thể tích ethanol trong rượu (hỗn hợp ethanol và nước), khối lượng riêng của ethanol là 0,8 g/mL).",
     "statements": [
       {
         "label": "a",
