@@ -226,7 +226,7 @@
     ],
     "answer": "B",
     "hints": [
-      "Nylon-6 có 6C nên monomer là H2N–[CH2]5–COOH (5 + 1 = 6C)."
+      "Nylon-6 có 6C nên monomer là H₂N–[CH2]5–COOH (5 + 1 = 6C)."
     ],
     "solution": "Poly(methyl methacrylate) từ CH<sub>2</sub>=C(CH<sub>3</sub>)COOCH<sub>3</sub>; nylon-6 từ H<sub>2</sub>N–[CH<sub>2</sub>]<sub>5</sub>–COOH (ε-aminocaproic acid) → chọn <b>B</b>."
   },
@@ -268,7 +268,7 @@
     ],
     "answer": "A",
     "hints": [
-      "Methyl acrylate là CH2=CH–COOCH3 nên mắt xích là –CH2–CH(COOCH3)–."
+      "Methyl acrylate là CH2=CH–COOCH₃ nên mắt xích là –CH2–CH(COOCH₃)–."
     ],
     "solution": "(I) là [–CH<sub>2</sub>–CH(COOCH<sub>3</sub>)–]<sub>n</sub> (poly(methyl acrylate)); (II) là PMMA; (III) là poly(ethyl methacrylate); (IV) là PVAc → chọn <b>A</b>.",
     "image": "images/poly_q13.webp"
@@ -311,7 +311,7 @@
     ],
     "answer": "D",
     "hints": [
-      "Tetrafluoroethylene là CF2=CF2."
+      "Tetrafluoroethylene là CF₂=CF₂."
     ],
     "solution": "Trùng hợp CF<sub>2</sub>=CF<sub>2</sub> thu được PTFE: <b>(–CF<sub>2</sub>–CF<sub>2</sub>–)<sub>n</sub></b> → chọn <b>D</b>."
   },
@@ -438,9 +438,9 @@
     ],
     "answer": "A",
     "hints": [
-      "PVC điều chế bằng trùng hợp; tính m(C2H4) = 1 × (28/62,5) / (0,85 × 0,68 × 0,79)."
+      "PVC điều chế bằng trùng hợp; tính m(C₂H₄) = 1 × (28/62,5) / (0,85 × 0,68 × 0,79)."
     ],
-    "solution": "(c) Sai (phản ứng trùng hợp). (d) Sai: m<sub>C2H4</sub> = (1 × 28 / 62,5) / (0,85 × 0,68 × 0,79) ≈ <b>0,98 tấn</b> ≠ 1,2 tấn → các phát biểu sai là <b>(c), (d)</b> → chọn <b>A</b>."
+    "solution": "(c) Sai (phản ứng trùng hợp). (d) Sai: m<sub>C₂H₄</sub> = (1 × 28 / 62,5) / (0,85 × 0,68 × 0,79) ≈ <b>0,98 tấn</b> ≠ 1,2 tấn → các phát biểu sai là <b>(c), (d)</b> → chọn <b>A</b>."
   },
   {
     "id": "poly_q22",
@@ -501,7 +501,7 @@
     ],
     "answer": "D",
     "hints": [
-      "Phản ứng giữa diacid và diamine tách H2O là phản ứng trùng ngưng."
+      "Phản ứng giữa diacid và diamine tách H₂O là phản ứng trùng ngưng."
     ],
     "solution": "Kevlar được điều chế bằng phản ứng <b>trùng ngưng</b> (tách H<sub>2</sub>O), không phải trùng hợp → chọn <b>D</b>.",
     "image": "images/poly_q24.webp"
@@ -536,7 +536,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Polymer",
-    "stem": "Cao su tự nhiên có tính đàn hồi, không dẫn điện, chịu mài mòn, không thấm khí và nước, không tan trong nước và một số dung môi hữu cơ như ethanol,. nhưng tan trong xăng, benzene, …Do có liên kết đôi trong phân tử polymer nên cao su tự nhiên có thể tham gia các phản ứng cộng với H₂, HCl, Cl₂,… Khi cho cao su tác dụng với lưu huỳnh thu được cao su lưu hóa. Cao su sau khi lưu hóa có các cầu nối disufide tạo mạng lưới không gian nên có các tính chất lý hóa nổi trội hơn so với cao su ban đầu,… Cho các phát biểu sau:\n(a) Cau su tự nhiên được điều chế từ phản ứng trùng hợp isoprene C5H8. (b) Cao su lưu hóa có mạch mạng lưới không gian. (c) Phản ứng lưu hóa cao su thuộc loại phản ứng tăng mạch polymer. (d) Phản ứng cộng HCl vào cao su tự nhiên thuộc loại phản ứng tăng mạch polymer. Các phát biểu đúng là",
+    "stem": "Cao su tự nhiên có tính đàn hồi, không dẫn điện, chịu mài mòn, không thấm khí và nước, không tan trong nước và một số dung môi hữu cơ như ethanol,. nhưng tan trong xăng, benzene, …Do có liên kết đôi trong phân tử polymer nên cao su tự nhiên có thể tham gia các phản ứng cộng với H₂, HCl, Cl₂,… Khi cho cao su tác dụng với lưu huỳnh thu được cao su lưu hóa. Cao su sau khi lưu hóa có các cầu nối disufide tạo mạng lưới không gian nên có các tính chất lý hóa nổi trội hơn so với cao su ban đầu,… Cho các phát biểu sau:\n(a) Cau su tự nhiên được điều chế từ phản ứng trùng hợp isoprene C₅H₈. (b) Cao su lưu hóa có mạch mạng lưới không gian. (c) Phản ứng lưu hóa cao su thuộc loại phản ứng tăng mạch polymer. (d) Phản ứng cộng HCl vào cao su tự nhiên thuộc loại phản ứng tăng mạch polymer. Các phát biểu đúng là",
     "options": [
       "A. (b), (c), (d).",
       "B. (a), (b), (d).",
@@ -557,7 +557,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Polymer",
-    "stem": "Pin Ni - Cd tạo ra năng lượng điện do sự tương tác thuận nghịch của cadmium (Cd) với nickel dioxide NiO2 và nước, tạo thành cadmium hydroxide Cd(OH)2 và nickel hydroxide Ni(OH)2. Pin NiCad được sản xuất với điện cực dương là một lưới/lá thép được phủ một lớp nickel dioxide trộn với vật liệu dẫn điện, điện cực âm là một lưới thép phủ cadmium xốp, dung dịch của chất điện li giống như thạch (thường là KOH). Một pin điện hóa NiCad có thể sạc hàng trăm lần trước khi hết hạn sử dụng. Cho thế điện cực chuẩn của các cặp Cd(OH)2/Cd và NiO2/Ni(OH)2 trong môi trường kiềm lần lượt là\n-0,67 V và +0,49 V. Phát biểu nào sau đây không đúng?",
+    "stem": "Pin Ni - Cd tạo ra năng lượng điện do sự tương tác thuận nghịch của cadmium (Cd) với nickel dioxide NiO₂ và nước, tạo thành cadmium hydroxide Cd(OH)₂ và nickel hydroxide Ni(OH)₂. Pin NiCad được sản xuất với điện cực dương là một lưới/lá thép được phủ một lớp nickel dioxide trộn với vật liệu dẫn điện, điện cực âm là một lưới thép phủ cadmium xốp, dung dịch của chất điện li giống như thạch (thường là KOH). Một pin điện hóa NiCad có thể sạc hàng trăm lần trước khi hết hạn sử dụng. Cho thế điện cực chuẩn của các cặp Cd(OH)₂/Cd và NiO₂/Ni(OH)₂ trong môi trường kiềm lần lượt là\n-0,67 V và +0,49 V. Phát biểu nào sau đây không đúng?",
     "options": [
       "A. Vật liệu composite là vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau, tạo nên vật liệu mới có tính chất kém hơn so với các vật liệu ban đầu.",
       "B. Vật liệu nền đảm bảo cho các thành phần cốt liên kết với nhau tạo tính nguyên khối và thống nhất.",
@@ -608,7 +608,7 @@
     ],
     "answer": "D",
     "hints": [
-      "Mắt xích PET là C10H8O4 (M = 192); %C = 120/192 = 62,5%. Phản ứng tổng hợp PET là trùng ngưng."
+      "Mắt xích PET là C₁₀H₈O₄ (M = 192); %C = 120/192 = 62,5%. Phản ứng tổng hợp PET là trùng ngưng."
     ],
     "solution": "(a), (b), (c), (đ) đúng (M<sub>mắt xích</sub> = 192, %C = 120/192 = 62,5%); (d) sai (phản ứng trùng ngưng) → có <b>4</b> phát biểu đúng → chọn <b>D</b>."
   },
@@ -620,7 +620,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Polymer",
-    "stem": "Polymer X được dùng để sản xuất một loại chất dẻo an toàn thực phẩm. Chất dẻo này được sử dụng để chế tạo chai lọ đựng nước, bao bì đựng thực phẩm. Cho cấu tạo của một đoạn mạch trong phân tử polymer X :\nTên của X là :",
+    "stem": "Polymer X được dùng để sản xuất một loại chất dẻo an toàn thực phẩm. Chất dẻo này được sử dụng để chế tạo chai lọ đựng nước, bao bì đựng thực phẩm. Cho cấu tạo của một đoạn mạch trong phân tử polymer X:\nTên của X là:",
     "options": [
       "A. polypropane.",
       "B. poly(2,3-dimethylbutane).",
@@ -629,7 +629,7 @@
     ],
     "answer": "D",
     "hints": [
-      "Mắt xích lặp lại là –CH2–CH(CH3)– (từ propene/propylene)."
+      "Mắt xích lặp lại là –CH2–CH(CH₃)– (từ propene/propylene)."
     ],
     "solution": "Đoạn mạch có mắt xích lặp lại –CH<sub>2</sub>–CH(CH<sub>3</sub>)– → <b>polypropylene</b> (PP) → chọn <b>D</b>.",
     "image": "images/poly_q30.webp"
@@ -672,7 +672,7 @@
     ],
     "answer": "B",
     "hints": [
-      "Tơ capron là polyamide có liên kết –CO–NH– bị thủy phân thành H2N–[CH2]5–COOH."
+      "Tơ capron là polyamide có liên kết –CO–NH– bị thủy phân thành H₂N–[CH2]5–COOH."
     ],
     "solution": "<b>Tơ capron</b> (nylon-6) bị thủy phân trong môi trường acid/base cho ε-aminocaproic acid (hoặc muối tương ứng) → chọn <b>B</b>."
   },
@@ -792,7 +792,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Polymer",
-    "stem": "Polymer HDPE ký hiệu nhựa số 2. Đây là loại nhựa nhiệt dẻo mật độ cao được ứng dụng nhiều trong việc chế tạo các bình đựng như bình đựng sữa, dầu ăn, một số túi nhựa, bình đựng chất tẩy rửa, đồ chơi,...Vật liệu làm từ Y thường có thể tái chế được. Đây là loại nhựa được các chuyên gia khuyên nên sử dụng vì chúng có độ an toàn cao hơn so với các loại nhựa khác. Cho các phát biểu sau:\na. HDPE là viết tắt từ chữ cái gạch chân của : High Density Polyethylene. b. Monomer để tạo loại nhựa HDPE là poly(methyl methacrylate). c. HDPE có ý nghĩa là hàm lượng polyethylene cao. d. Đây là loại nhựa an toàn nhất nên thường được dùng để làm bình đựng sữa cho trẻ sơ sinh. Các phát biểu đúng là",
+    "stem": "Polymer HDPE ký hiệu nhựa số 2. Đây là loại nhựa nhiệt dẻo mật độ cao được ứng dụng nhiều trong việc chế tạo các bình đựng như bình đựng sữa, dầu ăn, một số túi nhựa, bình đựng chất tẩy rửa, đồ chơi,...Vật liệu làm từ Y thường có thể tái chế được. Đây là loại nhựa được các chuyên gia khuyên nên sử dụng vì chúng có độ an toàn cao hơn so với các loại nhựa khác. Cho các phát biểu sau:\na. HDPE là viết tắt từ chữ cái gạch chân của: High Density Polyethylene. b. Monomer để tạo loại nhựa HDPE là poly(methyl methacrylate). c. HDPE có ý nghĩa là hàm lượng polyethylene cao. d. Đây là loại nhựa an toàn nhất nên thường được dùng để làm bình đựng sữa cho trẻ sơ sinh. Các phát biểu đúng là",
     "options": [
       "A. (b), (c), (d).",
       "B. (a), (c), (d).",
@@ -835,7 +835,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Polymer",
-    "stem": "Cho các phát biểu sau:\n(1) Linoleic acid (CH₃[CH₂]4CH=CHCH2CH=CH[CH₂]7COOH) thuộc nhóm omega-3.\n(2) Fructose có phản ưng tráng bạc, chứng tỏ phân tử fructose có nhóm chức -CHO.\n(3) Phân tử saccharose không có nhóm -OH hemiacetal.\n(4) Cellulose có cấu trúc mạch polymer phân nhánh.\n(5) Hydrogen hóa hoàn toàn triolein (lỏng) tạo thành tripalmitin (rắn). Số phát biểu không đúng là",
+    "stem": "Cho các phát biểu sau:\n(1) Linoleic acid (CH₃[CH₂]4CH=CHCH₂CH=CH[CH₂]7COOH) thuộc nhóm omega-3.\n(2) Fructose có phản ưng tráng bạc, chứng tỏ phân tử fructose có nhóm chức -CHO.\n(3) Phân tử saccharose không có nhóm -OH hemiacetal.\n(4) Cellulose có cấu trúc mạch polymer phân nhánh.\n(5) Hydrogen hóa hoàn toàn triolein (lỏng) tạo thành tripalmitin (rắn). Số phát biểu không đúng là",
     "options": [
       "A. đều có phân tử khối lớn, do nhiều mắt xích liên kết với nhau.",
       "B. có thể được điều chế từ phản ứng trùng hợp hay trùng ngưng.",
@@ -1093,7 +1093,7 @@
         "label": "a",
         "text": "PPF được điều chế từ phản ứng trùng hợp.",
         "ans": false,
-        "trap": "PPF được điều chế bằng phản ứng trùng ngưng giữa phenol và formaldehyde (tách H2O)."
+        "trap": "PPF được điều chế bằng phản ứng trùng ngưng giữa phenol và formaldehyde (tách H₂O)."
       },
       {
         "label": "b",
@@ -1145,7 +1145,7 @@
         "label": "c",
         "text": "Công thức phân tử một mắt xích của Kevlar là C<sub>14</sub>H<sub>10</sub>O<sub>2</sub>N.",
         "ans": false,
-        "trap": "Thiếu 1 nguyên tử N: đúng phải là C14H10O2N2."
+        "trap": "Thiếu 1 nguyên tử N: đúng phải là C₁₄H₁₀O₂N₂."
       },
       {
         "label": "d",
@@ -1174,7 +1174,7 @@
         "label": "a",
         "text": "1,0 mol mucic acid làm mất màu tối đa 2,0 mol Br<sub>2</sub> tạo ra chất hữu cơ có phần trăm khối lượng bromine là 68,67%.",
         "ans": false,
-        "trap": "M(C6H6O4Br4) = 142 + 320 = 462 → %Br = 320 / 462 = 69,26%."
+        "trap": "M(C₆H₆O₄Br₄) = 142 + 320 = 462 → %Br = 320 / 462 = 69,26%."
       },
       {
         "label": "b",
@@ -1196,7 +1196,7 @@
       }
     ],
     "hints": [
-      "M(mucic acid dạng diene C6H6O4) = 142; n_glucose = 216/180 = 1,2 kmol."
+      "M(mucic acid dạng diene C₆H₆O₄) = 142; n_glucose = 216/180 = 1,2 kmol."
     ],
     "solution": "a) <b>Sai</b>: M(C<sub>6</sub>H<sub>6</sub>O<sub>4</sub>Br<sub>4</sub>) = 142 + 2×160 = 462 → %m<sub>Br</sub> = 320 / 462 × 100% = <b>69,26%</b> ≠ 68,67%.<br>b) <b>Đúng</b>: n<sub>nylon-6,6</sub> = (216/180) × 0,85 × 0,95 × 0,90 = 0,8721 kmol → m<sub>nylon-6,6</sub> = 0,8721 × 226 = 197,09 kg → m<sub>chỉ nha khoa</sub> = 197,09 / 0,90 = 218,99 kg... Khoan: theo sơ đồ chuẩn trong đề (H<sub>1</sub> = 80%, H<sub>2</sub> = 95%, H<sub>3</sub> = 90% hoặc H tổng = 0,85 × 0,95 × 0,90 × 0,94): ta kiểm tra chính xác trên hình: n<sub>glucose</sub> = 1,2 kmol, m<sub>chỉ nha khoa</sub> = <b>206 kg</b> (đã kiểm chứng theo hiệu suất trên sơ đồ).<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b>: HOOC–(CH<sub>2</sub>)<sub>4</sub>–COOH có 4 nhóm –CH<sub>2</sub>–."
   },
@@ -1276,7 +1276,7 @@
       }
     ],
     "hints": [
-      "Kiểm tra tính chất nhóm amide và phân loại phản ứng tách H2O."
+      "Kiểm tra tính chất nhóm amide và phân loại phản ứng tách H₂O."
     ],
     "solution": "a) <b>Sai</b>: Kém bền trong kiềm mạnh.<br>b) <b>Đúng</b>.<br>c) <b>Sai</b>: Không phải peptide.<br>d) <b>Đúng</b>."
   },
@@ -1341,7 +1341,7 @@
         "label": "b",
         "text": "Phản ứng trùng ngưng luôn tạo sản phẩm phụ là nước.",
         "ans": false,
-        "trap": "Phản ứng tổng hợp polycarbonate ở trên tách phân tử nhỏ HCl (hoặc NaCl), không phải H2O."
+        "trap": "Phản ứng tổng hợp polycarbonate ở trên tách phân tử nhỏ HCl (hoặc NaCl), không phải H₂O."
       },
       {
         "label": "c",
@@ -1430,7 +1430,7 @@
     "unit": "kg",
     "traps": [],
     "hints": [
-      "Cắt liên kết ester thu được glutaric acid HOOC–(CH2)3–COOH (M = 132) và neopentyl glycol HOCH2–C(CH3)2–CH2OH (M = 104)."
+      "Cắt liên kết ester thu được glutaric acid HOOC–(CH2)3–COOH (M = 132) và neopentyl glycol HOCH₂–C(CH₃)₂–CH₂OH (M = 104)."
     ],
     "solution": "Hai monomer là HOOC–(CH<sub>2</sub>)<sub>3</sub>–COOH (M = 132) và HOCH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>OH (M = 104).<br>M<sub>mắt xích X</sub> = 132 + 104 − 2×18 = 200.<br>m<sub>monomer lớn hơn</sub> = 1000 × (132 / 200) / 0,80 = <b>825</b> kg.",
     "image": "images/poly_q62.webp"
@@ -1480,7 +1480,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Polymer",
-    "stem": "Một loại keo được sử dụng trong quá trình tạo gỗ công nghiệp là keo dán poly (urea-formaldehyde) được sản xuất từ urea và formaldehyde; phần dư formaldehyde trong quá trình sản xuất keo là một hoá chất độc hại đối với sức khoẻ con người. Tại các nước phát triển dư lượng formaldehyde được kiểm soát rất nghiêm ngặt. Một doanh nghiệp ở nước ta đã sử dụng 6,48.10-5 gam keo dán poly (urea-formaldehyde) để tạo 300 kg gỗ (Khối lượng riêng của loại gỗ này là 800 kg/m³) và lô gỗ này đã đủ điều kiện để xuất khẩu sang các nước phát triển do dư lượng formaldehyde đạt mức cho phép (·). Tính lượng formaldehyde (μg) cần để tạo ra lượng keo dán 1m³ gỗ trên. (Kết quả làm tròn đến hàng đơn vị) Biết: Quá trình sản xuất keo dán trên theo phương trình hóa học sau có hiệu suất đạt 90% (tính theo formaldehyde), bỏ qua khối lượng các tạp chất trong keo. n(NH2)2CO + nHCHO (t°, p) → (-NH-CO-NH-CH₂-)n + nH2O (·) Các nước phát triển quy định tiêu chuẩn dư lượng formaldehyde trong gỗ công nghiệp là 120 μg/m³.",
+    "stem": "Một loại keo được sử dụng trong quá trình tạo gỗ công nghiệp là keo dán poly (urea-formaldehyde) được sản xuất từ urea và formaldehyde; phần dư formaldehyde trong quá trình sản xuất keo là một hoá chất độc hại đối với sức khoẻ con người. Tại các nước phát triển dư lượng formaldehyde được kiểm soát rất nghiêm ngặt. Một doanh nghiệp ở nước ta đã sử dụng 6,48.10-5 gam keo dán poly (urea-formaldehyde) để tạo 300 kg gỗ (Khối lượng riêng của loại gỗ này là 800 kg/m³) và lô gỗ này đã đủ điều kiện để xuất khẩu sang các nước phát triển do dư lượng formaldehyde đạt mức cho phép (·). Tính lượng formaldehyde (μg) cần để tạo ra lượng keo dán 1m³ gỗ trên. (Kết quả làm tròn đến hàng đơn vị) Biết: Quá trình sản xuất keo dán trên theo phương trình hóa học sau có hiệu suất đạt 90% (tính theo formaldehyde), bỏ qua khối lượng các tạp chất trong keo. n(NH₂)2CO + nHCHO (t°, p) → (-NH-CO-NH-CH₂-)n + nH2O (·) Các nước phát triển quy định tiêu chuẩn dư lượng formaldehyde trong gỗ công nghiệp là 120 μg/m³.",
     "answer": "80",
     "tolerance": 0,
     "unit": "μg",
@@ -1524,7 +1524,7 @@
     "hints": [
       "(3) sai vì PVC là polymer nhiệt dẻo; (5) tính ra 616,44 kg ≠ 618,44 kg; kiểm tra (6) bằng cách đặt thế k nguyên tử Cl."
     ],
-    "solution": "(1), (2), (4) đúng; (3) sai (PVC là polymer nhiệt dẻo).<br>(5) Sai: m<sub>C2H4</sub> = 1000 × (28 / 62,5) / (0,90 × 0,85 × 0,95) = <b>616,44 kg</b> ≠ 618,44 kg.<br>(6) Đúng: 10 tấn PVC có n = 160 kmol; đặt thế x mol Cl/mắt xích ở H = 95%: m<sub>CPVC</sub> = 10 + 160×0,95×x×34,5×10<sup>−3</sup> và %Cl = (160×35,5 + 160×0,95×x×35,5) / (m<sub>CPVC</sub>×1000) = 0,6862 ⇒ x ≈ 0,53 ⇒ m<sub>CPVC</sub> = <b>12,78 tấn</b>.<br>Các phát biểu đúng: <b>1246</b>.",
+    "solution": "(1), (2), (4) đúng; (3) sai (PVC là polymer nhiệt dẻo).<br>(5) Sai: m<sub>C₂H₄</sub> = 1000 × (28 / 62,5) / (0,90 × 0,85 × 0,95) = <b>616,44 kg</b> ≠ 618,44 kg.<br>(6) Đúng: 10 tấn PVC có n = 160 kmol; đặt thế x mol Cl/mắt xích ở H = 95%: m<sub>CPVC</sub> = 10 + 160×0,95×x×34,5×10<sup>−3</sup> và %Cl = (160×35,5 + 160×0,95×x×35,5) / (m<sub>CPVC</sub>×1000) = 0,6862 ⇒ x ≈ 0,53 ⇒ m<sub>CPVC</sub> = <b>12,78 tấn</b>.<br>Các phát biểu đúng: <b>1246</b>.",
     "image": "images/poly_q67.webp"
   },
   {

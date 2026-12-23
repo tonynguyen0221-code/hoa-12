@@ -105,7 +105,7 @@
     "hints": [
       "Dùng bảo toàn khối lượng tìm n(Cl₂) = n(M)."
     ],
-    "solution": "<p>M + Cl<sub>2</sub> → MCl<sub>2</sub></p><p>Bảo toàn khối lượng: m<sub>Cl2</sub> = 8,88 − 3,2 = 5,68 g ⇒ n<sub>Cl2</sub> = 5,68 / 71 = 0,08 mol.</p><p>n<sub>M</sub> = n<sub>Cl2</sub> = 0,08 mol ⇒ M = 3,2 / 0,08 = <b>40</b> (Ca).</p><p><b>Đáp số: 40</b></p>"
+    "solution": "<p>M + Cl<sub>2</sub> → MCl<sub>2</sub></p><p>Bảo toàn khối lượng: m<sub>Cl₂</sub> = 8,88 − 3,2 = 5,68 g ⇒ n<sub>Cl₂</sub> = 5,68 / 71 = 0,08 mol.</p><p>n<sub>M</sub> = n<sub>Cl₂</sub> = 0,08 mol ⇒ M = 3,2 / 0,08 = <b>40</b> (Ca).</p><p><b>Đáp số: 40</b></p>"
   },
   {
     "id": "vc9_q8",
@@ -133,7 +133,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Theo QCVN 01-1:2018/BYT, hàm lượng sắt tối đa cho phép trong nước sinh hoạt là 0,3 mg/L. Một mẫu nước có sắt tồn tại ở dạng Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> và FeSO<sub>4</sub> với tỉ lệ mol tương ứng là 1 : 8. Để tách loại sắt trong 10 m<sup>3</sup> mẫu nước, người ta dùng 122,1 gam vôi tôi (vừa đủ) để tăng pH, sau đó sục không khí theo sơ đồ:<br>Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Ca(OH)<sub>2</sub> → Fe(OH)<sub>3</sub> + CaSO<sub>4</sub> (1)<br>FeSO<sub>4</sub> + Ca(OH)<sub>2</sub> + O<sub>2</sub> + H<sub>2</sub>O → Fe(OH)<sub>3</sub> + CaSO<sub>4</sub> (2)<br>Giả thiết vôi tôi chỉ chứa Ca(OH)<sub>2</sub>. Hàm lượng sắt trong mẫu nước cao gấp bao nhiêu lần so với ngưỡng cho phép?",
+    "stem": "Theo QCVN 01-1:2018/BYT, hàm lượng sắt tối đa cho phép trong nước sinh hoạt là 0,3 mg/L. Một mẫu nước có sắt tồn tại ở dạng Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> và FeSO<sub>4</sub> với tỉ lệ mol tương ứng là 1: 8. Để tách loại sắt trong 10 m<sup>3</sup> mẫu nước, người ta dùng 122,1 gam vôi tôi (vừa đủ) để tăng pH, sau đó sục không khí theo sơ đồ:<br>Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + Ca(OH)<sub>2</sub> → Fe(OH)<sub>3</sub> + CaSO<sub>4</sub> (1)<br>FeSO<sub>4</sub> + Ca(OH)<sub>2</sub> + O<sub>2</sub> + H<sub>2</sub>O → Fe(OH)<sub>3</sub> + CaSO<sub>4</sub> (2)<br>Giả thiết vôi tôi chỉ chứa Ca(OH)<sub>2</sub>. Hàm lượng sắt trong mẫu nước cao gấp bao nhiêu lần so với ngưỡng cho phép?",
     "answer": "28",
     "tolerance": 0,
     "unit": "lần",
@@ -141,7 +141,7 @@
     "hints": [
       "Bảo toàn gốc SO₄²⁻: toàn bộ SO₄²⁻ chuyển vào CaSO₄ nên n(Ca(OH)₂) = n(SO₄²⁻)."
     ],
-    "solution": "<p>Đặt n<sub>Fe2(SO4)3</sub> = a mol ⇒ n<sub>FeSO4</sub> = 8a mol.</p><p>Bảo toàn nhóm SO<sub>4</sub><sup>2−</sup>: n<sub>Ca(OH)2</sub> = n<sub>CaSO4</sub> = 3a + 8a = 11a.</p><p>n<sub>Ca(OH)2</sub> = 122,1 / 74 = 1,65 mol ⇒ 11a = 1,65 ⇒ a = 0,15 mol.</p><p>Tổng n<sub>Fe</sub> = 2a + 8a = 10a = 1,5 mol ⇒ m<sub>Fe</sub> = 1,5 × 56 = 84 g = 84 000 mg.</p><p>Thể tích nước = 10 m<sup>3</sup> = 10 000 L ⇒ C<sub>Fe</sub> = 84 000 / 10 000 = 8,4 mg/L.</p><p>Tỉ lệ so với ngưỡng cho phép: 8,4 / 0,3 = <b>28 lần</b>.</p><p><b>Đáp số: 28</b></p>"
+    "solution": "<p>Đặt n<sub>Fe₂(SO₄)₃</sub> = a mol ⇒ n<sub>FeSO₄</sub> = 8a mol.</p><p>Bảo toàn nhóm SO<sub>4</sub><sup>2−</sup>: n<sub>Ca(OH)₂</sub> = n<sub>CaSO₄</sub> = 3a + 8a = 11a.</p><p>n<sub>Ca(OH)₂</sub> = 122,1 / 74 = 1,65 mol ⇒ 11a = 1,65 ⇒ a = 0,15 mol.</p><p>Tổng n<sub>Fe</sub> = 2a + 8a = 10a = 1,5 mol ⇒ m<sub>Fe</sub> = 1,5 × 56 = 84 g = 84 000 mg.</p><p>Thể tích nước = 10 m<sup>3</sup> = 10 000 L ⇒ C<sub>Fe</sub> = 84 000 / 10 000 = 8,4 mg/L.</p><p>Tỉ lệ so với ngưỡng cho phép: 8,4 / 0,3 = <b>28 lần</b>.</p><p><b>Đáp số: 28</b></p>"
   },
   {
     "id": "vc9_q11",
@@ -284,9 +284,9 @@
     "unit": "mol",
     "traps": [],
     "hints": [
-      "M(NaHCO₃) = 84 g/mol, tỉ lệ mol 1 : 1."
+      "M(NaHCO₃) = 84 g/mol, tỉ lệ mol 1: 1."
     ],
-    "solution": "<p>n<sub>HCl</sub> = n<sub>NaHCO3</sub> = 0,42 / 84 = <b>0,005 mol</b>.</p><p><b>Đáp số: 0.005</b></p>"
+    "solution": "<p>n<sub>HCl</sub> = n<sub>NaHCO₃</sub> = 0,42 / 84 = <b>0,005 mol</b>.</p><p><b>Đáp số: 0.005</b></p>"
   },
   {
     "id": "vc9_q22",
@@ -350,7 +350,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Trong quá trình chuyển hóa lipid trong cơ thể (thành phần chính là triglyceride), các triglyceride được thủy phân thành các chất nhỏ hơn là glycerol và các acid béo, sau đó các chất này được sử dụng cho nhiều mục đích khác nhau trong cơ thể. Triglyceride X có công thức cấu tạo như hình sau:\nCho các phát biểu sau:\n(a) Acid béo có gốc kí hiệu (2) thuộc loại acid béo omega-3. (b) Công thức phân tử của X là C55H98O6. (c) Trong điều kiện thích hợp, X có thể phản ứng với hydrogen tạo thành chất béo chứa gốc acid béo no. (d) Đun nóng X với dung dịch NaOH đặc hoặc KOH đặc, là phương pháp sản xuất chất giặt rửa tổng hợp. (e) X có gốc hydrocarbon lớn, do đó khi để lâu ngoài không khí không bị oxi hóa bởi oxygen. (g) Các gốc acid béo trong phân tử X đều có cấu hình dạng cis-. Số phát biểu đúng là",
+    "stem": "Trong quá trình chuyển hóa lipid trong cơ thể (thành phần chính là triglyceride), các triglyceride được thủy phân thành các chất nhỏ hơn là glycerol và các acid béo, sau đó các chất này được sử dụng cho nhiều mục đích khác nhau trong cơ thể. Triglyceride X có công thức cấu tạo như hình sau:\nCho các phát biểu sau:\n(a) Acid béo có gốc kí hiệu (2) thuộc loại acid béo omega-3. (b) Công thức phân tử của X là C₅₅H₉₈O₆. (c) Trong điều kiện thích hợp, X có thể phản ứng với hydrogen tạo thành chất béo chứa gốc acid béo no. (d) Đun nóng X với dung dịch NaOH đặc hoặc KOH đặc, là phương pháp sản xuất chất giặt rửa tổng hợp. (e) X có gốc hydrocarbon lớn, do đó khi để lâu ngoài không khí không bị oxi hóa bởi oxygen. (g) Các gốc acid béo trong phân tử X đều có cấu hình dạng cis-. Số phát biểu đúng là",
     "answer": "5",
     "tolerance": 0,
     "unit": "",
@@ -387,7 +387,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa - khử như sau:\nCặp oxi hóa - khử Al3+/Al Zn2+/Zn Fe2+/Fe Cu2+/Cu Ag+/Ag E0(V) -1,676 -0,763 -0,440 0,340 0,799 Sức điện động chuẩn của một pin Galvani được thiết lập từ hai cặp oxi hóa - khử trong số các cặp trên có giá trị 2,475V. Hai cặp oxi hóa - khử hình thành pin lần lượt là",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa - khử như sau:\nCặp oxi hóa - khử Al³⁺/Al Zn²⁺/Zn Fe²⁺/Fe Cu²⁺/Cu Ag⁺/Ag E0(V) -1,676 -0,763 -0,440 0,340 0,799 Sức điện động chuẩn của một pin Galvani được thiết lập từ hai cặp oxi hóa - khử trong số các cặp trên có giá trị 2,475V. Hai cặp oxi hóa - khử hình thành pin lần lượt là",
     "answer": "0.32",
     "tolerance": 0.005,
     "unit": "V",
@@ -485,7 +485,7 @@
     "hints": [
       "1 m³ = 1000 L; M(NO₃⁻) = 62 g/mol."
     ],
-    "solution": "<p>Tổng thể tích nước mưa trong 12 giờ: V = 12 × 5 = 60 m<sup>3</sup> = 60 000 L.</p><p>Khối lượng NO<sub>3</sub><sup>−</sup>: m = 60 000 × 62 mg = 3 720 000 mg = 3 720 g.</p><p>n<sub>N</sub> = n<sub>NO3−</sub> = 3 720 / 62 = 60 mol ⇒ m<sub>N</sub> = 60 × 14 = <b>840 g</b>.</p><p><b>Đáp số: 840</b></p>"
+    "solution": "<p>Tổng thể tích nước mưa trong 12 giờ: V = 12 × 5 = 60 m<sup>3</sup> = 60 000 L.</p><p>Khối lượng NO<sub>3</sub><sup>−</sup>: m = 60 000 × 62 mg = 3 720 000 mg = 3 720 g.</p><p>n<sub>N</sub> = n<sub>NO₃−</sub> = 3 720 / 62 = 60 mol ⇒ m<sub>N</sub> = 60 × 14 = <b>840 g</b>.</p><p><b>Đáp số: 840</b></p>"
   },
   {
     "id": "vc9_q36",
@@ -495,7 +495,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Xét hệ cân bằng sau:\n2 N O 2 ( g ) ⇌ N O 4 ( g ) Δ r H 0. Biết khí NO₂ màu nâu đỏ, còn N2O4 không màu. Chuẩn bị: ba ống nghiệm chứa hỗn hợp khí NO₂, N2O4 đang trong trạng thái cân bằng, nút kín có màu giống nhau, cốc nước đá, cốc nước nóng.\n- Ống nghiệm (1) để so sánh.\n- Ngâm ống nghiệm (2) vào cốc nước đá trong khoảng 1 – 2 phút.\n- Ngâm ống nghiệm (3) vào cốc nước nóng trong khoảng 1 – 2 phút. Cho các phát biểu sau:\n(1) Sau một thời gian, màu sắc trong ống nghiệm (2) đậm dần lên.\n(2) Sau một thời gian, màu sắc trong ống nghiệm (3) nhạt dần đi.\n(3) Để cân bằng trên chuyển dịch theo chiều nghịch cần tăng nhiệt độ của hệ.\n(4) Trong thí nghiệm trên, NO₂ là một khí độc nên chú ý nút kín ống nghiệm. Có bao nhiêu phát biểu đúng trong số các phát biểu trên?",
+    "stem": "Xét hệ cân bằng sau:\n2 N O 2 ( g ) ⇌ N O 4 ( g ) Δ r H 0. Biết khí NO₂ màu nâu đỏ, còn N₂O₄ không màu. Chuẩn bị: ba ống nghiệm chứa hỗn hợp khí NO₂, N₂O₄ đang trong trạng thái cân bằng, nút kín có màu giống nhau, cốc nước đá, cốc nước nóng.\n- Ống nghiệm (1) để so sánh.\n- Ngâm ống nghiệm (2) vào cốc nước đá trong khoảng 1 – 2 phút.\n- Ngâm ống nghiệm (3) vào cốc nước nóng trong khoảng 1 – 2 phút. Cho các phát biểu sau:\n(1) Sau một thời gian, màu sắc trong ống nghiệm (2) đậm dần lên.\n(2) Sau một thời gian, màu sắc trong ống nghiệm (3) nhạt dần đi.\n(3) Để cân bằng trên chuyển dịch theo chiều nghịch cần tăng nhiệt độ của hệ.\n(4) Trong thí nghiệm trên, NO₂ là một khí độc nên chú ý nút kín ống nghiệm. Có bao nhiêu phát biểu đúng trong số các phát biểu trên?",
     "answer": "2",
     "tolerance": 0,
     "unit": "phát biểu",
@@ -568,7 +568,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Magnetide là một khoáng vật quan trọng trong ngành công nghiệp và khai thác quặng sắt, có thành chính là Fe₃O₄. Hàm lượng sắt trong quặng này có thể được xác định bằng phương pháp chuẩn độ. Người ta tiến hành thí nghiệm như sau:\n• Bước 1: Cân chính xác 5,0 gam mẫu quặng magnetide đã nghiền mịn và chuyển toàn bộ sang cốc thủy tinh 100 mL.\n• Bước 2: Thêm 50 mL dung dịch H₂SO₄ loãng vào cốc, đun nhẹ để hòa tan quặng. Sau khi hòa tan hoàn toàn, lọc lấy dung dịch và loại bỏ phần không tan. Sau đó định mức thành 100 mL dung dịch.\n• Bước 3: Hút chính xác 10,00 mL dung dịch sau khi định mức cho vào bình tam giác, thêm 4 mL dung dịch H₂SO₄ loãng và thêm tiếp 10 giọt dung dịch H₃PO₄ (để che màu vàng của ion Fe3+). Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO₄ nồng độ 0,02M đến khi xuất hiện màu hồng nhạt bền trong 10 giây thì dừng lại. Lặp lại thí nghiệm ba lần thấy thể tích KMnO₄ trung bình dùng là 20,04ml. Phần trăm Fe trong quặng là bao nhiêu%? (Làm tròn kết quả đến hàng phần mười). Cho phản ứng chuẩn độ như sau:10FeSO4 + 2KMnO4 + 8H2SO4 → 5Fe2(SO₄)3 + 2MnSO4 + K2SO4 + 8H2O",
+    "stem": "Magnetide là một khoáng vật quan trọng trong ngành công nghiệp và khai thác quặng sắt, có thành chính là Fe₃O₄. Hàm lượng sắt trong quặng này có thể được xác định bằng phương pháp chuẩn độ. Người ta tiến hành thí nghiệm như sau:\n• Bước 1: Cân chính xác 5,0 gam mẫu quặng magnetide đã nghiền mịn và chuyển toàn bộ sang cốc thủy tinh 100 mL.\n• Bước 2: Thêm 50 mL dung dịch H₂SO₄ loãng vào cốc, đun nhẹ để hòa tan quặng. Sau khi hòa tan hoàn toàn, lọc lấy dung dịch và loại bỏ phần không tan. Sau đó định mức thành 100 mL dung dịch.\n• Bước 3: Hút chính xác 10,00 mL dung dịch sau khi định mức cho vào bình tam giác, thêm 4 mL dung dịch H₂SO₄ loãng và thêm tiếp 10 giọt dung dịch H₃PO₄ (để che màu vàng của ion Fe³⁺). Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO₄ nồng độ 0,02M đến khi xuất hiện màu hồng nhạt bền trong 10 giây thì dừng lại. Lặp lại thí nghiệm ba lần thấy thể tích KMnO₄ trung bình dùng là 20,04ml. Phần trăm Fe trong quặng là bao nhiêu%? (Làm tròn kết quả đến hàng phần mười). Cho phản ứng chuẩn độ như sau:10FeSO4 + 2KMnO4 + 8H2SO4 → 5Fe2(SO₄)3 + 2MnSO4 + K₂SO₄ + 8H2O",
     "answer": "67.3",
     "tolerance": 0.1,
     "unit": "%",
@@ -576,7 +576,7 @@
     "hints": [
       "Lưu ý Fe₃O₄ tan trong H₂SO₄ loãng tạo 1 mol Fe²⁺ và 2 mol Fe³⁺; KMnO₄ chỉ chuẩn độ Fe²⁺ nên tổng n(Fe) = 3·n(Fe²⁺)."
     ],
-    "solution": "<p>Trong 10 mL dung dịch: n<sub>KMnO4</sub> = 0,02 × 0,02004 = 4,008 × 10<sup>−4</sup> mol.</p><p>n<sub>FeSO4 (10 mL)</sub> = 5 × n<sub>KMnO4</sub> = 2,004 × 10<sup>−3</sup> mol ⇒ trong 100 mL: n<sub>FeSO4</sub> = 0,02004 mol.</p><p>Vì Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub>SO<sub>4</sub> → FeSO<sub>4</sub> + Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 4H<sub>2</sub>O ⇒ n<sub>Fe3O4</sub> = n<sub>FeSO4</sub> = 0,02004 mol.</p><p>Tổng n<sub>Fe</sub> = 3 × n<sub>Fe3O4</sub> = 0,06012 mol ⇒ m<sub>Fe</sub> = 0,06012 × 56 = 3,36672 g.</p><p>%m<sub>Fe</sub> = (3,36672 / 5,0) × 100% = 67,334% ≈ <b>67,3%</b>.</p><p><b>Đáp số: 67.3</b></p>"
+    "solution": "<p>Trong 10 mL dung dịch: n<sub>KMnO₄</sub> = 0,02 × 0,02004 = 4,008 × 10<sup>−4</sup> mol.</p><p>n<sub>FeSO₄ (10 mL)</sub> = 5 × n<sub>KMnO₄</sub> = 2,004 × 10<sup>−3</sup> mol ⇒ trong 100 mL: n<sub>FeSO₄</sub> = 0,02004 mol.</p><p>Vì Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub>SO<sub>4</sub> → FeSO<sub>4</sub> + Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 4H<sub>2</sub>O ⇒ n<sub>Fe₃O₄</sub> = n<sub>FeSO₄</sub> = 0,02004 mol.</p><p>Tổng n<sub>Fe</sub> = 3 × n<sub>Fe₃O₄</sub> = 0,06012 mol ⇒ m<sub>Fe</sub> = 0,06012 × 56 = 3,36672 g.</p><p>%m<sub>Fe</sub> = (3,36672 / 5,0) × 100% = 67,334% ≈ <b>67,3%</b>.</p><p><b>Đáp số: 67.3</b></p>"
   },
   {
     "id": "vc9_q42",
@@ -648,7 +648,7 @@
     "hints": [
       "M(muối Mohr) = 392 g/mol; n(Fe²⁺) = 5·n(KMnO₄)."
     ],
-    "solution": "<p>Trong 10 mL Y: n<sub>KMnO4</sub> = 0,012 × 0,00972 = 1,1664 × 10<sup>−4</sup> mol.</p><p>n<sub>Fe2+ (10 mL)</sub> = 5 × n<sub>KMnO4</sub> = 5,832 × 10<sup>−4</sup> mol ⇒ trong 100 mL Y: n<sub>Mohr</sub> = 5,832 × 10<sup>−3</sup> mol.</p><p>M<sub>Mohr</sub> = 152 + 132 + 108 = 392 g/mol ⇒ m<sub>Mohr</sub> = 5,832 × 10<sup>−3</sup> × 392 = 2,286144 g.</p><p>a = (2,286144 / 2,656) × 100% = 86,075% ≈ <b>86,1%</b>.</p><p><b>Đáp số: 86.1</b></p>"
+    "solution": "<p>Trong 10 mL Y: n<sub>KMnO₄</sub> = 0,012 × 0,00972 = 1,1664 × 10<sup>−4</sup> mol.</p><p>n<sub>Fe²⁺ (10 mL)</sub> = 5 × n<sub>KMnO₄</sub> = 5,832 × 10<sup>−4</sup> mol ⇒ trong 100 mL Y: n<sub>Mohr</sub> = 5,832 × 10<sup>−3</sup> mol.</p><p>M<sub>Mohr</sub> = 152 + 132 + 108 = 392 g/mol ⇒ m<sub>Mohr</sub> = 5,832 × 10<sup>−3</sup> × 392 = 2,286144 g.</p><p>a = (2,286144 / 2,656) × 100% = 86,075% ≈ <b>86,1%</b>.</p><p><b>Đáp số: 86.1</b></p>"
   },
   {
     "id": "vc9_q49",
@@ -676,7 +676,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Nhỏ muối thiocyanate (SCN-) vào dung dịch muối Fe3+ loãng, dung dịch từ màu vàng nhạt chuyển sang màu đỏ máu là do 1 phối tử nước trong phức chất aqua của Fe3+ (có cấu trúc bát diện) bị thay thế bởi 1 phối tử SCN-. Cho các phát biểu:\n(1) Phức chất aqua của Fe3+ có công thức hoá học là [Fe(H₂O)6]3+.\n(2) Phức chất màu đỏ máu có công thức hoá học là [Fe(H₂O)5(SCN)]2+.\n(3) Trong phức chất màu đỏ máu có chứa 6 loại phối tử.\n(4) Nguyên tử trung tâm trong phức chất màu đỏ máu là Fe3+. Trong các phát biểu trên thì những phát biểu nào đúng (liệt kê theo thứ tự số tăng dần)",
+    "stem": "Nhỏ muối thiocyanate (SCN⁻) vào dung dịch muối Fe³⁺ loãng, dung dịch từ màu vàng nhạt chuyển sang màu đỏ máu là do 1 phối tử nước trong phức chất aqua của Fe³⁺ (có cấu trúc bát diện) bị thay thế bởi 1 phối tử SCN⁻. Cho các phát biểu:\n(1) Phức chất aqua của Fe³⁺ có công thức hoá học là [Fe(H₂O)6]3+.\n(2) Phức chất màu đỏ máu có công thức hoá học là [Fe(H₂O)5(SCN)]2+.\n(3) Trong phức chất màu đỏ máu có chứa 6 loại phối tử.\n(4) Nguyên tử trung tâm trong phức chất màu đỏ máu là Fe³⁺. Trong các phát biểu trên thì những phát biểu nào đúng (liệt kê theo thứ tự số tăng dần)",
     "answer": "6",
     "tolerance": 0,
     "unit": "phối tử",
@@ -712,7 +712,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Cho các phát biểu sau :\n(a) Nguyên tắc làm mềm nước cứng là làm giảm nồng độ các cation Mg2+ và Ca2+ trong nước cứng. (b) Dùng Ca(OH)₂ với lượng vừa đủ có thể làm mất tính cứng tạm thời của nước. (c) Dùng Na₂CO₃ dư có thể làm mất tính cứng vĩnh cửu của nước. (d) Phương pháp trao đổi ion làm giảm được tính cứng tạm thời nhưng không thể làm giảm được tính cứng vĩnh cửu của nước. (e) Vật liệu trao đổi ion thường được làm từ các loại nhựa. Cationite là một loại nhựa trao đổi cation có thể làm mềm nước cứng theo phương trình sau: M2+ 2RSO3X → (RSO3)2M + 2X+ (Trong đó M2+ là kí hiệu chung của Ca2+, Mg2+; X+ là H+ hoặc Na+). Khi dùng 1,50 kg một loại cationite (có phần trăm khối lượng sulfur là 7,94%; sulfur chỉ tồn tại ở dạng RSO3X) có thể loại bỏ tối đa 1,86 mol M2+. (Kết quả làm tròn đến hàng phần trăm) Số phát biểu đúng là :",
+    "stem": "Cho các phát biểu sau:\n(a) Nguyên tắc làm mềm nước cứng là làm giảm nồng độ các cation Mg²⁺ và Ca²⁺ trong nước cứng. (b) Dùng Ca(OH)₂ với lượng vừa đủ có thể làm mất tính cứng tạm thời của nước. (c) Dùng Na₂CO₃ dư có thể làm mất tính cứng vĩnh cửu của nước. (d) Phương pháp trao đổi ion làm giảm được tính cứng tạm thời nhưng không thể làm giảm được tính cứng vĩnh cửu của nước. (e) Vật liệu trao đổi ion thường được làm từ các loại nhựa. Cationite là một loại nhựa trao đổi cation có thể làm mềm nước cứng theo phương trình sau: M2+ 2RSO3X → (RSO3)2M + 2X+ (Trong đó M2+ là kí hiệu chung của Ca²⁺, Mg²⁺; X+ là H⁺ hoặc Na⁺). Khi dùng 1,50 kg một loại cationite (có phần trăm khối lượng sulfur là 7,94%; sulfur chỉ tồn tại ở dạng RSO3X) có thể loại bỏ tối đa 1,86 mol M2+. (Kết quả làm tròn đến hàng phần trăm) Số phát biểu đúng là:",
     "answer": "3",
     "tolerance": 0,
     "unit": "chất",
@@ -792,7 +792,7 @@
     "hints": [
       "Ở đkc (25°C, 1 bar), V = 24,79·n."
     ],
-    "solution": "<p>n<sub>H2</sub> = 4,958 / 24,79 = 0,2 mol.</p><p>2Na + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>↑ ⇒ n<sub>NaOH</sub> = 2 × 0,2 = 0,4 mol.</p><p>C<sub>M</sub> = 0,4 / 0,5 = <b>0,8 M</b>.</p><p><b>Đáp số: 0.8</b></p>"
+    "solution": "<p>n<sub>H₂</sub> = 4,958 / 24,79 = 0,2 mol.</p><p>2Na + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>↑ ⇒ n<sub>NaOH</sub> = 2 × 0,2 = 0,4 mol.</p><p>C<sub>M</sub> = 0,4 / 0,5 = <b>0,8 M</b>.</p><p><b>Đáp số: 0.8</b></p>"
   },
   {
     "id": "vc9_q57",
@@ -846,7 +846,7 @@
     "hints": [
       "Tính m(CaCO₃) nguyên chất rồi nhân tỉ lệ 56/100 và hiệu suất 75%."
     ],
-    "solution": "<p>m<sub>CaCO3</sub> = 1000 × 80% = 800 kg ⇒ n<sub>CaCO3</sub> = 800 / 100 = 8 kmol.</p><p>CaCO<sub>3</sub> —t°→ CaO + CO<sub>2</sub> (H = 75%)</p><p>m<sub>CaO</sub> = 8 × 75% × 56 = <b>336 kg</b>.</p><p><b>Đáp số: 336</b></p>"
+    "solution": "<p>m<sub>CaCO₃</sub> = 1000 × 80% = 800 kg ⇒ n<sub>CaCO₃</sub> = 800 / 100 = 8 kmol.</p><p>CaCO<sub>3</sub> —t°→ CaO + CO<sub>2</sub> (H = 75%)</p><p>m<sub>CaO</sub> = 8 × 75% × 56 = <b>336 kg</b>.</p><p><b>Đáp số: 336</b></p>"
   },
   {
     "id": "vc9_q60",
@@ -856,7 +856,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Chlorine trong công nghiệp được điều chế bằng phương pháp điện phân dung dịch NaCl bão hòa có màng ngăn. Muối ăn được sử dụng là loại muối chứa 90% NaCl về khối lượng, còn lại là nước, MgSO₄, SiO2.\nHiệu suất điện phân là 95%. Tính số tấn muối ăn này để sản xuất được 50 tấn chlorine lỏng. (Làm tròn đến hàng phần mười).",
+    "stem": "Chlorine trong công nghiệp được điều chế bằng phương pháp điện phân dung dịch NaCl bão hòa có màng ngăn. Muối ăn được sử dụng là loại muối chứa 90% NaCl về khối lượng, còn lại là nước, MgSO₄, SiO₂.\nHiệu suất điện phân là 95%. Tính số tấn muối ăn này để sản xuất được 50 tấn chlorine lỏng. (Làm tròn đến hàng phần mười).",
     "answer": "96.4",
     "tolerance": 0.1,
     "unit": "tấn",
@@ -864,7 +864,7 @@
     "hints": [
       "Tính ngược từ Cl₂ về NaCl nên chia cho hiệu suất 0,95 và chia cho độ tinh khiết 0,90."
     ],
-    "solution": "<p>2NaCl + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>↑ + Cl<sub>2</sub>↑</p><p>n<sub>Cl2</sub> = 50 / 71 (tấn-mol) ⇒ n<sub>NaCl lí thuyết</sub> = 2 × 50 / 71 = 100 / 71.</p><p>m<sub>NaCl thực tế</sub> = (100 / 71) × 58,5 / 0,95 = 86,731 tấn.</p><p>m<sub>muối ăn</sub> = 86,731 / 0,90 = 96,368 tấn ≈ <b>96,4 tấn</b>.</p><p><b>Đáp số: 96.4</b></p>"
+    "solution": "<p>2NaCl + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>↑ + Cl<sub>2</sub>↑</p><p>n<sub>Cl₂</sub> = 50 / 71 (tấn-mol) ⇒ n<sub>NaCl lí thuyết</sub> = 2 × 50 / 71 = 100 / 71.</p><p>m<sub>NaCl thực tế</sub> = (100 / 71) × 58,5 / 0,95 = 86,731 tấn.</p><p>m<sub>muối ăn</sub> = 86,731 / 0,90 = 96,368 tấn ≈ <b>96,4 tấn</b>.</p><p><b>Đáp số: 96.4</b></p>"
   },
   {
     "id": "vc9_q61",
@@ -900,7 +900,7 @@
     "hints": [
       "Đừng quên 2% nước trong H₂SO₄ 98% cũng tác dụng với SO₃ tạo thêm H₂SO₄ trước khi tạo oleum."
     ],
-    "solution": "<p>V<sub>NaOH TB</sub> = (11,7 + 11,8 + 11,7) / 3 = 11,733 mL ⇒ n<sub>NaOH</sub> = 1,1733 × 10<sup>−3</sup> mol.</p><p>Trong 1000 mL X: n<sub>H2SO4</sub> = (1/2) × 100 × 1,1733 × 10<sup>−3</sup> = 0,05867 mol.</p><p>Khi pha 5,0 g oleum vào nước: H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> + nH<sub>2</sub>O → (n+1)H<sub>2</sub>SO<sub>4</sub></p><p>⇒ 5,0 × (n + 1) / (98 + 80n) = 0,05867 ⇒ n ≈ 2,447.</p><p>Trong 100 g dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 98 g H<sub>2</sub>SO<sub>4</sub> (1 mol) và 2 g H<sub>2</sub>O (1/9 mol).</p><p>H<sub>2</sub>O hấp thụ SO<sub>3</sub> tạo thêm 1/9 mol H<sub>2</sub>SO<sub>4</sub> ⇒ tổng số mol H<sub>2</sub>SO<sub>4</sub> nền là 10/9 mol, tạo thành 10/9 mol oleum (M = 98 + 80n ≈ 293,76 g/mol) nặng 326,4 g.</p><p>Vậy m<sub>dd H2SO4 98%</sub> = 15 × (100 / 326,4) ≈ <b>4,6 tấn</b>.</p><p><b>Đáp số: 4.6</b></p>"
+    "solution": "<p>V<sub>NaOH TB</sub> = (11,7 + 11,8 + 11,7) / 3 = 11,733 mL ⇒ n<sub>NaOH</sub> = 1,1733 × 10<sup>−3</sup> mol.</p><p>Trong 1000 mL X: n<sub>H₂SO₄</sub> = (1/2) × 100 × 1,1733 × 10<sup>−3</sup> = 0,05867 mol.</p><p>Khi pha 5,0 g oleum vào nước: H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> + nH<sub>2</sub>O → (n+1)H<sub>2</sub>SO<sub>4</sub></p><p>⇒ 5,0 × (n + 1) / (98 + 80n) = 0,05867 ⇒ n ≈ 2,447.</p><p>Trong 100 g dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 98 g H<sub>2</sub>SO<sub>4</sub> (1 mol) và 2 g H<sub>2</sub>O (1/9 mol).</p><p>H<sub>2</sub>O hấp thụ SO<sub>3</sub> tạo thêm 1/9 mol H<sub>2</sub>SO<sub>4</sub> ⇒ tổng số mol H<sub>2</sub>SO<sub>4</sub> nền là 10/9 mol, tạo thành 10/9 mol oleum (M = 98 + 80n ≈ 293,76 g/mol) nặng 326,4 g.</p><p>Vậy m<sub>dd H₂SO₄ 98%</sub> = 15 × (100 / 326,4) ≈ <b>4,6 tấn</b>.</p><p><b>Đáp số: 4.6</b></p>"
   },
   {
     "id": "vc9_q67",
@@ -910,7 +910,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Cyanide (CN-) là một loại chất độc hại thường được tìm thấy trong nước thải của các công ty khai thác quặng kim loại vàng. Do cyanide có khả năng tạo phức mạnh với kim loại, các công ty khai thác mỏ đã kiếm được lợi nhuận khổng lồ từ việc sử dụng cyanide để tách Au từ quặng của nó. Theo tiêu chuẩn Việt Nam, hàm lượng cyanide trong nước thải của các nhà máy phải xử lí trong khoảng 0,05 – 0,2 mg/L trước khi thải ra môi trường. Phân tích một mẫu nước thải của một nhà máy người ta đo được hàm lượng ion cyanide là x mg/L. Để làm giảm hàm lượng cyanide đến 0,12 mg/L người ta sục khí Cl₂ vào nước thải trong môi trường có pH = 9. Khi đó cyanide chuyển thành nitrogen không độc theo sơ đồ phản ứng :\nCN- + OH- + Cl₂ → CO₂ + Cl- + H₂O + N₂ Biết thể tích khí chlorine (ở đkc) cần thiết để xử lí cyanide trong 1000 m³ nước thải trên là 232,40625 m³. Giá trị của x bằng bao nhiêu? Kết quả làm tròn đến hàng phần mười.",
+    "stem": "Cyanide (CN⁻) là một loại chất độc hại thường được tìm thấy trong nước thải của các công ty khai thác quặng kim loại vàng. Do cyanide có khả năng tạo phức mạnh với kim loại, các công ty khai thác mỏ đã kiếm được lợi nhuận khổng lồ từ việc sử dụng cyanide để tách Au từ quặng của nó. Theo tiêu chuẩn Việt Nam, hàm lượng cyanide trong nước thải của các nhà máy phải xử lí trong khoảng 0,05 – 0,2 mg/L trước khi thải ra môi trường. Phân tích một mẫu nước thải của một nhà máy người ta đo được hàm lượng ion cyanide là x mg/L. Để làm giảm hàm lượng cyanide đến 0,12 mg/L người ta sục khí Cl₂ vào nước thải trong môi trường có pH = 9. Khi đó cyanide chuyển thành nitrogen không độc theo sơ đồ phản ứng:\nCN⁻ + OH⁻ + Cl₂ → CO₂ + Cl⁻ + H₂O + N₂ Biết thể tích khí chlorine (ở đkc) cần thiết để xử lí cyanide trong 1000 m³ nước thải trên là 232,40625 m³. Giá trị của x bằng bao nhiêu? Kết quả làm tròn đến hàng phần mười.",
     "answer": "97.6",
     "tolerance": 0.1,
     "unit": "mg/L",
@@ -918,7 +918,7 @@
     "hints": [
       "Cân bằng chuẩn: 2 CN⁻ phản ứng với 5 Cl₂ (mỗi CN⁻ nhường 5e)."
     ],
-    "solution": "<p>Cân bằng phản ứng (thăng bằng e): C<sup>+2</sup> → C<sup>+4</sup> (+2e), N<sup>−3</sup> → N<sup>0</sup> (+3e) ⇒ 1 CN<sup>−</sup> nhường 5e; 1 Cl<sub>2</sub> nhận 2e.</p><p>2CN<sup>−</sup> + 10OH<sup>−</sup> + 5Cl<sub>2</sub> → 2CO<sub>2</sub> + 10Cl<sup>−</sup> + 5H<sub>2</sub>O + N<sub>2</sub></p><p>n<sub>Cl2</sub> = 232 406,25 / 24,79 = 9 375 mol ⇒ n<sub>CN− bị xử lí</sub> = (2/5) × 9 375 = 3 750 mol.</p><p>m<sub>CN− bị xử lí</sub> = 3 750 × 26 = 97 500 g = 97 500 000 mg trong 10<sup>6</sup> L nước ⇒ ΔC = 97,5 mg/L.</p><p>x = 97,5 + 0,12 = 97,62 ≈ <b>97,6 mg/L</b>.</p><p><b>Đáp số: 97.6</b></p>"
+    "solution": "<p>Cân bằng phản ứng (thăng bằng e): C<sup>+2</sup> → C<sup>+4</sup> (+2e), N<sup>−3</sup> → N<sup>0</sup> (+3e) ⇒ 1 CN<sup>−</sup> nhường 5e; 1 Cl<sub>2</sub> nhận 2e.</p><p>2CN<sup>−</sup> + 10OH<sup>−</sup> + 5Cl<sub>2</sub> → 2CO<sub>2</sub> + 10Cl<sup>−</sup> + 5H<sub>2</sub>O + N<sub>2</sub></p><p>n<sub>Cl₂</sub> = 232 406,25 / 24,79 = 9 375 mol ⇒ n<sub>CN− bị xử lí</sub> = (2/5) × 9 375 = 3 750 mol.</p><p>m<sub>CN− bị xử lí</sub> = 3 750 × 26 = 97 500 g = 97 500 000 mg trong 10<sup>6</sup> L nước ⇒ ΔC = 97,5 mg/L.</p><p>x = 97,5 + 0,12 = 97,62 ≈ <b>97,6 mg/L</b>.</p><p><b>Đáp số: 97.6</b></p>"
   },
   {
     "id": "vc9_q68",
@@ -928,7 +928,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 09",
-    "stem": "Trong một nghiên cứu phân tích thành phần hợp kim từ huy chương đồng của Thế vận hội London 2012, người ta đã thực hiện quy trình định lượng như sau:\n- Hòa tan 0,800g mẫu huy chương đồng vào dung dịch nitric acid (HNO₃) đậm đặc, nóng.\n- Sau khi làm nguội và pha loãng, thêm một lượng dư dung dịch potassium iodide vào rồi tiếp tục pha loãng dung dịch đến 250,0 mL.\n- Biết 25,00 mL mẫu dung dịch này phản ứng vừa đủ với 12,20mL dung dịch sodium thiosulfate 0,100 M. Cho các phương trình xảy ra như sau:\n2Cu2+(aq) + 4I-(aq) → 2CuI(s) + I₂(aq) I₂(aq) + 2S2O32-(aq) → 2I-(aq) + S4O62-(aq) Biết rằng các huy chương Đồng được làm bằng hợp kim chứa copper. Tính % khối lượng copper (Cu) trong chiếc huy chương trên. (Kết quả làm tròn đến hàng phần mười)",
+    "stem": "Trong một nghiên cứu phân tích thành phần hợp kim từ huy chương đồng của Thế vận hội London 2012, người ta đã thực hiện quy trình định lượng như sau:\n- Hòa tan 0,800g mẫu huy chương đồng vào dung dịch nitric acid (HNO₃) đậm đặc, nóng.\n- Sau khi làm nguội và pha loãng, thêm một lượng dư dung dịch potassium iodide vào rồi tiếp tục pha loãng dung dịch đến 250,0 mL.\n- Biết 25,00 mL mẫu dung dịch này phản ứng vừa đủ với 12,20mL dung dịch sodium thiosulfate 0,100 M. Cho các phương trình xảy ra như sau:\n2Cu2+(aq) + 4I-(aq) → 2CuI(s) + I₂(aq) I₂(aq) + 2S2O32-(aq) → 2I-(aq) + S₄O₆₂-(aq) Biết rằng các huy chương Đồng được làm bằng hợp kim chứa copper. Tính % khối lượng copper (Cu) trong chiếc huy chương trên. (Kết quả làm tròn đến hàng phần mười)",
     "answer": "97.6",
     "tolerance": 0.1,
     "unit": "%",
@@ -936,6 +936,6 @@
     "hints": [
       "Tỉ lệ mol tổng quát: n(Cu²⁺) = n(S₂O₃²⁻)."
     ],
-    "solution": "<p>Theo 2 PTHH: 2Cu<sup>2+</sup> → I<sub>2</sub> → 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>Cu2+</sub> = n<sub>S2O3 2−</sub>.</p><p>Trong 25 mL: n<sub>Cu2+</sub> = 0,01220 × 0,100 = 1,22 × 10<sup>−3</sup> mol.</p><p>Trong 250 mL: n<sub>Cu</sub> = 10 × 1,22 × 10<sup>−3</sup> = 0,0122 mol ⇒ m<sub>Cu</sub> = 0,0122 × 64 = 0,7808 g.</p><p>%m<sub>Cu</sub> = (0,7808 / 0,800) × 100% = <b>97,6%</b>.</p><p><b>Đáp số: 97.6</b></p>"
+    "solution": "<p>Theo 2 PTHH: 2Cu<sup>2+</sup> → I<sub>2</sub> → 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>Cu²⁺</sub> = n<sub>S₂O₃ 2−</sub>.</p><p>Trong 25 mL: n<sub>Cu²⁺</sub> = 0,01220 × 0,100 = 1,22 × 10<sup>−3</sup> mol.</p><p>Trong 250 mL: n<sub>Cu</sub> = 10 × 1,22 × 10<sup>−3</sup> = 0,0122 mol ⇒ m<sub>Cu</sub> = 0,0122 × 64 = 0,7808 g.</p><p>%m<sub>Cu</sub> = (0,7808 / 0,800) × 100% = <b>97,6%</b>.</p><p><b>Đáp số: 97.6</b></p>"
   }
 ]

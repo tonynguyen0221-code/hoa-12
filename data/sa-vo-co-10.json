@@ -7,7 +7,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Cho các phát biểu sau:\n(1) Tất cả các kim loại nhóm IIA đều tan trong nước.\n(2) Các kim loại nhóm IA khử được kim loại yếu hơn trong dung dịch muối của chúng.\n(3) Các ion Na+, Mg2+, Al3+ có cùng cấu hình electron ở trạng thái cơ bản và có tính oxi hoá yếu.\n(4) Các kim loại kiềm K, Rb, Cs tự bốc cháy khi tiếp xúc với nước.\n(5) Magnesium có E°Mg2+/Mg = −2,356V nên tác dụng mãnh liệt với H₂O ở nhiệt độ thường. Có bao nhiêu phát biểu đúng?",
+    "stem": "Cho các phát biểu sau:\n(1) Tất cả các kim loại nhóm IIA đều tan trong nước.\n(2) Các kim loại nhóm IA khử được kim loại yếu hơn trong dung dịch muối của chúng.\n(3) Các ion Na⁺, Mg²⁺, Al³⁺ có cùng cấu hình electron ở trạng thái cơ bản và có tính oxi hoá yếu.\n(4) Các kim loại kiềm K, Rb, Cs tự bốc cháy khi tiếp xúc với nước.\n(5) Magnesium có E°Mg²⁺/Mg = −2,356V nên tác dụng mãnh liệt với H₂O ở nhiệt độ thường. Có bao nhiêu phát biểu đúng?",
     "answer": "2",
     "tolerance": 0,
     "unit": "electron",
@@ -69,7 +69,7 @@
     "hints": [
       "V = n / C_M rồi đổi từ lít sang mL."
     ],
-    "solution": "<p>n<sub>HCl</sub> = n<sub>NaHCO3</sub> = 0,336 / 84 = 0,004 mol.</p><p>V<sub>HCl</sub> = 0,004 / 0,035 = 0,11428 L ≈ <b>114 mL</b>.</p><p><b>Đáp số: 114</b></p>"
+    "solution": "<p>n<sub>HCl</sub> = n<sub>NaHCO₃</sub> = 0,336 / 84 = 0,004 mol.</p><p>V<sub>HCl</sub> = 0,004 / 0,035 = 0,11428 L ≈ <b>114 mL</b>.</p><p><b>Đáp số: 114</b></p>"
   },
   {
     "id": "vc10_q5",
@@ -123,7 +123,7 @@
     "hints": [
       "Tính M(Na₂O·CaO·6SiO₂) = 478 rồi nhân số mol và hiệu suất 90%."
     ],
-    "solution": "<p>n<sub>Na2CO3</sub> = 1,06 / 106 = 0,01 tấn-mol.</p><p>M<sub>thủy tinh</sub> = 62 + 56 + 6 × 60 = 478 g/mol.</p><p>m<sub>thủy tinh</sub> = 0,01 × 478 × 90% = 4,302 tấn ≈ <b>4,3 tấn</b>.</p><p><b>Đáp số: 4.3</b></p>"
+    "solution": "<p>n<sub>Na₂CO₃</sub> = 1,06 / 106 = 0,01 tấn-mol.</p><p>M<sub>thủy tinh</sub> = 62 + 56 + 6 × 60 = 478 g/mol.</p><p>m<sub>thủy tinh</sub> = 0,01 × 478 × 90% = 4,302 tấn ≈ <b>4,3 tấn</b>.</p><p><b>Đáp số: 4.3</b></p>"
   },
   {
     "id": "vc10_q8",
@@ -133,7 +133,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Calcium là một loại khoáng chất có vai trò rất quan trọng trong cơ thể người. Trong cơ thể calcium chiếm 1,5-2 % trọng lượng cơ thể người, 99 % lượng calcium tồn tại trong xương, răng, móng và 1% trong máu. Theo khuyến cáo của Viện Dinh dưỡng Quốc gia Việt Nam, mỗi ngày người lớn cũng như trẻ em cần khoảng 500 mg calcium dưới dạng ion Ca2+. Đây là nhu cầu dinh dưỡng khuyến nghị cho người Việt Nam được Bộ Y tế đưa ra năm 2012. Một loại sữa có hàm lượng calcium trong 100 mL sữa dạng lỏng là 100 mg (hình bên). Để đáp ứng nhu cầu calcium trong 1 ngày, một người cần uống ít nhất bao nhiêu lít sữa trên? (Không làm tròn khi tính toán và kết quả cuối cùng làm tròn đến hàng phần mười)",
+    "stem": "Calcium là một loại khoáng chất có vai trò rất quan trọng trong cơ thể người. Trong cơ thể calcium chiếm 1,5-2 % trọng lượng cơ thể người, 99 % lượng calcium tồn tại trong xương, răng, móng và 1% trong máu. Theo khuyến cáo của Viện Dinh dưỡng Quốc gia Việt Nam, mỗi ngày người lớn cũng như trẻ em cần khoảng 500 mg calcium dưới dạng ion Ca²⁺. Đây là nhu cầu dinh dưỡng khuyến nghị cho người Việt Nam được Bộ Y tế đưa ra năm 2012. Một loại sữa có hàm lượng calcium trong 100 mL sữa dạng lỏng là 100 mg (hình bên). Để đáp ứng nhu cầu calcium trong 1 ngày, một người cần uống ít nhất bao nhiêu lít sữa trên? (Không làm tròn khi tính toán và kết quả cuối cùng làm tròn đến hàng phần mười)",
     "answer": "0.5",
     "tolerance": 0.05,
     "unit": "lít",
@@ -152,7 +152,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Tiến hành các thí nghiệm dưới đây:\n(a) Cho bột Fe (dư) vào dung dịch FeCl₃. (b) Sục khí CO₂ (dư) vào dung dịch NaOH. (c) Cho kim loại Cu (dư) vào dung dịch Fe(NO₃)3. (d) Cho Na₂CO₃ vào dung dịch Ca(HCO₃)2 (tỉ lệ mol 1 : 1). (e) Cho hỗn hợp BaO và Al₂O₃ (tỉ lệ mol 1 : 1) vào nước (dư). (g) Cho hỗn hợp Fe₂O₃ và Cu (tỉ lệ mol 1 : 1) vào dung dịch HCl (dư). Sau khi các phản ứng xảy ra hoàn toàn, số thí nghiệm thu được dung dịch chứa một muối là",
+    "stem": "Tiến hành các thí nghiệm dưới đây:\n(a) Cho bột Fe (dư) vào dung dịch FeCl₃. (b) Sục khí CO₂ (dư) vào dung dịch NaOH. (c) Cho kim loại Cu (dư) vào dung dịch Fe(NO₃)3. (d) Cho Na₂CO₃ vào dung dịch Ca(HCO₃)2 (tỉ lệ mol 1: 1). (e) Cho hỗn hợp BaO và Al₂O₃ (tỉ lệ mol 1: 1) vào nước (dư). (g) Cho hỗn hợp Fe₂O₃ và Cu (tỉ lệ mol 1: 1) vào dung dịch HCl (dư). Sau khi các phản ứng xảy ra hoàn toàn, số thí nghiệm thu được dung dịch chứa một muối là",
     "answer": "2",
     "tolerance": 0,
     "unit": "kim loại",
@@ -178,7 +178,7 @@
     "hints": [
       "Tỉ lệ 2 NH₃ → 1 (NH₄)₂SO₄; chia cho hiệu suất tổng 0,95 × 0,93."
     ],
-    "solution": "<p>n<sub>(NH4)2SO4</sub> = 7 × 10<sup>6</sup> / 132 = 53 030,30 mol.</p><p>Hiệu suất chung H = 0,95 × 0,93 = 0,8835.</p><p>n<sub>NH3 cần</sub> = 2 × 53 030,30 / 0,8835 = 120 045,96 mol.</p><p>V<sub>NH3</sub> = 120 045,96 × 24,79 / 1000 = 2975,94 m<sup>3</sup> ≈ <b>2976 m<sup>3</sup></b>.</p><p><b>Đáp số: 2976</b></p>"
+    "solution": "<p>n<sub>(NH₄)₂SO₄</sub> = 7 × 10<sup>6</sup> / 132 = 53 030,30 mol.</p><p>Hiệu suất chung H = 0,95 × 0,93 = 0,8835.</p><p>n<sub>NH₃ cần</sub> = 2 × 53 030,30 / 0,8835 = 120 045,96 mol.</p><p>V<sub>NH₃</sub> = 120 045,96 × 24,79 / 1000 = 2975,94 m<sup>3</sup> ≈ <b>2976 m<sup>3</sup></b>.</p><p><b>Đáp số: 2976</b></p>"
   },
   {
     "id": "vc10_q11",
@@ -194,9 +194,9 @@
     "unit": "kg",
     "traps": [],
     "hints": [
-      "M(H₂C₂O₄) = 90 g/mol, tỉ lệ mol 1 : 1 với CaCO₃."
+      "M(H₂C₂O₄) = 90 g/mol, tỉ lệ mol 1: 1 với CaCO₃."
     ],
-    "solution": "<p>m<sub>CaCO3</sub> = 500 × 82% = 410 kg ⇒ n<sub>CaCO3</sub> = 410 / 100 = 4,1 kmol.</p><p>n<sub>H2C2O4</sub> = 4,1 kmol ⇒ m<sub>H2C2O4</sub> = 4,1 × 90 = <b>369 kg</b>.</p><p><b>Đáp số: 369</b></p>"
+    "solution": "<p>m<sub>CaCO₃</sub> = 500 × 82% = 410 kg ⇒ n<sub>CaCO₃</sub> = 410 / 100 = 4,1 kmol.</p><p>n<sub>H₂C₂O₄</sub> = 4,1 kmol ⇒ m<sub>H₂C₂O₄</sub> = 4,1 × 90 = <b>369 kg</b>.</p><p><b>Đáp số: 369</b></p>"
   },
   {
     "id": "vc10_q13",
@@ -232,7 +232,7 @@
     "hints": [
       "Lập bảng Ban đầu – Phản ứng – Cân bằng; vì Δn = 0, thể tích 2 L tự triệt tiêu."
     ],
-    "solution": "<p>Tại cân bằng: n<sub>HI</sub> = 1,6 mol ⇒ n<sub>H2</sub> = n<sub>I2</sub> = 1 − 0,8 = 0,2 mol.</p><p>Vì Δn<sub>khí</sub> = 0 nên K<sub>C</sub> = (n<sub>HI</sub>)<sup>2</sup> / (n<sub>H2</sub> · n<sub>I2</sub>) = 1,6<sup>2</sup> / (0,2 × 0,2) = 2,56 / 0,04 = <b>64</b>.</p><p><b>Đáp số: 64</b></p>"
+    "solution": "<p>Tại cân bằng: n<sub>HI</sub> = 1,6 mol ⇒ n<sub>H₂</sub> = n<sub>I₂</sub> = 1 − 0,8 = 0,2 mol.</p><p>Vì Δn<sub>khí</sub> = 0 nên K<sub>C</sub> = (n<sub>HI</sub>)<sup>2</sup> / (n<sub>H₂</sub> · n<sub>I₂</sub>) = 1,6<sup>2</sup> / (0,2 × 0,2) = 2,56 / 0,04 = <b>64</b>.</p><p><b>Đáp số: 64</b></p>"
   },
   {
     "id": "vc10_q16",
@@ -286,7 +286,7 @@
     "hints": [
       "Tính n(NH₄⁺) trong 500 000 L nước, sau đó tính lần lượt O₂ và N₂ theo hiệu suất từng giai đoạn."
     ],
-    "solution": "<p>m<sub>NH4+</sub> = 500 000 L × 56 mg/L = 28 000 g = 28 kg ⇒ n<sub>NH4+</sub> = 28 000 / 18 = 1 555,56 mol.</p><p>Bước 1 (H = 95%): n<sub>NH4+ phản ứng</sub> = 1 555,56 × 0,95 = 1 477,78 mol.</p><p>Lượng O<sub>2</sub> tối thiểu cho bước 1: n<sub>O2</sub> = 2 × 1 477,78 = 2 955,56 mol ⇒ a = 2 955,56 × 32 / 1000 = 94,58 kg (hoặc nếu tính O<sub>2</sub> theo toàn bộ NH<sub>4</sub><sup>+</sup> ban đầu: 99,56 kg; lưu ý theo công thức chuẩn bộ đề: n<sub>O2</sub> = 2 × n<sub>NH4+ ban đầu</sub> = 3111,11 mol ⇒ a = 99,56 kg).</p><p>Bước 2 (H = 90%): n<sub>N2</sub> = (1/2) × 1 477,78 × 0,90 = 665,0 mol ⇒ b = 665,0 × 28 / 1000 = 18,62 kg.</p><p>a + b = 99,56 + 18,62 = 118,18 ≈ <b>118</b>.</p><p><b>Đáp số: 118</b></p>"
+    "solution": "<p>m<sub>NH₄⁺</sub> = 500 000 L × 56 mg/L = 28 000 g = 28 kg ⇒ n<sub>NH₄⁺</sub> = 28 000 / 18 = 1 555,56 mol.</p><p>Bước 1 (H = 95%): n<sub>NH₄⁺ phản ứng</sub> = 1 555,56 × 0,95 = 1 477,78 mol.</p><p>Lượng O<sub>2</sub> tối thiểu cho bước 1: n<sub>O₂</sub> = 2 × 1 477,78 = 2 955,56 mol ⇒ a = 2 955,56 × 32 / 1000 = 94,58 kg (hoặc nếu tính O<sub>2</sub> theo toàn bộ NH<sub>4</sub><sup>+</sup> ban đầu: 99,56 kg; lưu ý theo công thức chuẩn bộ đề: n<sub>O₂</sub> = 2 × n<sub>NH₄⁺ ban đầu</sub> = 3111,11 mol ⇒ a = 99,56 kg).</p><p>Bước 2 (H = 90%): n<sub>N₂</sub> = (1/2) × 1 477,78 × 0,90 = 665,0 mol ⇒ b = 665,0 × 28 / 1000 = 18,62 kg.</p><p>a + b = 99,56 + 18,62 = 118,18 ≈ <b>118</b>.</p><p><b>Đáp số: 118</b></p>"
   },
   {
     "id": "vc10_q19",
@@ -296,7 +296,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Phản ứng nhiệt nhôm tỏa rất nhiều nhiệt nên có thể làm nóng chảy kim loại sinh ra sau phản ứng. Người ta dùng hỗn hợp gồm Al và Fe₃O₄ (hỗn hợp thermite) để hàn đường ray tàu hỏa, phản ứng sinh ra sắt ở dạng nóng chảy nên lượng sắt này dùng để hàn gắn đường ray và Al₂O₃ sinh ra nổi lên trên bảo vệ bề mặt trong lúc hàn, hạn chế sự oxi hóa sắt. Cho biết ΔfH2 0 98 (Al₂O₃(s)) = -1675,7 kJ/mol; ΔfH2 0 98 (Fe₃O₄(s)) = -1121,0 kJ/mol. Khi cho 45,6 gam hỗn hợp Al và Fe₃O₄ (có tỉ lệ số mol tương ứng 8 : 3) phản ứng hoàn toàn thì lượng nhiệt toả ra bằng bao nhiêu kJ? (làm tròn đến hàng đơn vị).",
+    "stem": "Phản ứng nhiệt nhôm tỏa rất nhiều nhiệt nên có thể làm nóng chảy kim loại sinh ra sau phản ứng. Người ta dùng hỗn hợp gồm Al và Fe₃O₄ (hỗn hợp thermite) để hàn đường ray tàu hỏa, phản ứng sinh ra sắt ở dạng nóng chảy nên lượng sắt này dùng để hàn gắn đường ray và Al₂O₃ sinh ra nổi lên trên bảo vệ bề mặt trong lúc hàn, hạn chế sự oxi hóa sắt. Cho biết ΔfH2 0 98 (Al₂O₃(s)) = -1675,7 kJ/mol; ΔfH2 0 98 (Fe₃O₄(s)) = -1121,0 kJ/mol. Khi cho 45,6 gam hỗn hợp Al và Fe₃O₄ (có tỉ lệ số mol tương ứng 8: 3) phản ứng hoàn toàn thì lượng nhiệt toả ra bằng bao nhiêu kJ? (làm tròn đến hàng đơn vị).",
     "answer": "167",
     "tolerance": 1,
     "unit": "kJ",
@@ -322,7 +322,7 @@
     "hints": [
       "Tính riêng khối lượng đá vôi (75 tấn) và khối lượng than đá (10 tấn) rồi cộng lại."
     ],
-    "solution": "<p>n<sub>CaO</sub> = 42 / 56 = 0,75 tấn-mol ⇒ m<sub>CaCO3</sub> = 0,75 × 100 = 75 tấn = 75 000 kg.</p><p>Nhiệt lượng cần cung cấp: Q<sub>cần</sub> = 75 000 × 1800 = 1,35 × 10<sup>8</sup> kJ.</p><p>Nhiệt lượng than tỏa ra: Q<sub>than</sub> = 1,35 × 10<sup>8</sup> / 0,50 = 2,70 × 10<sup>8</sup> kJ.</p><p>m<sub>than</sub> = 2,70 × 10<sup>8</sup> / 27 000 = 10 000 kg = 10 tấn.</p><p>Tổng m = 75 + 10 = <b>85 tấn</b>.</p><p><b>Đáp số: 85</b></p>"
+    "solution": "<p>n<sub>CaO</sub> = 42 / 56 = 0,75 tấn-mol ⇒ m<sub>CaCO₃</sub> = 0,75 × 100 = 75 tấn = 75 000 kg.</p><p>Nhiệt lượng cần cung cấp: Q<sub>cần</sub> = 75 000 × 1800 = 1,35 × 10<sup>8</sup> kJ.</p><p>Nhiệt lượng than tỏa ra: Q<sub>than</sub> = 1,35 × 10<sup>8</sup> / 0,50 = 2,70 × 10<sup>8</sup> kJ.</p><p>m<sub>than</sub> = 2,70 × 10<sup>8</sup> / 27 000 = 10 000 kg = 10 tấn.</p><p>Tổng m = 75 + 10 = <b>85 tấn</b>.</p><p><b>Đáp số: 85</b></p>"
   },
   {
     "id": "vc10_q21",
@@ -332,13 +332,13 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Vàng (Au) đơn chất tồn tại trong tự nhiên chủ yếu ở dạng quặng với hàm lượng thấp. Trong công nghiệp, người ta thu hồi vàng bằng phương pháp cyanide, trong đó quặng vàng được nghiền mịn và hòa tách trong dung dịch KCN có mặt oxygen, giúp vàng tạo thành phức chất tan trong nước:\n4Au(s) + 8KCN(aq) + O₂(g) + 2H2O(l)→ 4K[Au(CN)2](aq) + 4KOH(aq) (1) Sau đó, vàng được tách ra khỏi dung dịch bằng phương pháp kết tủa với kẽm:\nZn(s) + 2K[Au(CN)2] (aq) → K2[Zn(CN)4](aq) + 2Au(s) (2) Trong thực tế, quá trình thu hồi vàng không đạt hiệu suất 100% do tổn thất trong quá trình hòa tách và kết tủa. Giả sử hiệu suất chung của cả quá trình là 92%, hãy tính khối lượng vàng có thể thu hồi được từ 13 kg KCN theo chuỗi phản ứng trên. (Làm tròn kết quả đến hàng phần mười).",
+    "stem": "Vàng (Au) đơn chất tồn tại trong tự nhiên chủ yếu ở dạng quặng với hàm lượng thấp. Trong công nghiệp, người ta thu hồi vàng bằng phương pháp cyanide, trong đó quặng vàng được nghiền mịn và hòa tách trong dung dịch KCN có mặt oxygen, giúp vàng tạo thành phức chất tan trong nước:\n4Au(s) + 8KCN(aq) + O₂(g) + 2H2O(l)→ 4K[Au(CN)₂](aq) + 4KOH(aq) (1) Sau đó, vàng được tách ra khỏi dung dịch bằng phương pháp kết tủa với kẽm:\nZn(s) + 2K[Au(CN)₂] (aq) → K₂[Zn(CN)₄](aq) + 2Au(s) (2) Trong thực tế, quá trình thu hồi vàng không đạt hiệu suất 100% do tổn thất trong quá trình hòa tách và kết tủa. Giả sử hiệu suất chung của cả quá trình là 92%, hãy tính khối lượng vàng có thể thu hồi được từ 13 kg KCN theo chuỗi phản ứng trên. (Làm tròn kết quả đến hàng phần mười).",
     "answer": "18.1",
     "tolerance": 0.1,
     "unit": "kg",
     "traps": [],
     "hints": [
-      "M(KCN) = 65; M(Au) = 197; tỉ lệ mol Au : KCN = 1 : 2."
+      "M(KCN) = 65; M(Au) = 197; tỉ lệ mol Au: KCN = 1: 2."
     ],
     "solution": "<p>n<sub>KCN</sub> = 13 000 / 65 = 200 mol.</p><p>Theo sơ đồ: 2KCN → 1Au ⇒ n<sub>Au lí thuyết</sub> = 100 mol.</p><p>m<sub>Au thực tế</sub> = 100 × 197 × 92% = 18 124 g = 18,124 kg ≈ <b>18,1 kg</b>.</p><p><b>Đáp số: 18.1</b></p>"
   },
@@ -358,7 +358,7 @@
     "hints": [
       "Tính m(Al) thu được rồi chia cho khối lượng 1 thanh nhôm (V × D)."
     ],
-    "solution": "<p>m<sub>Al2O3</sub> = 20 × 47% = 9,4 tấn ⇒ m<sub>Al</sub> = 9,4 × (54 / 102) × 85% = 4,23 tấn = 4 230 000 g.</p><p>Khối lượng 1 thanh nhôm: m<sub>1 thanh</sub> = (110 × 20 × 10) × 2,7 = 59 400 g.</p><p>k = 4 230 000 / 59 400 = 71,21 ≈ <b>71 thanh</b>.</p><p><b>Đáp số: 71</b></p>"
+    "solution": "<p>m<sub>Al₂O₃</sub> = 20 × 47% = 9,4 tấn ⇒ m<sub>Al</sub> = 9,4 × (54 / 102) × 85% = 4,23 tấn = 4 230 000 g.</p><p>Khối lượng 1 thanh nhôm: m<sub>1 thanh</sub> = (110 × 20 × 10) × 2,7 = 59 400 g.</p><p>k = 4 230 000 / 59 400 = 71,21 ≈ <b>71 thanh</b>.</p><p><b>Đáp số: 71</b></p>"
   },
   {
     "id": "vc10_q30",
@@ -376,7 +376,7 @@
     "hints": [
       "Chỉ trung hòa phần HCl dư so với mức pH = 3 ([H⁺] = 10⁻³ M), rồi chia cho hiệu suất 65%."
     ],
-    "solution": "<p>n<sub>HCl ban đầu</sub> = 0,09125 / 36,5 = 2,5 × 10<sup>−3</sup> mol.</p><p>Để pH = 3 ⇒ [H<sup>+</sup>]<sub>dư</sub> = 10<sup>−3</sup> M ⇒ n<sub>HCl dư</sub> = 1,5 × 10<sup>−3</sup> mol.</p><p>n<sub>HCl cần trung hòa</sub> = 2,5 × 10<sup>−3</sup> − 1,5 × 10<sup>−3</sup> = 1,0 × 10<sup>−3</sup> mol = n<sub>NaHCO3 phản ứng</sub>.</p><p>Do hiệu suất tiêu thụ 65%: m<sub>NaHCO3</sub> = (1,0 × 10<sup>−3</sup> × 84) / 0,65 = 0,1292 g ≈ <b>0,13 g</b>.</p><p><b>Đáp số: 0.13</b></p>"
+    "solution": "<p>n<sub>HCl ban đầu</sub> = 0,09125 / 36,5 = 2,5 × 10<sup>−3</sup> mol.</p><p>Để pH = 3 ⇒ [H<sup>+</sup>]<sub>dư</sub> = 10<sup>−3</sup> M ⇒ n<sub>HCl dư</sub> = 1,5 × 10<sup>−3</sup> mol.</p><p>n<sub>HCl cần trung hòa</sub> = 2,5 × 10<sup>−3</sup> − 1,5 × 10<sup>−3</sup> = 1,0 × 10<sup>−3</sup> mol = n<sub>NaHCO₃ phản ứng</sub>.</p><p>Do hiệu suất tiêu thụ 65%: m<sub>NaHCO₃</sub> = (1,0 × 10<sup>−3</sup> × 84) / 0,65 = 0,1292 g ≈ <b>0,13 g</b>.</p><p><b>Đáp số: 0.13</b></p>"
   },
   {
     "id": "vc10_q31",
@@ -441,7 +441,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Tổng nồng độ Ca<sup>2+</sup> và Mg<sup>2+</sup> trong mẫu nước cứng được xác định bằng chuẩn độ 0,100 L nước với dung dịch EDTA<sup>4−</sup> 0,0104 M (tỉ lệ mol 1 : 1), tốn 31,5 mL. Một mẫu thứ hai 0,100 L được kết tủa hết Ca<sup>2+</sup> dưới dạng CaSO<sub>4</sub>, sau đó chuẩn độ Mg<sup>2+</sup> tốn 18,7 mL dung dịch EDTA<sup>4−</sup> 0,0104 M. Tính nồng độ Ca<sup>2+</sup> trong nước cứng theo mg/L (làm tròn tới hàng phần trăm).",
+    "stem": "Tổng nồng độ Ca<sup>2+</sup> và Mg<sup>2+</sup> trong mẫu nước cứng được xác định bằng chuẩn độ 0,100 L nước với dung dịch EDTA<sup>4−</sup> 0,0104 M (tỉ lệ mol 1: 1), tốn 31,5 mL. Một mẫu thứ hai 0,100 L được kết tủa hết Ca<sup>2+</sup> dưới dạng CaSO<sub>4</sub>, sau đó chuẩn độ Mg<sup>2+</sup> tốn 18,7 mL dung dịch EDTA<sup>4−</sup> 0,0104 M. Tính nồng độ Ca<sup>2+</sup> trong nước cứng theo mg/L (làm tròn tới hàng phần trăm).",
     "answer": "53.25",
     "tolerance": 0.02,
     "unit": "mg/L",
@@ -449,7 +449,7 @@
     "hints": [
       "Lấy hiệu thể tích EDTA (31,5 − 18,7 mL) để tính riêng số mol Ca²⁺ trong 0,1 L nước."
     ],
-    "solution": "<p>Thể tích EDTA phản ứng với Ca<sup>2+</sup>: V<sub>Ca</sub> = 31,5 − 18,7 = 12,8 mL = 0,0128 L.</p><p>n<sub>Ca2+</sub> = 0,0128 × 0,0104 = 1,3312 × 10<sup>−4</sup> mol (trong 0,100 L).</p><p>Trong 1 L: n<sub>Ca2+</sub> = 1,3312 × 10<sup>−3</sup> mol ⇒ m<sub>Ca2+</sub> = 1,3312 × 10<sup>−3</sup> × 40 = 0,053248 g = 53,248 mg ≈ <b>53,25 mg/L</b>.</p><p><b>Đáp số: 53.25</b></p>"
+    "solution": "<p>Thể tích EDTA phản ứng với Ca<sup>2+</sup>: V<sub>Ca</sub> = 31,5 − 18,7 = 12,8 mL = 0,0128 L.</p><p>n<sub>Ca²⁺</sub> = 0,0128 × 0,0104 = 1,3312 × 10<sup>−4</sup> mol (trong 0,100 L).</p><p>Trong 1 L: n<sub>Ca²⁺</sub> = 1,3312 × 10<sup>−3</sup> mol ⇒ m<sub>Ca²⁺</sub> = 1,3312 × 10<sup>−3</sup> × 40 = 0,053248 g = 53,248 mg ≈ <b>53,25 mg/L</b>.</p><p><b>Đáp số: 53.25</b></p>"
   },
   {
     "id": "vc10_q35",
@@ -552,7 +552,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U : hiệu điện thế (V), I : cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm3.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
+    "stem": "Trong công nghiệp, kim loại Al được sản xuất từ nguyên liệu chính là quặng bauxite (thành phần chính là Al 2 O 3 ). Một nhà máy sản xuất nhôm bằng phương pháp điện phân nóng chảy Al 2 O 3 với anode bằng than chì, ở hiệu điện thế U=4,8V. Cho biết:\n- Mỗi ngày nhà máy sản xuất 27 tấn Al với hiệu suất sử dụng điện năng 95%.\n- Công của dòng điện (J) là A=UIt(U: hiệu điện thế (V), I: cường độ dòng điện (A), t: thời gian điện phân (s), số Faraday F =96494 C / mol).\n- Giá điện trung bình cho sản xuất là 1600 đồng /kWh(1kWh =3600 kJ).\n- Khối lượng riêng của nhôm kim loại là D=2,7 g/cm3.\n- Giá bán nhôm thành phẩm là 80 triệu đồng/tấn. Toàn bộ lượng nhôm thu được trong một ngày được đúc hết thành các tấm nhôm thành phẩm dạng hình hộp chữ nhật (dài 100 cm , rộng 50 cm , cao 10 cm).",
     "answer": "5.35",
     "tolerance": 0.01,
     "unit": "tấn",
@@ -560,7 +560,7 @@
     "hints": [
       "2Al₂O₃ → 4Al + 3O₂; tính khối lượng nguyên liệu nên chia cho hiệu suất."
     ],
-    "solution": "<p>n<sub>Al</sub> = 2,7 / 27 = 0,1 tấn-mol ⇒ n<sub>Al2O3 lí thuyết</sub> = 0,05 tấn-mol.</p><p>m<sub>Al2O3 thực tế</sub> = (0,05 × 102) / 0,954 = 5,3459 tấn ≈ <b>5,35 tấn</b>.</p><p><b>Đáp số: 5.35</b></p>"
+    "solution": "<p>n<sub>Al</sub> = 2,7 / 27 = 0,1 tấn-mol ⇒ n<sub>Al₂O₃ lí thuyết</sub> = 0,05 tấn-mol.</p><p>m<sub>Al₂O₃ thực tế</sub> = (0,05 × 102) / 0,954 = 5,3459 tấn ≈ <b>5,35 tấn</b>.</p><p><b>Đáp số: 5.35</b></p>"
   },
   {
     "id": "vc10_q42",
@@ -588,7 +588,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Nước cứng gây nhiều trở ngại cho đời sống thường ngày. Các nguồn nước ngầm hoặc nước ở các ao hồ, sống suối thường có độ cứng cao bởi quá trình hòa tan các ion Ca2+, Mg2+ có trong thành phần của lớp trầm tích đá vôi. Dựa vào chỉ số tổng nồng độ của các ion Ca2+ và Mg2+ để phân chia độ cứng thành các cấp độ khác nhau như hình sau:\n(1) Có thể dùng Na₂CO₃ để làm mềm nước có tính cứng toàn phần.\n(2) Nước có tổng nồng độ ion Ca2+, Mg2+ bằng 150 mg/L thuộc loại nước cứng vừa.\n(3) Nước cứng làm cho xà phòng có ít bọt, giảm tác dụng của xà phòng, gây hư hại cho quần áo.\n(4) Nước tự nhiên có chứa ion Ca2+, Mg2+, HCO₃- gọi là nước có tính cứng vĩnh cửu.\n(5) Để loại bỏ lớp cặn trong ấm đun nước lâu ngày có thể dùng dung dịch giấm ăn.\n(6) Phương pháp trao đổi ion là một phương pháp chủ yếu để làm mềm nước cứng trong thực tiễn. Một loại nhựa chứa nhóm chức sulfonate (-SO₃-) với hàm lượng sulfur bằng 14,4% về khối lượng có khả năng trao đổi với các cation Ca2+ và Mg2+ theo phương trình dạng: 2CxHySO3- + Ca2+/Mg2+ → (CxHySO3)2Ca/Mg. Với hiệu suất trao đổi ion của nhựa này là 60% thì khi sử dụng 1,0 kg loại nhựa này sẽ xử lí được tối đa 0,9 m3 nước có độ cứng bằng 150 thành nước mềm theo quy chuẩn ở trên. Số phát biểu đúng là",
+    "stem": "Nước cứng gây nhiều trở ngại cho đời sống thường ngày. Các nguồn nước ngầm hoặc nước ở các ao hồ, sống suối thường có độ cứng cao bởi quá trình hòa tan các ion Ca²⁺, Mg²⁺ có trong thành phần của lớp trầm tích đá vôi. Dựa vào chỉ số tổng nồng độ của các ion Ca²⁺ và Mg²⁺ để phân chia độ cứng thành các cấp độ khác nhau như hình sau:\n(1) Có thể dùng Na₂CO₃ để làm mềm nước có tính cứng toàn phần.\n(2) Nước có tổng nồng độ ion Ca²⁺, Mg²⁺ bằng 150 mg/L thuộc loại nước cứng vừa.\n(3) Nước cứng làm cho xà phòng có ít bọt, giảm tác dụng của xà phòng, gây hư hại cho quần áo.\n(4) Nước tự nhiên có chứa ion Ca²⁺, Mg²⁺, HCO₃⁻ gọi là nước có tính cứng vĩnh cửu.\n(5) Để loại bỏ lớp cặn trong ấm đun nước lâu ngày có thể dùng dung dịch giấm ăn.\n(6) Phương pháp trao đổi ion là một phương pháp chủ yếu để làm mềm nước cứng trong thực tiễn. Một loại nhựa chứa nhóm chức sulfonate (-SO₃-) với hàm lượng sulfur bằng 14,4% về khối lượng có khả năng trao đổi với các cation Ca²⁺ và Mg²⁺ theo phương trình dạng: 2CxHySO3- + Ca²⁺/Mg²⁺ → (CxHySO3)2Ca/Mg. Với hiệu suất trao đổi ion của nhựa này là 60% thì khi sử dụng 1,0 kg loại nhựa này sẽ xử lí được tối đa 0,9 m3 nước có độ cứng bằng 150 thành nước mềm theo quy chuẩn ở trên. Số phát biểu đúng là",
     "answer": "3",
     "tolerance": 0,
     "unit": "phát biểu",
@@ -668,7 +668,7 @@
     "hints": [
       "Dùng bảo toàn nguyên tố Cr: 1 mol FeCr₂O₄ → 2 mol Cr."
     ],
-    "solution": "<p>Bảo toàn nguyên tố Cr: FeCr<sub>2</sub>O<sub>4</sub> (M = 56 + 104 + 64 = 224) → 2Cr (2 × 52 = 104).</p><p>m<sub>FeCr2O4</sub> = 2100 × 72% = 1512 kg ⇒ n<sub>FeCr2O4</sub> = 1512 / 224 = 6,75 kmol.</p><p>m<sub>Cr</sub> = 6,75 × 2 × 52 × 60% = 421,2 kg ≈ <b>421 kg</b>.</p><p><b>Đáp số: 421</b></p>"
+    "solution": "<p>Bảo toàn nguyên tố Cr: FeCr<sub>2</sub>O<sub>4</sub> (M = 56 + 104 + 64 = 224) → 2Cr (2 × 52 = 104).</p><p>m<sub>FeCr₂O₄</sub> = 2100 × 72% = 1512 kg ⇒ n<sub>FeCr₂O₄</sub> = 1512 / 224 = 6,75 kmol.</p><p>m<sub>Cr</sub> = 6,75 × 2 × 52 × 60% = 421,2 kg ≈ <b>421 kg</b>.</p><p><b>Đáp số: 421</b></p>"
   },
   {
     "id": "vc10_q49",
@@ -776,7 +776,7 @@
     "hints": [
       "1 km² = 10⁶ m²; lượng mưa 600 mm = 0,6 m; 1 m³ = 1000 L."
     ],
-    "solution": "<p>Thể tích nước mưa: V = (65 300 × 10<sup>6</sup> m<sup>2</sup>) × 0,6 m = 3,918 × 10<sup>10</sup> m<sup>3</sup> = 3,918 × 10<sup>13</sup> L.</p><p>m<sub>H2SO4</sub> = (96 000 / 64) × 98 = 147 000 tấn = 1,47 × 10<sup>14</sup> mg.</p><p>x = (1,47 × 10<sup>14</sup>) / (3,918 × 10<sup>13</sup>) = 3,7519 ≈ <b>3,75 mg/L</b>.</p><p><b>Đáp số: 3.75</b></p>"
+    "solution": "<p>Thể tích nước mưa: V = (65 300 × 10<sup>6</sup> m<sup>2</sup>) × 0,6 m = 3,918 × 10<sup>10</sup> m<sup>3</sup> = 3,918 × 10<sup>13</sup> L.</p><p>m<sub>H₂SO₄</sub> = (96 000 / 64) × 98 = 147 000 tấn = 1,47 × 10<sup>14</sup> mg.</p><p>x = (1,47 × 10<sup>14</sup>) / (3,918 × 10<sup>13</sup>) = 3,7519 ≈ <b>3,75 mg/L</b>.</p><p><b>Đáp số: 3.75</b></p>"
   },
   {
     "id": "vc10_q55",
@@ -894,7 +894,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Độ cứng của nước cứng bị ảnh hưởng bởi nhiều yếu tố như thành phần các nguyên tố hòa tan trong nước, độ pH, nhiệt độ; do vậy, một thang đo rất khó mô tả chính xác độ cứng của nước. Phân tích một mẫu nước ngầm ở tỉnh Phú Thọ cho kết quả về nồng độ Ca2+, Mg2+ như sau:\nCation Ca2+ Mg2+ Nồng độ (mol/L) 3,0.10-3 1,2.10-4 Tính khối lượng sodium carbonate cần dùng để loại bỏ hoàn toàn Ca2+, Mg2+ trong 1m3 nước ngầm trên. (làm tròn đến hàng đơn vị)",
+    "stem": "Độ cứng của nước cứng bị ảnh hưởng bởi nhiều yếu tố như thành phần các nguyên tố hòa tan trong nước, độ pH, nhiệt độ; do vậy, một thang đo rất khó mô tả chính xác độ cứng của nước. Phân tích một mẫu nước ngầm ở tỉnh Phú Thọ cho kết quả về nồng độ Ca²⁺, Mg²⁺ như sau:\nCation Ca²⁺ Mg²⁺ Nồng độ (mol/L) 3,0.10-3 1,2.10-4 Tính khối lượng sodium carbonate cần dùng để loại bỏ hoàn toàn Ca²⁺, Mg²⁺ trong 1m3 nước ngầm trên. (làm tròn đến hàng đơn vị)",
     "answer": "331",
     "tolerance": 0,
     "unit": "g",
@@ -902,7 +902,7 @@
     "hints": [
       "Mỗi mol Ca²⁺ hoặc Mg²⁺ cần 1 mol CO₃²⁻ để kết tủa hoàn toàn."
     ],
-    "solution": "<p>Trong 1 m<sup>3</sup> = 1000 L: tổng n(Ca<sup>2+</sup> + Mg<sup>2+</sup>) = 1000 × (3,0 × 10<sup>−3</sup> + 1,2 × 10<sup>−4</sup>) = 3,12 mol.</p><p>n<sub>Na2CO3</sub> = n<sub>CO3 2−</sub> = 3,12 mol ⇒ m<sub>Na2CO3</sub> = 3,12 × 106 = 330,72 ≈ <b>331 g</b>.</p><p><b>Đáp số: 331</b></p>"
+    "solution": "<p>Trong 1 m<sup>3</sup> = 1000 L: tổng n(Ca<sup>2+</sup> + Mg<sup>2+</sup>) = 1000 × (3,0 × 10<sup>−3</sup> + 1,2 × 10<sup>−4</sup>) = 3,12 mol.</p><p>n<sub>Na₂CO₃</sub> = n<sub>CO₃ 2−</sub> = 3,12 mol ⇒ m<sub>Na₂CO₃</sub> = 3,12 × 106 = 330,72 ≈ <b>331 g</b>.</p><p><b>Đáp số: 331</b></p>"
   },
   {
     "id": "vc10_q64",
@@ -912,7 +912,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Ion Na+ (Z = 11) là một loại ion thiết yếu trong máu và dung dịch ngoại bào, đóng vai trò quan trọng trong hoạt động enzyme, co cơ, cân bằng nước và truyền dẫn xung điện thần kinh. Tổng số hạt proton và electron của ion Na+ là bao nhiêu?",
+    "stem": "Ion Na⁺ (Z = 11) là một loại ion thiết yếu trong máu và dung dịch ngoại bào, đóng vai trò quan trọng trong hoạt động enzyme, co cơ, cân bằng nước và truyền dẫn xung điện thần kinh. Tổng số hạt proton và electron của ion Na⁺ là bao nhiêu?",
     "answer": "21",
     "tolerance": 0,
     "unit": "hạt",
@@ -930,7 +930,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Phức chất của Ni2+ với dimethylglyoxime (DMG) được sử dụng rộng rãi trong phân tích định tính và định lượng để nhận biết ion Ni2+. Phức chất này có màu đỏ tươi, không tan trong nước, có dạng cấu trúc vuông phẳng, được tạo thà̀nh theo phản ứng:\nCho các phát biểu sau:\n(1) X là phức chất aqua của Ni2+, có dạng hình học bát diện.\n(2) Phức chất Y bền hơn phức chất X.\n(3) Y chứa liên kết hydrogen giữa nguyên tử trung tâm và phối tử.\n(4) Y là phức chất có công thức hoá học là [Ni(DMG)2]2+. Liệt kê các phát biểu đúng theo thứ tự tăng dần.(Ví dụ: 123, 134, 23,…)",
+    "stem": "Phức chất của Ni²⁺ với dimethylglyoxime (DMG) được sử dụng rộng rãi trong phân tích định tính và định lượng để nhận biết ion Ni²⁺. Phức chất này có màu đỏ tươi, không tan trong nước, có dạng cấu trúc vuông phẳng, được tạo thà̀nh theo phản ứng:\nCho các phát biểu sau:\n(1) X là phức chất aqua của Ni²⁺, có dạng hình học bát diện.\n(2) Phức chất Y bền hơn phức chất X.\n(3) Y chứa liên kết hydrogen giữa nguyên tử trung tâm và phối tử.\n(4) Y là phức chất có công thức hoá học là [Ni(DMG)2]2+. Liệt kê các phát biểu đúng theo thứ tự tăng dần.(Ví dụ: 123, 134, 23,…)",
     "answer": "12",
     "tolerance": 0,
     "unit": "",
