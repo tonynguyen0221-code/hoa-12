@@ -1399,7 +1399,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Bài tập trắc nghiệm bổ sung về Kim loại chuyển tiếp",
-    "stem": "<p>Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ FeSO₄ trong dung dịch. Giả thuyết của nhóm học sinh là: “Khi để lâu, nồng độ FeSO<sub>4</sub> trong dung dịch giảm.” Nhóm học sinh chuẩn bị 250,0 mL dung dịch FeSO<sub>4</sub> (nồng độ khoảng 0,1 M) đựng trong bình kín (dán nhãn bình là Y) và tiến hành các thí nghiệm ở hai thời điểm khác nhau như sau: - Ngày thứ nhất: Bước 1: Lấy 10,00 mL dung dịch trong bình Y cho vào bình tam giác rồi thêm tiếp 5 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M. Bước 2: Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO<sub>4</sub> 2,20·10⁻² M đến khi xuất hiện màu hồng nhạt (bền trong khoảng 20 giây) thì dừng. Ghi lại thể tích dung dịch KMnO<sub>4</sub> đã dùng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 10,70 mL. Nồng độ của Fe(II) xác định được là C1 M. - Ngày thứ tám: Xác định lại hàm lượng Fe(II) của dung dịch chứa trong bình Y theo các bước tương tự như ngày thứ nhất. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 9,92 mL. Nồng độ của Fe(II) xác định được là C2 M. Nồng độ dung dịch KMnO<sub>4</sub> như nhau trong các thí nghiệm chuẩn độ. Sự thay đổi nồng độ của Fe(II) (q%) được tính theo công thức: C − C2 q% = 1 100% C1</p>",
+    "stem": "<p>Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ FeSO₄ trong dung dịch. Giả thuyết của nhóm học sinh là: “Khi để lâu, nồng độ FeSO<sub>4</sub> trong dung dịch giảm.” Nhóm học sinh chuẩn bị 250,0 mL dung dịch FeSO<sub>4</sub> (nồng độ khoảng 0,1 M) đựng trong bình kín (dán nhãn bình là Y) và tiến hành các thí nghiệm ở hai thời điểm khác nhau như sau: - Ngày thứ nhất: Bước 1: Lấy 10,00 mL dung dịch trong bình Y cho vào bình tam giác rồi thêm tiếp 5 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M. Bước 2: Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO<sub>4</sub> 2,20·10⁻² M đến khi xuất hiện màu hồng nhạt (bền trong khoảng 20 giây) thì dừng. Ghi lại thể tích dung dịch KMnO<sub>4</sub> đã dùng. Lặp lại thí nghiệm chuẩn độ thêm 2 lần. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 10,70 mL. Nồng độ của Fe(II) xác định được là C₁ M. - Ngày thứ tám: Xác định lại hàm lượng Fe(II) của dung dịch chứa trong bình Y theo các bước tương tự như ngày thứ nhất. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 9,92 mL. Nồng độ của Fe(II) xác định được là C₂ M. Nồng độ dung dịch KMnO<sub>4</sub> như nhau trong các thí nghiệm chuẩn độ. Sự thay đổi nồng độ của Fe(II) (q%) được tính theo công thức: q% = [(C₁ − C₂) / C₁] × 100%</p>",
     "statements": [
       {
         "label": "a)",
@@ -1415,7 +1415,7 @@
       },
       {
         "label": "c)",
-        "text": "Giá trị của C2 là 0,109. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần nghìn.)",
+        "text": "Giá trị của C₂ là 0,109. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần nghìn.)",
         "ans": true,
         "trap": ""
       },
@@ -1440,7 +1440,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Bài tập trắc nghiệm bổ sung về Kim loại chuyển tiếp",
-    "stem": "<p>Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ FeSO<sub>4</sub> trong dung dịch. Giả thuyết của nhóm học sinh là: “Khi để lâu, nồng độ FeSO<sub>4</sub> trong dung dịch giảm”. Nhóm học sinh chuẩn bị 250,0 mL dung dịch FeSO<sub>4</sub> (nồng độ khoảng 0,1 M) dựng trong bình kín (dán nhãn bình là Y) và tiến hành các thí nghiệm ở hai thời điểm khác nhau như sau: - Ngày thứ nhất: + Bước 1: Lấy 10,00 mL dung dịch trong bình Y cho vào bình tam giác rồi thêm tiếp 5 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M. + Bước 2: Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO<sub>4</sub> 2,20·10–² M đến khi xuất hiện màu hồng nhạt (bền trong khoảng 20 giây) thì dừng. Ghi lại thể tích dung dịch KMnO<sub>4</sub> đã dùng. + Lặp lại thí nghiệm chuẩn độ thêm 2 lần. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 10,70 mL. Nồng độ của Fe(II) xác định được là C1 M. - Ngày thứ tám: +Xác định lại hàm lượng Fe(II) của dung dịch chứa trong bình Y theo các bước tương tự như ngày thứ nhất. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 9,92 mL. Nồng độ của Fe(II) xác định được là C2 M. + Nồng độ dung dịch KMnO<sub>4</sub> như nhau trong các thí nghiệm chuẩn độ. Sự thay đổi nồng độ của Fe(II) được C − C2 được tính theo công thức: q% = 1 100 C1</p>",
+    "stem": "<p>Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu ảnh hưởng của thời gian lưu giữ tới nồng độ FeSO<sub>4</sub> trong dung dịch. Giả thuyết của nhóm học sinh là: “Khi để lâu, nồng độ FeSO<sub>4</sub> trong dung dịch giảm”. Nhóm học sinh chuẩn bị 250,0 mL dung dịch FeSO<sub>4</sub> (nồng độ khoảng 0,1 M) dựng trong bình kín (dán nhãn bình là Y) và tiến hành các thí nghiệm ở hai thời điểm khác nhau như sau: - Ngày thứ nhất: + Bước 1: Lấy 10,00 mL dung dịch trong bình Y cho vào bình tam giác rồi thêm tiếp 5 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M. + Bước 2: Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO<sub>4</sub> 2,20·10⁻² M đến khi xuất hiện màu hồng nhạt (bền trong khoảng 20 giây) thì dừng. Ghi lại thể tích dung dịch KMnO<sub>4</sub> đã dùng. + Lặp lại thí nghiệm chuẩn độ thêm 2 lần. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 10,70 mL. Nồng độ của Fe(II) xác định được là C₁ M. - Ngày thứ tám: +Xác định lại hàm lượng Fe(II) của dung dịch chứa trong bình Y theo các bước tương tự như ngày thứ nhất. Thể tích trung bình của dung dịch KMnO<sub>4</sub> sau 3 lần chuẩn độ là 9,92 mL. Nồng độ của Fe(II) xác định được là C₂ M. + Nồng độ dung dịch KMnO<sub>4</sub> như nhau trong các thí nghiệm chuẩn độ. Sự thay đổi nồng độ của Fe(II) được tính theo công thức: q% = [(C₁ − C₂) / C₁] × 100%</p>",
     "statements": [
       {
         "label": "a)",
@@ -1450,7 +1450,7 @@
       },
       {
         "label": "b)",
-        "text": "Giá trị của C1 là 0,118. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười).",
+        "text": "Giá trị của C₁ là 0,118. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười).",
         "ans": true,
         "trap": ""
       },

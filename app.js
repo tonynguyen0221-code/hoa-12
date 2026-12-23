@@ -122,7 +122,15 @@
 
     function renderChemArrows(html) {
       if (!html) return html;
-      const parts = String(html).split(/(<[^>]+>)/g);
+      let src = String(html);
+      // Safety net: convert any →<sup>cond</sup> / ⇌<sup>cond</sup> / <span class="arrow">⟶<sup>cond</sup></span> into stacked arrow
+      if (src.includes('<sup>')) {
+        src = src.replace(/<span\s+class="arrow">\s*([→⟶⇌⇄])\s*<sup>([\s\S]*?)<\/sup>\s*<\/span>/g,
+          (_, arr, cond) => makeChemArrow(cond.trim(), arr === '⇌' || arr === '⇄'));
+        src = src.replace(/([→⟶⇌⇄])\s*<sup>([^<]{1,40}(?:<sub>[^<]*<\/sub>[^<]{0,20})*)<\/sup>/g,
+          (_, arr, cond) => makeChemArrow(cond.trim(), arr === '⇌' || arr === '⇄'));
+      }
+      const parts = src.split(/(<[^>]+>)/g);
       for (let i = 0; i < parts.length; i += 2) {
         let t = parts[i];
         // Clean textbook thermodynamic subscripts: ΔfH°₂₉₈, ΔᵣH°₂₉₈, ΔᵣS°ₜ, ΔᵣH°ₜ, ΔᵣG°ₜ
@@ -256,6 +264,8 @@
         s = s.replace(/([\n]|[.:;?!]|\s+)(\([a-g]\)\s+)/g, (m, pre, lbl) => (pre === '\n' ? '\n' + lbl : pre.trimEnd() + '\n' + lbl));
       } else if (/(?:^|[:\n])\s*a\)\s+/.test(s) && /\sb\)\s+/.test(s)) {
         s = s.replace(/([\n]|[.:;?!]|\s+)([a-f]\)\s+)/g, (m, pre, lbl) => (pre === '\n' ? '\n' + lbl : pre.trimEnd() + '\n' + lbl));
+      } else if (/(?:^|[:\n])\s*a\.\s+[A-ZÀ-Ỹ]/.test(s) && /\sb\.\s+[A-ZÀ-Ỹ]/.test(s)) {
+        s = s.replace(/([\n]|[.:;?!]|\s+)([a-g]\.\s+)(?=[A-ZÀ-Ỹ])/g, (m, pre, lbl) => (pre === '\n' ? '\n' + lbl : pre.trimEnd() + '\n' + lbl));
       } else if (/(?:nhận định|phát biểu|thí nghiệm|quá trình|ý kiến|kết luận)[^\n:]{0,40}:\s*\(1\)\s+/.test(s) && /\(2\)\s+/.test(s) && !/…\s*\(1\)|\.\.\.\s*\(1\)/.test(s)) {
         s = s.replace(/([.:;?!])\s*(\([1-7]\)\s+)/g, '$1\n$2');
       }
@@ -334,7 +344,7 @@
         }
 
         // Statement item: (a) ... or a) ...
-        const mItem = line.match(/^(\([a-g]\)|[a-f]\)|\([1-7]\))\s+(.+)$/);
+        const mItem = line.match(/^(\([a-g]\)|[a-g][.)]|\([1-7]\))\s+(.+)$/);
         if (mItem) {
           listBuf.push(`<div class="exam-item"><span class="exam-item-lbl">${mItem[1]}</span><span>${formatExamNotes(mItem[2])}</span></div>`);
           return;
