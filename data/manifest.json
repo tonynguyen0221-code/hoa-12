@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 1981,
-  "totalImages": 366,
+  "totalQuestions": 2372,
+  "totalImages": 411,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -1950,7 +1950,142 @@
       ],
       "path": "data/lt-chuyen-biet-polymer.json",
       "sizeKB": 72.9
+    },
+    {
+      "id": "lt-polymer-tong-hop-01-03",
+      "title": "Luyện tập Polymer Tổng hợp (Đề 01–03)",
+      "group": "Lý thuyết cơ bản",
+      "count": 70,
+      "byType": {
+        "mcq": 45,
+        "tf": 10,
+        "sa": 15
+      },
+      "byLevel": {
+        "Cơ bản": 51,
+        "Vận dụng": 19
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Polymer"
+      ],
+      "path": "data/lt-polymer-tong-hop-01-03.json",
+      "sizeKB": 67.8
+    },
+    {
+      "id": "lt-chuong-3-nitrogen-01-03",
+      "title": "Luyện tập Chương 3 – Hợp chất chứa Nitrogen (Đề 01–03)",
+      "group": "Lý thuyết cơ bản",
+      "count": 82,
+      "byType": {
+        "mcq": 52,
+        "tf": 12,
+        "sa": 18
+      },
+      "byLevel": {
+        "Cơ bản": 58,
+        "Vận dụng": 24
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein"
+      ],
+      "path": "data/lt-chuong-3-nitrogen-01-03.json",
+      "sizeKB": 79.9
+    },
+    {
+      "id": "ds-chuong-3-nitrogen-01",
+      "title": "Bài tập Đúng/Sai Chương 3 – Hợp chất chứa Nitrogen (Số 01)",
+      "group": "Chuyên đề nâng cao",
+      "count": 24,
+      "byType": {
+        "tf": 24
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein"
+      ],
+      "path": "data/ds-chuong-3-nitrogen-01.json",
+      "sizeKB": 32.9
+    },
+    {
+      "id": "lt-chuyen-biet-dai-cuong-kl-01",
+      "title": "66 Câu Lý Thuyết Chuyên Biệt Đại Cương Kim Loại (Số 01)",
+      "group": "Lý thuyết cơ bản",
+      "count": 66,
+      "byType": {
+        "mcq": 48,
+        "tf": 8,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 47,
+        "Vận dụng": 19
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Đại cương kim loại"
+      ],
+      "path": "data/lt-chuyen-biet-dai-cuong-kl-01.json",
+      "sizeKB": 70.5
+    },
+    {
+      "id": "lt-pin-dien-hoa-p1",
+      "title": "71 Câu Trắc Nghiệm Pin Điện Hóa & Thế Điện Cực (Phần 1)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 71,
+      "byType": {
+        "mcq": 71
+      },
+      "byLevel": {
+        "Cơ bản": 53,
+        "Vận dụng": 16,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Pin điện & Điện phân"
+      ],
+      "path": "data/lt-pin-dien-hoa-p1.json",
+      "sizeKB": 69.3
+    },
+    {
+      "id": "lt-dien-phan-p2",
+      "title": "78 Câu Trắc Nghiệm & Đúng/Sai Điện Phân (Phần 2)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 78,
+      "byType": {
+        "mcq": 50,
+        "tf": 28
+      },
+      "byLevel": {
+        "Cơ bản": 54,
+        "Vận dụng": 14,
+        "VDC": 10
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Pin điện & Điện phân"
+      ],
+      "path": "data/lt-dien-phan-p2.json",
+      "sizeKB": 91.7
     }
   ],
-  "totalBanks": 64
+  "totalBanks": 70
 }

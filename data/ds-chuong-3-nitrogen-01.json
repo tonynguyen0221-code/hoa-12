@@ -1,0 +1,963 @@
+[
+  {
+    "id": "c3ds_q1",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về amine:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Aniline thuộc loại arylamine.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Có ba đồng phân amine cùng công thức phân tử C<sub>3</sub>H<sub>9</sub>N.",
+        "ans": false,
+        "trap": "C₃H₉N có 4 đồng phân amine (2 bậc 1, 1 bậc 2, 1 bậc 3)."
+      },
+      {
+        "label": "c",
+        "text": "Tên gốc – chức của CH<sub>3</sub>NH<sub>2</sub> là methanamine.",
+        "ans": false,
+        "trap": "Methanamine là tên thay thế; tên gốc – chức là methylamine."
+      },
+      {
+        "label": "d",
+        "text": "N,N-dimethylethanamine là một amine bậc ba.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "C₃H₉N có 4 đồng phân amine."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Sai</b> (4 đồng phân).<br>c) <b>Sai</b> (methylamine là tên gốc – chức).<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q2",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về tính chất vật lí của amine:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Methylamine và ethylamine là những chất khí ở điều kiện thường.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Aniline là chất lỏng ở điều kiện thường.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Methylamine tan tốt trong nước, còn aniline ít tan.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Trimethylamine có mùi tanh đặc trưng của cá.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "4 amine khí ở điều kiện thường: CH₃NH₂, C₂H₅NH₂, (CH₃)₂NH, (CH₃)₃N."
+    ],
+    "solution": "Cả 4 phát biểu a, b, c, d đều <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q3",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về tính chất hoá học của dung dịch aniline:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dung dịch aniline làm quỳ tím chuyển sang màu xanh.",
+        "ans": false,
+        "trap": "Aniline có tính base rất yếu nên không làm đổi màu quỳ tím."
+      },
+      {
+        "label": "b",
+        "text": "Dung dịch aniline tạo kết tủa trắng khi thêm vào nước bromine.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Aniline phản ứng với HCl tạo phenylammonium chloride.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Aniline phản ứng với HNO<sub>2</sub> (có HCl ở 0–5 °C) tạo muối phenyldiazonium.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Aniline không đổi màu quỳ tím nhưng vẫn phản ứng với HCl và tạo muối diazonium ở 0–5 °C."
+    ],
+    "solution": "a) <b>Sai</b>.<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q4",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về tính chất hoá học của dung dịch methylamine:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng với HCl tạo thành CH<sub>3</sub>NH<sub>3</sub>Cl.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Hoà tan Cu(OH)<sub>2</sub> tạo thành [Cu(CH<sub>3</sub>NH<sub>2</sub>)<sub>4</sub>](OH)<sub>2</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng với FeCl<sub>3</sub> tạo thành kết tủa Fe(OH)<sub>3</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng với HNO<sub>2</sub> tạo thành CH<sub>3</sub>N<sub>2</sub><sup>+</sup>Cl<sup>–</sup>.",
+        "ans": false,
+        "trap": "Alkylamine bậc 1 phản ứng với HNO₂ tạo alcohol (CH₃OH) + N₂ + H₂O, không tạo muối diazonium bền."
+      }
+    ],
+    "hints": [
+      "Alkylamine bậc 1 + HNO₂ → ROH + N₂↑ + H₂O."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b>: Tạo CH<sub>3</sub>OH và khí N<sub>2</sub>."
+  },
+  {
+    "id": "c3ds_q5",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về điều chế và ứng dụng của amine:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Một số amine có thể được điều chế bằng cách alkyl hoá ammonia.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Một số amine có thể được điều chế bằng cách khử hợp chất nitro.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Amine được sử dụng để tổng hợp một số loại dược phẩm.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Amine được sử dụng để tổng hợp một số loại polymer.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Hai phương pháp điều chế amine chính trong SGK 12 là alkyl hóa NH₃ và khử hợp chất nitro."
+    ],
+    "solution": "Cả 4 phát biểu a, b, c, d đều <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q6",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Cho các amine có công thức cấu tạo ở hình dưới đây:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong số các amine trên, có 4 amine bậc một.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Trong số các amine trên, có 2 amine bậc hai.",
+        "ans": false,
+        "trap": "Chỉ có 1 amine bậc hai là chất (5); chất (6) là amine bậc ba."
+      },
+      {
+        "label": "c",
+        "text": "Chất (4) là amine thơm.",
+        "ans": false,
+        "trap": "Chất (4) là cyclohexylamine (vòng no 6 cạnh, không có vòng benzene)."
+      },
+      {
+        "label": "d",
+        "text": "Trong số các amine trên, có 1 amine bậc ba.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Quan sát kỹ chất (4): vòng cyclohexane no, không phải vòng thơm benzene!"
+    ],
+    "solution": "a) <b>Đúng</b>: (1), (2), (3), (4).<br>b) <b>Sai</b>: Chỉ có 1 amine bậc hai là (5).<br>c) <b>Sai</b>: (4) là cyclohexylamine (vòng no).<br>d) <b>Đúng</b>: (6).",
+    "image": "images/c3_ds1_q6.webp"
+  },
+  {
+    "id": "c3ds_q7",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về cấu tạo và tính chất của amine:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong phân tử amine, nguyên tử N liên kết với ít nhất một gốc hydrocarbon.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Amine có tính base gây ra bởi cặp electron tự do trên nguyên tử N.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Amine có tính khử do nguyên tử N trong nhóm chức amine có số oxi hóa –3.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Trong phân tử amine bậc một có một nguyên tử N liên kết với chỉ một nguyên tử H.",
+        "ans": false,
+        "trap": "Amine bậc một (R–NH₂) có nguyên tử N liên kết với 2 nguyên tử H."
+      }
+    ],
+    "hints": [
+      "Amine bậc 1: R–NH₂ (2 H); bậc 2: R–NH–R' (1 H); bậc 3: R₃N (0 H)."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b>: Liên kết với 2 nguyên tử H."
+  },
+  {
+    "id": "c3ds_q8",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Vị tanh của cá, đặc biệt là cá mè, là do các amine gây ra, trong đó có amine X. Phân tích nguyên tố đối với X thu được: %C = 61,02%; %H = 15,25%; %N = 23,73%. Từ phổ khối lượng xác định được M<sub>X</sub> = 59. Phân tử X có cấu trúc đối xứng cao.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Công thức phân tử của X là C<sub>3</sub>H<sub>9</sub>N.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Tên của X là propylamine.",
+        "ans": false,
+        "trap": "X có cấu trúc đối xứng cao nên là trimethylamine (CH₃)₃N."
+      },
+      {
+        "label": "c",
+        "text": "Công thức cấu tạo của X là (CH<sub>3</sub>)<sub>3</sub>N.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Khi cho dung dịch nitrous acid vào dung dịch X thấy có khí nitrogen thoát ra.",
+        "ans": false,
+        "trap": "Amine bậc ba (CH₃)₃N không phản ứng với HNO₂ tạo khí N₂."
+      }
+    ],
+    "hints": [
+      "M = 59 và cấu trúc đối xứng cao ⇒ trimethylamine (CH₃)₃N."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Sai</b>: Tên là trimethylamine.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b>: Amine bậc ba không sinh khí N<sub>2</sub> với HNO<sub>2</sub>."
+  },
+  {
+    "id": "c3ds_q9",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các thí nghiệm thể hiện tính chất hóa học của amine:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nhỏ từ từ đến dư dung dịch methylamine 5% vào ống nghiệm chứa dung dịch CuSO<sub>4</sub> 1%, thấy xuất hiện dung dịch màu xanh lam (xanh tím đậm).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Nhỏ nước bromine vào ống nghiệm chứa dung dịch nước của aniline thấy có kết tủa trắng xuất hiện.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Cho từ từ dung dịch ethylamine vào dung dịch hỗn hợp HCl và NaNO<sub>2</sub> ở 0 – 5 °C, thấy có khí không màu bay lên.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Cho từ từ dung dịch ethylamine vào dung dịch hỗn hợp HCl và NaNO<sub>2</sub> ở nhiệt độ thường, thu được ethanol.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "C₂H₅NH₂ + HNO₂ → C₂H₅OH + N₂↑ + H₂O."
+    ],
+    "solution": "Cả 4 phát biểu a, b, c, d đều <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q10",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về amino acid:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi thay nguyên tử H trong phân tử hydrocarbon bằng nhóm amino và nhóm carboxyl, thu được hợp chất amino acid.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Trong phân tử amino acid có đồng thời nhóm amino và nhóm carboxyl.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Ứng với công thức phân tử C<sub>4</sub>H<sub>9</sub>NO<sub>2</sub> có 2 α-amino acid là đồng phân cấu tạo của nhau.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Alanine và glycine là các amino acid thiên nhiên.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "2 α-amino acid của C₄H₉NO₂ là CH₃CH₂CH(NH₂)COOH và (CH₃)₂C(NH₂)COOH."
+    ],
+    "solution": "Cả 4 phát biểu a, b, c, d đều <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q11",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về trạng thái tồn tại của amino acid:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong dung dịch, các amino acid tồn tại theo cân bằng giữa dạng phân tử H<sub>2</sub>N–R–COOH và dạng ion lưỡng cực H<sub>3</sub>N<sup>+</sup>–R–COO<sup>–</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Đa số các amino acid tinh khiết tồn tại ở trạng thái rắn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Các amino acid thường tan kém trong nước.",
+        "ans": false,
+        "trap": "Các amino acid thường tan tốt trong nước."
+      },
+      {
+        "label": "d",
+        "text": "Các amino acid có nhiệt độ nóng chảy cao hơn các chất hữu cơ có khối lượng mol phân tử tương đương.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Ion lưỡng cực giúp amino acid là chất rắn, nhiệt độ nóng chảy cao và tan tốt trong nước."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Đúng</b>.<br>c) <b>Sai</b> (tan tốt trong nước).<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q12",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về tính chất của amino acid:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tất cả các amino acid đều có thể tham gia phản ứng trùng ngưng tạo ra polypeptide.",
+        "ans": false,
+        "trap": "Chỉ các α-amino acid mới tạo polypeptide; ε- và ω-amino acid tạo polyamide (nylon)."
+      },
+      {
+        "label": "b",
+        "text": "Dung dịch của glycine không làm đổi màu quỳ tím.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Ở trạng thái tinh khiết, các amino acid tồn tại chủ yếu ở dạng ion lưỡng cực H<sub>3</sub>N<sup>+</sup>–R–COO<sup>–</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Khi đặt dung dịch glycine (pH = 6) trong một điện trường, glycine chuyển dịch về phía cực âm.",
+        "ans": false,
+        "trap": "Ở pH ≈ 6, glycine tồn tại dạng ion lưỡng cực trung hòa nên hầu như không dịch chuyển."
+      }
+    ],
+    "hints": [
+      "Glycine có pI ≈ 6,0."
+    ],
+    "solution": "a) <b>Sai</b>.<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b>: Hầu như không dịch chuyển."
+  },
+  {
+    "id": "c3ds_q13",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về cấu tạo của amino acid:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chúng luôn chứa đồng thời nhóm amino và nhóm carboxyl.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Số nhóm carboxyl luôn nhiều hơn số nhóm amino.",
+        "ans": false,
+        "trap": "Có thể bằng nhau (Gly, Ala, Val) hoặc ít hơn (Lys)."
+      },
+      {
+        "label": "c",
+        "text": "Ở điều kiện thường, tồn tại chủ yếu ở dạng ion lưỡng cực.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Trong glutamic acid (Glu), số nhóm carboxyl nhiều hơn số nhóm amino.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Glu có 2 nhóm –COOH và 1 nhóm –NH₂."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Sai</b>.<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q14",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về tính chất của amino acid:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Đều là chất rắn ở điều kiện thường.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Thường tan tốt trong nước.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Vừa phản ứng với acid mạnh vừa phản ứng với base mạnh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Có thể phản ứng với carboxylic acid tạo thành ester.",
+        "ans": false,
+        "trap": "Amino acid phản ứng với alcohol (có HCl khí xúc tác) để tạo ester, không phải với carboxylic acid."
+      }
+    ],
+    "hints": [
+      "Phản ứng ester hóa là giữa nhóm –COOH của amino acid với alcohol."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b>: Phản ứng với <i>alcohol</i> tạo ester."
+  },
+  {
+    "id": "c3ds_q15",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Một học sinh viết các phương trình hóa học minh họa tính chất của các amino acid:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "H<sub>2</sub>NCH<sub>2</sub>COOH + CH<sub>3</sub>CH<sub>2</sub>OH ⇌ H<sub>2</sub>NCH<sub>2</sub>CH<sub>2</sub>COOCH<sub>3</sub> + H<sub>2</sub>O (H<sub>2</sub>SO<sub>4</sub>, t°).",
+        "ans": false,
+        "trap": "Sản phẩm ester phải là H₂NCH₂COOC₂H₅, không phải H₂NCH₂CH₂COOCH₃."
+      },
+      {
+        "label": "b",
+        "text": "HCl + H<sub>2</sub>NCH(CH<sub>3</sub>)COOH → ClH<sub>3</sub>NCH(CH<sub>3</sub>)COOH.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "H<sub>2</sub>NCH(CH<sub>3</sub>)COOH + NaOH → H<sub>2</sub>NCH(CH<sub>3</sub>)COONa + H<sub>2</sub>O.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "nH<sub>2</sub>N[CH<sub>2</sub>]<sub>5</sub>COOH → (–NH–[CH<sub>2</sub>]<sub>5</sub>–CO–)<sub>n</sub> + nH<sub>2</sub>O (xt, t°, p).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Kiểm tra công thức sản phẩm ở phương trình a."
+    ],
+    "solution": "a) <b>Sai</b>: Ester tạo thành phải là H<sub>2</sub>NCH<sub>2</sub>COOCH<sub>2</sub>CH<sub>3</sub>.<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q16",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về peptide:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tất cả các peptide đều có thể tạo phức chất màu tím với Cu(OH)<sub>2</sub>/NaOH.",
+        "ans": false,
+        "trap": "Dipeptide không có phản ứng màu biuret."
+      },
+      {
+        "label": "b",
+        "text": "Dung dịch của dipeptide Ala-Gly không làm đổi màu quỳ tím.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Từ 3 α-amino acid khác nhau có thể tạo được tối đa 3 tripeptide chứa đồng thời cả 3 α-amino acid.",
+        "ans": false,
+        "trap": "Số tripeptide là 3! = 6."
+      },
+      {
+        "label": "d",
+        "text": "Khi thuỷ phân hoàn toàn polypeptide thu được hỗn hợp các α-amino acid.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Dipeptide không phản ứng biuret; 3! = 6."
+    ],
+    "solution": "a) <b>Sai</b>.<br>b) <b>Đúng</b>.<br>c) <b>Sai</b> (6 tripeptide).<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q17",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về cấu tạo của peptide:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Peptide được cấu thành từ các đơn vị α và β-amino acid.",
+        "ans": false,
+        "trap": "Peptide chỉ được cấu thành từ các đơn vị α-amino acid."
+      },
+      {
+        "label": "b",
+        "text": "Tetrapeptide thường chứa 4 liên kết peptide trong phân tử.",
+        "ans": false,
+        "trap": "Tetrapeptide mạch hở có 3 liên kết peptide."
+      },
+      {
+        "label": "c",
+        "text": "Trong phân tử Gly-Ala-Val thì Gly là amino acid đầu N.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Có thể điều chế tối đa 4 dipeptide khác nhau từ Gly và Val.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "4 dipeptide từ Gly và Val: Gly-Gly, Val-Val, Gly-Val, Val-Gly."
+    ],
+    "solution": "a) <b>Sai</b>.<br>b) <b>Sai</b> (3 liên kết peptide).<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q18",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về tính chất của peptide:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thủy phân hoàn toàn Gly-Ala-Val thì thu được Gly, Ala và Val.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Thủy phân không hoàn toàn Gly-Ala-Val có thể thu được Gly-Ala và Ala-Val.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Gly-Ala-Val phản ứng với Cu(OH)<sub>2</sub> trong môi trường kiềm tạo thành dung dịch màu tím.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Gly-Gly phản ứng hoàn toàn với dung dịch NaOH thu được H<sub>2</sub>NCH<sub>2</sub>COONa.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Cả 4 phát biểu đều đúng với tính chất chuẩn của peptide."
+    ],
+    "solution": "Cả 4 phát biểu a, b, c, d đều <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q19",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về protein:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Protein phản ứng với nitric acid tạo chất rắn màu đỏ.",
+        "ans": false,
+        "trap": "Tạo chất rắn màu vàng (phản ứng xanthoprotein)."
+      },
+      {
+        "label": "b",
+        "text": "Protein phản ứng với copper(II) hydroxide trong môi trường kiềm tạo sản phẩm màu tím.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng đông tụ của protein có thể xảy ra dưới tác động của nhiệt độ.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Quá trình thuỷ phân hoàn toàn protein đơn giản tạo thành các α-amino acid.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Protein + HNO₃ đặc → kết tủa màu vàng."
+    ],
+    "solution": "a) <b>Sai</b> (màu vàng).<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q20",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về enzyme:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phần lớn enzyme là những protein xúc tác cho các phản ứng hoá học và sinh hoá.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Mỗi enzyme chỉ xúc tác cho một hoặc một số phản ứng nhất định.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Enzyme có hoạt tính xúc tác cao hơn xúc tác hoá học của cùng quá trình.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Enzyme có nhiều ứng dụng trong công nghệ sinh học.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đặc trưng của enzyme: bản chất phần lớn là protein, tính chọn lọc cao, tốc độ xúc tác rất lớn."
+    ],
+    "solution": "Cả 4 phát biểu a, b, c, d đều <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q21",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Xét các phát biểu về protein:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tất cả các loại protein đều không tan trong nước.",
+        "ans": false,
+        "trap": "Protein hình cầu (albumin, hemoglobin) tan được trong nước tạo dung dịch keo."
+      },
+      {
+        "label": "b",
+        "text": "Có thể sử dụng phản ứng màu biuret để nhận biết sự có mặt của protein.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Protein có thể tạo hợp chất màu vàng khi tác dụng với nitric acid.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Khi thuỷ phân hoàn toàn protein đơn giản thu được hỗn hợp các α-amino acid.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Phân biệt protein hình cầu (tan) và protein hình sợi (không tan)."
+    ],
+    "solution": "a) <b>Sai</b>.<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q22",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Cho các phát biểu về amine, peptide, enzyme:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tất cả amine đều là dẫn xuất của ammonia.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng của amine với HCl tạo ra muối alkyl/arylammonium chloride.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Peptide là chuỗi liên kết của nhiều α-amino acid thông qua liên kết peptide.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tất cả enzyme đều là protein.",
+        "ans": false,
+        "trap": "Phần lớn enzyme có bản chất protein (ngoài ra còn có ribozyme bản chất RNA)."
+      }
+    ],
+    "hints": [
+      "Chú ý từ tuyệt đối 'Tất cả enzyme đều là protein' (SGK ghi 'phần lớn')."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b> (chỉ phần lớn enzyme là protein)."
+  },
+  {
+    "id": "c3ds_q23",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Cho các phát biểu về amine, amino acid, protein:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Amino acid không thể phản ứng với carboxylic acid.",
+        "ans": false,
+        "trap": "Nhóm –NH₂ của amino acid có thể phản ứng với nhóm –COOH (tạo muối ammonium hoặc liên kết amide)."
+      },
+      {
+        "label": "b",
+        "text": "Tất cả amine đều phản ứng được với Cu(OH)<sub>2</sub> để tạo phức màu xanh.",
+        "ans": false,
+        "trap": "Aniline không hòa tan Cu(OH)₂ tạo phức xanh."
+      },
+      {
+        "label": "c",
+        "text": "Tất cả các amino acid thiên nhiên đều có ít nhất một nhóm amino và một nhóm carboxyl.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Protein tham gia vào hầu hết các quá trình sinh hoá diễn ra trong cơ thể.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Aniline không tạo phức xanh lam với Cu(OH)₂."
+    ],
+    "solution": "a) <b>Sai</b>.<br>b) <b>Sai</b>.<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b>."
+  },
+  {
+    "id": "c3ds_q25",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bài Tập Đúng Sai Chương 3 (Nitrogen) Số 01",
+    "stem": "<p>Cho các phát biểu về peptide, protein, enzyme:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Protein không thể đóng vai trò như một xúc tác trong các phản ứng hoá học.",
+        "ans": false,
+        "trap": "Phần lớn enzyme là protein đóng vai trò chất xúc tác sinh học."
+      },
+      {
+        "label": "b",
+        "text": "Peptide và protein có cùng cấu tạo hoá học cơ bản (từ các đơn vị α-amino acid nối bằng liên kết peptide).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Tất cả peptide đều có khả năng tạo phức màu tím trong phản ứng màu biuret.",
+        "ans": false,
+        "trap": "Dipeptide không có phản ứng màu biuret."
+      },
+      {
+        "label": "d",
+        "text": "Mỗi enzyme chỉ xúc tác cho một phản ứng hoặc một số phản ứng nhất định.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Enzyme là chất xúc tác sinh học có bản chất phần lớn là protein."
+    ],
+    "solution": "a) <b>Sai</b>.<br>b) <b>Đúng</b>.<br>c) <b>Sai</b>.<br>d) <b>Đúng</b>."
+  }
+]
