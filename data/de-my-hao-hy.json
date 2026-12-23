@@ -8,9 +8,9 @@
     "category": "theory",
     "stem": "Cấu hình electron đúng của <sub>26</sub>Fe là:",
     "options": [
-      "[Ar]3d<sup>3</sup>4s<sup>2</sup>",
-      "[Ar]3d<sup>6</sup>4s<sup>2</sup>",
-      "[Ar]3d<sup>5</sup>",
+      "[Ar]₃d<sup>3</sup>4s<sup>2</sup>",
+      "[Ar]₃d<sup>6</sup>4s<sup>2</sup>",
+      "[Ar]₃d<sup>5</sup>",
       "1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>6</sup>"
     ],
     "answer": "B",
@@ -21,7 +21,7 @@
     "hints": [
       "[Ar] có 18 electron, còn 8 electron điền vào 4s<sup>2</sup> rồi 3d<sup>6</sup>."
     ],
-    "solution": "Nguyên tử Fe có Z = 26: 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>6</sup>4s<sup>2</sup> = <b>[Ar]3d<sup>6</sup>4s<sup>2</sup></b>. Chọn <b>B</b>.",
+    "solution": "Nguyên tử Fe có Z = 26: 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>6</sup>4s<sup>2</sup> = <b>[Ar]₃d<sup>6</sup>4s<sup>2</sup></b>. Chọn <b>B</b>.",
     "source": "THPT Mỹ Hào – HY"
   },
   {

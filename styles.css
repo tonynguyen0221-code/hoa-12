@@ -809,3 +809,115 @@ body.exam-paper-mode .q-stem .exam-item {
   border: none;
   padding: 0.12rem 0 0.12rem 0.85rem;
 }
+
+/* === V2.6 STACKED CHEMISTRY REACTION ARROWS === */
+.chem-arrow {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  margin: 0 0.32em;
+  line-height: 1;
+  transform: translateY(-0.18em);
+}
+.chem-cond {
+  font-size: 0.72em;
+  font-weight: 500;
+  line-height: 1.18;
+  padding: 0 0.45em 0.16em;
+  white-space: nowrap;
+  color: #1e293b;
+}
+.dark .chem-cond {
+  color: #e2e8f0;
+}
+.chem-shaft {
+  display: block;
+  width: 100%;
+  min-width: 2.2em;
+  position: relative;
+}
+/* Single right reaction arrow (stretches to condition width) */
+.chem-shaft-r {
+  height: 1.5px;
+  background: currentColor;
+  margin-right: 4px;
+}
+.chem-shaft-r::after {
+  content: '';
+  position: absolute;
+  right: -5px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border-top: 3.8px solid transparent;
+  border-bottom: 3.8px solid transparent;
+  border-left: 6px solid currentColor;
+}
+/* Reversible equilibrium double-harpoon arrow (stretches to condition width) */
+.chem-shaft-eq {
+  height: 6px;
+}
+.chem-shaft-eq::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 1px;
+  height: 1.4px;
+  background: currentColor;
+  border-right: 4px solid currentColor;
+  clip-path: polygon(0 0, calc(100% - 5px) 0, calc(100% - 5px) -3px, 100% 100%, 0 100%);
+}
+.chem-shaft-eq::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1.4px;
+  background: currentColor;
+}
+.chem-arrow-eq-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 100%;
+  min-width: 2.4em;
+  height: 9px;
+}
+.chem-eq-top, .chem-eq-bot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1.4px;
+  background: currentColor;
+}
+.chem-eq-top { top: 2px; }
+.chem-eq-top::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 6px;
+  height: 4px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: skewX(45deg);
+  transform-origin: bottom right;
+}
+.chem-eq-bot { bottom: 1px; }
+.chem-eq-bot::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6px;
+  height: 4px;
+  border-left: 1.5px solid currentColor;
+  border-top: 1.5px solid currentColor;
+  transform: skewX(45deg);
+  transform-origin: top left;
+}

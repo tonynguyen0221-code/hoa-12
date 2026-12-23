@@ -70,7 +70,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "THPT Hàn Thuyên – Bắc Ninh (Lần 1, 0411)",
-    "stem": "Tiến hành các thí nghiệm dưới đây:\n(a) Cho bột Fe (dư) vào dung dịch FeCl₃. (b) Sục khí CO₂ (dư) vào dung dịch NaOH. (c) Cho kim loại Cu (dư) vào dung dịch Fe(NO₃)3. (d) Cho Na₂CO₃ vào dung dịch Ca(HCO₃)2 (tỉ lệ mol 1: 1). (e) Cho hỗn hợp BaO và Al₂O₃ (tỉ lệ mol 1: 1) vào nước (dư). (g) Cho hỗn hợp Fe₂O₃ và Cu (tỉ lệ mol 1: 1) vào dung dịch HCl (dư). Sau khi các phản ứng xảy ra hoàn toàn, số thí nghiệm thu được dung dịch chứa một muối là",
+    "stem": "Tiến hành các thí nghiệm dưới đây:\n(a) Cho bột Fe (dư) vào dung dịch FeCl₃. (b) Sục khí CO₂ (dư) vào dung dịch NaOH. (c) Cho kim loại Cu (dư) vào dung dịch Fe(NO₃)₃. (d) Cho Na₂CO₃ vào dung dịch Ca(HCO₃)₂ (tỉ lệ mol 1: 1). (e) Cho hỗn hợp BaO và Al₂O₃ (tỉ lệ mol 1: 1) vào nước (dư). (g) Cho hỗn hợp Fe₂O₃ và Cu (tỉ lệ mol 1: 1) vào dung dịch HCl (dư). Sau khi các phản ứng xảy ra hoàn toàn, số thí nghiệm thu được dung dịch chứa một muối là",
     "options": [
       "A. Ethyl acrylate.",
       "B. Vinyl acetate.",
@@ -453,7 +453,7 @@
       }
     ],
     "hints": [
-      "Loại CH₃CH₂CHO (Tollens+) và CH₃COCH₃ (iodoform+) ⇒ X là CH2=CH–CH₂OH hoặc CH2=CH–O–CH3."
+      "Loại CH₃CH₂CHO (Tollens+) và CH₃COCH₃ (iodoform+) ⇒ X là CH₂=CH–CH₂OH hoặc CH₂=CH–O–CH₃."
     ],
     "solution": "<b>a) Đúng:</b> M(C<sub>3</sub>H<sub>6</sub>O) = 58.<br><b>b) Sai:</b> X không thể là aldehyde hay ketone (vì cả hai đều bị loại).<br><b>c) Đúng:</b> X có 1 nối đôi C=C.<br><b>d) Đúng:</b> Gồm 2 CTCT bền: CH<sub>2</sub>=CH–CH<sub>2</sub>OH và CH<sub>2</sub>=CH–O–CH<sub>3</sub>."
   },
@@ -547,7 +547,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "THPT Hàn Thuyên – Bắc Ninh (Lần 1, 0411)",
-    "stem": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ 1 tới 4 dưới đây:\n(1) (C₆H₁₀O₅)ₙ (cellulose) + nH₂O —e—nzym—e→ nC₆H₁₂O₆ (glucose)\n(2) C₆H₁₂O₆ (glucose) —e—nzym—e→ 2C₂H₅OH + 2CO₂\n(3) C₆H₁₂O₆ (glucose) — e n— z y m— e → 2CH₃CH(OH)COOH (Lactic acid)\n(4) C₆H₁₂O₆ (glucose) + 2[Ag(NH₃)₂]OH —t0→ CH₂OH(CHOH)₄COONH₄ + 2Ag + 3NH₃ + H₂O Gán số thứ tự phương trình hóa học của các phản ứng theo tên gọi: lên men rượu, thủy phân, lên men lactic, tráng gương và sắp xếp theo trình tự thành dãy số (ví dụ: 1234, 4321, ...).",
+    "stem": "Cho phương trình hóa học của các phản ứng được đánh số thứ tự từ 1 tới 4 dưới đây:\n(1) (C₆H₁₀O₅)ₙ (cellulose) + nH₂O —(enzyme)→ nC₆H₁₂O₆ (glucose)\n(2) C₆H₁₂O₆ (glucose) —(enzyme)→ 2C₂H₅OH + 2CO₂\n(3) C₆H₁₂O₆ (glucose) —(enzyme)→ 2CH₃CH(OH)COOH (Lactic acid)\n(4) C₆H₁₂O₆ (glucose) + 2[Ag(NH₃)₂]OH —(t°)→ CH₂OH(CHOH)₄COONH₄ + 2Ag + 3NH₃ + H₂O Gán số thứ tự phương trình hóa học của các phản ứng theo tên gọi: lên men rượu, thủy phân, lên men lactic, tráng gương và sắp xếp theo trình tự thành dãy số (ví dụ: 1234, 4321, ...).",
     "answer": "2134",
     "tolerance": 0,
     "unit": "",
@@ -607,7 +607,7 @@
     "unit": "acid béo",
     "traps": [],
     "hints": [
-      "Đánh số từ đầu –CH3 (bên trái) đến vị trí nối đôi C=C đầu tiên."
+      "Đánh số từ đầu –CH₃ (bên trái) đến vị trí nối đôi C=C đầu tiên."
     ],
     "solution": "Đếm từ đầu methyl bên trái: (1) nối đôi đầu ở C3 (omega-3); (2), (3), (4) đều có nối đôi đầu tiên ở C6 (<b>omega-6</b>) ⇒ có <b>3</b> acid béo omega-6.",
     "image": "images/ht26_sa4.webp"
@@ -620,7 +620,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "THPT Hàn Thuyên – Bắc Ninh (Lần 1, 0411)",
-    "stem": "Tại nhiều làng nghề thủ công mĩ nghệ, sulfur dioxide được dùng là chất chống mốc cho các sản phẩm mây tre đan. Trong một ngày, một làng nghề đốt cháy 16 kg sulfur để tạo thành sulfur dioxide, hiệu suất phản ứng đạt 80%. Giả thiết có 20% lượng khí SO₂ trên bay vào khí quyền và chuyển hoá hết thành H₂SO₄ trong nước mưa theo sơ đồ: SO —+— x O t 2→ SO —+—H₂O→ H SO . Toàn bộ lượng acid trong nước mưa trên ăn mòn tối đa bao nhiêu kg CaCO₃ ở các công trình kiến trúc bằng đá (Kết quả làm tròn đến chữ số hàng đơn vị)",
+    "stem": "Tại nhiều làng nghề thủ công mĩ nghệ, sulfur dioxide được dùng là chất chống mốc cho các sản phẩm mây tre đan. Trong một ngày, một làng nghề đốt cháy 16 kg sulfur để tạo thành sulfur dioxide, hiệu suất phản ứng đạt 80%. Giả thiết có 20% lượng khí SO₂ trên bay vào khí quyền và chuyển hoá hết thành H₂SO₄ trong nước mưa theo sơ đồ: SO —(+O₂, xt)→ SO —(+H₂O)→ H SO . Toàn bộ lượng acid trong nước mưa trên ăn mòn tối đa bao nhiêu kg CaCO₃ ở các công trình kiến trúc bằng đá (Kết quả làm tròn đến chữ số hàng đơn vị)",
     "answer": "8",
     "tolerance": 0,
     "unit": "kg",
@@ -638,7 +638,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "THPT Hàn Thuyên – Bắc Ninh (Lần 1, 0411)",
-    "stem": "Việc sử dụng ethanol (C₂H₅OH) để phối trộn với xăng thông thường theo một tỉ lệ nhất định tạo ra xăng sinh học như: xăng E5 RON 92 (gồm 5% ethanol và 95% xăng RON 92 về thể tích) góp phần bảo vệ môi trường. Ethanol được dùng để sản xuất xăng E5 RON 92 được sản xuất từ cellulose theo sơ đồ sau:\nCellulose ⎯ H⎯ = 9 0⎯ % ⎯→ Glucose ⎯ H⎯ = 8 5⎯ % ⎯→ Ethanol Để tạo ra lượng ethanol đủ sản xuất được 20000 lít xăng E5 RON 92 thì cần m tấn mùn cưa (chứa 60% cellulose, còn lại là các chất không tạo ra được ethanol). Biết khối lượng riêng của ethanol là 0,8 g/mL. Giá trị của m là bao nhiêu? (Kết quả làm tròn đến chữ số hàng đơn vị, chỉ làm tròn ở bước cuối cùng) (Thí sinh không được sử dụng tài liệu)",
+    "stem": "Việc sử dụng ethanol (C₂H₅OH) để phối trộn với xăng thông thường theo một tỉ lệ nhất định tạo ra xăng sinh học như: xăng E5 RON 92 (gồm 5% ethanol và 95% xăng RON 92 về thể tích) góp phần bảo vệ môi trường. Ethanol được dùng để sản xuất xăng E5 RON 92 được sản xuất từ cellulose theo sơ đồ sau:\nCellulose ⎯ H⎯ = 9 0⎯ % → Glucose ⎯ H⎯ = 8 5⎯ % → Ethanol Để tạo ra lượng ethanol đủ sản xuất được 20000 lít xăng E5 RON 92 thì cần m tấn mùn cưa (chứa 60% cellulose, còn lại là các chất không tạo ra được ethanol). Biết khối lượng riêng của ethanol là 0,8 g/mL. Giá trị của m là bao nhiêu? (Kết quả làm tròn đến chữ số hàng đơn vị, chỉ làm tròn ở bước cuối cùng) (Thí sinh không được sử dụng tài liệu)",
     "answer": "3",
     "tolerance": 0,
     "unit": "tấn",

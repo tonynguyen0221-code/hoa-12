@@ -111,6 +111,32 @@
     // =========================================================================
     // AUTHENTIC EXAM LAYOUT FORMATTER (v2.5)
     // =========================================================================
+    function makeChemArrow(cond, isEq) {
+      const c = String(cond || '').trim();
+      if (!c) return isEq ? '⇌' : '→';
+      if (isEq) {
+        return `<span class="chem-arrow" aria-label="${escapeHtml(c)}"><span class="chem-cond">${c}</span><span class="chem-arrow-eq-wrap"><span class="chem-eq-top"></span><span class="chem-eq-bot"></span></span></span>`;
+      }
+      return `<span class="chem-arrow" aria-label="${escapeHtml(c)}"><span class="chem-cond">${c}</span><span class="chem-shaft chem-shaft-r"></span></span>`;
+    }
+
+    function renderChemArrows(html) {
+      if (!html) return html;
+      const parts = String(html).split(/(<[^>]+>)/g);
+      for (let i = 0; i < parts.length; i += 2) {
+        let t = parts[i];
+        if (!/[→⇌⇋⟶⇄]/.test(t)) continue;
+        // 1. Canonical —(condition)→ and —(condition)⇌ (supports 1 level of nested parens inside condition)
+        t = t.replace(/—\(((?:[^()]+|\([^()]*\))+)\)([→⇌])/g, (_, cond, arr) => makeChemArrow(cond, arr === '⇌'));
+        // 2. Trailing condition right after arrow: ⇌ (xt V₂O₅, 450–500 °C) or → (xt, t°)
+        t = t.replace(/([→⇌])\s*\(((?:xt|t°|nhiệt độ|H₂SO₄|H⁺|OH⁻|NaOH|enzyme|men|ánh sáng|as|Fe|Ni|Pt|Pd|V₂O₅|Al₂O₃|đp)[^()]{0,40})\)/gi, (_, arr, cond) => makeChemArrow(cond, arr === '⇌'));
+        // 3. Preceding condition right before arrow: (xt, t°) → or (H⁺, t°) ⇌
+        t = t.replace(/\(((?:xt|t°|nhiệt độ|H₂SO₄|H⁺|OH⁻|enzyme|men|ánh sáng|as|đp)[^()]{0,35})\)\s*([→⇌])/gi, (_, cond, arr) => makeChemArrow(cond, arr === '⇌'));
+        parts[i] = t;
+      }
+      return parts.join('');
+    }
+
     function formatExamNotes(htmlText) {
       return htmlText.replace(
         /(\((?:Kết quả|Làm tròn|Cho biết|Biết rằng|Biết |Giả sử|Giả thiết|Cho nguyên tử khối|Nguyên tử khối|Cho M\b|Với |Lấy |Coi )[^()]{8,}\))/g,
@@ -200,7 +226,7 @@
       const str = String(raw).trim();
       // Preserve existing block-HTML formatted stems verbatim
       if (/<(?:p|div|table|ul|ol)\b/i.test(str)) {
-        return highlightTraps(str, traps, trapOn);
+        return highlightTraps(renderChemArrows(str), traps, trapOn);
       }
 
       let s = str.replace(/\r\n?/g, '\n');
@@ -216,6 +242,8 @@
         s = s.replace(/([\n]|[.:;?!]|\s+)(\([a-g]\)\s+)/g, (m, pre, lbl) => (pre === '\n' ? '\n' + lbl : pre.trimEnd() + '\n' + lbl));
       } else if (/(?:^|[:\n])\s*a\)\s+/.test(s) && /\sb\)\s+/.test(s)) {
         s = s.replace(/([\n]|[.:;?!]|\s+)([a-f]\)\s+)/g, (m, pre, lbl) => (pre === '\n' ? '\n' + lbl : pre.trimEnd() + '\n' + lbl));
+      } else if (/(?:nhận định|phát biểu|thí nghiệm|quá trình|ý kiến|kết luận)[^\n:]{0,40}:\s*\(1\)\s+/.test(s) && /\(2\)\s+/.test(s) && !/…\s*\(1\)|\.\.\.\s*\(1\)/.test(s)) {
+        s = s.replace(/([.:;?!])\s*(\([1-7]\)\s+)/g, '$1\n$2');
       }
 
       // 3. Break closing question after the last (a)-(g) or (1)-(6) item
@@ -272,7 +300,7 @@
         }
 
         // Statement item: (a) ... or a) ...
-        const mItem = line.match(/^(\([a-g]\)|[a-f]\))\s+(.+)$/);
+        const mItem = line.match(/^(\([a-g]\)|[a-f]\)|\([1-7]\))\s+(.+)$/);
         if (mItem) {
           listBuf.push(`<div class="exam-item"><span class="exam-item-lbl">${mItem[1]}</span><span>${formatExamNotes(mItem[2])}</span></div>`);
           return;
@@ -298,13 +326,13 @@
       });
 
       flushList();
-      return highlightTraps(blocks.join(''), traps, trapOn);
+      return highlightTraps(renderChemArrows(blocks.join('')), traps, trapOn);
     }
 
     function formatExamOption(op) {
       const m = String(op || '').trim().match(/^([A-D]\.)\s*(.*)$/s);
       if (!m) return op;
-      return `<strong class="exam-opt-lbl">${m[1]}</strong><span>${m[2]}</span>`;
+      return `<strong class="exam-opt-lbl">${m[1]}</strong><span>${renderChemArrows(m[2])}</span>`;
     }
 
     function mcqGridClass(options) {
@@ -451,7 +479,7 @@
         const solTitle = q.type === 'tf'
           ? '<div class="font-semibold text-xs text-emerald-800 dark:text-emerald-300 mb-0.5">Tóm tắt &amp; Phép tính kiểm chứng:</div>'
           : '<div class="font-semibold text-xs text-emerald-800 dark:text-emerald-300 mb-0.5">Trình bày chi tiết &amp; Đáp án:</div>';
-        parts.push(`<div class="leading-relaxed">${solTitle}${q.solution}</div>`);
+        parts.push(`<div class="leading-relaxed">${solTitle}${renderChemArrows(q.solution)}</div>`);
       }
 
       // 4. Common traps / key theory takeaway
@@ -491,7 +519,7 @@
             const revealed = !!prev;
             return `<div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-slate-50/70 dark:bg-slate-800/40 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div class="text-xs sm:text-sm chem">
-                <strong class="text-blue-600 dark:text-blue-400">${st.label})</strong> ${highlightTraps(st.text, q.traps, trapOn)}
+                <strong class="text-blue-600 dark:text-blue-400">${st.label})</strong> ${highlightTraps(renderChemArrows(st.text), q.traps, trapOn)}
                 ${(trapOn && st.trap) ? `<div class="mt-1 text-[11px] text-rose-600 dark:text-rose-400 font-medium">💡 Soi bẫy: ${st.trap}</div>` : ''}
                 ${revealed ? `<span class="ml-2 text-[11px] font-bold ${st.ans ? 'text-emerald-600' : 'text-rose-600'}">[Đáp án: ${st.ans ? 'Đúng' : 'Sai'}]</span>` : ''}
               </div>
@@ -1204,7 +1232,7 @@
         inputHtml = `<div class="space-y-2.5 mt-4">` +
           q.statements.map((st, sIdx) => `
             <div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <div class="text-sm chem"><strong>${st.label})</strong> ${st.text}</div>
+              <div class="text-sm chem"><strong>${st.label})</strong> ${renderChemArrows(st.text)}</div>
               <div class="flex gap-1.5 shrink-0">
                 <button type="button" data-ex-tf="${sIdx}:true" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${arr[sIdx] === true ? 'bg-emerald-600 text-white border-emerald-600' : 'border-slate-300 dark:border-slate-600'}">Đúng</button>
                 <button type="button" data-ex-tf="${sIdx}:false" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${arr[sIdx] === false ? 'bg-rose-600 text-white border-rose-600' : 'border-slate-300 dark:border-slate-600'}">Sai</button>

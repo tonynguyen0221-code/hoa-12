@@ -218,7 +218,7 @@
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
     "image": "images/spt_q11.webp",
-    "stem": "Trong một dự án khoa học, một nhóm học sinh tiến hành tách biệt được hợp chất hữu cơ X có mùi thơm dịu nhẹ từ quả kiwi vàng (Actinidia chinensis) theo các bước sau:\nBước 1: Xay quả kiwi vàng, đun nóng hỗn hợp sau khi xay rồi dẫn các chất hữu cơ bay hơi qua ống sinh hàn, thu được một hỗn hợp chất lỏng.\nBước 2: Tách biệt hợp chất X khỏi hỗn hợp chất lỏng ở trên bằng phương pháp sắc kí.\nBước 3: Gửi mẫu hợp chất X đi phân tích nguyên tố, kết quả cho thấy X có thành phần gồm C, H, O với tỉ lệ khối lượng mC: mH: mO = 6: 1: 4. Sau bước 3, nhóm học sinh đưa ra nhận định X là ester tạo bởi acetic acid và ethyl alcohol. Đề minh họa SPT-Đại học sư phạm Hà Nội 2026-2027 Trang 3\nBước 4: Gửi mẫu chất X đi đo phổ hồng ngoại và phổ khối lượng, thu được kết quả sau:\nTrên phổ khối lượng, giá trị m/z = 29 và 57 lần lượt ứng với mảnh ion [C₂H₅]+ và [C₂H₅CO]+. Chọn nhận xét không đúng:",
+    "stem": "Trong một dự án khoa học, một nhóm học sinh tiến hành tách biệt được hợp chất hữu cơ X có mùi thơm dịu nhẹ từ quả kiwi vàng (Actinidia chinensis) theo các bước sau:\nBước 1: Xay quả kiwi vàng, đun nóng hỗn hợp sau khi xay rồi dẫn các chất hữu cơ bay hơi qua ống sinh hàn, thu được một hỗn hợp chất lỏng.\nBước 2: Tách biệt hợp chất X khỏi hỗn hợp chất lỏng ở trên bằng phương pháp sắc kí.\nBước 3: Gửi mẫu hợp chất X đi phân tích nguyên tố, kết quả cho thấy X có thành phần gồm C, H, O với tỉ lệ khối lượng mC: mH: mO = 6: 1: 4. Sau bước 3, nhóm học sinh đưa ra nhận định X là ester tạo bởi acetic acid và ethyl alcohol. Đề minh họa SPT-Đại học sư phạm Hà Nội 2026-2027 Trang 3\nBước 4: Gửi mẫu chất X đi đo phổ hồng ngoại và phổ khối lượng, thu được kết quả sau:\nTrên phổ khối lượng, giá trị m/z = 29 và 57 lần lượt ứng với mảnh ion [C₂H₅]⁺ và [C₂H₅CO]⁺. Chọn nhận xét không đúng:",
     "options": [
       "A. Tổng số nguyên tử trong một phân tử X là 14.",
       "B. X dễ bay hơi và tan kém trong nước.",
@@ -227,7 +227,7 @@
     ],
     "answer": "D",
     "hints": [
-      "Mảnh [C₂H₅CO]+ (m/z = 57) chứng tỏ X là C₂H₅COOCH₃ (methyl propionate), không phải ethyl acetate!"
+      "Mảnh [C₂H₅CO]⁺ (m/z = 57) chứng tỏ X là C₂H₅COOCH₃ (methyl propionate), không phải ethyl acetate!"
     ],
     "solution": "Từ m<sub>C</sub>: m<sub>H</sub>: m<sub>O</sub> = 6: 1: 4 và M = 88 ⇒ CTPT là C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> (14 nguyên tử). Phổ MS có mảnh [C<sub>2</sub>H<sub>5</sub>CO]<sup>+</sup> (m/z = 57) chứng tỏ X là <b>methyl propionate</b> (C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>), bác bỏ nhận định ethyl acetate ở bước 3 → chọn <b>D</b>."
   },
@@ -538,7 +538,7 @@
       "Chỉ đếm liên kết C_no–H ở 2 nhóm –CH3 (không đếm H vòng benzene hay H nối đôi C=C)"
     ],
     "hints": [
-      "Anethole là p-CH₃O–C₆H₄–CH=CH–CH3."
+      "Anethole là p-CH₃O–C₆H₄–CH=CH–CH₃."
     ],
     "solution": "CTPT anethole là C<sub>10</sub>H<sub>12</sub>O, cấu tạo là <b>p-CH<sub>3</sub>O–C<sub>6</sub>H<sub>4</sub>–CH=CH–CH<sub>3</sub></b>.<br>• Có 1 nối đôi –CH=CH– khác nhóm thế mỗi đầu ⇒ x = <b>2</b> đồng phân hình học (cis, trans).<br>• Các nguyên tử C no (sp<sup>3</sup>) là hai nhóm –CH<sub>3</sub> (trong –OCH<sub>3</sub> và –CH=CH–CH<sub>3</sub>) ⇒ y = 3 + 3 = <b>6</b> liên kết C<sub>no</sub>–H.<br>Số <i>xy</i> là <b>26</b>."
   },
@@ -559,7 +559,7 @@
       "DHA có 6 C=C + 1 C=O = 7 liên kết π; đếm kĩ chỉ có 8 nhóm –CH2–"
     ],
     "hints": [
-      "Cấu tạo: HOOC–CH2–CH2–(CH=CH–CH2)5–CH=CH–CH2–CH3."
+      "Cấu tạo: HOOC–CH₂–CH₂–(CH=CH–CH₂)5–CH=CH–CH₂–CH₃."
     ],
     "solution": "Các phát biểu đúng là (a), (b), (e) → <b>3 phát biểu</b>.<br>(c) sai vì có 6 C=C và 1 C=O ⇒ 7 liên kết π; (d) sai vì chỉ có 2 + 5 + 1 = <b>8 nhóm –CH<sub>2</sub>–</b>."
   },
@@ -571,7 +571,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Cho biến thiên enthalpy chuẩn của một số phản ứng như sau:\nCa(s) + ½O₂(g) ⟶ CaO(s) ΔrH°298 = –634,9 kJ ½N₂(g) + O₂(g) ⟶ NO₂(g) ΔrH°298 = +33,1 kJ Ca(NO₃)2(s) ⟶ CaO(s) + 2NO2(g) + ½O₂(g) ΔrH°298 = +369,5 kJ Nhiệt tạo thành chuẩn (ΔfH°298) của Ca(NO₃)2(s) là a kJ·mol–1. Giá trị của a bằng bao nhiêu? (Kết quả được làm tròn đến phần nguyên) CÂU HỎI CHÙM (2 điểm) Phương pháp Kjeldahl được sử dụng rộng rãi trong công nghệ thực phẩm, dược phẩm, ... để xác định tổng lượng nitrogen. Phương pháp này có thể được tiến hành theo ba giai đoạn chính như sau:\n- Giai đoạn (i): Cân chính xác m1 gam mẫu cần phân tích và cho vào ống nghiệm chứa dung dịch H₂SO₄ 98% dư và chất xúc tác. Đun nóng hỗn hợp. Nitrogen trong các chất hữu cơ có trong mẫu như protein, nucleic acid,... sẽ chuyển hóa thành ammonium sulfate.\n- Giai đoạn (ii): Hỗn hợp thu được sau giai đoạn (i) được cho phản ứng với dung dịch NaOH dư thì thu được chất Y1 chứa nitrogen (phản ứng 1). Chưng cất bằng hơi nước hỗn hợp chứa Y1 và dẫn sản phẩm qua bình chứa V1 mL dung dịch HCl 0,1000 M để toàn bộ lượng Y1 bị hấp thụ (phản ứng 2).\n- Giai đoạn (iii): Lượng dung dịch HCl còn dư sau giai đoạn (ii) được xác định bằng phương pháp chuẩn độ acid – base thì thấy tiêu tốn V2 mL dung dịch chuẩn NaOH 0,1000 M (phản ứng 3).",
+    "stem": "Cho biến thiên enthalpy chuẩn của một số phản ứng như sau:\nCa(s) + ½O₂(g) ⟶ CaO(s) ΔrH°298 = –634,9 kJ ½N₂(g) + O₂(g) ⟶ NO₂(g) ΔrH°298 = +33,1 kJ Ca(NO₃)₂(s) ⟶ CaO(s) + 2NO₂(g) + ½O₂(g) ΔrH°298 = +369,5 kJ Nhiệt tạo thành chuẩn (ΔfH°298) của Ca(NO₃)₂(s) là a kJ·mol–1. Giá trị của a bằng bao nhiêu? (Kết quả được làm tròn đến phần nguyên) CÂU HỎI CHÙM (2 điểm) Phương pháp Kjeldahl được sử dụng rộng rãi trong công nghệ thực phẩm, dược phẩm, ... để xác định tổng lượng nitrogen. Phương pháp này có thể được tiến hành theo ba giai đoạn chính như sau:\n- Giai đoạn (i): Cân chính xác m1 gam mẫu cần phân tích và cho vào ống nghiệm chứa dung dịch H₂SO₄ 98% dư và chất xúc tác. Đun nóng hỗn hợp. Nitrogen trong các chất hữu cơ có trong mẫu như protein, nucleic acid,... sẽ chuyển hóa thành ammonium sulfate.\n- Giai đoạn (ii): Hỗn hợp thu được sau giai đoạn (i) được cho phản ứng với dung dịch NaOH dư thì thu được chất Y1 chứa nitrogen (phản ứng 1). Chưng cất bằng hơi nước hỗn hợp chứa Y1 và dẫn sản phẩm qua bình chứa V1 mL dung dịch HCl 0,1000 M để toàn bộ lượng Y1 bị hấp thụ (phản ứng 2).\n- Giai đoạn (iii): Lượng dung dịch HCl còn dư sau giai đoạn (ii) được xác định bằng phương pháp chuẩn độ acid – base thì thấy tiêu tốn V2 mL dung dịch chuẩn NaOH 0,1000 M (phản ứng 3).",
     "answer": "-938",
     "tolerance": 1,
     "unit": "kJ/mol",
@@ -591,7 +591,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
-    "stem": "Cho biến thiên enthalpy chuẩn của một số phản ứng như sau:\nCa(s) + ½O₂(g) ⟶ CaO(s) ΔrH°298 = –634,9 kJ ½N₂(g) + O₂(g) ⟶ NO₂(g) ΔrH°298 = +33,1 kJ Ca(NO₃)2(s) ⟶ CaO(s) + 2NO2(g) + ½O₂(g) ΔrH°298 = +369,5 kJ Nhiệt tạo thành chuẩn (ΔfH°298) của Ca(NO₃)2(s) là a kJ·mol–1. Giá trị của a bằng bao nhiêu? (Kết quả được làm tròn đến phần nguyên) CÂU HỎI CHÙM (2 điểm) Phương pháp Kjeldahl được sử dụng rộng rãi trong công nghệ thực phẩm, dược phẩm, ... để xác định tổng lượng nitrogen. Phương pháp này có thể được tiến hành theo ba giai đoạn chính như sau:\n- Giai đoạn (i): Cân chính xác m1 gam mẫu cần phân tích và cho vào ống nghiệm chứa dung dịch H₂SO₄ 98% dư và chất xúc tác. Đun nóng hỗn hợp. Nitrogen trong các chất hữu cơ có trong mẫu như protein, nucleic acid,... sẽ chuyển hóa thành ammonium sulfate.\n- Giai đoạn (ii): Hỗn hợp thu được sau giai đoạn (i) được cho phản ứng với dung dịch NaOH dư thì thu được chất Y1 chứa nitrogen (phản ứng 1). Chưng cất bằng hơi nước hỗn hợp chứa Y1 và dẫn sản phẩm qua bình chứa V1 mL dung dịch HCl 0,1000 M để toàn bộ lượng Y1 bị hấp thụ (phản ứng 2).\n- Giai đoạn (iii): Lượng dung dịch HCl còn dư sau giai đoạn (ii) được xác định bằng phương pháp chuẩn độ acid – base thì thấy tiêu tốn V2 mL dung dịch chuẩn NaOH 0,1000 M (phản ứng 3).",
+    "stem": "Cho biến thiên enthalpy chuẩn của một số phản ứng như sau:\nCa(s) + ½O₂(g) ⟶ CaO(s) ΔrH°298 = –634,9 kJ ½N₂(g) + O₂(g) ⟶ NO₂(g) ΔrH°298 = +33,1 kJ Ca(NO₃)₂(s) ⟶ CaO(s) + 2NO₂(g) + ½O₂(g) ΔrH°298 = +369,5 kJ Nhiệt tạo thành chuẩn (ΔfH°298) của Ca(NO₃)₂(s) là a kJ·mol–1. Giá trị của a bằng bao nhiêu? (Kết quả được làm tròn đến phần nguyên) CÂU HỎI CHÙM (2 điểm) Phương pháp Kjeldahl được sử dụng rộng rãi trong công nghệ thực phẩm, dược phẩm, ... để xác định tổng lượng nitrogen. Phương pháp này có thể được tiến hành theo ba giai đoạn chính như sau:\n- Giai đoạn (i): Cân chính xác m1 gam mẫu cần phân tích và cho vào ống nghiệm chứa dung dịch H₂SO₄ 98% dư và chất xúc tác. Đun nóng hỗn hợp. Nitrogen trong các chất hữu cơ có trong mẫu như protein, nucleic acid,... sẽ chuyển hóa thành ammonium sulfate.\n- Giai đoạn (ii): Hỗn hợp thu được sau giai đoạn (i) được cho phản ứng với dung dịch NaOH dư thì thu được chất Y1 chứa nitrogen (phản ứng 1). Chưng cất bằng hơi nước hỗn hợp chứa Y1 và dẫn sản phẩm qua bình chứa V1 mL dung dịch HCl 0,1000 M để toàn bộ lượng Y1 bị hấp thụ (phản ứng 2).\n- Giai đoạn (iii): Lượng dung dịch HCl còn dư sau giai đoạn (ii) được xác định bằng phương pháp chuẩn độ acid – base thì thấy tiêu tốn V2 mL dung dịch chuẩn NaOH 0,1000 M (phản ứng 3).",
     "answer": "1",
     "tolerance": 0,
     "unit": "phản ứng",

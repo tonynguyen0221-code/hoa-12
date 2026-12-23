@@ -55,13 +55,13 @@
       },
       {
         "label": "b",
-        "text": "Theo các quy ước về viết cấu hình electron thì cấu hình electron của nguyên tử chromium là. [Ar]3d34s14p1.",
+        "text": "Theo các quy ước về viết cấu hình electron thì cấu hình electron của nguyên tử chromium là. [Ar]₃d34s14p1.",
         "ans": false,
         "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
       },
       {
         "label": "c",
-        "text": "Cấu hình electron của nguyên tử là [Ar]3 d5 4 s1 sẽ phù hợp với nhận định từ phổ phát xạ của nguyên tử chromium.",
+        "text": "Cấu hình electron của nguyên tử là [Ar]₃ d5 4 s1 sẽ phù hợp với nhận định từ phổ phát xạ của nguyên tử chromium.",
         "ans": true,
         "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
       },
@@ -75,7 +75,7 @@
     "hints": [
       "Đánh giá độc lập từng phát biểu a, b, c, d dựa trên lý thuyết phức chất và kim loại chuyển tiếp."
     ],
-    "solution": "a) Đúng; b) Sai (quy ước điền đầy 4s trước cho [Ar]3d<sup>4</sup>4s<sup>2</sup>); c) Đúng; d) Sai (có ngoại lệ bán bão hòa/bão hòa như Cr, Cu).",
+    "solution": "a) Đúng; b) Sai (quy ước điền đầy 4s trước cho [Ar]₃d<sup>4</sup>4s<sup>2</sup>); c) Đúng; d) Sai (có ngoại lệ bán bão hòa/bão hòa như Cr, Cu).",
     "traps": [
       "Chú ý phân biệt phức bát diện, tứ diện, vuông phẳng và dấu của ΔrH°."
     ],
@@ -291,7 +291,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Thí nghiệm xác định nồng độ muối Fe<sup>2+</sup> bằng phương pháp chuẩn độ với dung dịch thuốc tím (KMnO<sub>4</sub>) xảy ra theo phương trình hóa học sau: 10FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 8H<sub>2</sub>SO<sub>4</sub> ⎯⎯ → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO4 + 8H<sub>2</sub>O Mỗi phát biểu dưới đây đúng hay sai?",
+    "stem": "Thí nghiệm xác định nồng độ muối Fe<sup>2+</sup> bằng phương pháp chuẩn độ với dung dịch thuốc tím (KMnO<sub>4</sub>) xảy ra theo phương trình hóa học sau: 10FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 8H<sub>2</sub>SO<sub>4</sub> → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO₄ + 8H<sub>2</sub>O Mỗi phát biểu dưới đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -455,7 +455,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Một nhóm học sinh nghiên cứu khoa học, khảo sát về cấu trúc, nguyên tắc hoạt động của Silicagel. Từ những tham khảo và thí nghiệm khảo sát nhóm đã thu thập được các thông tin sau:\nDữ liệu 1: Silicagel loại dùng để hút ẩm có công thức hóa học là (SiO₂.nH2O, n < 2) có cấu trúc gồm hàng triệu lỗ nhỏ li ti (micropores và mesopores). Diện tích bề mặt nội tại rất lớn: khoảng 700–800 m²/gram, đủ để “giữ” lại nhiều phân tử nước. Dữ liệu 2: Silica gel hút ẩm có nhiều loại khác nhau, phù hợp với từng ứng dụng cụ thể, phổ biến trên thị trường là: Hạt hút ẩm silicagel trong (WSG), hạt hút ẩm silicagel xanh (BSG), hạt hút ẩm silicagel cam (OSG). Loại Giá thành (1 kg) Chất chỉ thị Màu dạng khô Màu dạng hút ẩm WSG 90K Không Trắng trong/đục Trắng trong/đục BSG 450K CoCl₂ Xanh dương Hồng OSG 1200K Methyl Violet Cam Xanh lá Mỗi phát biểu bên dưới là đúng hay sai ?",
+    "stem": "Một nhóm học sinh nghiên cứu khoa học, khảo sát về cấu trúc, nguyên tắc hoạt động của Silicagel. Từ những tham khảo và thí nghiệm khảo sát nhóm đã thu thập được các thông tin sau:\nDữ liệu 1: Silicagel loại dùng để hút ẩm có công thức hóa học là (SiO₂.nH₂O, n < 2) có cấu trúc gồm hàng triệu lỗ nhỏ li ti (micropores và mesopores). Diện tích bề mặt nội tại rất lớn: khoảng 700–800 m²/gram, đủ để “giữ” lại nhiều phân tử nước. Dữ liệu 2: Silica gel hút ẩm có nhiều loại khác nhau, phù hợp với từng ứng dụng cụ thể, phổ biến trên thị trường là: Hạt hút ẩm silicagel trong (WSG), hạt hút ẩm silicagel xanh (BSG), hạt hút ẩm silicagel cam (OSG). Loại Giá thành (1 kg) Chất chỉ thị Màu dạng khô Màu dạng hút ẩm WSG 90K Không Trắng trong/đục Trắng trong/đục BSG 450K CoCl₂ Xanh dương Hồng OSG 1200K Methyl Violet Cam Xanh lá Mỗi phát biểu bên dưới là đúng hay sai ?",
     "statements": [
       {
         "label": "a",
@@ -471,7 +471,7 @@
       },
       {
         "label": "c",
-        "text": "Hai liên kết Pt-C1 kế cận nhau trong anion [PtCl₄]2- tạo thành một góc liên kết. Thực nghiệm xác nhận trong anion [PtCl₄]2- có bốn góc liên kết đều có giá trị xấp xỉ 90°. Vì vậy, [PtCl₄]2- là phức chất vuông phẳng.",
+        "text": "Hai liên kết Pt-C1 kế cận nhau trong anion [PtCl₄]²⁻ tạo thành một góc liên kết. Thực nghiệm xác nhận trong anion [PtCl₄]²⁻ có bốn góc liên kết đều có giá trị xấp xỉ 90°. Vì vậy, [PtCl₄]²⁻ là phức chất vuông phẳng.",
         "ans": true,
         "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
       },
@@ -496,7 +496,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Cho các quá trình tạo phức chất bát diện sau:\nFe³⁺(aq) + 6H2O(l) → [Fe(OH₂)₆]3+(aq) (I) [Fe(OH₂)₆]3+(aq) + SCN⁻ (aq) [Fe(OH₂)₅(SCN)]2+(aq) + H₂O(l); KC=1,4.102 (II) [Fe(OH₂)₆]3+(aq) + F⁻(l) [Fe(OH₂)₅F]2+ (aq) + H₂O(l); KC = 2,0.105 (III) Biết dung dịch [Fe(OH₂)₆]3+ màu vàng nâu, dung dịch [Fe(OH₂)₅(SCN)]2+ có màu đỏ, dung dịch [Fe(OH₂)₅F]2+ và các anion SCN⁻, F⁻ đều không có màu. Mỗi phát biểu sau đây đúng hay sai?",
+    "stem": "Cho các quá trình tạo phức chất bát diện sau:\nFe³⁺(aq) + 6H₂O(l) → [Fe(OH₂)₆]³⁺(aq) (I) [Fe(OH₂)₆]³⁺(aq) + SCN⁻ (aq) [Fe(OH₂)₅(SCN)]²⁺(aq) + H₂O(l); KC=1,4.102 (II) [Fe(OH₂)₆]³⁺(aq) + F⁻(l) [Fe(OH₂)₅F]²⁺ (aq) + H₂O(l); KC = 2,0.105 (III) Biết dung dịch [Fe(OH₂)₆]³⁺ màu vàng nâu, dung dịch [Fe(OH₂)₅(SCN)]²⁺ có màu đỏ, dung dịch [Fe(OH₂)₅F]²⁺ và các anion SCN⁻, F⁻ đều không có màu. Mỗi phát biểu sau đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -578,7 +578,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Muối CrCl₃ khan có màu tím. Hòa tan một lượng muối này vào nước, thu được dung dịch màu xanh lá cây (có chứa phức chất X có công thức [Cr(OH₂)₆]3+). Nhúng mảnh giấy lọc vào dung dịch này, sấy khô, thu được mảnh giấy có màu tím (giấy Y). Giấy Y được sử dụng làm giấy chỉ thị để phát hiện nước. Mỗi phát biểu sau đây đúng hay sai?",
+    "stem": "Muối CrCl₃ khan có màu tím. Hòa tan một lượng muối này vào nước, thu được dung dịch màu xanh lá cây (có chứa phức chất X có công thức [Cr(OH₂)₆]³⁺). Nhúng mảnh giấy lọc vào dung dịch này, sấy khô, thu được mảnh giấy có màu tím (giấy Y). Giấy Y được sử dụng làm giấy chỉ thị để phát hiện nước. Mỗi phát biểu sau đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -620,7 +620,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Xét phức chất [Cu(NH₃)4(OH₂)2]2+. Nó có một số ứng dụng sau.\n- Xác định sự có mặt hàm lượng cation Cu²⁺ trong dung dịch dựa vào phản ứng tạo phức chất [Cu(NH₃)4(OH₂)2]2+ có màu xanh lam.\n- Làm chất tạo màu, thuốc nhuộm vải do có màu xanh lam đặc trưng. Mỗi phát biểu sau đây đúng hay sai?",
+    "stem": "Xét phức chất [Cu(NH₃)₄(OH₂)₂]²⁺. Nó có một số ứng dụng sau.\n- Xác định sự có mặt hàm lượng cation Cu²⁺ trong dung dịch dựa vào phản ứng tạo phức chất [Cu(NH₃)₄(OH₂)₂]²⁺ có màu xanh lam.\n- Làm chất tạo màu, thuốc nhuộm vải do có màu xanh lam đặc trưng. Mỗi phát biểu sau đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -661,7 +661,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Xét phức chất [Cu(NH₃)4(OH₂)2]2+. Nó có một số ứng dụng sau.\n- Xác định sự có mặt hàm lượng cation Cu²⁺ trong dung dịch dựa vào phản ứng tạo phức chất [Cu(NH₃)4(OH₂)2]2+ có màu xanh lam.\n- Làm chất tạo màu, thuốc nhuộm vải do có màu xanh lam đặc trưng. Mỗi phát biểu sau đây đúng hay sai?",
+    "stem": "Xét phức chất [Cu(NH₃)₄(OH₂)₂]²⁺. Nó có một số ứng dụng sau.\n- Xác định sự có mặt hàm lượng cation Cu²⁺ trong dung dịch dựa vào phản ứng tạo phức chất [Cu(NH₃)₄(OH₂)₂]²⁺ có màu xanh lam.\n- Làm chất tạo màu, thuốc nhuộm vải do có màu xanh lam đặc trưng. Mỗi phát biểu sau đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -702,7 +702,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Xét phức chất [Cu(NH₃)4(OH₂)2]2+. Nó có một số ứng dụng sau.\n- Xác định sự có mặt hàm lượng cation Cu²⁺ trong dung dịch dựa vào phản ứng tạo phức chất [Cu(NH₃)4(OH₂)2]2+ có màu xanh lam.\n- Làm chất tạo màu, thuốc nhuộm vải do có màu xanh lam đặc trưng. Mỗi phát biểu sau đây đúng hay sai?",
+    "stem": "Xét phức chất [Cu(NH₃)₄(OH₂)₂]²⁺. Nó có một số ứng dụng sau.\n- Xác định sự có mặt hàm lượng cation Cu²⁺ trong dung dịch dựa vào phản ứng tạo phức chất [Cu(NH₃)₄(OH₂)₂]²⁺ có màu xanh lam.\n- Làm chất tạo màu, thuốc nhuộm vải do có màu xanh lam đặc trưng. Mỗi phát biểu sau đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -784,11 +784,11 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Có hai thí nghiệm dưới đây. Thí nghiệm 1 ở 0°C: Có một ống nghiệm chứa 1 mL dung dịch copper(II) sulfate 0,5% màu xanh nhạt. Thêm từ từ cho đến hết 2 mL dung dịch hydrochloric acid đặc không màu vào ống nghiệm đó thì thu được dung dịch có màu vàng chanh do có quá trình: acid dac [Cu(OH<sub>2</sub>)6]2+(aq) + 4Cl<sup>−</sup> (aq) [CuCl₄]2-(aq) + 6H<sub>2</sub>O(l) KC = 4,18.105 Thí nghiệm 2 ở 20°C: Có một ống nghiệm chứa 1 mL dung dịch copper(II) sulfate 0,5% màu xanh nhạt. Thêm từ từ cho đến hết 2 mL dung dịch sodium chloride bão hoà không màu vào ống nghiệm đó thì thu được dung dịch có màu xanh nhạt hơn so với ban đầu. Mỗi phát biểu sau đây đúng hay sai?",
+    "stem": "Có hai thí nghiệm dưới đây. Thí nghiệm 1 ở 0°C: Có một ống nghiệm chứa 1 mL dung dịch copper(II) sulfate 0,5% màu xanh nhạt. Thêm từ từ cho đến hết 2 mL dung dịch hydrochloric acid đặc không màu vào ống nghiệm đó thì thu được dung dịch có màu vàng chanh do có quá trình: acid dac [Cu(OH<sub>2</sub>)6]2+(aq) + 4Cl<sup>−</sup> (aq) [CuCl₄]²⁻(aq) + 6H<sub>2</sub>O(l) KC = 4,18.105 Thí nghiệm 2 ở 20°C: Có một ống nghiệm chứa 1 mL dung dịch copper(II) sulfate 0,5% màu xanh nhạt. Thêm từ từ cho đến hết 2 mL dung dịch sodium chloride bão hoà không màu vào ống nghiệm đó thì thu được dung dịch có màu xanh nhạt hơn so với ban đầu. Mỗi phát biểu sau đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
-        "text": "Biểu thức tính hằng số cân bằng của phản ứng ở thí nghiệm 1 là: [[CuCl₄ ]2− (aq)].[H 2O(l )]6 KC = [[Cu (OH 2 )6 ]2+ (aq)].[Cl − (aq)]4",
+        "text": "Biểu thức tính hằng số cân bằng của phản ứng ở thí nghiệm 1 là: [[CuCl₄ ]₂− (aq)].[H 2O(l )]₆ KC = [[Cu (OH 2 )6 ]²⁺ (aq)].[Cl − (aq)]₄",
         "ans": false,
         "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
       },
@@ -825,7 +825,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Khi hoà tan một lượng phèn nhôm - kali vào nước thì có các quá trình cơ bản sau diễn ra: Al<sup>3+</sup>(aq) + 6H<sub>2</sub>O(l) ⎯⎯ → [Al(OH<sub>2</sub>)6]3+(aq) (1) [Al(OH<sub>2</sub>)6]3+(aq) + 3H<sub>2</sub>O(l) [Al(OH)<sub>3</sub>(H<sub>2</sub>O)3](s) + 3H<sub>3</sub>O<sup>+</sup>(aq) (2) Mỗi phát biểu sau đây là đúng hay sai?",
+    "stem": "Khi hoà tan một lượng phèn nhôm - kali vào nước thì có các quá trình cơ bản sau diễn ra: Al<sup>3+</sup>(aq) + 6H<sub>2</sub>O(l) → [Al(OH<sub>2</sub>)6]3+(aq) (1) [Al(OH<sub>2</sub>)6]3+(aq) + 3H<sub>2</sub>O(l) [Al(OH)<sub>3</sub>(H<sub>2</sub>O)3](s) + 3H<sub>3</sub>O<sup>+</sup>(aq) (2) Mỗi phát biểu sau đây là đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -866,7 +866,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Cho các quá trình tạo phức chất bát diện sau: Fe<sup>3+</sup>(aq) + 6H<sub>2</sub>O(l) ⎯⎯ → [Fe(OH<sub>2</sub>)6]3+(aq) [Fe(OH<sub>2</sub>)6]3+(aq) + SCN⁻ (aq) (I) [Fe(OH<sub>2</sub>)5(SCN)]2+(aq) + H<sub>2</sub>O(l); KC=1,4.102 (II) [Fe(OH<sub>2</sub>)6]3+(aq) + F⁻(l) [Fe(OH<sub>2</sub>)5F]2+ (aq) + H<sub>2</sub>O(l); KC = 2,0.105 (III) Biết dung dịch [Fe(OH<sub>2</sub>)6]3+ màu vàng nâu, dung dịch [Fe(OH<sub>2</sub>)5(SCN)]2+ có màu đỏ, dung dịch [Fe(OH<sub>2</sub>)5F]2+ và các anion SCN⁻, F⁻ đều không có màu. Mỗi phát biểu sau đây đúng hay sai?",
+    "stem": "Cho các quá trình tạo phức chất bát diện sau: Fe<sup>3+</sup>(aq) + 6H<sub>2</sub>O(l) → [Fe(OH<sub>2</sub>)6]3+(aq) [Fe(OH<sub>2</sub>)6]3+(aq) + SCN⁻ (aq) (I) [Fe(OH<sub>2</sub>)5(SCN)]2+(aq) + H<sub>2</sub>O(l); KC=1,4.102 (II) [Fe(OH<sub>2</sub>)6]3+(aq) + F⁻(l) [Fe(OH<sub>2</sub>)5F]2+ (aq) + H<sub>2</sub>O(l); KC = 2,0.105 (III) Biết dung dịch [Fe(OH<sub>2</sub>)6]3+ màu vàng nâu, dung dịch [Fe(OH<sub>2</sub>)5(SCN)]2+ có màu đỏ, dung dịch [Fe(OH<sub>2</sub>)5F]2+ và các anion SCN⁻, F⁻ đều không có màu. Mỗi phát biểu sau đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -876,7 +876,7 @@
       },
       {
         "label": "b",
-        "text": "So với anion F⁻, anion SCN⁻ dễ thay thế phối tử H<sub>2</sub>O trong [Fe(OH)₆]3+ hơn.",
+        "text": "So với anion F⁻, anion SCN⁻ dễ thay thế phối tử H<sub>2</sub>O trong [Fe(OH)₆]³⁺ hơn.",
         "ans": false,
         "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
       },
@@ -1071,7 +1071,7 @@
     "type": "tf",
     "grade": "12",
     "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
-    "stem": "Có 4 lọ hóa chất mất nhãn, mỗi lọ đựng dung dịch của một trong các phức chất sau: [Ag(NH<sub>3</sub>)2]+, [CuCl₄]2-, [Fe(H<sub>2</sub>O)6]2+, [Cu(NH<sub>3</sub>)4(H<sub>2</sub>O)2]2+. Mỗi phát biểu dưới đây đúng hay sai?",
+    "stem": "Có 4 lọ hóa chất mất nhãn, mỗi lọ đựng dung dịch của một trong các phức chất sau: [Ag(NH<sub>3</sub>)2]+, [CuCl₄]²⁻, [Fe(H<sub>2</sub>O)6]2+, [Cu(NH<sub>3</sub>)4(H<sub>2</sub>O)2]2+. Mỗi phát biểu dưới đây đúng hay sai?",
     "statements": [
       {
         "label": "a",
@@ -1093,7 +1093,7 @@
       },
       {
         "label": "d",
-        "text": "Lọ có màu xanh nhạt đựng phức chất [CuCl₄]2-.",
+        "text": "Lọ có màu xanh nhạt đựng phức chất [CuCl₄]²⁻.",
         "ans": false,
         "trap": "Kiểm tra kỹ số oxi hóa, điện tích phức chất và điều kiện cân bằng."
       }
