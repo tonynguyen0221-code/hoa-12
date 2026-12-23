@@ -145,7 +145,7 @@
     "hints": [
       "Kiểm tra phản ứng ở anode nóng chảy (2Cl⁻ → Cl₂ + 2e), khí trơ bảo vệ Mg (Mg tác dụng được với N₂ ở nhiệt độ cao!), và tính m(Mg)."
     ],
-    "solution": "• (a) Đúng.\n• (b) Sai: điện phân muối khan nóng chảy nên ở anode là 2Cl⁻ → Cl₂ + 2e.\n• (c) Sai: ở nhiệt độ cao Mg phản ứng trực tiếp với N₂ (3Mg + N₂ → Mg₃N₂), không dùng N₂ làm khí trơ (phải dùng Ar/He hoặc khí bảo vệ không phản ứng với Mg).\n• (d) Đúng: theo sơ đồ, Mg lỏng nổi lên trên lớp muối nóng chảy.\n• (e) Đúng: M(KCl.MgCl₂·6H₂O) = 277,5 ⇒ m(Mg) = (10⁰⁰ × 0,43 / 277,5) × 24 × 0,75 = 27,89 kg ≈ 27,9 kg.\n⇒ Có 3 phát biểu đúng (a, d, e). Chọn B.",
+    "solution": "• (a) Đúng.\n• (b) Sai: điện phân muối khan nóng chảy nên ở anode là 2Cl⁻ → Cl₂ + 2e.\n• (c) Sai: ở nhiệt độ cao Mg phản ứng trực tiếp với N₂ (3Mg + N₂ → Mg₃N₂), không dùng N₂ làm khí trơ (phải dùng Ar/He hoặc khí bảo vệ không phản ứng với Mg).\n• (d) Đúng: theo sơ đồ, Mg lỏng nổi lên trên lớp muối nóng chảy.\n• (e) Đúng: M(KCl.MgCl₂·6H₂O) = 277,5 ⇒ m(Mg) = (1000 × 0,43 / 277,5) × 24 × 0,75 = 27,89 kg ≈ 27,9 kg.\n⇒ Có 3 phát biểu đúng (a, d, e). Chọn B.",
     "image": "images/hsg_bn_q7.webp"
   },
   {
@@ -1019,7 +1019,7 @@
     "hints": [
       "Cân bằng điện tích giai đoạn 1 để tìm đúng hệ số HCO₃⁻, rồi cộng 2 giai đoạn lại."
     ],
-    "solution": "Cân bằng:\n• GĐ1: NH₄⁺ + 1,5O₂ + 2HCO₃⁻ → NO₂⁻ + 2CO₂ + 3H₂O\n• GĐ2: NH₄⁺ + NO₂⁻ → N₂ + 2H₂O\nCộng 2 giai đoạn: 2NH₄⁺ + 1,5O₂ + 2HCO₃⁻ → N₂ + 2CO₂ + 5H₂O ⇒ n(HCO₃⁻ phản ứng) = n(NH₄⁺ cần xử lí).\nKhối lượng NH₄⁺ cần xử lí trong 750 m³ (750000 L): m = (192 - 5) × 750 = 140250 g ⇒ n(NH₄⁺) = 140250 / 18 = 7791,67 mol.\nDùng NaHCO₃ dư 10% ⇒ m(NaHCO₃) = 7791,67 × 84 × 1,10 / 10⁰⁰ = 719,95 kg ≈ 720 kg."
+    "solution": "Cân bằng:\n• GĐ1: NH₄⁺ + 1,5O₂ + 2HCO₃⁻ → NO₂⁻ + 2CO₂ + 3H₂O\n• GĐ2: NH₄⁺ + NO₂⁻ → N₂ + 2H₂O\nCộng 2 giai đoạn: 2NH₄⁺ + 1,5O₂ + 2HCO₃⁻ → N₂ + 2CO₂ + 5H₂O ⇒ n(HCO₃⁻ phản ứng) = n(NH₄⁺ cần xử lí).\nKhối lượng NH₄⁺ cần xử lí trong 750 m³ (750000 L): m = (192 - 5) × 750 = 140250 g ⇒ n(NH₄⁺) = 140250 / 18 = 7791,67 mol.\nDùng NaHCO₃ dư 10% ⇒ m(NaHCO₃) = 7791,67 × 84 × 1,10 / 1000 = 719,95 kg ≈ 720 kg."
   },
   {
     "id": "hsg-bn26-42",
@@ -1060,7 +1060,7 @@
     "hints": [
       "Tính chỉ số acid = n(NaOH) × 56·10⁰⁰ / m(dầu ăn)."
     ],
-    "solution": "• n(acid béo) = n(NaOH) = 0,0022 × 0,05 = 1,1×10⁻⁴ mol.\n• Chỉ số acid = (1,1×10⁻⁴ × 56·10⁰⁰) / 1,5 = 4,11 (nếu nhầm M = 40 của NaOH mới ra 2,93) ⇒ (1) Sai.\n• (2) Sai: 4,11 > 2 nên không phù hợp làm thực phẩm.\n• (3) Sai: NaCl không trung hòa được acid béo.\n• (4) Sai: ethanol điều chế bằng lên men tinh bột/đường, không lên men dầu ăn.\n⇒ Cả 4 phát biểu đều không đúng: 1234."
+    "solution": "• n(acid béo) = n(NaOH) = 0,0022 × 0,05 = 1,1×10⁻⁴ mol.\n• Chỉ số acid = (1,1×10⁻⁴ × 56·1000) / 1,5 = 4,11 (nếu nhầm M = 40 của NaOH mới ra 2,93) ⇒ (1) Sai.\n• (2) Sai: 4,11 > 2 nên không phù hợp làm thực phẩm.\n• (3) Sai: NaCl không trung hòa được acid béo.\n• (4) Sai: ethanol điều chế bằng lên men tinh bột/đường, không lên men dầu ăn.\n⇒ Cả 4 phát biểu đều không đúng: 1234."
   },
   {
     "id": "hsg-bn26-44",

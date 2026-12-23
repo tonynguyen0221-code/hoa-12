@@ -418,7 +418,7 @@
     "hints": [
       "Tính m(C) bằng bảo toàn O: 900 kg Al ↔ 50 kmol O = 0,4x + 1,2x ⇒ x = 31,25 kmol C = 375 kg."
     ],
-    "solution": "• a) Đúng.\n• b) Sai: Y (lớp dưới) là Al nóng chảy, X (lớp trên) là Al₂O₃/cryolite nóng chảy.\n• c) Đúng: n(Al) = 900/27 = 100/3 kmol ⇒ n(O trong Al₂O₃) = 50 kmol. Gọi n(C cháy) = x ⇒ 0,4x + 2×0,6x = 50 ⇒ x = 31,25 kmol ⇒ m(C) = 375 kg.\n• d) Sai: V(Al) = 10⁰⁰⁰ × 2 × 25 × 500 × 10⁻⁴ = 25000 cm³ ⇒ m(Al) = 67,5 kg = 0,0675 tấn ⇒ m(bauxite) = (0,0675 × 102 / 54) / (0,80 × 0,6375) = 0,25 tấn.",
+    "solution": "• a) Đúng.\n• b) Sai: Y (lớp dưới) là Al nóng chảy, X (lớp trên) là Al₂O₃/cryolite nóng chảy.\n• c) Đúng: n(Al) = 900/27 = 100/3 kmol ⇒ n(O trong Al₂O₃) = 50 kmol. Gọi n(C cháy) = x ⇒ 0,4x + 2×0,6x = 50 ⇒ x = 31,25 kmol ⇒ m(C) = 375 kg.\n• d) Sai: V(Al) = 1000⁰ × 2 × 25 × 500 × 10⁻⁴ = 25000 cm³ ⇒ m(Al) = 67,5 kg = 0,0675 tấn ⇒ m(bauxite) = (0,0675 × 102 / 54) / (0,80 × 0,6375) = 0,25 tấn.",
     "image": "images/b12_th28_tf1.webp"
   },
   {
@@ -583,7 +583,7 @@
     "hints": [
       "M(mắt xích) = 132 + 104 - 36 = 200 ⇒ m(acid) = (10⁰⁰ / 200) × 132 / 0,80."
     ],
-    "solution": "Hai monomer là HOOC-(CH₂)₃-COOH (M = 132) và HO-CH₂-C(CH₃)₂-CH₂-OH (M = 104).\nM(mắt xích X) = 132 + 104 - 2×18 = 200.\nKhối lượng monomer có M lớn hơn (132): m = (10⁰⁰ / 200) × 132 / 0,80 = 825 kg.",
+    "solution": "Hai monomer là HOOC-(CH₂)₃-COOH (M = 132) và HO-CH₂-C(CH₃)₂-CH₂-OH (M = 104).\nM(mắt xích X) = 132 + 104 - 2×18 = 200.\nKhối lượng monomer có M lớn hơn (132): m = (1000 / 200) × 132 / 0,80 = 825 kg.",
     "image": "images/b12_th28_sa2.webp"
   },
   {

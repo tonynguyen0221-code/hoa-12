@@ -389,7 +389,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
-    "stem": "Trong công nghiệp, sodium hydrogencarbonate (baking soda) và sodium carbonate (soda) được sản xuất bằng phương pháp Solvay theo sơ đồ sau:\nTrong quá trình Solvay xảy ra các phương trình hoá học sau:\n(1) CaCO₃ (s) Trang 3 ⎯ ot→ CaO (s) + CO₂ (g)\n(2) NaCl (aq) + NH₃ (aq) + CO₂ (aq) + H₂O (l) ⇌ NaHCO₃ (s) + NH₄Cl (aq)\n(3) 2NaHCO₃ (s) ⎯ ot→ Na₂CO₃ (s) + CO₂ (g) + H₂O (g)\n(4) 2NH₄Cl (aq) + CaO (s) → 2NH₃ (g) + CaCl₂ (aq) + H₂O (l) Cho các phát biểu về quy trình sản xuất bằng phương pháp Solvay:",
+    "stem": "Trong công nghiệp, sodium hydrogencarbonate (baking soda) và sodium carbonate (soda) được sản xuất bằng phương pháp Solvay theo sơ đồ sau:\nTrong quá trình Solvay xảy ra các phương trình hoá học sau:\n(1) CaCO₃ (s) —(t°)→ CaO (s) + CO₂ (g)\n(2) NaCl (aq) + NH₃ (aq) + CO₂ (aq) + H₂O (l) ⇌ NaHCO₃ (s) + NH₄Cl (aq)\n(3) 2NaHCO₃ (s) —(t°)→ Na₂CO₃ (s) + CO₂ (g) + H₂O (g)\n(4) 2NH₄Cl (aq) + CaO (s) → 2NH₃ (g) + CaCl₂ (aq) + H₂O (l) Cho các phát biểu về quy trình sản xuất bằng phương pháp Solvay:",
     "statements": [
       {
         "label": "a",
@@ -571,7 +571,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
-    "stem": "Trong công nghiệp, sản xuất nước Javel xảy ra qua hai giai đoạn chính sau:\n- Giai đoạn 1: điện phân dung dịch NaCl bão hòa không có màng ngăn điện cực:\n2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + Cl₂(g)\n- Giai đoạn 2: khí Cl₂ phản ứng với dung dịch NaOH tạo ra nước Javel:\nCl₂(g) + 2NaOH(aq) → NaCl(aq) + NaClO(aq) + H₂O(l) Một loại nước Javel (có khối lượng riêng 1,15 g/cm³) được bán trên thị trường với chai dung tích 1,0 L có nồng độ NaClO, NaCl và NaOH lần lượt là 10%; 8% và 0,8%. Để sản xuất 10⁰⁰ chai nước Javel ở trên cần bao nhiêu kg dung dịch NaCl 18,5% (làm tròn kết đến hàng đơn vị)? Trang 4",
+    "stem": "Trong công nghiệp, sản xuất nước Javel xảy ra qua hai giai đoạn chính sau:\n- Giai đoạn 1: điện phân dung dịch NaCl bão hòa không có màng ngăn điện cực:\n2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + Cl₂(g)\n- Giai đoạn 2: khí Cl₂ phản ứng với dung dịch NaOH tạo ra nước Javel:\nCl₂(g) + 2NaOH(aq) → NaCl(aq) + NaClO(aq) + H₂O(l) Một loại nước Javel (có khối lượng riêng 1,15 g/cm³) được bán trên thị trường với chai dung tích 1,0 L có nồng độ NaClO, NaCl và NaOH lần lượt là 10%; 8% và 0,8%. Để sản xuất 1000 chai nước Javel ở trên cần bao nhiêu kg dung dịch NaCl 18,5% (làm tròn kết đến hàng đơn vị)? Trang 4",
     "answer": "1058",
     "tolerance": 1,
     "unit": "kg",
@@ -581,7 +581,7 @@
     "hints": [
       "m(10⁰⁰ chai) = 1150 kg ⇒ n(NaCl ban đầu) = n(NaClO) + n(NaCl dư) + n(NaOH dư)."
     ],
-    "solution": "m(10⁰⁰ chai) = 10⁰⁰ × 1,0 × 1,15 = 1150 kg.\nTheo bảo toàn Na: n(NaCl ban đầu) = 1150×0,10/⁷⁴,5 + 1150×0,08/58,5 + 1150×0,008/40 = 1,5436 + 1,5726 + 0,2300 = 3,3463 kmol.\nm(dd NaCl 18,5%) = 3,3463 × 58,5 / 0,185 = 10⁵⁸,15 ≈ 10⁵⁸ kg."
+    "solution": "m(1000 chai) = 1000 × 1,0 × 1,15 = 1150 kg.\nTheo bảo toàn Na: n(NaCl ban đầu) = 1150×0,10/⁷⁴,5 + 1150×0,08/58,5 + 1150×0,008/40 = 1,5436 + 1,5726 + 0,2300 = 3,3463 kmol.\nm(dd NaCl 18,5%) = 3,3463 × 58,5 / 0,185 = 10⁵⁸,15 ≈ 10⁵⁸ kg."
   },
   {
     "id": "b12-th24-25",
@@ -612,7 +612,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
-    "stem": "Cho thế điện cực chuẩn của các cặp oxi hoá - khử như bảng sau:\nCặp oxi hóa – khử Cu²⁺/Cu Ni²⁺/Ni Zn²⁺/Zn Fe²⁺/Fe Mg²⁺/Mg Fe³⁺/Fe²⁺ Ag⁺/Ag Thế điện cực chuẩn (V) 0,340 –0,26 –0,762 –0,440 –2,356 0,771 0,799 Trong số các kim loại: Fe, Ni, Cu, Mg, Ag và Zn, ở điều kiện chuẩn có bao nhiêu kim loại tác dụng được với dung dịch Fe(NO₃)₃?",
+    "stem": "Cho thế điện cực chuẩn của các cặp oxi hoá - khử như bảng sau:\n| Cặp oxi hóa – khử | Cu²⁺/Cu | Ni²⁺/Ni | Zn²⁺/Zn | Fe²⁺/Fe | Mg²⁺/Mg | Fe³⁺/Fe²⁺ | Ag⁺/Ag |\n| E° (V) | 0,340 | –0,26 | –0,762 | –0,440 | –2,356 | 0,771 | 0,799 |\n Trong số các kim loại: Fe, Ni, Cu, Mg, Ag và Zn, ở điều kiện chuẩn có bao nhiêu kim loại tác dụng được với dung dịch Fe(NO₃)₃?",
     "answer": "5",
     "tolerance": 0,
     "unit": "",

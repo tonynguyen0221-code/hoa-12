@@ -557,7 +557,7 @@
     "hints": [
       "Kiểm tra lại nồng độ giấm ăn (2%–5%) và tính kỹ hiệu suất lên men 250 L cồn 12°."
     ],
-    "solution": "<div class=\"eq-box\">n(C<sub>2</sub>H<sub>5</sub>OH) = (250 × 0,12·10⁰⁰ × 0,80) / 46 = 521,74 mol<br>Lấy m<sub>dd</sub> ≈ 250 kg: n(CH<sub>3</sub>COOH) = (250 000 × 5,04%) / 60 = 210 mol ⇒ H = <strong>40,25%</strong><br>(Nếu lấy m<sub>dd</sub> = 220 + 24 = 244 kg ⇒ H = <strong>39,28%</strong>)</div>Đáp án: <strong>a) Đ — b) Đ — c) S — d) S</strong>."
+    "solution": "<div class=\"eq-box\">n(C<sub>2</sub>H<sub>5</sub>OH) = (250 × 0,12·1000 × 0,80) / 46 = 521,74 mol<br>Lấy m<sub>dd</sub> ≈ 250 kg: n(CH<sub>3</sub>COOH) = (250 000 × 5,04%) / 60 = 210 mol ⇒ H = <strong>40,25%</strong><br>(Nếu lấy m<sub>dd</sub> = 220 + 24 = 244 kg ⇒ H = <strong>39,28%</strong>)</div>Đáp án: <strong>a) Đ — b) Đ — c) S — d) S</strong>."
   },
   {
     "id": "lt2_p3c1",
@@ -658,6 +658,6 @@
     "hints": [
       "Dùng bảo toàn khối lượng cho quá trình thủy phân E thành glycerol và acid béo: m<sub>E</sub> + m<sub>H₂O</sub> = m<sub>acid béo</sub> + m<sub>glycerol</sub>."
     ],
-    "solution": "<div class=\"eq-box\">n<sub>KOH(tổng)</sub> = 100 × 173,6 / (10⁰⁰ × 56) = 0,31 mol<br>n<sub>KOH(acid tự do)</sub> = 100 × 5,6 / (10⁰⁰ × 56) = 0,01 mol<br>⇒ n<sub>KOH(xà phòng hóa TG)</sub> = 0,31 − 0,01 = 0,30 mol<br>⇒ n<sub>TG</sub> = 0,30 / 3 = 0,10 mol; n<sub>H₂O(thủy phân)</sub> = 0,30 mol</div>Bảo toàn khối lượng khi thủy phân 100 g E:<div class=\"eq-box\">m<sub>omega-3</sub> = 100 + 0,30 × 18 − 0,10 × 92 = <strong>96,2 g</strong></div>"
+    "solution": "<div class=\"eq-box\">n<sub>KOH(tổng)</sub> = 100 × 173,6 / (1000 × 56) = 0,31 mol<br>n<sub>KOH(acid tự do)</sub> = 100 × 5,6 / (1000 × 56) = 0,01 mol<br>⇒ n<sub>KOH(xà phòng hóa TG)</sub> = 0,31 − 0,01 = 0,30 mol<br>⇒ n<sub>TG</sub> = 0,30 / 3 = 0,10 mol; n<sub>H₂O(thủy phân)</sub> = 0,30 mol</div>Bảo toàn khối lượng khi thủy phân 100 g E:<div class=\"eq-box\">m<sub>omega-3</sub> = 100 + 0,30 × 18 − 0,10 × 92 = <strong>96,2 g</strong></div>"
   }
 ]

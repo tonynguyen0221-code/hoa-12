@@ -50,7 +50,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Cho giá trị nhiệt độ sôi của các hydrogen halide trong bảng sau:\nChất X Y Z T\nNhiệt độ sôi (°C) -66,7 19,5 -84,9 -35,8\nChất X là",
+    "stem": "Cho giá trị nhiệt độ sôi của các hydrogen halide trong bảng sau:\n| Chất | X | Y | Z | T |\n| Nhiệt độ sôi (°C) | -66,7 | 19,5 | -84,9 | -35,8 |\n\nChất X là",
     "options": [
       "A. HI.",
       "B. HF.",
@@ -506,7 +506,7 @@
     "hints": [
       "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
     ],
-    "solution": "<p><b>a) Sai</b> (thu nhiệt Δ H > 0). <b>b) Sai</b> (CO₂ không gây phú dưỡng). <b>c) Đúng:</b> mCₐCO_₃ = 350× 100/56 = 625 tấn \\Rightarrow mₜₕₐₙ = \\dfrac625× 180027000× 0,5 = 83,33 tấn/ngày. <b>d) Sai:</b> nSO_₂ ₍₃₀ ₙgày₎ = \\dfrac30× 83,33· 10⁶× 0,0132× 0,8× 0,016 = 10⁰⁰⁰ mol \\Rightarrow Vₘưₐ = 10⁹ L = 10⁶ m³ \\Rightarrow h = \\dfrac10⁶40· 10⁶ m = 25,0 mm.</p>"
+    "solution": "<p><b>a) Sai</b> (thu nhiệt Δ H > 0). <b>b) Sai</b> (CO₂ không gây phú dưỡng). <b>c) Đúng:</b> mCₐCO_₃ = 350× 100/56 = 625 tấn \\Rightarrow mₜₕₐₙ = \\dfrac625× 180027000× 0,5 = 83,33 tấn/ngày. <b>d) Sai:</b> nSO_₂ ₍₃₀ ₙgày₎ = \\dfrac30× 83,33· 10⁶× 0,0132× 0,8× 0,016 = 1000⁰ mol \\Rightarrow Vₘưₐ = 10⁹ L = 10⁶ m³ \\Rightarrow h = \\dfrac10⁶40· 10⁶ m = 25,0 mm.</p>"
   },
   {
     "id": "nb-tf03",
@@ -546,7 +546,7 @@
     "hints": [
       "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
     ],
-    "solution": "<p><b>a) Đúng:</b> acetic acid, propanoic acid (đơn chức) và lactic acid CH₃CH(OH)COOH (tạp chức). <b>b) Sai</b> (tên thay thế là propanoic acid). <b>c) Sai</b> (vi sinh vật/enzyme bị ức chế/biến tính ở nhiệt độ cao). <b>d) Đúng:</b> V = \\dfrac43× 3,14× 0,25³ = 0,06542 cm³ \\Rightarrow nCO_₂ = 2,6388· 10⁻⁶ mol \\Rightarrow mₗₐcₜₒₛₑ = \\dfrac34× \\dfrac2,6388· 10⁻⁶0,9× 342·10⁰⁰ = 0,752 mg ≈ 0,75 mg.</p>",
+    "solution": "<p><b>a) Đúng:</b> acetic acid, propanoic acid (đơn chức) và lactic acid CH₃CH(OH)COOH (tạp chức). <b>b) Sai</b> (tên thay thế là propanoic acid). <b>c) Sai</b> (vi sinh vật/enzyme bị ức chế/biến tính ở nhiệt độ cao). <b>d) Đúng:</b> V = \\dfrac43× 3,14× 0,25³ = 0,06542 cm³ \\Rightarrow nCO_₂ = 2,6388· 10⁻⁶ mol \\Rightarrow mₗₐcₜₒₛₑ = \\dfrac34× \\dfrac2,6388· 10⁻⁶0,9× 342·1000 = 0,752 mg ≈ 0,75 mg.</p>",
     "image": "images/hsg_nb_tf3.webp"
   },
   {
@@ -557,7 +557,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề HSG Môn Hóa Ninh Bình 2025-2026",
-    "stem": "Một nhóm học sinh tiến hành thí nghiệm đo pH để so sánh tính base của một số amine và ammonia trong dung môi nước với giả thuyết “Khi tăng số lượng carbon trong phân tử amine thì tính base của amine tăng làm cho\npH của dung dịch tăng”. Nhóm học sinh tiến hành như sau:\n• Bước 1: Chuẩn bị các cốc chứa dung dịch có nồng độ 0,1M của các chất NH₃, CH₃NH₂, CH₃CH₂NH₂, (CH₃)₂NH và CH₃CH₂CH₂NH₂ đều ở 25°C.\n• Bước 2: Dùng thiết bị đo pH để đo giá trị pH của các dung dịch.\n• Bước 3: Ghi kết quả đo được ở bảng sau:\nDung dịch NH₃ CH₃NH₂ CH₃CH₂NH₂ CH₃CH₂CH₂NH₂ (CH₃)₂NH Giá trị pH 11,1 11,3 11,4 11,5 11,7",
+    "stem": "Một nhóm học sinh tiến hành thí nghiệm đo pH để so sánh tính base của một số amine và ammonia trong dung môi nước với giả thuyết “Khi tăng số lượng carbon trong phân tử amine thì tính base của amine tăng làm cho\npH của dung dịch tăng”. Nhóm học sinh tiến hành như sau:\n• Bước 1: Chuẩn bị các cốc chứa dung dịch có nồng độ 0,1M của các chất NH₃, CH₃NH₂, CH₃CH₂NH₂, (CH₃)₂NH và CH₃CH₂CH₂NH₂ đều ở 25°C.\n• Bước 2: Dùng thiết bị đo pH để đo giá trị pH của các dung dịch.\n• Bước 3: Ghi kết quả đo được ở bảng sau:\n| Dung dịch | NH₃ | CH₃NH₂ | CH₃CH₂NH₂ | CH₃CH₂CH₂NH₂ | (CH₃)₂NH |\n| Giá trị pH | 11,1 | 11,3 | 11,4 | 11,5 | 11,7 |\n",
     "statements": [
       {
         "label": "a",

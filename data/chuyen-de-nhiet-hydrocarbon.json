@@ -86,7 +86,7 @@
       "Q<sub>thu</sub> = 10⁰⁰ × 4,2 × 75 = 315 000 J = 315 kJ.",
       "M<sub>tb</sub> = 0,4·44 + 0,6·58 = 52,4 g/mol; Q<sub>tb</sub> = 2596,4 kJ/mol."
     ],
-    "solution": "Q<sub>thu</sub> = 10⁰⁰ × 4,2 × (100 − 25) = 315 kJ.<br/>Q<sub>đốt</sub> = 315 / 0,6 = 525 kJ.<br/>Nhiệt tỏa tb: 0,4×2216 + 0,6×2850 = 2596,4 kJ/mol.<br/>n<sub>gas</sub> = 525 / 2596,4 = 0,2022 mol ⇒ m = 0,2022 × 52,4 = <b>10,6 g</b>.",
+    "solution": "Q<sub>thu</sub> = 1000 × 4,2 × (100 − 25) = 315 kJ.<br/>Q<sub>đốt</sub> = 315 / 0,6 = 525 kJ.<br/>Nhiệt tỏa tb: 0,4×2216 + 0,6×2850 = 2596,4 kJ/mol.<br/>n<sub>gas</sub> = 525 / 2596,4 = 0,2022 mol ⇒ m = 0,2022 × 52,4 = <b>10,6 g</b>.",
     "source": "Bình gas, đun sôi nước"
   },
   {
@@ -192,7 +192,7 @@
       "M<sub>tb</sub> = (3·44 + 4·58)/7 = 52 g/mol.",
       "Q<sub>tb</sub> = (3·2220 + 4·2850)/7 = 2580 kJ/mol."
     ],
-    "solution": "Q<sub>thu</sub> = 10⁰⁰ × 4,18 × 75 = 313,5 kJ ⇒ Q<sub>đốt</sub> = 391,875 kJ.<br/>n = 391,875 / 2580 = 0,1519 mol ⇒ m = 0,1519 × 52 = <b>7,9 g</b>.",
+    "solution": "Q<sub>thu</sub> = 1000 × 4,18 × 75 = 313,5 kJ ⇒ Q<sub>đốt</sub> = 391,875 kJ.<br/>n = 391,875 / 2580 = 0,1519 mol ⇒ m = 0,1519 × 52 = <b>7,9 g</b>.",
     "source": "Bình gas, đun sôi nước"
   },
   {
@@ -294,7 +294,7 @@
     "hints": [
       "Q<sub>1 mol X</sub> = 0,85×880 + 0,10×1560 = 904 kJ/mol."
     ],
-    "solution": "Q<sub>thu</sub> = 10 000 × 4,2 × 80 / 10⁰⁰ = 3360 kJ ⇒ Q<sub>đốt</sub> = 4200 kJ.<br/>n<sub>X</sub> = 4200 / 904 = 4,646 mol ⇒ V = 4,646 × 24,79 = <b>115,2 lít</b>.",
+    "solution": "Q<sub>thu</sub> = 10 000 × 4,2 × 80 / 1000 = 3360 kJ ⇒ Q<sub>đốt</sub> = 4200 kJ.<br/>n<sub>X</sub> = 4200 / 904 = 4,646 mol ⇒ V = 4,646 × 24,79 = <b>115,2 lít</b>.",
     "source": "Bình gas, đun sôi nước"
   },
   {
@@ -578,7 +578,7 @@
       "ΔH<sub>1</sub> = +164,7 kJ; ΔH<sub>2</sub> = −802,5 kJ.",
       "n(H<sub>2</sub>) = 180 000 mol ⇒ n(CH<sub>4</sub>)<sub>1</sub> = 45 000 mol."
     ],
-    "solution": "ΔH<sub>1</sub> = −393,5 − (−74,6 − 483,6) = +164,7 kJ; ΔH<sub>2</sub> = −393,5 − 483,6 + 74,6 = −802,5 kJ.<br/>n(CH<sub>4</sub>)<sub>1</sub> = 45 000 mol ⇒ Q<sub>cần</sub> = 45 000 × 164,7 = 7,4115×10<sup>6</sup> kJ.<br/>n(CH<sub>4</sub>)<sub>2</sub> = Q<sub>cần</sub> / (0,8 × 802,5) = 11 544 mol ⇒ Σn(CH<sub>4</sub>) = 56 544 mol.<br/>m = 56 544 × 16 / 10<sup>6</sup> = <b>0,905 tấn</b> (1 đúng); V(CO<sub>2</sub>) = 56 544 × 24,79 / 10⁰⁰ = <b>1402 m<sup>3</sup></b> (2 đúng); (3) đúng; (4) đúng.<br/>Đáp số: <b>1234</b>.",
+    "solution": "ΔH<sub>1</sub> = −393,5 − (−74,6 − 483,6) = +164,7 kJ; ΔH<sub>2</sub> = −393,5 − 483,6 + 74,6 = −802,5 kJ.<br/>n(CH<sub>4</sub>)<sub>1</sub> = 45 000 mol ⇒ Q<sub>cần</sub> = 45 000 × 164,7 = 7,4115×10<sup>6</sup> kJ.<br/>n(CH<sub>4</sub>)<sub>2</sub> = Q<sub>cần</sub> / (0,8 × 802,5) = 11 544 mol ⇒ Σn(CH<sub>4</sub>) = 56 544 mol.<br/>m = 56 544 × 16 / 10<sup>6</sup> = <b>0,905 tấn</b> (1 đúng); V(CO<sub>2</sub>) = 56 544 × 24,79 / 1000 = <b>1402 m<sup>3</sup></b> (2 đúng); (3) đúng; (4) đúng.<br/>Đáp số: <b>1234</b>.",
     "source": "Ảnh đề chụp (Câu 5)"
   },
   {
@@ -730,7 +730,7 @@
       "Q<sub>nước</sub> = m·c·ΔT = 2500 × 4,18 × 75 J.",
       "Q<sub>đốt</sub> = Q<sub>nước</sub> / 0,60 ⇒ tính n và m butane (M = 58)."
     ],
-    "solution": "Q<sub>nước</sub> = 2500 × 4,18 × 75 / 10⁰⁰ = 783,75 kJ.<br/>n(C<sub>4</sub>H<sub>10</sub>) = (783,75 / 0,60) / 2850 = 0,4583 mol.<br/>m = 0,4583 × 58 ≈ <strong>26,58 g</strong> (C)."
+    "solution": "Q<sub>nước</sub> = 2500 × 4,18 × 75 / 1000 = 783,75 kJ.<br/>n(C<sub>4</sub>H<sub>10</sub>) = (783,75 / 0,60) / 2850 = 0,4583 mol.<br/>m = 0,4583 × 58 ≈ <strong>26,58 g</strong> (C)."
   },
   {
     "id": "hc_12",
@@ -818,7 +818,7 @@
       "n(H<sub>2</sub>O) = 2000 / 18 ≈ 111,11 mol.",
       "Q<sub>đốt</sub> = Q<sub>nước</sub> / 0,80 ⇒ m(CH<sub>4</sub>) ⇒ V."
     ],
-    "solution": "Q<sub>nước</sub> = (2000/18) × 75,4 × 75 / 10⁰⁰ = 628,33 kJ.<br/>m(CH<sub>4</sub>) = (628,33 / 0,80) / 55,6475 = 14,114 g.<br/>V = (14,114 / 16) × 24,79 ≈ <strong>21,87 L (gần nhất 21,8 L)</strong> (A)."
+    "solution": "Q<sub>nước</sub> = (2000/18) × 75,4 × 75 / 1000 = 628,33 kJ.<br/>m(CH<sub>4</sub>) = (628,33 / 0,80) / 55,6475 = 14,114 g.<br/>V = (14,114 / 16) × 24,79 ≈ <strong>21,87 L (gần nhất 21,8 L)</strong> (A)."
   },
   {
     "id": "hc_18",

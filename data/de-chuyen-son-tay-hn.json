@@ -359,7 +359,7 @@
     "hints": [
       "Đổi 152 mg/dL = 1520 mg/L = 1,52 g/L; chia M(glucose) = 180 để ra mmol/L."
     ],
-    "solution": "152 mg/dL = (1,52 / 180) × 10⁰⁰ = <strong>8,44 mmol/L</strong> &gt; 7,2 mmol/L (<strong>cao hơn</strong> bình thường ⇒ (b) sai). Có <strong>3</strong> nhận định đúng: <strong>(a), (c), (d)</strong> (<strong>D</strong>)."
+    "solution": "152 mg/dL = (1,52 / 180) × 1000 = <strong>8,44 mmol/L</strong> &gt; 7,2 mmol/L (<strong>cao hơn</strong> bình thường ⇒ (b) sai). Có <strong>3</strong> nhận định đúng: <strong>(a), (c), (d)</strong> (<strong>D</strong>)."
   },
   {
     "id": "st_p1c15",
@@ -484,7 +484,7 @@
     "hints": [
       "M(X) = 283 + 281 + 277 + 41 = 882; M(stearic acid) = 284."
     ],
-    "solution": "<div class=\"eq-box\">n<sub>KOH</sub> / 1 g = (3 × 0,9702 / 882) + (0,0142 / 284) = 0,00330 + 0,00005 = 0,00335 mol<br>CSXPH = 0,00335 × 56·10⁰⁰ = <strong>187,6 mg KOH/g</strong></div>Đáp án: <strong>a) S — b) S — c) S — d) Đ</strong>."
+    "solution": "<div class=\"eq-box\">n<sub>KOH</sub> / 1 g = (3 × 0,9702 / 882) + (0,0142 / 284) = 0,00330 + 0,00005 = 0,00335 mol<br>CSXPH = 0,00335 × 56·1000 = <strong>187,6 mg KOH/g</strong></div>Đáp án: <strong>a) S — b) S — c) S — d) Đ</strong>."
   },
   {
     "id": "st_p2c3",

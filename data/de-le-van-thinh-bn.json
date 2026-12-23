@@ -163,7 +163,7 @@
     "type": "mcq",
     "level": "Cơ bản",
     "category": "theory",
-    "stem": "Acetylene thường được dùng làm nhiên liệu, ví dụ đèn xì oxygen - acetylene dùng để hàn cắt kim loại. Khí methane là thành phần chính của khí thiên nhiên cũng được sử dụng làm nhiên liệu. Phản ứng cháy của methane và acetylene theo phương trình hóa học sau:\nCH₄(g) + 2O₂(g) —(t°)→ CO₂(g) + 2H₂O(g) (1) 2C₂H₂(g) + 5O₂(g) —(t°)→ 4CO₂(g) + 2H₂O(g) (2) Cho biết nhiệt tạo thành chuẩn của các chất:\nChất CH₄(g) C₂H₂(g) CO₂(g) H₂O(g) Δ H0 (kJ/mol) -74,9 +227,0 -393,5 -241,8 f 298 Phát biểu nào sau đây sai?",
+    "stem": "Acetylene thường được dùng làm nhiên liệu, ví dụ đèn xì oxygen - acetylene dùng để hàn cắt kim loại. Khí methane là thành phần chính của khí thiên nhiên cũng được sử dụng làm nhiên liệu. Phản ứng cháy của methane và acetylene theo phương trình hóa học sau:\nCH₄(g) + 2O₂(g) —(t°)→ CO₂(g) + 2H₂O(g) (1) 2C₂H₂(g) + 5O₂(g) —(t°)→ 4CO₂(g) + 2H₂O(g) (2) Cho biết nhiệt tạo thành chuẩn của các chất:\n| Chất | CH₄(g) | C₂H₂(g) | CO₂(g) | H₂O(g) |\n| ΔfH°₂₉₈ (kJ/mol) | -74,9 | +227,0 | -393,5 | -241,8 |\n Phát biểu nào sau đây sai?",
     "options": [
       "CH<sub>4</sub>.",
       "C<sub>2</sub>H<sub>4</sub>.",
@@ -510,7 +510,7 @@
     "hints": [
       "Trong 10 mL dd X chuẩn: C(NaOH) = 0,100 M; C(Na<sub>2</sub>CO<sub>3</sub>) = 0,020 M."
     ],
-    "solution": "Trong 10 mL dung dịch X thực tế:<br/>• C(NaOH) = (50×1)/500 = 0,10⁰⁰ M; C(Na<sub>2</sub>CO<sub>3</sub>) = (10×¹)/500 = 0,0200 M.<br/>Từ số liệu chuẩn độ (V<sub>1</sub> = 11,93; V<sub>2</sub> = 13,97 mL):<br/>• C(Na<sub>2</sub>CO<sub>3</sub>) = (13,97 − 11,93)×0,1 / 10 = 0,0204 M (sai số +2,00%).<br/>• C(NaOH) = (2×11,93 − 13,97)×0,1 / 10 = 0,0989 M (sai số −1,10%).<br/><b>a) Đúng</b>; <b>b) Sai</b>; <b>c) Sai</b>; <b>d) Đúng</b> (cả 2 sai số đều &lt; 5%).",
+    "solution": "Trong 10 mL dung dịch X thực tế:<br/>• C(NaOH) = (50×1)/500 = 0,1000 M; C(Na<sub>2</sub>CO<sub>3</sub>) = (10×¹)/500 = 0,0200 M.<br/>Từ số liệu chuẩn độ (V<sub>1</sub> = 11,93; V<sub>2</sub> = 13,97 mL):<br/>• C(Na<sub>2</sub>CO<sub>3</sub>) = (13,97 − 11,93)×0,1 / 10 = 0,0204 M (sai số +2,00%).<br/>• C(NaOH) = (2×11,93 − 13,97)×0,1 / 10 = 0,0989 M (sai số −1,10%).<br/><b>a) Đúng</b>; <b>b) Sai</b>; <b>c) Sai</b>; <b>d) Đúng</b> (cả 2 sai số đều &lt; 5%).",
     "source": "THPT Lê Văn Thịnh – BN"
   },
   {

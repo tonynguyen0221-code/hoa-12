@@ -428,7 +428,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
-    "stem": "Chỉ số acid (Acid value – AV) được định nghĩa là số mg KOH sử dụng để trung hoà acid béo có trong 1 gam chất béo (mỡ động vật, dầu thực vật). Chỉ số acid là một trong các tiêu chí để đánh giá chất lượng của chất béo – chỉ số acid càng lớn thì chất lượng chất béo càng giảm do sự thuỷ phân của chất béo trong quá trình bảo quản. Một nhóm học sinh tiến hành xác định chỉ số acid của chất béo (mỡ lợn) dựa vào phản ứng chuẩn độ acid béo. Nhóm học sinh tiến hành các bước sau:\nBước 1: Lấy một mẫu mỡ lợn đem cân được 5,01 gam và cho vào cốc sứ, đun nhẹ để mỡ hoá lỏng. Thêm dung môi là hỗn hợp ether và ethanol vào để hoà tan hết mỡ (có thể đun nóng), thu được 100,00 mL dung dịch.\nBước 2: Lấy 20,00 mL dung dịch ra cốc nhỏ, thêm tiếp 2–3 giọt phenolphthalein sau đó chuẩn độ bằng dung dịch NaOH 0,01 M từ burette, khuấy nhẹ liên tục cho tới khi xuất hiện màu hồng nhạt bền (màu hồng duy trì khoảng 20–30 giây) và ghi lại thể tích dung dịch đã dùng. Lặp lại bước 2 thêm hai lần nữa. Kết quả chuẩn độ được ghi ở bảng sau:\nThí nghiệm 1 2 3 Thể tích dung dịch NaOH (mL) 3,45 3,51 3,45",
+    "stem": "Chỉ số acid (Acid value – AV) được định nghĩa là số mg KOH sử dụng để trung hoà acid béo có trong 1 gam chất béo (mỡ động vật, dầu thực vật). Chỉ số acid là một trong các tiêu chí để đánh giá chất lượng của chất béo – chỉ số acid càng lớn thì chất lượng chất béo càng giảm do sự thuỷ phân của chất béo trong quá trình bảo quản. Một nhóm học sinh tiến hành xác định chỉ số acid của chất béo (mỡ lợn) dựa vào phản ứng chuẩn độ acid béo. Nhóm học sinh tiến hành các bước sau:\nBước 1: Lấy một mẫu mỡ lợn đem cân được 5,01 gam và cho vào cốc sứ, đun nhẹ để mỡ hoá lỏng. Thêm dung môi là hỗn hợp ether và ethanol vào để hoà tan hết mỡ (có thể đun nóng), thu được 100,00 mL dung dịch.\nBước 2: Lấy 20,00 mL dung dịch ra cốc nhỏ, thêm tiếp 2–3 giọt phenolphthalein sau đó chuẩn độ bằng dung dịch NaOH 0,01 M từ burette, khuấy nhẹ liên tục cho tới khi xuất hiện màu hồng nhạt bền (màu hồng duy trì khoảng 20–30 giây) và ghi lại thể tích dung dịch đã dùng. Lặp lại bước 2 thêm hai lần nữa. Kết quả chuẩn độ được ghi ở bảng sau:\n| Thí nghiệm | 1 | 2 | 3 |\n| Thể tích dung dịch NaOH (mL) | 3,45 | 3,51 | 3,45 |",
     "statements": [
       {
         "label": "a",
@@ -458,7 +458,7 @@
     "hints": [
       "V_tb = (3,45 + 3,51 + 3,45)/3 = 3,47 mL; số mol KOH tương đương bằng số mol NaOH (nhân 5 cho 100 mL)."
     ],
-    "solution": "a) Đúng.\nb) Đúng: V_tb = 3,47 mL ⇒ n(NaOH trong 100 mL) = 5 × 0,00347 × 0,01 = 1,735×10⁻⁴ mol.\nAV = (1,735×10⁻⁴ × 56·10⁰⁰) / 5,01 = 1,9393 ≈ 1,94 mg KOH/g.\nc) Sai: chất béo không bị thủy phân ở nhiệt độ thường bởi NaOH 0,01 M.\nd) Đúng."
+    "solution": "a) Đúng.\nb) Đúng: V_tb = 3,47 mL ⇒ n(NaOH trong 100 mL) = 5 × 0,00347 × 0,01 = 1,735×10⁻⁴ mol.\nAV = (1,735×10⁻⁴ × 56·1000) / 5,01 = 1,9393 ≈ 1,94 mg KOH/g.\nc) Sai: chất béo không bị thủy phân ở nhiệt độ thường bởi NaOH 0,01 M.\nd) Đúng."
   },
   {
     "id": "snb1-26-tf3",
@@ -610,7 +610,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
-    "stem": "Pin nhiên liệu sử dụng ethanol được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng chung trong pin ethanol – oxygen như sau:\nC₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l) Một pin ethanol – oxygen được dùng để thắp sáng 8 bóng đèn LED, mỗi bóng có công suất 3 W (3 J s-1) liên tục trong t giờ, tiêu thụ hết 230 gam ethanol. Biết rằng 60% lượng nhiệt sinh ra từ phản ứng (ở điều kiện chuẩn) được chuyển hoá thành điện năng. Cho biết nhiệt tạo thành chuẩn của các chất:\nChất C₂H₅OH (l) O₂ (g) CO₂ (g) H₂O (l) ΔfH°₂₉₈ (kJ mol-1) –277,6 0 –393,5 –285,8 Giá trị của t bằng bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+    "stem": "Pin nhiên liệu sử dụng ethanol được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng chung trong pin ethanol – oxygen như sau:\nC₂H₅OH(l) + 3O₂(g) → 2CO₂(g) + 3H₂O(l) Một pin ethanol – oxygen được dùng để thắp sáng 8 bóng đèn LED, mỗi bóng có công suất 3 W (3 J s-1) liên tục trong t giờ, tiêu thụ hết 230 gam ethanol. Biết rằng 60% lượng nhiệt sinh ra từ phản ứng (ở điều kiện chuẩn) được chuyển hoá thành điện năng. Cho biết nhiệt tạo thành chuẩn của các chất:\nChất C₂H₅OH (l) O₂ (g) CO₂ (g) H₂O (l) ΔfH°₂₉₈ (kJ·mol⁻¹) –277,6 0 –393,5 –285,8 Giá trị của t bằng bao nhiêu? (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
     "answer": "47.5",
     "tolerance": 0.1,
     "unit": "giờ",

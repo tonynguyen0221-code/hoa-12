@@ -285,7 +285,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
-    "stem": "Cho phương trình nhiệt hóa học của phản ứng tổng hợp NH₃ như sau:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g). ΔᵣH°₂₉₈ = a (kJ) Cho biết năng lượng liên kết của một số liên kết hóa học:\nLiên kết N≡N N-H H-H Năng lượng liên kết Eb (kJ/mol) 945 391 432 Giá trị của a là:",
+    "stem": "Cho phương trình nhiệt hóa học của phản ứng tổng hợp NH₃ như sau:\nN₂(g) + 3H₂(g) ⇌ 2NH₃(g). ΔᵣH°₂₉₈ = a (kJ) Cho biết năng lượng liên kết của một số liên kết hóa học:\n| Liên kết | N≡N | N–H | H–H |\n| Năng lượng liên kết Eb (kJ/mol) | 945 | 391 | 432 |\n Giá trị của a là:",
     "options": [
       "A. -105.",
       "B. +105.",
@@ -572,7 +572,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2025-2026)",
-    "stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể. Trung bình 1 gam chất béo cung cấp 37,7 kJ. Mỗi ngày, một học sinh trung học phổ thông cần cung cấp 10⁰⁰⁰ kJ (trong đó năng lượng từ chất béo đóng góp 20%) thì học sinh đó phải ăn bao nhiêu gam chất béo phù hợp? (Kết quả làm tròn đến hàng đơn vị)",
+    "stem": "Chất béo là nguồn cung cấp năng lượng đáng kể cho cơ thể. Trung bình 1 gam chất béo cung cấp 37,7 kJ. Mỗi ngày, một học sinh trung học phổ thông cần cung cấp 1000⁰ kJ (trong đó năng lượng từ chất béo đóng góp 20%) thì học sinh đó phải ăn bao nhiêu gam chất béo phù hợp? (Kết quả làm tròn đến hàng đơn vị)",
     "answer": "53",
     "tolerance": 0,
     "unit": "gam",
@@ -582,7 +582,7 @@
     "hints": [
       "m = (10⁰⁰⁰ × 0,20) / 37,7."
     ],
-    "solution": "Năng lượng từ chất béo = 10⁰⁰⁰ × 0,20 = 2000 kJ ⇒ m = 2000 / 37,7 = 53,05 ≈ 53 gam."
+    "solution": "Năng lượng từ chất béo = 1000⁰ × 0,20 = 2000 kJ ⇒ m = 2000 / 37,7 = 53,05 ≈ 53 gam."
   },
   {
     "id": "b12-nvt-25",

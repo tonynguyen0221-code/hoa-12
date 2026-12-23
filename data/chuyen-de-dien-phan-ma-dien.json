@@ -40,7 +40,7 @@
       "n(Al) = 27 000 / 27 = 10⁰⁰ mol ⇒ n<sub>e</sub> = 3000 mol.",
       "A = q·U = 3000 × 96 500 × 5 (J)."
     ],
-    "solution": "n(Al) = 10⁰⁰ mol ⇒ n<sub>e</sub> = 3000 mol.<br/>q = 3000 × 96 500 = 2,895×10<sup>8</sup> C.<br/>A = q·U = 1,4475×10<sup>9</sup> J = 1,4475×10<sup>9</sup> / 3,6×10<sup>6</sup> = <b>402 kWh</b>.",
+    "solution": "n(Al) = 1000 mol ⇒ n<sub>e</sub> = 3000 mol.<br/>q = 3000 × 96 500 = 2,895×10<sup>8</sup> C.<br/>A = q·U = 1,4475×10<sup>9</sup> J = 1,4475×10<sup>9</sup> / 3,6×10<sup>6</sup> = <b>402 kWh</b>.",
     "source": "VDC Điện phân"
   },
   {
@@ -266,7 +266,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "image": "images/vdc_dp_p11_2.webp",
-    "stem": "Al₂O₃ có nhiệt độ nóng chảy rất cao (2050°C) nên việc điện phân nóng chảy Al₂O₃ nguyên chất sẽ khó thực hiện. Hiện nay, theo công nghệ Hall-Héroult, người ta hoà tan Al₂O₃ trong cryolite (Na₃AlF₆) nóng chảy được hỗn hợp chất điện phân có nhiệt độ nóng chảy thấp hơn (khoảng gần 10⁰⁰°C). Giải pháp này giúp tiết kiệm năng lượng, đồng thời tạo ra chất lỏng có tính dẫn điện tốt, nhẹ hơn Al và nổi lên phía trên lớp Al lỏng, bảo vệ Al không bị oxi hoá bởi không khí. Sơ đồ thùng điện phân được biểu diễn như hình dưới:\nQuá trình điện phân được tiến hành với dòng điện có hiệu điện thế thấp (U = 5 V) và cường độ dòng điện 100 – 300 kA. Cho biết: Năng lượng điện tiêu thụ theo lí thuyết: . Trong đó mAl là khối lượng Al được điều chế (gam); F là hằng số Faraday (F = 96485 C/mol); U (V) là hiệu điện thế áp đặt vào hai cực của bình điện phân.",
+    "stem": "Al₂O₃ có nhiệt độ nóng chảy rất cao (2050°C) nên việc điện phân nóng chảy Al₂O₃ nguyên chất sẽ khó thực hiện. Hiện nay, theo công nghệ Hall-Héroult, người ta hoà tan Al₂O₃ trong cryolite (Na₃AlF₆) nóng chảy được hỗn hợp chất điện phân có nhiệt độ nóng chảy thấp hơn (khoảng gần 1000°C). Giải pháp này giúp tiết kiệm năng lượng, đồng thời tạo ra chất lỏng có tính dẫn điện tốt, nhẹ hơn Al và nổi lên phía trên lớp Al lỏng, bảo vệ Al không bị oxi hoá bởi không khí. Sơ đồ thùng điện phân được biểu diễn như hình dưới:\nQuá trình điện phân được tiến hành với dòng điện có hiệu điện thế thấp (U = 5 V) và cường độ dòng điện 100 – 300 kA. Cho biết: Năng lượng điện tiêu thụ theo lí thuyết: . Trong đó mAl là khối lượng Al được điều chế (gam); F là hằng số Faraday (F = 96485 C/mol); U (V) là hiệu điện thế áp đặt vào hai cực của bình điện phân.",
     "statements": [
       {
         "label": "a",
@@ -364,7 +364,7 @@
     "hints": [
       "Dùng Faraday: m = A·I·t / (n·F) với A = 23, n = 1, t = 24×3600 s."
     ],
-    "solution": "m = 23 × 40 000 × 86 400 / (1 × 96 500·10⁰⁰) ≈ <strong>823,7 ≈ 824 kg</strong>."
+    "solution": "m = 23 × 40 000 × 86 400 / (1 × 96 500·1000) ≈ <strong>823,7 ≈ 824 kg</strong>."
   },
   {
     "id": "ma_2",
@@ -393,7 +393,7 @@
     "level": "Cơ bản",
     "category": "vdc",
     "source": "Mạ điện & Tinh chế",
-    "stem": "<p>Một quá trình điện phân tinh chế đồng sử dụng anode làm từ đồng thô chứa <strong>97% Cu</strong> và <strong>3%</strong> các tạp chất khác về khối lượng.</p><p class=\"ask-box\">Để tạo ra 10⁰⁰ gam đồng tinh khiết ở cathode với hiệu suất điện phân là 95% cần <em>m</em> gam đồng thô ở anode. Giá trị của <em>m</em> bằng bao nhiêu? (Làm tròn đến phần nguyên).</p>",
+    "stem": "<p>Một quá trình điện phân tinh chế đồng sử dụng anode làm từ đồng thô chứa <strong>97% Cu</strong> và <strong>3%</strong> các tạp chất khác về khối lượng.</p><p class=\"ask-box\">Để tạo ra 1000 gam đồng tinh khiết ở cathode với hiệu suất điện phân là 95% cần <em>m</em> gam đồng thô ở anode. Giá trị của <em>m</em> bằng bao nhiêu? (Làm tròn đến phần nguyên).</p>",
     "answer": "1085",
     "accept": [
       "1085"
@@ -402,7 +402,7 @@
     "hints": [
       "m = 10⁰⁰ / (0,97 × 0,95)."
     ],
-    "solution": "m = 10⁰⁰ / (0,97 × 0,95) ≈ 10⁸⁵,19 ≈ <strong>10⁸⁵ g</strong>."
+    "solution": "m = 1000 / (0,97 × 0,95) ≈ 10⁸⁵,19 ≈ <strong>10⁸⁵ g</strong>."
   },
   {
     "id": "ma_5",
@@ -412,7 +412,7 @@
     "level": "Cơ bản",
     "category": "vdc",
     "source": "Mạ điện & Tinh chế",
-    "stem": "<p>Tại một nhà máy, quá trình tinh chế đồng được thực hiện bằng phương pháp điện phân dung dịch với anode bằng đồng thô (có chứa <strong>13%</strong> khối lượng tạp chất Zn, Fe, Ni, Pb, Ag), cathode là tấm đồng tinh khiết mỏng, dung dịch điện phân gồm CuSO<sub>4</sub> và H<sub>2</sub>SO<sub>4</sub>. Kết thúc quá trình điện phân, đồng tinh khiết được thu hồi ở cathode, sau đó được nấu chảy ở nhiệt độ khoảng 1100 °C rồi đúc thành các tấm đồng thành phẩm, mỗi tấm nặng <strong>30 kg</strong>. Biết hiệu suất toàn bộ quá trình tinh chế từ đồng thô đến đồng thành phẩm đạt <strong>90%</strong>.</p><p class=\"ask-box\">Trung bình, 10⁰⁰ kg đồng thô thì tạo ra được <em>m</em> tấm đồng thành phẩm. Giá trị của <em>m</em> bằng bao nhiêu? (Làm tròn kết quả đến hàng đơn vị).</p>",
+    "stem": "<p>Tại một nhà máy, quá trình tinh chế đồng được thực hiện bằng phương pháp điện phân dung dịch với anode bằng đồng thô (có chứa <strong>13%</strong> khối lượng tạp chất Zn, Fe, Ni, Pb, Ag), cathode là tấm đồng tinh khiết mỏng, dung dịch điện phân gồm CuSO<sub>4</sub> và H<sub>2</sub>SO<sub>4</sub>. Kết thúc quá trình điện phân, đồng tinh khiết được thu hồi ở cathode, sau đó được nấu chảy ở nhiệt độ khoảng 1100 °C rồi đúc thành các tấm đồng thành phẩm, mỗi tấm nặng <strong>30 kg</strong>. Biết hiệu suất toàn bộ quá trình tinh chế từ đồng thô đến đồng thành phẩm đạt <strong>90%</strong>.</p><p class=\"ask-box\">Trung bình, 1000 kg đồng thô thì tạo ra được <em>m</em> tấm đồng thành phẩm. Giá trị của <em>m</em> bằng bao nhiêu? (Làm tròn kết quả đến hàng đơn vị).</p>",
     "answer": "26",
     "accept": [
       "26"
@@ -602,7 +602,7 @@
     "hints": [
       "n(Zn) = 0,002 × 3000 × 30 = 180 mol."
     ],
-    "solution": "m(Zn) = 180 × 65,4 / 10⁰⁰ = 11,772 ≈ <strong>11,8 kg</strong>."
+    "solution": "m(Zn) = 180 × 65,4 / 1000 = 11,772 ≈ <strong>11,8 kg</strong>."
   },
   {
     "id": "ma_14",
@@ -1183,7 +1183,7 @@
       "n<sub>khí</sub> = 99 160 / 24,79 = 4000 mol (2000 mol CO + 2000 mol CO<sub>2</sub>).",
       "Bảo toàn O tìm n(Al<sub>2</sub>O<sub>3</sub>) = n(O) / 3."
     ],
-    "solution": "n(O) = 2000×1 + 2000×2 = 6000 mol ⇒ n(Al<sub>2</sub>O<sub>3</sub>) = 2000 mol.<br/>m(quặng) = (2000 × 138) / (0,80·10⁰⁰) = <strong>345,0 kg</strong>."
+    "solution": "n(O) = 2000×1 + 2000×2 = 6000 mol ⇒ n(Al<sub>2</sub>O<sub>3</sub>) = 2000 mol.<br/>m(quặng) = (2000 × 138) / (0,80·1000) = <strong>345,0 kg</strong>."
   },
   {
     "id": "vdc_12",
@@ -1203,7 +1203,7 @@
     "hints": [
       "n(O) = 1,5 × (5400/27) = 300 mol. Mỗi mol khí chứa 0,7×1 + 0,3×2 = 1,3 mol O."
     ],
-    "solution": "n<sub>khí</sub> = 300 / 1,3 = 230,77 mol = n(C).<br/>m(C) = 230,77 × 12 / 10⁰⁰ ≈ <strong>2,77 kg</strong>."
+    "solution": "n<sub>khí</sub> = 300 / 1,3 = 230,77 mol = n(C).<br/>m(C) = 230,77 × 12 / 1000 ≈ <strong>2,77 kg</strong>."
   },
   {
     "id": "vdc_15",

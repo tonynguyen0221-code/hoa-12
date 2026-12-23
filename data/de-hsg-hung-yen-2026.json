@@ -18,7 +18,7 @@
     "hints": [
       "Đếm tổng số mắt xích glucose trong sơ đồ amylose (1 đầu trái + 10⁰⁰ mắt giữa + 1 đầu phải = 10⁰² mắt xích) cộng thêm 1 phân tử H₂O ở hai đầu mạch."
     ],
-    "solution": "• A sai: tạo methyl glucoside (thuật ngữ chuẩn SGK).\n• B sai: amylopectin cấu tạo từ các đơn vị α-glucose (liên kết α-1,4 và α-1,6-glycoside).\n• C đúng: mạch gồm 1 + 10⁰⁰ + 1 = 10⁰² gốc glucose với công thức (C₆H₁₀O₅)₁₀₀₂·H₂O ⇒ M = 10⁰² × 162 + 18 = 162342.\n• D sai: công thức chung là Cₙ(H₂O)ₘ.\nChọn C.",
+    "solution": "• A sai: tạo methyl glucoside (thuật ngữ chuẩn SGK).\n• B sai: amylopectin cấu tạo từ các đơn vị α-glucose (liên kết α-1,4 và α-1,6-glycoside).\n• C đúng: mạch gồm 1 + 1000 + 1 = 10⁰² gốc glucose với công thức (C₆H₁₀O₅)₁₀₀₂·H₂O ⇒ M = 10⁰² × 162 + 18 = 162342.\n• D sai: công thức chung là Cₙ(H₂O)ₘ.\nChọn C.",
     "image": "images/hsg_hy_q1.webp"
   },
   {
@@ -233,7 +233,7 @@
     "hints": [
       "Bảo toàn electron toàn quá trình: O₂ + 4e → 2O²⁻ và 2S₂O₃²⁻ → S₄O₆²⁻ + 2e ⇒ 4n(O₂) = n(S₂O₃²⁻)."
     ],
-    "solution": "Theo bảo toàn electron: 4n(O₂) = n(S₂O₃²⁻) = 10,5×10⁻³ × 9,8×10⁻³ = 1,029×10⁻⁴ mol.\n⇒ n(O₂ trong 0,1 L) = 2,5725×10⁻⁵ mol ⇒ m(O₂ trong 1 L) = 2,5725×10⁻⁵ × 32·10⁰⁰ / 0,1 = 8,232 mg/L. Chọn C."
+    "solution": "Theo bảo toàn electron: 4n(O₂) = n(S₂O₃²⁻) = 10,5×10⁻³ × 9,8×10⁻³ = 1,029×10⁻⁴ mol.\n⇒ n(O₂ trong 0,1 L) = 2,5725×10⁻⁵ mol ⇒ m(O₂ trong 1 L) = 2,5725×10⁻⁵ × 32·1000 / 0,1 = 8,232 mg/L. Chọn C."
   },
   {
     "id": "hsg-hy26-12",
@@ -339,7 +339,7 @@
     "hints": [
       "Tổng 2 giai đoạn cho tỉ lệ n(HCO₃⁻ phản ứng) = n(NH₄⁺ cần xử lí)."
     ],
-    "solution": "Cộng 2 giai đoạn: 2NH₄⁺ + 1,5O₂ + 2HCO₃⁻ → N₂ + 2CO₂ + 5H₂O ⇒ n(HCO₃⁻ pư) = n(NH₄⁺).\nn(NH₄⁺) = (175 - 5) × 750 / 18 = 7083,33 mol.\nm(NaHCO₃) = 7083,33 × 84 × 1,10 / 10⁰⁰ = 654,50 kg. Chọn C."
+    "solution": "Cộng 2 giai đoạn: 2NH₄⁺ + 1,5O₂ + 2HCO₃⁻ → N₂ + 2CO₂ + 5H₂O ⇒ n(HCO₃⁻ pư) = n(NH₄⁺).\nn(NH₄⁺) = (175 - 5) × 750 / 18 = 7083,33 mol.\nm(NaHCO₃) = 7083,33 × 84 × 1,10 / 1000 = 654,50 kg. Chọn C."
   },
   {
     "id": "hsg-hy26-17",
@@ -360,7 +360,7 @@
     "hints": [
       "M(2CaSO₄·H₂O) = 290 chứa 2 mol S ⇒ mỗi mol SO₂ tạo 145 g thạch cao thương phẩm."
     ],
-    "solution": "V(SO₂ trong 30 ngày) = 3000 × 30 × 0,01 = 900 m³ = 900 000 L ⇒ n(SO₂) = 900000 / 24,79 = 36304,96 mol.\nm(2CaSO₄·H₂O) = 36304,96 × 0,90 × 0,80 × (290 / 2) / 10⁰⁰ = 3790,2 kg. Chọn B."
+    "solution": "V(SO₂ trong 30 ngày) = 3000 × 30 × 0,01 = 900 m³ = 900 000 L ⇒ n(SO₂) = 900000 / 24,79 = 36304,96 mol.\nm(2CaSO₄·H₂O) = 36304,96 × 0,90 × 0,80 × (290 / 2) / 1000 = 3790,2 kg. Chọn B."
   },
   {
     "id": "hsg-hy26-18",
