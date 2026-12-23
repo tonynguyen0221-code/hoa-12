@@ -1,0 +1,663 @@
+[
+  {
+    "id": "nk_q1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Xà phòng <b>không</b> có đặc điểm nào sau đây?</p>",
+    "options": [
+      "A. Có tính acid.",
+      "B. Có khả năng làm sạch vết dầu mỡ.",
+      "C. Có đầu ưa nước và đuôi kị nước.",
+      "D. Bị kết tủa trong nước cứng."
+    ],
+    "answer": "A",
+    "hints": [
+      "Xà phòng là muối sodium/potassium của acid béo (acid yếu, base mạnh) nên có môi trường kiềm nhẹ."
+    ],
+    "solution": "Xà phòng (RCOONa/RCOOK) thủy phân tạo môi trường <b>kiềm nhẹ</b>, không có tính acid → chọn <b>A</b>."
+  },
+  {
+    "id": "nk_q2",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Cho thế điện cực chuẩn của các cặp oxi hóa – khử Fe<sup>2+</sup>/Fe; Na<sup>+</sup>/Na; Ag<sup>+</sup>/Ag; Mg<sup>2+</sup>/Mg; Cu<sup>2+</sup>/Cu lần lượt là −0,44 V; −2,713 V; +0,799 V; −2,353 V; +0,34 V. Ở điều kiện chuẩn, kim loại Cu khử được ion kim loại nào sau đây?</p>",
+    "options": [
+      "A. Na<sup>+</sup>.",
+      "B. Fe<sup>2+</sup>.",
+      "C. Mg<sup>2+</sup>.",
+      "D. Ag<sup>+</sup>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Cu khử được ion của cặp có thế điện cực chuẩn lớn hơn E°(Cu2+/Cu) = +0,34 V."
+    ],
+    "solution": "Vì E°(Cu<sup>2+</sup>/Cu) = +0,34 V &lt; E°(Ag<sup>+</sup>/Ag) = +0,799 V nên Cu khử được Ag<sup>+</sup> thành Ag → chọn <b>D</b>."
+  },
+  {
+    "id": "nk_q3",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Cho phản ứng hóa học: Cu + 2Ag<sup>+</sup> → Cu<sup>2+</sup> + 2Ag. Phát biểu nào sau đây về phản ứng trên là <b>đúng</b>?</p>",
+    "options": [
+      "A. Cu có tính khử yếu hơn Ag.",
+      "B. Thế điện cực chuẩn E°(Cu<sup>2+</sup>/Cu) &lt; E°(Ag<sup>+</sup>/Ag).",
+      "C. Cu<sup>2+</sup> có tính oxi hóa mạnh hơn Ag<sup>+</sup>.",
+      "D. Ag<sup>+</sup> khử được Cu thành Cu<sup>2+</sup>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Chất khử mạnh hơn + chất oxi hóa mạnh hơn → yếu hơn; cặp có E° nhỏ hơn đứng trước."
+    ],
+    "solution": "Phản ứng tự xảy ra theo chiều Cu khử Ag<sup>+</sup> ⇒ E°(Cu<sup>2+</sup>/Cu) &lt; E°(Ag<sup>+</sup>/Ag) → chọn <b>B</b>."
+  },
+  {
+    "id": "nk_q4",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Túi giấy làm từ thân cây chuối là một sản phẩm thân thiện với môi trường. Cho các phát biểu sau:</p><p>(a) Thành phần chính của túi giấy từ thân cây chuối là cellulose.<br>(b) Túi giấy từ thân cây chuối dễ phân hủy sinh học nên thân thiện với môi trường.<br>(c) Túi làm từ chất dẻo PE dễ phân hủy sinh học.<br>(d) Cellulose do các gốc β-glucose liên kết với nhau bằng liên kết β-1,4-glycoside.</p><p>Số phát biểu đúng là</p>",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [
+      "PE là nhựa tổng hợp rất khó phân hủy sinh học."
+    ],
+    "solution": "Các phát biểu đúng là (a), (b), (d). Phát biểu (c) sai vì PE rất khó phân hủy sinh học → có <b>3</b> phát biểu đúng, chọn <b>C</b>."
+  },
+  {
+    "id": "nk_q5",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Trong quả cam, chất tạo nên hương cam có cấu tạo CH<sub>3</sub>COO[CH<sub>2</sub>]<sub>7</sub>CH<sub>3</sub> thuộc loại hợp chất nào sau đây?</p>",
+    "options": [
+      "A. Ketone.",
+      "B. Ester.",
+      "C. Carbohydrate.",
+      "D. Carboxylic acid."
+    ],
+    "answer": "B",
+    "hints": [
+      "Nhóm chức –COO– giữa hai gốc hydrocarbon là ester."
+    ],
+    "solution": "CH<sub>3</sub>COO[CH<sub>2</sub>]<sub>7</sub>CH<sub>3</sub> (octyl acetate) có nhóm chức –COO– nên là <b>ester</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "nk_q6",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Để tạo ra một loại cao su có cấu trúc dạng mạch không gian, làm tăng cao tính bền cơ học, người ta kết hợp sulfur với cao su ở điều kiện thích hợp. Loại cao su tạo thành có tên là</p>",
+    "options": [
+      "A. cao su lưu hóa.",
+      "B. cao su buna.",
+      "C. cao su buna-N.",
+      "D. cao su buna-S."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tạo cầu nối disulfide –S–S– giữa các mạch cao su gọi là lưu hóa cao su."
+    ],
+    "solution": "Cao su tác dụng với sulfur tạo cầu nối –S–S– mạch mạng không gian gọi là <b>cao su lưu hóa</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "nk_q7",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Trong công nghiệp, quá trình điện phân dung dịch NaCl bão hòa (điện cực trơ, có màng ngăn xốp) tạo ra khí nào sau đây ở cathode?</p>",
+    "options": [
+      "A. Hydrogen chloride.",
+      "B. Hydrogen.",
+      "C. Chlorine.",
+      "D. Oxygen."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tại cathode (−), H2O bị khử tạo H2 và OH−; tại anode (+), Cl− bị oxi hóa tạo Cl2."
+    ],
+    "solution": "Ở cathode: 2H<sub>2</sub>O + 2e → H<sub>2</sub>↑ + 2OH<sup>−</sup> ⇒ thu được khí <b>hydrogen</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "nk_q8",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Giá trị thế điện cực chuẩn của cặp oxi hóa – khử càng lớn thì dạng khử có tính khử như thế nào?</p>",
+    "options": [
+      "A. Càng mạnh.",
+      "B. Càng yếu.",
+      "C. Càng biến động.",
+      "D. Không thay đổi."
+    ],
+    "answer": "B",
+    "hints": [
+      "E° càng lớn ⇒ tính oxi hóa của dạng oxi hóa càng mạnh, tính khử của dạng khử càng yếu."
+    ],
+    "solution": "Thế điện cực chuẩn E° càng lớn thì tính oxi hóa của dạng oxi hóa càng mạnh và tính khử của dạng khử <b>càng yếu</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "nk_q9",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Saccharose có nhiều trong cây mía, củ cải đường, hoa thốt nốt. Phát biểu nào sau đây <b>sai</b>?</p>",
+    "options": [
+      "A. Trong môi trường base, saccharose chuyển hóa thành maltose.",
+      "B. Saccharose bị hóa đen khi tiếp xúc với sulfuric acid đặc.",
+      "C. Phân tử saccharose chỉ tồn tại ở dạng mạch vòng.",
+      "D. Ở điều kiện thường, saccharose là chất rắn, dễ tan trong nước."
+    ],
+    "answer": "A",
+    "hints": [
+      "Chỉ fructose chuyển hóa thành glucose trong môi trường base; saccharose không chuyển thành maltose."
+    ],
+    "solution": "Saccharose không chuyển hóa thành maltose trong môi trường base → phát biểu sai là <b>A</b>."
+  },
+  {
+    "id": "nk_q10",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?</p>",
+    "options": [
+      "A. Poly(vinyl chloride).",
+      "B. Polybuta-1,3-diene.",
+      "C. Polyethylene.",
+      "D. Nylon-6,6."
+    ],
+    "answer": "D",
+    "hints": [
+      "Nylon-6,6 là polyamide tổng hợp từ hexamethylenediamine và adipic acid."
+    ],
+    "solution": "PVC, polybuta-1,3-diene, PE điều chế bằng trùng hợp; <b>nylon-6,6</b> điều chế bằng trùng ngưng → chọn <b>D</b>."
+  },
+  {
+    "id": "nk_q11",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Tiến hành mạ đồng lên một chiếc chìa khóa làm bằng sắt, một học sinh đã chuẩn bị cốc thủy tinh, nguồn điện một chiều, thanh đồng, dung dịch CuSO<sub>4</sub> và dự kiến các cách lắp đặt:</p><p>(1) Thanh đồng nối cực âm, chìa khóa nối cực dương.<br>(2) Thanh đồng và chìa khóa không tiếp xúc với nhau, ngâm trong dung dịch CuSO<sub>4</sub> ở cùng một cốc.<br>(3) Thanh đồng nối cực dương, chìa khóa nối cực âm.<br>(4) Thanh đồng và chìa khóa ngâm trong dung dịch CuSO<sub>4</sub> ở hai cốc khác nhau và không có cầu muối.</p><p>Cách lắp đặt đúng với mục đích thí nghiệm là</p>",
+    "options": [
+      "A. (2) và (3).",
+      "B. (1), (4).",
+      "C. (3), (4).",
+      "D. (1) và (2)."
+    ],
+    "answer": "A",
+    "hints": [
+      "Vật cần mạ nối cực âm (cathode) để Cu2+ nhận electron bám lên; thanh đồng làm anode (+)."
+    ],
+    "solution": "Khi mạ đồng: chìa khóa cần mạ nối cực âm (cathode), thanh đồng nối cực dương (anode) → (3) đúng; hai điện cực nhúng trong cùng cốc dung dịch CuSO<sub>4</sub> không chạm nhau → (2) đúng. Chọn <b>A</b>."
+  },
+  {
+    "id": "nk_q12",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Để thực hiện thí nghiệm phản ứng màu biuret của protein thì hóa chất cần chuẩn bị gồm dung dịch lòng trắng trứng, dung dịch NaOH 30% và dung dịch chất nào sau đây?</p>",
+    "options": [
+      "A. CuSO<sub>4</sub>.",
+      "B. NaCl.",
+      "C. H<sub>2</sub>SO<sub>4</sub>.",
+      "D. FeCl<sub>2</sub>."
+    ],
+    "answer": "A",
+    "hints": [
+      "NaOH + CuSO4 tạo Cu(OH)2, sau đó protein tạo phức màu tím đặc trưng."
+    ],
+    "solution": "Phản ứng màu biuret dùng Cu(OH)<sub>2</sub> mới tạo thành từ NaOH và <b>CuSO<sub>4</sub></b> → chọn <b>A</b>."
+  },
+  {
+    "id": "nk_q13",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Phát biểu nào sau đây về glycine <b>không đúng</b>?</p>",
+    "options": [
+      "A. Ở điều kiện thường, glycine là chất rắn, tan tốt trong nước.",
+      "B. Glycine thuộc loại α-amino acid.",
+      "C. Dung dịch glycine làm quỳ tím chuyển sang màu đỏ.",
+      "D. Glycine có tính chất lưỡng tính."
+    ],
+    "answer": "C",
+    "hints": [
+      "Glycine (H2N-CH2-COOH) có 1 nhóm –NH2 và 1 nhóm –COOH nên dung dịch không làm đổi màu quỳ tím."
+    ],
+    "solution": "Glycine có số nhóm –NH<sub>2</sub> bằng số nhóm –COOH nên dung dịch hầu như trung tính, <b>không làm đổi màu quỳ tím</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "nk_q14",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Chỉ số đường huyết liên quan đến hàm lượng chất nào sau đây trong máu?</p>",
+    "options": [
+      "A. Saccharose.",
+      "B. Uric acid.",
+      "C. Triglyceride.",
+      "D. Glucose."
+    ],
+    "answer": "D",
+    "hints": [
+      "Đường huyết là nồng độ glucose trong máu người."
+    ],
+    "solution": "Chỉ số đường huyết đo hàm lượng <b>glucose</b> trong máu (bình thường khoảng 4,4–7,2 mmol/L) → chọn <b>D</b>."
+  },
+  {
+    "id": "nk_q15",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Các enzyme đóng vai trò xúc tác cho các quá trình sinh hóa và hóa học. Hầu hết các enzyme là hợp chất nào sau đây?</p>",
+    "options": [
+      "A. Hydrocarbon.",
+      "B. Protein.",
+      "C. Lipid.",
+      "D. Carbohydrate."
+    ],
+    "answer": "B",
+    "hints": [
+      "Bản chất hóa học của hầu hết enzyme là protein."
+    ],
+    "solution": "Hầu hết các enzyme có bản chất là <b>protein</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "nk_q16",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Hợp chất C<sub>2</sub>H<sub>5</sub>NHCH<sub>3</sub> có tên thay thế là</p>",
+    "options": [
+      "A. ethylmethylamine.",
+      "B. N-ethylmethanamine.",
+      "C. N-methylethanamine.",
+      "D. dimethylamine."
+    ],
+    "answer": "C",
+    "hints": [
+      "Chọn mạch carbon dài hơn (ethane) làm mạch chính, nhóm –CH3 gắn trên N là N-methyl."
+    ],
+    "solution": "Mạch chính là C<sub>2</sub>H<sub>5</sub> (ethanamine), nhóm thế –CH<sub>3</sub> gắn vào N ⇒ <b>N-methylethanamine</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "nk_q17",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Đặc điểm nào giải thích ở điều kiện thường các amino acid là chất rắn kết tinh, có nhiệt độ nóng chảy cao?</p>",
+    "options": [
+      "A. Amino acid là loại hợp chất hữu cơ tạo ra những protein rất đa dạng trong tự nhiên.",
+      "B. Khả năng di chuyển khác nhau trong điện trường tùy thuộc vào pH của môi trường.",
+      "C. Amino acid là loại hợp chất hữu cơ tồn tại dưới dạng ion lưỡng cực.",
+      "D. Nhóm NH<sub>2</sub> ở vị trí α trong mạch carbon."
+    ],
+    "answer": "C",
+    "hints": [
+      "Lực hút tĩnh điện giữa các ion lưỡng cực H3N+–R–COO− làm nhiệt độ nóng chảy cao."
+    ],
+    "solution": "Amino acid tồn tại chủ yếu ở dạng <b>ion lưỡng cực</b> (tương tác tĩnh điện mạnh giữa các ion) nên là chất rắn kết tinh, dễ tan trong nước và có nhiệt độ nóng chảy cao → chọn <b>C</b>."
+  },
+  {
+    "id": "nk_q18",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "image": "images/nk_q18.webp",
+    "stem": "<p>Linoleic acid (có cấu tạo như hình dưới) là một trong những acid béo có lợi cho sức khỏe tim mạch. Chất béo được tạo nên từ linoleic acid và glycerol là trilinolein. Phát biểu nào sau đây <b>sai</b>?</p>",
+    "options": [
+      "A. Ở điều kiện thường, trilinolein ở thể lỏng.",
+      "B. Công thức của chất béo trilinolein là (C<sub>17</sub>H<sub>31</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>.",
+      "C. Trong phân tử linoleic acid có 2 liên kết π.",
+      "D. Linoleic acid thuộc loại omega-6."
+    ],
+    "answer": "C",
+    "hints": [
+      "Đếm cả liên kết π trong 2 nối đôi C=C VÀ 1 nối đôi C=O của nhóm –COOH."
+    ],
+    "solution": "Linoleic acid (C<sub>17</sub>H<sub>31</sub>COOH) có 2 liên kết π ở C=C và <b>1 liên kết π ở nhóm –COOH</b> ⇒ tổng cộng <b>3 liên kết π</b> (không phải 2) → phát biểu sai là <b>C</b>."
+  },
+  {
+    "id": "nk_tf1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Trong dự án STEM tái chế dầu ăn đã qua sử dụng thành xà phòng, nhóm học sinh thực hiện:</p><ul><li><b>Bước 1:</b> Cho 20,0 g dầu ăn đã xử lí và 10,0 mL dung dịch NaOH 30% (D = 1,33 g/mL) vào bát sứ.</li><li><b>Bước 2:</b> Đun cách thủy ở 80–90 °C, khuấy đều 30 phút, thỉnh thoảng thêm nước cất để không cạn khô.</li><li><b>Bước 3:</b> Để nguội bớt, thêm 30 mL dung dịch NaCl bão hòa, khuấy nhẹ, để yên cho phân lớp.</li><li><b>Bước 4:</b> Tách xà phòng thô, loại bỏ kiềm dư, tạo hương và đổ khuôn.</li></ul><p>Biết mẫu dầu ăn có chỉ số xà phòng hóa là 196 mg KOH/g.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Việc khuấy đều hỗn hợp ở bước 2 làm tăng diện tích tiếp xúc giữa dầu ăn và dung dịch NaOH, từ đó làm tăng tốc độ phản ứng xà phòng hóa.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Nếu thay dung dịch NaCl bão hòa ở bước 3 bằng một lượng nước cất cùng thể tích thì hiệu quả tách xà phòng ra khỏi hỗn hợp sau phản ứng không thay đổi.",
+        "ans": false,
+        "trap": "NaCl bão hòa làm giảm độ tan của xà phòng (tách lớp nổi lên trên); dùng nước cất xà phòng sẽ tan vào nước"
+      },
+      {
+        "label": "c",
+        "text": "Sau bước 3, glycerol và phần lớn NaOH dư nằm trong lớp dung dịch phía dưới; phần xà phòng thô phía trên có thể chứa cả muối sodium của acid béo no và acid béo không no.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Về mặt lý thuyết, nếu giảm thể tích dung dịch NaOH 30% ở bước 1 từ 10 mL xuống còn 6,0 mL thì lượng NaOH vẫn đủ để xà phòng hóa hoàn toàn các triglyceride và trung hòa các acid béo tự do có trong 20,0 gam dầu ăn trên.",
+        "ans": false,
+        "trap": "Cần 0,070 mol NaOH, nhưng 6,0 mL dd NaOH 30% chỉ có 0,05985 mol NaOH (thiếu!)"
+      }
+    ],
+    "hints": [
+      "n_NaOH cần = n_KOH = (20 × 0,196) / 56 = 0,070 mol; so sánh với n_NaOH trong 6,0 mL dd 30%."
+    ],
+    "solution": "<b>a) Đúng:</b> Dầu ăn không tan trong nước nên khuấy đều giúp tăng diện tích tiếp xúc, tăng tốc độ phản ứng.<br><b>b) Sai:</b> Dung dịch NaCl bão hòa làm tăng khối lượng riêng lớp nước và giảm độ tan của xà phòng để xà phòng tách lớp nổi lên trên; thay bằng nước cất sẽ làm xà phòng hòa tan, không tách được.<br><b>c) Đúng:</b> Glycerol, NaOH dư và NaCl tan ở lớp dưới; dầu ăn thực vật chứa cả gốc acid béo no và không no nên xà phòng thô phía trên chứa muối sodium của cả hai loại.<br><b>d) Sai:</b> Số mol base cần = (20,0 × 0,196) / 56 = <b>0,070 mol</b>. Trong 6,0 mL dd NaOH 30%: n<sub>NaOH</sub> = (6,0 × 1,33 × 30%) / 40 = <b>0,05985 mol</b> &lt; 0,070 mol (không đủ)."
+  },
+  {
+    "id": "nk_tf2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Glucose monohydrate (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>·H<sub>2</sub>O) nhập kho dược phẩm phải có hàm lượng C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> không thấp hơn 90,0% theo khối lượng. Nhóm học sinh đưa ra giả thuyết: <i>“Trong quá trình bảo quản, hàm lượng glucose trong mẫu đã giảm xuống thấp hơn mức yêu cầu”</i> và kiểm tra bằng chuẩn độ iodine:</p><p>(1) HOCH<sub>2</sub>(CHOH)<sub>4</sub>CHO + I<sub>2</sub> + 3NaOH → HOCH<sub>2</sub>(CHOH)<sub>4</sub>COONa + 2NaI + 2H<sub>2</sub>O<br>(2) I<sub>2</sub>(dư) + 2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> → Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub> + 2NaI (sau khi acid hóa)</p><ul><li><b>Bước 1:</b> Hòa tan 1,800 g mẫu nguyên liệu định mức thành 100 mL dung dịch X.</li><li><b>Bước 2:</b> Lấy 10,00 mL X + 20,00 mL I<sub>2</sub> 0,100 M + 5,00 mL NaOH 1,00 M, để trong tối cho phản ứng hoàn toàn.</li><li><b>Bước 3:</b> Acid hóa bằng HCl rồi chuẩn độ I<sub>2</sub> dư bằng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,100 M (thêm vài giọt hồ tinh bột gần điểm cuối). Kết quả 3 lần: <b>22,10 mL; 22,20 mL; 22,30 mL</b>.</li></ul>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong glucose monohydrate tinh khiết, hàm lượng glucose đáp ứng yêu cầu của cơ sở sản xuất dược phẩm.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Kết quả thí nghiệm chứng tỏ giả thuyết ban đầu của nhóm học sinh là đúng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Nếu mẫu nguyên liệu chỉ gồm glucose monohydrate tinh khiết và lượng nước hút thêm trong quá trình bảo quản thì lượng nước hút thêm chiếm 2,1% khối lượng mẫu (làm tròn đến hàng phần mười).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Mục đích thêm vài giọt hồ tinh bột ở bước 3 là để làm xúc tác cho phản ứng (2) xảy ra nhanh hơn.",
+        "ans": false,
+        "trap": "Hồ tinh bột là CHẤT CHỈ THỊ màu (tạo phức xanh tím với I2), không phải chất xúc tác"
+      }
+    ],
+    "hints": [
+      "V_tb = 22,20 mL → n_I2 dư = 1,11 mmol → n_glucose trong 100 mL = 8,90 mmol."
+    ],
+    "solution": "<b>a) Đúng:</b> %C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> trong C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>·H<sub>2</sub>O tinh khiết = (180 / 198)×100% = <b>90,91%</b> ≥ 90,0%.<br><b>b) Đúng:</b> V<sub>tb</sub> = 22,20 mL ⇒ n<sub>I<sub>2</sub> dư</sub> = ½ × 0,0222 × 0,100 = 1,11·10<sup>−3</sup> mol. Trong 10 mL X: n<sub>glucose</sub> = n<sub>I<sub>2</sub> pư</sub> = 2,00·10<sup>−3</sup> − 1,11·10<sup>−3</sup> = 0,89·10<sup>−3</sup> mol ⇒ trong 100 mL có 8,90·10<sup>−3</sup> mol (1,602 g) ⇒ %C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> = (1,602 / 1,800)×100% = <b>89,0%</b> &lt; 90,0% (giả thuyết đúng).<br><b>c) Đúng:</b> m<sub>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>·H<sub>2</sub>O</sub> = 8,90·10<sup>−3</sup> × 198 = 1,7622 g ⇒ m<sub>H<sub>2</sub>O hút thêm</sub> = 1,800 − 1,7622 = 0,0378 g ⇒ % = (0,0378 / 1,800)×100% = <b>2,1%</b>.<br><b>d) Sai:</b> Hồ tinh bột là <b>chất chỉ thị màu</b> (nhận biết điểm kết thúc khi màu xanh biến mất), không phải xúc tác."
+  },
+  {
+    "id": "nk_tf3",
+    "grade": "12",
+    "chapter": "Điện phân – Tinh chế – Mạ điện",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "image": "images/nk_tf3.webp",
+    "stem": "<p>Trong công nghiệp, nhôm được sản xuất bằng cách điện phân aluminium oxide (Al<sub>2</sub>O<sub>3</sub>) hòa tan trong cryolite (Na<sub>3</sub>AlF<sub>6</sub>) nóng chảy ở khoảng 950 °C với các điện cực bằng carbon như sơ đồ dưới đây:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong quá trình điện phân, khối lượng các thanh carbon ở anode giảm dần chủ yếu là do xảy ra phản ứng C + 2F<sub>2</sub> → CF<sub>4</sub>.",
+        "ans": false,
+        "trap": "Anode carbon bị đốt cháy bởi khí O2 sinh ra ở anode tạo CO và CO2"
+      },
+      {
+        "label": "b",
+        "text": "Nhôm lỏng tập trung ở đáy thùng điện phân do có khối lượng riêng lớn hơn hỗn hợp chất điện phân nóng chảy.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Việc sử dụng cryolite giúp hạ nhiệt độ nóng chảy của hệ chất điện phân và cải thiện khả năng dẫn điện của hệ.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Một cơ sở sản xuất sử dụng 2,04 tấn Al<sub>2</sub>O<sub>3</sub> để điều chế nhôm với hiệu suất thu hồi đạt 90%. Lượng nhôm thu được cán thành lá nhôm (hao hụt gia công 5%), chia thành các cuộn dài 10 m, rộng 30 cm, dày 0,02 mm (D<sub>Al</sub> = 2,7 g/cm<sup>3</sup>). Số cuộn nhôm lá hoàn chỉnh sản xuất được là 5700 cuộn.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "m_Al thực tế sau gia công = 1080 × 0,90 × 0,95 kg; thể tích 1 cuộn = 1000 × 30 × 0,002 = 60 cm3."
+    ],
+    "solution": "<b>a) Sai:</b> Anode than chì bị ăn mòn chủ yếu do phản ứng với khí <b>O<sub>2</sub></b> sinh ra ở anode tạo CO và CO<sub>2</sub>.<br><b>b) Đúng:</b> Nhôm lỏng nặng hơn hỗn hợp điện phân nóng chảy nên lắng xuống đáy thùng và được bảo vệ khỏi không khí.<br><b>c) Đúng:</b> Cryolite hạ nhiệt độ nóng chảy của Al<sub>2</sub>O<sub>3</sub> từ ~2050 °C xuống ~950 °C và tăng độ dẫn điện.<br><b>d) Đúng:</b> n<sub>Al<sub>2</sub>O<sub>3</sub></sub> = 2,04·10<sup>6</sup> / 102 = 20 000 mol ⇒ m<sub>Al lí thuyết</sub> = 40 000 × 27 = 1 080 000 g. Sau hiệu suất 90% và hao hụt 5%: m<sub>Al</sub> = 1 080 000 × 0,90 × 0,95 = 923 400 g. Khối lượng 1 cuộn = (1000 × 30 × 0,002) × 2,7 = 162 g ⇒ Số cuộn = 923 400 / 162 = <b>5700 cuộn</b>."
+  },
+  {
+    "id": "nk_tf4",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "image": "images/nk_tf4.webp",
+    "stem": "<p>Pin Galvani Zn – Cu được thiết lập bằng cách nhúng thanh Zn vào 100 mL dung dịch ZnSO<sub>4</sub> 1,00 M và thanh Cu vào 100 mL dung dịch CuSO<sub>4</sub> 1,00 M, nối bằng cầu muối KNO<sub>3</sub>. Cho E°(Cu<sup>2+</sup>/Cu) = +0,34 V và E°(Zn<sup>2+</sup>/Zn) = −0,76 V. Sau một thời gian hoạt động, khối lượng điện cực Zn giảm 2,60 gam (sự trung hòa điện tích chỉ thực hiện nhờ ion từ cầu muối).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong quá trình pin hoạt động, electron di chuyển qua dây dẫn từ điện cực Zn đến điện cực Cu, đồng thời ion NO<sub>3</sub><sup>−</sup> từ cầu muối di chuyển về phía ngăn chứa điện cực Zn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Sức điện động chuẩn của pin Galvani Zn – Cu là 1,10 V.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong quá trình pin hoạt động, số mol ion Cu<sup>2+</sup> giảm nên tổng số mol các ion trong dung dịch ở ngăn chứa điện cực Cu giảm.",
+        "ans": false,
+        "trap": "Mất 1 mol Cu2+ thì có 2 mol K+ từ cầu muối đi vào để trung hòa điện tích -> tổng số mol ion TĂNG!"
+      },
+      {
+        "label": "d",
+        "text": "Sau khoảng thời gian trên, khối lượng điện cực Cu tăng 2,60 gam so với ban đầu.",
+        "ans": false,
+        "trap": "n_Zn = 2,60/65 = 0,04 mol -> m_Cu tăng = 0,04 × 64 = 2,56 g (không phải 2,60 g)"
+      }
+    ],
+    "hints": [
+      "Để ý điện tích: 1 Cu2+ mất đi cần 2 K+ bổ sung từ cầu muối; M_Zn = 65 ≠ M_Cu = 64."
+    ],
+    "solution": "<b>a) Đúng:</b> Zn là anode (−) nhường electron sang Cu (cathode +); ngăn Zn dư điện tích dương Zn<sup>2+</sup> nên anion NO<sub>3</sub><sup>−</sup> di chuyển từ cầu muối sang ngăn Zn.<br><b>b) Đúng:</b> E°<sub>pin</sub> = 0,34 − (−0,76) = <b>1,10 V</b>.<br><b>c) Sai:</b> Khi 1 mol Cu<sup>2+</sup> bị khử ở ngăn Cu, có <b>2 mol K<sup>+</sup></b> từ cầu muối đi vào ngăn Cu để trung hòa điện tích ⇒ tổng số mol ion trong ngăn Cu <b>tăng lên</b>.<br><b>d) Sai:</b> n<sub>Zn tan</sub> = 2,60 / 65 = 0,04 mol ⇒ n<sub>Cu bám</sub> = 0,04 mol ⇒ m<sub>Cu tăng</sub> = 0,04 × 64 = <b>2,56 gam</b>."
+  },
+  {
+    "id": "nk_sa1",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Các kim loại X, Y, Z, T được đánh số thứ tự lần lượt từ 1 đến 4. Cho các pin điện hóa (kim loại đứng trước là anode, đứng sau là cathode) và sức điện động chuẩn:</p><table class='data-table'><thead><tr><th>Pin điện hóa</th><th>X – Y</th><th>T – X</th><th>Z – X</th></tr></thead><tbody><tr><td>E°<sub>pin</sub> (V)</td><td>0,32</td><td>0,46</td><td>1,24</td></tr></tbody></table><p>Sắp xếp các kim loại (ứng với các số 1, 2, 3, 4) theo chiều giảm dần tính khử từ trái sang phải (ví dụ: 1324, 4321).</p>",
+    "answer": "3412",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Chú ý thứ tự đánh số: X=1, Y=2, Z=3, T=4"
+    ],
+    "hints": [
+      "Anode có tính khử mạnh hơn cathode; E°(Z–X) > E°(T–X) nên Z khử mạnh hơn T."
+    ],
+    "solution": "Từ kí hiệu pin (anode – cathode): X khử mạnh hơn Y; T và Z đều khử mạnh hơn X. Vì E°(Z–X) = 1,24 V &gt; E°(T–X) = 0,46 V nên Z có tính khử mạnh hơn T ⇒ Chiều giảm dần tính khử: <b>Z &gt; T &gt; X &gt; Y</b>, ứng với bộ số <b>3412</b>."
+  },
+  {
+    "id": "nk_sa2",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Trong phương pháp Kjeldahl, hàm lượng protein được tính theo w = 6,38x (x là % khối lượng N). Một mẫu sữa chứa melamine (C<sub>3</sub>H<sub>6</sub>N<sub>6</sub>) được phân tích như sau:</p><ul><li><b>Bước 1:</b> Chuyển N trong 10,00 g mẫu sữa thành NH<sub>3</sub> (hiệu suất 98%), hấp thụ vào 50,00 mL HCl 0,100 M, chuẩn độ acid dư hết trung bình 12,60 mL NaOH 0,100 M.</li><li><b>Bước 2:</b> Phân tích LC-MS/MS xác định hàm lượng melamine là 120 mg/kg.</li></ul><p>Biết N chỉ từ protein và melamine (cùng hiệu suất 98%). Tính hàm lượng protein thực tế (%) trong mẫu sữa (làm tròn đến hàng phần trăm).</p>",
+    "answer": "3,36",
+    "tolerance": 0.02,
+    "unit": "%",
+    "traps": [
+      "Phải chia cho hiệu suất 98% để ra tổng N ban đầu rồi trừ đi N của melamine"
+    ],
+    "hints": [
+      "n_NH3 = 3,74 mmol → n_N tổng = 3,74/0,98 mmol; m_melamine trong 10 g sữa = 1,20 mg."
+    ],
+    "solution": "n<sub>NH<sub>3</sub></sub> = (50,00 − 12,60)×10<sup>−3</sup> × 0,100 = 3,74·10<sup>−3</sup> mol ⇒ n<sub>N tổng</sub> = 3,74·10<sup>−3</sup> / 0,98 ≈ 3,81633·10<sup>−3</sup> mol.<br>Trong 10,00 g sữa (= 0,01 kg) có m<sub>melamine</sub> = 1,20 mg = 1,20·10<sup>−3</sup> g ⇒ n<sub>N (melamine)</sub> = (1,20·10<sup>−3</sup> / 126) × 6 ≈ 5,714·10<sup>−5</sup> mol.<br>n<sub>N (protein)</sub> = 3,81633·10<sup>−3</sup> − 5,714·10<sup>−5</sup> = 3,75918·10<sup>−3</sup> mol ⇒ %N<sub>protein</sub> = (3,75918·10<sup>−3</sup> × 14 / 10,00)×100% = 0,52629%.<br>Hàm lượng protein thực tế = 6,38 × 0,52629% ≈ <b>3,36%</b>."
+  },
+  {
+    "id": "nk_sa3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Cô đặc 150 tấn nước mía chứa 16,8% saccharose đến bão hòa ở 90 °C, rồi làm lạnh xuống 20 °C. Độ tan của saccharose ở 90 °C và 20 °C lần lượt là 420 g và 211,5 g trong 100 g nước. Tính khối lượng (tấn) saccharose kết tinh (làm tròn đến hàng phần mười).</p>",
+    "answer": "12,5",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [
+      "Tính khối lượng nước còn lại sau cô đặc ở 90 °C, không dùng khối lượng nước ban đầu"
+    ],
+    "hints": [
+      "m_saccharose = 25,2 tấn → m_H2O ở 90 °C = 25,2 / 4,20 = 6,0 tấn."
+    ],
+    "solution": "m<sub>saccharose</sub> = 150 × 16,8% = 25,2 tấn.<br>Ở 90 °C (bão hòa, S = 420 g/100 g nước): m<sub>H<sub>2</sub>O</sub> = 25,2 / 4,20 = 6,0 tấn.<br>Khi làm lạnh xuống 20 °C (S = 211,5 g/100 g nước): m<sub>saccharose còn tan</sub> = 6,0 × 2,115 = 12,69 tấn.<br>Khối lượng saccharose kết tinh = 25,2 − 12,69 = 12,51 ≈ <b>12,5 tấn</b>."
+  },
+  {
+    "id": "nk_sa4",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Một tín chỉ carbon tương ứng với 1 tấn CO<sub>2</sub> tương đương được loại bỏ khỏi khí quyển. Một doanh nghiệp trồng 150 ha rừng keo lai mật độ 1600 cây/ha. Sau 7 năm, tỉ lệ cây sống đạt 90%, trung bình mỗi cây thu được 60 kg gỗ khô chứa 48% cellulose về khối lượng. Giả sử lượng CO<sub>2</sub> đủ điều kiện cấp tín chỉ bằng 80% lượng CO<sub>2</sub> hấp thụ để tạo cellulose. Tính số tín chỉ carbon được cấp (làm tròn đến hàng đơn vị).</p>",
+    "answer": "8110",
+    "tolerance": 1,
+    "unit": "tín chỉ",
+    "traps": [
+      "Đổi kg sang tấn và nhân hệ số 80%"
+    ],
+    "hints": [
+      "6n CO2 → (C6H10O5)n: cứ 162 g cellulose hấp thụ 264 g CO2."
+    ],
+    "solution": "Khối lượng cellulose = 150 × 1600 × 90% × 60 × 48% = 6 220 800 kg = 6 220,8 tấn.<br>Theo quang hợp 6nCO<sub>2</sub> + 5nH<sub>2</sub>O → (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> + 6nO<sub>2</sub>:<br>m<sub>CO<sub>2</sub> hấp thụ</sub> = (6 220,8 / 162) × 264 = 10 137,6 tấn.<br>Số tín chỉ carbon = 10 137,6 × 80% = 8 110,08 ≈ <b>8110</b>."
+  },
+  {
+    "id": "nk_sa5",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Cho các chất: methyl formate, propan-1-ol, methyl acetate, propionic acid và các giá trị nhiệt độ sôi (không theo thứ tự) là 141 °C; 97,2 °C; 31,8 °C; 57,1 °C. Nhiệt độ sôi của methyl acetate có giá trị là bao nhiêu (°C)?</p>",
+    "answer": "57,1",
+    "tolerance": 0.1,
+    "unit": "°C",
+    "traps": [
+      "So sánh liên kết hydrogen: ester < alcohol < carboxylic acid"
+    ],
+    "hints": [
+      "Thứ tự tăng nhiệt độ sôi: HCOOCH3 < CH3COOCH3 < C3H7OH < C2H5COOH."
+    ],
+    "solution": "Ester không tạo liên kết hydrogen giữa các phân tử nên sôi thấp nhất, tiếp đến là alcohol rồi carboxylic acid: HCOOCH<sub>3</sub> (31,8 °C) &lt; CH<sub>3</sub>COOCH<sub>3</sub> (<b>57,1 °C</b>) &lt; CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH (97,2 °C) &lt; C<sub>2</sub>H<sub>5</sub>COOH (141 °C). Đáp số: <b>57,1</b>."
+  },
+  {
+    "id": "nk_sa6",
+    "grade": "11",
+    "chapter": "Hydrocarbon & Nhiên liệu",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+    "stem": "<p>Một nhà máy nhiệt điện khí LNG và một nhà máy nhiệt điện than đều sản xuất 15 triệu kWh điện mỗi ngày (1 kWh = 3600 kJ):</p><ul><li><b>LNG:</b> 96% CH<sub>4</sub> và 4% C<sub>2</sub>H<sub>6</sub> về số mol; nhiệt cháy lần lượt 890 kJ/mol và 1560 kJ/mol; hiệu suất chuyển hóa thành điện năng 55%.</li><li><b>Than đá:</b> 75% C về khối lượng; nhiệt cháy 2,8×10<sup>7</sup> kJ/tấn; hiệu suất chuyển hóa thành điện năng 40%.</li></ul><p>Mỗi ngày, dùng LNG thay cho than đá giúp giảm được bao nhiêu tấn CO<sub>2</sub> phát thải (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "8358",
+    "tolerance": 2,
+    "unit": "tấn",
+    "traps": [
+      "1 mol LNG (0,96 CH4 + 0,04 C2H6) sinh ra 0,96×1 + 0,04×2 = 1,04 mol CO2"
+    ],
+    "hints": [
+      "Điện năng E = 5,4×10^10 kJ; tính lượng CO2 của từng nhà máy rồi lấy hiệu."
+    ],
+    "solution": "Điện năng sản xuất mỗi ngày: E = 15×10<sup>6</sup> × 3600 = 5,4×10<sup>10</sup> kJ.<br>• <b>Nhiệt điện than:</b> Q<sub>than</sub> = 5,4×10<sup>10</sup> / 0,40 = 1,35×10<sup>11</sup> kJ ⇒ m<sub>than</sub> = 1,35×10<sup>11</sup> / 2,8×10<sup>7</sup> = 4821,43 tấn ⇒ m<sub>CO<sub>2</sub> (than)</sub> = 4821,43 × 75% × (44 / 12) = 13 258,93 tấn.<br>• <b>Nhiệt điện LNG:</b> Q<sub>LNG</sub> = 5,4×10<sup>10</sup> / 0,55 = 9,81818×10<sup>10</sup> kJ. 1 mol LNG tỏa 0,96×890 + 0,04×1560 = 916,8 kJ và sinh 0,96 + 0,08 = 1,04 mol CO<sub>2</sub> ⇒ n<sub>LNG</sub> = 1,07092×10<sup>8</sup> mol ⇒ m<sub>CO<sub>2</sub> (LNG)</sub> = 1,07092×10<sup>8</sup> × 1,04 × 44 × 10<sup>−6</sup> = 4 900,52 tấn.<br>• Lượng CO<sub>2</sub> giảm = 13 258,93 − 4 900,52 = 8 358,41 ≈ <b>8358 tấn</b>."
+  }
+]

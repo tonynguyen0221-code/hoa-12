@@ -1,0 +1,665 @@
+[
+  {
+    "id": "bgd_q1",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Đặc điểm nào sau đây <b>không đúng</b> đối với methylamine?</p>",
+    "options": [
+      "A. Methylamine có công thức phân tử CH<sub>5</sub>N.",
+      "B. Methylamine là amine bậc ba.",
+      "C. Methylamine phản ứng được với dung dịch HCl.",
+      "D. Methylamine làm quỳ tím ẩm đổi thành màu xanh."
+    ],
+    "answer": "B",
+    "hints": [
+      "Methylamine là CH3NH2 (amine bậc một)."
+    ],
+    "solution": "Methylamine (CH<sub>3</sub>NH<sub>2</sub>) là <b>amine bậc một</b>, không phải bậc ba → chọn <b>B</b>."
+  },
+  {
+    "id": "bgd_q2",
+    "grade": "10",
+    "chapter": "Bảng tuần hoàn",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Hai nguyên tố Na (Z = 11) và K (Z = 19) thuộc cùng nhóm IA. Nguyên tử Na có tính kim loại yếu hơn K vì trong cùng một nhóm A, theo chiều tăng điện tích hạt nhân, bán kính nguyên tử …(1)… nhanh nên lực hút của hạt nhân tới electron hoá trị …(2)…, làm tăng khả năng nhường electron. Nội dung phù hợp với (1), (2) lần lượt là</p>",
+    "options": [
+      "A. (1) tăng, (2) giảm.",
+      "B. (1) giảm, (2) giảm.",
+      "C. (1) tăng, (2) tăng.",
+      "D. (1) giảm, (2) tăng."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đi từ trên xuống trong nhóm A: số lớp electron tăng → bán kính tăng → lực hút hạt nhân giảm."
+    ],
+    "solution": "Từ trên xuống trong nhóm A, bán kính nguyên tử <b>tăng</b> nhanh và lực hút hạt nhân tới electron hóa trị <b>giảm</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "bgd_q3",
+    "grade": "11",
+    "chapter": "Đại cương hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Trong phân tử chất hữu cơ, carbon có hoá trị IV. Các nguyên tử carbon không những liên kết với nguyên tử của các nguyên tố khác mà còn có thể liên kết với nhau tạo thành mạch carbon. Những nội dung này được nêu trong</p>",
+    "options": [
+      "A. quy tắc Markovnikov.",
+      "B. thuyết cấu tạo hoá học.",
+      "C. quy tắc Zaitsev.",
+      "D. thuyết acid–base của Brønsted–Lowry."
+    ],
+    "answer": "B",
+    "hints": [
+      "Thuyết cấu tạo hóa học của Butlerov."
+    ],
+    "solution": "Đây là luận điểm cơ bản của <b>thuyết cấu tạo hóa học</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "bgd_q4",
+    "grade": "12",
+    "chapter": "Phức chất & Kim loại chuyển tiếp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Khi hoà tan hoàn toàn copper(II) sulfate (CuSO<sub>4</sub>) khan, màu trắng vào nước thì quan sát thấy</p>",
+    "options": [
+      "A. kết tủa xuất hiện.",
+      "B. dung dịch có màu xanh.",
+      "C. bọt khí thoát ra.",
+      "D. chất lỏng tách thành hai lớp."
+    ],
+    "answer": "B",
+    "hints": [
+      "Ion Cu2+ tạo phức aqua [Cu(H2O)6]2+ màu xanh lam."
+    ],
+    "solution": "CuSO<sub>4</sub> khan tan trong nước tạo phức [Cu(OH<sub>2</sub>)<sub>6</sub>]<sup>2+</sup> làm <b>dung dịch có màu xanh</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "bgd_q5",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "image": "images/bgd_q5.webp",
+    "stem": "<p>Cho chất giặt rửa tổng hợp X có cấu tạo như hình vẽ. Ứng dụng làm chất giặt rửa của X dựa trên đặc điểm cấu tạo nào sau đây?</p>",
+    "options": [
+      "A. Phân tử X có nhóm sulfate (–OSO<sub>3</sub><sup>−</sup>) và gốc hydrocarbon mạch dài đều là phần kị nước.",
+      "B. Phân tử X có nhóm sulfate (–OSO<sub>3</sub><sup>−</sup>) và gốc hydrocarbon mạch dài đều là phần ưa nước.",
+      "C. Phân tử X có phần kị nước là nhóm sulfate (–OSO<sub>3</sub><sup>−</sup>) và phần ưa nước là gốc hydrocarbon mạch dài.",
+      "D. Phân tử X có phần ưa nước là nhóm sulfate (–OSO<sub>3</sub><sup>−</sup>) và phần kị nước là gốc hydrocarbon mạch dài."
+    ],
+    "answer": "D",
+    "hints": [
+      "Đầu ion phân cực (–OSO3−) ưa nước; đuôi hydrocarbon không phân cực kị nước."
+    ],
+    "solution": "Phần ưa nước là nhóm sulfate (–OSO<sub>3</sub><sup>−</sup>) và phần kị nước là gốc hydrocarbon mạch dài → chọn <b>D</b>."
+  },
+  {
+    "id": "bgd_q6",
+    "grade": "12",
+    "chapter": "Phức chất & Kim loại chuyển tiếp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Phức chất aqua của Fe<sup>3+</sup> có dạng hình học bát diện. Công thức của phức chất này là</p>",
+    "options": [
+      "A. [Fe(CN)<sub>6</sub>]<sup>3−</sup>.",
+      "B. [Fe(CN)<sub>6</sub>]<sup>4−</sup>.",
+      "C. [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup>.",
+      "D. [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>2+</sup>."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phức aqua có phối tử H2O và ion trung tâm Fe3+."
+    ],
+    "solution": "Phức aqua bát diện của Fe<sup>3+</sup> có công thức <b>[Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup></b> → chọn <b>C</b>."
+  },
+  {
+    "id": "bgd_q7",
+    "grade": "11",
+    "chapter": "Đại cương hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Cho bảng số sóng hấp thụ đặc trưng trên phổ hồng ngoại:</p><table class='data-table'><thead><tr><th>Liên kết</th><th>N–H</th><th>O–H</th><th>C=O</th></tr></thead><tbody><tr><td>Số sóng (cm<sup>−1</sup>)</td><td>3300 – 3000</td><td>3500 – 3200</td><td>1750 – 1670</td></tr></tbody></table><p>Phổ hồng ngoại của chất hữu cơ X có tín hiệu hấp thụ đặc trưng ở 1710 cm<sup>−1</sup>. Chất X có thể là chất nào sau đây?</p>",
+    "options": [
+      "A. CH<sub>3</sub>CH<sub>2</sub>OH.",
+      "B. CH<sub>3</sub>NHCH<sub>3</sub>.",
+      "C. CH<sub>3</sub>COCH<sub>3</sub>.",
+      "D. CH<sub>3</sub>OH."
+    ],
+    "answer": "C",
+    "hints": [
+      "1710 cm−1 thuộc vùng C=O (1750–1670 cm−1)."
+    ],
+    "solution": "Tín hiệu ở 1710 cm<sup>−1</sup> đặc trưng cho liên kết C=O ⇒ X là ketone <b>CH<sub>3</sub>COCH<sub>3</sub></b> → chọn <b>C</b>."
+  },
+  {
+    "id": "bgd_q8",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Khi pin Galvani Zn–Cu hoạt động, quá trình nào sau đây xảy ra ở cathode?</p>",
+    "options": [
+      "A. Zn<sup>2+</sup> + 2e → Zn.",
+      "B. Cu<sup>2+</sup> + 2e → Cu.",
+      "C. Cu → Cu<sup>2+</sup> + 2e.",
+      "D. Zn → Zn<sup>2+</sup> + 2e."
+    ],
+    "answer": "B",
+    "hints": [
+      "Ở cathode (+) của pin Zn–Cu xảy ra quá trình khử ion Cu2+."
+    ],
+    "solution": "Tại cathode (+) xảy ra sự khử: <b>Cu<sup>2+</sup> + 2e → Cu</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "bgd_q9",
+    "grade": "11",
+    "chapter": "Đại cương hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "image": "images/bgd_q9.webp",
+    "stem": "<p>Hình vẽ minh họa một số dụng cụ thuỷ tinh phổ biến trong phòng thí nghiệm: phễu chiết (I), ống đong (II), burette (III) và ống sinh hàn (IV). Dụng cụ nào có vai trò ngưng tụ chất ở dạng hơi thành dạng lỏng?</p>",
+    "options": [
+      "A. Phễu chiết.",
+      "B. Ống sinh hàn.",
+      "C. Burette.",
+      "D. Ống đong."
+    ],
+    "answer": "B",
+    "hints": [
+      "Ống sinh hàn làm lạnh để ngưng tụ hơi thành chất lỏng."
+    ],
+    "solution": "<b>Ống sinh hàn</b> (IV) dùng để làm lạnh và ngưng tụ chất ở dạng hơi thành dạng lỏng → chọn <b>B</b>."
+  },
+  {
+    "id": "bgd_q10",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Quá trình oxi hoá–khử xảy ra tại các điện cực khi có dòng điện một chiều đi qua chất điện li nóng chảy hoặc dung dịch chất điện li được gọi là</p>",
+    "options": [
+      "A. sự điện phân.",
+      "B. sự thuỷ phân.",
+      "C. sự điện di.",
+      "D. sự điện li."
+    ],
+    "answer": "A",
+    "hints": [
+      "Định nghĩa sự điện phân trong SGK Hóa học 12."
+    ],
+    "solution": "Đây là định nghĩa của <b>sự điện phân</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "bgd_q11",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Công thức cấu tạo thu gọn của 2-methylpropane là</p>",
+    "options": [
+      "A. CH<sub>3</sub>CH<sub>3</sub>.",
+      "B. CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>.",
+      "C. CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>.",
+      "D. CH<sub>3</sub>CH(CH<sub>3</sub>)<sub>2</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Mạch chính 3 C có 1 nhánh –CH3 ở C2."
+    ],
+    "solution": "2-methylpropane (isobutane) có công thức thu gọn <b>CH<sub>3</sub>CH(CH<sub>3</sub>)<sub>2</sub></b> → chọn <b>D</b>."
+  },
+  {
+    "id": "bgd_q12",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Khi nghiên cứu ảnh hưởng của lượng H<sub>2</sub>SO<sub>4</sub> đặc đến hiệu suất điều chế ethyl acetate từ ethanol 90° và acetic acid nguyên chất, nhóm học sinh liệt kê các yếu tố cho 3 thí nghiệm:</p><p>(1) Nhiệt độ khi thực hiện phản ứng.<br>(2) Thể tích dung dịch H<sub>2</sub>SO<sub>4</sub> 98%.<br>(3) Thể tích ethanol và acetic acid ban đầu.<br>(4) Thời gian thực hiện phản ứng.</p><p>Những yếu tố nào cần được thiết lập giống nhau ở cả ba thí nghiệm?</p>",
+    "options": [
+      "A. (2), (3), (4).",
+      "B. (1), (2), (3).",
+      "C. (1), (2), (4).",
+      "D. (1), (3), (4)."
+    ],
+    "answer": "D",
+    "hints": [
+      "Chỉ thay đổi yếu tố cần khảo sát (lượng H2SO4 đặc), giữ cố định tất cả yếu tố còn lại."
+    ],
+    "solution": "Vì khảo sát ảnh hưởng của lượng H<sub>2</sub>SO<sub>4</sub> đặc (2) nên phải thay đổi (2) và giữ cố định (1), (3), (4) → chọn <b>D</b>."
+  },
+  {
+    "id": "bgd_q13",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Tên thông thường của chất có công thức cấu tạo CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH là</p>",
+    "options": [
+      "A. lysine.",
+      "B. valine.",
+      "C. glycine.",
+      "D. alanine."
+    ],
+    "answer": "D",
+    "hints": [
+      "CH3–CH(NH2)–COOH có 3 C là alanine."
+    ],
+    "solution": "CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH có tên thông thường là <b>alanine</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "bgd_q14",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Ứng dụng nào sau đây là của sodium hydrogencarbonate (NaHCO<sub>3</sub>)?</p>",
+    "options": [
+      "A. Làm tăng độ xốp của bánh.",
+      "B. Khắc các chi tiết lên thuỷ tinh.",
+      "C. Khử trùng nước bể bơi.",
+      "D. Sản xuất sulfuric acid."
+    ],
+    "answer": "A",
+    "hints": [
+      "NaHCO3 là baking soda (bột nở)."
+    ],
+    "solution": "NaHCO<sub>3</sub> bị nhiệt phân sinh khí CO<sub>2</sub> giúp <b>làm tăng độ xốp của bánh</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "bgd_q15",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Dung dịch nào sau đây <b>không</b> phản ứng được với dung dịch potassium hydroxide (KOH)?</p>",
+    "options": [
+      "A. HCl.",
+      "B. NaNO<sub>3</sub>.",
+      "C. HNO<sub>3</sub>.",
+      "D. MgCl<sub>2</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Điều kiện phản ứng trao đổi ion: tạo kết tủa, khí hoặc chất điện li yếu."
+    ],
+    "solution": "NaNO<sub>3</sub> không tạo kết tủa, khí hay chất điện li yếu với KOH nên <b>không phản ứng</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "bgd_q16",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Trong một hồ nuôi cá, người ta xác định pH là 6,2 nên cần nâng pH từ từ đến khoảng 6,5 – 8,0 (tránh thay đổi pH đột ngột). Một giải pháp là cho chất bột X màu trắng có nguồn gốc tự nhiên vào hồ, sau một thời gian pH dần tăng đến giá trị phù hợp. Phát biểu nào sau đây <b>đúng</b>?</p>",
+    "options": [
+      "A. Chất X là CaCO<sub>3</sub> vì CaCO<sub>3</sub> phân hủy chậm trong nước tạo ra CaO, chất này phản ứng với acid nên làm tăng pH của nước.",
+      "B. Chất X là CaCO<sub>3</sub> vì CaCO<sub>3</sub> phản ứng với acid trong nước nên làm tăng chậm pH của nước.",
+      "C. Chất X là CaO vì CaO phản ứng với nước tạo thành Ca(OH)<sub>2</sub>, chất này hấp thụ khí O<sub>2</sub> trong nước hồ nên làm tăng pH.",
+      "D. Chất X là CaO vì CaO phản ứng với nước và toả nhiệt mạnh làm các acid bay hơi, giúp tăng pH nước hồ."
+    ],
+    "answer": "B",
+    "hints": [
+      "CaCO3 ít tan nên trung hòa acid từ từ, tránh sốc pH cho cá."
+    ],
+    "solution": "Chất X là bột đá vôi <b>CaCO<sub>3</sub></b> (ít tan trong nước), phản ứng từ từ với H<sup>+</sup> trong nước nên nâng pH một cách chậm rãi, an toàn cho cá → chọn <b>B</b>."
+  },
+  {
+    "id": "bgd_q17",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Để nâng pH của nước trong hồ cá (từ 6,2 lên 6,5–8,0), một học sinh đề xuất dùng dung dịch muối ăn (NaCl) loãng. Một số ý kiến đánh giá:</p><p>(1) Không sử dụng được vì ion Na<sup>+</sup> trong NaCl làm tăng tính cứng của nước.<br>(2) Không sử dụng được vì các ion Na<sup>+</sup>, Cl<sup>−</sup> không thuỷ phân nên hầu như không làm thay đổi pH của nước.<br>(3) Sử dụng được vì dung dịch NaCl có pH = 7,0 nằm trong khoảng pH phù hợp với nước hồ cá.<br>(4) Sử dụng được vì ion Cl<sup>−</sup> trong NaCl thuỷ phân tạo ra ion OH<sup>−</sup> và làm tăng pH.</p><p>Ý kiến đánh giá hợp lí là</p>",
+    "options": [
+      "A. (3).",
+      "B. (4).",
+      "C. (2).",
+      "D. (1)."
+    ],
+    "answer": "C",
+    "hints": [
+      "Na+ và Cl− là các ion trung tính không bị thủy phân nên không khử được H+ dư trong hồ."
+    ],
+    "solution": "Na<sup>+</sup> và Cl<sup>−</sup> đều không bị thủy phân nên thêm NaCl loãng không trung hòa được acid, hầu như không làm thay đổi pH của nước hồ → ý kiến (2) đúng, chọn <b>C</b>."
+  },
+  {
+    "id": "bgd_q18",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Lòng trắng trứng chuyển từ dạng lỏng sang dạng rắn khi đun nóng. Hiện tượng này là do quá trình nào sau đây?</p>",
+    "options": [
+      "A. Đông tụ protein.",
+      "B. Thuỷ phân protein.",
+      "C. Trùng ngưng amino acid.",
+      "D. Điện di amino acid."
+    ],
+    "answer": "A",
+    "hints": [
+      "Dưới tác dụng của nhiệt độ, albumin trong lòng trắng trứng bị đông tụ."
+    ],
+    "solution": "Khi đun nóng, lòng trắng trứng xảy ra sự <b>đông tụ protein</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "bgd_tf1",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Soda (Na<sub>2</sub>CO<sub>3</sub>) được sản xuất theo phương pháp Solvay gồm hai giai đoạn:</p><ul><li><b>Giai đoạn tạo NaHCO<sub>3</sub>:</b> NaCl(aq) + CO<sub>2</sub>(aq) + NH<sub>3</sub>(aq) + H<sub>2</sub>O(l) ⇌ NaHCO<sub>3</sub>(s) + NH<sub>4</sub>Cl(aq) (1), Δ<sub>r</sub>H &lt; 0. Sau khi tách NaHCO<sub>3</sub>, cho CaO phản ứng với dung dịch NH<sub>4</sub>Cl.</li><li><b>Giai đoạn tạo Na<sub>2</sub>CO<sub>3</sub>:</b> Nhiệt phân NaHCO<sub>3</sub> thu lấy Na<sub>2</sub>CO<sub>3</sub>.</li></ul>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tên gọi của hợp chất Na<sub>2</sub>CO<sub>3</sub> là sodium carbonate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Việc cho CaO phản ứng với dung dịch NH<sub>4</sub>Cl nhằm mục đích làm giảm pH của dung dịch.",
+        "ans": false,
+        "trap": "Mục đích là tái sinh khí NH3 để tuần hoàn lại chu trình sản xuất"
+      },
+      {
+        "label": "c",
+        "text": "NaHCO<sub>3</sub> được tách ra khỏi hệ phản ứng bằng phương pháp sắc kí cột.",
+        "ans": false,
+        "trap": "NaHCO3 ít tan kết tinh ở thể rắn nên tách bằng phương pháp LỌC"
+      },
+      {
+        "label": "d",
+        "text": "Do phản ứng (1) tỏa nhiệt nên khi hạ nhiệt độ hệ phản ứng, cân bằng (1) chuyển dịch theo chiều nghịch.",
+        "ans": false,
+        "trap": "Hạ nhiệt độ làm cân bằng chuyển dịch theo chiều tỏa nhiệt (chiều THUẬN)"
+      }
+    ],
+    "hints": [
+      "CaO tái sinh NH3; NaHCO3 rắn tách bằng lọc; giảm T đẩy cân bằng tỏa nhiệt theo chiều thuận."
+    ],
+    "solution": "<b>a) Đúng:</b> Na<sub>2</sub>CO<sub>3</sub> có tên gọi là sodium carbonate.<br><b>b) Sai:</b> Cho CaO tác dụng với NH<sub>4</sub>Cl nhằm <b>tái sinh khí NH<sub>3</sub></b> quay vòng lại quá trình Solvay (và làm tăng pH, không phải giảm).<br><b>c) Sai:</b> NaHCO<sub>3</sub>(s) tách ra bằng phương pháp <b>lọc</b> (không phải sắc kí cột).<br><b>d) Sai:</b> Phản ứng (1) tỏa nhiệt (Δ<sub>r</sub>H &lt; 0) nên khi hạ nhiệt độ, cân bằng chuyển dịch theo <b>chiều thuận</b>."
+  },
+  {
+    "id": "bgd_tf2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "image": "images/bgd_tf2.webp",
+    "stem": "<p>Hình vẽ mô tả cấu tạo của α-glucose, β-fructose và saccharose, trong đó các nhóm –OH khoanh tròn là nhóm –OH hemiacetal của α-glucose và nhóm –OH hemiketal của β-fructose:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Đơn vị α-glucose và đơn vị β-fructose trong saccharose liên kết với nhau qua liên kết α-1,4-glycoside.",
+        "ans": false,
+        "trap": "Liên kết giữa C1 của α-glucose và C2 của β-fructose là liên kết α-1,2-glycoside"
+      },
+      {
+        "label": "b",
+        "text": "Do cả glucose và fructose đều không bị thuỷ phân nên chúng thuộc loại monosaccharide.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Khác với glucose và fructose, saccharose không có dạng mở vòng vì trong phân tử saccharose không chứa nhóm –OH hemiacetal và –OH hemiketal.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Dung dịch saccharose hoà tan được Cu(OH)<sub>2</sub> trong môi trường kiềm tạo dung dịch màu xanh lam là do trong phân tử có chứa nhiều nhóm –OH liền kề.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Nhìn số đánh thứ tự carbon ở cầu nối –O– trong hình saccharose: nối từ C1 đến C2."
+    ],
+    "solution": "<b>a) Sai:</b> Trong saccharose là liên kết <b>α-1,2-glycoside</b> (nối C1 của α-glucose với C2 của β-fructose).<br><b>b) Đúng:</b> Monosaccharide là carbohydrate đơn giản nhất, không bị thủy phân.<br><b>c) Đúng:</b> Nhóm –OH hemiacetal (C1) và –OH hemiketal (C2) đã khóa vào liên kết glycoside nên saccharose không thể mở vòng.<br><b>d) Đúng:</b> Tính chất đặc trưng của polyalcohol có nhiều nhóm –OH kề nhau."
+  },
+  {
+    "id": "bgd_tf3",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Chuẩn độ",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Để kiểm chứng giả thuyết: <i>“Trong cùng thời gian bảo quản, phần trăm Fe(II) bị oxi hoá trong (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O lớn hơn trong FeSO<sub>4</sub>·7H<sub>2</sub>O”</i>, bạn Nam cân mẫu X chứa (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·FeSO<sub>4</sub>·6H<sub>2</sub>O và mẫu Y chứa FeSO<sub>4</sub>·7H<sub>2</sub>O tinh khiết (khối lượng m<sub>0</sub>). Sau 1 tháng bảo quản, cân lại (khối lượng m<sub>1</sub>), hòa tan pha thành 100,0 mL dung dịch rồi lấy 10,00 mL (+ 5 mL H<sub>2</sub>SO<sub>4</sub> 3 M) chuẩn độ bằng KMnO<sub>4</sub> 0,020 M (3 lần, lấy V<sub>tb</sub>):</p><table class='data-table'><thead><tr><th>Đại lượng</th><th>Mẫu X</th><th>Mẫu Y</th></tr></thead><tbody><tr><td>m<sub>0</sub> (gam)</td><td>3,136</td><td>2,780</td></tr><tr><td>m<sub>1</sub> (gam)</td><td>3,164</td><td>2,822</td></tr><tr><td>V<sub>tb</sub> (mL)</td><td>7,04</td><td>8,32</td></tr></tbody></table><p>Biết phần trăm Fe(II) bị oxi hoá trong mẫu X là x%.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tại thời điểm dung dịch có màu hồng bền ở bước 2, lượng Fe(II) trong bình tam giác đã phản ứng hết.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Giá trị của x là 82,4 (làm tròn đến hàng phần mười).",
+        "ans": false,
+        "trap": "Tính ra x = 12,0% (còn lại 88,0% Fe(II) chưa bị oxi hóa!)"
+      },
+      {
+        "label": "c",
+        "text": "Ngoài việc xác định được khối lượng O<sub>2</sub> phản ứng, kết quả thí nghiệm còn giúp Nam tính được khối lượng H<sub>2</sub>O đã hấp thu vào mỗi mẫu sau 1 tháng bảo quản.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Kết quả thu được của thí nghiệm đã bác bỏ giả thuyết của Nam.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "M(muối Mohr) = 392; M(FeSO4·7H2O) = 278; n_Fe2+ còn lại trong 100 mL = 10 × 5 × n_KMnO4."
+    ],
+    "solution": "<b>a) Đúng:</b> Màu hồng bền xuất hiện khi vừa dư 1 giọt KMnO<sub>4</sub>, chứng tỏ Fe<sup>2+</sup> đã phản ứng hết.<br><b>b) Sai:</b> Mẫu X: n<sub>Fe(II) bđ</sub> = 3,136 / 392 = 0,0080 mol; n<sub>Fe(II) còn</sub> = 10 × 5 × 0,00704 × 0,020 = 0,00704 mol ⇒ % bị oxi hóa x = [(0,0080 − 0,00704)/0,0080]×100% = <b>12,0%</b>.<br><b>c) Đúng:</b> Biết n<sub>Fe(III)</sub> ⇒ tính được n<sub>O<sub>2</sub></sub> = n<sub>Fe(III)</sub> / 4 ⇒ m<sub>O<sub>2</sub></sub>; từ độ tăng khối lượng m<sub>1</sub> − m<sub>0</sub> = m<sub>O<sub>2</sub></sub> + m<sub>H<sub>2</sub>O hút</sub> tính được m<sub>H<sub>2</sub>O</sub>.<br><b>d) Đúng:</b> Mẫu Y: n<sub>Fe(II) bđ</sub> = 2,780 / 278 = 0,0100 mol; n<sub>Fe(II) còn</sub> = 10 × 5 × 0,00832 × 0,020 = 0,00832 mol ⇒ % bị oxi hóa = <b>16,8%</b> &gt; 12,0% ⇒ muối Mohr bền hơn FeSO<sub>4</sub>·7H<sub>2</sub>O, bác bỏ giả thuyết của Nam."
+  },
+  {
+    "id": "bgd_tf4",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "image": "images/bgd_tf4.webp",
+    "stem": "<p>Trùng hợp acrylonitrile thu được polymer X theo phương trình hóa học như hình vẽ. Trong điều kiện thích hợp, trùng hợp vinyl chloride thu được polymer Y.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Polymer X được ứng dụng làm tơ tổng hợp còn polymer Y được ứng dụng làm chất dẻo.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Tên gọi của polymer X là polyacrylonitrile.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Số liên kết π (pi) trong một mắt xích polymer X nhiều hơn trong một phân tử acrylonitrile.",
+        "ans": false,
+        "trap": "Trùng hợp phá vỡ 1 liên kết π ở C=C nên mắt xích chỉ còn 2 liên kết π (trong –C≡N), ít hơn monomer (3 liên kết π)"
+      },
+      {
+        "label": "d",
+        "text": "Tương tự acrylonitrile, vinyl chloride tham gia được phản ứng trùng hợp vì trong cấu tạo cùng có nhóm CH<sub>2</sub>=CH–.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Nhóm –CN chứa liên kết ba –C≡N (2 liên kết π); trùng hợp làm mất liên kết π của C=C."
+    ],
+    "solution": "<b>a) Đúng:</b> X là tơ nitron (olon – tơ tổng hợp); Y là PVC (chất dẻo).<br><b>b) Đúng:</b> Trùng hợp acrylonitrile tạo polyacrylonitrile.<br><b>c) Sai:</b> Monomer CH<sub>2</sub>=CH–C≡N có 3 liên kết π; sau trùng hợp liên kết đôi C=C mở ra nên mỗi mắt xích chỉ còn <b>2 liên kết π</b> (trong –C≡N), ít hơn monomer.<br><b>d) Đúng:</b> Cả hai đều chứa liên kết đôi kém bền ở nhóm vinyl CH<sub>2</sub>=CH–."
+  },
+  {
+    "id": "bgd_sa1",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Thế điện cực chuẩn của cặp oxi hoá–khử Zn<sup>2+</sup>/Zn và Sn<sup>2+</sup>/Sn lần lượt là −0,762 V và −0,137 V. Tính sức điện động chuẩn (theo V) của pin tạo bởi hai cặp oxi hoá–khử đã cho (làm tròn đến hàng phần trăm).</p>",
+    "answer": "0,63",
+    "tolerance": 0.01,
+    "unit": "V",
+    "traps": [
+      "0,625 làm tròn đến hàng phần trăm là 0,63"
+    ],
+    "hints": [
+      "E°pin = E°cathode − E°anode = −0,137 − (−0,762)."
+    ],
+    "solution": "E°<sub>pin</sub> = E°(Sn<sup>2+</sup>/Sn) − E°(Zn<sup>2+</sup>/Zn) = −0,137 − (−0,762) = 0,625 V ≈ <b>0,63 V</b>."
+  },
+  {
+    "id": "bgd_sa2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Cellulose nitrate có số gốc nitrate trung bình trên mỗi mắt xích là n<sub>tb</sub>. Một loại cellulose nitrate dùng làm thuốc nổ có phần trăm khối lượng nitrogen là 13,95%. Xác định giá trị n<sub>tb</sub> (làm tròn đến hàng phần trăm).</p>",
+    "answer": "2,93",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "M mắt xích = 162 + 45·n_tb"
+    ],
+    "hints": [
+      "14·n_tb / (162 + 45·n_tb) = 0,1395."
+    ],
+    "solution": "Công thức mắt xích: C<sub>6</sub>H<sub>7</sub>O<sub>2</sub>(OH)<sub>3−n</sub>(ONO<sub>2</sub>)<sub>n</sub> có M = 162 + 45n.<br>Ta có: 14n / (162 + 45n) = 0,1395 ⇒ n = (0,1395 × 162) / (14 − 0,1395 × 45) = 2,9264 ≈ <b>2,93</b>."
+  },
+  {
+    "id": "bgd_sa3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Cho các ester: (1) methyl propionate, (2) ethyl butyrate, (3) methyl acetate, (4) ethyl propionate. Biết độ tan trong nước (25 °C) giảm khi số nguyên tử carbon tăng. Sắp xếp các ester theo chiều <b>tăng</b> độ tan trong nước thành bộ bốn số (ví dụ: 1234).</p>",
+    "answer": "2413",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Chiều TĂNG độ tan = chiều GIẢM số nguyên tử carbon"
+    ],
+    "hints": [
+      "Đếm số C: (1) C4, (2) C6, (3) C3, (4) C5."
+    ],
+    "solution": "Số nguyên tử carbon: (2) ethyl butyrate (6 C) &gt; (4) ethyl propionate (5 C) &gt; (1) methyl propionate (4 C) &gt; (3) methyl acetate (3 C). Do đó chiều tăng độ tan trong nước là <b>2413</b>."
+  },
+  {
+    "id": "bgd_sa4",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "image": "images/bgd_sa4.webp",
+    "stem": "<p>Thuỷ tinh borosilicate được tổng hợp từ soda (98% Na<sub>2</sub>CO<sub>3</sub>), borax (99% Na<sub>2</sub>B<sub>4</sub>O<sub>7</sub>·10H<sub>2</sub>O), silica (99% SiO<sub>2</sub>), bauxite (98% Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O) và phụ gia không chứa Na, B, Si, Al. Thành phần hóa học quy về oxide của thủy tinh:</p><table class='data-table'><thead><tr><th>Thành phần</th><th>SiO<sub>2</sub></th><th>Na<sub>2</sub>O</th><th>B<sub>2</sub>O<sub>3</sub></th><th>Al<sub>2</sub>O<sub>3</sub></th><th>Phụ gia</th></tr></thead><tbody><tr><td>% khối lượng</td><td>79%</td><td>8%</td><td>10%</td><td>2%</td><td>1%</td></tr></tbody></table><p>Tính khối lượng soda (kg) cần dùng để sản xuất 1 tấn thủy tinh borosilicate (làm tròn đến hàng phần mười, cho B = 11).</p>",
+    "answer": "62,3",
+    "tolerance": 0.1,
+    "unit": "kg",
+    "traps": [
+      "Borax Na2B4O7·10H2O cung cấp sẵn Na2O theo tỉ lệ 1 Na2O : 2 B2O3!"
+    ],
+    "hints": [
+      "Tính n_B2O3 = 100/70 kmol → n_Na2O từ borax = 50/70 kmol → n_Na2O từ soda = 80/62 − 50/70."
+    ],
+    "solution": "Trong 1 tấn (1000 kg) thủy tinh có 80 kg Na<sub>2</sub>O (n = 80/62 kmol) và 100 kg B<sub>2</sub>O<sub>3</sub> (M = 70 ⇒ n = 100/70 kmol).<br>Borax Na<sub>2</sub>B<sub>4</sub>O<sub>7</sub>·10H<sub>2</sub>O tương ứng Na<sub>2</sub>O·2B<sub>2</sub>O<sub>3</sub>·10H<sub>2</sub>O nên cung cấp lượng Na<sub>2</sub>O bằng ½·n<sub>B<sub>2</sub>O<sub>3</sub></sub> = 50/70 kmol.<br>Số kmol Na<sub>2</sub>CO<sub>3</sub> cần từ soda = n<sub>Na<sub>2</sub>O (soda)</sub> = 80/62 − 50/70 ≈ 0,576037 kmol.<br>Khối lượng soda (98% Na<sub>2</sub>CO<sub>3</sub>) = (0,576037 × 106) / 0,98 = 62,306 ≈ <b>62,3 kg</b>."
+  },
+  {
+    "id": "bgd_sa5",
+    "grade": "11",
+    "chapter": "Đại cương hữu cơ",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Cho các chất sau: (1) ethylene, (2) ethanol, (3) ethyl chloride, (4) acetaldehyde, (5) benzene, (6) acetic acid. Liệt kê theo trình tự từ nhỏ đến lớn các số ứng với các chất là dẫn xuất hydrocarbon.</p>",
+    "answer": "2346",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Ethylene và benzene chỉ gồm C và H nên là hydrocarbon"
+    ],
+    "hints": [
+      "Dẫn xuất hydrocarbon chứa thêm nguyên tố khác như O, Cl, N..."
+    ],
+    "solution": "Các dẫn xuất hydrocarbon gồm: (2) ethanol, (3) ethyl chloride, (4) acetaldehyde, (6) acetic acid → <b>2346</b>."
+  },
+  {
+    "id": "bgd_sa6",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+    "stem": "<p>Trong quy trình Ostwald sản xuất HNO<sub>3</sub>, hỗn hợp NH<sub>3</sub> và không khí (21% O<sub>2</sub>, 79% N<sub>2</sub>) có tỉ lệ mol a = n<sub>không khí</sub> / n<sub>NH<sub>3</sub></sub> đi qua xúc tác Rh–Pt (850 °C): 95% NH<sub>3</sub> tạo NO theo 4NH<sub>3</sub> + 5O<sub>2</sub> → 4NO + 6H<sub>2</sub>O và 5% NH<sub>3</sub> tạo N<sub>2</sub> theo 4NH<sub>3</sub> + 3O<sub>2</sub> → 2N<sub>2</sub> + 6H<sub>2</sub>O. Ở giai đoạn 2 (50 °C), toàn bộ NO bị oxi hóa hết thành NO<sub>2</sub> (2NO + O<sub>2</sub> → 2NO<sub>2</sub>). Sau khi ngưng tụ tách hết nước, O<sub>2</sub> còn lại chiếm 2,4% số mol hỗn hợp khí. Xác định giá trị của a (làm tròn đến hàng phần trăm).</p>",
+    "answer": "9,05",
+    "tolerance": 0.02,
+    "unit": "",
+    "traps": [
+      "Nhớ cộng cả 0,025 mol N2 sinh ra từ phản ứng phụ và trừ hết lượng nước đã ngưng tụ"
+    ],
+    "hints": [
+      "Chọn 1 mol NH3 và a mol không khí; tổng O2 tiêu thụ ở cả 2 giai đoạn = 1,70 mol."
+    ],
+    "solution": "Xét 1 mol NH<sub>3</sub> và <i>a</i> mol không khí (0,21a mol O<sub>2</sub> và 0,79a mol N<sub>2</sub>).<br>• Giai đoạn 1: 0,95 mol NH<sub>3</sub> tạo 0,95 mol NO (tốn 1,1875 mol O<sub>2</sub>); 0,05 mol NH<sub>3</sub> tạo 0,025 mol N<sub>2</sub> (tốn 0,0375 mol O<sub>2</sub>).<br>• Giai đoạn 2: 0,95 mol NO + 0,475 mol O<sub>2</sub> → 0,95 mol NO<sub>2</sub>.<br>Tổng O<sub>2</sub> phản ứng = 1,1875 + 0,0375 + 0,475 = 1,70 mol ⇒ n<sub>O<sub>2</sub> dư</sub> = 0,21a − 1,70.<br>Sau khi tách hết nước, tổng số mol khí khô = 0,95 (NO<sub>2</sub>) + (0,79a + 0,025) (N<sub>2</sub>) + (0,21a − 1,70) (O<sub>2</sub>) = a − 0,725.<br>Theo đề: (0,21a − 1,70) / (a − 0,725) = 0,024 ⇒ 0,186a = 1,6826 ⇒ a = 9,0462 ≈ <b>9,05</b>."
+  }
+]

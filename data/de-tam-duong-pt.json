@@ -1,0 +1,669 @@
+[
+  {
+    "id": "td_q1",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Amine nào sau đây là amine bậc hai?</p>",
+    "options": [
+      "A. Trimethylamine.",
+      "B. Ethylamine.",
+      "C. Dimethylamine.",
+      "D. Methylamine."
+    ],
+    "answer": "C",
+    "hints": [
+      "Amine bậc hai có dạng R–NH–R'."
+    ],
+    "solution": "Dimethylamine (CH<sub>3</sub>–NH–CH<sub>3</sub>) là amine bậc hai → chọn <b>C</b>."
+  },
+  {
+    "id": "td_q2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Cellulose <b>không</b> có tính chất nào sau đây?</p>",
+    "options": [
+      "A. Thuỷ phân.",
+      "B. Phản ứng với iodine.",
+      "C. Tan trong nước Schweizer.",
+      "D. Phản ứng với nitric acid (có mặt H<sub>2</sub>SO<sub>4</sub> đặc)."
+    ],
+    "answer": "B",
+    "hints": [
+      "Chỉ tinh bột (amylose) phản ứng tạo màu xanh tím với iodine."
+    ],
+    "solution": "Cellulose không tạo màu xanh tím với iodine (đặc trưng của tinh bột) → chọn <b>B</b>."
+  },
+  {
+    "id": "td_q3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(1) Một số ester có mùi thơm nên được dùng làm chất tạo hương trong công nghiệp thực phẩm và mĩ phẩm.<br>(2) Chất béo là triester của glycerol với acid béo.<br>(3) Chất béo tan tốt trong nước.<br>(4) Mỡ động vật, dầu thực vật có thể được dùng làm nguyên liệu để sản xuất xà phòng.<br>(5) Phản ứng thuỷ phân ester trong môi trường acid luôn là phản ứng một chiều.</p><p>Số phát biểu đúng là</p>",
+    "options": [
+      "A. 5.",
+      "B. 3.",
+      "C. 2.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [
+      "Chất béo không tan trong nước; thủy phân ester trong môi trường acid thường là phản ứng thuận nghịch."
+    ],
+    "solution": "Các phát biểu đúng là (1), (2), (4). Phát biểu (3) sai (chất béo không tan trong nước), (5) sai (thường thuận nghịch) ⇒ có <b>3</b> phát biểu đúng → chọn <b>B</b>."
+  },
+  {
+    "id": "td_q4",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_q4.webp",
+    "stem": "<p>Thực hiện thí nghiệm về tính chất điện di của các amino acid: glycine, lysine, glutamic acid tại môi trường có pH = 6, cho kết quả như hình vẽ. Phát biểu nào sau đây <b>đúng</b>?</p>",
+    "options": [
+      "A. Lysine dịch chuyển về phía cực âm nên lysine tồn tại chủ yếu ở dạng cation.",
+      "B. Glycine hầu như không dịch chuyển nên glycine tồn tại chủ yếu ở dạng phân tử trung hòa.",
+      "C. Các amino acid tồn tại chủ yếu ở dạng ion lưỡng cực nên sẽ di chuyển về hai đầu điện cực.",
+      "D. Tại pH = 6, glutamic acid tồn tại chủ yếu ở dạng cation."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cực âm (−) hút cation; ở pH = 6, glycine tồn tại ở dạng ion lưỡng cực (không phải phân tử trung hòa)."
+    ],
+    "solution": "Tại pH = 6: lysine có pI ≈ 9,7 nên tồn tại chủ yếu ở dạng <b>cation</b> và di chuyển về cực âm (−) → chọn <b>A</b>. (B sai vì glycine tồn tại dạng ion lưỡng cực; D sai vì Glu là anion)."
+  },
+  {
+    "id": "td_q5",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_q5.webp",
+    "stem": "<p>Cho sơ đồ thí nghiệm điều chế khí từ CaC<sub>2</sub> + H<sub>2</sub>O rồi dẫn qua dung dịch AgNO<sub>3</sub>/NH<sub>3</sub> như hình vẽ. Kết tủa tạo ra trong ống nghiệm có khối lượng phân tử bằng bao nhiêu amu?</p>",
+    "options": [
+      "A. 216.",
+      "B. 108.",
+      "C. 240.",
+      "D. 120."
+    ],
+    "answer": "C",
+    "hints": [
+      "CaC2 + 2H2O → C2H2 + Ca(OH)2; C2H2 tạo kết tủa vàng nhạt Ag2C2."
+    ],
+    "solution": "Khí sinh ra là C<sub>2</sub>H<sub>2</sub>, tác dụng với AgNO<sub>3</sub>/NH<sub>3</sub> tạo kết tủa Ag<sub>2</sub>C<sub>2</sub> (AgC≡CAg) có M = 2×108 + 2×12 = <b>240 amu</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "td_q6",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_q6.webp",
+    "stem": "<p>Propyl tiglate là một chất có mùi táo, có công thức cấu tạo như hình vẽ. Cho số sóng hấp thụ đặc trưng trên phổ hồng ngoại:</p><table class='data-table'><thead><tr><th>Liên kết</th><th>O–H (alcohol)</th><th>O–H (carboxylic acid)</th><th>C=O (ester, carboxylic acid)</th></tr></thead><tbody><tr><td>Số sóng (cm<sup>−1</sup>)</td><td>3650 – 3200</td><td>3300 – 2500</td><td>1780 – 1650</td></tr></tbody></table><p>Phát biểu nào sau đây <b>không đúng</b>?</p>",
+    "options": [
+      "A. Trên phổ hồng ngoại, propyl tiglate có peak đặc trưng với số sóng thuộc vùng 1780 – 1650 cm<sup>−1</sup>.",
+      "B. Propyl tiglate có đồng phân hình học.",
+      "C. Propyl tiglate có công thức phân tử là C<sub>8</sub>H<sub>16</sub>O<sub>2</sub>.",
+      "D. Thủy phân propyl tiglate thu được alcohol bậc I."
+    ],
+    "answer": "C",
+    "hints": [
+      "Propyl tiglate có 1 nối đôi C=C và 1 nhóm –COO– (k = 2) → công thức là C8H14O2."
+    ],
+    "solution": "Propyl tiglate (CH<sub>3</sub>–CH=C(CH<sub>3</sub>)–COOCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>) có 8 C và k = 2 nên CTPT là <b>C<sub>8</sub>H<sub>14</sub>O<sub>2</sub></b> (không phải C<sub>8</sub>H<sub>16</sub>O<sub>2</sub>) → chọn <b>C</b>."
+  },
+  {
+    "id": "td_q7",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_q7.webp",
+    "stem": "<p>Công thức nào dưới đây phù hợp với công thức cấu tạo của β-glucose?</p>",
+    "options": [
+      "A. Hình A.",
+      "B. Hình B.",
+      "C. Hình C.",
+      "D. Hình D."
+    ],
+    "answer": "B",
+    "hints": [
+      "Trong β-D-glucose: C1–OH hướng lên (cùng phía với C6–CH2OH), C2–OH xuống, C3–OH lên, C4–OH xuống."
+    ],
+    "solution": "Hình <b>B</b> có nhóm –OH ở C1 hướng lên (cấu hình β), C2 xuống, C3 lên, C4 xuống đúng với β-D-glucose (C là α-glucose, D là α-galactose) → chọn <b>B</b>."
+  },
+  {
+    "id": "td_q8",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_q8.webp",
+    "stem": "<p>Caffeine (có nhiều trong hạt cà phê, lá trà) là chất kích thích thần kinh trung ương, có cấu tạo như hình vẽ. Phát biểu nào sau đây <b>không đúng</b>?</p>",
+    "options": [
+      "A. Sử dụng caffeine quá nhiều một ngày có thể gây mất ngủ, căng thẳng, nhịp tim tăng…",
+      "B. Phổ khối lượng (MS) của caffeine có giá trị m/z cao nhất là 194.",
+      "C. Một phân tử caffeine có chứa hai nhóm chức ketone.",
+      "D. Caffeine có tính base và có thể tạo muối với acid."
+    ],
+    "answer": "C",
+    "hints": [
+      "Nhóm C=O gắn trực tiếp với nguyên tử N là nhóm amide, không phải ketone."
+    ],
+    "solution": "Caffeine (C<sub>8</sub>H<sub>10</sub>N<sub>4</sub>O<sub>2</sub>, M = 194) có hai nhóm C=O liên kết trực tiếp với nguyên tử N (nhóm <b>amide</b>), không phải nhóm ketone → phát biểu sai là <b>C</b>."
+  },
+  {
+    "id": "td_q9",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Glucose <b>không</b> có tính chất nào dưới đây?</p>",
+    "options": [
+      "A. Tham gia phản ứng thuỷ phân.",
+      "B. Tính chất của nhóm aldehyde.",
+      "C. Tác dụng với CH<sub>3</sub>OH trong HCl.",
+      "D. Tính chất của polyalcohol."
+    ],
+    "answer": "A",
+    "hints": [
+      "Glucose là monosaccharide nên không bị thủy phân."
+    ],
+    "solution": "Glucose là monosaccharide nên <b>không tham gia phản ứng thủy phân</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "td_q10",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_q10.webp",
+    "stem": "<p>Hình vẽ minh họa phương pháp điều chế isoamyl acetate (dầu chuối) trong phòng thí nghiệm. Cho các phát biểu:</p><p>(a) Lúc đầu cần cho vào bình cầu hỗn hợp gồm isoamyl alcohol, acetic acid và sulfuric acid đặc.<br>(b) Trong phễu chiết lớp chất lỏng nặng hơn có thành phần chính là isoamyl acetate.<br>(c) Nhiệt kế dùng để kiểm soát nhiệt độ trong bình cầu.<br>(d) Phễu chiết dùng tách các chất lỏng không tan vào nhau.<br>(e) Isoamyl acetate tinh khiết có thể được sử dụng làm hương liệu phụ gia cho thực phẩm.<br>(f) Để hiệu suất phản ứng cao hơn nên dùng dung dịch acetic acid 15%.<br>(g) Nước trong ống sinh hàn được lắp cho chảy vào (1) và ra (2).</p><p>Số phát biểu đúng là</p>",
+    "options": [
+      "A. 6.",
+      "B. 3.",
+      "C. 4.",
+      "D. 5."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ester nhẹ hơn nước nên nổi ở lớp trên; dùng acid loãng 15% chứa nhiều nước làm giảm hiệu suất ester hóa."
+    ],
+    "solution": "Các phát biểu đúng: (a), (c), (d), (e), (g) → <b>5 phát biểu</b>. Sai: (b) vì isoamyl acetate nhẹ hơn nước nên ở lớp trên; (f) vì cần dùng acetic acid nguyên chất (băng), không dùng dung dịch loãng 15%. Chọn <b>D</b>."
+  },
+  {
+    "id": "td_q11",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Isoamyl acetate là ester có mùi chuối chín. Công thức phân tử của isoamyl acetate là</p>",
+    "options": [
+      "A. C<sub>5</sub>H<sub>10</sub>O<sub>2</sub>.",
+      "B. C<sub>7</sub>H<sub>14</sub>O<sub>2</sub>.",
+      "C. C<sub>6</sub>H<sub>12</sub>O<sub>2</sub>.",
+      "D. C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Isoamyl acetate = CH3COOCH2CH2CH(CH3)2 có 2 + 5 = 7 carbon."
+    ],
+    "solution": "CH<sub>3</sub>COOC<sub>5</sub>H<sub>11</sub> có công thức phân tử <b>C<sub>7</sub>H<sub>14</sub>O<sub>2</sub></b> → chọn <b>B</b>."
+  },
+  {
+    "id": "td_q12",
+    "grade": "11",
+    "chapter": "Dẫn xuất halogen – Alcohol",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Oxi hóa alcohol nào sau đây bằng CuO tạo thành sản phẩm có phản ứng iodoform?</p>",
+    "options": [
+      "A. Ethyl alcohol.",
+      "B. Ethylene glycol.",
+      "C. Methyl alcohol.",
+      "D. Propyl alcohol."
+    ],
+    "answer": "A",
+    "hints": [
+      "Sản phẩm có nhóm CH3–C(=O)– mới cho phản ứng iodoform (tạo kết tủa vàng CHI3)."
+    ],
+    "solution": "Ethyl alcohol (C<sub>2</sub>H<sub>5</sub>OH) bị CuO oxi hóa tạo acetaldehyde (CH<sub>3</sub>CHO) chứa nhóm CH<sub>3</sub>CO– nên có phản ứng iodoform → chọn <b>A</b>."
+  },
+  {
+    "id": "td_q13",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Tên gọi theo danh pháp thay thế của CH<sub>3</sub>–CH(NH<sub>2</sub>)–COOH là</p>",
+    "options": [
+      "A. alanine.",
+      "B. α-aminopropionic acid.",
+      "C. 2-aminopropanoic acid.",
+      "D. glycine."
+    ],
+    "answer": "C",
+    "hints": [
+      "Danh pháp thay thế đánh số vị trí bằng chữ số 1, 2, 3... (không dùng α, β)."
+    ],
+    "solution": "Tên thay thế của alanine là <b>2-aminopropanoic acid</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "td_q14",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_q14.webp",
+    "stem": "<p>Cho công thức cấu tạo của peptide X như hình vẽ. Phát biểu nào sau đây <b>không đúng</b>?</p>",
+    "options": [
+      "A. Dung dịch X có phản ứng màu biuret.",
+      "B. Tên gọi của X là Glu–Val–Lys.",
+      "C. 1 mol X phản ứng tối đa được 4 mol NaOH.",
+      "D. Phần trăm khối lượng của C trong X là 48,55%."
+    ],
+    "answer": "B",
+    "hints": [
+      "Nhìn kĩ gốc nhánh ở mắt xích giữa: chỉ có 1 nhóm –CH3 (Ala), không phải isopropyl (Val)."
+    ],
+    "solution": "Từ công thức cấu tạo, 3 mắt xích từ đầu N sang đầu C là <b>Glu – Ala – Lys</b> (C<sub>14</sub>H<sub>26</sub>N<sub>4</sub>O<sub>6</sub>, M = 346, %C = 168/346 = 48,55%, phản ứng tối đa với 4 NaOH và có phản ứng màu biuret). Tên gọi Glu–Val–Lys là sai → chọn <b>B</b>."
+  },
+  {
+    "id": "td_q15",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Chất nào sau đây là thành phần chính của xà phòng?</p>",
+    "options": [
+      "A. CH<sub>3</sub>COONa.",
+      "B. CH<sub>2</sub>=CHCOONa.",
+      "C. C<sub>17</sub>H<sub>35</sub>COONa.",
+      "D. CH<sub>3</sub>[CH<sub>2</sub>]<sub>3</sub>COONa."
+    ],
+    "answer": "C",
+    "hints": [
+      "Xà phòng là muối sodium/potassium của acid béo mạch dài (C15–C17)."
+    ],
+    "solution": "Sodium stearate (<b>C<sub>17</sub>H<sub>35</sub>COONa</b>) là thành phần chính của xà phòng → chọn <b>C</b>."
+  },
+  {
+    "id": "td_q16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Cho dãy các chất: phenyl acetate, vinyl acetate, methyl acetate, ethyl formate, tripalmitin. Số chất khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol là</p>",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 5.",
+      "D. 2."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phenyl acetate tạo muối phenolate; vinyl acetate tạo aldehyde CH3CHO."
+    ],
+    "solution": "Các chất sinh ra alcohol gồm <b>3 chất</b>: methyl acetate (tạo CH<sub>3</sub>OH), ethyl formate (tạo C<sub>2</sub>H<sub>5</sub>OH), tripalmitin (tạo glycerol). Chọn <b>B</b>."
+  },
+  {
+    "id": "td_q17",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Phát biểu nào sau đây về ethylamine <b>không đúng</b>?</p>",
+    "options": [
+      "A. Chứa nhóm chức NH<sub>2</sub>.",
+      "B. Tác dụng với HNO<sub>2</sub> thu được muối diazonium.",
+      "C. Làm quỳ tím hoá xanh.",
+      "D. Tan tốt trong nước."
+    ],
+    "answer": "B",
+    "hints": [
+      "Alkylamine bậc I (như ethylamine) tác dụng với HNO2 tạo alcohol và giải phóng khí N2; chỉ arylamine bậc I ở 0–5 °C mới tạo muối diazonium."
+    ],
+    "solution": "Ethylamine (C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub>) tác dụng với HNO<sub>2</sub> tạo C<sub>2</sub>H<sub>5</sub>OH + N<sub>2</sub>↑ + H<sub>2</sub>O, không tạo muối diazonium bền → chọn <b>B</b>."
+  },
+  {
+    "id": "td_q18",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Một phân tử saccharose có</p>",
+    "options": [
+      "A. 1 gốc β-glucose và 1 gốc α-fructose.",
+      "B. 1 gốc β-glucose và 1 gốc β-fructose.",
+      "C. 1 gốc α-glucose và 1 gốc β-fructose.",
+      "D. 2 gốc α-glucose."
+    ],
+    "answer": "C",
+    "hints": [
+      "Saccharose gồm 1 đơn vị α-glucose liên kết α-1,2-glycoside với 1 đơn vị β-fructose."
+    ],
+    "solution": "Một phân tử saccharose gồm <b>1 gốc α-glucose và 1 gốc β-fructose</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "td_tf1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_tf1.webp",
+    "stem": "<p>Trong thành phần của dầu ô liu có chứa một số chất béo, trong đó chủ yếu là chất X có cấu tạo như hình dưới đây:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chất X có nhiệt độ sôi cao hơn so với tristearin trong cùng điều kiện.",
+        "ans": false,
+        "trap": "Chất béo không no (X lỏng) có nhiệt độ nóng chảy/nhiệt độ sôi thấp hơn chất béo no tristearin (rắn)"
+      },
+      {
+        "label": "b",
+        "text": "Chất X là triester của glycerol với hai gốc oleic acid và một gốc linoleic acid.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Hydrogen hóa hoàn toàn 1 mol chất béo X trong điều kiện thích hợp thấy có 7 mol H<sub>2</sub> tham gia phản ứng.",
+        "ans": false,
+        "trap": "X có 1 + 2 + 1 = 4 liên kết đôi C=C nên chỉ cộng tối đa 4 mol H2"
+      },
+      {
+        "label": "d",
+        "text": "Hydrogen hóa hoàn toàn chất X thu được sản phẩm có chứa 76,85% carbon về khối lượng.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Đếm số nối đôi C=C ở 3 mạch carbon: 1 (oleic) + 2 (linoleic) + 1 (oleic) = 4 nối đôi."
+    ],
+    "solution": "<b>a) Sai:</b> X chứa các gốc acid béo không no dạng <i>cis</i> nên phân tử xếp kém khít, nhiệt độ nóng chảy/sôi <b>thấp hơn</b> tristearin.<br><b>b) Đúng:</b> Gốc trên và gốc dưới đều có 18 C, 1 C=C (oleic); gốc giữa có 18 C, 2 C=C (linoleic).<br><b>c) Sai:</b> Tổng số nối đôi C=C trong 1 phân tử X là 1 + 2 + 1 = <b>4</b> nên 1 mol X chỉ cộng tối đa 4 mol H<sub>2</sub>.<br><b>d) Đúng:</b> Hydrogen hóa hoàn toàn X tạo tristearin (C<sub>17</sub>H<sub>35</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub> = C<sub>57</sub>H<sub>110</sub>O<sub>6</sub> (M = 890) ⇒ %C = (57×12 / 890)×100% = <b>76,85%</b>."
+  },
+  {
+    "id": "td_tf2",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Kết quả thí nghiệm của các chất hữu cơ X, Y, Z, T (không theo thứ tự gồm: methylamine, albumin, aniline, Val–Ala–Gly–Gly):</p><table class='data-table'><thead><tr><th>Mẫu thử</th><th>Thuốc thử</th><th>Hiện tượng</th></tr></thead><tbody><tr><td>X, T</td><td>Cu(OH)<sub>2</sub> ở nhiệt độ thường</td><td>Dung dịch màu tím</td></tr><tr><td>Z</td><td>Quỳ tím</td><td>Hóa xanh</td></tr><tr><td>T</td><td>HNO<sub>3</sub></td><td>Chất rắn màu vàng</td></tr><tr><td>Y</td><td>Nước bromine</td><td>Mất màu dung dịch Br<sub>2</sub></td></tr></tbody></table>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chất T là protein ở dạng hình sợi, bị đông tụ khi đun nóng.",
+        "ans": false,
+        "trap": "Albumin là protein dạng HÌNH CẦU (tan trong nước), không phải hình sợi"
+      },
+      {
+        "label": "b",
+        "text": "Chất Y được điều chế bằng phản ứng nitro hoá benzene, sau đó oxi hoá dẫn xuất nitro thu được bằng Fe trong HCl.",
+        "ans": false,
+        "trap": "Phải là KHỬ nitrobenzene bằng Fe/HCl thành aniline (không phải oxi hóa!)"
+      },
+      {
+        "label": "c",
+        "text": "Chất Z ở điều kiện thường là chất khí, không mùi, nhiệt độ sôi cao hơn methane và có khả năng tạo phức màu xanh lam với Cu(OH)<sub>2</sub>.",
+        "ans": false,
+        "trap": "Methylamine có MÙI KHAI khó chịu (không phải không mùi!)"
+      },
+      {
+        "label": "d",
+        "text": "Thủy phân hoàn toàn X tạo thành 3 α-amino acid khác nhau.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "X = Val–Ala–Gly–Gly; T = albumin; Z = methylamine; Y = aniline."
+    ],
+    "solution": "Xác định: T là <b>albumin</b> (phản ứng biuret + HNO<sub>3</sub> cho màu vàng); X là <b>Val–Ala–Gly–Gly</b>; Z là <b>methylamine</b>; Y là <b>aniline</b>.<br><b>a) Sai:</b> Albumin là protein dạng <b>hình cầu</b> (tan trong nước), không phải hình sợi.<br><b>b) Sai:</b> Nitrobenzene bị <b>khử</b> (không phải oxi hóa) bởi Fe/HCl thành aniline.<br><b>c) Sai:</b> Methylamine là chất khí có <b>mùi khai</b> tương tự ammonia, không phải không mùi.<br><b>d) Đúng:</b> Val–Ala–Gly–Gly thủy phân hoàn toàn cho 3 α-amino acid khác nhau là Val, Ala và Gly."
+  },
+  {
+    "id": "td_tf3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Trong cơ thể người, phản ứng thủy phân tinh bột với xúc tác enzyme diễn ra qua các giai đoạn:</p><p style='text-align:center'>(C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> (tinh bột) → (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>x</sub> (dextrin) → C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> (X) → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (Y)</p><p>(các enzyme lần lượt là α-amylase, β-amylase và maltase).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thủy phân 810 gam tinh bột với hiệu suất toàn bộ quá trình là 80% thì thu được 890 gam Y.",
+        "ans": false,
+        "trap": "m_Y = (810/162) × 180 × 80% = 720 g (không phải 890 g)"
+      },
+      {
+        "label": "b",
+        "text": "Khi dùng xúc tác là acid thì tinh bột có thể thủy phân hoàn toàn tạo ra Y.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Tinh bột gồm amylose mạch không phân nhánh và amylopectin mạch phân nhánh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Chất X có thể là saccharose hoặc maltose.",
+        "ans": false,
+        "trap": "Thủy phân tinh bột chỉ tạo maltose (xúc tác maltase phân giải maltose thành glucose)"
+      }
+    ],
+    "hints": [
+      "X là maltose, Y là glucose."
+    ],
+    "solution": "<b>a) Sai:</b> n<sub>mắt xích</sub> = 810 / 162 = 5 mol ⇒ m<sub>glucose</sub> = 5 × 180 × 80% = <b>720 gam</b>.<br><b>b) Đúng:</b> Thủy phân tinh bột trong môi trường acid đun nóng thu được sản phẩm cuối cùng là glucose (Y).<br><b>c) Đúng:</b> Tinh bột gồm hai thành phần amylose (không phân nhánh) và amylopectin (phân nhánh).<br><b>d) Sai:</b> Thủy phân tinh bột bằng β-amylase tạo <b>maltose</b> (không tạo saccharose)."
+  },
+  {
+    "id": "td_tf4",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Kết quả phân tích nguyên tố trong phân tử chất X: %C = 65,75%; %H = 15,07%; còn lại là nitrogen. Từ phổ MS xác định M<sub>X</sub> = 73. X phản ứng với HNO<sub>2</sub> thu được khí nitrogen và hợp chất hữu cơ Y.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chất Y là một alcohol cùng bậc amine với X.",
+        "ans": false,
+        "trap": "X là amine bậc I (như sec-butylamine hoặc tert-butylamine) có thể tạo alcohol bậc II hoặc bậc III"
+      },
+      {
+        "label": "b",
+        "text": "Phần trăm khối lượng của nitrogen trong X là 19,18%.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Số nguyên tử carbon trong một phân tử X là 4.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Có 8 đồng phân amine thoả mãn tính chất của X.",
+        "ans": false,
+        "trap": "Chỉ có 4 đồng phân amine bậc I của C4H11N phản ứng với HNO2 giải phóng khí N2"
+      }
+    ],
+    "hints": [
+      "X là C4H11N bậc I (4 đồng phân); bậc của alcohol xác định theo bậc của nguyên tử C gắn –OH."
+    ],
+    "solution": "<b>b) Đúng:</b> %N = 100 − 65,75 − 15,07 = <b>19,18%</b>.<br><b>c) Đúng:</b> Số C = 73×65,75%/12 = 4; số H = 73×15,07% = 11; số N = 1 ⇒ CTPT là <b>C<sub>4</sub>H<sub>11</sub>N</b>.<br><b>a) Sai:</b> Bậc amine tính theo số gốc R gắn với N (X luôn bậc I), nhưng bậc alcohol tính theo bậc của C gắn nhóm –OH (ví dụ (CH<sub>3</sub>)<sub>3</sub>C–NH<sub>2</sub> là amine bậc I nhưng tạo alcohol bậc III).<br><b>d) Sai:</b> Phản ứng với HNO<sub>2</sub> giải phóng N<sub>2</sub> nên X là amine bậc I ⇒ chỉ có <b>4 đồng phân</b> (8 là tổng tất cả các bậc amine)."
+  },
+  {
+    "id": "td_sa1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Alcohol X (M<sub>X</sub> = 76) tác dụng với carboxylic acid Y thu được hợp chất Z mạch hở (X và Y đều chỉ có một loại nhóm chức). Phân tích Z cho %C = 48,84%; %H = 4,65% và %O = 46,51% (CTPT trùng CTĐGN). Mặt khác, 17,2 g Z phản ứng vừa đủ với 8 g NaOH trong dung dịch. Số công thức cấu tạo của X, Y, Z thỏa mãn lần lượt là bao nhiêu (xếp thành dãy 3 chữ số)?</p>",
+    "answer": "213",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Z là ester–acid C7H8O5 (k = 4) tạo từ diol C3H8O2 và diacid HOOC–C≡C–COOH"
+    ],
+    "hints": [
+      "X là C3H8O2 (2 đồng phân); Z là C7H8O5 (M = 172) ⇒ Y là C4H2O4 (HOOC–C≡C–COOH)."
+    ],
+    "solution": "Alcohol X (M = 76) là C<sub>3</sub>H<sub>8</sub>O<sub>2</sub> có <b>2</b> CTCT bền: HO–CH<sub>2</sub>–CH<sub>2</sub>–CH<sub>2</sub>–OH và CH<sub>3</sub>–CH(OH)–CH<sub>2</sub>OH.<br>Z có C : H : O = (48,84/12) : 4,65 : (46,51/16) = 7 : 8 : 5 ⇒ Z là <b>C<sub>7</sub>H<sub>8</sub>O<sub>5</sub></b> (M = 172, k = 4).<br>0,1 mol Z tác dụng vừa đủ 0,2 mol NaOH ⇒ Z có 2 nhóm chức (1 –COO– và 1 –COOH), tạo từ 1 mol C<sub>3</sub>H<sub>8</sub>O<sub>2</sub> + 1 mol Y − 1 mol H<sub>2</sub>O ⇒ Y là <b>C<sub>4</sub>H<sub>2</sub>O<sub>4</sub></b> (HOOC–C≡C–COOH, chỉ có <b>1</b> CTCT).<br>Tạo Z từ propane-1,3-diol cho 1 CTCT; từ propane-1,2-diol (bất đối xứng) cho 2 CTCT ⇒ Z có <b>3</b> CTCT. Dãy số: <b>213</b>."
+  },
+  {
+    "id": "td_sa2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Cho dung dịch các chất sau: cellulose, glucose, acetic acid, ethanol, aldehyde acetic, phenol, glycerol. Số chất tác dụng với Cu(OH)<sub>2</sub> ở điều kiện thường là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "chất",
+    "traps": [
+      "Aldehyde acetic chỉ phản ứng khi đun nóng"
+    ],
+    "hints": [
+      "Các polyalcohol có nhóm –OH liền kề và carboxylic acid hòa tan Cu(OH)2 ở nhiệt độ thường."
+    ],
+    "solution": "Gồm <b>3 chất</b>: glucose, glycerol (tạo phức xanh lam) và acetic acid (phản ứng acid–base tạo dung dịch xanh lam)."
+  },
+  {
+    "id": "td_sa3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(a) Cellulose là polymer thiên nhiên và là nguyên liệu để sản xuất tơ acetate.<br>(b) Cho nhúm bông vào dung dịch H<sub>2</sub>SO<sub>4</sub> 70% dư, đun nóng nhẹ thu được dung dịch trong suốt.<br>(c) Trong công nghiệp dược phẩm, saccharose được dùng để pha chế thuốc.<br>(d) Ở điều kiện thường, glucose, fructose và saccharose đều tan tốt trong nước.<br>(e) Amylose trong tinh bột chứa liên kết α-1,4-glycoside và α-1,6-glycoside.<br>(f) Glucose và fructose đều bị oxi hóa bởi khí H<sub>2</sub> (xúc tác Ni, đun nóng).</p><p>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [
+      "Amylose chỉ có α-1,4-glycoside; H2 đóng vai trò chất KHỬ nên glucose và fructose bị khử"
+    ],
+    "hints": [
+      "Kiểm tra (e) về amylose và (f) về vai trò của H2."
+    ],
+    "solution": "Các phát biểu đúng là (a), (b), (c), (d) → <b>4 phát biểu</b>. (e) sai vì amylose chỉ có liên kết α-1,4-glycoside; (f) sai vì glucose và fructose bị <b>khử</b> bởi H<sub>2</sub> thành sorbitol."
+  },
+  {
+    "id": "td_sa4",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Một loại chất béo chứa 75% tristearin về khối lượng. Để sản xuất 5 triệu chai nước rửa tay (mỗi chai chứa 6 gam glycerol) cần dùng tối thiểu <i>x</i> tấn loại chất béo trên tác dụng với dung dịch NaOH đun nóng. Giá trị của <i>x</i> là bao nhiêu (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "387",
+    "tolerance": 1,
+    "unit": "tấn",
+    "traps": [
+      "Chia cho 0,75 để ra khối lượng chất béo"
+    ],
+    "hints": [
+      "m_glycerol = 30 tấn; tristearin (890) → glycerol (92)."
+    ],
+    "solution": "Tổng khối lượng glycerol = 5×10<sup>6</sup> × 6 g = 30 tấn.<br>m<sub>tristearin</sub> = (30 / 92) × 890 = 290,22 tấn ⇒ m<sub>chất béo</sub> = 290,22 / 0,75 = 386,96 ≈ <b>387 tấn</b>."
+  },
+  {
+    "id": "td_sa5",
+    "grade": "12",
+    "chapter": "Amine",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "image": "images/td_sa5.webp",
+    "stem": "<p>Thuốc Paracetamol được tổng hợp từ <i>p</i>-nitrophenol theo sơ đồ như hình vẽ (hiệu suất cả quá trình 80%). Để sản xuất 3 triệu viên thuốc paracetamol (mỗi viên chứa 500 mg paracetamol) cần dùng bao nhiêu kg <i>p</i>-nitrophenol (làm tròn đến số nguyên)?</p>",
+    "answer": "1726",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "M(p-nitrophenol) = 139; M(paracetamol) = 151"
+    ],
+    "hints": [
+      "m_paracetamol = 1500 kg; tỉ lệ mol 1 : 1, chia hiệu suất 0,80."
+    ],
+    "solution": "m<sub>paracetamol</sub> = 3×10<sup>6</sup> × 0,5 g = 1500 kg.<br>p-nitrophenol (C<sub>6</sub>H<sub>5</sub>NO<sub>3</sub>, M = 139) → paracetamol (C<sub>8</sub>H<sub>9</sub>NO<sub>2</sub>, M = 151).<br>m<sub>p-nitrophenol</sub> = (1500 / 151) × 139 / 0,80 = 1725,99 ≈ <b>1726 kg</b>."
+  },
+  {
+    "id": "td_sa6",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Tam Dương – Phú Thọ (0301)",
+    "stem": "<p>Phản ứng tổng hợp glucose của cây xanh: 6CO<sub>2</sub> + 6H<sub>2</sub>O + 675 kcal → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub>. Giả sử mỗi phút, 1 cm<sup>2</sup> lá xanh hấp thụ 0,60 cal năng lượng mặt trời và chỉ 20% dùng cho tổng hợp glucose. Một cây có 20 lá, diện tích trung bình 12 cm<sup>2</sup>/lá. Thời gian cần thiết để cây tổng hợp 0,4 gam glucose là bao nhiêu phút (làm tròn đến hàng phần chục)?</p>",
+    "answer": "52,1",
+    "tolerance": 0.1,
+    "unit": "phút",
+    "traps": [
+      "Đổi 675 kcal = 675 000 cal"
+    ],
+    "hints": [
+      "E cần = (0,4/180) × 675 000 = 1500 cal; công suất quang hợp = 20 × 12 × 0,60 × 0,20 = 28,8 cal/phút."
+    ],
+    "solution": "Năng lượng cần để tổng hợp 0,4 g glucose: Q = (0,4 / 180) × 675 000 = 1500 cal.<br>Năng lượng dùng tổng hợp glucose mỗi phút của cây: P = 20 × 12 × 0,60 × 20% = 28,8 cal/phút.<br>Thời gian t = 1500 / 28,8 = 52,083 ≈ <b>52,1 phút</b>."
+  }
+]

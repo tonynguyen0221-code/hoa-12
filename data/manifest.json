@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 998,
-  "totalImages": 271,
+  "totalQuestions": 1140,
+  "totalImages": 296,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -823,6 +823,185 @@
       ],
       "path": "data/ds-nang-cao-19.json",
       "sizeKB": 101.5
+    },
+    {
+      "id": "de-nguyen-khuyen-hcm",
+      "title": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 16,
+        "Vận dụng": 6,
+        "VDC": 6
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hydrocarbon & Nhiên liệu",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Điện phân – Tinh chế – Mạ điện"
+      ],
+      "path": "data/de-nguyen-khuyen-hcm.json",
+      "sizeKB": 38.8
+    },
+    {
+      "id": "de-tam-duong-pt",
+      "title": "THPT Tam Dương – Phú Thọ (0301)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 9,
+        "Vận dụng": 15,
+        "VDC": 4
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Dẫn xuất halogen – Alcohol",
+        "Ester – Lipid",
+        "Hydrocarbon"
+      ],
+      "path": "data/de-tam-duong-pt.json",
+      "sizeKB": 33.9
+    },
+    {
+      "id": "de-bo-gddt-2026-l2",
+      "title": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 7,
+        "VDC": 3
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Bảng tuần hoàn",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Kim loại chuyển tiếp & Chuẩn độ",
+        "Kim loại nhóm IA – IIA",
+        "Nitrogen – Sulfur",
+        "Phức chất & Kim loại chuyển tiếp",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-bo-gddt-2026-l2.json",
+      "sizeKB": 35.7
+    },
+    {
+      "id": "de-chuyen-pbc-na",
+      "title": "Chuyên Phan Bội Châu – Nghệ An (0301)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 15,
+        "Vận dụng": 8,
+        "VDC": 5
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Dẫn xuất halogen – Alcohol",
+        "Ester – Lipid",
+        "Halogen",
+        "Hydrocarbon",
+        "Hydrocarbon & Nhiên liệu",
+        "Liên kết hóa học",
+        "Nitrogen – Sulfur",
+        "Polymer",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-chuyen-pbc-na.json",
+      "sizeKB": 34.3
+    },
+    {
+      "id": "de-spt-dhsphn-2027",
+      "title": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+      "group": "Đề thi thử",
+      "count": 30,
+      "byType": {
+        "mcq": 20,
+        "tf": 2,
+        "sa": 8
+      },
+      "byLevel": {
+        "Vận dụng": 15,
+        "Cơ bản": 8,
+        "VDC": 7
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Kim loại chuyển tiếp & Chuẩn độ",
+        "Kim loại nhóm IA – IIA",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Phức chất & Kim loại chuyển tiếp",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Tốc độ phản ứng",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-spt-dhsphn-2027.json",
+      "sizeKB": 39.7
     }
   ]
 }

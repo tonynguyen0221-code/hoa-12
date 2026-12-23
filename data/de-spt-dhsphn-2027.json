@@ -1,0 +1,666 @@
+[
+  {
+    "id": "spt_q1",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Chuẩn độ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Để xác định hàm lượng sắt trong mẫu khoáng vật, người ta chuyển toàn bộ sắt về Fe<sup>2+</sup> trong H<sub>2</sub>SO<sub>4</sub> loãng dư (dung dịch X) rồi chuẩn độ bằng KMnO<sub>4</sub> 0,04 M trên burette. Phát biểu nào sau đây <b>đúng</b>?</p>",
+    "options": [
+      "A. Cần phải thêm một chất chỉ thị màu hữu cơ phù hợp vào bình tam giác để xác định điểm tương đương.",
+      "B. Tại thời điểm kết thúc chuẩn độ, màu của dung dịch trong bình tam giác đột ngột chuyển từ hồng sang không màu.",
+      "C. Trong quá trình chuẩn độ, cần nhỏ từ từ dung dịch KMnO<sub>4</sub> 0,04 M từ burette vào bình tam giác chứa dung dịch X.",
+      "D. Hàm lượng nguyên tố sắt trong mẫu luôn tỉ lệ nghịch với thể tích dung dịch thuốc tím tiêu tốn trên burette."
+    ],
+    "answer": "C",
+    "hints": [
+      "KMnO4 tự làm chất chỉ thị (không màu → hồng nhạt bền)."
+    ],
+    "solution": "KMnO<sub>4</sub> đóng vai trò dung dịch chuẩn tự chỉ thị, được nhỏ từ từ từ burette xuống bình tam giác chứa Fe<sup>2+</sup> đến khi xuất hiện màu hồng nhạt bền → chọn <b>C</b>."
+  },
+  {
+    "id": "spt_q2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Dung dịch glucose nồng độ 5% (huyết thanh ngọt) dùng để truyền tĩnh mạch cung cấp năng lượng cho người bệnh. Nhận định nào sau đây là <b>đúng</b>?</p>",
+    "options": [
+      "A. Glucose được dự trữ trong các mô cơ và gan dưới dạng một polymer phân nhánh mạnh gọi là cellulose.",
+      "B. Dung dịch glucose 5% hòa tan được Cu(OH)<sub>2</sub> ở nhiệt độ thường tạo hợp chất màu xanh lam chứa nhiều chức ester.",
+      "C. Trong cơ thể, glucose bị oxi hóa chậm qua chuỗi hô hấp tế bào để giải phóng năng lượng và tạo sản phẩm cuối là CO<sub>2</sub> và H<sub>2</sub>O.",
+      "D. Trong dung dịch nước, phân tử glucose tồn tại duy nhất ở dạng cấu trúc mạch hở chứa nhóm –CHO."
+    ],
+    "answer": "C",
+    "hints": [
+      "Trong gan và cơ dự trữ glycogen (không phải cellulose); dung dịch glucose chủ yếu ở dạng mạch vòng."
+    ],
+    "solution": "Trong cơ thể, glucose bị oxi hóa chậm qua hô hấp tế bào giải phóng năng lượng, tạo CO<sub>2</sub> và H<sub>2</sub>O → chọn <b>C</b>."
+  },
+  {
+    "id": "spt_q3",
+    "grade": "12",
+    "chapter": "Phức chất & Kim loại chuyển tiếp",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Tâm hoạt động của hemoglobin chứa ion Fe<sup>2+</sup> liên kết với 4 nguyên tử nitrogen của vòng porphyrin, vị trí thứ 6 liên kết với O<sub>2</sub>. Khi hít phải khí CO, cơ thể bị ngạt thở nhanh chóng do nguyên nhân nào?</p>",
+    "options": [
+      "A. Khí CO phản ứng trực tiếp với O<sub>2</sub> tạo thành CO<sub>2</sub> làm giảm nồng độ O<sub>2</sub>.",
+      "B. Khí CO có tính oxi hóa mạnh, chuyển ion Fe<sup>2+</sup> thành Fe<sup>3+</sup> khiến hồng cầu mất khả năng liên kết với oxygen.",
+      "C. Phối tử CO tạo liên kết cho – nhận với ion Fe<sup>2+</sup> bền vững hơn rất nhiều so với O<sub>2</sub>, chiếm chỗ và cản trở liên kết với O<sub>2</sub>.",
+      "D. Khí CO phản ứng trực tiếp với nước tạo môi trường acid làm biến tính cấu trúc protein của hemoglobin."
+    ],
+    "answer": "C",
+    "hints": [
+      "Ái lực của CO với Fe2+ trong hemoglobin cao gấp ~200 lần O2."
+    ],
+    "solution": "Phối tử CO tạo phức với Fe<sup>2+</sup> bền vững hơn rất nhiều so với O<sub>2</sub>, chiếm chỗ vận chuyển O<sub>2</sub> → chọn <b>C</b>."
+  },
+  {
+    "id": "spt_q4",
+    "grade": "10",
+    "chapter": "Tốc độ phản ứng",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Quá trình ôi thiu sữa tươi tuân theo phương trình Arrhenius: ln(k<sub>2</sub>/k<sub>1</sub>) = (E<sub>a</sub>/R)·(1/T<sub>1</sub> − 1/T<sub>2</sub>). Ở 30 °C, sữa bị hỏng sau 12 giờ. Biết thời gian hỏng tỉ lệ nghịch với k, R = 8,314 J/(mol·K), E<sub>a</sub> = 55 kJ/mol. Nếu hạ nhiệt độ xuống 5 °C, thời gian bảo quản sữa kéo dài bao nhiêu giờ?</p>",
+    "options": [
+      "A. 36,5.",
+      "B. 85,3.",
+      "C. 24,0.",
+      "D. 12,0."
+    ],
+    "answer": "B",
+    "hints": [
+      "ln(t2/t1) = (55000/8,314)·(1/278,15 − 1/303,15)."
+    ],
+    "solution": "Vì t tỉ lệ nghịch với k: ln(t<sub>2</sub> / 12) = (55000 / 8,314) × (1/278,15 − 1/303,15) = 1,961 ⇒ t<sub>2</sub> = 12 × e<sup>1,961</sup> ≈ <b>85,3 giờ</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "spt_q5",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Xà phòng hóa hoàn toàn ester có trong 5,00 g dầu ô liu bằng 25,00 mL dung dịch KOH 0,50 M. Phần kiềm thừa được trung hòa vừa đủ bởi 12,50 mL dung dịch HCl 0,20 M. Chỉ số ester hóa (mg KOH/g dầu) của mẫu dầu này là</p>",
+    "options": [
+      "A. 140.",
+      "B. 56.",
+      "C. 126.",
+      "D. 112."
+    ],
+    "answer": "D",
+    "hints": [
+      "n_KOH pư = 12,5 − 2,5 = 10,0 mmol."
+    ],
+    "solution": "n<sub>KOH pư</sub> = 25×0,50 − 12,5×0,20 = 10,0 mmol ⇒ m<sub>KOH</sub> = 10,0 × 56 = 560 mg ⇒ Chỉ số ester hóa = 560 / 5,00 = <b>112</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "spt_q6",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Dựa vào kiến thức về gang và thép, phát biểu nào sau đây <b>không đúng</b>?</p>",
+    "options": [
+      "A. Gang là hợp kim của sắt chứa hàm lượng carbon cao hơn (2% – 5%) so với thép (dưới 2%).",
+      "B. Quá trình luyện thép từ gang thực chất là quá trình oxi hóa bớt các tạp chất như C, Si, Mn ra khỏi gang.",
+      "C. Sự có mặt của kim loại Cr làm giảm độ bền và giảm tính chống gỉ của thép.",
+      "D. Thép dẻo và dễ gia công hơn gang do hàm lượng carbon thấp hơn."
+    ],
+    "answer": "C",
+    "hints": [
+      "Thép không gỉ (inox) chứa Cr, Ni để TĂNG độ cứng và chống gỉ."
+    ],
+    "solution": "Kim loại Cr giúp <b>tăng</b> độ bền và khả năng chống ăn mòn (tạo thép không gỉ) → phát biểu sai là <b>C</b>."
+  },
+  {
+    "id": "spt_q7",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Một mẫu nước thải chỉ chứa các ion kim loại Fe<sup>3+</sup>, Cu<sup>2+</sup>, Al<sup>3+</sup>. Khi thêm dung dịch Ca(OH)<sub>2</sub> dư vào mẫu nước thải này, để lắng rồi lọc thu được chất rắn gồm</p>",
+    "options": [
+      "A. Fe(OH)<sub>3</sub> và Cu(OH)<sub>2</sub>.",
+      "B. Fe(OH)<sub>3</sub>, Cu(OH)<sub>2</sub> và Ca[Al(OH)<sub>4</sub>]<sub>2</sub>.",
+      "C. Fe(OH)<sub>2</sub> và Cu(OH)<sub>2</sub>.",
+      "D. Fe(OH)<sub>3</sub>, Cu(OH)<sub>2</sub> và Al(OH)<sub>3</sub>."
+    ],
+    "answer": "A",
+    "hints": [
+      "Al(OH)3 lưỡng tính tan trong dung dịch Ca(OH)2 dư."
+    ],
+    "solution": "Al(OH)<sub>3</sub> tan trong kiềm dư tạo [Al(OH)<sub>4</sub>]<sup>−</sup>; chất rắn còn lại là <b>Fe(OH)<sub>3</sub> và Cu(OH)<sub>2</sub></b> → chọn <b>A</b>."
+  },
+  {
+    "id": "spt_q8",
+    "grade": "12",
+    "chapter": "Phức chất & Kim loại chuyển tiếp",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Khi hòa tan tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O vào nước tạo phức chất bát diện [Cu(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup> màu xanh lam. Phát biểu nào sau đây <b>đúng</b> về liên kết hóa học trong phức chất aqua trên?</p>",
+    "options": [
+      "A. Liên kết hình thành bằng cách Cu<sup>2+</sup> và phối tử H<sub>2</sub>O mỗi bên đóng góp một electron.",
+      "B. Công thức phức chất cho thấy số phối trí của Cu<sup>2+</sup> trong dung dịch bằng 4.",
+      "C. Nguyên tử oxygen trong H<sub>2</sub>O đóng vai trò là chất cho cặp electron chưa liên kết để tạo liên kết cho – nhận với Cu<sup>2+</sup>.",
+      "D. Liên kết giữa Cu<sup>2+</sup> và các phân tử H<sub>2</sub>O là liên kết cộng hóa trị có cực thông thường."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phối tử H2O cho cặp electron chưa liên kết trên nguyên tử O vào orbital trống của Cu2+."
+    ],
+    "solution": "Liên kết phối trí hình thành do nguyên tử <b>O trong H<sub>2</sub>O cho cặp electron chưa liên kết</b> vào orbital trống của Cu<sup>2+</sup> → chọn <b>C</b>."
+  },
+  {
+    "id": "spt_q9",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Quy chuẩn quốc tế về ghi nhãn bao bì phân bón hỗn hợp NPK hiển thị giá trị của ba nguyên tố dinh dưỡng theo tỉ lệ phần trăm khối lượng quy đổi tương ứng là</p>",
+    "options": [
+      "A. % NH<sub>3</sub> quy đổi; % H<sub>3</sub>PO<sub>4</sub> quy đổi; % KCl quy đổi.",
+      "B. % N nguyên tố; % P<sub>2</sub>O<sub>5</sub> quy đổi; % K<sub>2</sub>O quy đổi.",
+      "C. Tỉ lệ số mol của ba nguyên tố dinh dưỡng N, P, K.",
+      "D. % N nguyên tố; % P nguyên tố; % K nguyên tố."
+    ],
+    "answer": "B",
+    "hints": [
+      "Độ dinh dưỡng của đạm (%N), lân (%P2O5), kali (%K2O)."
+    ],
+    "solution": "Chỉ số NPK thể hiện lần lượt <b>%N nguyên tố, %P<sub>2</sub>O<sub>5</sub> và %K<sub>2</sub>O</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "spt_q10",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Bình chữa cháy dạng bột chứa NaHCO<sub>3</sub> khi phun vào đám cháy bị nhiệt phân sinh khí CO<sub>2</sub>. Khí CO<sub>2</sub> dập tắt đám cháy là do</p>",
+    "options": [
+      "A. khí CO<sub>2</sub> hấp thụ toàn bộ bức xạ tia cực tím từ ngọn lửa.",
+      "B. khí CO<sub>2</sub> phản ứng trực tiếp với vật liệu cháy tạo hợp chất mới cách li ngọn lửa.",
+      "C. khí CO<sub>2</sub> nặng hơn không khí, tạo màng mỏng phủ kín bề mặt chất cháy và ngăn chặn sự tiếp xúc với oxygen.",
+      "D. khí CO<sub>2</sub> làm tăng đột ngột nhiệt độ vùng cháy vượt giới hạn bắt cháy."
+    ],
+    "answer": "C",
+    "hints": [
+      "CO2 không duy trì sự cháy và nặng hơn không khí nên cách li chất cháy khỏi O2."
+    ],
+    "solution": "CO<sub>2</sub> nặng hơn không khí và không duy trì sự cháy, phủ kín bề mặt vật cháy để <b>ngăn cách với oxygen</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "spt_q11",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "image": "images/spt_q11.webp",
+    "stem": "<p>Nhóm học sinh tách hợp chất thơm X từ quả kiwi vàng (Bước 1: xay, đun nóng dẫn hơi qua ống sinh hàn; Bước 2: sắc kí; Bước 3: phân tích nguyên tố cho m<sub>C</sub> : m<sub>H</sub> : m<sub>O</sub> = 6 : 1 : 4 và nhận định X là ethyl acetate). Bước 4 đo phổ IR và MS như hình vẽ (m/z = 29 là [C<sub>2</sub>H<sub>5</sub>]<sup>+</sup>, m/z = 57 là [C<sub>2</sub>H<sub>5</sub>CO]<sup>+</sup>). Chọn nhận xét <b>không đúng</b>:</p>",
+    "options": [
+      "A. Tổng số nguyên tử trong một phân tử X là 14.",
+      "B. X dễ bay hơi và tan kém trong nước.",
+      "C. Ở bước 1, các chất hữu cơ bay hơi được tách khỏi hỗn hợp sau khi xay bằng phương pháp chưng cất.",
+      "D. Kết quả thực nghiệm cho thấy nhận định của nhóm học sinh sau bước 3 là đúng."
+    ],
+    "answer": "D",
+    "hints": [
+      "Mảnh [C2H5CO]+ (m/z = 57) chứng tỏ X là C2H5COOCH3 (methyl propionate), không phải ethyl acetate!"
+    ],
+    "solution": "Từ m<sub>C</sub> : m<sub>H</sub> : m<sub>O</sub> = 6 : 1 : 4 và M = 88 ⇒ CTPT là C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> (14 nguyên tử). Phổ MS có mảnh [C<sub>2</sub>H<sub>5</sub>CO]<sup>+</sup> (m/z = 57) chứng tỏ X là <b>methyl propionate</b> (C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>), bác bỏ nhận định ethyl acetate ở bước 3 → chọn <b>D</b>."
+  },
+  {
+    "id": "spt_q12",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Một pentapeptide mạch hở X tạo từ Gly, Ala và Val theo tỉ lệ số mắt xích 2 : 1 : 2. Thủy phân hoàn toàn X bằng dung dịch NaOH vừa đủ thu được 0,20 mol muối của glycine. Số mol NaOH đã tham gia phản ứng là</p>",
+    "options": [
+      "A. 0,20.",
+      "B. 0,50.",
+      "C. 0,10.",
+      "D. 0,40."
+    ],
+    "answer": "B",
+    "hints": [
+      "n_X = 0,20 / 2 = 0,10 mol; pentapeptide từ các amino acid trung tính cần 5 mol NaOH/mol."
+    ],
+    "solution": "X có 2 gốc Gly ⇒ n<sub>X</sub> = 0,20 / 2 = 0,10 mol ⇒ n<sub>NaOH</sub> = 5 × 0,10 = <b>0,50 mol</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "spt_q13",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Tiến hành điện phân dung dịch chứa hỗn hợp gồm Cu(NO<sub>3</sub>)<sub>2</sub> và NaNO<sub>3</sub> với hai điện cực trơ. Quá trình hóa học đầu tiên xảy ra tại cực âm (cathode) và cực dương (anode) lần lượt là</p>",
+    "options": [
+      "A. sự khử nước (H<sub>2</sub>O) và sự oxi hóa ion NO<sub>3</sub><sup>−</sup>.",
+      "B. sự khử ion Cu<sup>2+</sup> và sự oxi hóa ion NO<sub>3</sub><sup>−</sup>.",
+      "C. sự khử ion Na<sup>+</sup> và sự oxi hóa ion NO<sub>3</sub><sup>−</sup>.",
+      "D. sự khử ion Cu<sup>2+</sup> và sự oxi hóa nước (H<sub>2</sub>O)."
+    ],
+    "answer": "D",
+    "hints": [
+      "Cathode khử Cu2+; anode oxi hóa H2O vì NO3− không bị điện phân."
+    ],
+    "solution": "Tại cathode xảy ra sự khử ion <b>Cu<sup>2+</sup></b>; tại anode xảy ra sự oxi hóa <b>H<sub>2</sub>O</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "spt_q14",
+    "grade": "12",
+    "chapter": "Điện phân – Tinh chế – Mạ điện",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Điện phân 500 mL dung dịch CuSO<sub>4</sub> bằng dòng điện I = 5,0 A (hiệu suất 100%, điện cực trơ). Sau t giây, ion Cu<sup>2+</sup> vừa điện phân hết, thu được dung dịch X. Cho bột Fe dư vào X thu được 1,2395 lít khí H<sub>2</sub> (đkc). Giá trị của t là</p>",
+    "options": [
+      "A. 3860.",
+      "B. 2000.",
+      "C. 4000.",
+      "D. 1930."
+    ],
+    "answer": "D",
+    "hints": [
+      "Dung dịch X là H2SO4; n_e = n_H+ = 2·n_H2 = 0,10 mol."
+    ],
+    "solution": "n<sub>H<sub>2</sub></sub> = 1,2395 / 24,79 = 0,05 mol ⇒ n<sub>H<sup>+</sup></sub> = 0,10 mol = n<sub>e</sub>.<br>t = n<sub>e</sub>·F / I = (0,10 × 96500) / 5,0 = <b>1930 giây</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "spt_q15",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Pin điện hóa chuẩn tạo từ Zn<sup>2+</sup>/Zn (E° = −0,76 V) và Cu<sup>2+</sup>/Cu (E° = +0,34 V). Khi pin hoạt động ổn định, phát biểu nào sau đây <b>đúng</b>?</p>",
+    "options": [
+      "A. Tại cực dương (cathode), nguyên tử Cu bị oxi hóa làm thanh đồng tăng khối lượng.",
+      "B. Tại cực âm (anode), ion Cu<sup>2+</sup> bị oxi hóa giải phóng kim loại Cu bám vào điện cực.",
+      "C. Dòng electron ở mạch ngoài di chuyển theo chiều từ thanh đồng sang thanh kẽm.",
+      "D. Tại cực âm (anode), nguyên tử Zn bị oxi hóa thành ion Zn<sup>2+</sup> làm thanh kẽm mòn dần."
+    ],
+    "answer": "D",
+    "hints": [
+      "Zn có E° nhỏ hơn là cực âm (anode), bị oxi hóa và tan dần."
+    ],
+    "solution": "Tại cực âm (anode), <b>Zn bị oxi hóa thành Zn<sup>2+</sup></b> nên thanh kẽm mòn dần → chọn <b>D</b>."
+  },
+  {
+    "id": "spt_q16",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Cho bảng tính chất vật lí các kim loại kiềm nhóm IA:</p><table class='data-table'><thead><tr><th>Tính chất</th><th>Li</th><th>Na</th><th>K</th><th>Rb</th><th>Cs</th></tr></thead><tbody><tr><td>t°<sub>nc</sub> (°C)</td><td>179</td><td>97,6</td><td>63</td><td>39</td><td>28</td></tr><tr><td>D (g/cm<sup>3</sup>)</td><td>0,53</td><td>0,97</td><td>0,86</td><td>1,53</td><td>1,87</td></tr><tr><td>Độ cứng</td><td>0,6</td><td>0,5</td><td>0,4</td><td>0,3</td><td>0,2</td></tr></tbody></table><p>Phát biểu nào sau đây là <b>đúng</b>?</p>",
+    "options": [
+      "A. Từ Li đến Cs, nhiệt độ nóng chảy và độ cứng giảm dần là do bán kính nguyên tử giảm dần.",
+      "B. Nhiệt độ nóng chảy của các kim loại kiềm giảm dần theo chiều tăng của điện tích hạt nhân do liên kết kim loại yếu dần.",
+      "C. Khối lượng riêng của các kim loại nhóm IA giảm dần từ Li đến Cs.",
+      "D. Kim loại Cs được ứng dụng làm tế bào quang điện chủ yếu nhờ có khối lượng riêng lớn nhất."
+    ],
+    "answer": "B",
+    "hints": [
+      "Từ Li đến Cs, bán kính nguyên tử TĂNG làm liên kết kim loại yếu dần."
+    ],
+    "solution": "Từ Li đến Cs, bán kính nguyên tử tăng làm mật độ điện tích dương giảm ⇒ <b>liên kết kim loại yếu dần</b> ⇒ t°<sub>nc</sub> giảm dần → chọn <b>B</b>."
+  },
+  {
+    "id": "spt_q17",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Bốn đinh thép giống nhau đặt vào 4 cốc trong 7 ngày: cốc 1 (nước cất); cốc 2 (NaCl 3%); cốc 3 (NaCl 3% đun sôi đuổi khí, phủ dầu paraffin); cốc 4 (NaCl 3%, gắn lá kẽm). Phát biểu nào sau đây <b>đúng</b>?</p>",
+    "options": [
+      "A. Ở cốc 3, tốc độ ăn mòn đinh thép nhanh nhất vì nồng độ muối cao.",
+      "B. Cốc 4 minh họa giải pháp bảo vệ điện hóa (anode hi sinh), đinh thép được bảo vệ và lá kẽm bị ăn mòn.",
+      "C. Tại cực dương (cathode) của pin điện hóa ở cốc 2 xảy ra quá trình khử Fe thành Fe<sup>2+</sup>.",
+      "D. Đinh thép ở cốc 2 bị ăn mòn chậm hơn cốc 1 do muối NaCl kìm hãm sự hòa tan O<sub>2</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Zn hoạt động mạnh hơn Fe nên Zn đóng vai trò anode hi sinh."
+    ],
+    "solution": "Ở cốc 4, Zn mạnh hơn Fe nên Zn làm <b>anode hi sinh</b> bị ăn mòn thay cho đinh thép → chọn <b>B</b>."
+  },
+  {
+    "id": "spt_q18",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Trong sản xuất chất giặt rửa thân thiện môi trường, người ta ưu tiên chọn muối sodium alkylsulfate mạch không phân nhánh thay thế cho muối sodium alkylbenzenesulfonate mạch nhánh trước đây vì nguyên nhân chính nào?</p>",
+    "options": [
+      "A. Muối chứa vòng alkylbenzenesulfonate mạch nhánh giải phóng ion kim loại nặng.",
+      "B. Muối sodium alkylsulfate mạch không phân nhánh có cấu trúc giúp vi sinh vật tự nhiên phân hủy sinh học dễ dàng hơn.",
+      "C. Muối sodium alkylsulfate mạch không phân nhánh không làm tăng pH nước xả thải.",
+      "D. Chất giặt rửa chứa muối sodium alkylsulfate có sức căng bề mặt lớn làm tăng bọt."
+    ],
+    "answer": "B",
+    "hints": [
+      "Mạch hydrocarbon không phân nhánh dễ bị vi sinh vật phân hủy sinh học hơn mạch nhánh."
+    ],
+    "solution": "Chất giặt rửa mạch hydrocarbon <b>không phân nhánh dễ phân hủy sinh học</b> hơn mạch nhánh, hạn chế ô nhiễm nguồn nước → chọn <b>B</b>."
+  },
+  {
+    "id": "spt_q19",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Màng bọc thực phẩm sinh học chế tạo bằng cách phối trộn poly(lactic acid) (PLA) từ tinh bột ngô với màng cellulose vi khuẩn. Phát biểu nào sau đây <b>đúng</b> về cấu tạo hóa học của các polymer này?</p>",
+    "options": [
+      "A. Cellulose vi khuẩn có cấu trúc mạch không phân nhánh, được cấu tạo từ các mắt xích β-glucose liên kết với nhau.",
+      "B. Cả hai polymer PLA và cellulose đều thuộc loại polymer nhân tạo có cấu trúc mạch phân nhánh.",
+      "C. Các mắt xích trong phân tử PLA được gắn kết với nhau bằng liên kết peptide tương tự protein.",
+      "D. PLA được tổng hợp bằng phản ứng trùng hợp trực tiếp các phân tử glucose sinh học."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cellulose luôn là mạch không phân nhánh gồm các gốc β-glucose; PLA là polyester (liên kết ester)."
+    ],
+    "solution": "Cellulose vi khuẩn có cấu trúc <b>mạch không phân nhánh</b> tạo từ các mắt xích β-glucose (liên kết β-1,4-glycoside) → chọn <b>A</b>."
+  },
+  {
+    "id": "spt_q20",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "image": "images/spt_q20.webp",
+    "stem": "<p>Hợp chất hữu cơ E (%C = 54,55%; %H = 9,09%; %O = 36,36%; M<sub>E</sub> = 88) tác dụng với NaOH đun nóng thu được muối của carboxylic acid X và chất Y (M<sub>Y</sub> = 46). Phổ IR của E và Y cho như hình vẽ. Chọn nhận định <b>không đúng</b>:</p>",
+    "options": [
+      "A. Chất Y có trong thành phần của xăng E5, rượu, bia và một số loại dung dịch sát khuẩn.",
+      "B. Trong phòng thí nghiệm, chất E được điều chế bằng cách đun nóng giấm ăn với dung dịch loãng của Y.",
+      "C. Do E không tạo được liên kết hydrogen với nhau nên nhiệt độ sôi của E thấp hơn nhiệt độ sôi của X.",
+      "D. Các chất X, Y tan tốt trong nước còn E ít tan trong nước."
+    ],
+    "answer": "B",
+    "hints": [
+      "E là ethyl acetate (CH3COOC2H5), Y là ethanol; điều chế ester cần acid nguyên chất, alcohol khan và H2SO4 đặc."
+    ],
+    "solution": "E là CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>, X là CH<sub>3</sub>COOH, Y là C<sub>2</sub>H<sub>5</sub>OH. Điều chế ethyl acetate cần dùng acetic acid nguyên chất, ethanol nồng độ cao và xúc tác H<sub>2</sub>SO<sub>4</sub> đặc — <b>không</b> dùng giấm ăn và dung dịch loãng của Y vì nước dư làm cân bằng chuyển dịch theo chiều nghịch → chọn <b>B</b>."
+  },
+  {
+    "id": "spt_tf21",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "image": "images/spt_tf21.webp",
+    "stem": "<p>Trong môi trường acid ở 37 °C, aspirin bị thủy phân thuận nghịch thành salicylic acid và acetic acid như sơ đồ. Bảng theo dõi nồng độ aspirin (ban đầu 0,100 mol/L) theo thời gian:</p><table class='data-table'><thead><tr><th>t (phút)</th><th>0</th><th>15</th><th>30</th><th>45</th><th>60</th><th>75</th><th>90</th><th>120</th><th>150</th><th>180</th></tr></thead><tbody><tr><td>C (mol/L)</td><td>0,100</td><td>0,085</td><td>0,072</td><td>0,060</td><td>0,051</td><td>0,044</td><td>0,039</td><td>0,034</td><td>0,032</td><td>0,032</td></tr></tbody></table>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thủy phân aspirin trong môi trường base sẽ thu được muối và alcohol.",
+        "ans": false,
+        "trap": "Aspirin là ester của phenol nên thủy phân trong kiềm thu được 2 muối và nước (không tạo alcohol)"
+      },
+      {
+        "label": "b",
+        "text": "Hiệu suất của phản ứng thủy phân khi đạt trạng thái cân bằng là 68%.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Ở giai đoạn đầu tốc độ phản ứng nhanh hơn ở giai đoạn cuối.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Aspirin có độ tan trong nước cao hơn salicylic acid ở nhiệt độ thường.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "C_cân bằng = 0,032 mol/L; salicylic acid có liên kết hydrogen nội phân tử nên ít tan trong nước hơn aspirin."
+    ],
+    "solution": "<b>a) Sai:</b> Aspirin là ester của phenol nên thủy phân trong kiềm dư tạo 2 muối (sodium salicylate và sodium acetate) + H<sub>2</sub>O, không tạo alcohol.<br><b>b) Đúng:</b> Từ phút 150 trở đi nồng độ không đổi (0,032 M) ⇒ H = [(0,100 − 0,032) / 0,100]×100% = <b>68%</b>.<br><b>c) Đúng:</b> 15 phút đầu giảm 0,015 M, càng về sau độ giảm nồng độ càng chậm dần.<br><b>d) Đúng:</b> Salicylic acid tạo liên kết hydrogen nội phân tử bền giữa nhóm –OH và –COOH ở vị trí <i>ortho</i> nên ít tương tác với nước (độ tan ~2,2 g/L ở 25 °C), thấp hơn aspirin (~3,3 g/L)."
+  },
+  {
+    "id": "spt_tf22",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Kiểm chứng giả thuyết: <i>“Khi để tiếp xúc với không khí, nồng độ Ca(OH)<sub>2</sub> trong nước vôi bão hòa giảm”</i> ở 25 °C:</p><ul><li><b>Bước 1:</b> Hòa tan 0,403 g Ca(OH)<sub>2</sub> trong 200 mL nước, lọc lấy dung dịch bão hòa (chậu Y) để ngoài không khí.</li><li><b>Bước 2:</b> Ngay sau pha chế, lấy 10,00 mL dung dịch Y chuẩn độ bằng HCl 6×10<sup>−2</sup> M (phenolphthalein), V<sub>tb</sub> = <b>7,30 mL</b> (nồng độ C<sub>1</sub>).</li><li><b>Bước 3:</b> Sau 8 ngày, chuẩn độ tương tự hết V<sub>tb</sub> = <b>7,05 mL</b> (nồng độ C<sub>2</sub>).</li></ul>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu khi chuẩn độ, nhóm học sinh để mức dung dịch trong burette cao hơn vạch số 0 thì nồng độ Ca(OH)<sub>2</sub> xác định được sẽ cao hơn nồng độ thực tế.",
+        "ans": false,
+        "trap": "Mức đầu cao hơn vạch 0 làm thể tích HCl đọc được NHỎ hơn thực tế -> nồng độ tính ra THẤP hơn thực tế"
+      },
+      {
+        "label": "b",
+        "text": "Ở 25 °C, độ tan của Ca(OH)<sub>2</sub> xác định theo kết quả thí nghiệm là 0,162 gam trong 100 gam nước (làm tròn đến hàng phần nghìn).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Giá trị của C<sub>2</sub> là 0,021 M (làm tròn đến hàng phần nghìn).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Kết quả thu được từ các thí nghiệm phù hợp với giả thuyết ban đầu của nhóm học sinh.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "C1 = ½ × 7,30 × 0,06 / 10 = 0,0219 M; S = C1 × 74 × 0,1 (g/100 g nước)."
+    ],
+    "solution": "<b>a) Sai:</b> Nếu mức đầu cao hơn vạch 0 mà vẫn tính từ 0 thì thể tích HCl đọc được nhỏ hơn lượng thực tế đã chảy ra ⇒ nồng độ Ca(OH)<sub>2</sub> tính được sẽ <b>thấp hơn</b> thực tế.<br><b>b) Đúng:</b> C<sub>1</sub> = (7,30 × 0,06) / (2 × 10,00) = 0,0219 M ⇒ trong 100 mL (~100 g nước) có m<sub>Ca(OH)<sub>2</sub></sub> = 0,0219 × 0,1 × 74 = <b>0,162 gam</b>.<br><b>c) Đúng:</b> C<sub>2</sub> = (7,05 × 0,06) / (2 × 10,00) = 0,02115 ≈ <b>0,021 M</b>.<br><b>d) Đúng:</b> C<sub>2</sub> (0,02115 M) &lt; C<sub>1</sub> (0,0219 M) do Ca(OH)<sub>2</sub> hấp thụ CO<sub>2</sub> trong không khí → phù hợp giả thuyết."
+  },
+  {
+    "id": "spt_sa23",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Hợp kim duralumin có thành phần khối lượng: 93,4% Al; 4,4% Cu; 1,5% Mg; 0,6% Mn; 0,1% Si. Cứ <i>k</i> nguyên tử Al thì có 1 nguyên tử Mg. Giá trị của <i>k</i> bằng bao nhiêu (làm tròn đến hàng phần mười)?</p>",
+    "answer": "55,3",
+    "tolerance": 0.1,
+    "unit": "",
+    "traps": [
+      "Chia cho nguyên tử khối Al = 27, Mg = 24"
+    ],
+    "hints": [
+      "k = (93,4 / 27) / (1,5 / 24)."
+    ],
+    "solution": "k = n<sub>Al</sub> / n<sub>Mg</sub> = (93,4 / 27) / (1,5 / 24) = 55,348 ≈ <b>55,3</b>."
+  },
+  {
+    "id": "spt_sa24",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Anethole có 81,08% C; 8,11% H; 10,81% O và M = 148. Tác dụng KMnO<sub>4</sub> loãng tạo hợp chất chứa –CH(OH)–CH(OH)–; tác dụng KMnO<sub>4</sub> đun nóng rồi acid hóa thu được dẫn xuất benzoic acid gắn nhóm CH<sub>3</sub>O– ở vị trí <i>para</i>. Số đồng phân hình học của anethole là <i>x</i>, số liên kết C<sub>no</sub>–H là <i>y</i>. Xác định số <i>xy</i> gồm hai chữ số.</p>",
+    "answer": "26",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Chỉ đếm liên kết C_no–H ở 2 nhóm –CH3 (không đếm H vòng benzene hay H nối đôi C=C)"
+    ],
+    "hints": [
+      "Anethole là p-CH3O–C6H4–CH=CH–CH3."
+    ],
+    "solution": "CTPT anethole là C<sub>10</sub>H<sub>12</sub>O, cấu tạo là <b>p-CH<sub>3</sub>O–C<sub>6</sub>H<sub>4</sub>–CH=CH–CH<sub>3</sub></b>.<br>• Có 1 nối đôi –CH=CH– khác nhóm thế mỗi đầu ⇒ x = <b>2</b> đồng phân hình học (cis, trans).<br>• Các nguyên tử C no (sp<sup>3</sup>) là hai nhóm –CH<sub>3</sub> (trong –OCH<sub>3</sub> và –CH=CH–CH<sub>3</sub>) ⇒ y = 3 + 3 = <b>6</b> liên kết C<sub>no</sub>–H.<br>Số <i>xy</i> là <b>26</b>."
+  },
+  {
+    "id": "spt_sa25",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "image": "images/spt_sa25.webp",
+    "stem": "<p>Cho công thức khung phân tử của acid béo DHA (docosahexaenoic acid) như hình vẽ và các phát biểu:</p><p>(a) DHA thuộc loại acid béo omega-3.<br>(b) DHA có công thức phân tử là C<sub>22</sub>H<sub>32</sub>O<sub>2</sub>.<br>(c) Trong phân tử DHA có 6 liên kết π.<br>(d) Trong một phân tử DHA có 9 nhóm methylene (–CH<sub>2</sub>–).<br>(e) Khi để lâu ngày trong không khí, DHA bị oxi hóa chậm ở các liên kết C=C.</p><p>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "traps": [
+      "DHA có 6 C=C + 1 C=O = 7 liên kết π; đếm kĩ chỉ có 8 nhóm –CH2–"
+    ],
+    "hints": [
+      "Cấu tạo: HOOC–CH2–CH2–(CH=CH–CH2)5–CH=CH–CH2–CH3."
+    ],
+    "solution": "Các phát biểu đúng là (a), (b), (e) → <b>3 phát biểu</b>.<br>(c) sai vì có 6 C=C và 1 C=O ⇒ 7 liên kết π; (d) sai vì chỉ có 2 + 5 + 1 = <b>8 nhóm –CH<sub>2</sub>–</b>."
+  },
+  {
+    "id": "spt_sa26",
+    "grade": "10",
+    "chapter": "Năng lượng hóa học",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p>Cho biến thiên enthalpy chuẩn của các phản ứng:<br>(1) Ca(s) + ½O<sub>2</sub>(g) → CaO(s) &nbsp; Δ<sub>r</sub>H°<sub>298</sub> = −634,9 kJ<br>(2) ½N<sub>2</sub>(g) + O<sub>2</sub>(g) → NO<sub>2</sub>(g) &nbsp; Δ<sub>r</sub>H°<sub>298</sub> = +33,1 kJ<br>(3) Ca(NO<sub>3</sub>)<sub>2</sub>(s) → CaO(s) + 2NO<sub>2</sub>(g) + ½O<sub>2</sub>(g) &nbsp; Δ<sub>r</sub>H°<sub>298</sub> = +369,5 kJ<br>Nhiệt tạo thành chuẩn (Δ<sub>f</sub>H°<sub>298</sub>) của Ca(NO<sub>3</sub>)<sub>2</sub>(s) là bao nhiêu kJ·mol<sup>−1</sup> (làm tròn đến phần nguyên)?</p>",
+    "answer": "-938",
+    "tolerance": 1,
+    "unit": "kJ/mol",
+    "traps": [
+      "Giữ dấu âm (−) và nhân đôi phản ứng (2)"
+    ],
+    "hints": [
+      "(1) + 2×(2) − (3) ra phương trình tạo thành Ca(NO3)2(s) từ các đơn chất."
+    ],
+    "solution": "Δ<sub>f</sub>H°<sub>298</sub>(Ca(NO<sub>3</sub>)<sub>2</sub>) = Δ<sub>r</sub>H°(1) + 2·Δ<sub>r</sub>H°(2) − Δ<sub>r</sub>H°(3) = −634,9 + 2×33,1 − 369,5 = −938,2 ≈ <b>−938 kJ·mol<sup>−1</sup></b>."
+  },
+  {
+    "id": "spt_sa27",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p><b>[Câu hỏi chùm – Phương pháp Kjeldahl]</b> Giai đoạn (i): đun mẫu với H<sub>2</sub>SO<sub>4</sub> đặc chuyển N thành (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>. Giai đoạn (ii): cho tác dụng NaOH dư thu khí Y1 (phản ứng 1), chưng cất dẫn Y1 vào V<sub>1</sub> mL HCl 0,1000 M (phản ứng 2). Giai đoạn (iii): chuẩn độ HCl dư bằng V<sub>2</sub> mL NaOH 0,1000 M (phản ứng 3). Trong các phản ứng 1, 2 và 3, có bao nhiêu phản ứng trong đó NH<sub>3</sub> thể hiện tính chất của một base theo thuyết Brønsted – Lowry?</p>",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "phản ứng",
+    "traps": [
+      "Phản ứng (1) là NH4+ cho H+, OH− nhận H+; chỉ phản ứng (2) NH3 nhận H+ từ HCl"
+    ],
+    "hints": [
+      "Viết 3 phương trình: (1) NH4+ + OH− → NH3 + H2O; (2) NH3 + H+ → NH4+; (3) H+ + OH− → H2O."
+    ],
+    "solution": "Chỉ có <b>1 phản ứng</b> là phản ứng (2): NH<sub>3</sub> + H<sup>+</sup> → NH<sub>4</sub><sup>+</sup> (NH<sub>3</sub> nhận proton H<sup>+</sup> thể hiện tính base Brønsted – Lowry)."
+  },
+  {
+    "id": "spt_sa28",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p><b>[Câu hỏi chùm – Phương pháp Kjeldahl]</b> Tính % khối lượng nitrogen (%N) trong 5,0 gam mẫu ban đầu biết V<sub>1</sub> = 400 mL dung dịch HCl 0,1000 M và V<sub>2</sub> = 221,43 mL dung dịch NaOH 0,1000 M (làm tròn đến hàng phần mười, không ghi %).</p>",
+    "answer": "5,0",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "n_N = n_NH3 = n_HCl bđ − n_NaOH"
+    ],
+    "hints": [
+      "n_N = (400 − 221,43)×10−3 × 0,1000 = 0,017857 mol."
+    ],
+    "solution": "n<sub>N</sub> = n<sub>NH<sub>3</sub></sub> = (400 − 221,43)×10<sup>−3</sup> × 0,1000 = 0,017857 mol ⇒ %N = (0,017857 × 14 / 5,0)×100% = <b>5,0%</b>."
+  },
+  {
+    "id": "spt_sa29",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p><b>[Câu hỏi chùm – Phương pháp Kjeldahl]</b> Biết % khối lượng protein (%p) liên hệ với %N theo công thức %p = %N × f với hệ số chuyển đổi f = 6,38. Xác định hàm lượng nitrogen trung bình (%) trong protein (làm tròn đến hàng phần mười, không ghi %).</p>",
+    "answer": "15,7",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Protein nguyên chất ứng với %p = 100%"
+    ],
+    "hints": [
+      "%N_trung bình = 100 / 6,38."
+    ],
+    "solution": "Với protein nguyên chất (%p = 100%): %N<sub>tb</sub> = 100 / 6,38 = 15,674 ≈ <b>15,7</b>."
+  },
+  {
+    "id": "spt_sa30",
+    "grade": "12",
+    "chapter": "Amino acid – Peptide – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+    "stem": "<p><b>[Câu hỏi chùm – Phương pháp Kjeldahl]</b> Toàn bộ nitrogen trong melamine (C<sub>3</sub>H<sub>6</sub>N<sub>6</sub>) của một mẫu sữa giả được định lượng bằng phương pháp Kjeldahl (f = 6,38) cho kết quả tương đương 3,1875 gam protein. Xác định khối lượng melamine (gam) trong mẫu sữa giả này (làm tròn đến hàng phần trăm).</p>",
+    "answer": "0,75",
+    "tolerance": 0.01,
+    "unit": "gam",
+    "traps": [
+      "Melamine C3H6N6 (M = 126) chứa 84/126 = 2/3 khối lượng là N"
+    ],
+    "hints": [
+      "m_N = 3,1875 / 6,38 g → m_melamine = m_N / (84/126)."
+    ],
+    "solution": "Khối lượng N tương ứng = 3,1875 / 6,38 = 0,49961 g.<br>Trong melamine (C<sub>3</sub>H<sub>6</sub>N<sub>6</sub>, M = 126), %N = 84/126 = 2/3 ⇒ m<sub>melamine</sub> = 0,49961 × (126 / 84) = 0,7494 ≈ <b>0,75 gam</b>."
+  }
+]
