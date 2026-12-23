@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 1690,
+  "totalQuestions": 1981,
   "totalImages": 366,
   "banks": [
     {
@@ -1650,7 +1650,307 @@
       ],
       "path": "data/vdc-26-pccc-phan-bon-co-che.json",
       "sizeKB": 66.3
+    },
+    {
+      "id": "de-hung-nhan-hy-2026",
+      "title": "Đề thi thử THPT Hưng Nhân – Hưng Yên (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 16,
+        "Vận dụng": 8,
+        "VDC": 4
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Ester – Lipid",
+        "Kim loại nhóm IA & IIA",
+        "Năng lượng hóa học",
+        "Pin điện hóa",
+        "Polymer",
+        "Điện phân",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-hung-nhan-hy-2026.json",
+      "sizeKB": 32.8
+    },
+    {
+      "id": "de-que-vo-3-bn-2026",
+      "title": "Đề thi thử THPT Quế Võ 3 – Bắc Ninh (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 4,
+        "VDC": 2
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Pin điện hóa"
+      ],
+      "path": "data/de-que-vo-3-bn-2026.json",
+      "sizeKB": 29.3
+    },
+    {
+      "id": "de-luong-tai-2-bn-l1-2026",
+      "title": "Đề thi thử THPT Lương Tài 2 – Bắc Ninh Lần 1 (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 5,
+        "VDC": 3
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Tốc độ phản ứng",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/de-luong-tai-2-bn-l1-2026.json",
+      "sizeKB": 26.7
+    },
+    {
+      "id": "de-han-thuyen-bn-l1-2026",
+      "title": "Đề thi thử THPT Hàn Thuyên – Bắc Ninh (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 9
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Ester – Lipid",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/de-han-thuyen-bn-l1-2026.json",
+      "sizeKB": 26.1
+    },
+    {
+      "id": "de-cum-tt1-qv1-lvt-bn-2026",
+      "title": "Đề thi thử Cụm TT1–QV1–LVT – Bắc Ninh (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Cấu tạo nguyên tử – BTH",
+        "Ester – Lipid",
+        "Halogen",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl – Carboxylic acid",
+        "Liên kết hóa học",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Tốc độ phản ứng",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/de-cum-tt1-qv1-lvt-bn-2026.json",
+      "sizeKB": 29.3
+    },
+    {
+      "id": "de-chuyen-bac-ninh-l1-2026",
+      "title": "Đề thi thử THPT Chuyên Bắc Ninh Lần 1 (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 12,
+        "Cơ bản": 14,
+        "VDC": 2
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Carbohydrate",
+        "Cháy nổ & An toàn hóa học",
+        "Cân bằng hóa học & pH",
+        "Cơ chế phản ứng hữu cơ",
+        "Ester – Lipid",
+        "Halogen",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl – Carboxylic acid",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Phân bón hóa học"
+      ],
+      "path": "data/de-chuyen-bac-ninh-l1-2026.json",
+      "sizeKB": 32.9
+    },
+    {
+      "id": "de-cum-hh1-nsl-td1-bn-2026",
+      "title": "Đề thi thử Cụm HH1–NSL–TD1 – Bắc Ninh (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 11
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Nhận biết & Tổng hợp"
+      ],
+      "path": "data/de-cum-hh1-nsl-td1-bn-2026.json",
+      "sizeKB": 29.9
+    },
+    {
+      "id": "de-dong-dau-pt-l1-2026",
+      "title": "Đề thi thử THPT Đồng Đậu – Phú Thọ Lần 1 (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 9
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Cấu tạo nguyên tử – BTH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hydrocarbon & Nhiên liệu",
+        "Hợp chất Carbonyl – Carboxylic acid",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Năng lượng hóa học",
+        "Tốc độ phản ứng",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/de-dong-dau-pt-l1-2026.json",
+      "sizeKB": 28.9
+    },
+    {
+      "id": "lt-chuyen-biet-polymer",
+      "title": "67 Câu Lý Thuyết Chuyên Biệt Polymer",
+      "group": "Lý thuyết cơ bản",
+      "count": 67,
+      "byType": {
+        "mcq": 49,
+        "tf": 8,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 47,
+        "Vận dụng": 17,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Polymer"
+      ],
+      "path": "data/lt-chuyen-biet-polymer.json",
+      "sizeKB": 72.9
     }
   ],
-  "totalBanks": 55
+  "totalBanks": 64
 }

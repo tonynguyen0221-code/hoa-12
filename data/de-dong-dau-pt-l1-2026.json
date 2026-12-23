@@ -1,0 +1,653 @@
+[
+  {
+    "id": "dd26_q1",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Cho phản ứng thuận nghịch: CO(g) + H<sub>2</sub>O(g) ⇌ H<sub>2</sub>(g) + CO<sub>2</sub>(g). Biểu thức hằng số cân bằng K<sub>C</sub> là:</p>",
+    "options": [
+      "A. K<sub>C</sub> = [H<sub>2</sub>][CO<sub>2</sub>] / ([CO][H<sub>2</sub>O]).",
+      "B. K<sub>C</sub> = [CO<sub>2</sub>][H<sub>2</sub>O] / ([H<sub>2</sub>][CO]).",
+      "C. K<sub>C</sub> = [H<sub>2</sub>][CO] / ([CO<sub>2</sub>][H<sub>2</sub>O]).",
+      "D. K<sub>C</sub> = [CO][H<sub>2</sub>O] / ([H<sub>2</sub>][CO<sub>2</sub>])."
+    ],
+    "answer": "A",
+    "hints": [
+      "KC = tích nồng độ sản phẩm chia tích nồng độ chất phản ứng."
+    ],
+    "solution": "K<sub>C</sub> = [H<sub>2</sub>][CO<sub>2</sub>] / ([CO][H<sub>2</sub>O]) → chọn <b>A</b>."
+  },
+  {
+    "id": "dd26_q2",
+    "grade": "10",
+    "chapter": "Cấu tạo nguyên tử – BTH",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Ở trạng thái cơ bản, cấu hình electron của nguyên tử Si (Z = 14) là:</p>",
+    "options": [
+      "A. 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>3</sup>3p<sup>1</sup>.",
+      "B. 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3p<sup>2</sup>3s<sup>2</sup>.",
+      "C. 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>2</sup>.",
+      "D. 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>1</sup>."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phân lớp 3s chứa tối đa 2 electron, 2 electron còn lại điền vào 3p."
+    ],
+    "solution": "Si (Z = 14) có cấu hình electron là <b>1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>2</sup></b> → chọn <b>C</b>."
+  },
+  {
+    "id": "dd26_q3",
+    "grade": "11",
+    "chapter": "Đại cương hóa hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Phổ khối lượng (MS) của chất hữu cơ X được cho như hình bên dưới. Chất X có thể là:</p>",
+    "options": [
+      "A. glycerol.",
+      "B. vinyl acetate.",
+      "C. ethyl acetate.",
+      "D. butanoic acid."
+    ],
+    "answer": "B",
+    "hints": [
+      "Xác định peak ion phân tử [M+] có giá trị m/z lớn nhất trên phổ (86)."
+    ],
+    "solution": "Peak ion phân tử [M<sup>+</sup>] ở m/z = <b>86</b>. Tính phân tử khối: glycerol (92), <b>vinyl acetate</b> CH<sub>3</sub>COOCH=CH<sub>2</sub> (<b>86</b>), ethyl acetate (88), butanoic acid (88) → chọn <b>B</b>.",
+    "image": "images/dd26_q3.webp"
+  },
+  {
+    "id": "dd26_q4",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Trong quả chuối xanh chứa chất X làm iodine chuyển thành màu xanh tím, trong quả nho chín chứa chất Y có phản ứng tráng gương. Chất X, Y lần lượt là:</p>",
+    "options": [
+      "A. cellulose, glucose.",
+      "B. cellulose, fructose.",
+      "C. tinh bột, glucose.",
+      "D. saccharose, fructose."
+    ],
+    "answer": "C",
+    "hints": [
+      "Tinh bột + I2 → màu xanh tím; quả nho chín giàu glucose."
+    ],
+    "solution": "X là <b>tinh bột</b>, Y là <b>glucose</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "dd26_q5",
+    "grade": "11",
+    "chapter": "Alcohol – Phenol",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p><i>“Alcohol là những hợp chất hữu cơ trong phân tử có nhóm ...(1)... liên kết với ...(2)...”</i>. Nội dung phù hợp lần lượt là:</p>",
+    "options": [
+      "A. carbonyl, nguyên tử carbon.",
+      "B. hydroxy, nguyên tử carbon.",
+      "C. carbonyl, nguyên tử carbon no.",
+      "D. hydroxy, nguyên tử carbon no."
+    ],
+    "answer": "D",
+    "hints": [
+      "Alcohol có nhóm –OH (hydroxy) liên kết trực tiếp với nguyên tử carbon no."
+    ],
+    "solution": "Alcohol chứa nhóm <b>hydroxy</b> (–OH) liên kết với <b>nguyên tử carbon no</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "dd26_q6",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Ở điều kiện thường, chất nào sau đây làm mất màu dung dịch nước bromine?</p>",
+    "options": [
+      "A. Methane.",
+      "B. Propane.",
+      "C. Butane.",
+      "D. Ethylene."
+    ],
+    "answer": "D",
+    "hints": [
+      "Alkene phản ứng cộng Br2 ở điều kiện thường."
+    ],
+    "solution": "<b>Ethylene</b> (CH<sub>2</sub>=CH<sub>2</sub>) có liên kết đôi C=C làm mất màu nước Br<sub>2</sub> ở điều kiện thường → chọn <b>D</b>."
+  },
+  {
+    "id": "dd26_q7",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Cho các chất: ethanol, glycerol, glucose và formic acid. Số chất có thể tác dụng được với Cu(OH)<sub>2</sub> ở điều kiện thích hợp là:</p>",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [
+      "Glycerol và glucose tạo phức xanh lam; formic acid phản ứng acid–base (và tráng gương/đỏ gạch)."
+    ],
+    "solution": "Gồm <b>3</b> chất: glycerol, glucose và formic acid (ethanol không phản ứng) → chọn <b>C</b>."
+  },
+  {
+    "id": "dd26_q8",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Cho sơ đồ phản ứng:<br>(a) X + H<sub>2</sub>O (xt, t°) → Y<br>(b) Y + [Ag(NH<sub>3</sub>)<sub>2</sub>]OH → Ammonium gluconate + Ag + NH<sub>3</sub> + H<sub>2</sub>O<br>(c) Y (enzyme) → E + Z<br>(d) Z + H<sub>2</sub>O (ánh sáng, chất diệp lục) → X + G<br>X, Y, Z lần lượt là:</p>",
+    "options": [
+      "A. Tinh bột, glucose, ethanol.",
+      "B. Tinh bột, glucose, carbon dioxide.",
+      "C. Cellulose, saccharose, carbon dioxide.",
+      "D. Cellulose, fructose, carbon dioxide."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phản ứng (d) là quá trình quang hợp: 6nCO2 + 5nH2O → (C6H10O5)n (tinh bột) + 6nO2."
+    ],
+    "solution": "Từ (d) quang hợp → X là <b>tinh bột</b>, Z là <b>CO<sub>2</sub></b>; từ (a), (b) → Y là <b>glucose</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "dd26_q9",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Cho các phát biểu:<br>(1) Một số ester có mùi thơm nên được dùng làm chất tạo hương.<br>(2) Chất béo là triester của glycerol với acid béo.<br>(3) Chất béo tan tốt trong nước.<br>(4) Mỡ động vật, dầu thực vật có thể dùng làm nguyên liệu sản xuất xà phòng.<br>(5) Phản ứng thủy phân ester trong môi trường acid luôn là phản ứng thuận nghịch.<br>Số phát biểu đúng là:</p>",
+    "options": [
+      "A. 3.",
+      "B. 2.",
+      "C. 5.",
+      "D. 4."
+    ],
+    "answer": "D",
+    "hints": [
+      "Chất béo nhẹ hơn nước và không tan trong nước."
+    ],
+    "solution": "(1), (2), (4), (5) đúng; (3) sai vì chất béo không tan trong nước → có <b>4</b> phát biểu đúng → chọn <b>D</b>."
+  },
+  {
+    "id": "dd26_q10",
+    "grade": "10",
+    "chapter": "Năng lượng hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Phản ứng cháy phosphine: 2PH<sub>3</sub>(g) + 4O<sub>2</sub>(g) → P<sub>2</sub>O<sub>5</sub>(s) + 3H<sub>2</sub>O(l). Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): PH<sub>3</sub>(g) = +5,4; P<sub>2</sub>O<sub>5</sub>(s) = −365,8; H<sub>2</sub>O(l) = −285,8. Biến thiên enthalpy chuẩn của phản ứng trên là:</p>",
+    "options": [
+      "A. −1234 kJ.",
+      "B. +657 kJ.",
+      "C. −657 kJ.",
+      "D. +1234 kJ."
+    ],
+    "answer": "A",
+    "hints": [
+      "ΔrH° = ΣΔfH°(sản phẩm) − ΣΔfH°(chất đầu)."
+    ],
+    "solution": "Δ<sub>r</sub>H° = [−365,8 + 3×(−285,8)] − [2×5,4 + 0] = −1223,2 − 10,8 = <b>−1234 kJ</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "dd26_q11",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Ester nào sau đây tác dụng với dung dịch NaOH thu được sodium acetate?</p>",
+    "options": [
+      "A. C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>.",
+      "B. CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
+      "C. HCOOCH<sub>3</sub>.",
+      "D. HCOOC<sub>2</sub>H<sub>5</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Sodium acetate là CH3COONa nên ester có gốc CH3COO–."
+    ],
+    "solution": "<b>CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub></b> + NaOH → CH<sub>3</sub>COONa + C<sub>2</sub>H<sub>5</sub>OH → chọn <b>B</b>."
+  },
+  {
+    "id": "dd26_q12",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Chất nào sau đây thuộc loại polysaccharide?</p>",
+    "options": [
+      "A. Fructose.",
+      "B. Maltose.",
+      "C. Cellulose.",
+      "D. Saccharose."
+    ],
+    "answer": "C",
+    "hints": [
+      "Polysaccharide gồm tinh bột và cellulose."
+    ],
+    "solution": "<b>Cellulose</b> thuộc loại polysaccharide → chọn <b>C</b>."
+  },
+  {
+    "id": "dd26_q13",
+    "grade": "11",
+    "chapter": "Đại cương hóa hữu cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Một chất hữu cơ X có phổ hồng ngoại (IR) như hình bên dưới. X là chất hữu cơ nào sau đây?</p>",
+    "options": [
+      "A. CH<sub>3</sub>COOCH<sub>3</sub>.",
+      "B. C<sub>2</sub>H<sub>5</sub>OH.",
+      "C. CH<sub>3</sub>COOH.",
+      "D. CH<sub>3</sub>CHO."
+    ],
+    "answer": "B",
+    "hints": [
+      "Phổ có mũi hấp thụ tù, mạnh của O–H ở ~3350 cm⁻¹ và không có mũi C=O ở ~1700 cm⁻¹."
+    ],
+    "solution": "Trên phổ IR có mũi hấp thụ mạnh, tù ở vùng 3500–3200 cm<sup>−1</sup> (đặc trưng liên kết O–H của alcohol) và hoàn toàn <b>không có</b> mũi C=O quanh 1750–1680 cm<sup>−1</sup> → X là <b>C<sub>2</sub>H<sub>5</sub>OH</b> → chọn <b>B</b>.",
+    "image": "images/dd26_q13.webp"
+  },
+  {
+    "id": "dd26_q14",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Công thức nào sau đây là của cellulose?</p>",
+    "options": [
+      "A. [C<sub>6</sub>H<sub>7</sub>O<sub>3</sub>(OH)<sub>2</sub>]<sub>n</sub>.",
+      "B. [C<sub>6</sub>H<sub>7</sub>O<sub>2</sub>(OH)<sub>3</sub>]<sub>n</sub>.",
+      "C. [C<sub>6</sub>H<sub>8</sub>O<sub>2</sub>(OH)<sub>3</sub>]<sub>n</sub>.",
+      "D. [C<sub>6</sub>H<sub>5</sub>O<sub>2</sub>(OH)<sub>3</sub>]<sub>n</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Mỗi mắt xích C6H10O5 của cellulose có 3 nhóm –OH tự do."
+    ],
+    "solution": "Cellulose có công thức cấu tạo thu gọn <b>[C<sub>6</sub>H<sub>7</sub>O<sub>2</sub>(OH)<sub>3</sub>]<sub>n</sub></b> → chọn <b>B</b>."
+  },
+  {
+    "id": "dd26_q15",
+    "grade": "11",
+    "chapter": "Hợp chất Carbonyl – Carboxylic acid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Công thức cấu tạo thu gọn của formaldehyde là:</p>",
+    "options": [
+      "A. HCHO.",
+      "B. CH<sub>2</sub>=CHCHO.",
+      "C. CH<sub>3</sub>CHO.",
+      "D. HCOOH."
+    ],
+    "answer": "A",
+    "hints": [
+      "Formaldehyde là aldehyde 1 carbon."
+    ],
+    "solution": "Formaldehyde có công thức là <b>HCHO</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "dd26_q16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Ethyl formate có công thức cấu tạo thu gọn là:</p>",
+    "options": [
+      "A. HCOOCH<sub>3</sub>.",
+      "B. CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
+      "C. CH<sub>3</sub>COOCH<sub>3</sub>.",
+      "D. HCOOC<sub>2</sub>H<sub>5</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Formate: HCOO–; ethyl: –C2H5."
+    ],
+    "solution": "Ethyl formate là <b>HCOOC<sub>2</sub>H<sub>5</sub></b> → chọn <b>D</b>."
+  },
+  {
+    "id": "dd26_q17",
+    "grade": "11",
+    "chapter": "Alcohol – Phenol",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Nhiều vụ ngộ độc rượu do sử dụng cồn công nghiệp có lẫn methanol. Công thức hóa học của methanol là:</p>",
+    "options": [
+      "A. C<sub>3</sub>H<sub>7</sub>OH.",
+      "B. C<sub>2</sub>H<sub>5</sub>OH.",
+      "C. C<sub>2</sub>H<sub>4</sub>(OH)<sub>2</sub>.",
+      "D. CH<sub>3</sub>OH."
+    ],
+    "answer": "D",
+    "hints": [
+      "Methanol là alcohol 1 carbon."
+    ],
+    "solution": "Methanol là <b>CH<sub>3</sub>OH</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "dd26_q18",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Phát biểu nào sau đây về glucose là đúng?</p>",
+    "options": [
+      "A. Glucose phản ứng được với thuốc thử Tollens.",
+      "B. Glucose thuộc loại hợp chất hữu cơ đa chức.",
+      "C. Glucose có công thức phân tử là C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>.",
+      "D. Glucose không phản ứng được với nước bromine."
+    ],
+    "answer": "A",
+    "hints": [
+      "Glucose là hợp chất tạp chức (C6H12O6), có nhóm –CHO nên tráng bạc và làm mất màu nước Br2."
+    ],
+    "solution": "<b>Glucose phản ứng được với thuốc thử Tollens</b> tạo kết tủa Ag sáng bóng → chọn <b>A</b>."
+  },
+  {
+    "id": "dd26_tf1",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Cho bảng khoảng pH đất thích hợp của một số cây trồng: Ngô (5,7–7,5); Cà chua (6,0–7,0); Cải thảo (6,5–7,0); Hành tây (6,4–7,9); Cây chè (4,5–5,5); Thanh long (4,0–6,0); Lúa (5,5–6,5); Mía (5,0–8,0). Một mẫu đất đo được giá trị pH = 4,52.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Để cải tạo đất cằn cỗi thì một biện pháp hữu hiệu là sử dụng phân bón hữu cơ như phân chuồng, phân giun quế.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Vùng đất trên phù hợp trồng cây chè và thanh long.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Để hành tây, cà chua, mía phát triển tốt, cần khử chua cho loại đất trên bằng cách rắc vôi bột hoặc bón tro thực vật.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Để cây cải thảo và hành tây phát triển tốt, ta cần bón nhiều đạm hai lá (NH<sub>4</sub>NO<sub>3</sub>) qua nhiều vụ liên tiếp để đất có giá trị pH phù hợp.",
+        "ans": false,
+        "trap": "NH4NO3 bị thủy phân tạo H+ làm đất chua hơn (giảm pH), không phù hợp cây cần pH 6,4–7,9."
+      }
+    ],
+    "hints": [
+      "pH = 4,52 nằm trong khoảng của cây chè (4,5–5,5) và thanh long (4,0–6,0); ion NH4+ làm tăng độ chua đất."
+    ],
+    "solution": "a) <b>Đúng</b>.<br>b) <b>Đúng</b>: 4,52 nằm trong cả [4,5; 5,5] và [4,0; 6,0].<br>c) <b>Đúng</b>: Vôi bột (CaO/Ca(OH)<sub>2</sub>) và tro thực vật (K<sub>2</sub>CO<sub>3</sub>) có tính kiềm giúp nâng pH đất.<br>d) <b>Sai</b>: NH<sub>4</sub>NO<sub>3</sub> làm đất chua thêm (pH giảm)."
+  },
+  {
+    "id": "dd26_tf2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Lên men 250 gam glucose trong phòng thí nghiệm, đồ thị lượng ethyl alcohol theo thời gian như hình bên. Trong thời gian đầu tốc độ phản ứng tăng, dung dịch đặc và ấm hơn; từ ngày thứ 10 phản ứng hầu như dừng lại dù còn glucose.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dung dịch trở nên đặc hơn là do khí CO<sub>2</sub> bay ra làm khối lượng dung dịch tăng nên nồng độ dung dịch tăng lên.",
+        "ans": false,
+        "trap": "Khí CO2 bay ra làm khối lượng dung dịch giảm, không phải tăng."
+      },
+      {
+        "label": "b",
+        "text": "Hiệu suất của quá trình lên men tính đến ngày thứ 10 là 72%.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phương trình lên men glucose là: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub> (enzyme).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng lên men là quá trình tỏa nhiệt.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Từ đồ thị, ngày thứ 10 đạt 2,0 mol C2H5OH; n_glucose ban đầu = 250/180 mol."
+    ],
+    "solution": "a) <b>Sai</b>: Khí CO<sub>2</sub> thoát ra làm khối lượng dung dịch <i>giảm</i>.<br>b) <b>Đúng</b>: Từ đồ thị, đến ngày 10 tạo được 2,0 mol C<sub>2</sub>H<sub>5</sub>OH ⇒ n<sub>glucose phản ứng</sub> = 1,0 mol → H = 1,0 / (250/180) × 100% = <b>72%</b>.<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b> (dung dịch ấm lên chứng tỏ tỏa nhiệt).",
+    "image": "images/dd26_tf2.webp"
+  },
+  {
+    "id": "dd26_tf3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Điều chế ethyl acetate trong phòng thí nghiệm: cho 5 mL ethanol + 5 mL acetic acid nguyên chất + 2 mL H<sub>2</sub>SO<sub>4</sub> đặc, đặt ống nghiệm vào chậu nước nóng (60–70°C) 5 phút rồi rót sang cốc chứa NaCl bão hòa. Phản ứng: CH<sub>3</sub>COOH + C<sub>2</sub>H<sub>5</sub>OH ⇌ CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub>O (K<sub>C</sub> = 4).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu cho 1,25 mol acetic acid tác dụng với 2 mol ethanol thì khi đạt cân bằng, hiệu suất phản ứng ester hóa là 75%.",
+        "ans": false,
+        "trap": "Giải x² / [(1,25−x)(2−x)] = 4 được x = 1 mol ⇒ H = 1/1,25 = 80%."
+      },
+      {
+        "label": "b",
+        "text": "Phân tử H<sub>2</sub>O được tạo thành từ nhóm –OH của CH<sub>3</sub>COOH và nguyên tử H trong nhóm –OH của C<sub>2</sub>H<sub>5</sub>OH.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Để phản ứng xảy ra nhanh hơn, ở bước 3 nên đun sôi hỗn hợp trong ống nghiệm bằng đèn cồn.",
+        "ans": false,
+        "trap": "Đun sôi trực tiếp dễ làm bay hơi nhanh nguyên liệu/ester và gây nguy hiểm cháy nổ."
+      },
+      {
+        "label": "d",
+        "text": "Sau bước 3, chất lỏng trong cốc thủy tinh phân thành 2 lớp.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Giải phương trình cân bằng x² = 4(1,25 − x)(2 − x) để tìm x."
+    ],
+    "solution": "a) <b>Sai</b>: x<sup>2</sup> = 4(1,25 − x)(2 − x) ⇔ 3x<sup>2</sup> − 13x + 10 = 0 ⇒ x = 1 mol (loại x = 10/3) → H = 1 / 1,25 × 100% = <b>80%</b> ≠ 75%.<br>b) <b>Đúng</b>.<br>c) <b>Sai</b>: Chỉ nên đun cách thủy 60–70°C để tránh thất thoát nguyên liệu và an toàn.<br>d) <b>Đúng</b>: Ethyl acetate nhẹ hơn và ít tan nên nổi lên thành lớp trên."
+  },
+  {
+    "id": "dd26_tf4",
+    "grade": "11",
+    "chapter": "Alcohol – Phenol",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Catechin là chất chống oxi hóa tìm thấy trong lá chè xanh có công thức cấu tạo như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Công thức phân tử của catechin là C<sub>15</sub>H<sub>14</sub>O<sub>6</sub>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Catechin thuộc loại hợp chất hữu cơ thơm và tạp chức.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Catechin tác dụng với dung dịch NaOH theo tỉ lệ mol là 1 : 4.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Catechin không tác dụng được với acetic acid (xúc tác H<sub>2</sub>SO<sub>4</sub> đặc, đun nóng).",
+        "ans": false,
+        "trap": "Catechin có 1 nhóm –OH alcohol (gắn trên vòng no) nên phản ứng ester hóa được với acetic acid."
+      }
+    ],
+    "hints": [
+      "Đếm nhóm –OH phenol (4 nhóm) và nhóm –OH alcohol (1 nhóm) cùng nhóm ether trong vòng."
+    ],
+    "solution": "a) <b>Đúng</b>: CTPT là C<sub>15</sub>H<sub>14</sub>O<sub>6</sub>.<br>b) <b>Đúng</b>: Có 2 vòng benzene và nhiều loại nhóm chức (–OH phenol, –OH alcohol, ether –O–).<br>c) <b>Đúng</b>: Có 4 nhóm –OH phenol nên phản ứng NaOH tỉ lệ 1 : 4.<br>d) <b>Sai</b>: Catechin có 1 nhóm –OH alcohol trên vòng dị vòng no nên tác dụng được với CH<sub>3</sub>COOH (H<sub>2</sub>SO<sub>4</sub> đặc, t°).",
+    "image": "images/dd26_tf4.webp"
+  },
+  {
+    "id": "dd26_sa1",
+    "grade": "11",
+    "chapter": "Hydrocarbon & Nhiên liệu",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Xăng E5 chứa 5% ethanol về thể tích, còn lại là octane. Nhiệt đốt cháy của ethanol là 1365,0 kJ/mol, của octane là 5928,7 kJ/mol. Xe máy đi 1 km cần công cơ học 211,8 kJ, hiệu suất động cơ 25%. Với 4,6 L xăng E5 (D<sub>ethanol</sub> = 0,8 g/mL; D<sub>octane</sub> = 0,7 g/mL), xe đi được bao nhiêu km? (Làm tròn đến số nguyên)</p>",
+    "answer": "194",
+    "tolerance": 0,
+    "unit": "km",
+    "traps": [],
+    "hints": [
+      "Tính số mol ethanol (4 mol) và octane (26,833 mol), nhân nhiệt cháy, nhân 25% rồi chia 211,8."
+    ],
+    "solution": "V<sub>ethanol</sub> = 0,23 L → m = 184 g → n = 4 mol.<br>V<sub>octane</sub> = 4,37 L → m = 3059 g → n = 3059 / 114 = 26,8333 mol.<br>Q<sub>toả</sub> = 4×1365,0 + 26,8333×5928,7 = 164546,8 kJ.<br>Quãng đường = (164546,8 × 0,25) / 211,8 = 194,22 km → <b>194</b> km."
+  },
+  {
+    "id": "dd26_sa2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Có bao nhiêu ester ứng với công thức phân tử C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Liệt kê theo gốc acid từ HCOO–, CH3COO– đến C2H5COO–."
+    ],
+    "solution": "Gồm <b>4</b> ester: HCOOCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>, HCOOCH(CH<sub>3</sub>)<sub>2</sub>, CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>, C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>."
+  },
+  {
+    "id": "dd26_sa3",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Paracetamol (M = 151) được tổng hợp từ p-nitrophenol (M = 139) theo sơ đồ hình bên với hiệu suất cả quá trình 80%. Để sản xuất 1,5 triệu viên thuốc (mỗi viên chứa 500 mg paracetamol) cần dùng bao nhiêu kg p-nitrophenol? (Làm tròn đến số nguyên)</p>",
+    "answer": "863",
+    "tolerance": 0,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "m_paracetamol = 1,5×10⁶ × 0,5 g = 750 kg; m(p-nitrophenol) = 750 × 139 / (151 × 0,8)."
+    ],
+    "solution": "m<sub>paracetamol</sub> = 1,5×10<sup>6</sup> × 0,5×10<sup>−3</sup> = 750 kg.<br>m<sub>p-nitrophenol</sub> = 750 × 139 / (151 × 0,80) = 863,00 kg → <b>863</b> kg.",
+    "image": "images/dd26_sa3.webp"
+  },
+  {
+    "id": "dd26_sa4",
+    "grade": "10",
+    "chapter": "Tốc độ phản ứng",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Khi nhiệt độ tăng lên 10°C, tốc độ của một phản ứng hóa học tăng lên 3 lần. Hỏi tốc độ phản ứng tăng lên bao nhiêu lần khi nhiệt độ tăng từ 25°C lên 55°C?</p>",
+    "answer": "27",
+    "tolerance": 0,
+    "unit": "lần",
+    "traps": [],
+    "hints": [
+      "Áp dụng quy tắc Van't Hoff: v2/v1 = γ^((t2 − t1)/10)."
+    ],
+    "solution": "v<sub>2</sub> / v<sub>1</sub> = 3<sup>(55 − 25)/10</sup> = 3<sup>3</sup> = <b>27</b> lần."
+  },
+  {
+    "id": "dd26_sa5",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Xà phòng hóa hoàn toàn triglyceride X trong dung dịch NaOH dư, thu được glycerol, sodium oleate, sodium stearate và sodium palmitate. Phân tử khối của X là bao nhiêu?</p>",
+    "answer": "860",
+    "tolerance": 0,
+    "unit": "amu",
+    "traps": [],
+    "hints": [
+      "M(oleate) = 281, M(stearate) = 283, M(palmitate) = 255, M(C3H5) = 41."
+    ],
+    "solution": "M<sub>X</sub> = 281 + 283 + 255 + 41 = <b>860</b>."
+  },
+  {
+    "id": "dd26_sa6",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Đồng Đậu – Phú Thọ – Lần 1 (2025–2026)",
+    "stem": "<p>Cân chính xác 3,0 gam hỗn hợp X chứa muối Mohr FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O (M = 392) pha thành 100 mL dung dịch Y. Lấy 10,00 mL Y + 5 mL H<sub>2</sub>SO<sub>4</sub> 1 M chuẩn độ bằng KMnO<sub>4</sub> 0,015 M qua 3 lần thu được thể tích lần lượt: 9,4 mL; 9,2 mL; 9,3 mL. Phần trăm khối lượng muối Mohr trong X là a%. Tính a (làm tròn đến hàng phần mười).</p>",
+    "answer": "91.1",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [],
+    "hints": [
+      "V_tb = 9,3 mL; n(Fe2+ trong 100 mL) = 10 × 5 × 0,015 × 0,0093."
+    ],
+    "solution": "V<sub>tb</sub> = (9,4 + 9,2 + 9,3)/3 = 9,3 mL.<br>n<sub>Mohr (100 mL)</sub> = 10 × 5 × 0,015 × 0,0093 = 6,975×10<sup>−3</sup> mol → m<sub>Mohr</sub> = 6,975×10<sup>−3</sup> × 392 = 2,7342 g.<br>%m = 2,7342 / 3,0 × 100% = 91,14% → <b>91,1</b>%."
+  }
+]

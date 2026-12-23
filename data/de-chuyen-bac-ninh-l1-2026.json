@@ -1,0 +1,653 @@
+[
+  {
+    "id": "cbn26_q1",
+    "grade": "11",
+    "chapter": "Phân bón hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Cho các phát biểu sau:<br>(1) Độ dinh dưỡng của phân đạm, phân lân và phân kali tính theo phần trăm khối lượng tương ứng của N<sub>2</sub>O<sub>5</sub>, P<sub>2</sub>O<sub>5</sub> và K<sub>2</sub>O.<br>(2) Người ta không bón phân urea kèm với vôi.<br>(3) Phân lân chứa nhiều phosphorus nhất là superphosphate kép.<br>(4) Bón nhiều phân đạm ammonium sẽ làm đất chua.<br>(5) Quặng phosphorite có thành phần chính là Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>.<br>Số phát biểu đúng là:</p>",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 5.",
+      "D. 3."
+    ],
+    "answer": "A",
+    "hints": [
+      "Độ dinh dưỡng của phân đạm tính theo %N, không phải %N2O5."
+    ],
+    "solution": "(1) Sai (%N, không phải %N<sub>2</sub>O<sub>5</sub>). Các phát biểu (2), (3), (4), (5) đều đúng → có <b>4</b> phát biểu đúng → chọn <b>A</b>."
+  },
+  {
+    "id": "cbn26_q2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Có thể tạo ra một hợp chất ester X có mùi thơm giống quả táo từ sự kết hợp của methanol và butanoic acid. Công thức phân tử của ester X là:</p>",
+    "options": [
+      "A. C<sub>3</sub>H<sub>6</sub>O<sub>2</sub>.",
+      "B. C<sub>4</sub>H<sub>10</sub>O<sub>2</sub>.",
+      "C. C<sub>5</sub>H<sub>10</sub>O<sub>2</sub>.",
+      "D. C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>."
+    ],
+    "answer": "C",
+    "hints": [
+      "Methyl butanoate: C3H7COOCH3."
+    ],
+    "solution": "Methyl butanoate (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOCH<sub>3</sub>) có CTPT là <b>C<sub>5</sub>H<sub>10</sub>O<sub>2</sub></b> → chọn <b>C</b>."
+  },
+  {
+    "id": "cbn26_q3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Cho đồ thị sự biến đổi nồng độ glucose trong máu theo thời gian như hình bên. Khi sử dụng đồ uống có đường, nồng độ glucose trong máu tăng cao nhất sau khi:</p>",
+    "options": [
+      "A. sử dụng khoảng 50 phút.",
+      "B. sử dụng khoảng 2 giờ.",
+      "C. sử dụng khoảng 20 phút.",
+      "D. sử dụng khoảng 3 giờ."
+    ],
+    "answer": "A",
+    "hints": [
+      "Quan sát hoành độ đỉnh cực đại của đường cong trên trục thời gian (giờ)."
+    ],
+    "solution": "Đỉnh cực đại của đồ thị nằm ngay trước mốc 1 giờ (khoảng 0,85 giờ ≈ <b>50 phút</b>) → chọn <b>A</b>.",
+    "image": "images/cbn26_q3.webp"
+  },
+  {
+    "id": "cbn26_q4",
+    "grade": "10",
+    "chapter": "Halogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Nước Javel là sản phẩm của quá trình:</p>",
+    "options": [
+      "A. sục khí chlorine vào vôi sữa.",
+      "B. điện phân dung dịch NaOH không có màng ngăn.",
+      "C. điện phân dung dịch NaCl có màng ngăn giữa hai điện cực.",
+      "D. điện phân dung dịch NaCl không màng ngăn giữa hai điện cực."
+    ],
+    "answer": "D",
+    "hints": [
+      "Không màng ngăn để Cl2 sinh ra ở anode phản ứng với NaOH sinh ra ở cathode tạo NaClO."
+    ],
+    "solution": "Điện phân dung dịch NaCl <b>không màng ngăn</b> thu được hỗn hợp NaCl + NaClO (nước Javel) → chọn <b>D</b>."
+  },
+  {
+    "id": "cbn26_q5",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Khi thủy phân saccharose, sản phẩm thu được là:</p>",
+    "options": [
+      "A. fructose.",
+      "B. glucose và fructose.",
+      "C. tinh bột.",
+      "D. glucose."
+    ],
+    "answer": "B",
+    "hints": [
+      "Saccharose tạo từ 1 gốc α-glucose và 1 gốc β-fructose."
+    ],
+    "solution": "C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> + H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (glucose) + C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (fructose) → chọn <b>B</b>."
+  },
+  {
+    "id": "cbn26_q6",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Trong dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> tồn tại cân bằng: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> (da cam) + H<sub>2</sub>O ⇌ 2CrO<sub>4</sub><sup>2−</sup> (vàng) + 2H<sup>+</sup>. Cho vài giọt dung dịch chất X vào dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> thì dung dịch chuyển dần từ màu da cam sang màu vàng. X có thể là chất nào sau đây?</p>",
+    "options": [
+      "A. KCl.",
+      "B. KOH.",
+      "C. H<sub>2</sub>SO<sub>4</sub>.",
+      "D. K<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Cần làm giảm nồng độ H+ để cân bằng chuyển dịch theo chiều thuận."
+    ],
+    "solution": "Thêm dung dịch kiềm <b>KOH</b> (OH<sup>−</sup> trung hòa H<sup>+</sup>) làm cân bằng chuyển dịch sang phải, dung dịch chuyển sang màu vàng → chọn <b>B</b>."
+  },
+  {
+    "id": "cbn26_q7",
+    "grade": "11",
+    "chapter": "Alcohol – Phenol",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Cho các alcohol: CH<sub>3</sub>OH; C<sub>2</sub>H<sub>5</sub>OH; HO–CH<sub>2</sub>–CH<sub>2</sub>–OH; CH<sub>2</sub>OH–CHOH–CH<sub>2</sub>OH; CH<sub>2</sub>OH–CH<sub>2</sub>–CH<sub>2</sub>OH. Số alcohol <b>không</b> hòa tan được Cu(OH)<sub>2</sub> là:</p>",
+    "options": [
+      "A. 1.",
+      "B. 3.",
+      "C. 4.",
+      "D. 2."
+    ],
+    "answer": "B",
+    "hints": [
+      "Chỉ polyalcohol có ít nhất 2 nhóm –OH liền kề mới hòa tan được Cu(OH)2."
+    ],
+    "solution": "Các alcohol không hòa tan Cu(OH)<sub>2</sub> gồm: CH<sub>3</sub>OH, C<sub>2</sub>H<sub>5</sub>OH và HOCH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>OH (2 nhóm –OH không liền kề) → có <b>3</b> chất → chọn <b>B</b>."
+  },
+  {
+    "id": "cbn26_q8",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Có một loại quặng pyrite chứa 96% FeS<sub>2</sub>. Nếu mỗi ngày nhà máy sản xuất 100 tấn dung dịch sulfuric acid 98% với hiệu suất cả quá trình là 90% thì cần m tấn quặng pyrite trên. Giá trị của m là:</p>",
+    "options": [
+      "A. 69,44.",
+      "B. 68,44.",
+      "C. 70,44.",
+      "D. 67,44."
+    ],
+    "answer": "A",
+    "hints": [
+      "Bảo toàn S: FeS2 (120) → 2H2SO4 (2×98)."
+    ],
+    "solution": "n<sub>H2SO4</sub> = (100 × 0,98) / 98 = 1 Mmol → n<sub>FeS2 (LT)</sub> = 0,5 Mmol (60 tấn).<br>m<sub>quặng</sub> = 60 / (0,90 × 0,96) = <b>69,44 tấn</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "cbn26_q9",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Cho 5,6 gam CO và 5,4 gam H<sub>2</sub>O vào bình kín dung tích 10 L. Nung nóng ở 830°C để đạt cân bằng: CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g), K<sub>C</sub> = 1. Nồng độ của H<sub>2</sub>O (M) ở trạng thái cân bằng là:</p>",
+    "options": [
+      "A. 0,18.",
+      "B. 0,018.",
+      "C. 0,12.",
+      "D. 0,012."
+    ],
+    "answer": "B",
+    "hints": [
+      "[CO]0 = 0,02 M; [H2O]0 = 0,03 M; lập phương trình x² / [(0,02 − x)(0,03 − x)] = 1."
+    ],
+    "solution": "n<sub>CO</sub> = 0,2 mol → [CO]<sub>0</sub> = 0,02 M; n<sub>H2O</sub> = 0,3 mol → [H<sub>2</sub>O]<sub>0</sub> = 0,03 M.<br>x<sup>2</sup> = (0,02 − x)(0,03 − x) ⇒ 0,05x = 0,0006 ⇒ x = 0,012 M.<br>[H<sub>2</sub>O]<sub>cb</sub> = 0,03 − 0,012 = <b>0,018 M</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "cbn26_q10",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Cho cân bằng hóa học: PCl<sub>5</sub>(g) ⇌ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g), Δ<sub>r</sub>H°<sub>298</sub> &gt; 0. Yếu tố <b>không</b> ảnh hưởng đến cân bằng hóa học này là:</p>",
+    "options": [
+      "A. Chất xúc tác.",
+      "B. Nhiệt độ.",
+      "C. Nồng độ.",
+      "D. Áp suất."
+    ],
+    "answer": "A",
+    "hints": [
+      "Chất xúc tác không làm dịch chuyển cân bằng."
+    ],
+    "solution": "<b>Chất xúc tác</b> không ảnh hưởng đến vị trí cân bằng → chọn <b>A</b>."
+  },
+  {
+    "id": "cbn26_q11",
+    "grade": "11",
+    "chapter": "Alcohol – Phenol",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Cho các chất: H<sub>2</sub>O (1), C<sub>2</sub>H<sub>5</sub>OH (2), C<sub>6</sub>H<sub>5</sub>OH (3), CH<sub>3</sub>COOH (4). Độ linh động của nguyên tử hydrogen trong nhóm –OH tăng dần theo thứ tự là:</p>",
+    "options": [
+      "A. (1) &lt; (2) &lt; (4) &lt; (3).",
+      "B. (2) &lt; (1) &lt; (3) &lt; (4).",
+      "C. (1) &lt; (2) &lt; (3) &lt; (4).",
+      "D. (2) &lt; (1) &lt; (4) &lt; (3)."
+    ],
+    "answer": "B",
+    "hints": [
+      "Gốc C2H5– đẩy e làm giảm độ linh động H so với H2O; vòng benzene và nhóm –CO– hút e làm tăng độ linh động."
+    ],
+    "solution": "Thứ tự tăng dần tính acid / độ linh động nguyên tử H trong nhóm –OH: C<sub>2</sub>H<sub>5</sub>OH &lt; H<sub>2</sub>O &lt; C<sub>6</sub>H<sub>5</sub>OH &lt; CH<sub>3</sub>COOH → <b>(2) &lt; (1) &lt; (3) &lt; (4)</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "cbn26_q12",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Tên gọi của CH<sub>2</sub>=CHCOOC<sub>6</sub>H<sub>5</sub> là:</p>",
+    "options": [
+      "A. Benzyl acrylate.",
+      "B. Phenyl methacrylate.",
+      "C. Phenyl acrylate.",
+      "D. Phenyl propionate."
+    ],
+    "answer": "C",
+    "hints": [
+      "Gốc –C6H5 là phenyl, gốc CH2=CHCOO– là acrylate."
+    ],
+    "solution": "CH<sub>2</sub>=CHCOOC<sub>6</sub>H<sub>5</sub> có tên gọi là <b>phenyl acrylate</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "cbn26_q13",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p><i>“Saccharose và ...(1)... là hai disaccharide, có cùng công thức phân tử là ...(2)...”</i>. Nội dung phù hợp trong ô trống (1), (2) lần lượt là:</p>",
+    "options": [
+      "A. maltose, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>.",
+      "B. maltose, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>.",
+      "C. cellulose, (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub>.",
+      "D. glucose, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Hai disaccharide phổ biến là saccharose và maltose."
+    ],
+    "solution": "Saccharose và <b>maltose</b> là hai disaccharide đồng phân có CTPT <b>C<sub>12</sub>H<sub>22</sub>O<sub>11</sub></b> → chọn <b>B</b>."
+  },
+  {
+    "id": "cbn26_q14",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Ester X được tạo bởi methyl alcohol và acetic acid. Công thức của X là:</p>",
+    "options": [
+      "A. HCOOCH<sub>3</sub>.",
+      "B. CH<sub>3</sub>COOCH<sub>3</sub>.",
+      "C. CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
+      "D. HCOOC<sub>2</sub>H<sub>5</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Acetic acid: CH3COOH; methyl alcohol: CH3OH."
+    ],
+    "solution": "Methyl acetate có công thức là <b>CH<sub>3</sub>COOCH<sub>3</sub></b> → chọn <b>B</b>."
+  },
+  {
+    "id": "cbn26_q15",
+    "grade": "10",
+    "chapter": "Năng lượng hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Cho phản ứng tổng hợp ammonia: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Biết năng lượng liên kết E<sub>b</sub> (kJ/mol): N≡N = 946; N–H = 389; H–H = 436. Biến thiên enthalpy chuẩn của phản ứng (kJ) tính theo năng lượng liên kết là:</p>",
+    "options": [
+      "A. −80.",
+      "B. −959.",
+      "C. 1476.",
+      "D. 993."
+    ],
+    "answer": "A",
+    "hints": [
+      "ΔrH° = ΣEb(chất đầu) − ΣEb(sản phẩm)."
+    ],
+    "solution": "Δ<sub>r</sub>H° = (946 + 3×436) − (6×389) = 2254 − 2334 = <b>−80 kJ</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "cbn26_q16",
+    "grade": "10",
+    "chapter": "Cháy nổ & An toàn hóa học",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Methane trộn với oxygen gây nổ mạnh theo phản ứng: (*) CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g), Δ<sub>r</sub>H°<sub>298</sub> = −571,6 kJ. Cho các phát biểu:<br>(a) Tổng số mol khí trước và sau phản ứng không thay đổi.<br>(b) Sự nổ xảy ra là do phản ứng (*) tỏa nhiều nhiệt, thể tích tăng đột ngột.<br>(c) CH<sub>4</sub> kết hợp với O<sub>2</sub> theo tỉ lệ khối lượng 1 : 2 sẽ tạo ra hỗn hợp nổ.<br>(d) Việc sử dụng nước để chữa cháy nhằm mục đích hạ nhiệt độ của hỗn hợp.<br>Các phát biểu đúng là:</p>",
+    "options": [
+      "A. (a), (d).",
+      "B. (a), (b), (d).",
+      "C. (a), (b), (c).",
+      "D. (a), (c), (d)."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tỉ lệ 1 : 2 là tỉ lệ số mol, còn tỉ lệ khối lượng CH4 : O2 = 16 : 64 = 1 : 4."
+    ],
+    "solution": "(a), (b), (d) đúng; (c) sai vì tỉ lệ 1 : 2 là tỉ lệ <i>số mol</i> (tỉ lệ khối lượng đúng phải là 1 : 4) → chọn <b>B</b>."
+  },
+  {
+    "id": "cbn26_q17",
+    "grade": "11",
+    "chapter": "Cơ chế phản ứng hữu cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Cho sơ đồ cơ chế hai giai đoạn của phản ứng cộng electrophile giữa ethylene với HBr tạo CH<sub>3</sub>CH<sub>2</sub>Br như hình bên. Phát biểu nào sau đây đúng?</p>",
+    "options": [
+      "A. Hướng mũi tên cong biểu diễn sự chuyển dịch của electron.",
+      "B. Giai đoạn 2, tác nhân X phản ứng với carbocation là cation Br<sup>+</sup>.",
+      "C. Giai đoạn 1 có sự hình thành liên kết π.",
+      "D. Sản phẩm CH<sub>3</sub>CH<sub>2</sub>Br nhiều hơn chất hữu cơ ban đầu 1 liên kết σ."
+    ],
+    "answer": "A",
+    "hints": [
+      "Mũi tên cong đi từ nơi giàu electron đến nơi nghèo electron; tác nhân X là Br−; CH3CH2Br hơn C2H4 hai liên kết σ."
+    ],
+    "solution": "<b>A đúng</b>: mũi tên cong biểu diễn hướng dịch chuyển cặp electron. B sai (X là anion Br<sup>−</sup>); C sai (giai đoạn 1 phá vỡ liên kết π, tạo liên kết σ C–H); D sai (CH<sub>3</sub>CH<sub>2</sub>Br có 7 liên kết σ, nhiều hơn C<sub>2</sub>H<sub>4</sub> 2 liên kết σ).",
+    "image": "images/cbn26_q17.webp"
+  },
+  {
+    "id": "cbn26_q18",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Số liên kết σ và liên kết π trong phân tử acetylene (C<sub>2</sub>H<sub>2</sub>) lần lượt là:</p>",
+    "options": [
+      "A. 3 và 2.",
+      "B. 2 và 1.",
+      "C. 1 và 1.",
+      "D. 3 và 1."
+    ],
+    "answer": "A",
+    "hints": [
+      "H–C≡C–H có 2 liên kết đơn C–H và 1 liên kết ba C≡C (gồm 1 σ và 2 π)."
+    ],
+    "solution": "H–C≡C–H có <b>3 liên kết σ và 2 liên kết π</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "cbn26_tf1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Đun hỗn hợp ethylene glycol và carboxylic acid X (phân tử chỉ có nhóm –COOH) với xúc tác H<sub>2</sub>SO<sub>4</sub> đặc, thu được hỗn hợp sản phẩm hữu cơ, trong đó có chất hữu cơ Y mạch hở. Đốt cháy hoàn toàn 3,95 gam Y cần 4,00 gam O<sub>2</sub>, thu được CO<sub>2</sub> và H<sub>2</sub>O theo tỉ lệ mol tương ứng 2 : 1. Biết Y có công thức phân tử trùng với công thức đơn giản nhất và Y phản ứng với NaOH theo tỉ lệ mol 1 : 2.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "X có đồng phân hình học.",
+        "ans": false,
+        "trap": "X là HOOC–C≡C–COOH không có nối đôi C=C nên không có đồng phân hình học."
+      },
+      {
+        "label": "b",
+        "text": "Y tham gia được phản ứng cộng với Br<sub>2</sub> theo tỉ lệ mol tương ứng 1 : 2.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Y không có phản ứng tráng bạc.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tổng số nguyên tử hydrogen trong hai phân tử X, Y bằng 8.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Bảo toàn khối lượng và O khi đốt Y tìm ra CTPT C6H6O5 (HOOC–C≡C–COOCH2CH2OH) ⇒ X là HOOC–C≡C–COOH."
+    ],
+    "solution": "Đặt n<sub>H2O</sub> = a ⇒ n<sub>CO2</sub> = 2a; n<sub>O2</sub> = 4/32 = 0,125 mol.<br>BTKL: 3,95 + 4 = 44(2a) + 18a ⇒ a = 0,075 mol → n<sub>CO2</sub> = 0,15; n<sub>H2O</sub> = 0,075.<br>BT O: n<sub>O(Y)</sub> = 2×0,15 + 0,075 − 2×0,125 = 0,125 mol → C : H : O = 0,15 : 0,15 : 0,125 = 6 : 6 : 5 → Y là <b>C<sub>6</sub>H<sub>6</sub>O<sub>5</sub></b> (k = 4).<br>Vì Y tạo từ ethylene glycol và acid X (chỉ có –COOH) và tác dụng 2 NaOH → Y là <b>HOOC–C≡C–COOCH<sub>2</sub>CH<sub>2</sub>OH</b>, X là <b>HOOC–C≡C–COOH</b>.<br>a) <b>Sai</b> (X có nối ba, không có đồng phân hình học).<br>b) <b>Đúng</b> (nối ba C≡C cộng 2 Br<sub>2</sub>).<br>c) <b>Đúng</b>.<br>d) <b>Đúng</b> (H trong X là 2, trong Y là 6 → tổng = 8)."
+  },
+  {
+    "id": "cbn26_tf2",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Muối Mohr có công thức (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O (M = 392). Cân chính xác 7,237 gam muối Mohr (chỉ chứa muối kép và tạp chất trơ), pha thành 100 mL dung dịch X. Lấy 10 mL X + 10 mL H<sub>2</sub>SO<sub>4</sub> 10% rồi chuẩn độ bằng KMnO<sub>4</sub> 0,023 M qua 3 lần thu được thể tích lần lượt: 16,0 mL; 16,1 mL; 16,0 mL.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Độ tinh khiết (% khối lượng muối Mohr) gần nhất với 98,45% (trong các giá trị 93,32; 98,45; 97,36; 99,87).",
+        "ans": false,
+        "trap": "Tính chính xác ra 99,87%."
+      },
+      {
+        "label": "b",
+        "text": "Điểm dừng chuẩn độ là khi giọt KMnO<sub>4</sub> cuối cùng nhỏ vào dung dịch Y không mất màu.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Dung dịch H<sub>2</sub>SO<sub>4</sub> tạo môi trường acid để MnO<sub>4</sub><sup>−</sup> bị khử về Mn<sup>2+</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Có thể thay H<sub>2</sub>SO<sub>4</sub> bằng HCl hoặc HNO<sub>3</sub> miễn đảm bảo dư H<sup>+</sup>.",
+        "ans": false,
+        "trap": "HCl bị KMnO4 oxi hóa thành Cl2; HNO3 tự oxi hóa Fe2+ làm sai lệch kết quả."
+      }
+    ],
+    "hints": [
+      "V_tb(KMnO4) = 16,0333 mL; n(Fe2+ trong 10 mL) = 5 × n(KMnO4); nhân 10 cho 100 mL."
+    ],
+    "solution": "a) <b>Sai</b>: V<sub>tb</sub> = (16 + 16,1 + 16)/3 = 16,0333 mL → n<sub>Fe2+(100 mL)</sub> = 10 × 5 × 0,023 × 0,0160333 = 0,0184383 mol → m<sub>Mohr</sub> = 0,0184383 × 392 = 7,2278 g → độ tinh khiết = 7,2278 / 7,237 × 100% = <b>99,87%</b> (không phải 98,45%).<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b>: HCl bị KMnO<sub>4</sub> oxi hóa tạo Cl<sub>2</sub>, còn HNO<sub>3</sub> có tính oxi hóa mạnh oxi hóa Fe<sup>2+</sup>."
+  },
+  {
+    "id": "cbn26_tf3",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Trong nước mưa acid thường có pH = 4 đến 5 do chứa các acid như HNO<sub>3</sub>, H<sub>2</sub>SO<sub>4</sub>. Trong tự nhiên, HNO<sub>3</sub> còn được tạo từ N<sub>2</sub> theo sơ đồ: N<sub>2</sub> → NO → NO<sub>2</sub> → HNO<sub>3</sub>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Một cơn mưa acid có pH = 4 thì nồng độ HNO<sub>3</sub> trong nước mưa đó là 10<sup>−4</sup> M.",
+        "ans": false,
+        "trap": "pH = 4 là tổng [H+] từ cả HNO3, H2SO4 và các acid khác."
+      },
+      {
+        "label": "b",
+        "text": "Trong thực tế để điều chế ester từ acid và alcohol, người ta sử dụng HNO<sub>3</sub> làm chất xúc tác.",
+        "ans": false,
+        "trap": "Phải dùng H2SO4 đặc vừa làm xúc tác vừa hút nước."
+      },
+      {
+        "label": "c",
+        "text": "HNO<sub>3</sub> sinh ra từ quá trình trên sẽ cung cấp một lượng phân đạm cho cây trồng ở dạng NO<sub>3</sub><sup>−</sup>.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Dung dịch HNO<sub>3</sub> có pH = 3 cần pha loãng 20 lần để thu được dung dịch HNO<sub>3</sub> có pH = 5.",
+        "ans": false,
+        "trap": "Để pH tăng 2 đơn vị (từ 3 lên 5) cần pha loãng 10² = 100 lần."
+      }
+    ],
+    "hints": [
+      "Nhớ mối liên hệ pH = −log[H+]: tăng 2 đơn vị pH ứng với pha loãng 100 lần."
+    ],
+    "solution": "a) <b>Sai</b>: Nước mưa acid chứa cả H<sub>2</sub>SO<sub>4</sub>, HNO<sub>3</sub> nên [HNO<sub>3</sub>] &lt; 10<sup>−4</sup> M.<br>b) <b>Sai</b>: Dùng H<sub>2</sub>SO<sub>4</sub> đặc (không dùng HNO<sub>3</sub> vì HNO<sub>3</sub> có tính oxi hóa mạnh).<br>c) <b>Đúng</b>.<br>d) <b>Sai</b>: Cần pha loãng 10<sup>5−3</sup> = <b>100 lần</b>."
+  },
+  {
+    "id": "cbn26_tf4",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Một học sinh tổng hợp isoamyl acetate (dầu chuối) từ acetic acid và isoamyl alcohol, sau đó ghi phổ hồng ngoại (IR) của 3 chất. Cho số sóng hấp thụ đặc trưng (cm<sup>−1</sup>): O–H (alcohol): 3650–3200; O–H (carboxylic acid): 3300–2500; C=O (ester, acid): 1780–1650.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dựa vào phổ hồng ngoại, phân biệt được acetic acid, isoamyl alcohol và isoamyl acetate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Phổ hồng ngoại có số sóng hấp thụ ở 1750 cm<sup>−1</sup> mà không có số sóng đặc trưng của liên kết O–H là phổ của isoamyl acetate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phổ hồng ngoại có số sóng hấp thụ ở 3350 cm<sup>−1</sup> là phổ của isoamyl alcohol.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng tổng hợp trong thí nghiệm này là phản ứng thủy phân ester.",
+        "ans": false,
+        "trap": "Đây là phản ứng ester hóa, không phải thủy phân."
+      }
+    ],
+    "hints": [
+      "3350 cm⁻¹ nằm riêng trong vùng O–H alcohol (3650–3200), ngoài vùng O–H acid (3300–2500)."
+    ],
+    "solution": "a) <b>Đúng</b>: Alcohol chỉ có O–H (3650–3200); ester chỉ có C=O; acid có cả C=O và O–H (3300–2500).<br>b) <b>Đúng</b>.<br>c) <b>Đúng</b>: 3350 cm<sup>−1</sup> thuộc vùng O–H của alcohol.<br>d) <b>Sai</b>: Đây là phản ứng <i>ester hóa</i>."
+  },
+  {
+    "id": "cbn26_sa1",
+    "grade": "10",
+    "chapter": "Năng lượng hóa học",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Một hộ gia đình mỗi ngày đốt hết 2,0 kg than đá chứa 90% C và 1,2% S về khối lượng (còn lại tạp chất trơ). Cho Δ<sub>r</sub>H°<sub>298</sub> của C(s)+O<sub>2</sub>(g)→CO<sub>2</sub>(g) là −393,5 kJ/mol và của S(s)+O<sub>2</sub>(g)→SO<sub>2</sub>(g) là −296,8 kJ/mol. Với hiệu suất sử dụng nhiệt 37,5%, nhiệt lượng cung cấp mỗi ngày tương đương bao nhiêu số điện (1 kWh = 3600 kJ)? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "số điện",
+    "traps": [],
+    "hints": [
+      "Tính tổng nhiệt tỏa ra Q = nC×393,5 + nS×296,8, nhân 37,5% rồi chia 3600."
+    ],
+    "solution": "n<sub>C</sub> = 1800 / 12 = 150 mol; n<sub>S</sub> = 24 / 32 = 0,75 mol.<br>Q<sub>toả</sub> = 150×393,5 + 0,75×296,8 = 59247,6 kJ.<br>Q<sub>có ích</sub> = 59247,6 × 0,375 = 22217,85 kJ → số điện = 22217,85 / 3600 ≈ 6,17 → <b>6</b> số điện."
+  },
+  {
+    "id": "cbn26_sa2",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Để nâng pH của 5 m<sup>3</sup> nước thải từ pH = 3 lên pH = 7 cần dùng m gam vôi sống (CaO). Tính giá trị m? (Bỏ qua sự thủy phân của các muối, làm tròn đến hàng đơn vị)</p>",
+    "answer": "140",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "5 m³ = 5000 L; nH+ = 5000 × 10⁻³ = 5 mol; CaO + 2H+ → Ca2+ + H2O."
+    ],
+    "solution": "V = 5000 L; n<sub>H+</sub> = 5000 × 10<sup>−3</sup> = 5 mol.<br>CaO + 2H<sup>+</sup> → Ca<sup>2+</sup> + H<sub>2</sub>O ⇒ n<sub>CaO</sub> = 2,5 mol → m = 2,5 × 56 = <b>140</b> g."
+  },
+  {
+    "id": "cbn26_sa3",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Nhiệt phân muối cobalt(II) sulfate pentahydrate (CoSO<sub>4</sub>·5H<sub>2</sub>O, M = 245) trong thiết bị phân tích nhiệt trọng (TGA) thu được đồ thị phần trăm khối lượng còn lại theo nhiệt độ như hình bên. Số nguyên tử trong một phân tử mẫu ở 520°C là bao nhiêu?</p>",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Ở 520°C phần trăm khối lượng còn lại là 63,27% ⇒ M = 245 × 0,6327 = 155 = CoSO4."
+    ],
+    "solution": "Từ đồ thị, tại 520°C mẫu còn 63,27% khối lượng ban đầu → M<sub>mẫu</sub> = 245 × 0,6327 = 155 g/mol = M(CoSO<sub>4</sub>).<br>Số nguyên tử trong 1 phân tử CoSO<sub>4</sub> = 1 + 1 + 4 = <b>6</b>.",
+    "image": "images/cbn26_sa3.webp"
+  },
+  {
+    "id": "cbn26_sa4",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Aspirin (acetylsalicylic acid, o-CH<sub>3</sub>COO–C<sub>6</sub>H<sub>4</sub>–COOH, M = 180) được tổng hợp từ salicylic acid. Để phản ứng hoàn toàn với 43,2 gam aspirin cần vừa đủ V lít dung dịch NaOH 1 M. Giá trị của V là bao nhiêu? (Làm tròn đến hàng phần trăm)</p>",
+    "answer": "0.72",
+    "tolerance": 0.01,
+    "unit": "L",
+    "traps": [
+      "Chỉ nhân tỉ lệ 1 : 2 mà quên nhóm ester của phenol cần 2 NaOH."
+    ],
+    "hints": [
+      "Aspirin có 1 nhóm –COOH và 1 nhóm ester của phenol → phản ứng với NaOH theo tỉ lệ mol 1 : 3."
+    ],
+    "solution": "n<sub>aspirin</sub> = 43,2 / 180 = 0,24 mol.<br>Mỗi phân tử aspirin tác dụng với <b>3</b> NaOH (1 của –COOH và 2 của ester phenol) → n<sub>NaOH</sub> = 0,72 mol → V = <b>0,72</b> L."
+  },
+  {
+    "id": "cbn26_sa5",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Thủy phân hoàn toàn chất béo X trong dung dịch NaOH dư, thu được glycerol, sodium stearate và sodium oleate. Có bao nhiêu đồng phân cấu tạo của chất béo X?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Gồm 2 trường hợp tỉ lệ gốc stearate : oleate là 2 : 1 (2 đồng phân) và 1 : 2 (2 đồng phân)."
+    ],
+    "solution": "Đặt S = stearate, O = oleate. Các đồng phân cấu tạo của triglyceride X:<br>• 2 gốc S + 1 gốc O: S–S–O và S–O–S (2 đồng phân).<br>• 1 gốc S + 2 gốc O: O–O–S và O–S–O (2 đồng phân).<br>Tổng cộng có <b>4</b> đồng phân cấu tạo."
+  },
+  {
+    "id": "cbn26_sa6",
+    "grade": "11",
+    "chapter": "Hợp chất Carbonyl – Carboxylic acid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Chuyên Bắc Ninh – Lần 1 (2025–2026)",
+    "stem": "<p>Carboxylic acid X hai chức (có %m<sub>O</sub> &lt; 70%), Y và Z là hai alcohol đồng đẳng kế tiếp (M<sub>Y</sub> &lt; M<sub>Z</sub>). Đốt cháy hoàn toàn 0,2 mol hỗn hợp gồm X, Y, Z cần vừa đủ 8,96 L O<sub>2</sub> (đktc), thu được 7,84 L CO<sub>2</sub> (đktc) và 8,1 g H<sub>2</sub>O. Phần trăm khối lượng của Z trong hỗn hợp trên là bao nhiêu? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "21.5",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [],
+    "hints": [
+      "nO2 = 0,4; nCO2 = 0,35; nH2O = 0,45. Vì nH2O − nCO2 = 0,1 < n_hh = 0,2 nên Y, Z là alcohol no đơn chức và X no 2 chức (k=2)."
+    ],
+    "solution": "n<sub>O2</sub> = 0,4; n<sub>CO2</sub> = 0,35; n<sub>H2O</sub> = 0,45 mol.<br>Đặt n<sub>X</sub> = a (acid no 2 chức, k = 2), n<sub>Y+Z</sub> = b (alcohol no đơn chức, k = 0): a + b = 0,2 và b − a = n<sub>H2O</sub> − n<sub>CO2</sub> = 0,1 ⇒ a = 0,05 mol, b = 0,15 mol.<br>Số C trung bình = 0,35 / 0,2 = 1,75 ⇒ Y phải là CH<sub>3</sub>OH (1C), Z là C<sub>2</sub>H<sub>5</sub>OH (2C).<br>Vì %O(X) &lt; 70% nên X không phải (COOH)<sub>2</sub> (%O = 71,1%) ⇒ X là CH<sub>2</sub>(COOH)<sub>2</sub> (C<sub>3</sub>H<sub>4</sub>O<sub>4</sub>, M = 104).<br>Bảo toàn C: 0,05×3 + n<sub>Y</sub> + 2n<sub>Z</sub> = 0,35 và n<sub>Y</sub> + n<sub>Z</sub> = 0,15 ⇒ n<sub>Z</sub> = 0,05 mol (2,3 g), n<sub>Y</sub> = 0,10 mol (3,2 g), m<sub>X</sub> = 5,2 g.<br>Tổng m<sub>hh</sub> = 10,7 g → %m<sub>Z</sub> = 2,3 / 10,7 × 100% ≈ <b>21,5%</b>."
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "lt226_q1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Xà phòng hóa hoàn toàn 7,4 gam HCOOC<sub>2</sub>H<sub>5</sub> bằng dung dịch KOH vừa đủ. Cô cạn dung dịch sau phản ứng thu được m gam muối khan. Giá trị của m là:</p>",
+    "options": [
+      "A. 9,6.",
+      "B. 8,4.",
+      "C. 7,2.",
+      "D. 6,8."
+    ],
+    "answer": "B",
+    "hints": [
+      "n(HCOOC2H5) = 0,1 mol → 0,1 mol HCOOK (M = 84)."
+    ],
+    "solution": "n<sub>HCOOC<sub>2</sub>H<sub>5</sub></sub> = 7,4 / 74 = 0,1 mol ⇒ m<sub>HCOOK</sub> = 0,1 × 84 = <b>8,4 gam</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "lt226_q2",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Trong một phân tử glutamic acid có bao nhiêu nguyên tử oxygen?</p>",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": "B",
+    "hints": [
+      "Glutamic acid có 2 nhóm –COOH."
+    ],
+    "solution": "Glutamic acid (HOOC–CH<sub>2</sub>–CH<sub>2</sub>–CH(NH<sub>2</sub>)–COOH, C<sub>5</sub>H<sub>9</sub>NO<sub>4</sub>) có <b>4</b> nguyên tử oxygen → chọn <b>B</b>."
+  },
+  {
+    "id": "lt226_q3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Ester nào sau đây tác dụng với NaOH thu được ethyl alcohol?</p>",
+    "options": [
+      "A. CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
+      "B. C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>.",
+      "C. HCOOCH<sub>3</sub>.",
+      "D. CH<sub>3</sub>COOC<sub>3</sub>H<sub>7</sub>."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tìm ester có gốc alcohol là –C2H5."
+    ],
+    "solution": "CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> + NaOH → CH<sub>3</sub>COONa + C<sub>2</sub>H<sub>5</sub>OH → chọn <b>A</b>."
+  },
+  {
+    "id": "lt226_q4",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Cho các phát biểu: (1) Ở điều kiện thường, tristearin là chất lỏng và dễ tan trong nước; (2) Khi tham gia phản ứng với thuốc thử Tollens, glucose bị oxi hóa thành gluconic acid; (3) Amylose và amylopectin đều có cấu trúc mạch phân nhánh; (4) Ở điều kiện thường, methylamine là chất khí; (5) Để rửa ống nghiệm có dính aniline, có thể dùng dung dịch HCl. Số phát biểu đúng là:</p>",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 5.",
+      "D. 4."
+    ],
+    "answer": "A",
+    "hints": [
+      "Tristearin rắn không tan; amylose mạch không nhánh; glucose với Tollens tạo ammonium gluconate (muối)."
+    ],
+    "solution": "Đúng: (4) và (5). Sai: (1) tristearin là chất rắn không tan; (2) trong môi trường NH<sub>3</sub> sản phẩm là muối ammonium gluconate (không phải acid tự do); (3) amylose mạch không phân nhánh → có <b>2</b> phát biểu đúng → chọn <b>A</b>."
+  },
+  {
+    "id": "lt226_q5",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Cho phản ứng thuận nghịch: CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g). Biểu thức hằng số cân bằng K<sub>C</sub> là:</p>",
+    "options": [
+      "A. K<sub>C</sub> = ([CO<sub>2</sub>][H<sub>2</sub>]) / ([CO][H<sub>2</sub>O]).",
+      "B. K<sub>C</sub> = ([CO]<sup>2</sup>[H<sub>2</sub>O]) / ([CO<sub>2</sub>][H<sub>2</sub>]).",
+      "C. K<sub>C</sub> = ([CO<sub>2</sub>]<sup>2</sup>[H<sub>2</sub>]) / ([CO][H<sub>2</sub>O]).",
+      "D. K<sub>C</sub> = ([CO][H<sub>2</sub>O]) / ([CO<sub>2</sub>][H<sub>2</sub>])."
+    ],
+    "answer": "A",
+    "hints": [
+      "Hệ số các chất đều bằng 1."
+    ],
+    "solution": "K<sub>C</sub> = ([CO<sub>2</sub>][H<sub>2</sub>]) / ([CO][H<sub>2</sub>O]) → chọn <b>A</b>."
+  },
+  {
+    "id": "lt226_q6",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Chất nào sau đây có phản ứng tráng bạc?</p>",
+    "options": [
+      "A. Glucose.",
+      "B. Tinh bột.",
+      "C. Saccharose.",
+      "D. Cellulose."
+    ],
+    "answer": "A",
+    "hints": [
+      "Glucose có nhóm –CHO nên tráng bạc được."
+    ],
+    "solution": "<b>Glucose</b> tham gia phản ứng tráng bạc với thuốc thử Tollens → chọn <b>A</b>."
+  },
+  {
+    "id": "lt226_q7",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Cho các phát biểu về triolein: (a) Ở nhiệt độ thường là chất lỏng; (b) Phản ứng được với nước bromine; (c) Không phản ứng với NaOH trong dung dịch; (d) Hòa tan Cu(OH)<sub>2</sub> tạo dung dịch xanh lam. Số phát biểu đúng là:</p>",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 4.",
+      "D. 1."
+    ],
+    "answer": "A",
+    "hints": [
+      "Triolein là chất béo không no (lỏng), có nối đôi C=C nên làm mất màu Br2 và thủy phân được trong NaOH."
+    ],
+    "solution": "Đúng: (a), (b). Sai: (c) triolein bị xà phòng hóa bởi NaOH; (d) không có nhóm –OH kề nhau → <b>2</b> phát biểu đúng → chọn <b>A</b>."
+  },
+  {
+    "id": "lt226_q8",
+    "grade": "10",
+    "chapter": "Tốc độ phản ứng",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Khi cho cùng một lượng nhôm vào cốc đựng dung dịch HCl 0,1 M, tốc độ phản ứng sẽ lớn nhất khi dùng nhôm ở dạng nào sau đây?</p>",
+    "options": [
+      "A. Dạng nhôm dây.",
+      "B. Dạng viên nhỏ.",
+      "C. Dạng tấm mỏng.",
+      "D. Dạng bột mịn, khuấy đều."
+    ],
+    "answer": "D",
+    "hints": [
+      "Diện tích tiếp xúc càng lớn thì tốc độ phản ứng càng nhanh."
+    ],
+    "solution": "<b>Dạng bột mịn, khuấy đều</b> có diện tích tiếp xúc lớn nhất → chọn <b>D</b>."
+  },
+  {
+    "id": "lt226_q9",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Hợp chất nào sau đây là amine bậc hai?</p>",
+    "options": [
+      "A. C<sub>2</sub>H<sub>5</sub>NHCH<sub>3</sub>.",
+      "B. CH<sub>3</sub>NH<sub>2</sub>.",
+      "C. (CH<sub>3</sub>)<sub>3</sub>N.",
+      "D. C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub>."
+    ],
+    "answer": "A",
+    "hints": [
+      "Amine bậc hai có nhóm –NH– liên kết với 2 gốc hydrocarbon."
+    ],
+    "solution": "<b>C<sub>2</sub>H<sub>5</sub>NHCH<sub>3</sub></b> là amine bậc hai → chọn <b>A</b>."
+  },
+  {
+    "id": "lt226_q10",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Chất nào sau đây thuộc loại monosaccharide?</p>",
+    "options": [
+      "A. Saccharose.",
+      "B. Fructose.",
+      "C. Tinh bột.",
+      "D. Cellulose."
+    ],
+    "answer": "B",
+    "hints": [
+      "Monosaccharide gồm glucose và fructose."
+    ],
+    "solution": "<b>Fructose</b> là monosaccharide → chọn <b>B</b>."
+  },
+  {
+    "id": "lt226_q11",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Nhỏ vài giọt nước bromine vào ống nghiệm chứa aniline, hiện tượng quan sát được là:</p>",
+    "options": [
+      "A. có kết tủa màu xanh.",
+      "B. có kết tủa màu trắng.",
+      "C. có kết tủa màu tím.",
+      "D. có kết tủa màu đen."
+    ],
+    "answer": "B",
+    "hints": [
+      "Aniline + 3Br2 → 2,4,6-tribromoaniline↓ trắng."
+    ],
+    "solution": "Xuất hiện <b>kết tủa màu trắng</b> 2,4,6-tribromoaniline → chọn <b>B</b>."
+  },
+  {
+    "id": "lt226_q12",
+    "grade": "11",
+    "chapter": "Đại cương hóa hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Trong thành phần phân tử hợp chất hữu cơ nhất thiết phải có nguyên tố:</p>",
+    "options": [
+      "A. hydrogen.",
+      "B. oxygen.",
+      "C. nitrogen.",
+      "D. carbon."
+    ],
+    "answer": "D",
+    "hints": [
+      "Hợp chất hữu cơ là hợp chất của carbon (trừ CO, CO2, muối carbonate...)."
+    ],
+    "solution": "Nhất thiết phải có nguyên tố <b>carbon</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "lt226_q13",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Sản phẩm trung gian nào sau đây <b>không thể</b> có trong quá trình thủy phân tinh bột?</p>",
+    "options": [
+      "A. Glucose.",
+      "B. Maltose.",
+      "C. Dextrin.",
+      "D. Saccharose."
+    ],
+    "answer": "D",
+    "hints": [
+      "Tinh bột → dextrin → maltose → glucose."
+    ],
+    "solution": "<b>Saccharose</b> chứa gốc fructose nên không thể sinh ra khi thủy phân tinh bột → chọn <b>D</b>."
+  },
+  {
+    "id": "lt226_q14",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Cho hai phản ứng của glycine với HCl và với NaOH. Hai phản ứng trên chứng tỏ aminoacetic acid:</p>",
+    "options": [
+      "A. chỉ có tính base.",
+      "B. có tính oxi hóa và tính khử.",
+      "C. chỉ có tính acid.",
+      "D. có tính chất lưỡng tính."
+    ],
+    "answer": "D",
+    "hints": [
+      "Vừa tác dụng với acid mạnh vừa tác dụng với base mạnh → lưỡng tính."
+    ],
+    "solution": "Chứng tỏ glycine có <b>tính chất lưỡng tính</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "lt226_q15",
+    "grade": "10",
+    "chapter": "Cấu tạo nguyên tử",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Ở trạng thái cơ bản, cấu hình electron của nguyên tử Cl (Z = 17) là:</p>",
+    "options": [
+      "A. 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>1</sup>3p<sup>6</sup>.",
+      "B. 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3p<sup>5</sup>3s<sup>2</sup>.",
+      "C. 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>3</sup>3p<sup>4</sup>.",
+      "D. 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>5</sup>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Điền đủ 3s² rồi mới sang 3p⁵."
+    ],
+    "solution": "Z = 17: <b>1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>5</sup></b> → chọn <b>D</b>."
+  },
+  {
+    "id": "lt226_q16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Phản ứng điều chế ethyl acetate từ ethanol và acetic acid (xúc tác H<sub>2</sub>SO<sub>4</sub> đặc, t°) là phản ứng:</p>",
+    "options": [
+      "A. xà phòng hóa.",
+      "B. trùng ngưng.",
+      "C. thủy phân.",
+      "D. ester hóa."
+    ],
+    "answer": "D",
+    "hints": [
+      "Acid + alcohol ⇌ ester + nước là phản ứng ester hóa."
+    ],
+    "solution": "Phản ứng <b>ester hóa</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "lt226_q17",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Cho các chất: glucose, cellulose, saccharose, tinh bột. Số chất bị thủy phân trong môi trường acid là:</p>",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 3.",
+      "D. 1."
+    ],
+    "answer": "C",
+    "hints": [
+      "Monosaccharide không bị thủy phân; disaccharide và polysaccharide bị thủy phân."
+    ],
+    "solution": "Gồm <b>3</b> chất: cellulose, saccharose và tinh bột → chọn <b>C</b>."
+  },
+  {
+    "id": "lt226_q18",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Ethylamine có công thức là:</p>",
+    "options": [
+      "A. C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>.",
+      "B. CH<sub>3</sub>NH<sub>2</sub>.",
+      "C. (CH<sub>3</sub>)<sub>2</sub>NH.",
+      "D. C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Gốc ethyl là C2H5–."
+    ],
+    "solution": "Ethylamine là <b>C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub></b> → chọn <b>D</b>."
+  },
+  {
+    "id": "lt226_tf1",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Cellulose có cấu tạo như hình bên.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Cellulose phản ứng với dung dịch iodine tạo màu xanh tím.",
+        "ans": false,
+        "trap": "Chỉ tinh bột phản ứng với iodine tạo màu xanh tím"
+      },
+      {
+        "label": "b",
+        "text": "Cellulose thuộc loại polysaccharide.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Các đơn vị monosaccharide trong cellulose liên kết với nhau bằng liên kết α-1,4-glycoside.",
+        "ans": false,
+        "trap": "Liên kết trong cellulose là β-1,4-glycoside"
+      },
+      {
+        "label": "d",
+        "text": "Từ 1 tấn mùn cưa (50% cellulose) lên men thành ethanol (H = 65%, D = 0,8 g/mL) có thể pha chế được 4614 lít xăng E5 (5% ethanol về thể tích).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Kiểm tra liên kết β-1,4-glycoside và tính V(E5) = V(ethanol) / 0,05."
+    ],
+    "solution": "<b>a) Sai:</b> Chỉ tinh bột tạo màu xanh tím với I<sub>2</sub>.<br><b>b) Đúng.</b><br><b>c) Sai:</b> Là liên kết <b>β-1,4-glycoside</b>.<br><b>d) Đúng:</b> m<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = (500/162)×92×0,65 = 184,57 kg ⇒ V<sub>ethanol</sub> = 230,71 L ⇒ V<sub>E5</sub> = 230,71 / 0,05 = <b>4614 L</b>.",
+    "image": "images/lt226_tf1.webp"
+  },
+  {
+    "id": "lt226_tf2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Tổng hợp isoamyl acetate từ acetic acid và isoamyl alcohol (xúc tác H<sub>2</sub>SO<sub>4</sub> đặc, t°). Bảng IR: O–H (alcohol) 3650–3200; O–H (acid) 3300–2500; C=O 1780–1650 cm<sup>−1</sup>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tách isoamyl acetate từ hỗn hợp sau phản ứng có thể thực hiện bằng phương pháp chiết.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Thực hiện phản ứng giữa 9,0 gam acetic acid và 8,8 gam isoamyl alcohol (H = 60%) thu được 7,8 gam isoamyl acetate.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Phổ hồng ngoại có số sóng hấp thụ ở 3350 cm<sup>−1</sup> là phổ của acetic acid.",
+        "ans": false,
+        "trap": "3350 cm⁻¹ thuộc vùng 3650–3200 cm⁻¹ của nhóm O–H alcohol (isoamyl alcohol)"
+      },
+      {
+        "label": "d",
+        "text": "Isoamyl acetate là ester no, đơn chức, mạch hở.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Tính hiệu suất theo chất thiếu (isoamyl alcohol: 0,1 mol < 0,15 mol acid)."
+    ],
+    "solution": "<b>a) Đúng:</b> Ester ít tan trong nước, nổi lên trên nên tách bằng chiết lỏng–lỏng.<br><b>b) Đúng:</b> n<sub>alcohol</sub> = 8,8/88 = 0,1 mol < n<sub>acid</sub> = 0,15 mol ⇒ m<sub>ester</sub> = 0,1 × 0,6 × 130 = <b>7,8 gam</b>.<br><b>c) Sai:</b> 3350 cm<sup>−1</sup> là tín hiệu O–H của <b>isoamyl alcohol</b>.<br><b>d) Đúng.</b>"
+  },
+  {
+    "id": "lt226_tf3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Khảo sát sự phân hủy 2,03 gam bông cellulose bởi men vi sinh trong 5 ngày ở các nhiệt độ: 25°C (còn 1,21 g), 37°C (còn 0,81 g), 45°C (còn 0,92 g), 55°C (còn 1,58 g); mẫu đối chứng không có men đều còn nguyên 2,03 g.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Giả thuyết “Cellulose bị phân hủy với xúc tác enzyme cellulase do vi sinh vật tiết ra, quá trình phụ thuộc nhiệt độ” là đúng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Ở tất cả các nhiệt độ, khối lượng bông mẫu đối chứng không đổi cho thấy môi trường không chứa men vi sinh không làm phân hủy cellulose.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong thí nghiệm trên, nhiệt độ càng cao càng thuận lợi cho quá trình phân hủy cellulose.",
+        "ans": false,
+        "trap": "Từ 37°C lên 55°C hiệu quả phân hủy giảm mạnh do enzyme bị biến tính"
+      },
+      {
+        "label": "d",
+        "text": "Ở nhiệt độ tối ưu trong thí nghiệm trên, phần trăm khối lượng bông bị phân hủy lớn hơn 60%.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Nhiệt độ tối ưu là 37°C (khối lượng bông còn lại nhỏ nhất = 0,81 g)."
+    ],
+    "solution": "<b>a) Đúng.</b><br><b>b) Đúng.</b><br><b>c) Sai:</b> Quá 37°C enzyme bị biến tính nên tốc độ phân hủy giảm.<br><b>d) Đúng:</b> Tại 37°C, % phân hủy = (2,03 − 0,81)/2,03 × 100% = <b>60,1%</b> > 60%."
+  },
+  {
+    "id": "lt226_tf4",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Amino acid X có công thức khung phân tử như hình bên (alanine).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Cho X tác dụng với HCl thu được Y, cho Y tác dụng với NaOH dư thu được chất hữu cơ Z có CTPT C<sub>3</sub>H<sub>7</sub>O<sub>2</sub>NClNa.",
+        "ans": false,
+        "trap": "Z là muối CH3CH(NH2)COONa có CTPT C3H6O2NNa (NaCl tách riêng là chất vô cơ)"
+      },
+      {
+        "label": "b",
+        "text": "X thuộc loại α-amino acid.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong phân tử X, nguyên tố oxygen chiếm 35,96% về khối lượng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Ở môi trường pH = 1, X tồn tại chủ yếu ở dạng anion và di chuyển về cực dương trong điện trường.",
+        "ans": false,
+        "trap": "Ở pH = 1 (acid mạnh), X tồn tại dạng cation và di chuyển về cực âm"
+      }
+    ],
+    "hints": [
+      "X là alanine CH3–CH(NH2)–COOH (C3H7O2N, M = 89)."
+    ],
+    "solution": "<b>a) Sai:</b> Y là ClH<sub>3</sub>N–CH(CH<sub>3</sub>)–COOH; cho Y tác dụng NaOH dư tạo Z là CH<sub>3</sub>CH(NH<sub>2</sub>)COONa (C<sub>3</sub>H<sub>6</sub>O<sub>2</sub>NNa) + NaCl.<br><b>b) Đúng.</b><br><b>c) Đúng:</b> %O = 32/89 × 100% = <b>35,96%</b>.<br><b>d) Sai:</b> Ở pH = 1, X tồn tại ở dạng <b>cation</b>, di chuyển về cực âm.",
+    "image": "images/lt226_tf4.webp"
+  },
+  {
+    "id": "lt226_sa1",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Độ đạm là % khối lượng nguyên tố N trong thực phẩm. Một nhà máy lấy 180 lít sữa (D = 1,1 g/mL, độ đạm 17%) pha thêm V lít nước (D = 1 g/mL) và 6,3 kg melamine (C<sub>3</sub>H<sub>6</sub>N<sub>6</sub>) thu được hỗn hợp có độ đạm 17,5%. Giá trị của V là bao nhiêu (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "12",
+    "tolerance": 0.5,
+    "unit": "lít",
+    "traps": [],
+    "hints": [
+      "Tính tổng khối lượng N từ sữa và melamine, rồi giải phương trình %N = 17,5%."
+    ],
+    "solution": "m<sub>sữa</sub> = 180 × 1,1 = 198 kg. m<sub>N</sub> = 198 × 0,17 + 6,3 × (84/126) = 33,66 + 4,2 = 37,86 kg.<br>37,86 / (198 + V + 6,3) = 0,175 ⇒ V = 12,04 L ≈ <b>12 lít</b>."
+  },
+  {
+    "id": "lt226_sa2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Thuốc aspirin (M = 180) được tổng hợp từ salicylic acid (M = 138) và acetic anhydride với hiệu suất 75%. Để sản xuất 10 triệu viên nén (mỗi viên chứa 81 mg aspirin) thì khối lượng salicylic acid cần dùng là bao nhiêu kg?</p>",
+    "answer": "828",
+    "tolerance": 0,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "Tổng m(aspirin) = 810 kg; tính ngược chia hiệu suất 0,75."
+    ],
+    "solution": "m<sub>aspirin</sub> = 10<sup>7</sup> × 81 × 10<sup>−6</sup> = 810 kg ⇒ m<sub>salicylic acid</sub> = (810 / 180) × 138 / 0,75 = <b>828 kg</b>."
+  },
+  {
+    "id": "lt226_sa3",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Sản xuất bột ngọt (MSG, M = 169) từ m tấn nguyên liệu chứa 90% tinh bột (H cả quá trình đến dung dịch X bão hòa ở 60°C là 85%). Làm nguội dung dịch X từ 60°C (S = 112 g/100 g H<sub>2</sub>O) về 25°C (S = 74 g/100 g H<sub>2</sub>O) thu được 1,5 tấn MSG kết tinh. Giá trị của m là bao nhiêu (làm tròn đến hàng phần trăm)?</p>",
+    "answer": "5.54",
+    "tolerance": 0.02,
+    "unit": "tấn",
+    "traps": [],
+    "hints": [
+      "Cứ 112 g MSG hòa tan ở 60°C sẽ kết tinh 112 − 74 = 38 g khi làm nguội về 25°C."
+    ],
+    "solution": "m<sub>MSG trong X</sub> = 1,5 × 112 / (112 − 74) = 4,42105 tấn.<br>m = (4,42105 / 169) × 162 / (0,85 × 0,90) = <b>5,54 tấn</b>."
+  },
+  {
+    "id": "lt226_sa4",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Xà phòng hóa tripalmitin trong KOH, thu được muối có phân tử khối bằng bao nhiêu?</p>",
+    "answer": "294",
+    "tolerance": 0,
+    "unit": "amu",
+    "traps": [],
+    "hints": [
+      "Muối là potassium palmitate C15H31COOK."
+    ],
+    "solution": "M(C<sub>15</sub>H<sub>31</sub>COOK) = 15×12 + 31 + 12 + 32 + 39 = <b>294</b>."
+  },
+  {
+    "id": "lt226_sa5",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Cho các chất: C<sub>15</sub>H<sub>31</sub>COONa; C<sub>15</sub>H<sub>31</sub>COOK; CH<sub>3</sub>[CH<sub>2</sub>]<sub>11</sub>OSO<sub>3</sub>Na; CH<sub>3</sub>[CH<sub>2</sub>]<sub>11</sub>C<sub>6</sub>H<sub>4</sub>SO<sub>3</sub>Na; C<sub>17</sub>H<sub>33</sub>COOK; C<sub>17</sub>H<sub>35</sub>COONa. Số chất là thành phần chính của xà phòng là bao nhiêu?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "chất",
+    "traps": [],
+    "hints": [
+      "Thành phần chính của xà phòng là muối Na hoặc K của acid béo."
+    ],
+    "solution": "Gồm <b>4</b> chất: C<sub>15</sub>H<sub>31</sub>COONa, C<sub>15</sub>H<sub>31</sub>COOK, C<sub>17</sub>H<sub>33</sub>COOK, C<sub>17</sub>H<sub>35</sub>COONa (2 muối còn lại là chất giặt rửa tổng hợp)."
+  },
+  {
+    "id": "lt226_sa6",
+    "grade": "11",
+    "chapter": "Đại cương hóa hữu cơ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "THPT Lương Tài số 2 – Bắc Ninh (Lần 1, 3301)",
+    "stem": "<p>Trong phương pháp chiết lỏng–lỏng, hệ số phân bố K<sub>D</sub> = C<sub>H</sub> / C<sub>N</sub> = 9,9. Ở 25°C, độ tan bão hòa của X trong nước là 21,7 g/L. Chiết 200 mL dung dịch bão hòa X bằng 50 mL dung môi CH<sub>2</sub>Cl<sub>2</sub> (1 lần chiết). Khối lượng X tối đa thu hồi được vào pha hữu cơ là bao nhiêu gam (làm tròn đến hàng phần chục)?</p>",
+    "answer": "3.1",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Thiết lập tỉ số (mH / 0,05) / ((m0 − mH) / 0,2) = 9,9."
+    ],
+    "solution": "m<sub>0</sub> = 0,2 × 21,7 = 4,34 gam.<br>(m<sub>H</sub> / 0,05) / ((4,34 − m<sub>H</sub>) / 0,2) = 9,9 ⇒ 4m<sub>H</sub> = 9,9(4,34 − m<sub>H</sub>) ⇒ m<sub>H</sub> = 3,091 g ≈ <b>3,1 gam</b>."
+  }
+]
