@@ -1,1 +1,733 @@
-[{"id":"lvt_p3c1","grade":"12","chapter":"Carbohydrate","type":"sa","level":"Vận dụng","category":"calc","stem":"<p>Tiến hành thí nghiệm phản ứng tráng bạc bằng cách lấy <strong>60 mL dung dịch CH<sub>3</sub>CHO 1 M</strong> phản ứng với thuốc thử Tollens dư. Sau khi kết thúc phản ứng, bình phản ứng có một lớp bạc sáng bóng bám vào thành bình. Loại bỏ hóa chất trong bình rồi tráng bằng nước cất, sấy khô, khối lượng bình tăng <em>m</em> gam so với ban đầu.</p><p class=\"ask-box\">Tính <em>m</em>, biết hiệu suất phản ứng tráng bạc là 75% và chỉ 50% lượng bạc tạo thành bám vào thành bình, phần còn lại ở dạng kết tủa bột màu đen. (Làm tròn kết quả đến hàng phần trăm).</p>","answer":"4,86","tolerance":0.05,"unit":"g","traps":["chỉ 50% lượng bạc bám thành bình"],"hints":["n(Ag tạo) = 2 × 0,06 × 0,75 = 0,09 mol; lấy 50% nhân 108."],"solution":"m = 0,09 × 0,5 × 108 = <b>4,86 g</b>.","source":"Lê Văn Thịnh – BN"},{"id":"lvt_p3c3","grade":"12","chapter":"Điện phân – Tinh chế – Mạ điện","type":"sa","level":"Cơ bản","category":"calc","stem":"<p>Trong công nghiệp, CuSO<sub>4</sub>·5H<sub>2</sub>O có nhiều ứng dụng như diệt nấm, tảo, xử lý mạ. Trong công nghiệp, CuSO<sub>4</sub>·5H<sub>2</sub>O có thể được sản xuất từ đồng phế liệu theo các phản ứng sau:</p><div class=\"eq-box\">Cu(s) ⟶ (+H<sub>2</sub>SO<sub>4</sub>, O<sub>2</sub>) CuSO<sub>4</sub>(aq) ⟶ (kết tinh) CuSO<sub>4</sub>·5H<sub>2</sub>O(s)</div><p class=\"ask-box\">Từ 600 tấn đồng phế liệu chứa 96% copper, còn lại là tạp chất không chứa Cu theo khối lượng, hiệu suất cả quá trình là 80%, có thể sản xuất được bao nhiêu tấn CuSO<sub>4</sub>·5H<sub>2</sub>O (kết quả làm tròn đến hàng đơn vị)?</p>","answer":"1800","tolerance":2,"unit":"tấn","hints":["Bảo toàn Cu: m = (600 × 0,96 / 64) × 250 × 0,80."],"solution":"m = (576 / 64) × 250 × 0,80 = <b>1800 tấn</b>.","source":"Lê Văn Thịnh – BN"},{"id":"lvt_p1c1","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","stem":"Phản ứng hóa học nào sau đây là phản ứng ester hóa?","options":["2C<sub>2</sub>H<sub>5</sub>OH ⟶ C<sub>2</sub>H<sub>5</sub>OC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub>O.","2HCOOH + 2Na ⟶ 2HCOONa + H<sub>2</sub>.","HCOOH + CH<sub>3</sub>OH ⇌ HCOOCH<sub>3</sub> + H<sub>2</sub>O.","HCOOH + NaOH ⟶ HCOONa + H<sub>2</sub>O."],"answer":"C","traps":["Ester hóa là phản ứng thuận nghịch giữa carboxylic acid và alcohol"],"hints":["Phản ứng tạo ester và H<sub>2</sub>O từ acid + alcohol."],"solution":"Phản ứng ester hóa là phản ứng giữa carboxylic acid và alcohol tạo ester và nước: <b>HCOOH + CH<sub>3</sub>OH ⇌ HCOOCH<sub>3</sub> + H<sub>2</sub>O</b>. Chọn <b>C</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c2","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","stem":"Trong phản ứng ester hóa giữa carboxylic acid và alcohol cần dùng chất xúc tác là sulfuric acid. Công thức hóa học của sulfuric acid là:","options":["H<sub>2</sub>SO<sub>4</sub>.","H<sub>2</sub>SO<sub>3</sub>.","H<sub>2</sub>S<sub>2</sub>O<sub>7</sub>.","HNO<sub>3</sub>."],"answer":"A","traps":["H<sub>2</sub>SO<sub>3</sub> là sulfurous acid; H<sub>2</sub>S<sub>2</sub>O<sub>7</sub> là oleum"],"hints":["H<sub>2</sub>SO<sub>4</sub> đặc vừa xúc tác vừa hút nước."],"solution":"Công thức hóa học của sulfuric acid là <b>H<sub>2</sub>SO<sub>4</sub></b>. Chọn <b>A</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c3","grade":"11","chapter":"Sulfur & Hợp chất","type":"mcq","level":"Cơ bản","category":"theory","stem":"Mưa acid là một thảm họa thiên nhiên toàn cầu, ảnh hưởng đến sự sống của các sinh vật. Phát biểu nào sau đây về tác hại của mưa acid là <strong>không đúng</strong>?","options":["Giảm độ pH của ao hồ.","Diệt vong sinh vật thủy sinh.","Giúp cây trồng phát triển nhanh.","Ăn mòn các công trình."],"answer":"C","traps":["Mưa acid gây hại cho cây trồng, không giúp phát triển nhanh"],"hints":["Mưa acid làm cháy lá, rửa trôi khoáng chất trong đất."],"solution":"Mưa acid phá hủy rừng cây và mùa màng, nên nói “giúp cây trồng phát triển nhanh” là <b>không đúng</b>. Chọn <b>C</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c4","grade":"11","chapter":"Alcohol","type":"mcq","level":"Cơ bản","category":"calc","stem":"Ethanol (C<sub>2</sub>H<sub>5</sub>OH) được sản xuất bằng phương pháp lên men tinh bột nhờ xúc tác enzyme. Ethanol được phối trộn với xăng truyền thống để sản xuất xăng sinh học (xăng E5, xăng E10). Phần trăm khối lượng của hydrogen trong ethanol là:","options":["13,04%.","14,03%.","14,30%.","13,40%."],"answer":"A","traps":["Đừng quên nguyên tử H trong nhóm –OH (tổng 6 H)"],"hints":["%H = (6 / 46) × 100%."],"solution":"M(C<sub>2</sub>H<sub>5</sub>OH) = 46 g/mol.<br/>%H = (6 / 46) × 100% ≈ <b>13,04%</b>. Chọn <b>A</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c5","grade":"11","chapter":"Hợp chất Carbonyl","type":"mcq","level":"Cơ bản","category":"theory","stem":"Công thức cấu tạo của acetone là:","options":["CH<sub>3</sub>OCH<sub>3</sub>.","CH<sub>3</sub>COCH<sub>3</sub>.","CH<sub>3</sub>CHO.","HCHO."],"answer":"B","traps":["CH<sub>3</sub>OCH<sub>3</sub> là dimethyl ether; CH<sub>3</sub>CHO là acetaldehyde"],"hints":["Acetone là ketone đơn giản nhất (propanone)."],"solution":"Công thức cấu tạo của acetone là <b>CH<sub>3</sub>COCH<sub>3</sub></b>. Chọn <b>B</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c6","grade":"11","chapter":"Hydrocarbon","type":"mcq","level":"Cơ bản","category":"theory","stem":"Hydrocarbon nào sau đây được sử dụng trong đèn xì để hàn cắt kim loại?","options":["CH<sub>4</sub>.","C<sub>2</sub>H<sub>4</sub>.","C<sub>6</sub>H<sub>6</sub>.","C<sub>2</sub>H<sub>2</sub>."],"answer":"D","traps":["Đèn xì oxygen–acetylene dùng C<sub>2</sub>H<sub>2</sub>"],"hints":["C<sub>2</sub>H<sub>2</sub> cháy trong O<sub>2</sub> tạo ngọn lửa nhiệt độ rất cao (~3000 °C)."],"solution":"Acetylene (<b>C<sub>2</sub>H<sub>2</sub></b>) được dùng trong đèn xì oxygen–acetylene để hàn, cắt kim loại. Chọn <b>D</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c7","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","stem":"Chất nào sau đây <strong>không</strong> có liên kết hydrogen giữa các phân tử?","options":["CH<sub>3</sub>COOCH<sub>3</sub>.","H<sub>2</sub>O.","CH<sub>3</sub>OH.","CH<sub>3</sub>COOH."],"answer":"A","traps":["Ester không có nguyên tử H linh động (không gắn với F, O, N)"],"hints":["CH<sub>3</sub>COOCH<sub>3</sub> không chứa nhóm –OH."],"solution":"<b>CH<sub>3</sub>COOCH<sub>3</sub></b> (ester) không tạo được liên kết hydrogen giữa các phân tử, nên có nhiệt độ sôi thấp hơn alcohol và acid tương ứng. Chọn <b>A</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c8","grade":"11","chapter":"Carboxylic acid & Phenol","type":"mcq","level":"Cơ bản","category":"theory","stem":"Carboxylic acid thể hiện tính chất hóa học nào sau đây giống với acid vô cơ thông thường?","options":["Tham gia phản ứng tráng bạc.","Tham gia phản ứng trùng hợp.","Tác dụng với kim loại đứng trước hydrogen giải phóng khí H<sub>2</sub>.","Tham gia phản ứng cộng với nước bromine."],"answer":"C","traps":["Tính acid chung: tác dụng kim loại trước H, base, oxide base, muối carbonate"],"hints":["Acid vô cơ điển hình như HCl phản ứng với Fe, Zn, Mg giải phóng H<sub>2</sub>."],"solution":"Carboxylic acid <b>tác dụng với kim loại đứng trước hydrogen giải phóng khí H<sub>2</sub></b> giống với acid vô cơ thông thường. Chọn <b>C</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c9","grade":"11","chapter":"Hợp chất Carbonyl","type":"mcq","level":"Cơ bản","category":"theory","stem":"Cho dung dịch CH<sub>3</sub>CHO tác dụng với Cu(OH)<sub>2</sub>/OH<sup>−</sup> đun nóng thu được kết tủa có màu:","options":["vàng.","đỏ gạch.","nâu đỏ.","xanh nhạt."],"answer":"B","traps":["Kết tủa Cu<sub>2</sub>O có màu đỏ gạch"],"hints":["Sản phẩm gồm muối acetate và Cu<sub>2</sub>O↓."],"solution":"CH<sub>3</sub>CHO bị oxi hóa bởi Cu(OH)<sub>2</sub>/OH<sup>−</sup> khi đun nóng tạo kết tủa Cu<sub>2</sub>O màu <b>đỏ gạch</b>. Chọn <b>B</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c10","grade":"11","chapter":"Hydrocarbon","type":"mcq","level":"Cơ bản","category":"theory","stem":"Benzene có rất nhiều ứng dụng thực tế, là một hóa chất quan trọng trong hóa học. Công thức phân tử của benzene là:","options":["C<sub>4</sub>H<sub>4</sub>.","C<sub>7</sub>H<sub>8</sub>.","C<sub>8</sub>H<sub>10</sub>.","C<sub>6</sub>H<sub>6</sub>."],"answer":"D","traps":["C<sub>7</sub>H<sub>8</sub> là toluene; C<sub>8</sub>H<sub>10</sub> là xylene/ethylbenzene"],"hints":["Vòng thơm đơn giản nhất có 6 carbon."],"solution":"Công thức phân tử của benzene là <b>C<sub>6</sub>H<sub>6</sub></b>. Chọn <b>D</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c11","grade":"11","chapter":"Đại cương Hóa học hữu cơ","type":"mcq","level":"Cơ bản","category":"theory","stem":"Dầu ăn không tan trong nước và nhẹ hơn nước. Nếu chẳng may dầu ăn bị lẫn nước vào thì để tách dầu ăn ra khỏi hỗn hợp dầu ăn và nước ta nên sử dụng phương pháp nào?","options":["Chưng cất.","Kết tinh.","Chiết.","Sắc kí."],"answer":"C","traps":["Tách hai chất lỏng không tan vào nhau → phương pháp chiết (phễu chiết)"],"hints":["Dùng phễu chiết để tháo lớp nước phía dưới ra trước."],"solution":"Hai chất lỏng không tan vào nhau và tách lớp rõ rệt được tách bằng phương pháp <b>chiết</b>. Chọn <b>C</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c12","grade":"11","chapter":"Carboxylic acid & Phenol","type":"mcq","level":"Vận dụng","category":"theory","stem":"<p>Cho các phát biểu sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(a)</strong> Dung dịch acetic acid có vị chua.</div><div class=\"stmt-item\"><strong>(b)</strong> Phân tử acrylic acid có hai liên kết π trong phân tử.</div><div class=\"stmt-item\"><strong>(c)</strong> Để phá bỏ lớp cặn trong ấm đun có thể dùng giấm ăn.</div><div class=\"stmt-item\"><strong>(d)</strong> Tất cả carboxylic acid no, đơn chức, mạch hở đều không làm mất màu dung dịch bromine.</div></div><p class=\"ask-box\">Số phát biểu đúng là:</p>","options":["2.","3.","4.","1."],"answer":"B","traps":["Bẫy (d)! Formic acid (HCOOH) no, đơn chức, mạch hở nhưng vẫn làm mất màu dd Br<sub>2</sub>"],"hints":["Acrylic acid = CH<sub>2</sub>=CH–COOH (1 π C=C + 1 π C=O = 2 π)."],"solution":"(a) Đúng.<br/>(b) Đúng (CH<sub>2</sub>=CH–COOH có 2 liên kết π).<br/>(c) Đúng (giấm hòa tan cặn CaCO<sub>3</sub>).<br/>(d) Sai (vì HCOOH có nhóm –CHO nên làm mất màu dd Br<sub>2</sub>).<br/>Có <b>3</b> phát biểu đúng. Chọn <b>B</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c13","grade":"11","chapter":"Hợp chất Carbonyl","type":"mcq","level":"Cơ bản","category":"theory","stem":"Chất nào sau đây có nhiệt độ sôi thấp nhất?","options":["HCHO.","C<sub>2</sub>H<sub>5</sub>OH.","CH<sub>3</sub>OH.","CH<sub>3</sub>COOH."],"answer":"A","traps":["Aldehyde không tạo liên kết hydrogen giữa các phân tử"],"hints":["Ở điều kiện thường, HCHO là chất khí."],"solution":"<b>HCHO</b> không có liên kết hydrogen giữa các phân tử và là chất khí ở điều kiện thường (t<sub>sôi</sub> = −19 °C), thấp nhất trong dãy. Chọn <b>A</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c14","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","stem":"Chất nào sau đây thuộc loại hợp chất ester?","options":["HCOOH.","CH<sub>3</sub>OCH<sub>3</sub>.","CH<sub>3</sub>COOCH<sub>3</sub>.","CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>."],"answer":"D","traps":["Đề PDF in trùng cả C (CH<sub>3</sub>COOCH<sub>3</sub>) và D (CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>) đều là ester — cả hai đều đúng về mặt hóa học!"],"hints":["Ester có nhóm chức –COO– liên kết với gốc hydrocarbon."],"solution":"Cả <b>CH<sub>3</sub>COOCH<sub>3</sub></b> (C) và <b>CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub></b> (D) đều là ester (lỗi in đề gốc). Ưu tiên ghi nhận <b>D</b> (hoặc C).","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c15","grade":"11","chapter":"Cân bằng hóa học & pH","type":"mcq","level":"Cơ bản","category":"theory","stem":"<p>Cho phản ứng:</p><div class=\"eq-box\">CH<sub>3</sub>COOH + C<sub>2</sub>H<sub>5</sub>OH ⇌ CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub>O</div><p class=\"ask-box\">Biểu thức tính hằng số cân bằng của phản ứng trên là:</p>","options":["K<sub>C</sub> = [CH<sub>3</sub>COOH][C<sub>2</sub>H<sub>5</sub>OH] / [H<sub>2</sub>O].","K<sub>C</sub> = [CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>][H<sub>2</sub>O] / ([CH<sub>3</sub>COOH][C<sub>2</sub>H<sub>5</sub>OH]).","K<sub>C</sub> = [CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>] / [CH<sub>3</sub>COOH].","K<sub>C</sub> = [CH<sub>3</sub>COOH] / ([CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>][H<sub>2</sub>SO<sub>4</sub>])."],"answer":"B","traps":["Tích nồng độ sản phẩm chia tích nồng độ chất phản ứng"],"hints":["Ở phản ứng trong dung môi không phải nước này, [H<sub>2</sub>O] được tính trong biểu thức K<sub>C</sub>."],"solution":"K<sub>C</sub> = <b>[CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>][H<sub>2</sub>O] / ([CH<sub>3</sub>COOH][C<sub>2</sub>H<sub>5</sub>OH])</b>. Chọn <b>B</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c16","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","stem":"Xà phòng hóa ester X thu được muối CH<sub>3</sub>COONa và alcohol CH<sub>3</sub>OH. Tên gọi của X là:","options":["methyl formate.","ethyl acetate.","methyl acetate.","ethyl formate."],"answer":"C","traps":["Gọi tên gốc alcohol trước (methyl), gốc acid sau (acetate)"],"hints":["X = CH<sub>3</sub>COOCH<sub>3</sub>."],"solution":"Muối CH<sub>3</sub>COONa (gốc acetate) và alcohol CH<sub>3</sub>OH (gốc methyl) ⇒ X là CH<sub>3</sub>COOCH<sub>3</sub>: <b>methyl acetate</b>. Chọn <b>C</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c17","grade":"11","chapter":"Đại cương Hóa học hữu cơ","type":"mcq","level":"Cơ bản","category":"theory","image":"images/lvt_p2_img3.webp","stem":"<p>Cho hình vẽ một số dụng cụ thí nghiệm và kí hiệu tương ứng như hình bên:</p><p class=\"ask-box\">Kí hiệu nào ứng với dụng cụ bình cầu?</p>","options":["(IV).","(III).","(I).","(II)."],"answer":"C","traps":["(I) bình cầu; (II) phễu chiết; (III) bình tam giác; (IV) cốc thủy tinh"],"hints":["Quan sát dụng cụ có đáy tròn hình cầu."],"solution":"<b>(I)</b> là bình cầu, (II) là phễu chiết, (III) là bình tam giác, (IV) là cốc thủy tinh. Chọn <b>C</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p1c18","grade":"11","chapter":"Hợp chất Carbonyl","type":"mcq","level":"Cơ bản","category":"theory","stem":"Phản ứng với thuốc thử Tollens (phản ứng tráng bạc) thể hiện tính chất của nhóm chức nào trong phân tử acetaldehyde (ethanal)?","options":["–CH<sub>3</sub>.","–OH.","–COOH.","–CHO."],"answer":"D","traps":["Nhóm aldehyde –CHO đặc trưng cho phản ứng tráng bạc"],"hints":["CH<sub>3</sub>CHO có chứa nhóm –CHO."],"solution":"Phản ứng tráng bạc thể hiện tính chất đặc trưng của nhóm chức <b>–CHO</b>. Chọn <b>D</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p2c1","grade":"11","chapter":"Cân bằng hóa học & pH","type":"tf","level":"VDC","category":"calc","stem":"<p>Một nhóm học sinh nghiên cứu về phương pháp chuẩn độ acid–base và đưa ra giả thuyết: <em>“Có thể xác định được nồng độ NaOH và Na<sub>2</sub>CO<sub>3</sub> trong dung dịch hỗn hợp của chúng bằng phương pháp chuẩn độ acid–base với các chỉ thị phenolphthalein và methyl orange với sai số không vượt quá 5%”</em>. Nhóm học sinh tiến hành:</p><div class=\"step-card\"><strong>Bước 1:</strong> Lấy <strong>50,0 mL dung dịch chuẩn NaOH 1 M</strong> và <strong>10,00 mL dung dịch chuẩn Na<sub>2</sub>CO<sub>3</sub> 1 M</strong> cho vào bình định mức 500 mL, thêm tiếp nước cất đến vạch và lắc đều thu được dung dịch X.</div><div class=\"step-card\"><strong>Bước 2:</strong> Hút <strong>10,0 mL dung dịch X</strong> vào bình tam giác, thêm 10 mL nước cất và 3 giọt phenolphthalein. Dùng dung dịch chuẩn <strong>HCl 0,1 M</strong> chuẩn độ đến mất màu (CO<sub>3</sub><sup>2−</sup> chuyển hết sang HCO<sub>3</sub><sup>−</sup>), thể tích HCl tiêu tốn là <strong>V<sub>1</sub> mL</strong>. Thêm tiếp 2 giọt methyl orange 0,1% rồi tiếp tục chuẩn độ đến khi dung dịch chuyển từ vàng sang đỏ cam (HCO<sub>3</sub><sup>−</sup> chuyển hết thành CO<sub>2</sub>), tổng thể tích HCl tiêu tốn là <strong>V<sub>2</sub> mL</strong>. Lặp lại 3 lần thu được giá trị trung bình <strong>V<sub>1</sub> = 11,93 mL</strong> và <strong>V<sub>2</sub> = 13,97 mL</strong>.</div><p class=\"note-line\">Phenolphthalein: hồng khi pH &gt; 8,3; không màu khi pH &lt; 8,3. Methyl orange: vàng khi pH &gt; 4,4; đỏ/cam khi pH &lt; 4,4.</p>","statements":[{"label":"a","text":"Trong phép chuẩn độ trên, xác định được nồng độ NaOH thấp hơn thực tế còn nồng độ Na<sub>2</sub>CO<sub>3</sub> cao hơn thực tế.","ans":true,"trap":"C(NaOH) đo được = 0,0989 M &lt; 0,1000 M; C(Na<sub>2</sub>CO<sub>3</sub>) đo được = 0,0204 M &gt; 0,0200 M."},{"label":"b","text":"Nếu cho HCl 0,1 M và methyl orange vào bình tam giác, dung dịch X vào burette rồi chuẩn độ ngược lại thì vẫn xác định chính xác nồng độ NaOH và Na<sub>2</sub>CO<sub>3</sub>.","ans":false,"trap":"Nhỏ hỗn hợp base vào HCl dư không tách được hai nấc trung hòa CO<sub>3</sub><sup>2−</sup>."},{"label":"c","text":"Nếu cho chỉ thị methyl orange cùng với phenolphthalein vào bình tam giác ngay từ đầu thì không ảnh hưởng đến độ chính xác của phép chuẩn độ.","ans":false,"trap":"Hai chỉ thị trộn lẫn làm nhiễu màu chuyển tại điểm dừng thứ nhất (pH ~ 8,3)."},{"label":"d","text":"Kết quả của thí nghiệm ủng hộ giả thuyết của nhóm học sinh.","ans":true,"trap":"Sai số NaOH là −1,10%, sai số Na<sub>2</sub>CO<sub>3</sub> là +2,00%, đều không vượt quá 5%."}],"traps":["n(Na<sub>2</sub>CO<sub>3</sub>) = (V<sub>2</sub> − V<sub>1</sub>)·C<sub>HCl</sub>","n(NaOH) = (2V<sub>1</sub> − V<sub>2</sub>)·C<sub>HCl</sub>"],"hints":["Trong 10 mL dd X chuẩn: C(NaOH) = 0,100 M; C(Na<sub>2</sub>CO<sub>3</sub>) = 0,020 M."],"solution":"Trong 10 mL dung dịch X thực tế:<br/>• C(NaOH) = (50×1)/500 = 0,1000 M; C(Na<sub>2</sub>CO<sub>3</sub>) = (10×1)/500 = 0,0200 M.<br/>Từ số liệu chuẩn độ (V<sub>1</sub> = 11,93; V<sub>2</sub> = 13,97 mL):<br/>• C(Na<sub>2</sub>CO<sub>3</sub>) = (13,97 − 11,93)×0,1 / 10 = 0,0204 M (sai số +2,00%).<br/>• C(NaOH) = (2×11,93 − 13,97)×0,1 / 10 = 0,0989 M (sai số −1,10%).<br/><b>a) Đúng</b>; <b>b) Sai</b>; <b>c) Sai</b>; <b>d) Đúng</b> (cả 2 sai số đều &lt; 5%).","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p2c2","grade":"12","chapter":"Ester – Lipid","type":"tf","level":"Cơ bản","category":"theory","stem":"<p>Ester X có công thức phân tử <strong>C<sub>4</sub>H<sub>8</sub>O<sub>2</sub></strong>, khi thủy phân trong dung dịch NaOH tạo ra sodium acetate và ethanol.</p>","statements":[{"label":"a","text":"Phản ứng thủy phân X trong môi trường acid là phản ứng thuận nghịch, còn phản ứng thủy phân X trong môi trường kiềm là phản ứng một chiều.","ans":true,"trap":"Tính chất cơ bản của ester."},{"label":"b","text":"X có tên gọi là ethyl acetate.","ans":true,"trap":"CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>."},{"label":"c","text":"Ở điều kiện thường, X là chất lỏng có mùi thơm, nhẹ hơn nước và tan ít trong nước.","ans":true,"trap":"Đặc tính vật lý đặc trưng của ethyl acetate."},{"label":"d","text":"Tỉ lệ khối lượng của C và H trong X là 1 : 2.","ans":false,"trap":"Bẫy! Tỉ lệ SỐ NGUYÊN TỬ C:H mới là 1:2; còn tỉ lệ KHỐI LƯỢNG là 48 : 8 = 6 : 1."}],"traps":["Phân biệt tỉ lệ số mol và tỉ lệ khối lượng"],"hints":["m(C) = 4×12 = 48; m(H) = 8×1 = 8."],"solution":"X là CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> (ethyl acetate).<br/><b>a) Đúng</b>; <b>b) Đúng</b>; <b>c) Đúng</b>.<br/><b>d) Sai</b> (m<sub>C</sub> : m<sub>H</sub> = 48 : 8 = 6 : 1).","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p2c3","grade":"12","chapter":"Ester – Lipid","type":"tf","level":"Vận dụng","category":"theory","stem":"<p>Thí nghiệm: Phản ứng ester hóa giữa acetic acid và ethyl alcohol.</p><div class=\"step-card\"><strong>Bước 1:</strong> Cho 1 mL cồn 96° vào ống nghiệm. Cho tiếp 1 mL acetic acid nguyên chất và 1–2 giọt H<sub>2</sub>SO<sub>4</sub> đặc, lắc đều, dùng bông sạch nút miệng ống nghiệm.</div><div class=\"step-card\"><strong>Bước 2:</strong> Đun cách thủy trong cốc thủy tinh ở <strong>65–70 °C</strong> trong <strong>5–7 phút</strong>.</div><div class=\"step-card\"><strong>Bước 3:</strong> Làm lạnh ống nghiệm rồi cho thêm 2 mL dung dịch NaCl bão hòa. Để yên ống nghiệm.</div>","statements":[{"label":"a","text":"Mục đích chính của việc thêm dung dịch NaCl bão hòa là để tránh phân hủy sản phẩm.","ans":false,"trap":"Thêm NaCl bão hòa để làm giảm độ tan và tăng tỷ trọng lớp nước, giúp ester tách lớp nổi lên trên rõ hơn."},{"label":"b","text":"Sau bước 2, trong ống nghiệm vẫn còn C<sub>2</sub>H<sub>5</sub>OH và CH<sub>3</sub>COOH.","ans":true,"trap":"Phản ứng ester hóa là phản ứng thuận nghịch nên luôn còn chất ban đầu."},{"label":"c","text":"Sau bước 3, chất lỏng trong ống nghiệm tách thành hai lớp.","ans":true,"trap":"Ester không tan, nhẹ hơn nước nên nổi ở lớp trên."},{"label":"d","text":"H<sub>2</sub>SO<sub>4</sub> đặc có vai trò vừa làm chất xúc tác vừa làm chất hút nước làm tăng hiệu suất tạo sản phẩm.","ans":true,"trap":"Hút nước kéo cân bằng dịch chuyển theo chiều thuận."}],"traps":["Vai trò của NaCl bão hòa: tăng khả năng tách lớp"],"hints":["Nhớ bản chất thuận nghịch của phản ứng ester hóa."],"solution":"<b>a) Sai</b> (để giảm độ tan của ester, giúp tách lớp rõ hơn).<br/><b>b) Đúng</b>; <b>c) Đúng</b>; <b>d) Đúng</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p2c4","grade":"11","chapter":"Hợp chất Carbonyl","type":"tf","level":"Cơ bản","category":"theory","stem":"<p>Có ba ống nghiệm chứa các dung dịch trong suốt: ống (1) chứa <strong>methyl alcohol</strong>, ống (2) chứa <strong>acetic acid</strong> và ống (3) chứa <strong>formaldehyde</strong>. Cho Cu(OH)<sub>2</sub>/OH<sup>−</sup> lần lượt vào các dung dịch trên và đun nóng:</p>","statements":[{"label":"a","text":"Cả ba ống đều có phản ứng.","ans":false,"trap":"Methyl alcohol (CH<sub>3</sub>OH) không phản ứng."},{"label":"b","text":"Ống (2) và ống (3) có phản ứng, còn ống (1) thì không.","ans":true,"trap":"Ống (2) hòa tan Cu(OH)<sub>2</sub> → xanh lam; ống (3) tạo Cu<sub>2</sub>O↓ đỏ gạch."},{"label":"c","text":"Ống (1) và ống (3) có phản ứng, còn ống (2) thì không.","ans":false,"trap":"Acid CH<sub>3</sub>COOH phản ứng với Cu(OH)<sub>2</sub>."},{"label":"d","text":"Ba ống cho hiện tượng khác nhau nên có thể dùng Cu(OH)<sub>2</sub>/OH<sup>−</sup>, đun nóng để phân biệt dung dịch ba chất trên (bị mất nhãn).","ans":true,"trap":"Ống (1) không hiện tượng; ống (2) dd xanh lam; ống (3) kết tủa đỏ gạch."}],"traps":["Phân biệt hiện tượng với Cu(OH)<sub>2</sub>/OH<sup>−</sup>"],"hints":["CH<sub>3</sub>OH không phải polyalcohol có OH kề nhau."],"solution":"<b>a) Sai</b>; <b>b) Đúng</b>; <b>c) Sai</b>; <b>d) Đúng</b> (3 hiện tượng hoàn toàn khác nhau).","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p3c2","grade":"11","chapter":"Carboxylic acid & Phenol","type":"sa","level":"Cơ bản","category":"calc","stem":"<p>Cho phương trình phản ứng của phenol với dung dịch nitric acid đặc (xúc tác H<sub>2</sub>SO<sub>4</sub> đặc):</p><div class=\"eq-box\">C<sub>6</sub>H<sub>5</sub>OH + 3HNO<sub>3</sub> ⟶ C<sub>6</sub>H<sub>2</sub>(OH)(NO<sub>2</sub>)<sub>3</sub>↓ (vàng) + 3H<sub>2</sub>O</div><p class=\"ask-box\">Khối lượng phân tử của 2,4,6-trinitrophenol (picric acid) bằng bao nhiêu?</p>","answer":"229","accept":["229"],"placeholder":"Nhập số","traps":["CTPT của picric acid là C<sub>6</sub>H<sub>3</sub>N<sub>3</sub>O<sub>7</sub>"],"hints":["M = 6×12 + 3×1 + 3×14 + 7×16."],"solution":"C<sub>6</sub>H<sub>2</sub>(OH)(NO<sub>2</sub>)<sub>3</sub> = C<sub>6</sub>H<sub>3</sub>N<sub>3</sub>O<sub>7</sub> ⇒ M = 72 + 3 + 42 + 112 = <b>229</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p3c4","grade":"11","chapter":"Hợp chất Carbonyl","type":"sa","level":"Cơ bản","category":"theory","stem":"<p>Cho các chất: ethylene, benzene, ethanol, acetaldehyde.</p><p class=\"ask-box\">Có bao nhiêu chất làm mất màu dung dịch bromine ở điều kiện thường?</p>","answer":"2","accept":["2"],"placeholder":"Nhập số","traps":["Đừng quên acetaldehyde (bị Br<sub>2</sub> oxi hóa thành acetic acid)"],"hints":["Ethylene (phản ứng cộng) và acetaldehyde (phản ứng oxi hóa)."],"solution":"Có <b>2</b> chất làm mất màu dd Br<sub>2</sub> ở điều kiện thường: <b>ethylene</b> và <b>acetaldehyde</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p3c5","grade":"11","chapter":"Alcohol","type":"sa","level":"Cơ bản","category":"calc","stem":"<p class=\"ask-box\">Từ 200 mL C<sub>2</sub>H<sub>5</sub>OH có thể pha chế được bao nhiêu mL dung dịch C<sub>2</sub>H<sub>5</sub>OH 80° (kết quả làm tròn đến hàng đơn vị)?</p>","answer":"250","accept":["250"],"placeholder":"Nhập số","traps":["Độ cồn = (V<sub>nguyên chất</sub> / V<sub>dd</sub>) × 100°"],"hints":["V<sub>dd</sub> = 200 / 0,80."],"solution":"V<sub>dd</sub> = 200 / 0,80 = <b>250 mL</b>.","source":"THPT Lê Văn Thịnh – BN"},{"id":"lvt_p3c6","grade":"11","chapter":"Hydrocarbon","type":"sa","level":"Cơ bản","category":"theory","stem":"<p>Cho các phản ứng sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> CH<sub>4</sub> + Cl<sub>2</sub> ⟶ (askt) CH<sub>3</sub>Cl + HCl</div><div class=\"stmt-item\"><strong>(2)</strong> CH<sub>2</sub>=CH<sub>2</sub> + Br<sub>2</sub> ⟶ CH<sub>2</sub>Br–CH<sub>2</sub>Br</div><div class=\"stmt-item\"><strong>(3)</strong> nCH<sub>2</sub>=CH<sub>2</sub> ⟶ (t°, xt, p) (–CH<sub>2</sub>–CH<sub>2</sub>–)<sub>n</sub></div><div class=\"stmt-item\"><strong>(4)</strong> CH<sub>3</sub>–CH<sub>3</sub> ⟶ (t°, xt) CH<sub>2</sub>=CH<sub>2</sub> + H<sub>2</sub></div></div><p class=\"ask-box\">Sắp xếp số tương ứng của mỗi phản ứng theo thứ tự: <strong>phản ứng thế, phản ứng tách, phản ứng cộng, phản ứng trùng hợp</strong> (Ví dụ: 1234, 3214):</p>","answer":"1423","accept":["1423"],"placeholder":"Ví dụ: 1423","traps":["Đọc kỹ thứ tự: thế (1) → tách (4) → cộng (2) → trùng hợp (3)"],"hints":["Tách H<sub>2</sub> là (4); cộng Br<sub>2</sub> là (2)."],"solution":"Thế: (1); Tách: (4); Cộng: (2); Trùng hợp: (3) ⇒ Đáp số: <b>1423</b>.","source":"THPT Lê Văn Thịnh – BN"}]
+[
+  {
+    "id": "lvt_p3c1",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Tiến hành thí nghiệm phản ứng tráng bạc bằng cách lấy <strong>60 mL dung dịch CH<sub>3</sub>CHO 1 M</strong> phản ứng với thuốc thử Tollens dư. Sau khi kết thúc phản ứng, bình phản ứng có một lớp bạc sáng bóng bám vào thành bình. Loại bỏ hóa chất trong bình rồi tráng bằng nước cất, sấy khô, khối lượng bình tăng <em>m</em> gam so với ban đầu.</p><p class=\"ask-box\">Tính <em>m</em>, biết hiệu suất phản ứng tráng bạc là 75% và chỉ 50% lượng bạc tạo thành bám vào thành bình, phần còn lại ở dạng kết tủa bột màu đen. (Làm tròn kết quả đến hàng phần trăm).</p>",
+    "answer": "4,86",
+    "tolerance": 0.05,
+    "unit": "g",
+    "traps": [
+      "chỉ 50% lượng bạc bám thành bình"
+    ],
+    "hints": [
+      "n(Ag tạo) = 2 × 0,06 × 0,75 = 0,09 mol; lấy 50% nhân 108."
+    ],
+    "solution": "m = 0,09 × 0,5 × 108 = <b>4,86 g</b>.",
+    "source": "Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p3c3",
+    "grade": "12",
+    "chapter": "Điện phân – Tinh chế – Mạ điện",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "<p>Trong công nghiệp, CuSO<sub>4</sub>·5H<sub>2</sub>O có nhiều ứng dụng như diệt nấm, tảo, xử lý mạ. Trong công nghiệp, CuSO<sub>4</sub>·5H<sub>2</sub>O có thể được sản xuất từ đồng phế liệu theo các phản ứng sau:</p><div class=\"eq-box\">Cu(s) ⟶ (+H<sub>2</sub>SO<sub>4</sub>, O<sub>2</sub>) CuSO<sub>4</sub>(aq) ⟶ (kết tinh) CuSO<sub>4</sub>·5H<sub>2</sub>O(s)</div><p class=\"ask-box\">Từ 600 tấn đồng phế liệu chứa 96% copper, còn lại là tạp chất không chứa Cu theo khối lượng, hiệu suất cả quá trình là 80%, có thể sản xuất được bao nhiêu tấn CuSO<sub>4</sub>·5H<sub>2</sub>O (kết quả làm tròn đến hàng đơn vị)?</p>",
+    "answer": "1800",
+    "tolerance": 2,
+    "unit": "tấn",
+    "hints": [
+      "Bảo toàn Cu: m = (600 × 0,96 / 64) × 250 × 0,80."
+    ],
+    "solution": "m = (576 / 64) × 250 × 0,80 = <b>1800 tấn</b>.",
+    "source": "Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Phản ứng hóa học nào sau đây là phản ứng ester hóa?",
+    "options": [
+      "2C<sub>2</sub>H<sub>5</sub>OH ⟶ C<sub>2</sub>H<sub>5</sub>OC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub>O.",
+      "2HCOOH + 2Na ⟶ 2HCOONa + H<sub>2</sub>.",
+      "HCOOH + CH<sub>3</sub>OH ⇌ HCOOCH<sub>3</sub> + H<sub>2</sub>O.",
+      "HCOOH + NaOH ⟶ HCOONa + H<sub>2</sub>O."
+    ],
+    "answer": "C",
+    "traps": [
+      "Ester hóa là phản ứng thuận nghịch giữa carboxylic acid và alcohol"
+    ],
+    "hints": [
+      "Phản ứng tạo ester và H<sub>2</sub>O từ acid + alcohol."
+    ],
+    "solution": "Phản ứng ester hóa là phản ứng giữa carboxylic acid và alcohol tạo ester và nước: <b>HCOOH + CH<sub>3</sub>OH ⇌ HCOOCH<sub>3</sub> + H<sub>2</sub>O</b>. Chọn <b>C</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Trong phản ứng ester hóa giữa carboxylic acid và alcohol cần dùng chất xúc tác là sulfuric acid. Công thức hóa học của sulfuric acid là:",
+    "options": [
+      "H<sub>2</sub>SO<sub>4</sub>.",
+      "H<sub>2</sub>SO<sub>3</sub>.",
+      "H<sub>2</sub>S<sub>2</sub>O<sub>7</sub>.",
+      "HNO<sub>3</sub>."
+    ],
+    "answer": "A",
+    "traps": [
+      "H<sub>2</sub>SO<sub>3</sub> là sulfurous acid; H<sub>2</sub>S<sub>2</sub>O<sub>7</sub> là oleum"
+    ],
+    "hints": [
+      "H<sub>2</sub>SO<sub>4</sub> đặc vừa xúc tác vừa hút nước."
+    ],
+    "solution": "Công thức hóa học của sulfuric acid là <b>H<sub>2</sub>SO<sub>4</sub></b>. Chọn <b>A</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c3",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Mưa acid là một thảm họa thiên nhiên toàn cầu, ảnh hưởng đến sự sống của các sinh vật. Phát biểu nào sau đây về tác hại của mưa acid là <strong>không đúng</strong>?",
+    "options": [
+      "Giảm độ pH của ao hồ.",
+      "Diệt vong sinh vật thủy sinh.",
+      "Giúp cây trồng phát triển nhanh.",
+      "Ăn mòn các công trình."
+    ],
+    "answer": "C",
+    "traps": [
+      "Mưa acid gây hại cho cây trồng, không giúp phát triển nhanh"
+    ],
+    "hints": [
+      "Mưa acid làm cháy lá, rửa trôi khoáng chất trong đất."
+    ],
+    "solution": "Mưa acid phá hủy rừng cây và mùa màng, nên nói “giúp cây trồng phát triển nhanh” là <b>không đúng</b>. Chọn <b>C</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c4",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "Ethanol (C<sub>2</sub>H<sub>5</sub>OH) được sản xuất bằng phương pháp lên men tinh bột nhờ xúc tác enzyme. Ethanol được phối trộn với xăng truyền thống để sản xuất xăng sinh học (xăng E5, xăng E10). Phần trăm khối lượng của hydrogen trong ethanol là:",
+    "options": [
+      "13,04%.",
+      "14,03%.",
+      "14,30%.",
+      "13,40%."
+    ],
+    "answer": "A",
+    "traps": [
+      "Đừng quên nguyên tử H trong nhóm –OH (tổng 6 H)"
+    ],
+    "hints": [
+      "%H = (6 / 46) × 100%."
+    ],
+    "solution": "M(C<sub>2</sub>H<sub>5</sub>OH) = 46 g/mol.<br/>%H = (6 / 46) × 100% ≈ <b>13,04%</b>. Chọn <b>A</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c5",
+    "grade": "11",
+    "chapter": "Hợp chất Carbonyl",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Công thức cấu tạo của acetone là:",
+    "options": [
+      "CH<sub>3</sub>OCH<sub>3</sub>.",
+      "CH<sub>3</sub>COCH<sub>3</sub>.",
+      "CH<sub>3</sub>CHO.",
+      "HCHO."
+    ],
+    "answer": "B",
+    "traps": [
+      "CH<sub>3</sub>OCH<sub>3</sub> là dimethyl ether; CH<sub>3</sub>CHO là acetaldehyde"
+    ],
+    "hints": [
+      "Acetone là ketone đơn giản nhất (propanone)."
+    ],
+    "solution": "Công thức cấu tạo của acetone là <b>CH<sub>3</sub>COCH<sub>3</sub></b>. Chọn <b>B</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c6",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Acetylene thường được dùng làm nhiên liệu, ví dụ đèn xì oxygen - acetylene dùng để hàn cắt kim loại. Khí methane là thành phần chính của khí thiên nhiên cũng được sử dụng làm nhiên liệu. Phản ứng cháy của methane và acetylene theo phương trình hóa học sau:\nCH₄(g) + 2O2(g) — 0t→ CO₂(g) + 2H2O(g) (1) 2C2H2(g) + 5O2(g) — 0t→ 4CO2(g) + 2H2O(g) (2) Cho biết nhiệt tạo thành chuẩn của các chất:\nChất CH₄(g) C₂H₂(g) CO₂(g) H₂O(g) Δ H0 (kJ/mol) -74,9 +227,0 -393,5 -241,8 f 298 Phát biểu nào sau đây sai?",
+    "options": [
+      "CH<sub>4</sub>.",
+      "C<sub>2</sub>H<sub>4</sub>.",
+      "C<sub>6</sub>H<sub>6</sub>.",
+      "C<sub>2</sub>H<sub>2</sub>."
+    ],
+    "answer": "D",
+    "traps": [
+      "Đèn xì oxygen–acetylene dùng C<sub>2</sub>H<sub>2</sub>"
+    ],
+    "hints": [
+      "C<sub>2</sub>H<sub>2</sub> cháy trong O<sub>2</sub> tạo ngọn lửa nhiệt độ rất cao (~3000 °C)."
+    ],
+    "solution": "Acetylene (<b>C<sub>2</sub>H<sub>2</sub></b>) được dùng trong đèn xì oxygen–acetylene để hàn, cắt kim loại. Chọn <b>D</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c7",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Phản ứng giữa ethylene với dung dịch H₂SO₄ loãng, đun nóng, diễn ra theo cơ chế như sau:\nSố hiệu nguyên tử của các nguyên tố: 1H; 6C; 8O. Cho các nhận xét sau đây:\n(a) Ở giai đoạn (1), liên kết π giữa hai nguyên tử carbon bị phân cắt. (b) Trong cation X có 6 cặp electron liên kết. (c) Trong cation Y, nguyên tử oxygen không thỏa mãn quy tắc octet. (d) Ion H+ đóng vai trò xúc tác cho phản ứng giữa ethylene và nước. (đ) Nếu thay thế dung dịch H₂SO₄/H₂O bằng dung dịch D2SO4/D2O (D là đồng vị deuterium của hydrogen, tính chất hóa học giống hydrogen) sẽ thu được sản phẩm chính là CH₃-CHD-OD. Số nhận xét đúng là",
+    "options": [
+      "CH<sub>3</sub>COOCH<sub>3</sub>.",
+      "H<sub>2</sub>O.",
+      "CH<sub>3</sub>OH.",
+      "CH<sub>3</sub>COOH."
+    ],
+    "answer": "A",
+    "traps": [
+      "Ester không có nguyên tử H linh động (không gắn với F, O, N)"
+    ],
+    "hints": [
+      "CH<sub>3</sub>COOCH<sub>3</sub> không chứa nhóm –OH."
+    ],
+    "solution": "<b>CH<sub>3</sub>COOCH<sub>3</sub></b> (ester) không tạo được liên kết hydrogen giữa các phân tử, nên có nhiệt độ sôi thấp hơn alcohol và acid tương ứng. Chọn <b>A</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c8",
+    "grade": "11",
+    "chapter": "Carboxylic acid & Phenol",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Carboxylic acid thể hiện tính chất hóa học nào sau đây giống với acid vô cơ thông thường?",
+    "options": [
+      "Tham gia phản ứng tráng bạc.",
+      "Tham gia phản ứng trùng hợp.",
+      "Tác dụng với kim loại đứng trước hydrogen giải phóng khí H<sub>2</sub>.",
+      "Tham gia phản ứng cộng với nước bromine."
+    ],
+    "answer": "C",
+    "traps": [
+      "Tính acid chung: tác dụng kim loại trước H, base, oxide base, muối carbonate"
+    ],
+    "hints": [
+      "Acid vô cơ điển hình như HCl phản ứng với Fe, Zn, Mg giải phóng H<sub>2</sub>."
+    ],
+    "solution": "Carboxylic acid <b>tác dụng với kim loại đứng trước hydrogen giải phóng khí H<sub>2</sub></b> giống với acid vô cơ thông thường. Chọn <b>C</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c9",
+    "grade": "11",
+    "chapter": "Hợp chất Carbonyl",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Cho sơ đồ phản ứng sau:\nBiết X, Y, Z, T là các hợp chất hữu cơ. Cho các phát biểu sau:\n(1) Chất T chỉ chứa một nhóm -CH₃.\n(2) Ở điều kiện thường, X và T hòa tan được Cu(OH)₂ tạo thành dung dịch phức màu xanh lam.\n(3) X, Z, T đều tác dụng với kim loại Na.\n(4) T tác dụng được với Na, NaHCO₃ và NaOH.\n(5) Khi đun nóng, Y và T phản ứng được với Cu(OH)₂ tạo kết tủa màu đỏ gạch.\n(6) Trong công nghiệp, X là nguyên liệu để sản xuất PE Số phát biểu đúng là:",
+    "options": [
+      "vàng.",
+      "đỏ gạch.",
+      "nâu đỏ.",
+      "xanh nhạt."
+    ],
+    "answer": "B",
+    "traps": [
+      "Kết tủa Cu<sub>2</sub>O có màu đỏ gạch"
+    ],
+    "hints": [
+      "Sản phẩm gồm muối acetate và Cu<sub>2</sub>O↓."
+    ],
+    "solution": "CH<sub>3</sub>CHO bị oxi hóa bởi Cu(OH)<sub>2</sub>/OH<sup>−</sup> khi đun nóng tạo kết tủa Cu<sub>2</sub>O màu <b>đỏ gạch</b>. Chọn <b>B</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c10",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "EpiGalloCatechin Gallate (EGCG) nổi bật với khả năng chống oxi hóa, có vai trò quan trọng trong việc phòng ngừa và hỗ trợ điều trị nhiều bệnh lý nghiêm trọng (một số loại ung thư, tim mạch, loãng xương, …). Nhờ các đặc tính sinh học quý giá này, EGCG được ứng dụng rộng rãi trong sản xuất thực phẩm chức năng và dược phẩm. EGCG có công thức như hình vẽ bên. Trong đời sống, việc pha trà xanh (có hàm lượng cao EGCG) bằng nước nóng để sử dụng là một phương pháp đơn giản để hấp thụ EGCG. Tuy nhiên, dịch chiết từ lá trà xanh có tính kém ổn định vì EGCG nhạy cảm với ánh sáng và dễ bị oxi hóa bởi các tác nhân trong môi trường, dẫn đến sự biến chất và làm giảm hiệu quả sinh học của hợp chất. Cho EGCG tác dụng với dung dịch NaOH (dư, đun nóng), sau khi kết thúc phản ứng thu được thu được dung dịch X. Cho các nhận định sau:\n(a) Pha trà bằng nước nóng là một ứng dụng của kỹ thuật chiết lỏng - rắn. (b) Phân tử EGCG có 4 loại nhóm chức. (c) EGCG tác dụng tối đa với NaOH trong dung dịch theo tỉ lệ mol tương ứng là 1 : 8. (d) Trong dung dịch X có ba chất tan. (e) Công thức phân tử của EGCG là C22H18O11 Số phát biểu đúng là:",
+    "options": [
+      "C<sub>4</sub>H<sub>4</sub>.",
+      "C<sub>7</sub>H<sub>8</sub>.",
+      "C<sub>8</sub>H<sub>10</sub>.",
+      "C<sub>6</sub>H<sub>6</sub>."
+    ],
+    "answer": "D",
+    "traps": [
+      "C<sub>7</sub>H<sub>8</sub> là toluene; C<sub>8</sub>H<sub>10</sub> là xylene/ethylbenzene"
+    ],
+    "hints": [
+      "Vòng thơm đơn giản nhất có 6 carbon."
+    ],
+    "solution": "Công thức phân tử của benzene là <b>C<sub>6</sub>H<sub>6</sub></b>. Chọn <b>D</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c11",
+    "grade": "11",
+    "chapter": "Đại cương Hóa học hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Dầu ăn không tan trong nước và nhẹ hơn nước. Nếu chẳng may dầu ăn bị lẫn nước vào thì để tách dầu ăn ra khỏi hỗn hợp dầu ăn và nước ta nên sử dụng phương pháp nào?",
+    "options": [
+      "Chưng cất.",
+      "Kết tinh.",
+      "Chiết.",
+      "Sắc kí."
+    ],
+    "answer": "C",
+    "traps": [
+      "Tách hai chất lỏng không tan vào nhau → phương pháp chiết (phễu chiết)"
+    ],
+    "hints": [
+      "Dùng phễu chiết để tháo lớp nước phía dưới ra trước."
+    ],
+    "solution": "Hai chất lỏng không tan vào nhau và tách lớp rõ rệt được tách bằng phương pháp <b>chiết</b>. Chọn <b>C</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c12",
+    "grade": "11",
+    "chapter": "Carboxylic acid & Phenol",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Cho các phát biểu sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(a)</strong> Dung dịch acetic acid có vị chua.</div><div class=\"stmt-item\"><strong>(b)</strong> Phân tử acrylic acid có hai liên kết π trong phân tử.</div><div class=\"stmt-item\"><strong>(c)</strong> Để phá bỏ lớp cặn trong ấm đun có thể dùng giấm ăn.</div><div class=\"stmt-item\"><strong>(d)</strong> Tất cả carboxylic acid no, đơn chức, mạch hở đều không làm mất màu dung dịch bromine.</div></div><p class=\"ask-box\">Số phát biểu đúng là:</p>",
+    "options": [
+      "2.",
+      "3.",
+      "4.",
+      "1."
+    ],
+    "answer": "B",
+    "traps": [
+      "Bẫy (d)! Formic acid (HCOOH) no, đơn chức, mạch hở nhưng vẫn làm mất màu dd Br<sub>2</sub>"
+    ],
+    "hints": [
+      "Acrylic acid = CH<sub>2</sub>=CH–COOH (1 π C=C + 1 π C=O = 2 π)."
+    ],
+    "solution": "(a) Đúng.<br/>(b) Đúng (CH<sub>2</sub>=CH–COOH có 2 liên kết π).<br/>(c) Đúng (giấm hòa tan cặn CaCO<sub>3</sub>).<br/>(d) Sai (vì HCOOH có nhóm –CHO nên làm mất màu dd Br<sub>2</sub>).<br/>Có <b>3</b> phát biểu đúng. Chọn <b>B</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c13",
+    "grade": "11",
+    "chapter": "Hợp chất Carbonyl",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Cho các sơ đồ phản ứng sau :\n(1) M + NaOH → X + Y\n(2) Q + NaOH → X + Z\n(3) Y + HCl → T + NaCl Biết M, Q đều là các hợp chất hữu cơ no, mạch hở, chỉ chứa nhóm chức ester (được tạo thành từ carboxylic acid và alcohol) và trong phân tử có số nguyên tử carbon bằng số nguyên tử oxygen; M và Z có cùng số nguyên tử carbon; MM < MQ < 175. Cho các phát biểu sau :\n(a) Nhiệt độ sôi của M thấp hơn nhiệt độ sôi của CH₃COOH. (b) Có duy nhất một công thức cấu tạo của Q thỏa mãn sơ đồ trên. (c) Hai chất M và T có công thức đơn giản nhất khác nhau. (d) Đốt cháy hoàn toàn Z, thu được Na₂CO₃, CO₂ và H₂O. (e) X là chất lỏng, giữa các phân tử của X có liên kết hydrogen. Số phát biểu đúng là :",
+    "options": [
+      "HCHO.",
+      "C<sub>2</sub>H<sub>5</sub>OH.",
+      "CH<sub>3</sub>OH.",
+      "CH<sub>3</sub>COOH."
+    ],
+    "answer": "A",
+    "traps": [
+      "Aldehyde không tạo liên kết hydrogen giữa các phân tử"
+    ],
+    "hints": [
+      "Ở điều kiện thường, HCHO là chất khí."
+    ],
+    "solution": "<b>HCHO</b> không có liên kết hydrogen giữa các phân tử và là chất khí ở điều kiện thường (t<sub>sôi</sub> = −19 °C), thấp nhất trong dãy. Chọn <b>A</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c14",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Chất nào sau đây thuộc loại hợp chất ester?",
+    "options": [
+      "HCOOH.",
+      "CH<sub>3</sub>OCH<sub>3</sub>.",
+      "CH<sub>3</sub>COOCH<sub>3</sub>.",
+      "CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>."
+    ],
+    "answer": "D",
+    "traps": [
+      "Đề PDF in trùng cả C (CH<sub>3</sub>COOCH<sub>3</sub>) và D (CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>) đều là ester — cả hai đều đúng về mặt hóa học!"
+    ],
+    "hints": [
+      "Ester có nhóm chức –COO– liên kết với gốc hydrocarbon."
+    ],
+    "solution": "Cả <b>CH<sub>3</sub>COOCH<sub>3</sub></b> (C) và <b>CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub></b> (D) đều là ester (lỗi in đề gốc). Ưu tiên ghi nhận <b>D</b> (hoặc C).",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c15",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho phản ứng:</p><div class=\"eq-box\">CH<sub>3</sub>COOH + C<sub>2</sub>H<sub>5</sub>OH ⇌ CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub>O</div><p class=\"ask-box\">Biểu thức tính hằng số cân bằng của phản ứng trên là:</p>",
+    "options": [
+      "K<sub>C</sub> = [CH<sub>3</sub>COOH][C<sub>2</sub>H<sub>5</sub>OH] / [H<sub>2</sub>O].",
+      "K<sub>C</sub> = [CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>][H<sub>2</sub>O] / ([CH<sub>3</sub>COOH][C<sub>2</sub>H<sub>5</sub>OH]).",
+      "K<sub>C</sub> = [CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>] / [CH<sub>3</sub>COOH].",
+      "K<sub>C</sub> = [CH<sub>3</sub>COOH] / ([CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>][H<sub>2</sub>SO<sub>4</sub>])."
+    ],
+    "answer": "B",
+    "traps": [
+      "Tích nồng độ sản phẩm chia tích nồng độ chất phản ứng"
+    ],
+    "hints": [
+      "Ở phản ứng trong dung môi không phải nước này, [H<sub>2</sub>O] được tính trong biểu thức K<sub>C</sub>."
+    ],
+    "solution": "K<sub>C</sub> = <b>[CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>][H<sub>2</sub>O] / ([CH<sub>3</sub>COOH][C<sub>2</sub>H<sub>5</sub>OH])</b>. Chọn <b>B</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Xà phòng hóa ester X thu được muối CH<sub>3</sub>COONa và alcohol CH<sub>3</sub>OH. Tên gọi của X là:",
+    "options": [
+      "methyl formate.",
+      "ethyl acetate.",
+      "methyl acetate.",
+      "ethyl formate."
+    ],
+    "answer": "C",
+    "traps": [
+      "Gọi tên gốc alcohol trước (methyl), gốc acid sau (acetate)"
+    ],
+    "hints": [
+      "X = CH<sub>3</sub>COOCH<sub>3</sub>."
+    ],
+    "solution": "Muối CH<sub>3</sub>COONa (gốc acetate) và alcohol CH<sub>3</sub>OH (gốc methyl) ⇒ X là CH<sub>3</sub>COOCH<sub>3</sub>: <b>methyl acetate</b>. Chọn <b>C</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c17",
+    "grade": "11",
+    "chapter": "Đại cương Hóa học hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "image": "images/lvt_p2_img3.webp",
+    "stem": "<p>Cho hình vẽ một số dụng cụ thí nghiệm và kí hiệu tương ứng như hình bên:</p><p class=\"ask-box\">Kí hiệu nào ứng với dụng cụ bình cầu?</p>",
+    "options": [
+      "(IV).",
+      "(III).",
+      "(I).",
+      "(II)."
+    ],
+    "answer": "C",
+    "traps": [
+      "(I) bình cầu; (II) phễu chiết; (III) bình tam giác; (IV) cốc thủy tinh"
+    ],
+    "hints": [
+      "Quan sát dụng cụ có đáy tròn hình cầu."
+    ],
+    "solution": "<b>(I)</b> là bình cầu, (II) là phễu chiết, (III) là bình tam giác, (IV) là cốc thủy tinh. Chọn <b>C</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p1c18",
+    "grade": "11",
+    "chapter": "Hợp chất Carbonyl",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "Phản ứng với thuốc thử Tollens (phản ứng tráng bạc) thể hiện tính chất của nhóm chức nào trong phân tử acetaldehyde (ethanal)?",
+    "options": [
+      "–CH<sub>3</sub>.",
+      "–OH.",
+      "–COOH.",
+      "–CHO."
+    ],
+    "answer": "D",
+    "traps": [
+      "Nhóm aldehyde –CHO đặc trưng cho phản ứng tráng bạc"
+    ],
+    "hints": [
+      "CH<sub>3</sub>CHO có chứa nhóm –CHO."
+    ],
+    "solution": "Phản ứng tráng bạc thể hiện tính chất đặc trưng của nhóm chức <b>–CHO</b>. Chọn <b>D</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p2c1",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "stem": "<p>Một nhóm học sinh nghiên cứu về phương pháp chuẩn độ acid–base và đưa ra giả thuyết: <em>“Có thể xác định được nồng độ NaOH và Na<sub>2</sub>CO<sub>3</sub> trong dung dịch hỗn hợp của chúng bằng phương pháp chuẩn độ acid–base với các chỉ thị phenolphthalein và methyl orange với sai số không vượt quá 5%”</em>. Nhóm học sinh tiến hành:</p><div class=\"step-card\"><strong>Bước 1:</strong> Lấy <strong>50,0 mL dung dịch chuẩn NaOH 1 M</strong> và <strong>10,00 mL dung dịch chuẩn Na<sub>2</sub>CO<sub>3</sub> 1 M</strong> cho vào bình định mức 500 mL, thêm tiếp nước cất đến vạch và lắc đều thu được dung dịch X.</div><div class=\"step-card\"><strong>Bước 2:</strong> Hút <strong>10,0 mL dung dịch X</strong> vào bình tam giác, thêm 10 mL nước cất và 3 giọt phenolphthalein. Dùng dung dịch chuẩn <strong>HCl 0,1 M</strong> chuẩn độ đến mất màu (CO<sub>3</sub><sup>2−</sup> chuyển hết sang HCO<sub>3</sub><sup>−</sup>), thể tích HCl tiêu tốn là <strong>V<sub>1</sub> mL</strong>. Thêm tiếp 2 giọt methyl orange 0,1% rồi tiếp tục chuẩn độ đến khi dung dịch chuyển từ vàng sang đỏ cam (HCO<sub>3</sub><sup>−</sup> chuyển hết thành CO<sub>2</sub>), tổng thể tích HCl tiêu tốn là <strong>V<sub>2</sub> mL</strong>. Lặp lại 3 lần thu được giá trị trung bình <strong>V<sub>1</sub> = 11,93 mL</strong> và <strong>V<sub>2</sub> = 13,97 mL</strong>.</div><p class=\"note-line\">Phenolphthalein: hồng khi pH &gt; 8,3; không màu khi pH &lt; 8,3. Methyl orange: vàng khi pH &gt; 4,4; đỏ/cam khi pH &lt; 4,4.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong phép chuẩn độ trên, xác định được nồng độ NaOH thấp hơn thực tế còn nồng độ Na<sub>2</sub>CO<sub>3</sub> cao hơn thực tế.",
+        "ans": true,
+        "trap": "C(NaOH) đo được = 0,0989 M &lt; 0,1000 M; C(Na<sub>2</sub>CO<sub>3</sub>) đo được = 0,0204 M &gt; 0,0200 M."
+      },
+      {
+        "label": "b",
+        "text": "Nếu cho HCl 0,1 M và methyl orange vào bình tam giác, dung dịch X vào burette rồi chuẩn độ ngược lại thì vẫn xác định chính xác nồng độ NaOH và Na<sub>2</sub>CO<sub>3</sub>.",
+        "ans": false,
+        "trap": "Nhỏ hỗn hợp base vào HCl dư không tách được hai nấc trung hòa CO<sub>3</sub><sup>2−</sup>."
+      },
+      {
+        "label": "c",
+        "text": "Nếu cho chỉ thị methyl orange cùng với phenolphthalein vào bình tam giác ngay từ đầu thì không ảnh hưởng đến độ chính xác của phép chuẩn độ.",
+        "ans": false,
+        "trap": "Hai chỉ thị trộn lẫn làm nhiễu màu chuyển tại điểm dừng thứ nhất (pH ~ 8,3)."
+      },
+      {
+        "label": "d",
+        "text": "Kết quả của thí nghiệm ủng hộ giả thuyết của nhóm học sinh.",
+        "ans": true,
+        "trap": "Sai số NaOH là −1,10%, sai số Na<sub>2</sub>CO<sub>3</sub> là +2,00%, đều không vượt quá 5%."
+      }
+    ],
+    "traps": [
+      "n(Na<sub>2</sub>CO<sub>3</sub>) = (V<sub>2</sub> − V<sub>1</sub>)·C<sub>HCl</sub>",
+      "n(NaOH) = (2V<sub>1</sub> − V<sub>2</sub>)·C<sub>HCl</sub>"
+    ],
+    "hints": [
+      "Trong 10 mL dd X chuẩn: C(NaOH) = 0,100 M; C(Na<sub>2</sub>CO<sub>3</sub>) = 0,020 M."
+    ],
+    "solution": "Trong 10 mL dung dịch X thực tế:<br/>• C(NaOH) = (50×1)/500 = 0,1000 M; C(Na<sub>2</sub>CO<sub>3</sub>) = (10×1)/500 = 0,0200 M.<br/>Từ số liệu chuẩn độ (V<sub>1</sub> = 11,93; V<sub>2</sub> = 13,97 mL):<br/>• C(Na<sub>2</sub>CO<sub>3</sub>) = (13,97 − 11,93)×0,1 / 10 = 0,0204 M (sai số +2,00%).<br/>• C(NaOH) = (2×11,93 − 13,97)×0,1 / 10 = 0,0989 M (sai số −1,10%).<br/><b>a) Đúng</b>; <b>b) Sai</b>; <b>c) Sai</b>; <b>d) Đúng</b> (cả 2 sai số đều &lt; 5%).",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p2c2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Ester X có công thức phân tử <strong>C<sub>4</sub>H<sub>8</sub>O<sub>2</sub></strong>, khi thủy phân trong dung dịch NaOH tạo ra sodium acetate và ethanol.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng thủy phân X trong môi trường acid là phản ứng thuận nghịch, còn phản ứng thủy phân X trong môi trường kiềm là phản ứng một chiều.",
+        "ans": true,
+        "trap": "Tính chất cơ bản của ester."
+      },
+      {
+        "label": "b",
+        "text": "X có tên gọi là ethyl acetate.",
+        "ans": true,
+        "trap": "CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>."
+      },
+      {
+        "label": "c",
+        "text": "Ở điều kiện thường, X là chất lỏng có mùi thơm, nhẹ hơn nước và tan ít trong nước.",
+        "ans": true,
+        "trap": "Đặc tính vật lý đặc trưng của ethyl acetate."
+      },
+      {
+        "label": "d",
+        "text": "Tỉ lệ khối lượng của C và H trong X là 1 : 2.",
+        "ans": false,
+        "trap": "Bẫy! Tỉ lệ SỐ NGUYÊN TỬ C:H mới là 1:2; còn tỉ lệ KHỐI LƯỢNG là 48 : 8 = 6 : 1."
+      }
+    ],
+    "traps": [
+      "Phân biệt tỉ lệ số mol và tỉ lệ khối lượng"
+    ],
+    "hints": [
+      "m(C) = 4×12 = 48; m(H) = 8×1 = 8."
+    ],
+    "solution": "X là CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> (ethyl acetate).<br/><b>a) Đúng</b>; <b>b) Đúng</b>; <b>c) Đúng</b>.<br/><b>d) Sai</b> (m<sub>C</sub> : m<sub>H</sub> = 48 : 8 = 6 : 1).",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p2c3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Thí nghiệm: Phản ứng ester hóa giữa acetic acid và ethyl alcohol.</p><div class=\"step-card\"><strong>Bước 1:</strong> Cho 1 mL cồn 96° vào ống nghiệm. Cho tiếp 1 mL acetic acid nguyên chất và 1–2 giọt H<sub>2</sub>SO<sub>4</sub> đặc, lắc đều, dùng bông sạch nút miệng ống nghiệm.</div><div class=\"step-card\"><strong>Bước 2:</strong> Đun cách thủy trong cốc thủy tinh ở <strong>65–70 °C</strong> trong <strong>5–7 phút</strong>.</div><div class=\"step-card\"><strong>Bước 3:</strong> Làm lạnh ống nghiệm rồi cho thêm 2 mL dung dịch NaCl bão hòa. Để yên ống nghiệm.</div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Mục đích chính của việc thêm dung dịch NaCl bão hòa là để tránh phân hủy sản phẩm.",
+        "ans": false,
+        "trap": "Thêm NaCl bão hòa để làm giảm độ tan và tăng tỷ trọng lớp nước, giúp ester tách lớp nổi lên trên rõ hơn."
+      },
+      {
+        "label": "b",
+        "text": "Sau bước 2, trong ống nghiệm vẫn còn C<sub>2</sub>H<sub>5</sub>OH và CH<sub>3</sub>COOH.",
+        "ans": true,
+        "trap": "Phản ứng ester hóa là phản ứng thuận nghịch nên luôn còn chất ban đầu."
+      },
+      {
+        "label": "c",
+        "text": "Sau bước 3, chất lỏng trong ống nghiệm tách thành hai lớp.",
+        "ans": true,
+        "trap": "Ester không tan, nhẹ hơn nước nên nổi ở lớp trên."
+      },
+      {
+        "label": "d",
+        "text": "H<sub>2</sub>SO<sub>4</sub> đặc có vai trò vừa làm chất xúc tác vừa làm chất hút nước làm tăng hiệu suất tạo sản phẩm.",
+        "ans": true,
+        "trap": "Hút nước kéo cân bằng dịch chuyển theo chiều thuận."
+      }
+    ],
+    "traps": [
+      "Vai trò của NaCl bão hòa: tăng khả năng tách lớp"
+    ],
+    "hints": [
+      "Nhớ bản chất thuận nghịch của phản ứng ester hóa."
+    ],
+    "solution": "<b>a) Sai</b> (để giảm độ tan của ester, giúp tách lớp rõ hơn).<br/><b>b) Đúng</b>; <b>c) Đúng</b>; <b>d) Đúng</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p2c4",
+    "grade": "11",
+    "chapter": "Hợp chất Carbonyl",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Có ba ống nghiệm chứa các dung dịch trong suốt: ống (1) chứa <strong>methyl alcohol</strong>, ống (2) chứa <strong>acetic acid</strong> và ống (3) chứa <strong>formaldehyde</strong>. Cho Cu(OH)<sub>2</sub>/OH<sup>−</sup> lần lượt vào các dung dịch trên và đun nóng:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Cả ba ống đều có phản ứng.",
+        "ans": false,
+        "trap": "Methyl alcohol (CH<sub>3</sub>OH) không phản ứng."
+      },
+      {
+        "label": "b",
+        "text": "Ống (2) và ống (3) có phản ứng, còn ống (1) thì không.",
+        "ans": true,
+        "trap": "Ống (2) hòa tan Cu(OH)<sub>2</sub> → xanh lam; ống (3) tạo Cu<sub>2</sub>O↓ đỏ gạch."
+      },
+      {
+        "label": "c",
+        "text": "Ống (1) và ống (3) có phản ứng, còn ống (2) thì không.",
+        "ans": false,
+        "trap": "Acid CH<sub>3</sub>COOH phản ứng với Cu(OH)<sub>2</sub>."
+      },
+      {
+        "label": "d",
+        "text": "Ba ống cho hiện tượng khác nhau nên có thể dùng Cu(OH)<sub>2</sub>/OH<sup>−</sup>, đun nóng để phân biệt dung dịch ba chất trên (bị mất nhãn).",
+        "ans": true,
+        "trap": "Ống (1) không hiện tượng; ống (2) dd xanh lam; ống (3) kết tủa đỏ gạch."
+      }
+    ],
+    "traps": [
+      "Phân biệt hiện tượng với Cu(OH)<sub>2</sub>/OH<sup>−</sup>"
+    ],
+    "hints": [
+      "CH<sub>3</sub>OH không phải polyalcohol có OH kề nhau."
+    ],
+    "solution": "<b>a) Sai</b>; <b>b) Đúng</b>; <b>c) Sai</b>; <b>d) Đúng</b> (3 hiện tượng hoàn toàn khác nhau).",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p3c2",
+    "grade": "11",
+    "chapter": "Carboxylic acid & Phenol",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "<p>Cho phương trình phản ứng của phenol với dung dịch nitric acid đặc (xúc tác H<sub>2</sub>SO<sub>4</sub> đặc):</p><div class=\"eq-box\">C<sub>6</sub>H<sub>5</sub>OH + 3HNO<sub>3</sub> ⟶ C<sub>6</sub>H<sub>2</sub>(OH)(NO<sub>2</sub>)<sub>3</sub>↓ (vàng) + 3H<sub>2</sub>O</div><p class=\"ask-box\">Khối lượng phân tử của 2,4,6-trinitrophenol (picric acid) bằng bao nhiêu?</p>",
+    "answer": "229",
+    "accept": [
+      "229"
+    ],
+    "placeholder": "Nhập số",
+    "traps": [
+      "CTPT của picric acid là C<sub>6</sub>H<sub>3</sub>N<sub>3</sub>O<sub>7</sub>"
+    ],
+    "hints": [
+      "M = 6×12 + 3×1 + 3×14 + 7×16."
+    ],
+    "solution": "C<sub>6</sub>H<sub>2</sub>(OH)(NO<sub>2</sub>)<sub>3</sub> = C<sub>6</sub>H<sub>3</sub>N<sub>3</sub>O<sub>7</sub> ⇒ M = 72 + 3 + 42 + 112 = <b>229</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p3c4",
+    "grade": "11",
+    "chapter": "Hợp chất Carbonyl",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các chất: ethylene, benzene, ethanol, acetaldehyde.</p><p class=\"ask-box\">Có bao nhiêu chất làm mất màu dung dịch bromine ở điều kiện thường?</p>",
+    "answer": "2",
+    "accept": [
+      "2"
+    ],
+    "placeholder": "Nhập số",
+    "traps": [
+      "Đừng quên acetaldehyde (bị Br<sub>2</sub> oxi hóa thành acetic acid)"
+    ],
+    "hints": [
+      "Ethylene (phản ứng cộng) và acetaldehyde (phản ứng oxi hóa)."
+    ],
+    "solution": "Có <b>2</b> chất làm mất màu dd Br<sub>2</sub> ở điều kiện thường: <b>ethylene</b> và <b>acetaldehyde</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p3c5",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "<p class=\"ask-box\">Từ 200 mL C<sub>2</sub>H<sub>5</sub>OH có thể pha chế được bao nhiêu mL dung dịch C<sub>2</sub>H<sub>5</sub>OH 80° (kết quả làm tròn đến hàng đơn vị)?</p>",
+    "answer": "250",
+    "accept": [
+      "250"
+    ],
+    "placeholder": "Nhập số",
+    "traps": [
+      "Độ cồn = (V<sub>nguyên chất</sub> / V<sub>dd</sub>) × 100°"
+    ],
+    "hints": [
+      "V<sub>dd</sub> = 200 / 0,80."
+    ],
+    "solution": "V<sub>dd</sub> = 200 / 0,80 = <b>250 mL</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  },
+  {
+    "id": "lvt_p3c6",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các phản ứng sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> CH<sub>4</sub> + Cl<sub>2</sub> ⟶ (askt) CH<sub>3</sub>Cl + HCl</div><div class=\"stmt-item\"><strong>(2)</strong> CH<sub>2</sub>=CH<sub>2</sub> + Br<sub>2</sub> ⟶ CH<sub>2</sub>Br–CH<sub>2</sub>Br</div><div class=\"stmt-item\"><strong>(3)</strong> nCH<sub>2</sub>=CH<sub>2</sub> ⟶ (t°, xt, p) (–CH<sub>2</sub>–CH<sub>2</sub>–)<sub>n</sub></div><div class=\"stmt-item\"><strong>(4)</strong> CH<sub>3</sub>–CH<sub>3</sub> ⟶ (t°, xt) CH<sub>2</sub>=CH<sub>2</sub> + H<sub>2</sub></div></div><p class=\"ask-box\">Sắp xếp số tương ứng của mỗi phản ứng theo thứ tự: <strong>phản ứng thế, phản ứng tách, phản ứng cộng, phản ứng trùng hợp</strong> (Ví dụ: 1234, 3214):</p>",
+    "answer": "1423",
+    "accept": [
+      "1423"
+    ],
+    "placeholder": "Ví dụ: 1423",
+    "traps": [
+      "Đọc kỹ thứ tự: thế (1) → tách (4) → cộng (2) → trùng hợp (3)"
+    ],
+    "hints": [
+      "Tách H<sub>2</sub> là (4); cộng Br<sub>2</sub> là (2)."
+    ],
+    "solution": "Thế: (1); Tách: (4); Cộng: (2); Trùng hợp: (3) ⇒ Đáp số: <b>1423</b>.",
+    "source": "THPT Lê Văn Thịnh – BN"
+  }
+]

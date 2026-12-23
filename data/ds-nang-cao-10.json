@@ -8,7 +8,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q1.webp",
-    "stem": "<p>Điểm đẳng điện (pI) của amino acid không có nhánh acid/base bằng trung bình cộng của hai giá trị pK<sub>a1</sub> và pK<sub>a2</sub>. Cho đường cong chuẩn độ của glycine như hình vẽ (pK<sub>a1</sub> = 2,34; pK<sub>a2</sub> = 9,6).</p>",
+    "stem": "Mỗi amino acid có một pH cụ thể mà tại đó nồng độ của dạng zwitterionic (phân tử chứa cả điện tích dương và điện tích âm, tổng điện tích hình thức của nó bằng không) đạt giá trị cực đại. Độ pH này được gọi là độ pH đẳng điện hoặc điểm đẳng điện, kí hiệu là pI. Đối với amino acid không có chuỗi bên có tính acid hoặc tính base, pI chỉ đơn giản là giá trị trung bình của hai giá trị pKa. Đối với các amino acid có chuỗi bên có tính acid hoặc tính base, pI là giá trị trung bình của hai giá trị pKa tương ứng với các nhóm tương tự. Một amino acid mang điện tích dương (dạng cation) trong dung dịch acid (pH thấp) và mang điện tích âm (dạng anion) trong dung dịch base (pH cao). Bằng cách thay đổi độ pH của dung dịch, chúng ta có thể kiểm soát điện tích trên phân tử. Khả năng kiểm soát điện tích của một amino acid này hữu ích để tách và xác định các amino acid bằng phương pháp điện di. Cho đồ thị biểu diễn đường cong chuẩn độ của glycine (hình bên).",
     "statements": [
       {
         "label": "a",
@@ -48,7 +48,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Chuẩn độ dung dịch KMnO<sub>4</sub> bằng 10,0 mL dung dịch chuẩn H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> 0,1 M (thêm 10,0 mL H<sub>2</sub>SO<sub>4</sub> 2 M, đun 70–80°C) theo sơ đồ: H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> + KMnO<sub>4</sub> + H<sub>2</sub>SO<sub>4</sub> → CO<sub>2</sub> + MnSO<sub>4</sub> + K<sub>2</sub>SO<sub>4</sub> + H<sub>2</sub>O (1). Thể tích KMnO<sub>4</sub> sau 3 lần chuẩn độ là 13,2; 13,3; 13,2 mL.</p>",
+    "stem": "Trong phòng thí nghiệm, để xác định nồng độ của một dung dịch KMnO₄ được pha sẵn, người ta sử dụng phương pháp chuẩn độ oxi hóa – khử với chất chuẩn là H2C2O4 0,1M. Phản ứng chuẩn độ diễn ra theo sơ đồ sau:\nH2C2O4 + KMnO₄ + H₂SO₄ → CO₂ + MnSO4 + K2SO4 + H₂O (1) Quy trình tiến hành chuẩn độ: Dùng pipette lấy 10,0 mL dung dịch H2C2O4 0,1 M cho vào bình tam giác, thêm khoảng 10,0 mL dung dịch H₂SO₄ 2M, đun nóng trên bếp điện đến 70 – 80°C (không đun sôi). Cho đầy dung dịch KMnO₄ cần xác định nồng độ (được pha sẵn) vào burete và điều chỉnh đến vạch số 0. Nhỏ từng giọt dung dịch KMnO₄ cần xác định ở trên vào bình tam giác đựng dung dịch H2C2O4 đã acid hóa, lắc đều dung dịch tới khi có màu hồng nhạt bền khoảng 20 giây. Đọc và ghi lại thể tích KMnO₄ trên burette.",
     "statements": [
       {
         "label": "a",
@@ -88,7 +88,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Stilbene (<b>S</b>) là hydrocarbon thơm có CTPT C<sub>14</sub>H<sub>12</sub>, phân tử có 2 vòng benzene không chung nguyên tử carbon. Khi tác dụng với bromine trong nước, S tạo được hợp chất dibromo.</p>",
+    "stem": "Stilbene (kí hiệu là S) là hydrocarbon thơm có công thức phân tử C14H12, phân tử có 2 vòng benzene không có chung các nguyên tử carbon. Khi tác dụng với bromine trong nước, S tạo được hợp chất dibromo. Mỗi phát biểu sau là đúng hay sai về stilbene?",
     "statements": [
       {
         "label": "a",
@@ -128,7 +128,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p><i>Bước 1:</i> Nạp đầy khí NH<sub>3</sub> vào bình thủy tinh, đậy nút có ống vuốt nhọn xuyên qua.<br><i>Bước 2:</i> Nhúng đầu ống vào chậu nước có pha vài giọt phenolphthalein.</p>",
+    "stem": "Tiến hành thí nghiệm theo các bước sau:\nBước 1: Nạp đầy khí ammonia vào bình thủy tinh trong suốt, đậy bình bằng nút cao su có ống thủy tinh vuốt nhọn xuyên qua.\nBước 2: Nhúng đầu ống thủy tinh vào một chậu thủy tinh chứa nước có pha thêm dung dịch phenolphtalein.",
     "statements": [
       {
         "label": "a",
@@ -168,7 +168,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Hợp chất hữu cơ <b>X</b> chứa 66,66% C; 11,11% H; còn lại là O. Trên phổ MS có peak [M<sup>+</sup>] ở m/z = 72; trên phổ IR có peak vùng 1670–1740 cm<sup>−1</sup>. X không tham gia phản ứng với thuốc thử Tollens.</p>",
+    "stem": "Hợp chất hữu cơ X là một dung môi phổ biến trong công nghiệp, dùng trong sản suất nhựa, hàng dệt,... Bằng phương pháp phân tích nguyên tố, người ta xác định được X chứa 66,66% C; 11,11% H; còn lại là O. Trên phổ MS của X, người ta thấy có peak ion phân tử [M+] có giá trị m/z bằng 72. Trên phổ IR của X có một peak trong vùng 1670 – 1740 cm-1. X không tham gia phản ứng với thuốc thử Tollens.",
     "statements": [
       {
         "label": "a",
@@ -250,7 +250,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q9.webp",
-    "stem": "<p>Cellulose là nguồn nguyên liệu dồi dào có thể thủy phân nhờ enzyme cellulase rồi lên men sản xuất ethanol (cấu trúc cellulose như hình vẽ).</p>",
+    "stem": "Ngô và mía là hai nguyên liệu chính được sử dụng trong sản xuất ethanol. Tuy nhiên, chúng là những loại cây lương thực quan trọng. Trong khi đó, cellulose – một nguồn nguyên liệu dồi dào và dễ tìm - cũng có thể dùng để sản xuất ethanol. Tuy giá thành sản xuất ethanol từ cellulose còn cao, do quá trình nuôi cấy nấm sản sinh enzyme cellulase để thuỷ phân cellulose thành glucose tốn kém nhiều năng lượng, nhưng đây vẫn là một hướng đi đầy hứa hẹn trong tương lai. Cấu trúc cellulose",
     "statements": [
       {
         "label": "a",
@@ -291,7 +291,7 @@
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q10.webp",
-    "stem": "<p>Pin nhiên liệu hydrogen hoạt động thông qua phản ứng giữa H<sub>2</sub> (ở anode) và O<sub>2</sub> (ở cathode, nhận electron kết hợp H<sup>+</sup> tạo nước) theo sơ đồ như hình vẽ.</p>",
+    "stem": "Pin nhiên liệu hydrogen là một nguồn sản xuất điện sạch với hiệu suất cao. Pin hoạt động thông qua phản ứng điện hoá giữa nhiên liệu là hydrogen và chất oxi hoá là oxygen. Khi pin hoạt động, hydrogen có vai trò tương tự như kim loại mạnh hơn trong pin Galvani; ở cathode, oxygen nhận electron và kết hợp với ion H+ để tạo thành nước. Dòng electron di chuyển qua mạch ngoài tạo ra dòng điện, cung cấp năng lượng cho các thiết bị hoặc động cơ.",
     "statements": [
       {
         "label": "a",
@@ -373,7 +373,7 @@
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q12.webp",
-    "stem": "<p>Hợp chất <b>E</b> (thành phần thuốc giảm đau) được điều chế từ alcohol <b>X</b> và carboxylic acid <b>Y</b> (tạp chức, chứa vòng benzene). Thành phần khối lượng của E: 63,16% C; 5,26% H; 31,58% O. Phổ MS của E như hình vẽ; phổ IR có các đỉnh C=O (1750–1735 cm<sup>−1</sup>), C–O (1300–1000 cm<sup>−1</sup>) và O–H (3650–3200 cm<sup>−1</sup>).</p>",
+    "stem": "Chất hữu cơ E được điều chế từ alcohol X và acid Y (phân tử Y chứa vòng benzene) được dùng trong thành phần của một số thuốc giảm đau, thuốc xoa bóp, cao dán dùng điều trị căng cơ, bong gân,. Thành phần phần trăm về khối lượng các nguyên tố trong phân tử E như sau: 63,16% C; 5,26% H và 31,58% O. Phổ IR của E ngoài vùng hấp thụ với peak đặc trưng của liên kết C=O (số sóng 1750 - 1735 cm-1), liên kết C-O (số sóng 1300 - 1000 cm-1) còn có vùng hấp thụ với peak đặc trưng của liên kết O-H (số sóng 3650 - 3200 cm-1). Từ phổ MS, xác định được phân tử khối của E là 152.",
     "statements": [
       {
         "label": "a",
@@ -414,7 +414,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q13.webp",
-    "stem": "<p>Cho 30 mL H<sub>2</sub>SO<sub>4</sub> đặc vào bình cầu 250 mL, làm lạnh trong nước đá rồi thêm từ từ 30 mL HNO<sub>3</sub> đặc, tiếp tục thêm 10 mL benzene, lắp sinh hàn hồi lưu và đun cách thủy 80°C trong 60 phút. Để nguội rồi đổ vào phễu chiết.</p>",
+    "stem": "Tiến hành thí nghiệm như sau:\nCho từ từ vào bình cầu dung tích 250 mL, thêm khoảng 30 mL H₂SO₄ đặc, làm lạnh trong chậu nước đá rồi thêm từ từ khoảng 30 mL HNO₃, sau đó thêm tiếp khoảng 10 mL benzene và lắp sinh hàn hồi lưu. Đun cách thuỷ hỗn hợp phản ứng trên bếp từ đến 80 0C trong khoảng 60 phút. Để nguội rồi cho hỗn hợp vào phễu chiết.",
     "statements": [
       {
         "label": "a",
@@ -454,7 +454,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Tái chế kim loại là công việc cần thiết giúp đảm bảo nguồn cung, tăng giá trị kinh tế và bảo vệ môi trường.</p>",
+    "stem": "Hiện nay, trữ lượng các mỏ quặng kim loại ngày càng cạn kiệt, trong khi nhu cầu sử dụng kim loại ngày càng tăng và lượng phế thải kim loại tạo ra ngày càng nhiều. Do đó, tái chế kim loại là công việc cần thiết, vừa đảm bảo nguồn cung, vừa gia tăng giá trị kinh tế, bảo vệ môi trường và thực hiện mục tiêu phát triển bền vững.",
     "statements": [
       {
         "label": "a",
@@ -494,7 +494,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Cho ba amino acid và giá trị điểm đẳng điện (pI) tương ứng: Valine (6,0); Glutamic acid (3,1); Lysine (9,7). Xét quá trình điện di của hỗn hợp ba amino acid này.</p>",
+    "stem": "Điểm đẳng điện (kí hiệu pI) là giá trị pH của dung dịch mà tại đó amino acid tồn tại ion lưỡng cực và tổng điện tích dương bằng tổng điện tích âm. Giá trị pH của dung dịch thay đổi làm cho amino acid tích điện khác nhau và có khả năng dịch chuyển về các hướng khác nhau dưới tác dụng của điện trường. Tính chất này được gọi là tính điện di của amino acid và có thể dùng để tách, tinh chế amino acid ra khỏi hỗn hợp của chúng. Trong quá trình điện di, ion sẽ di chuyển về phía điện cực trái dấu với ion đó. Cho ba amino acid gồm valine, glutamic acid, lysine có điểm đẳng điện như sau:\nAmino acid Valine Glutamic acid Lysine Điểm đẳng điện (pI) 6,0 3,1 9,7",
     "statements": [
       {
         "label": "a",
@@ -615,7 +615,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q24.webp",
-    "stem": "<p>Tiến hành mạ đồng cho một chiếc chìa khóa bằng hợp kim Fe–Zn: cho 200 mL dung dịch CuSO<sub>4</sub> 1 M vào cốc; nối lá đồng với cực dương và chiếc chìa khóa với cực âm của nguồn điện một chiều như hình vẽ.</p>",
+    "stem": "Một nhóm học sinh tiến hành mạ đồng (copper) cho 1 chiếc chìa khóa bằng hợp kim Fe-Zn, quá trình tiến hành được thực hiện như sau:\n- Cho vào cốc thủy tinh 200 mL dung dịch CuSO₄ 1M.\n- Nhúng 1 lá đồng vào dung dịch và nối với cực dương của nguồn điện 1 chiều.\n- Nhúng chìa khóa chìm trong dung dịch và nối với cực âm của nguồn điện.",
     "statements": [
       {
         "label": "a",
@@ -655,7 +655,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Một nhóm học sinh nấu rượu truyền thống từ gạo nếp để kiểm tra giả thuyết “sau khi thủy phân, lên men, chưng cất sẽ thu được rượu chỉ chứa C<sub>2</sub>H<sub>5</sub>OH và H<sub>2</sub>O”. Khi chưng cất thu rượu 30°, thấy chất lỏng chảy ra ban đầu rất nồng, sau nhạt dần và cuối cùng có vị chua.</p>",
+    "stem": "Một nhóm học sinh tiến hành dự án nấu rượu truyền thống bằng cách lên men tinh bột, nhằm kiểm tra giả thuyết “sau khi thủy phân, lên men, chưng cất sẽ thu được rượu chỉ chứa C₂H₅OH và H₂O”, sau đó đem bán lấy lấy kinh phí góp thực hiện chương trình “Xuân yêu thương”. Tinh bột từ gạo nếp sau khi nấu cơm, ủ lên men, thêm nước đủ ngày, sau đó chưng cất thu được rượu 300. Trong quá trình chưng cất, chất lỏng ban đầu thu được có vị rất nồng, sau đó nhạt dần và cuối cùng có vị chua.",
     "statements": [
       {
         "label": "a",
@@ -695,7 +695,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Điện phân dung dịch NaCl bão hòa (không màng ngăn) bằng hai điện cực than chì nối với acquy 12 V. Sau 30 phút, nhúng giấy quỳ tím vào dung dịch thấy quỳ tím mất màu thành trắng.</p>",
+    "stem": "Lấy hai điện cực bằng than chì nối với acquy có sức điện động 12V. Nhúng hai điện cực vào chậu thủy tinh chứa dung dịch NaCl bão hòa. Sau khoảng 30 phút điện phân, lấy một mẫu giấy quỳ tím nhúng vào dung dịch thu được thì thấy quỳ tím bị mất màu (thành màu trắng).",
     "statements": [
       {
         "label": "a",
@@ -735,7 +735,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Tinh luyện đồng bằng phương pháp điện phân dung dịch CuSO<sub>4</sub> với cực dương là tấm đồng thô (độ tinh khiết thấp) và cực âm là tấm đồng tinh khiết. Thế điện cực được kiểm soát sao cho tại anode chỉ oxi hóa Cu và các kim loại khử mạnh hơn Cu; tại cathode chỉ khử Cu<sup>2+</sup> và các ion oxi hóa mạnh hơn Cu<sup>2+</sup>.</p>",
+    "stem": "Đồng (Cu) có độ tinh khiết cao có khả năng dẫn điện tốt, bền về mặt hóa học nên được sử dụng rộng rãi trong các thiết bị điện tử. Đồng có độ tinh khiết cao có thể thu được từ đồng có độ tinh khiết thấp qua quá trình tinh luyện bằng phương pháp điện phân, trong đó:\n- Dung dịch chất điện li là dung dịch CuSO₄.\n- Cực dương làm bằng tấm đồng có độ tinh khiết thấp.\n- Cực âm làm bằng tấm đồng có độ tinh khiết cao. Hai điện cực của bình điện phân được áp đặt một thế điện cực sao cho tại cực dương chỉ xảy ra quá trình oxi hóa những chất có tính khử lớn hơn Cu hoặc Cu và cực âm chỉ xảy ra quá trình khử những chất có tính oxi hóa mạnh hơn Cu2+ hoặc Cu2+.",
     "statements": [
       {
         "label": "a",
@@ -816,7 +816,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Kiểm tra giả thuyết “khi nhúng lá đồng vào dung dịch AgNO<sub>3</sub>, lá đồng tan bớt, có kim loại bạc bám trên lá đồng”: cân lá đồng ban đầu nặng 5,24 gam; nhúng vào dung dịch AgNO<sub>3</sub> một thời gian, lấy ra làm khô cân lại nặng 5,39 gam.</p>",
+    "stem": "Trong phòng thí nghiệm, một nhóm học sinh tìm hiểu phản ứng giữa kim loại đồng (copper) và dung dịch silver nitrate (AgNO₃). Giả thuyết của nhóm học sinh là “khi nhúng lá đồng trong dung dịch silver nitrate, lá đồng tan bớt, có kim loại bạc (silver) bám trên lá đồng”. Để kiểm tra giả thuyết này, nhóm học sinh đã thực hiện thí nghiệm như sau:\n- Cân một lá đồng, xác định được khối lượng là đồng ban đầu là 5,24 gam.\n- Nhúng lá đồng vừa cân được vào dung dịch silver nitrate.\n- Sau một thời gian lấy lá đồng ra, làm khô, cân lại thấy khối lượng lá đồng là 5,39 gam.",
     "statements": [
       {
         "label": "a",
@@ -857,7 +857,7 @@
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q31.webp",
-    "stem": "<p>Melamine (công thức cấu tạo như hình vẽ) có hàm lượng nitrogen cao, trong công nghiệp được điều chế từ urea theo sơ đồ:<br>(1) (NH<sub>2</sub>)<sub>2</sub>CO → HCNO + NH<sub>3</sub><br>(2) 6HCNO → Melamine + 3CO<sub>2</sub></p>",
+    "stem": "Melamine là một hợp chất hữu cơ có hàm lượng nitrogen cao, chính vì vậy mà thường được nhà sản xuất thêm vào sữa để làm tăng hàm lượng protein biểu kiến trong sữa. Tuy nhiên, melamine xâm nhập vào cơ thể lâu ngày sẽ dẫn đến tác hại về sinh sản, sỏi bàng quang hoặc suy thận và sỏi thận, có thể gây ung thư bàng quang. Bộ Y tế đã ban hành Quyết định 38/2008/QĐ-BYT về việc quy định mức giới hạn tối đa nhiễm chéo melamine trong thực phẩm, theo đó lượng melamine có trong các chế phẩm sữa cho trẻ em dưới 36 tháng tuổi không vượt quá 1mg/kg thực phẩm (tương đương với 1 ppm) Trong công nghiệm, melamine được điều chế từ phân đạm urea như sau theo quy trình sau:\n(1) (NH2)2CO → HCNO + NH₃\n(2) 6HCNO → Melamine + 3CO2",
     "statements": [
       {
         "label": "a",
@@ -897,7 +897,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Thuốc Bordeaux (chứa CuSO<sub>4</sub>) được pha theo tỉ lệ 25 g / 8 L nước; mỗi ha cà chua cần phun 500 L dung dịch. Trong công nghiệp, CuSO<sub>4</sub> được điều chế theo 2 cách:<br>• Cách 1: 2Cu + O<sub>2</sub> + 2H<sub>2</sub>SO<sub>4</sub>(loãng) → 2CuSO<sub>4</sub> + 2H<sub>2</sub>O (1)<br>• Cách 2: Cu + 2H<sub>2</sub>SO<sub>4</sub>(đặc, nóng) → CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O (2)</p>",
+    "stem": "Copper(II) sulfate được dùng để diệt tảo, rong rêu trong nước bể bơi; dùng để pha chế thuốc Bordeaux (trừ bệnh mốc sương trên cây cà chua, khoai tây; bệnh thối thân trên cây ăn quả, cây công nghiệp), … Để diệt nấm trên cây cà chua, thuốc Bordeaux được pha với nước theo tỉ lệ 25g/8L nước. Trung bình mỗi ha cây cà chua cần phun khoảng 500 L dung dịch thuốc Bordeaux. Trong công nghiệp, copper(II) sulfate thường được sản xuất bằng 2 cách:\n- Cách 1: Ngâm đồng phế liệu trong dung dịch sulfuric acid loãng và sục không khí:\n2Cu + O₂ + 2H2SO4(loãng) ⎯t⎯0→2CuSO4 + 2H2O (1)\n- Cách 2: Cho đồng phế liệu tác dụng với sulfuric acid đặc, nóng:\nCu + 2H2SO4(đặc) ⎯t⎯0→CuSO₄ + SO₂↑ + 2H2O (2)",
     "statements": [
       {
         "label": "a",
@@ -938,7 +938,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q33.webp",
-    "stem": "<p>Acquy chì gồm cực dương PbO<sub>2</sub> và cực âm Pb nhúng trong dung dịch H<sub>2</sub>SO<sub>4</sub> 28% (như hình vẽ).<br>• Khi xả điện: Pb(s) + PbO<sub>2</sub>(s) + 2H<sub>2</sub>SO<sub>4</sub>(aq) → 2PbSO<sub>4</sub>(s) + 2H<sub>2</sub>O(l)<br>• Khi nạp điện: 2PbSO<sub>4</sub>(s) + 2H<sub>2</sub>O(l) → Pb(s) + PbO<sub>2</sub>(s) + 2H<sub>2</sub>SO<sub>4</sub>(aq)</p>",
+    "stem": "Acquy chì có cấu tạo như hình vẽ dưới đây:\nCực dương là thanh than chì (C) được phủ PbO2 và cực âm là tấm chì (Pb), cùng nhúng vào dung dịch H₂SO₄ nồng độ 28%. Quá trình phóng điện (xả điện) : diễn ra nếu giữa hai cực ắc quy có một thiết bị tiêu thụ điện năng, khi này quá trình phản ứng hóa học xảy ra như sau:\nPb(s) + PbO2(s) + 2H2SO4 (aq) → 2PbSO4(s) + 2H2O(l)\n- Quá trình này sẽ kết thúc khi PbO2 ở cực dương và Pb ở cực âm chuyển hoàn toàn thành PbSO4. Biết rằng PbSO4 sinh ra từ điện cực nào đều bám hết vào điện cực đó. Quá trình nạp điện cho bình ắc quy. Xảy ra quá trình sau\n- 2PbSO4 (s) + 2H2O (l) → Pb(s) + PbO2(s) + 2H2SO4 (aq)\n- Khi quá trình nạp kết thúc thì ắc quy trở lại trạng thái ban đầu.",
     "statements": [
       {
         "label": "a",
@@ -978,7 +978,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Chất hữu cơ <b>E</b> (thành phần cao dán giảm đau, M = 152, chứa 63,16% C; 5,26% H; 31,58% O) được điều chế từ alcohol <b>X</b> và acid <b>Y</b> (chứa vòng benzene). Phổ IR của E có đỉnh C=O (1750–1735 cm<sup>−1</sup>), C–O (1300–1000 cm<sup>−1</sup>) và O–H (3650–3200 cm<sup>−1</sup>).</p>",
+    "stem": "Thuốc mỡ xoa bóp Salymet hỗ trợ điều trị các triệu chứng như nhức mỏi do vận động, sưng đau, tê thấp. Thành phần trong Salymet có chứa một hợp chất hữu cơ X. Bằng phương pháp phân tích nguyên tố, xác định được thành phần các nguyên tố của hợp chất X chứa 63,16% carbon, 5,26% hydrogen về khối lượng, còn lại là ôxygen. Phổ IR của X ngoài vùng hấp thụ với peak đặc trưng của liên kết C=O (số sóng 1750 - 1735 cm-1), liên kết C-O (số sóng 1300 - 1000 cm-1) còn có peak đặc trưng của liên kết O-H (số sóng 3600 - 3200 cm-1). Dựa vào phổ khối (MS), xác định được phân tử khối của X là 152 amu. Hợp chất X được điều chế bằng phản ứng giữa một alcohol Y và một hợp chất hữu cơ Z. (biết rằng Z là hợp chất tạp chức có chứa vòng benzene). Có các phát biểu sau:",
     "statements": [
       {
         "label": "a",
@@ -1018,7 +1018,7 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Xác định độ tinh khiết muối Mohr (NH<sub>4</sub>)<sub>2</sub>Fe(SO<sub>4</sub>)<sub>2</sub>·6H<sub>2</sub>O (M = 392): cân 7,237 gam muối pha thành 100 mL dung dịch X. Lấy 10 mL dung dịch X + 10 mL H<sub>2</sub>SO<sub>4</sub> 10% rồi chuẩn độ bằng KMnO<sub>4</sub> 0,023 M (3 lần hết <b>16,0; 16,1; 16,0 mL</b>).</p>",
+    "stem": "Muối Mohr có công thức (NH₄)2Fe(SO₄)2.6H2O. Để xác định độ tinh khiết của một loại muối Mohr (cho rằng trong muối Mohr chỉ có muối kép ngậm nước nêu trên và tạp chất trơ), một học sinh tiến hành các thí nghiệm sau: Cân chính xác 7,237 gam muối Mohr, pha thành 100 mL dung dịch X. Lấy chính xác 10 mL dung dịch X, thêm 10 mL dung dịch H₂SO₄ 10%, được dung dịch Y. Chuẩn độ dung dịch Y bằng dung dịch chuẩn KMnO₄ 0,023M. Thực hiện chuẩn độ 3 lần. Kết quả đạt được như sau:\nLần chuẩn độ 1 2 3 Thể tích dung dịch KMnO₄ (mL) 16,0 16,1 16,0",
     "statements": [
       {
         "label": "a",
@@ -1059,7 +1059,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q36.webp",
-    "stem": "<p>Mô hình thiết bị điện phân dung dịch NaCl có màng ngăn như hình vẽ (dung dịch NaCl cấp vào ngăn anode có mức cao hơn ngăn cathode để ngăn NaOH chảy ngược sang anode).</p>",
+    "stem": "Chlorine và sodium hydroxide là hoá chất được sử dụng để sản xuất nhiều chất trung gian trong các ngành công nghiệp hoá học (polymer, bột giấy, giấy), dược phẩm, thuốc bảo vệ thực vật, sản xuất xà phòng, luyện kim,…. Công nghệ sử dụng phổ biến để điều chế Cl₂ và NaOH là điện phân dung dịch NaCl có màng ngăn. Mô hình thiết bị điện phân được thể hiện trong hình sau:\nDung dịch NaCl được đưa vào từ anode và được duy trì ở mức cao hơn bên cathode giúp chất lỏng chảy từ trái sang phải, ngăn không cho dung dịch NaOH chảy sang ngăn anode.",
     "statements": [
       {
         "label": "a",
@@ -1139,7 +1139,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p><i>Bước 1:</i> Rót 20 mL nước + vài giọt phenolphthalein vào 3 cốc.<br><i>Bước 2:</i> Cho vào cốc 1 mẩu Na; cốc 2 mẩu Mg; cốc 3 mẩu Al vừa cạo sạch lớp oxide.<br><i>Bước 3:</i> Đun nóng nhẹ cốc 2 và cốc 3.</p>",
+    "stem": "Thực hiện thí nghiệm sau:\nBước 1: Rót vào cốc thuỷ tinh thứ nhất, cốc thuỷ tinh thứ hai và thứ ba khoảng 20 mL nước (khoảng 1/2 cốc), thêm vài giọt dung dịch phenolphtalein vào mỗi cốc và đặt lên giá đỡ.\nBước 2: Bỏ vào cốc thuỷ tinh thứ nhất một mẫu sodium (Na) nhỏ bằng hạt gạo; cốc thuỷ tinh thứ hai một mẩu kim loại magnesium (Mg) và cốc thuỷ tinh thứ ba một mẩu kim loại aluminium (Al) vừa cạo sạch lớp vỏ oxide.\nBước 3: Đun nóng nhẹ cốc thuỷ tinh thứ hai và thứ ba.",
     "statements": [
       {
         "label": "a",
@@ -1180,7 +1180,7 @@
     "category": "vdc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
     "image": "images/ds10_q40.webp",
-    "stem": "<p>Cao su lưu hóa được tạo thành khi cho cao su thiên nhiên tác dụng với sulfur, tạo các cầu disulfide (−S−S−) giữa các mạch polyisoprene như hình vẽ. Một mẫu cao su lưu hóa chứa khoảng 2,0% sulfur về khối lượng.</p>",
+    "stem": "Cao su thiên nhiên không dẫn điện, không thấm nước và khí, có tính đàn hồi tốt. Tuy nhiên, cao su thiên nhiên dễ bị lão hoá dưới tác động của không khí, ánh sáng, nhiệt. Ngoài ra, tính đàn hồi của cao su chỉ tồn tại trong một khoảng nhiệt độ hẹp. Cao su lưu hóa (loại cao su được tạo thành khi cho cao su thiên nhiên tác dụng với sulfur) có khoảng 2,0% sulfur về khối lượng.",
     "statements": [
       {
         "label": "a",

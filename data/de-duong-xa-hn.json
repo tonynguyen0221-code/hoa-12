@@ -1,1 +1,658 @@
-[{"id":"dx_p1c4","grade":"10","chapter":"Nhiệt hóa học – Bình gas","type":"mcq","level":"Cơ bản","category":"calc","stem":"<p>Phản ứng đốt cháy methane có trong khí thiên nhiên tỏa ra một nhiệt lượng lớn. Cho nhiệt tạo thành chuẩn của các chất:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>CH<sub>4</sub>(g)</th><th>O<sub>2</sub>(g)</th><th>CO<sub>2</sub>(g)</th><th>H<sub>2</sub>O(g)</th></tr></thead><tbody><tr><td><strong>Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol)</strong></td><td>−74,9</td><td>0</td><td>−393,5</td><td>−241,8</td></tr></tbody></table></div><p>Nhiệt lượng tỏa ra khi đốt cháy <strong>1,5 kg methane</strong> tương đương điện năng của <em>k</em> số điện (1 số điện = 3600 kJ).</p><p class=\"ask-box\">Giá trị của <em>k</em> là bao nhiêu (làm tròn kết quả đến hàng đơn vị)?</p>","options":["A. 18","B. 20","C. 21","D. 23"],"answer":"C","hints":["Δ<sub>r</sub>H = −393,5 + 2(−241,8) − (−74,9) = −802,2 kJ/mol."],"solution":"Δ<sub>r</sub>H = −802,2 kJ/mol; n(CH<sub>4</sub>) = 1500/16 = 93,75 mol.<br/>k = (93,75 × 802,2) / 3600 = 20,89 ≈ <b>21 (C)</b>.","source":"Dương Xá – HN"},{"id":"dx_p3c2","grade":"12","chapter":"Carbohydrate","type":"sa","level":"Vận dụng","category":"calc","stem":"<p>Xăng sinh học (biogasoline) là hỗn hợp xăng thông thường và cồn sinh học (bioethanol). Bioethanol là ethanol được sản xuất bằng phương pháp sinh hóa thông qua sự lên men các sản phẩm hữu cơ như tinh bột, cellulose. Giả thiết quá trình sản xuất bioethanol từ cellulose gồm hai giai đoạn với hiệu suất như sau:</p><div class=\"step-flow\"><span class=\"step-pill\">Cellulose</span><span>→ (H = 69%, H<sup>+</sup>/enzyme)</span><span class=\"step-pill\">Glucose</span><span>→ (H = 55%, enzyme)</span><span class=\"step-pill\">Ethanol (D = 0,79 kg/L)</span></div><p>Từ <strong>1 tấn bã mía</strong> (chứa <strong>46% cellulose</strong>) sản xuất được <em>V</em> m<sup>3</sup> xăng E5 (chứa <strong>5% ethanol</strong> về thể tích).</p><p class=\"ask-box\">Giá trị của <em>V</em> bằng bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).</p>","answer":"2,51","tolerance":0.03,"unit":"m³","hints":["m(ethanol) = (1000 × 0,46 / 162) × 2 × 46 × 0,69 × 0,55."],"solution":"m<sub>et</sub> = 99,16 kg ⇒ V<sub>et</sub> = 99,16 / 0,79 = 125,52 L.<br/>V<sub>E5</sub> = 125,52 / 0,05 = 2510,4 L = <b>2,51 m<sup>3</sup></b>.","source":"Dương Xá – HN"},{"id":"dx_p3c4","grade":"12","chapter":"Hữu cơ & Chuẩn độ","type":"sa","level":"VDC","category":"vdc","stem":"<p>Một mẫu hơi thở của người bị nghi vấn có sử dụng cồn khi tham gia giao thông có thể tích <strong>52,5 mL</strong> được thổi vào thiết bị Breathalyzer chứa <strong>3 mL dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></strong> nồng độ <strong>0,042 mg/mL</strong> trong môi trường acid H<sub>2</sub>SO<sub>4</sub> 30% và nồng độ Ag<sup>+</sup> ổn định 0,25 mg/mL (chất xúc tác).</p><p>Biết rằng phản ứng xảy ra hoàn toàn, C<sub>2</sub>H<sub>5</sub>OH bị oxi hóa thành CH<sub>3</sub>COOH và toàn bộ dung dịch màu da cam của K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> chuyển thành màu xanh lá cây của Cr<sup>3+</sup>.</p><p class=\"ask-box\">Số mg ethanol / lít khí thở của người đó là bao nhiêu? (Kết quả làm tròn đến hàng phần nghìn)</p>","answer":"0,563","tolerance":0.005,"unit":"mg/L","traps":["3 C2H5OH : 2 K2Cr2O7","52,5 mL = 0,0525 L"],"hints":["n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 0,126 / 294 mmol ⇒ n(ethanol) = 1,5 × n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>)."],"solution":"n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 0,126 / 294 = 4,2857×10<sup>−4</sup> mmol.<br/>m(ethanol) = 4,2857×10<sup>−4</sup> × 1,5 × 46 = 0,02957 mg.<br/>C = 0,02957 / 0,0525 = <b>0,563 mg/L</b>.","source":"Dương Xá – HN"},{"id":"dx_p3c5","grade":"11","chapter":"Cân bằng & Quy trình Haber","type":"sa","level":"VDC","category":"vdc","stem":"<p>Một nhà máy sản xuất urea sử dụng quy trình Haber-Bosch để sản xuất ammonia. Giai đoạn sản xuất khí hydrogen bằng phản ứng của khí methane và hơi nước được thực hiện theo phương trình hóa học (1) như sau:</p><div class=\"eq-box\">(1) CH<sub>4</sub>(g) + H<sub>2</sub>O(g) → CO(g) + 3H<sub>2</sub>(g)</div><p>Phản ứng (1) là phản ứng thu nhiệt mạnh. Lượng nhiệt này được cung cấp từ quá trình đốt cháy hoàn toàn khí methane theo phương trình hóa học (2):</p><div class=\"eq-box\">(2) CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g)</div><p>Xét các phản ứng ở điều kiện chuẩn và hiệu suất chuyển hóa của methane ở phản ứng (1) là <strong>95%</strong>. Biết <strong>90%</strong> lượng nhiệt tỏa ra từ phản ứng (2) được cung cấp cho phản ứng (1) và các giá trị nhiệt tạo thành (Δ<sub>f</sub>H°<sub>298</sub>) của các chất ở điều kiện chuẩn được cho trong bảng dưới đây:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>CH<sub>4</sub>(g)</th><th>CO<sub>2</sub>(g)</th><th>CO(g)</th><th>H<sub>2</sub>O(g)</th></tr></thead><tbody><tr><td><strong>Δ<sub>f</sub>H°<sub>298</sub> (kJ·mol<sup>−1</sup>)</strong></td><td>−74,6</td><td>−393,5</td><td>−110,5</td><td>−241,8</td></tr></tbody></table></div><p class=\"ask-box\">Để sản xuất 1,0 tấn H<sub>2</sub>(g) trong giai đoạn trên cần dùng tổng bao nhiêu tấn CH<sub>4</sub>(g)? (Làm tròn kết quả đến hàng phần mười).</p>","answer":"3,6","tolerance":0.1,"unit":"tấn","traps":["H(1) = 95% nhưng nhiệt chỉ tính cho phần phản ứng thực tế","90% nhiệt từ (2)"],"hints":["ΔH<sub>1</sub> = +205,9 kJ; ΔH<sub>2</sub> = −802,5 kJ."],"solution":"n(H<sub>2</sub>) = 5×10<sup>5</sup> mol ⇒ n(CH<sub>4</sub>)<sub>1 pư</sub> = 1,6667×10<sup>5</sup> mol ⇒ n(CH<sub>4</sub>)<sub>1 đầu</sub> = 1,6667×10<sup>5</sup>/0,95 = 1,7544×10<sup>5</sup> mol.<br/>n(CH<sub>4</sub>)<sub>2</sub> = (1,6667×10<sup>5</sup> × 205,9) / (0,9 × 802,5) = 0,4752×10<sup>5</sup> mol.<br/>m<sub>CH4</sub> = 2,2296×10<sup>5</sup> × 16 / 10<sup>6</sup> = <b>3,6 tấn</b>.","source":"Dương Xá – HN"},{"id":"dx_p3c6","grade":"12","chapter":"Amino acid & Kết tinh","type":"sa","level":"Vận dụng","category":"vdc","stem":"<p>Cho <strong>5 gam</strong> muối Fe(NO<sub>3</sub>)<sub>3</sub> khan vào <strong>182,5 gam</strong> dung dịch Fe(NO<sub>3</sub>)<sub>3</sub> bão hòa ở <strong>20 °C</strong> rồi đun nóng cho đến khi toàn bộ muối được hòa tan hoàn toàn. Sau đó làm nguội dung dịch tạo thành về 20 °C.</p><p>Biết độ tan của Fe(NO<sub>3</sub>)<sub>3</sub> ở 20 °C là <strong>82,5 gam</strong>. Khối lượng muối Fe(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O kết tinh được là <em>x</em> gam.</p><p class=\"ask-box\">Giá trị của <em>x</em> bằng bao nhiêu? (Kết quả làm tròn đến hàng phần mười)</p>","answer":"18,6","tolerance":0.2,"unit":"g","hints":["182,5 g dd bão hòa gồm 82,5 g muối và 100 g H<sub>2</sub>O. Tổng muối = 87,5 g."],"solution":"Gọi n(Fe(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O) = x mol.<br/>(87,5 − 242x) / (100 − 162x) = 0,825 ⇒ x = 0,04615 mol.<br/>m = 0,04615 × 404 = <b>18,6 g</b>.","source":"Dương Xá – HN"},{"id":"dx_p1c1","grade":"11","chapter":"Carboxylic acid & Ester","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"Phương pháp nào sau đây được dùng để sản xuất giấm ăn?","options":["A. 2CH3CHO + O2 → 2CH3COOH","B. CH3COOCH3 + H2O → CH3COOH + CH3OH","C. C2H2 + H2O → CH3COOH + CH3OH","D. C2H5OH + O2 (enzyme) → CH3COOH + H2O"],"answer":"D","hints":["Lên men giấm từ dung dịch ethanol loãng nhờ vi khuẩn giấm (enzyme)."],"solution":"Sản xuất giấm ăn bằng phương pháp lên men: <strong>C<sub>2</sub>H<sub>5</sub>OH + O<sub>2</sub> → CH<sub>3</sub>COOH + H<sub>2</sub>O</strong> (D)."},{"id":"dx_p1c2","grade":"11","chapter":"Hydrocarbon & Nhiên liệu","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"Công thức chung của dãy đồng đẳng alkyne là:","options":["A. CnH2n (n ≥ 2)","B. CnH2n+1 (n ≥ 1)","C. CnH2n+2 (n ≥ 1)","D. CnH2n−2 (n ≥ 2)"],"answer":"D","hints":["Alkyne có 1 liên kết ba (k = 2)."],"solution":"Công thức chung alkyne: <strong>C<sub>n</sub>H<sub>2n−2</sub> (n ≥ 2)</strong> (D)."},{"id":"dx_p1c3","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"Nguyên liệu nào sau đây dùng để điều chế chất giặt rửa tổng hợp?","options":["A. Mật ong","B. Mỡ động vật","C. Dầu mỏ","D. Tinh bột"],"answer":"C","hints":["Xà phòng làm từ dầu/mỡ tự nhiên; chất giặt rửa tổng hợp làm từ dầu mỏ."],"solution":"Chất giặt rửa tổng hợp được sản xuất từ <strong>dầu mỏ</strong> (C)."},{"id":"dx_p1c5","grade":"11","chapter":"Carbonyl & Carboxylic acid","type":"mcq","level":"Vận dụng","category":"theory","source":"Dương Xá – HN","stem":"<p>Cho các phát biểu sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(a)</strong> Aldehyde vừa có tính oxi hóa vừa có tính khử.</div><div class=\"stmt-item\"><strong>(b)</strong> Phenol tham gia phản ứng thế bromine khó hơn benzene.</div><div class=\"stmt-item\"><strong>(c)</strong> Aldehyde tác dụng với H<sub>2</sub> (dư) có xúc tác Ni đun nóng, thu được alcohol bậc một.</div><div class=\"stmt-item\"><strong>(d)</strong> Dung dịch acetic acid tác dụng được với Cu(OH)<sub>2</sub>.</div><div class=\"stmt-item\"><strong>(e)</strong> Dung dịch phenol trong nước làm quỳ tím hóa đỏ.</div></div><p class=\"ask-box\">Số phát biểu đúng là:</p>","options":["A. 5","B. 4","C. 3","D. 2"],"answer":"C","hints":["(b) Phenol thế Br<sub>2</sub> dễ hơn benzene; (e) Phenol tính acid rất yếu, không làm đổi màu quỳ."],"solution":"Có <strong>3</strong> phát biểu đúng: <strong>(a), (c), (d)</strong> (C)."},{"id":"dx_p1c6","grade":"11","chapter":"Carbonyl & Carboxylic acid","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"<p>Trong hóa học, phản ứng iodoform (phản ứng với I<sub>2</sub> dư trong môi trường kiềm tạo thành CHI<sub>3</sub> kết tủa màu vàng) được sử dụng phổ biến để phát hiện các nhóm CH<sub>3</sub>CO−.</p><p class=\"ask-box\">Chất nào sau đây có phản ứng iodoform?</p>","options":["A. CH3CH2CHO","B. CH3COOH","C. CH3COCH3","D. C2H5OCH3"],"answer":"C","hints":["Cần có nhóm CH<sub>3</sub>CO– hoặc CH<sub>3</sub>CH(OH)–."],"solution":"<strong>CH<sub>3</sub>COCH<sub>3</sub></strong> (acetone) có nhóm CH<sub>3</sub>CO– nên tạo CHI<sub>3</sub> vàng (C)."},{"id":"dx_p1c7","grade":"11","chapter":"Hydrocarbon & Nhiên liệu","type":"mcq","level":"Vận dụng","category":"theory","source":"Dương Xá – HN","image":"images/dx_p1c7_1.webp","stem":"<p>Phương trình hóa học của phản ứng monobromo hóa benzene và giai đoạn tạo thành sản phẩm trong cơ chế của phản ứng trên được cho như hình bên:</p><p class=\"ask-box\">Nhận định nào sau đây là đúng?</p>","options":["A. Thuộc loại phản ứng cộng","B. Giai đoạn tách H<sup>+</sup> tái tạo lại xúc tác FeBr<sub>3</sub>","C. Dẫn xuất bromobenzene dễ tan trong nước","D. Giai đoạn cuối tạo liên kết σ mới với vòng"],"answer":"B","hints":["Phản ứng thế electrophin (S<sub>E</sub>Ar) tái tạo xúc tác FeBr<sub>3</sub> ở giai đoạn tách H<sup>+</sup>."],"solution":"Phản ứng là thế; giai đoạn tách H<sup>+</sup> bởi [FeBr<sub>4</sub>]<sup>−</sup> tạo HBr và tái tạo xúc tác FeBr<sub>3</sub> (<strong>B</strong>)."},{"id":"dx_p1c8","grade":"11","chapter":"Alcohol & Phenol","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"Glycerol có công thức là:","options":["A. C2H5OH","B. C2H4(OH)2","C. C3H5(OH)3","D. CH3OH"],"answer":"C","hints":["Alcohol no, 3 chức, 3 carbon."],"solution":"Glycerol là <strong>C<sub>3</sub>H<sub>5</sub>(OH)<sub>3</sub></strong> (C)."},{"id":"dx_p1c9","grade":"11","chapter":"Hydrocarbon & Nhiên liệu","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"LPG (Liquefied Petroleum Gas) thương phẩm chứa chất nào sau đây?","options":["A. Methane và ethane","B. Propane và butane","C. Heptane và octane","D. Heptane và isooctane"],"answer":"B","hints":["Khí dầu mỏ hóa lỏng đóng bình gas gia đình."],"solution":"LPG gồm chủ yếu <strong>propane và butane</strong> (B)."},{"id":"dx_p1c10","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","image":"images/dx_p2c10.webp","stem":"<p>Một thí nghiệm được mô tả như hình sau đây.</p><p class=\"ask-box\">Chất lỏng thu được ở ống nghiệm B có mùi táo, có tên gọi là:</p>","options":["A. ethyl formate","B. methyl propionate","C. ethyl propionate","D. propyl formate"],"answer":"B","hints":["Trong ống nghiệm A là CH<sub>3</sub>OH + CH<sub>3</sub>CH<sub>2</sub>COOH."],"solution":"CH<sub>3</sub>CH<sub>2</sub>COOH + CH<sub>3</sub>OH → CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> (<strong>methyl propionate</strong>) (B)."},{"id":"dx_p1c11","grade":"12","chapter":"Carbohydrate","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"Carbohydrate nào sau đây thuộc loại polysaccharide?","options":["A. Glucose","B. Fructose","C. Saccharose","D. Tinh bột"],"answer":"D","hints":["Monosaccharide: glucose, fructose; disaccharide: saccharose; polysaccharide: tinh bột, cellulose."],"solution":"<strong>Tinh bột</strong> là polysaccharide (D)."},{"id":"dx_p1c12","grade":"11","chapter":"Dẫn xuất halogen","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"<p>Từ giữa thế kỷ 18, chloroform chủ yếu sử dụng làm chất gây mê. Hơi chloroform ảnh hưởng đến hệ thần kinh trung ương của người bệnh, gây ra chóng mặt, mỏi mệt và ngất, cho phép bác sĩ phẫu thuật.</p><p class=\"ask-box\">Công thức phân tử chloroform là:</p>","options":["A. CH2Cl2","B. CH3Cl","C. CHCl3","D. CCl4"],"answer":"C","hints":["Trichloromethane."],"solution":"Chloroform là <strong>CHCl<sub>3</sub></strong> (C)."},{"id":"dx_p1c13","grade":"11","chapter":"Đại cương hữu cơ","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"<p>Chè xanh chứa nhiều hợp chất hữu cơ tốt cho cơ thể như catechin, caffeine, vitamine,…</p><p class=\"ask-box\">Quá trình hãm chè xanh nhằm làm cho các hợp chất trong lá chè tan vào nước nóng dựa trên phương pháp nào?</p>","options":["A. Ngâm chiết","B. Kết tinh","C. Chưng cất","D. Sắc kí"],"answer":"A","hints":["Dùng dung môi lỏng (nước nóng) hòa tan chất tan từ chất rắn (lá chè)."],"solution":"Đây là phương pháp <strong>ngâm chiết (chiết lỏng – rắn)</strong> (A)."},{"id":"dx_p1c14","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","image":"images/dx_p2c14.webp","stem":"<p>Cho ester X có công thức như hình bên.</p><p class=\"ask-box\">Nhận định nào sau đây không đúng?</p>","options":["A. X là methyl propionate","B. X bị thủy phân trong acid hoặc base","C. X tạo từ acetic acid và methyl alcohol","D. CTPT của X là C4H8O2"],"answer":"C","hints":["Gốc acyl có 3 C (CH<sub>3</sub>CH<sub>2</sub>CO–)."],"solution":"X là CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> tạo từ <strong>propionic acid</strong> và methanol, không phải acetic acid ⇒ <strong>C</strong> không đúng."},{"id":"dx_p1c15","grade":"11","chapter":"Nitrogen – Sulfur","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"<p>Mưa acid là hiện tượng nước mưa có pH thấp hơn 5,6 (giá trị pH của khí carbon dioxide bão hòa trong nước).</p><p class=\"ask-box\">Hai tác nhân chính gây mưa acid là:</p>","options":["A. SO2, NOx","B. N2, NH3","C. S, H2S","D. Cl2, HCl"],"answer":"A","hints":["Khí tạo H<sub>2</sub>SO<sub>4</sub> và HNO<sub>3</sub> trong nước mưa."],"solution":"<strong>SO<sub>2</sub> và NO<sub>x</sub></strong> (A)."},{"id":"dx_p1c16","grade":"12","chapter":"Ester – Lipid","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"Chất nào sau đây là chất rắn ở điều kiện thường?","options":["A. Trilinolein","B. Tristearin","C. Triolein","D. Methyl formate"],"answer":"B","hints":["Chất béo no (gốc stearate, palmitate) thường ở trạng thái rắn."],"solution":"<strong>Tristearin</strong> (chất béo no) là chất rắn (B)."},{"id":"dx_p1c17","grade":"11","chapter":"Nitrogen – Sulfur","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"<p>Trong quá trình chống nấm mốc cho các sản phẩm hàng mây tre đan hoặc thuốc bắc, người ta quây kín các sản phẩm đó và sấy các sản phẩm đó bằng cách đốt một ít lưu huỳnh bên trong.</p><p class=\"ask-box\">Chất khí nào sau đây là tác nhân đóng vai trò diệt khuẩn, chống nấm mốc?</p>","options":["A. Sulfur trioxide","B. Hydrogen sulfide","C. Nitrogen","D. Sulfur dioxide"],"answer":"D","hints":["S + O<sub>2</sub> → SO<sub>2</sub>."],"solution":"<strong>Sulfur dioxide (SO<sub>2</sub>)</strong> (D)."},{"id":"dx_p1c18","grade":"12","chapter":"Carbohydrate","type":"mcq","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"<p>Cho các chất: glucose, saccharose, cellulose, fructose và tinh bột.</p><p class=\"ask-box\">Số chất đều có phản ứng tráng bạc và phản ứng khử Cu(OH)<sub>2</sub>/OH<sup>−</sup> thành Cu<sub>2</sub>O khi đun nóng là:</p>","options":["A. 5","B. 3","C. 2","D. 4"],"answer":"C","hints":["Trong môi trường kiềm, fructose chuyển hóa thành glucose nên cả hai đều tráng bạc."],"solution":"Có <strong>2</strong> chất: <strong>glucose và fructose</strong> (C)."},{"id":"dx_p2c1","grade":"12","chapter":"Ester – Lipid","type":"tf","level":"VDC","category":"vdc","source":"Dương Xá – HN","stem":"<p>Isoamyl acetate có mùi chuối nên được dùng làm hương liệu nhân tạo. Trong ngành sơn, isoamyl acetate được dùng làm dung môi vecni, dung môi sơn mài,… Isoamyl acetate được điều chế theo các bước sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Cho vào bình cầu <strong>15 mL isoamyl alcohol</strong> (<em>d</em> = 0,81 g/mL), <strong>10 mL acetic acid</strong> (<em>d</em> = 1,049 g/mL) và <strong>7,0 mL H<sub>2</sub>SO<sub>4</sub> đậm đặc</strong>, cho thêm vào bình vài viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu. Sau đó đun nóng bình cầu trong khoảng 1 giờ.</div><div class=\"step-card\"><strong>Bước 2:</strong> Sau khi đun, để nguội rồi rót sản phẩm vào phễu chiết, lắc đều rồi để yên khoảng 5 phút, chất lỏng tách thành hai lớp, loại bỏ phần chất lỏng phía dưới, lấy phần chất lỏng phía trên.</div><div class=\"step-card\"><strong>Bước 3:</strong> Cho từ từ dung dịch Na<sub>2</sub>CO<sub>3</sub> 10% vào phần chất lỏng thu lấy ở bước 2 và lắc đều cho đến khi không còn khí thoát ra, thêm tiếp 20 mL dung dịch NaCl bão hòa rồi để yên khi đó chất lỏng tách thành hai lớp. Chiết lấy phần chất lỏng phía trên, làm khan, ta thu được isoamyl acetate (<em>d</em> = 0,876 g/mL).</div>","statements":[{"label":"a","text":"Với H = 54% và hao hụt 6%, thể tích isoamyl acetate thu được là 10,8 mL.","ans":false,"trap":"Sai — n<sub>alc</sub> = 0,1381 &lt; n<sub>acid</sub> = 0,1748 ⇒ V = (0,1381×130×0,54×0,94)/0,876 = <strong>10,4 mL</strong> (10,8 mL là sai do quên trừ hao hụt!)."},{"label":"b","text":"Thêm Na<sub>2</sub>CO<sub>3</sub> ở bước 3 nhằm làm giảm độ tan của isoamyl acetate trong nước.","ans":false,"trap":"Sai — Na<sub>2</sub>CO<sub>3</sub> để <strong>trung hòa acid dư</strong>; còn NaCl bão hòa mới làm giảm độ tan (tách lớp)."},{"label":"c","text":"Isoamyl acetate ít tan trong nước và nhẹ hơn nước.","ans":true,"trap":"Đúng — d = 0,876 &lt; 1."},{"label":"d","text":"Bước 1 xảy ra phản ứng thế nhóm –OH của CH<sub>3</sub>COOH bằng –OCH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>.","ans":true,"trap":"Đúng."}],"hints":["Tính số mol hai chất ban đầu để biết chất nào tính theo hiệu suất."],"solution":"Đáp án: <strong>S – S – Đ – Đ</strong>."},{"id":"dx_p2c2","grade":"12","chapter":"Ester – Lipid","type":"tf","level":"Vận dụng","category":"vdc","source":"Dương Xá – HN","stem":"<p>Phân tích nguyên tố hợp chất hữu cơ E cho kết quả phần trăm khối lượng carbon, hydrogen và oxygen lần lượt là <strong>54,55%</strong>; <strong>9,09%</strong> và <strong>36,36%</strong>. Dựa vào phương pháp phân tích khối phổ (MS) xác định được phân tử khối của E là <strong>88</strong>.</p><p>Mặt khác, phổ hồng ngoại (IR) cho thấy phân tử E không chứa nhóm −OH (peak có số sóng nằm trong khoảng 3200 − 3650 cm<sup>−1</sup>) nhưng lại chứa nhóm C=O (1780 cm<sup>−1</sup>). Thủy phân hoàn toàn E trong dung dịch NaOH, thu được muối của carboxylic acid X và chất Y. Chất Y có nhiệt độ sôi (<strong>64,7 °C</strong>) nhỏ hơn nhiệt độ sôi của ethanol (<strong>78,3 °C</strong>) (nhiệt độ sôi đều đo ở áp suất 1 atm).</p>","statements":[{"label":"a","text":"Trong công nghiệp, Y được pha trộn xăng RON 92 tạo xăng sinh học.","ans":false,"trap":"Sai — Y là <strong>methanol (CH<sub>3</sub>OH)</strong>; xăng sinh học pha <strong>ethanol (C<sub>2</sub>H<sub>5</sub>OH)</strong>."},{"label":"b","text":"Công thức phân tử của E là C<sub>4</sub>H<sub>6</sub>O<sub>2</sub>.","ans":false,"trap":"Sai — 88×0,0909 = 8 H ⇒ <strong>C<sub>4</sub>H<sub>8</sub>O<sub>2</sub></strong>."},{"label":"c","text":"Thứ tự tăng dần nhiệt độ sôi: Y &lt; E &lt; X.","ans":true,"trap":"Đúng — CH<sub>3</sub>OH (64,7 °C) &lt; CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> (~80 °C) &lt; C<sub>2</sub>H<sub>5</sub>COOH (~141 °C)."},{"label":"d","text":"Dung dịch muối của X với NaOH có môi trường trung tính.","ans":false,"trap":"Sai — muối của acid yếu và base mạnh có môi trường <strong>kiềm (pH &gt; 7)</strong>."}],"hints":["Xác định E là CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> ⇒ X = C<sub>2</sub>H<sub>5</sub>COOH, Y = CH<sub>3</sub>OH."],"solution":"Đáp án: <strong>S – S – Đ – S</strong>."},{"id":"dx_p2c3","grade":"11","chapter":"Hydrocarbon & Nhiên liệu","type":"tf","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"Cho các phát biểu sau về alkene và alkyne:","statements":[{"label":"a","text":"Phân tử acetylene (HC≡CH) có 3 liên kết σ và 2 liên kết π.","ans":true,"trap":"Đúng."},{"label":"b","text":"Propyne và propene đều làm mất màu dung dịch KMnO<sub>4</sub>.","ans":true,"trap":"Đúng."},{"label":"c","text":"Propyne không có đồng phân hình học và propene có đồng phân hình học.","ans":false,"trap":"Sai — propene (CH<sub>2</sub>=CH–CH<sub>3</sub>) cũng <strong>không có</strong> đồng phân hình học."},{"label":"d","text":"But-2-yne không phản ứng với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>.","ans":true,"trap":"Đúng — không có liên kết ba đầu mạch."}],"hints":["Điều kiện có đồng phân hình học: hai nhóm thế trên mỗi C nối đôi phải khác nhau."],"solution":"Đáp án: <strong>Đ – Đ – S – Đ</strong>."},{"id":"dx_p2c4","grade":"11","chapter":"Carbonyl & Carboxylic acid","type":"tf","level":"Vận dụng","category":"vdc","source":"Dương Xá – HN","image":"images/dx_p4_titr.webp","stem":"<p>Để xác định nồng độ acetic acid có trong một mẫu giấm ăn, một nhóm học sinh tiến hành thí nghiệm sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Pha loãng <strong>10,00 mL giấm ăn</strong> bằng nước cất trong bình định mức được <strong>100,00 mL dung dịch X</strong>. Dùng pipette lấy <strong>10,00 mL dung dịch X</strong> cho vào bình tam giác rồi thêm vài giọt chất chỉ thị phenolphthalein.</div><div class=\"step-card\"><strong>Bước 2:</strong> Tráng sạch burette bằng nước cất, sau đó tráng lại bằng một ít dung dịch <strong>NaOH 0,02 M</strong>. Lắp dụng cụ như hình bên. Cho dung dịch NaOH 0,02 M vào cốc thủy tinh, sau đó rót vào burette (đã khóa) và chỉnh về vạch 0.</div><div class=\"step-card\"><strong>Bước 3:</strong> Vặn khóa burette để dung dịch NaOH trong burette chảy từ từ từng giọt vào bình tam giác đồng thời lắc đều bình. Quan sát đến khi dung dịch trong bình tam giác chuyển từ không màu sang màu hồng bền trong khoảng 20 giây thì dừng lại.</div><div class=\"step-card\"><strong>Bước 4:</strong> Ghi lại thể tích dung dịch NaOH đã dùng. Lặp lại thí nghiệm 3 lần.</div><p>Kết quả của 3 lần chuẩn độ được thể hiện trong bảng sau:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Lần thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td><strong>V<sub>NaOH</sub> (mL)</strong></td><td>37,50</td><td>37,40</td><td>37,60</td></tr></tbody></table></div>","statements":[{"label":"a","text":"Tráng lại burette bằng NaOH 0,02 M trước khi chuẩn độ giúp giảm sai số.","ans":true,"trap":"Đúng — tránh bị loãng NaOH bởi nước cất còn sót."},{"label":"b","text":"Nồng độ mol của acetic acid trong giấm ban đầu là 0,57 M.","ans":false,"trap":"Bẫy đảo số: V<sub>tb</sub> = 37,50 mL ⇒ C<sub>ban đầu</sub> = (37,50×0,02/10)×10 = <strong>0,75 M</strong> (không phải 0,57 M)."},{"label":"c","text":"Phản ứng chuẩn độ là: CH<sub>3</sub>CH<sub>2</sub>COOH + NaOH → CH<sub>3</sub>CH<sub>2</sub>COONa + H<sub>2</sub>O.","ans":false,"trap":"Sai — giấm ăn là <strong>CH<sub>3</sub>COOH</strong>, không phải propionic acid."},{"label":"d","text":"Điểm tương đương của phép chuẩn độ có môi trường base.","ans":true,"trap":"Đúng — tạo muối CH<sub>3</sub>COONa có pH &gt; 7."}],"hints":["Nhớ nhân hệ số pha loãng ×10 sau khi tính C của dung dịch X."],"solution":"Đáp án: <strong>Đ – S – S – Đ</strong>."},{"id":"dx_p3c1","grade":"12","chapter":"Ester – Lipid","type":"sa","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"<p>Cho dãy các chất sau: formic acid, glycerol, palmitic acid, oleic acid và sodium stearate.</p><p class=\"ask-box\">Có bao nhiêu acid béo trong dãy trên?</p>","answer":"2","accept":["2"],"placeholder":"Nhập số lượng...","hints":["Acid béo là carboxylic acid đơn chức mạch dài (12–24 C, thường chẵn)."],"solution":"Có <strong>2</strong> acid béo: <strong>palmitic acid</strong> và <strong>oleic acid</strong>."},{"id":"dx_p3c3","grade":"11","chapter":"Carbonyl & Carboxylic acid","type":"sa","level":"Cơ bản","category":"theory","source":"Dương Xá – HN","stem":"<p>Cho các chất sau: Cu, Na, Mg, KOH, Na<sub>2</sub>CO<sub>3</sub>, NaCl, HCOOH, C<sub>2</sub>H<sub>5</sub>OH.</p><p class=\"ask-box\">Có bao nhiêu chất phản ứng được với dung dịch CH<sub>3</sub>COOH?</p>","answer":"5","accept":["5"],"placeholder":"Nhập số lượng...","hints":["Loại Cu (sau H), NaCl và HCOOH (không phản ứng acid–acid)."],"solution":"Có <strong>5</strong> chất: <strong>Na, Mg, KOH, Na<sub>2</sub>CO<sub>3</sub>, C<sub>2</sub>H<sub>5</sub>OH</strong>."}]
+[
+  {
+    "id": "dx_p1c4",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học – Bình gas",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "<p>Phản ứng đốt cháy methane có trong khí thiên nhiên tỏa ra một nhiệt lượng lớn. Cho nhiệt tạo thành chuẩn của các chất:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>CH<sub>4</sub>(g)</th><th>O<sub>2</sub>(g)</th><th>CO<sub>2</sub>(g)</th><th>H<sub>2</sub>O(g)</th></tr></thead><tbody><tr><td><strong>Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol)</strong></td><td>−74,9</td><td>0</td><td>−393,5</td><td>−241,8</td></tr></tbody></table></div><p>Nhiệt lượng tỏa ra khi đốt cháy <strong>1,5 kg methane</strong> tương đương điện năng của <em>k</em> số điện (1 số điện = 3600 kJ).</p><p class=\"ask-box\">Giá trị của <em>k</em> là bao nhiêu (làm tròn kết quả đến hàng đơn vị)?</p>",
+    "options": [
+      "A. 18",
+      "B. 20",
+      "C. 21",
+      "D. 23"
+    ],
+    "answer": "C",
+    "hints": [
+      "Δ<sub>r</sub>H = −393,5 + 2(−241,8) − (−74,9) = −802,2 kJ/mol."
+    ],
+    "solution": "Δ<sub>r</sub>H = −802,2 kJ/mol; n(CH<sub>4</sub>) = 1500/16 = 93,75 mol.<br/>k = (93,75 × 802,2) / 3600 = 20,89 ≈ <b>21 (C)</b>.",
+    "source": "Dương Xá – HN"
+  },
+  {
+    "id": "dx_p3c2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Xăng sinh học (biogasoline) là hỗn hợp xăng thông thường và cồn sinh học (bioethanol). Bioethanol là ethanol được sản xuất bằng phương pháp sinh hóa thông qua sự lên men các sản phẩm hữu cơ như tinh bột, cellulose. Giả thiết quá trình sản xuất bioethanol từ cellulose gồm hai giai đoạn với hiệu suất như sau:</p><div class=\"step-flow\"><span class=\"step-pill\">Cellulose</span><span>→ (H = 69%, H<sup>+</sup>/enzyme)</span><span class=\"step-pill\">Glucose</span><span>→ (H = 55%, enzyme)</span><span class=\"step-pill\">Ethanol (D = 0,79 kg/L)</span></div><p>Từ <strong>1 tấn bã mía</strong> (chứa <strong>46% cellulose</strong>) sản xuất được <em>V</em> m<sup>3</sup> xăng E5 (chứa <strong>5% ethanol</strong> về thể tích).</p><p class=\"ask-box\">Giá trị của <em>V</em> bằng bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).</p>",
+    "answer": "2,51",
+    "tolerance": 0.03,
+    "unit": "m³",
+    "hints": [
+      "m(ethanol) = (1000 × 0,46 / 162) × 2 × 46 × 0,69 × 0,55."
+    ],
+    "solution": "m<sub>et</sub> = 99,16 kg ⇒ V<sub>et</sub> = 99,16 / 0,79 = 125,52 L.<br/>V<sub>E5</sub> = 125,52 / 0,05 = 2510,4 L = <b>2,51 m<sup>3</sup></b>.",
+    "source": "Dương Xá – HN"
+  },
+  {
+    "id": "dx_p3c4",
+    "grade": "12",
+    "chapter": "Hữu cơ & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "stem": "<p>Một mẫu hơi thở của người bị nghi vấn có sử dụng cồn khi tham gia giao thông có thể tích <strong>52,5 mL</strong> được thổi vào thiết bị Breathalyzer chứa <strong>3 mL dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub></strong> nồng độ <strong>0,042 mg/mL</strong> trong môi trường acid H<sub>2</sub>SO<sub>4</sub> 30% và nồng độ Ag<sup>+</sup> ổn định 0,25 mg/mL (chất xúc tác).</p><p>Biết rằng phản ứng xảy ra hoàn toàn, C<sub>2</sub>H<sub>5</sub>OH bị oxi hóa thành CH<sub>3</sub>COOH và toàn bộ dung dịch màu da cam của K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> chuyển thành màu xanh lá cây của Cr<sup>3+</sup>.</p><p class=\"ask-box\">Số mg ethanol / lít khí thở của người đó là bao nhiêu? (Kết quả làm tròn đến hàng phần nghìn)</p>",
+    "answer": "0,563",
+    "tolerance": 0.005,
+    "unit": "mg/L",
+    "traps": [
+      "3 C2H5OH : 2 K2Cr2O7",
+      "52,5 mL = 0,0525 L"
+    ],
+    "hints": [
+      "n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 0,126 / 294 mmol ⇒ n(ethanol) = 1,5 × n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>)."
+    ],
+    "solution": "n(K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) = 0,126 / 294 = 4,2857×10<sup>−4</sup> mmol.<br/>m(ethanol) = 4,2857×10<sup>−4</sup> × 1,5 × 46 = 0,02957 mg.<br/>C = 0,02957 / 0,0525 = <b>0,563 mg/L</b>.",
+    "source": "Dương Xá – HN"
+  },
+  {
+    "id": "dx_p3c5",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "stem": "<p>Một nhà máy sản xuất urea sử dụng quy trình Haber-Bosch để sản xuất ammonia. Giai đoạn sản xuất khí hydrogen bằng phản ứng của khí methane và hơi nước được thực hiện theo phương trình hóa học (1) như sau:</p><div class=\"eq-box\">(1) CH<sub>4</sub>(g) + H<sub>2</sub>O(g) → CO(g) + 3H<sub>2</sub>(g)</div><p>Phản ứng (1) là phản ứng thu nhiệt mạnh. Lượng nhiệt này được cung cấp từ quá trình đốt cháy hoàn toàn khí methane theo phương trình hóa học (2):</p><div class=\"eq-box\">(2) CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g)</div><p>Xét các phản ứng ở điều kiện chuẩn và hiệu suất chuyển hóa của methane ở phản ứng (1) là <strong>95%</strong>. Biết <strong>90%</strong> lượng nhiệt tỏa ra từ phản ứng (2) được cung cấp cho phản ứng (1) và các giá trị nhiệt tạo thành (Δ<sub>f</sub>H°<sub>298</sub>) của các chất ở điều kiện chuẩn được cho trong bảng dưới đây:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>CH<sub>4</sub>(g)</th><th>CO<sub>2</sub>(g)</th><th>CO(g)</th><th>H<sub>2</sub>O(g)</th></tr></thead><tbody><tr><td><strong>Δ<sub>f</sub>H°<sub>298</sub> (kJ·mol<sup>−1</sup>)</strong></td><td>−74,6</td><td>−393,5</td><td>−110,5</td><td>−241,8</td></tr></tbody></table></div><p class=\"ask-box\">Để sản xuất 1,0 tấn H<sub>2</sub>(g) trong giai đoạn trên cần dùng tổng bao nhiêu tấn CH<sub>4</sub>(g)? (Làm tròn kết quả đến hàng phần mười).</p>",
+    "answer": "3,6",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [
+      "H(1) = 95% nhưng nhiệt chỉ tính cho phần phản ứng thực tế",
+      "90% nhiệt từ (2)"
+    ],
+    "hints": [
+      "ΔH<sub>1</sub> = +205,9 kJ; ΔH<sub>2</sub> = −802,5 kJ."
+    ],
+    "solution": "n(H<sub>2</sub>) = 5×10<sup>5</sup> mol ⇒ n(CH<sub>4</sub>)<sub>1 pư</sub> = 1,6667×10<sup>5</sup> mol ⇒ n(CH<sub>4</sub>)<sub>1 đầu</sub> = 1,6667×10<sup>5</sup>/0,95 = 1,7544×10<sup>5</sup> mol.<br/>n(CH<sub>4</sub>)<sub>2</sub> = (1,6667×10<sup>5</sup> × 205,9) / (0,9 × 802,5) = 0,4752×10<sup>5</sup> mol.<br/>m<sub>CH4</sub> = 2,2296×10<sup>5</sup> × 16 / 10<sup>6</sup> = <b>3,6 tấn</b>.",
+    "source": "Dương Xá – HN"
+  },
+  {
+    "id": "dx_p3c6",
+    "grade": "12",
+    "chapter": "Amino acid & Kết tinh",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "stem": "<p>Cho <strong>5 gam</strong> muối Fe(NO<sub>3</sub>)<sub>3</sub> khan vào <strong>182,5 gam</strong> dung dịch Fe(NO<sub>3</sub>)<sub>3</sub> bão hòa ở <strong>20 °C</strong> rồi đun nóng cho đến khi toàn bộ muối được hòa tan hoàn toàn. Sau đó làm nguội dung dịch tạo thành về 20 °C.</p><p>Biết độ tan của Fe(NO<sub>3</sub>)<sub>3</sub> ở 20 °C là <strong>82,5 gam</strong>. Khối lượng muối Fe(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O kết tinh được là <em>x</em> gam.</p><p class=\"ask-box\">Giá trị của <em>x</em> bằng bao nhiêu? (Kết quả làm tròn đến hàng phần mười)</p>",
+    "answer": "18,6",
+    "tolerance": 0.2,
+    "unit": "g",
+    "hints": [
+      "182,5 g dd bão hòa gồm 82,5 g muối và 100 g H<sub>2</sub>O. Tổng muối = 87,5 g."
+    ],
+    "solution": "Gọi n(Fe(NO<sub>3</sub>)<sub>3</sub>·9H<sub>2</sub>O) = x mol.<br/>(87,5 − 242x) / (100 − 162x) = 0,825 ⇒ x = 0,04615 mol.<br/>m = 0,04615 × 404 = <b>18,6 g</b>.",
+    "source": "Dương Xá – HN"
+  },
+  {
+    "id": "dx_p1c1",
+    "grade": "11",
+    "chapter": "Carboxylic acid & Ester",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "Trong công nghiệp sản xuất đường ăn, người ta tách lấy đường saccharose từ nước ép thân cây mía bằng phương pháp nào?",
+    "options": [
+      "A. 2CH3CHO + O2 → 2CH3COOH",
+      "B. CH3COOCH3 + H2O → CH3COOH + CH3OH",
+      "C. C2H2 + H2O → CH3COOH + CH3OH",
+      "D. C2H5OH + O2 (enzyme) → CH3COOH + H2O"
+    ],
+    "answer": "D",
+    "hints": [
+      "Lên men giấm từ dung dịch ethanol loãng nhờ vi khuẩn giấm (enzyme)."
+    ],
+    "solution": "Sản xuất giấm ăn bằng phương pháp lên men: <strong>C<sub>2</sub>H<sub>5</sub>OH + O<sub>2</sub> → CH<sub>3</sub>COOH + H<sub>2</sub>O</strong> (D)."
+  },
+  {
+    "id": "dx_p1c2",
+    "grade": "11",
+    "chapter": "Hydrocarbon & Nhiên liệu",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "Công thức chung của dãy đồng đẳng alkyne là:",
+    "options": [
+      "A. CnH2n (n ≥ 2)",
+      "B. CnH2n+1 (n ≥ 1)",
+      "C. CnH2n+2 (n ≥ 1)",
+      "D. CnH2n−2 (n ≥ 2)"
+    ],
+    "answer": "D",
+    "hints": [
+      "Alkyne có 1 liên kết ba (k = 2)."
+    ],
+    "solution": "Công thức chung alkyne: <strong>C<sub>n</sub>H<sub>2n−2</sub> (n ≥ 2)</strong> (D)."
+  },
+  {
+    "id": "dx_p1c3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "Nguyên liệu nào sau đây dùng để điều chế chất giặt rửa tổng hợp?",
+    "options": [
+      "A. Mật ong",
+      "B. Mỡ động vật",
+      "C. Dầu mỏ",
+      "D. Tinh bột"
+    ],
+    "answer": "C",
+    "hints": [
+      "Xà phòng làm từ dầu/mỡ tự nhiên; chất giặt rửa tổng hợp làm từ dầu mỏ."
+    ],
+    "solution": "Chất giặt rửa tổng hợp được sản xuất từ <strong>dầu mỏ</strong> (C)."
+  },
+  {
+    "id": "dx_p1c5",
+    "grade": "11",
+    "chapter": "Carbonyl & Carboxylic acid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Cho các phát biểu sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(a)</strong> Aldehyde vừa có tính oxi hóa vừa có tính khử.</div><div class=\"stmt-item\"><strong>(b)</strong> Phenol tham gia phản ứng thế bromine khó hơn benzene.</div><div class=\"stmt-item\"><strong>(c)</strong> Aldehyde tác dụng với H<sub>2</sub> (dư) có xúc tác Ni đun nóng, thu được alcohol bậc một.</div><div class=\"stmt-item\"><strong>(d)</strong> Dung dịch acetic acid tác dụng được với Cu(OH)<sub>2</sub>.</div><div class=\"stmt-item\"><strong>(e)</strong> Dung dịch phenol trong nước làm quỳ tím hóa đỏ.</div></div><p class=\"ask-box\">Số phát biểu đúng là:</p>",
+    "options": [
+      "A. 5",
+      "B. 4",
+      "C. 3",
+      "D. 2"
+    ],
+    "answer": "C",
+    "hints": [
+      "(b) Phenol thế Br<sub>2</sub> dễ hơn benzene; (e) Phenol tính acid rất yếu, không làm đổi màu quỳ."
+    ],
+    "solution": "Có <strong>3</strong> phát biểu đúng: <strong>(a), (c), (d)</strong> (C)."
+  },
+  {
+    "id": "dx_p1c6",
+    "grade": "11",
+    "chapter": "Carbonyl & Carboxylic acid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Trong hóa học, phản ứng iodoform (phản ứng với I<sub>2</sub> dư trong môi trường kiềm tạo thành CHI<sub>3</sub> kết tủa màu vàng) được sử dụng phổ biến để phát hiện các nhóm CH<sub>3</sub>CO−.</p><p class=\"ask-box\">Chất nào sau đây có phản ứng iodoform?</p>",
+    "options": [
+      "A. CH3CH2CHO",
+      "B. CH3COOH",
+      "C. CH3COCH3",
+      "D. C2H5OCH3"
+    ],
+    "answer": "C",
+    "hints": [
+      "Cần có nhóm CH<sub>3</sub>CO– hoặc CH<sub>3</sub>CH(OH)–."
+    ],
+    "solution": "<strong>CH<sub>3</sub>COCH<sub>3</sub></strong> (acetone) có nhóm CH<sub>3</sub>CO– nên tạo CHI<sub>3</sub> vàng (C)."
+  },
+  {
+    "id": "dx_p1c7",
+    "grade": "11",
+    "chapter": "Hydrocarbon & Nhiên liệu",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "image": "images/dx_p1c7_1.webp",
+    "stem": "<p>Phương trình hóa học của phản ứng monobromo hóa benzene và giai đoạn tạo thành sản phẩm trong cơ chế của phản ứng trên được cho như hình bên:</p><p class=\"ask-box\">Nhận định nào sau đây là đúng?</p>",
+    "options": [
+      "A. Thuộc loại phản ứng cộng",
+      "B. Giai đoạn tách H<sup>+</sup> tái tạo lại xúc tác FeBr<sub>3</sub>",
+      "C. Dẫn xuất bromobenzene dễ tan trong nước",
+      "D. Giai đoạn cuối tạo liên kết σ mới với vòng"
+    ],
+    "answer": "B",
+    "hints": [
+      "Phản ứng thế electrophin (S<sub>E</sub>Ar) tái tạo xúc tác FeBr<sub>3</sub> ở giai đoạn tách H<sup>+</sup>."
+    ],
+    "solution": "Phản ứng là thế; giai đoạn tách H<sup>+</sup> bởi [FeBr<sub>4</sub>]<sup>−</sup> tạo HBr và tái tạo xúc tác FeBr<sub>3</sub> (<strong>B</strong>)."
+  },
+  {
+    "id": "dx_p1c8",
+    "grade": "11",
+    "chapter": "Alcohol & Phenol",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "Glycerol có công thức là:",
+    "options": [
+      "A. C2H5OH",
+      "B. C2H4(OH)2",
+      "C. C3H5(OH)3",
+      "D. CH3OH"
+    ],
+    "answer": "C",
+    "hints": [
+      "Alcohol no, 3 chức, 3 carbon."
+    ],
+    "solution": "Glycerol là <strong>C<sub>3</sub>H<sub>5</sub>(OH)<sub>3</sub></strong> (C)."
+  },
+  {
+    "id": "dx_p1c9",
+    "grade": "11",
+    "chapter": "Hydrocarbon & Nhiên liệu",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "LPG (Liquefied Petroleum Gas) thương phẩm chứa chất nào sau đây?",
+    "options": [
+      "A. Methane và ethane",
+      "B. Propane và butane",
+      "C. Heptane và octane",
+      "D. Heptane và isooctane"
+    ],
+    "answer": "B",
+    "hints": [
+      "Khí dầu mỏ hóa lỏng đóng bình gas gia đình."
+    ],
+    "solution": "LPG gồm chủ yếu <strong>propane và butane</strong> (B)."
+  },
+  {
+    "id": "dx_p1c10",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "image": "images/dx_p2c10.webp",
+    "stem": "<p>Một thí nghiệm được mô tả như hình sau đây.</p><p class=\"ask-box\">Chất lỏng thu được ở ống nghiệm B có mùi táo, có tên gọi là:</p>",
+    "options": [
+      "A. ethyl formate",
+      "B. methyl propionate",
+      "C. ethyl propionate",
+      "D. propyl formate"
+    ],
+    "answer": "B",
+    "hints": [
+      "Trong ống nghiệm A là CH<sub>3</sub>OH + CH<sub>3</sub>CH<sub>2</sub>COOH."
+    ],
+    "solution": "CH<sub>3</sub>CH<sub>2</sub>COOH + CH<sub>3</sub>OH → CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> (<strong>methyl propionate</strong>) (B)."
+  },
+  {
+    "id": "dx_p1c11",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "Carbohydrate nào sau đây thuộc loại polysaccharide?",
+    "options": [
+      "A. Glucose",
+      "B. Fructose",
+      "C. Saccharose",
+      "D. Tinh bột"
+    ],
+    "answer": "D",
+    "hints": [
+      "Monosaccharide: glucose, fructose; disaccharide: saccharose; polysaccharide: tinh bột, cellulose."
+    ],
+    "solution": "<strong>Tinh bột</strong> là polysaccharide (D)."
+  },
+  {
+    "id": "dx_p1c12",
+    "grade": "11",
+    "chapter": "Dẫn xuất halogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Từ giữa thế kỷ 18, chloroform chủ yếu sử dụng làm chất gây mê. Hơi chloroform ảnh hưởng đến hệ thần kinh trung ương của người bệnh, gây ra chóng mặt, mỏi mệt và ngất, cho phép bác sĩ phẫu thuật.</p><p class=\"ask-box\">Công thức phân tử chloroform là:</p>",
+    "options": [
+      "A. CH2Cl2",
+      "B. CH3Cl",
+      "C. CHCl3",
+      "D. CCl4"
+    ],
+    "answer": "C",
+    "hints": [
+      "Trichloromethane."
+    ],
+    "solution": "Chloroform là <strong>CHCl<sub>3</sub></strong> (C)."
+  },
+  {
+    "id": "dx_p1c13",
+    "grade": "11",
+    "chapter": "Đại cương hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Chè xanh chứa nhiều hợp chất hữu cơ tốt cho cơ thể như catechin, caffeine, vitamine,…</p><p class=\"ask-box\">Quá trình hãm chè xanh nhằm làm cho các hợp chất trong lá chè tan vào nước nóng dựa trên phương pháp nào?</p>",
+    "options": [
+      "A. Ngâm chiết",
+      "B. Kết tinh",
+      "C. Chưng cất",
+      "D. Sắc kí"
+    ],
+    "answer": "A",
+    "hints": [
+      "Dùng dung môi lỏng (nước nóng) hòa tan chất tan từ chất rắn (lá chè)."
+    ],
+    "solution": "Đây là phương pháp <strong>ngâm chiết (chiết lỏng – rắn)</strong> (A)."
+  },
+  {
+    "id": "dx_p1c14",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "image": "images/dx_p2c14.webp",
+    "stem": "<p>Cho ester X có công thức như hình bên.</p><p class=\"ask-box\">Nhận định nào sau đây không đúng?</p>",
+    "options": [
+      "A. X là methyl propionate",
+      "B. X bị thủy phân trong acid hoặc base",
+      "C. X tạo từ acetic acid và methyl alcohol",
+      "D. CTPT của X là C4H8O2"
+    ],
+    "answer": "C",
+    "hints": [
+      "Gốc acyl có 3 C (CH<sub>3</sub>CH<sub>2</sub>CO–)."
+    ],
+    "solution": "X là CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> tạo từ <strong>propionic acid</strong> và methanol, không phải acetic acid ⇒ <strong>C</strong> không đúng."
+  },
+  {
+    "id": "dx_p1c15",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Mưa acid là hiện tượng nước mưa có pH thấp hơn 5,6 (giá trị pH của khí carbon dioxide bão hòa trong nước).</p><p class=\"ask-box\">Hai tác nhân chính gây mưa acid là:</p>",
+    "options": [
+      "A. SO2, NOx",
+      "B. N2, NH3",
+      "C. S, H2S",
+      "D. Cl2, HCl"
+    ],
+    "answer": "A",
+    "hints": [
+      "Khí tạo H<sub>2</sub>SO<sub>4</sub> và HNO<sub>3</sub> trong nước mưa."
+    ],
+    "solution": "<strong>SO<sub>2</sub> và NO<sub>x</sub></strong> (A)."
+  },
+  {
+    "id": "dx_p1c16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "Chất nào sau đây là chất rắn ở điều kiện thường?",
+    "options": [
+      "A. Trilinolein",
+      "B. Tristearin",
+      "C. Triolein",
+      "D. Methyl formate"
+    ],
+    "answer": "B",
+    "hints": [
+      "Chất béo no (gốc stearate, palmitate) thường ở trạng thái rắn."
+    ],
+    "solution": "<strong>Tristearin</strong> (chất béo no) là chất rắn (B)."
+  },
+  {
+    "id": "dx_p1c17",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Trong quá trình chống nấm mốc cho các sản phẩm hàng mây tre đan hoặc thuốc bắc, người ta quây kín các sản phẩm đó và sấy các sản phẩm đó bằng cách đốt một ít lưu huỳnh bên trong.</p><p class=\"ask-box\">Chất khí nào sau đây là tác nhân đóng vai trò diệt khuẩn, chống nấm mốc?</p>",
+    "options": [
+      "A. Sulfur trioxide",
+      "B. Hydrogen sulfide",
+      "C. Nitrogen",
+      "D. Sulfur dioxide"
+    ],
+    "answer": "D",
+    "hints": [
+      "S + O<sub>2</sub> → SO<sub>2</sub>."
+    ],
+    "solution": "<strong>Sulfur dioxide (SO<sub>2</sub>)</strong> (D)."
+  },
+  {
+    "id": "dx_p1c18",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Cho các chất: glucose, saccharose, cellulose, fructose và tinh bột.</p><p class=\"ask-box\">Số chất đều có phản ứng tráng bạc và phản ứng khử Cu(OH)<sub>2</sub>/OH<sup>−</sup> thành Cu<sub>2</sub>O khi đun nóng là:</p>",
+    "options": [
+      "A. 5",
+      "B. 3",
+      "C. 2",
+      "D. 4"
+    ],
+    "answer": "C",
+    "hints": [
+      "Trong môi trường kiềm, fructose chuyển hóa thành glucose nên cả hai đều tráng bạc."
+    ],
+    "solution": "Có <strong>2</strong> chất: <strong>glucose và fructose</strong> (C)."
+  },
+  {
+    "id": "dx_p2c1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Isoamyl acetate có mùi chuối nên được dùng làm hương liệu nhân tạo. Trong ngành sơn, isoamyl acetate được dùng làm dung môi vecni, dung môi sơn mài,… Isoamyl acetate được điều chế theo các bước sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Cho vào bình cầu <strong>15 mL isoamyl alcohol</strong> (<em>d</em> = 0,81 g/mL), <strong>10 mL acetic acid</strong> (<em>d</em> = 1,049 g/mL) và <strong>7,0 mL H<sub>2</sub>SO<sub>4</sub> đậm đặc</strong>, cho thêm vào bình vài viên đá bọt. Lắp ống sinh hàn hồi lưu thẳng đứng vào miệng bình cầu. Sau đó đun nóng bình cầu trong khoảng 1 giờ.</div><div class=\"step-card\"><strong>Bước 2:</strong> Sau khi đun, để nguội rồi rót sản phẩm vào phễu chiết, lắc đều rồi để yên khoảng 5 phút, chất lỏng tách thành hai lớp, loại bỏ phần chất lỏng phía dưới, lấy phần chất lỏng phía trên.</div><div class=\"step-card\"><strong>Bước 3:</strong> Cho từ từ dung dịch Na<sub>2</sub>CO<sub>3</sub> 10% vào phần chất lỏng thu lấy ở bước 2 và lắc đều cho đến khi không còn khí thoát ra, thêm tiếp 20 mL dung dịch NaCl bão hòa rồi để yên khi đó chất lỏng tách thành hai lớp. Chiết lấy phần chất lỏng phía trên, làm khan, ta thu được isoamyl acetate (<em>d</em> = 0,876 g/mL).</div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Với H = 54% và hao hụt 6%, thể tích isoamyl acetate thu được là 10,8 mL.",
+        "ans": false,
+        "trap": "Sai — n<sub>alc</sub> = 0,1381 &lt; n<sub>acid</sub> = 0,1748 ⇒ V = (0,1381×130×0,54×0,94)/0,876 = <strong>10,4 mL</strong> (10,8 mL là sai do quên trừ hao hụt!)."
+      },
+      {
+        "label": "b",
+        "text": "Thêm Na<sub>2</sub>CO<sub>3</sub> ở bước 3 nhằm làm giảm độ tan của isoamyl acetate trong nước.",
+        "ans": false,
+        "trap": "Sai — Na<sub>2</sub>CO<sub>3</sub> để <strong>trung hòa acid dư</strong>; còn NaCl bão hòa mới làm giảm độ tan (tách lớp)."
+      },
+      {
+        "label": "c",
+        "text": "Isoamyl acetate ít tan trong nước và nhẹ hơn nước.",
+        "ans": true,
+        "trap": "Đúng — d = 0,876 &lt; 1."
+      },
+      {
+        "label": "d",
+        "text": "Bước 1 xảy ra phản ứng thế nhóm –OH của CH<sub>3</sub>COOH bằng –OCH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>.",
+        "ans": true,
+        "trap": "Đúng."
+      }
+    ],
+    "hints": [
+      "Tính số mol hai chất ban đầu để biết chất nào tính theo hiệu suất."
+    ],
+    "solution": "Đáp án: <strong>S – S – Đ – Đ</strong>."
+  },
+  {
+    "id": "dx_p2c2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Phân tích nguyên tố hợp chất hữu cơ E cho kết quả phần trăm khối lượng carbon, hydrogen và oxygen lần lượt là <strong>54,55%</strong>; <strong>9,09%</strong> và <strong>36,36%</strong>. Dựa vào phương pháp phân tích khối phổ (MS) xác định được phân tử khối của E là <strong>88</strong>.</p><p>Mặt khác, phổ hồng ngoại (IR) cho thấy phân tử E không chứa nhóm −OH (peak có số sóng nằm trong khoảng 3200 − 3650 cm<sup>−1</sup>) nhưng lại chứa nhóm C=O (1780 cm<sup>−1</sup>). Thủy phân hoàn toàn E trong dung dịch NaOH, thu được muối của carboxylic acid X và chất Y. Chất Y có nhiệt độ sôi (<strong>64,7 °C</strong>) nhỏ hơn nhiệt độ sôi của ethanol (<strong>78,3 °C</strong>) (nhiệt độ sôi đều đo ở áp suất 1 atm).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong công nghiệp, Y được pha trộn xăng RON 92 tạo xăng sinh học.",
+        "ans": false,
+        "trap": "Sai — Y là <strong>methanol (CH<sub>3</sub>OH)</strong>; xăng sinh học pha <strong>ethanol (C<sub>2</sub>H<sub>5</sub>OH)</strong>."
+      },
+      {
+        "label": "b",
+        "text": "Công thức phân tử của E là C<sub>4</sub>H<sub>6</sub>O<sub>2</sub>.",
+        "ans": false,
+        "trap": "Sai — 88×0,0909 = 8 H ⇒ <strong>C<sub>4</sub>H<sub>8</sub>O<sub>2</sub></strong>."
+      },
+      {
+        "label": "c",
+        "text": "Thứ tự tăng dần nhiệt độ sôi: Y &lt; E &lt; X.",
+        "ans": true,
+        "trap": "Đúng — CH<sub>3</sub>OH (64,7 °C) &lt; CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> (~80 °C) &lt; C<sub>2</sub>H<sub>5</sub>COOH (~141 °C)."
+      },
+      {
+        "label": "d",
+        "text": "Dung dịch muối của X với NaOH có môi trường trung tính.",
+        "ans": false,
+        "trap": "Sai — muối của acid yếu và base mạnh có môi trường <strong>kiềm (pH &gt; 7)</strong>."
+      }
+    ],
+    "hints": [
+      "Xác định E là CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub> ⇒ X = C<sub>2</sub>H<sub>5</sub>COOH, Y = CH<sub>3</sub>OH."
+    ],
+    "solution": "Đáp án: <strong>S – S – Đ – S</strong>."
+  },
+  {
+    "id": "dx_p2c3",
+    "grade": "11",
+    "chapter": "Hydrocarbon & Nhiên liệu",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "Cho các phát biểu sau về alkene và alkyne:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phân tử acetylene (HC≡CH) có 3 liên kết σ và 2 liên kết π.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "b",
+        "text": "Propyne và propene đều làm mất màu dung dịch KMnO<sub>4</sub>.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "c",
+        "text": "Propyne không có đồng phân hình học và propene có đồng phân hình học.",
+        "ans": false,
+        "trap": "Sai — propene (CH<sub>2</sub>=CH–CH<sub>3</sub>) cũng <strong>không có</strong> đồng phân hình học."
+      },
+      {
+        "label": "d",
+        "text": "But-2-yne không phản ứng với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>.",
+        "ans": true,
+        "trap": "Đúng — không có liên kết ba đầu mạch."
+      }
+    ],
+    "hints": [
+      "Điều kiện có đồng phân hình học: hai nhóm thế trên mỗi C nối đôi phải khác nhau."
+    ],
+    "solution": "Đáp án: <strong>Đ – Đ – S – Đ</strong>."
+  },
+  {
+    "id": "dx_p2c4",
+    "grade": "11",
+    "chapter": "Carbonyl & Carboxylic acid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Dương Xá – HN",
+    "image": "images/dx_p4_titr.webp",
+    "stem": "<p>Để xác định nồng độ acetic acid có trong một mẫu giấm ăn, một nhóm học sinh tiến hành thí nghiệm sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Pha loãng <strong>10,00 mL giấm ăn</strong> bằng nước cất trong bình định mức được <strong>100,00 mL dung dịch X</strong>. Dùng pipette lấy <strong>10,00 mL dung dịch X</strong> cho vào bình tam giác rồi thêm vài giọt chất chỉ thị phenolphthalein.</div><div class=\"step-card\"><strong>Bước 2:</strong> Tráng sạch burette bằng nước cất, sau đó tráng lại bằng một ít dung dịch <strong>NaOH 0,02 M</strong>. Lắp dụng cụ như hình bên. Cho dung dịch NaOH 0,02 M vào cốc thủy tinh, sau đó rót vào burette (đã khóa) và chỉnh về vạch 0.</div><div class=\"step-card\"><strong>Bước 3:</strong> Vặn khóa burette để dung dịch NaOH trong burette chảy từ từ từng giọt vào bình tam giác đồng thời lắc đều bình. Quan sát đến khi dung dịch trong bình tam giác chuyển từ không màu sang màu hồng bền trong khoảng 20 giây thì dừng lại.</div><div class=\"step-card\"><strong>Bước 4:</strong> Ghi lại thể tích dung dịch NaOH đã dùng. Lặp lại thí nghiệm 3 lần.</div><p>Kết quả của 3 lần chuẩn độ được thể hiện trong bảng sau:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Lần thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td><strong>V<sub>NaOH</sub> (mL)</strong></td><td>37,50</td><td>37,40</td><td>37,60</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tráng lại burette bằng NaOH 0,02 M trước khi chuẩn độ giúp giảm sai số.",
+        "ans": true,
+        "trap": "Đúng — tránh bị loãng NaOH bởi nước cất còn sót."
+      },
+      {
+        "label": "b",
+        "text": "Nồng độ mol của acetic acid trong giấm ban đầu là 0,57 M.",
+        "ans": false,
+        "trap": "Bẫy đảo số: V<sub>tb</sub> = 37,50 mL ⇒ C<sub>ban đầu</sub> = (37,50×0,02/10)×10 = <strong>0,75 M</strong> (không phải 0,57 M)."
+      },
+      {
+        "label": "c",
+        "text": "Phản ứng chuẩn độ là: CH<sub>3</sub>CH<sub>2</sub>COOH + NaOH → CH<sub>3</sub>CH<sub>2</sub>COONa + H<sub>2</sub>O.",
+        "ans": false,
+        "trap": "Sai — giấm ăn là <strong>CH<sub>3</sub>COOH</strong>, không phải propionic acid."
+      },
+      {
+        "label": "d",
+        "text": "Điểm tương đương của phép chuẩn độ có môi trường base.",
+        "ans": true,
+        "trap": "Đúng — tạo muối CH<sub>3</sub>COONa có pH &gt; 7."
+      }
+    ],
+    "hints": [
+      "Nhớ nhân hệ số pha loãng ×10 sau khi tính C của dung dịch X."
+    ],
+    "solution": "Đáp án: <strong>Đ – S – S – Đ</strong>."
+  },
+  {
+    "id": "dx_p3c1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Cho dãy các chất sau: formic acid, glycerol, palmitic acid, oleic acid và sodium stearate.</p><p class=\"ask-box\">Có bao nhiêu acid béo trong dãy trên?</p>",
+    "answer": "2",
+    "accept": [
+      "2"
+    ],
+    "placeholder": "Nhập số lượng...",
+    "hints": [
+      "Acid béo là carboxylic acid đơn chức mạch dài (12–24 C, thường chẵn)."
+    ],
+    "solution": "Có <strong>2</strong> acid béo: <strong>palmitic acid</strong> và <strong>oleic acid</strong>."
+  },
+  {
+    "id": "dx_p3c3",
+    "grade": "11",
+    "chapter": "Carbonyl & Carboxylic acid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Dương Xá – HN",
+    "stem": "<p>Cho các chất sau: Cu, Na, Mg, KOH, Na<sub>2</sub>CO<sub>3</sub>, NaCl, HCOOH, C<sub>2</sub>H<sub>5</sub>OH.</p><p class=\"ask-box\">Có bao nhiêu chất phản ứng được với dung dịch CH<sub>3</sub>COOH?</p>",
+    "answer": "5",
+    "accept": [
+      "5"
+    ],
+    "placeholder": "Nhập số lượng...",
+    "hints": [
+      "Loại Cu (sau H), NaCl và HCOOH (không phản ứng acid–acid)."
+    ],
+    "solution": "Có <strong>5</strong> chất: <strong>Na, Mg, KOH, Na<sub>2</sub>CO<sub>3</sub>, C<sub>2</sub>H<sub>5</sub>OH</strong>."
+  }
+]

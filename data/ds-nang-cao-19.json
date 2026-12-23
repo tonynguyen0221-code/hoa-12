@@ -130,7 +130,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q4.webp",
-    "stem": "<p>Tiến hành chuẩn độ dung dịch HCl <i>x</i> (M) theo các bước sau:</p><ul><li>Dùng pipette lấy 10 mL dung dịch HCl <i>x</i> (M) cho vào bình tam giác (loại 100 mL), nhỏ thêm 1 đến 2 giọt phenolphthalein vào bình tam giác, lắc đều.</li><li>Cho dung dịch NaOH 0,1 M vào burette (loại 25 mL) và điều chỉnh dung dịch trong burette về mức 0.</li><li>Mở khoá burette, nhỏ từ từ dung dịch NaOH vào bình tam giác (lắc đều bình trong quá trình chuẩn độ), đến khi dung dịch xuất hiện màu hồng nhạt (bền trong khoảng 10 giây) thì dừng chuẩn độ (thời điểm <i>t</i>), thể tích dung dịch NaOH 0,1 M trong burette đã dùng là 13 mL.</li></ul>",
+    "stem": "Trong công nghiệp sản xuất sulfuric acid, người ta dùng dung dịch H₂SO₄ 98% để hấp thụ hoàn toàn SO₃ tạo ra sản phẩm là oleum. Lấy 5,0 gam oleum sinh ra ở trên pha loãng với nước cất thu được 1000 mL dung dịch H₂SO₄ loãng (dung dịch X). Để xác định nồng độ H₂SO₄ trong X, người ta tiến hành chuẩn độ như sau:\n- Bước 1: Rửa sạch burette loại 25 mL bằng nước cất, tráng lại bằng dung dịch chuẩn NaOH 0,1M rồi lắp burette lên giá đỡ, cho dung dịch chuẩn NaOH 0,1M vào burette, điều chỉnh dung dịch trong burette đến vạch 0.\n- Bước 2: Hút chính xác 10,0 mL dung dịch X cho vào bình tam giác 250 mL. Thêm 3 - 4 giọt phenolphthalein, lắc đều.\n- Bước 3: Mở khóa burette để dung dịch NaOH được nhỏ từ từ xuống bình tam giác, lắc đều cho đến khi dung dịch chuyển từ không màu sang màu hồng bền trong khoảng 30 giây thì dừng lại, ghi thể tích dung dịch NaOH đã dùng. Kết quả của 3 lần chuẩn độ như sau:\nLần chuẩn độ Thể tích dung dịch NaOH đã dùng (mL) 1 11,7 2 11,8 3 11,7",
     "statements": [
       {
         "label": "a",
@@ -372,7 +372,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q10.webp",
-    "stem": "<p>Cho các hydrocarbon có công thức khung phân tử như hình vẽ:</p>",
+    "stem": "Pin lithium–ion đã trở thành nguồn năng lượng chủ yếu cho các thiết bị điện tử di động ngày nay. Hơn thế nữa, nhờ những ưu điểm nổi bật so với các loại pin khác – đơn cử như mật độ lưu trữ năng lượng vượt trội – chúng đã mở đường cho sự phát triển của hàng loạt ứng dụng, vượt xa khỏi phạm vi công nghệ cốt lõi ban đầu, nổi bật là ứng dụng cho xe hybrid và xe điện. Cấu tạo của pin: Điện cực iron phosphate (FePO4), ở ngăn 1 có khối lượng mFePO4 = 4,7 kg. Khi pin được sạc đầy, điện cực ở ngăn 2 được bao phủ bởi một lớp vật liệu carbon đã lithium hóa (công thức LiC6) nặng 1,1 kg. Các điện cực này được nhúng trong chất điện li hữu cơ dạng ion có chứa ion lithium và hai ngăn được phân cách bởi một màng ngăn.\n- Để khởi động, chiếc xe ô tô cần điện lượng là qo = 45 Ah.\n- Trong quá trình phóng điện của pin, các phản ứng hóa học tại các điện cực được mô tả như sau:\nGiải phóng lithium tại ngăn 2 :\nLiC6(s) → 6C(s) + Li+(aq) + e Hình thành lithium iron phosphate có công thức LiFePO4. Li+(aq) + e + FePO4(s) → LiFePO4(s) Một học sinh vẽ lại sơ đồ pin trong quá trình phóng điện như sau :\nCho biết: Điện lượng: q = ne.F. Trong đó: q là điện lượng (C), ne là số mol electron đi qua dây dẫn, F = 96485 C/mol, 1 C = 1 As.",
     "statements": [
       {
         "label": "a",
@@ -735,7 +735,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q20.webp",
-    "stem": "<p>Khi sản xuất sữa chua, việc làm lạnh có thể bắt đầu khi quá trình acid hóa đạt giá trị pH từ 4,4 đến 4,6. Để xác định pH của một mẫu sữa chua, kỹ thuật viên tiến hành chuẩn độ:</p><ul><li><b>Bước 1:</b> Lấy 10 mL mẫu sữa chua cho vào bình tam giác, thêm 1–2 giọt phenolphthalein.</li><li><b>Bước 2:</b> Cho vào burette 25 mL dung dịch NaOH 0,01 M, điều chỉnh về mức 0 và lắp dụng cụ như hình vẽ.</li><li><b>Bước 3:</b> Nhỏ từ từ NaOH (lắc đều) đến khi xuất hiện màu hồng nhạt bền khoảng 10 giây thì dừng. Kết quả 3 lần chuẩn độ:</li></ul><table class='data-table'><thead><tr><th>Thí nghiệm</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td>Thể tích dd NaOH (mL)</td><td>7,70</td><td>7,69</td><td>7,71</td></tr></tbody></table><p>Biết trong sữa chua chỉ chứa thành phần acid là lactic acid (K<sub>a</sub> = 1,4·10<sup>−4</sup>): CH<sub>3</sub>–CH(OH)–COOH(aq) ⇌ CH<sub>3</sub>–CH(OH)–COO<sup>−</sup>(aq) + H<sup>+</sup>(aq).</p>",
+    "stem": "Khi sản xuất sữa chua, việc làm lạnh có thể bắt đầu khi quá trình acid hóa đạt giá trị pH từ 4,4 đến 4,6. Một nhóm học sinh làm sữa chua, để xác định độ pH của một mẫu sữa chua này, nhóm chuẩn bị đủ các dụng cụ cần thiết, hóa chất gồm dung dịch NạOH 0,01 M, phenolphtalein. Kỹ thuật viên tiến hành thí nghiệm theo các bước sau:\nBước 1: Lấy 10 mL mẫu sữa chua cho vào bình tam giác, thêm vào bình 1-2 giọt phenolphthalein.\nBước 2: Cho vào burette 25 mL dung dịch NaOH 0,01 M, điều chỉnh burette về mức 0 và lắp các dụng cụ như hình vẽ.\nBước 3: Mở khóa burette, nhỏ từng giọt dung dịch NaOH xuống bình tam giác (lắc đều trong quá trình chuẩn độ) đến khi dung dịch xuất hiện màu hồng nhạt bền trong khoảng 10 giây thì dừng chuẩn độ. Ghi lại thể tích dung dịch NaOH đã dùng. Tiến hành chuẩn độ 3 lần, khi kết thúc chuẩn độ thì thể tích NaOH được ghi lại như bảng sau:\nThí nghiệm Lần 1 Lần 2 Lần 3 Thể tích dung dịch NaOH (mL) 7,70 7,69 7,71 Cho biết trong sữa chua chỉ chứa thành phần acid là lactic acid, các acid khác không đáng kể; Ka của lactic acid là 1,4.10-4. Phương trình điện li của lactic acid như sau:\nCH₃-CH(OH)-COOH (aq) ⇌ ⇌ ⇌ CH₃-CH(OH)-COO- (aq) + H+ (aq)",
     "statements": [
       {
         "label": "a",
@@ -857,7 +857,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q23.webp",
-    "stem": "<p>Cho mô hình cấu tạo nguyên tử sodium (Na) và chlorine (Cl), cùng mô hình sắp xếp phẳng của tinh thể ion NaCl như hình vẽ. Các ion cùng dấu không tiếp xúc nhau, ion ngược dấu tiếp xúc nhau. Coi mỗi hình vuông ABCD là một ô đơn vị của tinh thể (A, B, C, D là tâm của các ion Cl<sup>−</sup> ở 4 đỉnh). Cho bán kính của ion Na<sup>+</sup> và Cl<sup>−</sup> lần lượt là 0,095 nm và 0,181 nm; π = 3,14.</p>",
+    "stem": "Cho mô hình cấu tạo nguyên tử sodium (Na) và chlorine (Cl) như sau:\nMột cách đơn giản, xét trên mặt phẳng, hợp chất ion NaCl ở trên gồm các ion Na+ và ion Cl- được sắp xếp theo trật tự như hình sau đây:\nCác ion cùng dấu không tiếp xúc nhau, ion ngược dấu tiếp xúc nhau. Sự sắp xếp tuần tự, lặp đi lặp lại như trên tạo thành khối tinh thể NaCl. Coi mỗi hình vuông ABCD là một ô đơn vị của tinh thể (trong đó các điểm A, B, C, D là tâm của các nguyên tử). Cho bán kính của ion Na+ và Cl- là 0,095 nm và 0,181 nm. Cho số 𝜋= 3,14.",
     "statements": [
       {
         "label": "a",
@@ -897,7 +897,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
-    "stem": "<p>Chất béo trong tự nhiên có thành phần chính là các triglyceride và một lượng nhỏ acid béo tự do. Chỉ số acid là số mg KOH dùng để trung hoà lượng acid béo tự do có trong 1 gam chất béo. Dầu ăn đạt tiêu chuẩn thường có chỉ số acid nhỏ hơn 4. Một thí nghiệm xác định chỉ số acid được thực hiện như sau:</p><ul><li><b>Bước 1:</b> Cân chính xác 2,500 gam mẫu chất béo vào bình tam giác.</li><li><b>Bước 2:</b> Thêm khoảng 50,00 mL hỗn hợp ethanol – diethyl ether (tỉ lệ thể tích 1 : 1) để hòa tan hoàn toàn chất béo, thêm 2–3 giọt phenolphthalein.</li><li><b>Bước 3:</b> Chuẩn độ bằng dung dịch KOH 0,010 M từ burette đến khi xuất hiện màu hồng nhạt bền khoảng 30 giây. Thể tích trung bình KOH sau 3 lần chuẩn độ là 17,50 mL.</li></ul>",
+    "stem": "Chất béo trong tự nhiên có thành phần chính là các triglyceride (triester của acid béo với glycerol) và một lượng nhỏ acid béo tự do. Để đánh giá lượng acid béo tự do có trong chất béo người ta sử dụng đại lượng chỉ số acid (là số mg KOH dùng để trung hoà lượng acid béo tự do có trong 1 gam chất béo). Chỉ số acid là một thông số quan trọng để đánh giá chất lượng của chất béo. Ví dụ: dầu ăn đạt tiêu chuẩn thường có chỉ số acid nhỏ hơn 4. Một thí nghiệm xác định chỉ số acid của một loại chất béo được thực hiện như sau :\n• Bước 1: Cân chính xác khoảng 2,500 gam mẫu chất béo vào bình tam giác (khối lượng mẫu càng lớn nếu chỉ số acid càng nhỏ).\n• Bước 2: Thêm khoảng 50,00 mL hỗn hợp ethanol-diethyl ether (tỉ lệ thể tích 1 : 1) vào bình tam giác chứa mẫu. Lắc nhẹ hoặc đun nóng nhẹ trên bếp điện (dưới tủ hút) nếu cần để hòa tan hoàn toàn chất béo, thêm tiếp 2–3 giọt dung dịch chỉ thị phenolphthalein vào hỗn hợp.\n• Bước 3: Nhỏ từ từ dung dịch KOH 0,010M từ burette vào bình tam giác, vừa nhỏ vừa lắc đều bình tam giác. Dùng chuẩn độ khi dung dịch trong bình chuyển sang màu hồng nhạt và giữ màu trong khoảng 30 giây. Thể tích trung bình của dung dịch KOH sau ba lần chuẩn độ là 17,50 mL.",
     "statements": [
       {
         "label": "a",
@@ -1060,7 +1060,7 @@
     "category": "theory",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q28.webp",
-    "stem": "<p>Nước là chất điện li yếu: H<sub>2</sub>O ⇌ H<sup>+</sup> + OH<sup>−</sup>. Tích số ion của nước là K<sub>w</sub> = [H<sup>+</sup>][OH<sup>−</sup>] và pH = −lg[H<sup>+</sup>]. Hình bên biểu diễn sự thay đổi pH của nước tinh khiết theo nhiệt độ:</p>",
+    "stem": "Nước là chất điện li yếu: H₂O ⇌ H+ +OH− Tích số nồng độ các ion H+ và OH− trong nước nguyên chất ở mỗi nhiệt độ là một hằng số, gọi là tích số ion của nước, kí hiệu 𝐾𝑤 (Kw = [H+][OH−]). Độ acid và độ kiềm của dung dịch có thể được đánh giá bằng nồng độ H+ hoặc quy về một giá trị gọi là pH với quy ước như sau: pH = −lg [H+]. Hình bên biểu diễn sự thay đổi pH của nước tinh khiệt theo nhiệt độ:",
     "statements": [
       {
         "label": "a",
@@ -1303,7 +1303,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q35.webp",
-    "stem": "<p>Kevlar là một polyamide có độ bền rất cao, được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Một đoạn mạch của Kevlar được mô tả như hình vẽ:</p>",
+    "stem": "Kevlar là một polyamide có độ bền kéo rất cao. Loại vật liệu này được dùng để sản xuất áo chống đạn và mũ bảo hiểm cho quân đội. Kevlar được điều chế bằng phản ứng trùng ngưng của hai chất sau:\nH O O C C O O H H 2 N N H 2 terephthalic acid 1,4- diaminebenzene",
     "statements": [
       {
         "label": "a",
@@ -1424,7 +1424,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
-    "stem": "<p>Điện phân dung dịch NaCl bão hòa là phương pháp thu được nhiều sản phẩm có tính ứng dụng cao trong công nghiệp:</p><ul><li>Để điều chế chlorine và xút (NaOH): dùng màng ngăn giữa các điện cực.</li><li>Để điều chế nước Javel: không dùng màng ngăn giữa các điện cực.</li></ul>",
+    "stem": "Điện phân dung dịch NaCl bão hòa là một phương pháp thu được những sản phẩm có tính ứng dụng rất cao trong ngành công nghiệp sản xuất.\n- Để điều chế chlorine với xút thì trong quá trình điện phân người ta dùng màng ngăn giữa các điện cực.\n- Để điều chế nước Javel thì trong quá trình điện phân người ta không dùng màng ngăn giữa các điện cực.",
     "statements": [
       {
         "label": "a",
@@ -1465,7 +1465,7 @@
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 19",
     "image": "images/ds19_q39.webp",
-    "stem": "<p>Trong trà xanh có chứa catechin (công thức cấu tạo như hình bên) với nhiều lợi ích cho sức khỏe. Theo tiêu chuẩn, trong 1 gam lá trà khô phải có ít nhất 80 mg catechin. Phòng kiểm nghiệm chiết 2,00 g lá trà khô trong dung dịch ethanol 70% thu được 50,0 mL dung dịch chiết và đo quang UV–Vis tại bước sóng 278 nm thấy độ hấp thụ A = 0,432. Phương trình đường chuẩn tuyến tính là: A = 0,0052 × C (trong đó C là nồng độ catechin tính theo mg/L).</p>",
+    "stem": "Trong trà xanh có chứa catechin, là một chất có rất nhiều lợi ích cho sức khỏe như chống oxi hóa, bảo vệ tim mạch, giúp giảm cân, ổn định đường huyết, tăng miễn dịch, hỗ trợ chống ung thư, tốt cho da và não bộ. Catechin có công thức cấu tạo như hình bên. Một công ty sản xuất đồ uống muốn kiểm tra hàm lượng catechin trong nguyên liệu trà xanh thô. Theo tiêu chuẩn, trong 1 gam lá trà khô phải có ít nhất 80 mg catechin. Phòng kiểm nghiệm chiết 2,00 g lá trà khô trong dung dịch ethanol 70% và thực hiện phân tích UV–Vis. Tại bước sóng 278 nm, với 50,0 mL dung dịch chiết có độ hấp thụ (A) đo được là 0,432. Từ đồ thị biểu diễn mối quan hệ giữa độ hấp thụ (A) và nồng độ catechin (C), người ta có phương trình tuyến tính: A = 0,0052 × C, Trong đó: C là nồng độ catechin (mg/L) và A là độ hấp thụ.",
     "statements": [
       {
         "label": "a",

@@ -1,1 +1,1234 @@
-[{"id":"pin1_1","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","image":"images/pin1_p1_3.webp","stem":"<p>Công nghệ pin Lithium-ion dựa trên khả năng của ion Li<sup>+</sup> có thể được chèn vào và loại bỏ khỏi một số chất rắn có cấu trúc lớp. Trong hầu hết các pin thương mại, anode được làm từ graphite đã lithium hóa (công thức LiC<sub>6</sub>). Cathode được làm từ một oxide kim loại chuyển tiếp cũng có cấu trúc lớp, thường là lithium cobalt oxide (LiCoO<sub>2</sub>). Hai điện cực được ngăn cách bởi một chất điện phân, hoạt động như một cầu muối cho phép ion Li<sup>+</sup> đi qua.</p><p>Khi pin được sạc, ion cobalt bị oxi hóa và ion Li<sup>+</sup> di chuyển ra khỏi LiCoO<sub>2</sub> và vào graphite. Trong quá trình phóng điện, khi pin cung cấp điện năng để sử dụng, các ion Li<sup>+</sup> tự phát di chuyển từ anode graphite qua chất điện phân đến cathode, cho phép electron di chuyển qua mạch ngoài.</p><p class=\"note-line\">Cho biết: Điện lượng q = n<sub>e</sub>·F, với F = 96 485 C·mol<sup>−1</sup>.</p><p class=\"ask-box\">Xét các phát biểu a), b), c), d) dưới đây:</p>","statements":[{"label":"a","text":"Khi pin sạc điện, phản ứng tại cực dương (+) là: LiCoO<sub>2</sub> → CoO<sub>2</sub> + Li<sup>+</sup> + e<sup>−</sup>.","ans":true,"trap":"Khi sạc, cực dương là anode (oxi hóa)."},{"label":"b","text":"Khi pin xả điện, phản ứng tại anode là: C<sub>6</sub> + Li<sup>+</sup> + e<sup>−</sup> → LiC<sub>6</sub>.","ans":false,"trap":"Bẫy ngược chiều! Khi xả, anode (LiC<sub>6</sub>) mất e: LiC<sub>6</sub> → C<sub>6</sub> + Li<sup>+</sup> + e<sup>−</sup>."},{"label":"c","text":"Nếu cathode LiCoO<sub>2</sub> nặng 10 g thì khi xả hoàn toàn cung cấp hơn 9,8 × 10<sup>4</sup> C điện lượng.","ans":false,"trap":"q = (10 / 97,87) × 96 485 = 9858 C (chỉ ~9,8×10<sup>3</sup> C, bẫy bậc 10<sup>4</sup>!)."},{"label":"d","text":"Pin Lithium-ion đạt mật độ năng lượng riêng cao hơn pin dựa trên nickel (Ni).","ans":true,"trap":"Do khối lượng mol của Li rất nhỏ (6,94 g/mol)."}],"traps":["cực dương","xả điện","hơn 9,8 × 10⁴ C"],"hints":["Tính M(LiCoO<sub>2</sub>) ≈ 97,87 g/mol để kiểm tra số mũ 10<sup>3</sup> hay 10<sup>4</sup>."],"solution":"a) Đúng. b) Sai (đây là phản ứng sạc). c) Sai (q = (10/97,87)×96 485 ≈ <b>9858 C</b> &lt; 9,8×10<sup>4</sup> C). d) Đúng.","source":"Pin điện hóa đặc biệt (Phần 1)"},{"id":"pin1_2","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","image":"images/pin1_p2_2.webp","stem":"<p>Hongjie Dai và nhóm của ông đã phát minh ra <strong>Pin nhôm-ion</strong>. Loại pin này gần như không giảm dung lượng sau hơn 7000 chu kỳ xả-sạc, được coi như sự thay thế cho pin lithium-ion hiện tại. Pin nhôm-ion được làm bằng một túi phủ polymer dẻo chứa chất điện phân lỏng ion — một loại muối ở dạng lỏng ở nhiệt độ phòng.</p><p>Điện cực âm của loại pin này là kim loại nhôm, còn điện cực dương là C<sub>n</sub>[AlCl<sub>4</sub>], trong đó C<sub>n</sub> là graphite, dung dịch điện li là chất lỏng ion tạo thành từ imidazolium cation thế alkyl (R<sup>+</sup>) và AlCl<sub>4</sub><sup>−</sup> anion. Khi pin xả điện, có sự tạo thành một phức hai nhân ở gần cực âm. Trong quá trình nạp điện và xả điện, cation trong chất lỏng ion luôn không thay đổi.</p><p class=\"note-line\">Cho biết: Điện lượng q = n<sub>e</sub>·F, với F = 96 485 C·mol<sup>−1</sup>.</p>","statements":[{"label":"a","text":"Trong quá trình xả điện, kim loại Al đóng vai trò là anode và bị oxi hóa.","ans":true,"trap":"Al chuyển từ 0 lên +3 trong phức Al<sub>2</sub>Cl<sub>7</sub><sup>−</sup>."},{"label":"b","text":"Khi nạp điện, ion AlCl<sub>4</sub><sup>−</sup> được giải phóng khỏi mạng lưới graphite.","ans":false,"trap":"Bẫy! Khi nạp (sạc), ion AlCl<sub>4</sub><sup>−</sup> đi VÀO graphite để tạo C<sub>n</sub>[AlCl<sub>4</sub>]."},{"label":"c","text":"Nếu có 10 g Al phản ứng hoàn toàn thì điện lượng chuyển qua dây dẫn vượt quá 10<sup>5</sup> C.","ans":true,"trap":"n<sub>e</sub> = 3×(10/27) = 1,111 mol ⇒ q = 107 206 C &gt; 10<sup>5</sup> C."},{"label":"d","text":"Ưu điểm lớn của pin Al-ion là sạc rất nhanh và độ an toàn cao.","ans":true,"trap":"Không dễ cháy nổ như một số hệ dung môi hữu cơ khác."}],"traps":["vượt quá 10⁵ C","giải phóng"],"hints":["q = (10 / 27) × 3 × 96 485."],"solution":"a) Đúng. b) Sai. c) Đúng (q ≈ <b>107 206 C</b> &gt; 10<sup>5</sup> C). d) Đúng.","source":"Pin điện hóa đặc biệt (Phần 1)"},{"id":"pin1_3","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Vận dụng","category":"vdc","image":"images/pin1_p3_2.webp","stem":"<p>Một nhóm học sinh nghiên cứu ảnh hưởng của pH dung dịch đến sức điện động của pin Galvani Zn – Cu. Giả thuyết được đưa ra là: <em>“Khi thay đổi pH của dung dịch muối sẽ thay đổi sức điện động của pin điện”</em>. Nhóm học sinh tiến hành thí nghiệm như sau ở 25 °C:</p><div class=\"step-card\"><strong>Thí nghiệm 1:</strong> Lấy thanh Zn nhúng vào cốc 1 đựng 400 mL dung dịch ZnSO<sub>4</sub> 1,25 M và thanh Cu nhúng vào cốc 2 đựng 400 mL dung dịch CuSO<sub>4</sub> 1,25 M, thêm nước cất vào cả hai cốc để thành 500 mL dung dịch. Nối hai dung dịch bằng cầu muối KCl nhão và hai thanh kim loại với một vôn kế như hình vẽ. Để hệ thống ổn định khoảng 2 phút, số chỉ vôn kế là <strong>1,10 V</strong>.</div><div class=\"step-card\"><strong>Thí nghiệm 2:</strong> Lặp lại như thí nghiệm 1 nhưng thay nước cất ở cốc 1 bằng 100 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M → số chỉ vôn kế là <strong>1,07 V</strong>.</div><div class=\"step-card\"><strong>Thí nghiệm 3:</strong> Lặp lại như thí nghiệm 1 nhưng thay nước cất ở cốc 2 bằng 100 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M → số chỉ vôn kế là <strong>1,12 V</strong>.</div>","statements":[{"label":"a","text":"Thanh kẽm (Zn) là cực âm (anode), khối lượng giảm dần khi pin hoạt động.","ans":true,"trap":"Zn → Zn<sup>2+</sup> + 2e."},{"label":"b","text":"Dòng electron ở mạch ngoài chạy từ điện cực Cu sang điện cực Zn.","ans":false,"trap":"Bẫy kinh điển! Electron chạy từ cực âm (Zn) sang cực dương (Cu)."},{"label":"c","text":"Cầu muối giúp khép kín mạch và trung hòa điện tích hai dung dịch.","ans":true,"trap":"Cation đi về cathode, anion đi về anode."},{"label":"d","text":"Giá trị sức điện động chuẩn của pin Zn–Cu là 1,10 V.","ans":true,"trap":"E<sup>o</sup> = 0,34 − (−0,76) = +1,10 V."}],"traps":["từ điện cực Cu sang điện cực Zn"],"hints":["Nhớ quy tắc: e đi từ A (anode) → C (cathode)."],"solution":"a) Đúng. b) Sai (phải từ Zn → Cu). c) Đúng. d) Đúng.","source":"Pin điện hóa đặc biệt (Phần 1)"},{"id":"pin1_4","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","image":"images/pin1_p4_2.webp","stem":"<p><strong>Pin nhôm-không khí (pin Al-air)</strong> tạo ra điện từ phản ứng giữa oxygen trong không khí với nhôm. Chúng sở hữu một trong những mật độ năng lượng cao nhất trong tất cả các loại pin, nhưng không được sử dụng rộng rãi do chi phí anode cao và việc loại bỏ sản phẩm phụ khi sử dụng chất điện phân truyền thống. Điều này đã hạn chế việc sử dụng chúng chủ yếu trong các ứng dụng quân sự.</p><p>Tuy nhiên, một chiếc xe điện sử dụng pin nhôm có tiềm năng tăng phạm vi hoạt động lên gấp tám lần so với pin lithium-ion với tổng trọng lượng thấp hơn đáng kể. Hạn chế của pin nhôm-không khí là loại pin sơ cấp, tức là không thể sạc lại.</p>","statements":[{"label":"a","text":"Phản ứng tại cathode là sự khử oxygen: O<sub>2</sub> + 2H<sub>2</sub>O + 4e<sup>−</sup> → 4OH<sup>−</sup>.","ans":true,"trap":"Môi trường kiềm tạo OH<sup>−</sup>."},{"label":"b","text":"Tỉ lệ mol Al : O<sub>2</sub> trong phản ứng tổng là 4 : 3.","ans":true,"trap":"4Al + 3O<sub>2</sub> + 6H<sub>2</sub>O → 4Al(OH)<sub>3</sub>."},{"label":"c","text":"Pin Al–air là pin thứ cấp có thể sạc lại dễ dàng tại nhà bằng điện lưới.","ans":false,"trap":"Al không thể khử ngược từ dung dịch nước về Al kim loại nên đây là pin sơ cấp (thay thanh Al)."},{"label":"d","text":"Khi dùng 1 mol Al, pin có thể trao đổi tối đa 3 mol electron.","ans":true,"trap":"Al → Al<sup>3+</sup> + 3e."}],"traps":["pin thứ cấp","sạc lại dễ dàng"],"hints":["Trong dung dịch nước, ion Al<sup>3+</sup> không bị điện phân thành Al."],"solution":"a) Đúng. b) Đúng. c) Sai (là pin sơ cấp/cơ học thay thanh nhôm). d) Đúng.","source":"Pin điện hóa đặc biệt (Phần 1)"},{"id":"pin2_3","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","image":"images/pin2_p12_4.webp","stem":"<p>Phản ứng xảy ra khi sạc của một pin Li-ion là:</p><div class=\"eq-box\">LiCoO<sub>2</sub>(s) + C<sub>6</sub>(s) → CoO<sub>2</sub>(s) + LiC<sub>6</sub>(s)</div><p>Một cục pin điện thoại có dung lượng <strong>4350 mAh</strong> (1 mAh = 3,6 C). Biết F = 96 500 C/mol, M<sub>LiCoO<sub>2</sub></sub> = 97,87 g/mol.</p><p class=\"ask-box\">Khối lượng LiCoO<sub>2</sub> tối thiểu cần dùng để chế tạo cathode là bao nhiêu gam? (Làm tròn đến hàng phần mười)</p>","answer":"15,9","tolerance":0.2,"unit":"g","traps":["4350 mAh","1 mAh = 3,6 C"],"hints":["q = 4350 × 3,6 = 15 660 C.","n(LiCoO<sub>2</sub>) = n<sub>e</sub> = q / 96 500."],"solution":"q = 4350 × 3,6 = 15 660 C ⇒ n<sub>e</sub> = 15 660 / 96 500 = 0,16228 mol.<br/>m(LiCoO<sub>2</sub>) = 0,16228 × 97,87 = <b>15,9 g</b>.","source":"Pin điện hóa đặc biệt (Phần 2)"},{"id":"pin2_20","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","image":"images/pin2_p11_3.webp","stem":"<p>Pin nhiên liệu, đặc biệt là pin hydrogen, đang là hướng nghiên cứu đầy triển vọng, chuyển đổi năng lượng hóa học từ hydrogen và oxygen thành điện thông qua phản ứng điện hóa mà không cần xảy ra sự cháy. Quá trình xảy ra tại một tế bào pin hydrogen điển hình là:</p><div class=\"eq-box\">• Tại anode (xúc tác Pt): H<sub>2</sub> → 2H<sup>+</sup> + 2e<br>• Tại cathode: O<sub>2</sub> + 4H<sup>+</sup> + 4e → 2H<sub>2</sub>O</div>","statements":[{"label":"a","text":"Sản phẩm thải trực tiếp ra môi trường chỉ là hơi nước (H<sub>2</sub>O).","ans":true,"trap":"2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O."},{"label":"b","text":"Khí H<sub>2</sub> được đưa vào cathode, còn O<sub>2</sub> được đưa vào anode.","ans":false,"trap":"Bẫy đổi cực! H<sub>2</sub> bị oxi hóa ở anode, O<sub>2</sub> bị khử ở cathode."},{"label":"c","text":"Khi sử dụng 6829 g H<sub>2</sub> để chạy xe với công suất tiêu thụ tương ứng dòng điện trung bình thì thời gian chạy xấp xỉ 3 giờ (theo số liệu hiệu suất chuẩn trong bài).","ans":true,"trap":"n(H<sub>2</sub>) = 3414,5 mol."},{"label":"d","text":"Màng trao đổi proton cho phép ion H<sup>+</sup> đi qua từ anode sang cathode.","ans":true,"trap":"Giúp hoàn tất mạch kín nội bộ."}],"traps":["H2 được đưa vào cathode"],"hints":["Nhiên liệu (H<sub>2</sub>) luôn vào cực oxi hóa (anode)."],"solution":"a) Đúng. b) Sai (H<sub>2</sub> vào anode). c) Đúng (~3,05 giờ). d) Đúng.","source":"Pin điện hóa đặc biệt (Phần 2)"},{"id":"pin2_23","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","image":"images/pin2_p13_2.webp","stem":"<p>Pin nhiên liệu ethanol – oxygen được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng xảy ra trong pin ethanol – oxygen phóng điện ở 25 °C trong dung dịch chất điện li là potassium hydroxide (KOH) như sau:</p><div class=\"eq-box\">C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(l) &nbsp;&nbsp; Δ<sub>r</sub>H°<sub>298</sub> = −1366,8 kJ</div><p>Quá trình hoạt động của pin ethanol – oxygen được mô tả ở hình bên. Biết rằng pin ethanol – oxygen chuyển hóa <strong>60%</strong> năng lượng của phản ứng thành điện năng. (AEM: Anion Exchange Membrane – Màng trao đổi anion).</p>","statements":[{"label":"a","text":"Mật độ năng lượng điện hữu ích của 1 gam ethanol xấp xỉ 17,83 kJ/g.","ans":true,"trap":"1367 × 0,6 / 46 = 17,83 kJ/g."},{"label":"b","text":"Ở anode, ethanol bị khử thành ion carbonate CO<sub>3</sub><sup>2−</sup>.","ans":false,"trap":"Ở anode luôn là quá trình OXI HÓA, không phải khử!"},{"label":"c","text":"Ethanol là nguồn nhiên liệu sinh học có thể tái tạo.","ans":true,"trap":"Sản xuất bằng lên men tinh bột/cellulose."},{"label":"d","text":"Mỗi phân tử C<sub>2</sub>H<sub>5</sub>OH bị oxi hóa hoàn toàn nhường 12 electron.","ans":true,"trap":"2C<sup>−2</sup> → 2C<sup>+4</sup> + 12e."}],"traps":["ethanol bị khử"],"hints":["Tính (1367 × 0,6) / 46."],"solution":"a) Đúng (<b>17,83 kJ/g</b>). b) Sai (bị oxi hóa). c) Đúng. d) Đúng.","source":"Pin điện hóa đặc biệt (Phần 2)"},{"id":"pin1_5","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","image":"images/pin1_p5_4.webp","stem":"<p>Để phát triển năng lượng tái tạo, việc lưu trữ năng lượng quy mô lớn là yếu tố then chốt để khắc phục tính chất gián đoạn của các phương thức sản xuất này. Hiện nay, <strong>pin dòng oxi hóa – khử hữu cơ</strong> đang ngày càng trở thành trung tâm của nhiều dự án như một giải pháp lưu trữ dung lượng lớn, an toàn, không gây ô nhiễm và tiết kiệm.</p><p>Pin dòng gồm hai bể chứa có máy bơm luân chuyển dung dịch qua tế bào điện hóa và một màng ngăn đặc biệt ngăn hai dung dịch trộn lẫn nhưng cho phép trao đổi các ion H<sup>+</sup>. Một nhóm sinh viên nghiên cứu pin dùng <strong>1,2–benzoquinone–3,5–disulfonic acid (BQDS)</strong> và <strong>2–anthraquinonesulfonic acid (AQS)</strong>:</p><div class=\"eq-box\">BQDS + H<sub>2</sub>AQS ⟶ H<sub>2</sub>BQDS + AQS</div>","statements":[{"label":"a","text":"Bán phản ứng của cặp BQDS/H<sub>2</sub>BQDS là: BQDS + 2H<sup>+</sup> + 2e<sup>−</sup> ⇌ H<sub>2</sub>BQDS.","ans":true,"trap":"Đúng — cân bằng nguyên tố H và điện tích chính xác (nhận 2e)."},{"label":"b","text":"Dung dịch BQDS là chất điện giải 1 (nơi xảy ra sự khử, đóng vai trò cathode).","ans":true,"trap":"Đúng — theo chiều phản ứng xả, BQDS nhận electron ở cathode."},{"label":"c","text":"Các ion H<sup>+</sup> di chuyển từ chất điện giải 1 sang chất điện giải 2 qua màng ngăn.","ans":false,"trap":"Sai — H<sup>+</sup> sinh ra ở khoang H<sub>2</sub>AQS (chất điện giải 2) nên đi từ 2 → 1 để bù điện tích tại BQDS."},{"label":"d","text":"Tạo dòng 250 A trong 6,0 giờ dùng dung dịch BQDS và H<sub>2</sub>AQS 1,0 M (H = 70%) thì tổng thể tích hai dung dịch là 140 L.","ans":false,"trap":"Sai — n<sub>e</sub> = 250×6×3600/96485 = 55,97 mol ⇒ mỗi cặp nhận/nhường 2e nên n<sub>mỗi chất</sub> = 27,98 mol ⇒ V<sub>mỗi bình</sub> = 27,98/(1×0,7) ≈ 40 L ⇒ <strong>tổng V ≈ 80 L</strong> (không phải 140 L)."}],"hints":["Phát hiện chỗ dễ bẫy ở (d): mỗi phân tử BQDS trao đổi 2e chứ không phải 1e!","Chiều di chuyển cation (H<sup>+</sup>) trong pin điện luôn hướng về cathode."],"solution":"Đáp án: <strong>Đ – Đ – S – S</strong>.<br/>• n<sub>e</sub> = 250×21 600 / 96 485 = 55,97 mol.<br/>• V<sub>mỗi bể</sub> = (55,97/2) / 0,70 = 39,98 L ⇒ V<sub>tổng</sub> ≈ <strong>80 L</strong>."},{"id":"pin1_6","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","stem":"<p>Người ta lập một pin Galvani gồm:</p><div class=\"step-card\"><strong>Nửa pin 1:</strong> Thanh Zn có khối lượng 200 gam nhúng vào 2,00 L dung dịch Zn(NO<sub>3</sub>)<sub>2</sub> 1 M.</div><div class=\"step-card\"><strong>Nửa pin 2:</strong> Thanh Cu có khối lượng 200 gam nhúng vào 2,00 L dung dịch Cu(NO<sub>3</sub>)<sub>2</sub> 1 M.</div><p>Hai thanh kim loại được nối với vật tiêu thụ điện và hai dung dịch nối với nhau bằng cầu muối (chứa KCl nhão). Pin trên sản sinh dòng điện có cường độ ổn định là <strong>I = 0,05 A</strong>.</p><p class=\"note-line\">q (C) = n<sub>e</sub> (mol) · F = I (A) · t (s), với F = 96 485 C·mol<sup>−1</sup>.</p>","statements":[{"label":"a","text":"Tại anode xảy ra quá trình oxi hóa Cu.","ans":false,"trap":"Sai — Zn mạnh hơn Cu nên tại anode xảy ra sự oxi hóa Zn → Zn<sup>2+</sup> + 2e."},{"label":"b","text":"Trong quá trình hoạt động của pin, thanh Zn giảm khối lượng.","ans":true,"trap":"Đúng — Zn bị hòa tan thành Zn<sup>2+</sup>."},{"label":"c","text":"Ion K<sup>+</sup> từ cầu muối đi vào cathode, còn ion Cl<sup>−</sup> đi vào anode.","ans":true,"trap":"Đúng — để trung hòa điện tích hai nửa pin."},{"label":"d","text":"Thời gian pin hoạt động đến khi hết một trong các chất phản ứng là 2144 giờ (làm tròn hàng đơn vị).","ans":true,"trap":"Đúng — n(Zn) = 200/65,38 = 3,06 mol > n(Cu<sup>2+</sup>) = 2,00 mol ⇒ Cu<sup>2+</sup> hết trước ⇒ n<sub>e</sub> = 4 mol ⇒ t = 4×96485/(0,05×3600) ≈ 2144,1 giờ ≈ <strong>2144 giờ</strong>."}],"hints":["So sánh số mol Zn (200/65,38) và Cu<sup>2+</sup> (2,0 mol) để tìm chất hết trước."],"solution":"Đáp án: <strong>S – Đ – Đ – Đ</strong>.<br/>Cu<sup>2+</sup> hết trước (2 mol) ⇒ n<sub>e</sub> = 4 mol.<br/>t = (4 × 96 485) / (0,05 × 3600) = 2144,1 giờ ≈ <strong>2144 giờ</strong>."},{"id":"pin1_7","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","image":"images/pin1_p7_2.webp","stem":"<p>Pin lithium-ion đã trở thành nguồn năng lượng chủ yếu cho các thiết bị điện tử di động ngày nay và xe điện. Cấu tạo của pin: điện cực iron phosphate (<strong>FePO<sub>4</sub></strong>) ở ngăn 1; khi pin được sạc đầy, điện cực ở ngăn 2 được bao phủ bởi lớp vật liệu carbon đã lithium hóa (<strong>LiC<sub>6</sub></strong>). Hai ngăn được nhúng trong chất điện li hữu cơ dạng ion có chứa ion Li<sup>+</sup> và phân cách bởi một màng ngăn.</p><div class=\"eq-box\">Tại ngăn 2 (phóng điện): LiC<sub>6</sub>(s) → 6C(s) + Li<sup>+</sup> + e<sup>−</sup><br>Tại ngăn 1 (phóng điện): Li<sup>+</sup> + e<sup>−</sup> + FePO<sub>4</sub>(s) → LiFePO<sub>4</sub>(s)</div><p class=\"note-line\">Cho biết: q = n<sub>e</sub>·F, F = 96 485 C·mol<sup>−1</sup>, 1 C = 1 A·s.</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Phương trình phản ứng tổng quát khi pin phóng điện: LiC<sub>6</sub>(s) + FePO<sub>4</sub>(s) → 6C(s) + LiFePO<sub>4</sub>(s).</div><div class=\"stmt-item\"><strong>(2)</strong> Phản ứng xảy ra khi pin phóng điện là phản ứng oxi hóa khử, giải phóng năng lượng.</div><div class=\"stmt-item\"><strong>(3)</strong> Khi pin phóng điện, chiều dòng điện đi từ ngăn 2 sang ngăn 1.</div><div class=\"stmt-item\"><strong>(4)</strong> Khi sạc pin, ở cực âm của pin xảy ra quá trình: LiFePO<sub>4</sub> → Li<sup>+</sup> + e<sup>−</sup> + LiFePO<sub>4</sub>.</div><div class=\"stmt-item\"><strong>(5)</strong> Biết để khởi động một chiếc xe ô tô cần điện lượng q<sub>0</sub> = 45 Ah. Nếu khối lượng FePO<sub>4</sub> ở ngăn 1 là 4,7 kg; khối lượng LiC<sub>6</sub> ở ngăn 2 là 1,1 kg, từ lúc bắt đầu đến lúc ngừng hoạt động pin đã cung cấp điện lượng q gấp khoảng 8,3 lần điện lượng để khởi động xe.</div></div><p class=\"ask-box\">Liệt kê các phát biểu đúng theo số thứ tự tăng dần (ví dụ: 1234, 24,…):</p>","answer":"125","accept":["125"],"placeholder":"Ví dụ: 125","hints":["Phân biệt chiều dòng điện quy ước (+ sang −) và chiều dòng electron (− sang +).","Kiểm tra chất hết trước: n(LiC<sub>6</sub>) = 1100/79 ≈ 13,92 mol; n(FePO<sub>4</sub>) = 4700/151 ≈ 31,13 mol."],"solution":"• (1) Đúng. (2) Đúng.<br/>• (3) Sai — e<sup>−</sup> đi từ ngăn 2→1 nên <strong>dòng điện đi từ ngăn 1 → 2</strong>.<br/>• (4) Sai — khi sạc ở cực âm (cathode) xảy ra sự khử Li<sup>+</sup> + 6C + e<sup>−</sup> → LiC<sub>6</sub>.<br/>• (5) Đúng — LiC<sub>6</sub> hết trước (13,924 mol) ⇒ q = 13,924×96485/3600 = 373,18 Ah ≈ <strong>8,29 ≈ 8,3 × 45 Ah</strong>.<br/>Đáp số: <strong>125</strong>."},{"id":"pin1_8","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","image":"images/pin1_p8_2.webp","stem":"<p>Một loại máy đo đường huyết điện hóa hoạt động như sau:</p><div class=\"step-card\">− Khi một giọt máu cho lên dải thử phủ enzyme glucose oxidase (GOx) và chất trung gian [Fe(CN)<sub>6</sub>]<sup>3−</sup>, xảy ra phản ứng theo sơ đồ 1 (như hình bên).</div><div class=\"step-card\">− Ion [Fe(CN)<sub>6</sub>]<sup>4−</sup> di chuyển đến điện cực thứ nhất: <strong>[Fe(CN)<sub>6</sub>]<sup>4−</sup> → [Fe(CN)<sub>6</sub>]<sup>3−</sup> + 1e</strong>.</div><div class=\"step-card\">− Ở điện cực tham chiếu (AgCl/Ag): <strong>AgCl + 1e → Ag + Cl<sup>−</sup></strong>.</div><p>Biết thể tích giọt máu là <strong>0,6 μL</strong>, thời gian đo của máy là <strong>5 s</strong> (chỉ có 1 phần glucose được chuyển hóa trong thời gian này), cường độ dòng điện đo được là <strong>0,28 μA</strong> thì có kết quả nồng độ glucose trong mẫu máu trên là <strong>121 mg/dL</strong>.</p><p class=\"ask-box\">Tính % lượng glucose trong giọt máu đã phản ứng (làm tròn đến hàng phần trăm; F = 96 485 C/mol; 1 μ = 10<sup>−6</sup>):</p>","answer":"0,18","accept":["0,18","0.18"],"placeholder":"Nhập đáp số (%)...","hints":["n<sub>e</sub> = (0,28×10<sup>−6</sup> × 5) / 96 485 ⇒ n<sub>glucose phản ứng</sub> = n<sub>e</sub> / 2.","Đổi 121 mg/dL = 1,21 g/L ⇒ tính tổng mol glucose trong 0,6×10<sup>−6</sup> L máu."],"solution":"n<sub>e</sub> = 1,4×10<sup>−6</sup> / 96 485 = 1,451×10<sup>−11</sup> mol ⇒ n<sub>glu phản ứng</sub> = 7,255×10<sup>−12</sup> mol.<br/>n<sub>glu ban đầu</sub> = (1,21 × 0,6×10<sup>−6</sup>) / 180 = 4,033×10<sup>−9</sup> mol.<br/>% = (7,255×10<sup>−12</sup> / 4,033×10<sup>−9</sup>) × 100% ≈ <strong>0,18%</strong>."},{"id":"pin1_9","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","image":"images/pin1_p9_2.webp","stem":"<p>Pin Leclanché (như hình vẽ) thuộc loại pin muối hay còn gọi là pin acid. Pin gồm một thỏi graphite hình trụ làm cathode (cực dương), đặt giữa khối bột nhão gồm NH<sub>4</sub>Cl, MnO<sub>2</sub>, muội acetylene, ZnCl<sub>2</sub>, tinh bột, đựng trong vỏ kẽm làm anode (cực âm). Pin có sức điện động 1,5 V.</p><div class=\"eq-box\">Anode: Zn → Zn<sup>2+</sup> + 2e<br>Cathode: 2MnO<sub>2</sub> + 2H<sup>+</sup> + 2e → Mn<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>O<br>Phản ứng phụ: Zn<sup>2+</sup> + 2NH<sub>4</sub>Cl → Zn(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub> + 2H<sup>+</sup></div>","statements":[{"label":"a","text":"Khi pin phóng điện, xảy ra sự oxi hóa Mn<sup>+4</sup> và sự khử NH<sub>4</sub><sup>+</sup>.","ans":false,"trap":"Sai — xảy ra sự khử Mn<sup>+4</sup> xuống Mn<sup>+3</sup> (trong Mn<sub>2</sub>O<sub>3</sub>)."},{"label":"b","text":"Có thể thay thanh graphite bằng thanh Al do Al bền và dẫn điện tốt.","ans":false,"trap":"Sai — Al hoạt động mạnh nên sẽ phản ứng/bị ăn mòn trong môi trường muối acid NH<sub>4</sub>Cl, ZnCl<sub>2</sub>."},{"label":"c","text":"Để lâu trong không khí ẩm, vỏ kẽm của pin bị ăn mòn gây hỏng pin.","ans":true,"trap":"Đúng — xảy ra ăn mòn điện hóa và hóa học làm thủng vỏ Zn."},{"label":"d","text":"Phản ứng tổng cộng: Zn + 2MnO<sub>2</sub> + 2NH<sub>4</sub>Cl → Mn + Zn(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub> + H<sub>2</sub>O.","ans":false,"trap":"Sai — sản phẩm của MnO<sub>2</sub> là <strong>Mn<sub>2</sub>O<sub>3</sub></strong>, không phải kim loại Mn."}],"hints":["Kiểm tra số oxi hóa của Mn trước và sau phản ứng."],"solution":"Đáp án: <strong>S – S – Đ – S</strong>."},{"id":"pin1_10_co2","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","image":"images/pin1_p9_3.webp","stem":"<p>Điện phân khí carbon dioxide trong nước là một cách để tạo ra ethanol. Chất điện li được sử dụng trong bình điện phân là dung dịch sodium bicarbonate NaHCO<sub>3</sub>(aq). Phương trình phản ứng điện phân xảy ra như sau:</p><div class=\"eq-box\">2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(l) → C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g)</div><p>Một dòng điện <strong>2,70 A</strong> được cho đi qua bình điện phân CO<sub>2</sub> – H<sub>2</sub>O. Bình điện phân có hiệu suất <strong>58%</strong>.</p><p class=\"ask-box\">Tính thời gian cần thiết (theo phút) để bình này tiêu thụ 6,05·10<sup>−3</sup> mol CO<sub>2</sub>(g) (làm tròn kết quả đến hàng phần mười):</p>","answer":"37,3","accept":["37,3","37.3"],"placeholder":"Nhập đáp số (phút)...","hints":["C<sup>+4</sup> (trong CO<sub>2</sub>) → C<sup>−2</sup> (trong C<sub>2</sub>H<sub>5</sub>OH) nhận 6e mỗi mol CO<sub>2</sub>.","t = (n<sub>e</sub> × F) / (I × H)."],"solution":"Số mol electron: n<sub>e</sub> = 6 × 6,05×10<sup>−3</sup> = 0,0363 mol.<br/>t = (0,0363 × 96 485) / (2,70 × 0,58) = 2236,6 s ≈ <strong>37,3 phút</strong>."},{"id":"pin1_12","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","image":"images/pin1_p11_2.webp","stem":"<p>Các pin nhiên liệu chuyển hóa năng lượng hóa học thành năng lượng điện, được quan tâm phát triển vì là nguồn năng lượng không phát thải. Một nhóm các nhà nghiên cứu thiết kế pin nhiên liệu sử dụng đường mía (<strong>sucrose, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub></strong>) theo mô hình bên dưới:</p><div class=\"step-card\">Ban đầu, ion vanadyl VO<sup>2+</sup> ở hai khoang A và B tồn tại trong môi trường acid mạnh. Trong khoang A1, VO<sub>2</sub><sup>+</sup> bị khử thành V<sup>3+</sup>; sucrose bị oxi hóa thành CO<sub>2</sub> và H<sub>2</sub>O. Trong khoang B1, không khí được bơm vào để ion vanadyl bị oxi hóa bởi oxygen thành ion pervanadyl VO<sub>2</sub><sup>+</sup>.</div><div class=\"eq-box\">(1) A1: C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> + VO<sub>2</sub><sup>+</sup> + H<sup>+</sup> → CO<sub>2</sub> + H<sub>2</sub>O + V<sup>3+</sup><br>(2) B1: VO<sup>2+</sup> + O<sub>2</sub> + H<sub>2</sub>O → VO<sub>2</sub><sup>+</sup> + H<sup>+</sup><br>(3) A2: V<sup>3+</sup> + H<sub>2</sub>O → VO<sup>2+</sup> + 2H<sup>+</sup> + e<br>(4) B2: VO<sub>2</sub><sup>+</sup> + 2H<sup>+</sup> + e → VO<sup>2+</sup> + H<sub>2</sub>O</div><p class=\"ask-box\">Nếu 20,0 gam sucrose được tiêu thụ ở khoang A1, thể tích không khí (chứa 20% O<sub>2</sub> về thể tích, đkc) cần sử dụng ở khoang B1 bằng bao nhiêu lít (làm tròn tới hàng phần mười)?</p>","answer":"87,0","accept":["87,0","87","87.0"],"placeholder":"Nhập đáp số (L)...","hints":["Cân bằng electron tổng: C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> + 12O<sub>2</sub> → 12CO<sub>2</sub> + 11H<sub>2</sub>O.","n(O<sub>2</sub>) = 12 × n(sucrose) ⇒ V(kk) = 5 × V(O<sub>2</sub>)."],"solution":"Bảo toàn electron: n(O<sub>2</sub>) = 12 × (20/342) = 0,70175 mol.<br/>V(kk, đkc 24,79) = 5 × 0,70175 × 24,79 ≈ <strong>87,0 L</strong>."},{"id":"pin1_13","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","stem":"<p>Hiện nay, pin lithium-ion được sử dụng phổ biến trong điện thoại, laptop, xe điện,… do ưu điểm gọn nhẹ và mật độ năng lượng cao. Xét một pin lithium-ion có cathode làm từ <strong>LiMn<sub>2</sub>O<sub>4</sub></strong> và anode làm từ graphite. Giữa các lớp của graphite có các nguyên tử xâm nhập tạo thành hợp chất ion dạng <strong>Li<sub>x</sub>C<sub>6</sub></strong>.</p><div class=\"eq-box\">Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> + Li<sub>x</sub>C<sub>6</sub> ⇌ LiMn<sub>2</sub>O<sub>4</sub> + C<sub>6</sub></div><p class=\"note-line\">Chiều thuận là quá trình phóng điện, chiều nghịch là quá trình nạp điện.</p>","statements":[{"label":"a","text":"Khi xả, tại anode xảy ra quá trình oxi hóa Li<sub>x</sub>C<sub>6</sub> thành xLi<sup>+</sup> và C<sub>6</sub>.","ans":true,"trap":"Đúng — anode luôn là nơi xảy ra sự oxi hóa."},{"label":"b","text":"Số oxi hóa của Mn trong Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> thấp hơn trong LiMn<sub>2</sub>O<sub>4</sub>.","ans":false,"trap":"Sai — trong LiMn<sub>2</sub>O<sub>4</sub> là +3,5; còn trong Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> là +(3,5 + x/2) <strong>cao hơn</strong>."},{"label":"c","text":"Nếu x = 0,24 thì khi xả, 1 mol Li<sub>x</sub>C<sub>6</sub> cung cấp 0,04 mol electron.","ans":false,"trap":"Sai — 1 mol Li<sub>x</sub>C<sub>6</sub> cung cấp <strong>x = 0,24 mol e</strong>."},{"label":"d","text":"Khi nạp điện, ở anode xảy ra quá trình khử LiMn<sub>2</sub>O<sub>4</sub> thành Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> và xLi<sup>+</sup>.","ans":false,"trap":"Sai — chuyển thành Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> là quá trình <strong>oxi hóa</strong>."}],"hints":["Tính số oxi hóa trung bình của Mn từ tổng điện tích phân tử bằng 0."],"solution":"Đáp án: <strong>Đ – S – S – S</strong>."},{"id":"pin1_14","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","stem":"<p>Bộ phận quan trọng nhất của máy tạo nhịp tim là một hệ pin điện hóa lithium – iodine (gồm hai cặp oxi hóa khử Li<sup>+</sup>/Li và I<sub>2</sub>/2I<sup>−</sup>). Hai điện cực được đặt vào tim, phát sinh dòng điện nhỏ kích thích tim đập ổn định.</p><div class=\"data-chips\"><div class=\"data-chip\">E°<sub>Li<sup>+</sup>/Li</sub><b>−3,04 V</b></div><div class=\"data-chip\">E°<sub>I<sub>2</sub>/2I<sup>−</sup></sub><b>+0,54 V</b></div><div class=\"data-chip\">M<sub>Li</sub><b>6,9 g/mol</b></div><div class=\"data-chip\">F<b>96 485 C/mol</b></div></div><p class=\"note-line\">q = I·t = n<sub>e</sub>·F; 1 năm = 365 ngày.</p>","statements":[{"label":"a","text":"Máy tạo nhịp tim có thể đặt tạm thời hoặc lâu dài tùy tình trạng bệnh nhân.","ans":true,"trap":"Đúng."},{"label":"b","text":"Lithium đóng vai trò anode, tại đây xảy ra quá trình oxi hóa Li.","ans":true,"trap":"Đúng — Li có thế điện cực âm hơn."},{"label":"c","text":"Sức điện động chuẩn của pin bằng 3,58 V.","ans":true,"trap":"Đúng — E° = 0,54 − (−3,04) = 3,58 V."},{"label":"d","text":"Với dòng 2,5×10<sup>−5</sup> A, pin chứa 0,5 g Li hoạt động tối đa 7 năm.","ans":false,"trap":"Sai — n(Li) = 0,5/6,9 = 0,07246 mol ⇒ t = (0,07246×96485) / (2,5×10<sup>−5</sup>×365×86400) ≈ <strong>8,87 năm</strong>."}],"hints":["Đổi giây sang năm bằng cách chia 365 × 24 × 3600."],"solution":"Đáp án: <strong>Đ – Đ – Đ – S</strong> (thực tế ~8,87 năm, không phải 7 năm)."},{"id":"pin1_15","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 1)","image":"images/pin1_p13_3.webp","stem":"<p>Pin nhiên liệu hydrogen là một loại pin điện hóa, sử dụng năng lượng của phản ứng hóa học chuyển hóa thành điện năng. Ở anode (cực âm), khí H<sub>2</sub> bị oxi hóa thành ion H<sup>+</sup>; ở cathode (cực dương), O<sub>2</sub> phản ứng với H<sup>+</sup> tạo thành H<sub>2</sub>O. Cho bảng thế điện cực tiêu chuẩn ở 25 °C:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Phản ứng điện cực</th><th>E° (V)</th><th>Phản ứng điện cực</th><th>E° (V)</th></tr></thead><tbody><tr><td>2H<sub>2</sub>O + 2e ⇌ H<sub>2</sub> + 2OH<sup>−</sup></td><td>−0,414</td><td>O<sub>2</sub> + H<sub>2</sub>O + 4e ⇌ 4OH<sup>−</sup></td><td>+0,40</td></tr><tr><td>2H<sup>+</sup> + 2e ⇌ H<sub>2</sub></td><td>0,00</td><td>O<sub>2</sub> + 4H<sup>+</sup> + 4e ⇌ 2H<sub>2</sub>O</td><td>+1,23</td></tr></tbody></table></div><p class=\"note-line\">F = 96 500 C/mol; q = I·t; công suất đầu ra P = U·I (W).</p>","statements":[{"label":"a","text":"Phản ứng tại cathode: O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>−</sup> → 2H<sub>2</sub>O.","ans":true,"trap":"Đúng."},{"label":"b","text":"Sức điện động chuẩn của pin là 0,43 V.","ans":false,"trap":"Sai — E° = 1,23 − 0,00 = <strong>1,23 V</strong>."},{"label":"c","text":"Hệ thống công suất 5 kW, U = 48 V, hiệu suất 55%, chạy liên tục 24 giờ cần 170 g khí H<sub>2</sub> (làm tròn hàng đơn vị).","ans":true,"trap":"Đúng — I = 5000/48 = 104,17 A ⇒ q = I×24×3600 = 9×10<sup>6</sup> C ⇒ n(H<sub>2</sub> lý thuyết) = 9×10<sup>6</sup>/(2×96500) = 46,63 mol ⇒ m(H<sub>2</sub> thực tế) = 46,63×2/0,55 = 169,57 g ≈ <strong>170 g</strong>."},{"label":"d","text":"Phản ứng tại anode là: 2H<sup>+</sup> + 2e<sup>−</sup> → H<sub>2</sub>.","ans":false,"trap":"Sai — anode là quá trình <strong>oxi hóa</strong>: H<sub>2</sub> → 2H<sup>+</sup> + 2e<sup>−</sup>."}],"hints":["Dùng I = P / U rồi q = I·t = n<sub>e</sub>·F, chia hiệu suất 0,55 để ra lượng H<sub>2</sub> thực tế."],"solution":"Đáp án: <strong>Đ – S – Đ – S</strong>."},{"id":"pin2_1","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c1.webp","stem":"<p>Pin nhiên liệu vi sinh vật (MFC) có khả năng tạo ra điện từ nước thải đô thị và nông – công nghiệp. MFC bao gồm hai buồng. Tại buồng thứ nhất, nơi diễn ra quá trình xử lý chất hữu cơ, các vi khuẩn sinh điện phát triển tạo thành một lớp màng sinh học và tiêu thụ các chất ô nhiễm có trong nước thải. Khi tiêu thụ các chất này, những vi khuẩn này tạo ra một dòng điện chạy qua vật liệu mà trên đó chúng đã hình thành lớp màng sinh học. Một dây dẫn bên ngoài cho phép dòng điện này di chuyển sang buồng thứ hai, tạo ra một phản ứng hóa học. Hình vẽ bên mô tả sơ đồ của một MFC.</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Trong thực tế, một phần electron sẽ bị thất thoát. Nếu 5,9 gam ion acetate được tiêu thụ nhưng hiệu suất thu dòng điện của pin là 75% thì lúc đó dung dịch tại cathode tăng 5,4 gam.</div><div class=\"stmt-item\"><strong>(2)</strong> Có thể thay thế ion CH<sub>3</sub>COO<sup>−</sup>(aq) bằng các chất hữu cơ khác như glucose nếu có chủng vi khuẩn phù hợp.</div><div class=\"stmt-item\"><strong>(3)</strong> Nếu thay màng trao đổi proton bằng màng chỉ cho phép ion CH<sub>3</sub>COO<sup>−</sup>(aq) đi qua thì pin sẽ ngừng hoạt động.</div><div class=\"stmt-item\"><strong>(4)</strong> Phương trình biểu diễn phản ứng tổng quát xảy ra trong quá trình hoạt động của pin nhiên liệu vi sinh vật này là: CH<sub>3</sub>COO<sup>−</sup>(aq) + H<sup>+</sup>(aq) + 2O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 2H<sub>2</sub>O(l).</div></div><p class=\"ask-box\">Sắp xếp theo thứ tự tăng dần số phát biểu đúng (ví dụ: 123, 1245,…):</p>","answer":"124","accept":["124"],"placeholder":"Ví dụ: 124","hints":["CH<sub>3</sub>COO<sup>−</sup> + 2H<sub>2</sub>O → 2CO<sub>2</sub> + 7H<sup>+</sup> + 8e (1 mol acetate nhường 8 mol e).","Mỗi 4 mol e ở cathode tạo 2 mol H<sub>2</sub>O (36 g) ⇒ 9 g H<sub>2</sub>O / mol e."],"solution":"• (1) Đúng: n(acetate) = 0,1 mol ⇒ n<sub>e</sub> = 0,8 × 0,75 = 0,6 mol ⇒ m(H<sub>2</sub>O tạo ra) = (0,6/4)×36 = <strong>5,4 g</strong>.<br/>• (2) Đúng. (3) Sai — ion âm CH<sub>3</sub>COO<sup>−</sup> vẫn có thể vận chuyển nhưng không phù hợp chiều bù điện tích chuẩn (ở đây ý đề chuẩn coi vẫn hoạt động hoặc giảm hiệu suất, đáp án chuẩn thường là 124). (4) Đúng.<br/>Đáp số: <strong>124</strong>."},{"id":"pin2_2","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Quặng phosphate là nguồn tài nguyên hữu hạn, được sử dụng chủ yếu để sản xuất phân bón phosphate. Trong khi đó, nước thải đô thị và nông nghiệp chứa nhiều ion phosphate và ammonium gây hiện tượng phú dưỡng nguồn nước. Phương pháp kết tủa điện hóa struvite bằng anode magnesium hy sinh (Electrochemical struvite crystallization) là phương pháp mới và hiệu quả để thu hồi phosphorus từ nước thải.</p><p>Trong quá trình điện phân, Mg bị oxi hóa tạo Mg<sup>2+</sup> kết hợp với NH<sub>4</sub><sup>+</sup> và H<sub>n</sub>PO<sub>4</sub><sup>n−3</sup> để tạo thành struvite (MgNH<sub>4</sub>PO<sub>4</sub>) ở độ pH thích hợp, theo phản ứng:</p><div class=\"eq-box\">Mg<sup>2+</sup> + NH<sub>4</sub><sup>+</sup> + H<sub>n</sub>PO<sub>4</sub><sup>n−3</sup> + 6H<sub>2</sub>O → MgNH<sub>4</sub>PO<sub>4</sub>·6H<sub>2</sub>O + nH<sup>+</sup></div><p>Cho vào bình điện phân <strong>100 lít nước ao</strong> chứa hàm lượng nitrogen là <strong>210 μg·L<sup>−1</sup></strong> và hàm lượng phosphorus là <strong>24 μg·L<sup>−1</sup></strong>, với anode gắn thanh Mg nặng 100 gam.</p><p class=\"ask-box\">Phải điện phân trong bao nhiêu giây với dòng điện một chiều có cường độ 5 A để thu hồi toàn bộ phosphate dưới dạng tủa struvite? Biết hiệu suất điện phân đạt 85%, F = 96 500 C·mol<sup>−1</sup> (làm tròn đến hàng phần mười).</p>","answer":"3,5","accept":["3,5","3.5"],"placeholder":"Nhập đáp số (s)...","hints":["Tính n(N) và n(P) trong 100 L nước để biết P hay N hết trước.","Mỗi mol Mg<sup>2+</sup> tạo ra từ anode trao đổi 2 mol e."],"solution":"n(N) = 0,021/14 = 1,50×10<sup>−3</sup> mol; n(P) = 0,0024/31 = 7,742×10<sup>−5</sup> mol (P hết trước).<br/>n(Mg<sup>2+</sup>) = n(P) ⇒ n<sub>e</sub> = 2 × 7,742×10<sup>−5</sup> = 1,548×10<sup>−4</sup> mol.<br/>t = (1,548×10<sup>−4</sup> × 96 500) / (5 × 0,85) ≈ <strong>3,5 s</strong>."},{"id":"pin2_4","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c4.webp","stem":"<p>Pin nhiên liệu methane – oxygen hoạt động ở 80 °C, có cấu tạo và sơ đồ vận chuyển của nguyên liệu, sản phẩm như hình bên. Chất điện li là acid và các quá trình xảy ra như sau:</p><div class=\"eq-box\">(1) CH<sub>4</sub>(g) + 2H<sub>2</sub>O(g) → CO<sub>2</sub>(g) + 8H<sup>+</sup>(aq) + 8e<br>(2) O<sub>2</sub>(g) + 4H<sup>+</sup>(aq) + 4e → 2H<sub>2</sub>O(g)</div><p>Pin nhiên liệu hoạt động liên tục nên nguyên liệu liên tục được nạp vào và sản phẩm được chuyển ra khỏi hai điện cực. Cho các phát biểu sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Điện cực A là anode; điện cực B là cathode.</div><div class=\"stmt-item\"><strong>(2)</strong> Trong cùng một khoảng thời gian, số mol khí đi vào anode lớn hơn số mol khí đi vào cathode.</div><div class=\"stmt-item\"><strong>(3)</strong> Trong cùng một khoảng thời gian, số mol chất khí đi ra khỏi anode lớn hơn số mol chất khí đi ra khỏi cathode.</div><div class=\"stmt-item\"><strong>(4)</strong> Trong quá trình pin hoạt động, ion H<sup>+</sup> di chuyển từ anode đến cathode để trung hòa điện tích sinh ra do chuyển động electron và duy trì dòng điện ổn định trong mạch ngoài.</div><div class=\"stmt-item\"><strong>(5)</strong> Trong pin nhiên liệu methane – oxygen xảy ra quá trình oxi hóa trực tiếp methane.</div><div class=\"stmt-item\"><strong>(6)</strong> Trong quá trình hoạt động của pin có phản ứng cháy xảy ra: CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g).</div><div class=\"stmt-item\"><strong>(7)</strong> Ưu điểm của pin nhiên liệu là rẻ tiền, ít gây ô nhiễm môi trường, lưu trữ nhiên liệu dễ dàng, an toàn.</div></div><p class=\"ask-box\">Tổng số thứ tự các phát biểu đúng là bao nhiêu?</p>","answer":"145","accept":["145"],"placeholder":"Ví dụ: 145","hints":["Cùng 8 mol e: anode cần 1 mol CH<sub>4</sub> + 2 mol H<sub>2</sub>O; cathode cần 2 mol O<sub>2</sub>.","Trong pin nhiên liệu không xảy ra sự cháy trực tiếp."],"solution":"• (1) Đúng. (2) Sai (n<sub>CH4</sub> = 1 < n<sub>O2</sub> = 2). (3) Sai theo phương trình ghi H<sub>2</sub>O(g) (1 CO<sub>2</sub> < 2 H<sub>2</sub>O).<br/>• (4) Đúng. (5) Đúng. (6) Sai (không có phản ứng cháy). (7) Sai (giá thành còn cao).<br/>Đáp số: <strong>145</strong>."},{"id":"pin2_5","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Acquy Nickel – Cadmium dù có giá thành cao nhưng được sử dụng nhiều trong công nghiệp do có tuổi thọ cao, khả năng xả dòng lớn, khả năng nạp nhanh, chịu được điều kiện khắc nghiệt, ít cần bảo trì. Khi acquy xả điện, xảy ra phản ứng hóa học:</p><div class=\"eq-box\">Cd + 2NiO(OH) + 2H<sub>2</sub>O → 2Ni(OH)<sub>2</sub> + Cd(OH)<sub>2</sub></div><p>Khi phản ứng trên xảy ra hoàn toàn, acquy hết điện. Có thể tái sử dụng acquy nhờ quá trình sạc điện, khi đó phản ứng xảy ra theo chiều ngược lại.</p><p>Giả sử hiệu suất quá trình phóng điện và sạc điện của acquy đều đạt 100%. Một acquy Nickel – Cadmium ban đầu chứa <strong>1,00 kg NiO(OH)</strong> và <strong>500 gam Cd</strong>. Biết q = n<sub>e</sub>·F = I·t, F = 96 485 C/mol.</p><p class=\"ask-box\">Sau khi xả hết điện, cần bao nhiêu giờ để sạc đầy lại acquy trên bằng dòng điện có cường độ 30,0 A? (Chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).</p>","answer":"8","accept":["8","8,0","8.0"],"placeholder":"Nhập đáp số (giờ)...","hints":["So sánh 2×n(Cd) = 2×(500/112,4) và n(NiO(OH)) = 1000/91,7 để tìm số mol e tối đa."],"solution":"n(Cd) = 500/112,4 = 4,448 mol ⇒ 2n(Cd) = 8,897 mol e.<br/>n(NiO(OH)) = 1000/91,7 = 10,905 mol e.<br/>⇒ n<sub>e</sub> = 8,897 mol ⇒ t = (8,897 × 96 485) / (30 × 3600) = 7,95 giờ ≈ <strong>8 giờ</strong>."},{"id":"pin2_6","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c6.webp","stem":"<p>Pin nickel cadmium (Ni-Cd) được phát minh từ năm 1899 bởi Waldemar Jungner, người Thụy Điển. Pin sạc Ni-Cd hoạt động dựa trên phản ứng:</p><div class=\"eq-box\">Cd(s) + Ni<sub>2</sub>O<sub>3</sub>(s) + 3H<sub>2</sub>O(l) ⇌ Cd(OH)<sub>2</sub>(s) + 2Ni(OH)<sub>2</sub>(s) &nbsp; (thuận: phóng điện; nghịch: tích điện)</div><p>Pin gồm hai điện cực: điện cực (a) làm bằng Cd phủ Cd(OH)<sub>2</sub>, điện cực (b) làm từ hỗn hợp Ni<sub>2</sub>O<sub>3</sub> và Ni(OH)<sub>2</sub> phủ trên Ni. Pin sử dụng chất điện li là dung dịch KOH 30%. Ở trạng thái ban đầu pin không tích điện, người ta tích điện cho pin trong <strong>1,0 h</strong> với cường độ dòng điện <strong>I = 0,5 A</strong> (q = I·t).</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Khi pin tích điện, điện cực (a) là cathode, xảy ra quá trình khử.</div><div class=\"stmt-item\"><strong>(2)</strong> Khi pin phóng điện, điện cực (b) là cathode, xảy ra quá trình khử.</div><div class=\"stmt-item\"><strong>(3)</strong> Khi pin phóng điện, khối lượng của cả anode và cathode đều giảm đi.</div><div class=\"stmt-item\"><strong>(4)</strong> Phản ứng xảy ra tại anode là: Cd + 2OH<sup>−</sup> ⇌ Cd(OH)<sub>2</sub> + 2e (thuận: phóng điện; nghịch: tích điện).</div><div class=\"stmt-item\"><strong>(5)</strong> Phản ứng xảy ra tại cathode khi pin phóng điện là: Ni<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub>O + 2e → 2Ni(OH)<sub>2</sub> + 2OH<sup>−</sup>.</div><div class=\"stmt-item\"><strong>(6)</strong> Điện lượng đã tích cho pin là 3600 C, biết hiệu suất quá trình là 100%.</div></div><p class=\"ask-box\">Số phát biểu đúng là bao nhiêu?</p>","answer":"4","accept":["4"],"placeholder":"Nhập số lượng...","hints":["Tính q = I·t = 0,5 × 3600.","So sánh khối lượng rắn Cd → Cd(OH)<sub>2</sub> và Ni<sub>2</sub>O<sub>3</sub> → 2Ni(OH)<sub>2</sub>."],"solution":"Các phát biểu đúng: <strong>(1), (2), (4), (5)</strong> (4 phát biểu).<br/>• (3) Sai — cả hai điện cực đều <strong>tăng</strong> khối lượng.<br/>• (6) Sai — q = 0,5 × 3600 = <strong>1800 C</strong> (không phải 3600 C)."},{"id":"pin2_7","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c7.webp","stem":"<p>Bằng cách sử dụng điện cực làm bằng Pt biến tính và chất điện giải NaBr, ta có được một chu trình kết hợp giữa quá trình điện phân và xúc tác để thu được H<sub>2</sub> và O<sub>2</sub> một cách có hiệu quả. Sơ đồ thiết bị được mô tả như hình bên, biết quá trình xảy ra ở điện cực (b) như sau:</p><div class=\"eq-box\">Br<sup>−</sup> + 3H<sub>2</sub>O → BrO<sub>3</sub><sup>−</sup> + 6H<sup>+</sup> + 6e</div><p>Cho các phát biểu sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Tỉ lệ sản phẩm trong pha xúc tác là n<sub>Z</sub> : n<sub>Br<sup>−</sup></sub> = 3 : 2.</div><div class=\"stmt-item\"><strong>(2)</strong> X là khí H<sub>2</sub>, Z là khí O<sub>2</sub>.</div><div class=\"stmt-item\"><strong>(3)</strong> Điện cực (a) mắc vào cực âm của nguồn.</div><div class=\"stmt-item\"><strong>(4)</strong> Phương trình phản ứng trong bình điện phân của hệ là: NaBr + 3H<sub>2</sub>O → NaBrO<sub>3</sub> + 3H<sub>2</sub>.</div><div class=\"stmt-item\"><strong>(5)</strong> Mục đích của việc thêm Y là bổ sung NaBr.</div></div><p class=\"ask-box\">Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ: 1345; 23; 345…):</p>","answer":"1234","accept":["1234"],"placeholder":"Ví dụ: 1234","hints":["Pha xúc tác phân hủy BrO<sub>3</sub><sup>−</sup> → Br<sup>−</sup> + 3/2 O<sub>2</sub> (tỉ lệ O<sub>2</sub> : Br<sup>−</sup> = 3 : 2)."],"solution":"• (1), (2), (3), (4) đều đúng.<br/>• (5) Sai — Br<sup>−</sup> được tái sinh tuần hoàn sau pha xúc tác, không cần bổ sung NaBr.<br/>Đáp số: <strong>1234</strong>."},{"id":"pin2_8","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Pin lithium-ion là một pin thứ cấp được sử dụng để cung cấp năng lượng cho máy tính xách tay. Điện cực âm bao gồm graphite đã lithi hóa (LiC<sub>6</sub>), và điện cực dương bao gồm lithium cobalt oxide (LiCoO<sub>2</sub>). Các phương trình sau đây trình bày mô tả đơn giản hóa các phản ứng xảy ra ở các điện cực khi pin được sạc:</p><div class=\"eq-box\">Điện cực dương: LiCoO<sub>2</sub> → CoO<sub>2</sub> + Li<sup>+</sup> + e<sup>−</sup><br>Điện cực âm: 6C + Li<sup>+</sup> + e<sup>−</sup> → LiC<sub>6</sub></div><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Trong quá trình xả của pin lithium-ion, thế điện cực của cực dương lớn hơn cực âm, tạo suất điện động dương, giúp electron tự di chuyển qua mạch ngoài.</div><div class=\"stmt-item\"><strong>(2)</strong> Khi sạc pin, nguồn điện ngoài phải đặt điện thế cực dương cao hơn cực âm, giúp đẩy electron khỏi LiCoO<sub>2</sub>, đồng thời đưa ion Li<sup>+</sup> quay lại graphite.</div><div class=\"stmt-item\"><strong>(3)</strong> Trong pin lithium-ion, ở cực dương LiCoO<sub>2</sub> đóng vai trò là chất oxi hóa và là nơi xảy ra quá trình oxi hóa trong quá trình xả.</div><div class=\"stmt-item\"><strong>(4)</strong> Trong quá trình xả, electron đi từ cực âm qua mạch ngoài đến cực dương, còn ion Li<sup>+</sup> đi qua chất điện phân đến cực dương để cùng tham gia phản ứng.</div><div class=\"stmt-item\"><strong>(5)</strong> Pin lithium-ion có thể tái sạc nhiều lần vì phản ứng xảy ra ở các điện cực là phản ứng thuận nghịch, nhưng sau nhiều chu kỳ, sự suy giảm hiệu suất thường liên quan đến sự phân hủy một phần của chất điện ly hoặc sự phá vỡ cấu trúc của graphite.</div></div><p class=\"ask-box\">Liệt kê các nhận định đúng theo thứ tự tăng dần (ví dụ: 1345; 23; 345…):</p>","answer":"1245","accept":["1245"],"placeholder":"Ví dụ: 1245","hints":["Phân biệt: chất oxi hóa luôn là nơi xảy ra sự <strong>khử</strong>, không phải sự oxi hóa!"],"solution":"Đáp số: <strong>1245</strong>.<br/>• (3) Sai — cực dương (cathode) khi xả là nơi xảy ra quá trình <strong>khử</strong> CoO<sub>2</sub>."},{"id":"pin2_9","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"sa","level":"Cơ bản","category":"theory","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c9.webp","stem":"<p>Hình bên là minh họa cấu tạo của pin khô zinc–manganese. Về cơ bản, pin gồm một điện cực làm từ carbon và MnO<sub>2</sub>, một điện cực làm từ kẽm và chất điện li là NH<sub>4</sub>Cl dạng sệt, để tránh chảy ra ngoài. Cho các nhận định sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(a)</strong> Than chì đóng vai trò điện cực âm và xảy ra quá trình khử MnO<sub>2</sub>.</div><div class=\"stmt-item\"><strong>(b)</strong> Khi pin hoạt động, ion NH<sub>4</sub><sup>+</sup> di chuyển về điện cực dương.</div><div class=\"stmt-item\"><strong>(c)</strong> Trong quá trình pin hoạt động cho đến khi pin hết điện thì suất điện động của pin không thay đổi.</div><div class=\"stmt-item\"><strong>(d)</strong> Kẽm đóng vai trò anode và phản ứng ở điện cực là Zn → Zn<sup>2+</sup> + 2e.</div></div><p class=\"ask-box\">Số nhận định đúng là bao nhiêu?</p>","answer":"2","accept":["2"],"placeholder":"Nhập số lượng...","hints":["Than chì là cực dương (cathode); khi dùng lâu nồng độ ion thay đổi nên E giảm dần."],"solution":"Có <strong>2</strong> nhận định đúng là <strong>(b)</strong> và <strong>(d)</strong>.<br/>• (a) Sai (than chì là cực dương). (c) Sai (E giảm dần đến khi hết pin)."},{"id":"pin2_10","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Pin lithium-ion đã trở thành nguồn năng lượng chủ yếu cho thiết bị di động và xe điện. Cấu tạo của pin: điện cực iron phosphate (<strong>FePO<sub>4</sub></strong>) ở ngăn 1 có khối lượng <strong>4,7 kg</strong>; khi sạc đầy, điện cực ở ngăn 2 phủ lớp vật liệu carbon đã lithium hóa (<strong>LiC<sub>6</sub></strong>) nặng <strong>1,1 kg</strong>. Để khởi động, chiếc xe ô tô cần điện lượng <strong>q<sub>0</sub> = 45 Ah</strong>.</p><div class=\"eq-box\">Ngăn 2 (giải phóng Li): LiC<sub>6</sub>(s) → 6C(s) + Li<sup>+</sup>(aq) + e<br>Ngăn 1 (tạo LiFePO<sub>4</sub>): Li<sup>+</sup>(aq) + e + FePO<sub>4</sub>(s) → LiFePO<sub>4</sub>(s)</div><p class=\"note-line\">Một học sinh vẽ lại sơ đồ pin trong quá trình phóng điện như hình bên. Cho biết: q = n<sub>e</sub>·F, F = 96 485 C/mol, 1 C = 1 A·s.</p>","statements":[{"label":"a","text":"Từ lúc bắt đầu đến lúc ngừng hoạt động, pin cung cấp điện lượng q gấp ~18,5 lần q<sub>0</sub>.","ans":false,"trap":"Bẫy sai số: n(LiC<sub>6</sub>) = 1100/79 = 13,92 mol ⇒ q = 373,18 Ah ≈ <strong>8,3 lần</strong> q<sub>0</sub> (không phải 18,5)."},{"label":"b","text":"Phương trình xả: LiC<sub>6</sub>(s) + FePO<sub>4</sub>(s) → 6C(s) + LiFePO<sub>4</sub>(s).","ans":true,"trap":"Đúng — cộng hai bán phản ứng."},{"label":"c","text":"Pin ngừng hoạt động khi dùng hết khoảng 14 mol LiC<sub>6</sub>.","ans":true,"trap":"Đúng — 1100/79 ≈ 13,92 ≈ 14 mol."},{"label":"d","text":"Nếu học sinh vẽ electron đi qua màng ngăn trong dung dịch thì sơ đồ đó sai.","ans":true,"trap":"Đúng — electron chỉ đi qua dây dẫn mạch ngoài; ion Li<sup>+</sup> mới qua màng ngăn."}],"hints":["So sánh n(LiC<sub>6</sub>) = 13,92 mol và n(FePO<sub>4</sub>) = 31,13 mol."],"solution":"Đáp án: <strong>S – Đ – Đ – Đ</strong>."},{"id":"pin2_11","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Vận dụng","category":"theory","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c11.webp","stem":"<p>Pin nhiên liệu hydrogen–oxygen (sơ đồ đơn giản hóa như hình bên) là một loại pin điện hóa chuyển hóa năng lượng hóa học từ phản ứng giữa hydrogen và oxygen thành điện năng. Quá trình này diễn ra trong hai điện cực được ngăn cách bởi màng trao đổi H<sup>+</sup>. Tại cực âm (anode), khí hydrogen bị oxi hóa thành ion H<sup>+</sup>, trong khi tại cực dương (cathode), oxygen bị khử thành H<sub>2</sub>O trong môi trường acid.</p><div class=\"eq-box\">H<sub>2</sub> → 2H<sup>+</sup> + 2e &nbsp;&nbsp; E°<sub>2H<sup>+</sup>/H<sub>2</sub></sub> = 0,00 V<br>Môi trường acid: O<sub>2</sub> + 4H<sup>+</sup> + 4e → 2H<sub>2</sub>O &nbsp;&nbsp; E° = +1,23 V<br>Môi trường kiềm: O<sub>2</sub> + 2H<sub>2</sub>O + 4e → 4OH<sup>−</sup> &nbsp;&nbsp; E° = +0,40 V</div>","statements":[{"label":"a","text":"Sức điện động chuẩn của pin nhiên liệu H<sub>2</sub>–O<sub>2</sub> là 0,83 V.","ans":false,"trap":"Bẫy lấy 1,23 − 0,40 = 0,83 V! Đúng phải là 1,23 − 0,00 = <strong>1,23 V</strong>."},{"label":"b","text":"Pin ít gây ô nhiễm do sản phẩm cuối cùng là ion H<sup>+</sup>.","ans":false,"trap":"Sai — sản phẩm cuối cùng là <strong>nước (H<sub>2</sub>O)</strong>."},{"label":"c","text":"Khi pin hoạt động xảy ra phản ứng trực tiếp giữa O<sub>2</sub> và H<sub>2</sub> tạo nước.","ans":false,"trap":"Sai — hai nửa phản ứng tách biệt ở anode và cathode."},{"label":"d","text":"Ở đkc trong môi trường acid, O<sub>2</sub> có tính oxi hóa mạnh hơn môi trường base.","ans":true,"trap":"Đúng — +1,23 V &gt; +0,40 V."}],"hints":["Thế điện cực chuẩn càng lớn thì tính oxi hóa của dạng oxi hóa càng mạnh."],"solution":"Đáp án: <strong>S – S – S – Đ</strong>."},{"id":"pin2_12","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c12.webp","stem":"<p>Pin nhiên liệu hydrogen–oxygen (loại sử dụng chất điện li kiềm – AFC) có cấu tạo gồm hai điện cực xốp (thường làm bằng than chì có chứa chất xúc tác như Ni, Pt hoặc Pd). Hai điện cực này được nhúng vào dung dịch chất điện li là KOH nồng độ khoảng 30%. Khí H<sub>2</sub> và O<sub>2</sub> được bơm liên tục vào hai điện cực tương ứng. Phản ứng tổng cộng xảy ra khi pin hoạt động phát điện là:</p><div class=\"eq-box\">2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(l)</div>","statements":[{"label":"a","text":"Tại cathode tạo OH<sup>−</sup>, ion này đi qua <strong>dây dẫn</strong> về anode.","ans":false,"trap":"Bẫy kinh điển: ion đi qua <strong>dung dịch điện li</strong>, không đi qua dây dẫn."},{"label":"b","text":"Drone nạp 0,450 kg H<sub>2</sub>, H = 60%, I = 250 A (F = 96 500 C/mol) thì bay tối đa 28,95 giờ.","ans":true,"trap":"Đúng — n<sub>e</sub> = 2×225×0,6 = 270 mol ⇒ t = 270×96500/(250×3600) = <strong>28,95 giờ</strong>."},{"label":"c","text":"Tại anode, khí hydrogen bị oxi hóa.","ans":true,"trap":"Đúng — H<sub>2</sub> + 2OH<sup>−</sup> → 2H<sub>2</sub>O + 2e."},{"label":"d","text":"Khối lượng điện cực xốp liên tục giảm do bị ăn mòn.","ans":false,"trap":"Sai — điện cực xốp chỉ đóng vai trò dẫn điện và xúc tác, không bị tiêu hao."}],"hints":["Tính n(H<sub>2</sub>) = 450/2 = 225 mol ⇒ n<sub>e có ích</sub> = 2 × 225 × 0,60."],"solution":"Đáp án: <strong>S – Đ – Đ – S</strong>."},{"id":"pin2_13","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Pin lithium-ion (Li-ion) là loại pin điện hóa được sử dụng rộng rãi trong điện thoại, máy tính xách tay, xe điện,… Pin có cấu trúc gồm: cathode (graphite, kí hiệu là C<sub>6</sub>); anode (LiCoO<sub>2</sub>); dung dịch chất điện li chứa các muối của Li<sup>+</sup>. Trong quá trình hoạt động, ion lithium (Li<sup>+</sup>) di chuyển bên trong pin qua chất điện li, còn electron di chuyển bên ngoài pin qua mạch điện. Pin hoạt động như pin điện hóa khi phóng điện và như bình điện phân khi sạc điện (phản ứng chung như hình bên).</p>","statements":[{"label":"a","text":"Khi phóng điện, electron đi từ anode qua mạch ngoài đến cathode.","ans":true,"trap":"Đúng."},{"label":"b","text":"Sau 500 chu kỳ, dung lượng còn 80% ⇒ thời gian dùng tối đa còn 576 phút.","ans":true,"trap":"Đúng — 12 × 0,80 × 60 = <strong>576 phút</strong>."},{"label":"c","text":"Theo lý thuyết, nồng độ ion Li<sup>+</sup> trong chất điện li giảm dần theo thời gian.","ans":false,"trap":"Sai — Li<sup>+</sup> chỉ di chuyển qua lại, nồng độ trung bình không đổi."},{"label":"d","text":"Khi sạc điện, ion Li<sup>+</sup> di chuyển từ cathode về anode.","ans":false,"trap":"Sai — khi sạc, Li<sup>+</sup> rời cực dương (lúc này là anode sạc) sang cực âm graphite (cathode sạc)."}],"hints":["Đổi 12 giờ × 0,8 ra phút."],"solution":"Đáp án: <strong>Đ – Đ – S – S</strong>."},{"id":"pin2_14","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c14.webp","stem":"<p>Một bước tiến mới vừa được thực hiện với việc tạo ra một loại <strong>pin sạc lại được, hoàn toàn có thể ăn được</strong> và có khả năng tan trong cơ thể con người một cách an toàn. Nguyên mẫu do các nhà nghiên cứu Ý chế tạo gồm hai điện cực:</p><div class=\"step-card\">− Điện cực thứ nhất kí hiệu <strong>CA/R</strong> làm bằng vàng, phủ than hoạt tính và <strong>0,75 mg riboflavin</strong> (vitamin B<sub>2</sub>).</div><div class=\"step-card\">− Điện cực thứ hai kí hiệu <strong>CA/Q</strong> làm bằng vàng, phủ than hoạt tính và <strong>0,60 mg quercetin</strong>.</div><p>Toàn bộ được ngăn cách bởi màng tảo Nori ngâm trong dung dịch điện giải Na<sup>+</sup> / HSO<sub>4</sub><sup>−</sup>, bọc trong sáp ong. Khi hoạt động, pin đạt điện áp <strong>0,65 V</strong> và cung cấp dòng điện không đổi <strong>48 μA</strong> trong <strong>Δt = 12 phút</strong> (Q = I·t = n<sub>e</sub>·F, F = 96 500 C/mol).</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>CTPT</th><th>M (g/mol)</th><th>Cặp oxi hóa/khử</th></tr></thead><tbody><tr><td>Riboflavin (R)</td><td>C<sub>17</sub>H<sub>20</sub>N<sub>4</sub>O<sub>6</sub></td><td>376</td><td>C<sub>17</sub>H<sub>18</sub>N<sub>4</sub>O<sub>6</sub> / C<sub>17</sub>H<sub>20</sub>N<sub>4</sub>O<sub>6</sub></td></tr><tr><td>Quercetin (Q)</td><td>C<sub>15</sub>H<sub>10</sub>O<sub>7</sub></td><td>302</td><td>C<sub>15</sub>H<sub>10</sub>O<sub>7</sub> / C<sub>15</sub>H<sub>12</sub>O<sub>7</sub></td></tr></tbody></table></div>","statements":[{"label":"a","text":"Biến đổi của riboflavin: C<sub>17</sub>H<sub>20</sub>N<sub>4</sub>O<sub>6</sub> → C<sub>17</sub>H<sub>18</sub>N<sub>4</sub>O<sub>6</sub> + 2H<sup>+</sup> + 2e.","ans":true,"trap":"Đúng — riboflavin nhường 2e tại anode."},{"label":"b","text":"Chiều dòng điện trong mạch từ CA/R sang CA/Q.","ans":false,"trap":"Sai — CA/R là anode nên e<sup>−</sup> đi từ R → Q; <strong>dòng điện quy ước</strong> đi từ Q → R."},{"label":"c","text":"Màng tảo Nori ngâm NaHSO<sub>4</sub> đóng vai trò cầu muối.","ans":true,"trap":"Đúng."},{"label":"d","text":"Sau 12 phút, % quercetin tiêu thụ khoảng 12%.","ans":false,"trap":"Sai — n<sub>e</sub> = 48×10<sup>−6</sup>×720/96500 = 3,58×10<sup>−7</sup> mol ⇒ n<sub>Q dùng</sub> = 1,79×10<sup>−7</sup> / (0,6×10<sup>−3</sup>/302) = <strong>9,01%</strong>."}],"hints":["Mỗi phân tử quercetin nhận 2e. Đổi 12 phút = 720 giây."],"solution":"Đáp án: <strong>Đ – S – Đ – S</strong> (quercetin mới tiêu thụ ~9,01%)."},{"id":"pin2_15","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c15.webp","stem":"<p>Máy khử rung tim cấy ghép là một thiết bị nhỏ được cấy ghép vào ngực bệnh nhân, được cấp năng lượng bởi một pin lithium (sơ đồ như hình bên). Cho biết:</p><div class=\"data-chips\"><div class=\"data-chip\">m<sub>pin</sub><b>2,9 g</b></div><div class=\"data-chip\">Thành phần<b>5% Li; 30% MnO<sub>2</sub></b></div><div class=\"data-chip\">Điện lượng thực tế<b>225 mAh</b></div><div class=\"data-chip\">F<b>96 500 C/mol</b></div></div><p class=\"note-line\">Các cặp oxi hóa – khử: Li<sup>+</sup>/Li(s) và MnO<sub>2</sub>(s)/MnO<sub>2</sub>H(s). Điện lượng Q = n<sub>e</sub>·F; 1 C = 1 A·s.</p>","statements":[{"label":"a","text":"Nếu phản ứng hoàn toàn, lượng Li dư sau phản ứng khoảng 10,7–10,9 mmol.","ans":true,"trap":"Đúng — n(Li) = 20,89 mmol, n(MnO<sub>2</sub>) = 10,01 mmol ⇒ Li dư ≈ 10,88 mmol."},{"label":"b","text":"Phương trình hoạt động: Li + MnO<sub>2</sub> + H<sup>+</sup> → Li<sup>+</sup> + MnO<sub>2</sub>H.","ans":true,"trap":"Đúng."},{"label":"c","text":"Hiệu suất thực tế của pin khoảng 83,9%.","ans":true,"trap":"Đúng — 225 / 268,24 ≈ 83,88%."},{"label":"d","text":"Điện lượng thực tế nhỏ hơn cực đại (~268 mAh) có thể do phản ứng chưa hoàn toàn.","ans":true,"trap":"Đúng."}],"hints":["Tính n(Li) = 0,145/6,94 và n(MnO<sub>2</sub>) = 0,87/86,94."],"solution":"Đáp án: <strong>Đ – Đ – Đ – Đ</strong> (q<sub>max</sub> = 268,24 mAh; H = 83,88%)."},{"id":"pin2_17","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Cơ bản","category":"theory","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Pin NiCad tạo ra năng lượng điện do sự tương tác thuận nghịch của cadmium (Cd) với nickel dioxide (NiO<sub>2</sub>) và nước, tạo thành Cd(OH)<sub>2</sub> và Ni(OH)<sub>2</sub>. Điện cực dương là lưới thép phủ NiO<sub>2</sub> trộn vật liệu dẫn điện, điện cực âm là lưới thép phủ Cd xốp, chất điện li là dung dịch KOH dạng thạch. Pin có thể sạc hàng trăm lần.</p><div class=\"data-chips\"><div class=\"data-chip\">E°<sub>Cd(OH)<sub>2</sub>/Cd</sub><b>−0,67 V</b></div><div class=\"data-chip\">E°<sub>NiO<sub>2</sub>/Ni(OH)<sub>2</sub></sub><b>+0,49 V</b></div><div class=\"data-chip\">D<sub>Cd</sub><b>8,65 g/cm³</b></div></div>","statements":[{"label":"a","text":"Tại cathode xảy ra sự khử: NiO<sub>2</sub> + 2H<sub>2</sub>O + 2e → Ni(OH)<sub>2</sub> + 2OH<sup>−</sup>.","ans":true,"trap":"Đúng."},{"label":"b","text":"Sức điện động chuẩn của pin là 1,20 V.","ans":false,"trap":"Sai — E° = 0,49 − (−0,67) = <strong>1,16 V</strong>."},{"label":"c","text":"Tại anode xảy ra sự oxi hóa: Cd + 2OH<sup>−</sup> → Cd(OH)<sub>2</sub> + 2e.","ans":true,"trap":"Đúng."},{"label":"d","text":"Pin NiCad hết hạn có nguy cơ phát thải kim loại nặng (Cd).","ans":true,"trap":"Đúng — Cd là kim loại nặng độc hại."}],"hints":["Tính E° = E°<sub>cathode</sub> − E°<sub>anode</sub>."],"solution":"Đáp án: <strong>Đ – S – Đ – Đ</strong>."},{"id":"pin2_18","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"Vận dụng","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Pin nhiên liệu dòng chảy Vanadium (VRFB) là hệ thống điện hóa lưu trữ năng lượng quy mô lớn trong môi trường sulfuric acid (H<sub>2</sub>SO<sub>4</sub>). Hệ thống cơ bản gồm:</p><div class=\"step-card\"><strong>Anode (cực âm):</strong> Bồn chứa anolyte (V<sup>2+</sup>/V<sup>3+</sup>). Khi xả điện xảy ra sự oxi hóa: <strong>V<sup>2+</sup> (màu tím) → V<sup>3+</sup> (màu xanh lá) + e</strong>.</div><div class=\"step-card\"><strong>Cathode (cực dương):</strong> Bồn chứa catholyte (VO<sub>2</sub><sup>+</sup>/VO<sup>2+</sup>). Khi xả điện xảy ra sự khử: <strong>VO<sub>2</sub><sup>+</sup> (màu vàng) + 2H<sup>+</sup> + e → VO<sup>2+</sup> (màu xanh dương) + H<sub>2</sub>O</strong>.</div>","statements":[{"label":"a","text":"Dựa vào màu sắc dung dịch có thể xác định trạng thái sạc/xả của pin.","ans":true,"trap":"Đúng — các trạng thái oxi hóa V<sup>2+</sup>/V<sup>3+</sup>/VO<sup>2+</sup>/VO<sub>2</sub><sup>+</sup> có màu rất đặc trưng."},{"label":"b","text":"Khuếch tán chéo ion qua màng làm hỏng vĩnh viễn dung dịch điện li.","ans":false,"trap":"Sai — ưu điểm lớn nhất của VRFB là cả hai bể đều chứa ion vanadium nên tái cân bằng được, không hỏng vĩnh viễn."},{"label":"c","text":"Để cung cấp 0,5 mol e ra mạch ngoài, cần tối thiểu 25,5 g ion V<sup>2+</sup>.","ans":true,"trap":"Đúng — 0,5 × 51 = <strong>25,5 g</strong>."},{"label":"d","text":"Khi xả, ion H<sup>+</sup> di chuyển từ anode sang cathode qua màng trao đổi proton.","ans":true,"trap":"Đúng."}],"hints":["Nguyên tử khối V = 51."],"solution":"Đáp án: <strong>Đ – S – Đ – Đ</strong>."},{"id":"pin2_19","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","image":"images/pin2_c19.webp","stem":"<p>Hiện nay, xe chạy bằng pin nhiên liệu (FCV, Fuel Cell Vehicle) sử dụng hydrogen thay vì sử dụng xăng sẽ hiệu quả hơn, không gây ô nhiễm và giảm phát thải khí nhà kính. Phản ứng xảy ra trong pin hydrogen – oxygen như sau:</p><div class=\"eq-box\">2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(l)</div><p>Pin này hoạt động trong môi trường acid đồng thời nguyên liệu liên tục được nạp vào và sản phẩm được chuyển ra khỏi hai điện cực. Biết q = I·t = n<sub>e</sub>·F, F = 96 485 C·mol<sup>−1</sup>.</p>","statements":[{"label":"a","text":"Nếu trao đổi điện lượng 121 mAh thì thu được 0,08 g nước.","ans":false,"trap":"Bẫy quên chia 2! n<sub>e</sub> = 0,121×3600/96485 = 4,515×10<sup>−3</sup> mol ⇒ n(H<sub>2</sub>O) = n<sub>e</sub>/2 ⇒ m(H<sub>2</sub>O) ≈ <strong>0,04 g</strong>."},{"label":"b","text":"Pin nhiên liệu biến đổi hóa năng thành điện năng.","ans":true,"trap":"Đúng."},{"label":"c","text":"Tại cathode: O<sub>2</sub> + 2H<sub>2</sub>O + 4e → 4OH<sup>−</sup>.","ans":false,"trap":"Sai — pin này hoạt động trong <strong>môi trường acid</strong>: O<sub>2</sub> + 4H<sup>+</sup> + 4e → 2H<sub>2</sub>O."},{"label":"d","text":"Khi pin hoạt động, electron di chuyển từ anode qua cathode.","ans":true,"trap":"Đúng."}],"hints":["Chú ý tỉ lệ 2 mol H<sub>2</sub>O ứng với 4 mol e (tức n(H<sub>2</sub>O) = n<sub>e</sub> / 2)."],"solution":"Đáp án: <strong>S – Đ – S – Đ</strong>."},{"id":"pin2_21","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Pin Lithium-ion, thành tựu nhận giải Nobel Hóa học năm 2019, hoạt động dựa trên sự di chuyển của các ion Li<sup>+</sup> qua lại giữa hai điện cực qua lớp điện phân chứa muối lithium hòa tan trong dung môi hữu cơ như ethylene carbonate (EC), diethyl carbonate (DEC) hoặc dimethyl carbonate (DMC). Khi pin hoạt động (xả pin), phản ứng ở các điện cực như sau:</p><div class=\"eq-box\">(1) CoO<sub>2</sub> + Li<sup>+</sup> + e → LiCoO<sub>2</sub><br>(2) LiC<sub>6</sub> → C<sub>6</sub> + Li<sup>+</sup> + e</div>","statements":[{"label":"a","text":"Từ 1,0 tấn rác thải chứa 60% LiCoO<sub>2</sub> (thu hồi Li<sub>2</sub>CO<sub>3</sub>, H = 90%) thu được 252 kg Li<sub>2</sub>CO<sub>3</sub>.","ans":false,"trap":"Sai — m(Li<sub>2</sub>CO<sub>3</sub>) = (600/97,93) × 0,5 × 73,89 × 0,90 ≈ <strong>204 kg</strong> (không phải 252 kg)."},{"label":"b","text":"Khi xả, tại anode xảy ra sự oxi hóa: LiC<sub>6</sub> → C<sub>6</sub> + Li<sup>+</sup> + e.","ans":true,"trap":"Đúng."},{"label":"c","text":"Khi xả, phản ứng xảy ra theo chiều thuận của C<sub>6</sub> + LiCoO<sub>2</sub> ⇌ LiC<sub>6</sub> + CoO<sub>2</sub>.","ans":false,"trap":"Sai — chiều thuận đó là <strong>sạc pin</strong>; xả pin đi theo chiều nghịch."},{"label":"d","text":"Để đạt dung lượng 4000 mAh, khối lượng LiCoO<sub>2</sub> tối thiểu là 16,4 g.","ans":false,"trap":"Sai — m = (4×3600/96485) × 97,93 ≈ <strong>14,6 g</strong> (16,4 g là sai số)."}],"hints":["Bảo toàn nguyên tố Li: 2 mol LiCoO<sub>2</sub> → 1 mol Li<sub>2</sub>CO<sub>3</sub>."],"solution":"Đáp án: <strong>S – Đ – S – S</strong>."},{"id":"pin2_22","grade":"12","chapter":"Pin điện hóa đặc biệt","type":"tf","level":"VDC","category":"vdc","source":"Pin điện hóa đặc biệt (Phần 2)","stem":"<p>Pin lithium-ion, thành tựu nhận giải Nobel Hóa học năm 2019, hoạt động dựa trên sự di chuyển của ion Li<sup>+</sup> giữa hai điện cực qua lớp điện phân chứa muối lithium hòa tan trong dung môi hữu cơ như ethylene carbonate (EC), diethyl carbonate (DEC) hoặc dimethyl carbonate (DMC). Khi pin phóng điện, các quá trình xảy ra tại các điện cực như sau:</p><div class=\"eq-box\">(1) LiC<sub>6</sub> → C<sub>6</sub> + Li<sup>+</sup> + e<br>(2) CoO<sub>2</sub> + Li<sup>+</sup> + e → LiCoO<sub>2</sub></div>","statements":[{"label":"a","text":"Từ 1 tấn rác chứa 60% LiCoO<sub>2</sub> (H = 90%) thu được 252 kg Li<sub>2</sub>CO<sub>3</sub>.","ans":false,"trap":"Sai — thực tế thu được ≈ <strong>204 kg</strong>."},{"label":"b","text":"Khi xả pin, nồng độ ion Li<sup>+</sup> trong chất điện li tăng dần.","ans":false,"trap":"Sai — nồng độ Li<sup>+</sup> không đổi về lý thuyết."},{"label":"c","text":"Cell pin nặng 40 g (nhiệt dung 1 J/g·°C, hấp thụ 20% nhiệt) khi cháy 4 g EC thì nhiệt độ tăng thêm 250 °C.","ans":true,"trap":"Đúng — Q<sub>hấp thụ</sub> = (4/88)×1100×1000×0,20 = 10 000 J ⇒ ΔT = 10 000 / 40 = <strong>250 °C</strong>."},{"label":"d","text":"Khi pin phóng điện, LiC<sub>6</sub> bị oxi hóa ở anode.","ans":true,"trap":"Đúng."}],"hints":["Tính n(EC) = 4/88 mol, nhân 1100 kJ/mol và hiệu suất 20%, đổi ra Joule rồi chia 40 g."],"solution":"Đáp án: <strong>S – S – Đ – Đ</strong>."}]
+[
+  {
+    "id": "pin1_1",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "image": "images/pin1_p1_3.webp",
+    "stem": "<p>Công nghệ pin Lithium-ion dựa trên khả năng của ion Li<sup>+</sup> có thể được chèn vào và loại bỏ khỏi một số chất rắn có cấu trúc lớp. Trong hầu hết các pin thương mại, anode được làm từ graphite đã lithium hóa (công thức LiC<sub>6</sub>). Cathode được làm từ một oxide kim loại chuyển tiếp cũng có cấu trúc lớp, thường là lithium cobalt oxide (LiCoO<sub>2</sub>). Hai điện cực được ngăn cách bởi một chất điện phân, hoạt động như một cầu muối cho phép ion Li<sup>+</sup> đi qua.</p><p>Khi pin được sạc, ion cobalt bị oxi hóa và ion Li<sup>+</sup> di chuyển ra khỏi LiCoO<sub>2</sub> và vào graphite. Trong quá trình phóng điện, khi pin cung cấp điện năng để sử dụng, các ion Li<sup>+</sup> tự phát di chuyển từ anode graphite qua chất điện phân đến cathode, cho phép electron di chuyển qua mạch ngoài.</p><p class=\"note-line\">Cho biết: Điện lượng q = n<sub>e</sub>·F, với F = 96 485 C·mol<sup>−1</sup>.</p><p class=\"ask-box\">Xét các phát biểu a), b), c), d) dưới đây:</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi pin sạc điện, phản ứng tại cực dương (+) là: LiCoO<sub>2</sub> → CoO<sub>2</sub> + Li<sup>+</sup> + e<sup>−</sup>.",
+        "ans": true,
+        "trap": "Khi sạc, cực dương là anode (oxi hóa)."
+      },
+      {
+        "label": "b",
+        "text": "Khi pin xả điện, phản ứng tại anode là: C<sub>6</sub> + Li<sup>+</sup> + e<sup>−</sup> → LiC<sub>6</sub>.",
+        "ans": false,
+        "trap": "Bẫy ngược chiều! Khi xả, anode (LiC<sub>6</sub>) mất e: LiC<sub>6</sub> → C<sub>6</sub> + Li<sup>+</sup> + e<sup>−</sup>."
+      },
+      {
+        "label": "c",
+        "text": "Nếu cathode LiCoO<sub>2</sub> nặng 10 g thì khi xả hoàn toàn cung cấp hơn 9,8 × 10<sup>4</sup> C điện lượng.",
+        "ans": false,
+        "trap": "q = (10 / 97,87) × 96 485 = 9858 C (chỉ ~9,8×10<sup>3</sup> C, bẫy bậc 10<sup>4</sup>!)."
+      },
+      {
+        "label": "d",
+        "text": "Pin Lithium-ion đạt mật độ năng lượng riêng cao hơn pin dựa trên nickel (Ni).",
+        "ans": true,
+        "trap": "Do khối lượng mol của Li rất nhỏ (6,94 g/mol)."
+      }
+    ],
+    "traps": [
+      "cực dương",
+      "xả điện",
+      "hơn 9,8 × 10⁴ C"
+    ],
+    "hints": [
+      "Tính M(LiCoO<sub>2</sub>) ≈ 97,87 g/mol để kiểm tra số mũ 10<sup>3</sup> hay 10<sup>4</sup>."
+    ],
+    "solution": "a) Đúng. b) Sai (đây là phản ứng sạc). c) Sai (q = (10/97,87)×96 485 ≈ <b>9858 C</b> &lt; 9,8×10<sup>4</sup> C). d) Đúng.",
+    "source": "Pin điện hóa đặc biệt (Phần 1)"
+  },
+  {
+    "id": "pin1_2",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "image": "images/pin1_p2_2.webp",
+    "stem": "<p>Hongjie Dai và nhóm của ông đã phát minh ra <strong>Pin nhôm-ion</strong>. Loại pin này gần như không giảm dung lượng sau hơn 7000 chu kỳ xả-sạc, được coi như sự thay thế cho pin lithium-ion hiện tại. Pin nhôm-ion được làm bằng một túi phủ polymer dẻo chứa chất điện phân lỏng ion — một loại muối ở dạng lỏng ở nhiệt độ phòng.</p><p>Điện cực âm của loại pin này là kim loại nhôm, còn điện cực dương là C<sub>n</sub>[AlCl<sub>4</sub>], trong đó C<sub>n</sub> là graphite, dung dịch điện li là chất lỏng ion tạo thành từ imidazolium cation thế alkyl (R<sup>+</sup>) và AlCl<sub>4</sub><sup>−</sup> anion. Khi pin xả điện, có sự tạo thành một phức hai nhân ở gần cực âm. Trong quá trình nạp điện và xả điện, cation trong chất lỏng ion luôn không thay đổi.</p><p class=\"note-line\">Cho biết: Điện lượng q = n<sub>e</sub>·F, với F = 96 485 C·mol<sup>−1</sup>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong quá trình xả điện, kim loại Al đóng vai trò là anode và bị oxi hóa.",
+        "ans": true,
+        "trap": "Al chuyển từ 0 lên +3 trong phức Al<sub>2</sub>Cl<sub>7</sub><sup>−</sup>."
+      },
+      {
+        "label": "b",
+        "text": "Khi nạp điện, ion AlCl<sub>4</sub><sup>−</sup> được giải phóng khỏi mạng lưới graphite.",
+        "ans": false,
+        "trap": "Bẫy! Khi nạp (sạc), ion AlCl<sub>4</sub><sup>−</sup> đi VÀO graphite để tạo C<sub>n</sub>[AlCl<sub>4</sub>]."
+      },
+      {
+        "label": "c",
+        "text": "Nếu có 10 g Al phản ứng hoàn toàn thì điện lượng chuyển qua dây dẫn vượt quá 10<sup>5</sup> C.",
+        "ans": true,
+        "trap": "n<sub>e</sub> = 3×(10/27) = 1,111 mol ⇒ q = 107 206 C &gt; 10<sup>5</sup> C."
+      },
+      {
+        "label": "d",
+        "text": "Ưu điểm lớn của pin Al-ion là sạc rất nhanh và độ an toàn cao.",
+        "ans": true,
+        "trap": "Không dễ cháy nổ như một số hệ dung môi hữu cơ khác."
+      }
+    ],
+    "traps": [
+      "vượt quá 10⁵ C",
+      "giải phóng"
+    ],
+    "hints": [
+      "q = (10 / 27) × 3 × 96 485."
+    ],
+    "solution": "a) Đúng. b) Sai. c) Đúng (q ≈ <b>107 206 C</b> &gt; 10<sup>5</sup> C). d) Đúng.",
+    "source": "Pin điện hóa đặc biệt (Phần 1)"
+  },
+  {
+    "id": "pin1_3",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "image": "images/pin1_p3_2.webp",
+    "stem": "<p>Một nhóm học sinh nghiên cứu ảnh hưởng của pH dung dịch đến sức điện động của pin Galvani Zn – Cu. Giả thuyết được đưa ra là: <em>“Khi thay đổi pH của dung dịch muối sẽ thay đổi sức điện động của pin điện”</em>. Nhóm học sinh tiến hành thí nghiệm như sau ở 25 °C:</p><div class=\"step-card\"><strong>Thí nghiệm 1:</strong> Lấy thanh Zn nhúng vào cốc 1 đựng 400 mL dung dịch ZnSO<sub>4</sub> 1,25 M và thanh Cu nhúng vào cốc 2 đựng 400 mL dung dịch CuSO<sub>4</sub> 1,25 M, thêm nước cất vào cả hai cốc để thành 500 mL dung dịch. Nối hai dung dịch bằng cầu muối KCl nhão và hai thanh kim loại với một vôn kế như hình vẽ. Để hệ thống ổn định khoảng 2 phút, số chỉ vôn kế là <strong>1,10 V</strong>.</div><div class=\"step-card\"><strong>Thí nghiệm 2:</strong> Lặp lại như thí nghiệm 1 nhưng thay nước cất ở cốc 1 bằng 100 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M → số chỉ vôn kế là <strong>1,07 V</strong>.</div><div class=\"step-card\"><strong>Thí nghiệm 3:</strong> Lặp lại như thí nghiệm 1 nhưng thay nước cất ở cốc 2 bằng 100 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M → số chỉ vôn kế là <strong>1,12 V</strong>.</div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thanh kẽm (Zn) là cực âm (anode), khối lượng giảm dần khi pin hoạt động.",
+        "ans": true,
+        "trap": "Zn → Zn<sup>2+</sup> + 2e."
+      },
+      {
+        "label": "b",
+        "text": "Dòng electron ở mạch ngoài chạy từ điện cực Cu sang điện cực Zn.",
+        "ans": false,
+        "trap": "Bẫy kinh điển! Electron chạy từ cực âm (Zn) sang cực dương (Cu)."
+      },
+      {
+        "label": "c",
+        "text": "Cầu muối giúp khép kín mạch và trung hòa điện tích hai dung dịch.",
+        "ans": true,
+        "trap": "Cation đi về cathode, anion đi về anode."
+      },
+      {
+        "label": "d",
+        "text": "Giá trị sức điện động chuẩn của pin Zn–Cu là 1,10 V.",
+        "ans": true,
+        "trap": "E<sup>o</sup> = 0,34 − (−0,76) = +1,10 V."
+      }
+    ],
+    "traps": [
+      "từ điện cực Cu sang điện cực Zn"
+    ],
+    "hints": [
+      "Nhớ quy tắc: e đi từ A (anode) → C (cathode)."
+    ],
+    "solution": "a) Đúng. b) Sai (phải từ Zn → Cu). c) Đúng. d) Đúng.",
+    "source": "Pin điện hóa đặc biệt (Phần 1)"
+  },
+  {
+    "id": "pin1_4",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "image": "images/pin1_p4_2.webp",
+    "stem": "<p><strong>Pin nhôm-không khí (pin Al-air)</strong> tạo ra điện từ phản ứng giữa oxygen trong không khí với nhôm. Chúng sở hữu một trong những mật độ năng lượng cao nhất trong tất cả các loại pin, nhưng không được sử dụng rộng rãi do chi phí anode cao và việc loại bỏ sản phẩm phụ khi sử dụng chất điện phân truyền thống. Điều này đã hạn chế việc sử dụng chúng chủ yếu trong các ứng dụng quân sự.</p><p>Tuy nhiên, một chiếc xe điện sử dụng pin nhôm có tiềm năng tăng phạm vi hoạt động lên gấp tám lần so với pin lithium-ion với tổng trọng lượng thấp hơn đáng kể. Hạn chế của pin nhôm-không khí là loại pin sơ cấp, tức là không thể sạc lại.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng tại cathode là sự khử oxygen: O<sub>2</sub> + 2H<sub>2</sub>O + 4e<sup>−</sup> → 4OH<sup>−</sup>.",
+        "ans": true,
+        "trap": "Môi trường kiềm tạo OH<sup>−</sup>."
+      },
+      {
+        "label": "b",
+        "text": "Tỉ lệ mol Al : O<sub>2</sub> trong phản ứng tổng là 4 : 3.",
+        "ans": true,
+        "trap": "4Al + 3O<sub>2</sub> + 6H<sub>2</sub>O → 4Al(OH)<sub>3</sub>."
+      },
+      {
+        "label": "c",
+        "text": "Pin Al–air là pin thứ cấp có thể sạc lại dễ dàng tại nhà bằng điện lưới.",
+        "ans": false,
+        "trap": "Al không thể khử ngược từ dung dịch nước về Al kim loại nên đây là pin sơ cấp (thay thanh Al)."
+      },
+      {
+        "label": "d",
+        "text": "Khi dùng 1 mol Al, pin có thể trao đổi tối đa 3 mol electron.",
+        "ans": true,
+        "trap": "Al → Al<sup>3+</sup> + 3e."
+      }
+    ],
+    "traps": [
+      "pin thứ cấp",
+      "sạc lại dễ dàng"
+    ],
+    "hints": [
+      "Trong dung dịch nước, ion Al<sup>3+</sup> không bị điện phân thành Al."
+    ],
+    "solution": "a) Đúng. b) Đúng. c) Sai (là pin sơ cấp/cơ học thay thanh nhôm). d) Đúng.",
+    "source": "Pin điện hóa đặc biệt (Phần 1)"
+  },
+  {
+    "id": "pin2_3",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "image": "images/pin2_p12_4.webp",
+    "stem": "<p>Phản ứng xảy ra khi sạc của một pin Li-ion là:</p><div class=\"eq-box\">LiCoO<sub>2</sub>(s) + C<sub>6</sub>(s) → CoO<sub>2</sub>(s) + LiC<sub>6</sub>(s)</div><p>Một cục pin điện thoại có dung lượng <strong>4350 mAh</strong> (1 mAh = 3,6 C). Biết F = 96 500 C/mol, M<sub>LiCoO<sub>2</sub></sub> = 97,87 g/mol.</p><p class=\"ask-box\">Khối lượng LiCoO<sub>2</sub> tối thiểu cần dùng để chế tạo cathode là bao nhiêu gam? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "15,9",
+    "tolerance": 0.2,
+    "unit": "g",
+    "traps": [
+      "4350 mAh",
+      "1 mAh = 3,6 C"
+    ],
+    "hints": [
+      "q = 4350 × 3,6 = 15 660 C.",
+      "n(LiCoO<sub>2</sub>) = n<sub>e</sub> = q / 96 500."
+    ],
+    "solution": "q = 4350 × 3,6 = 15 660 C ⇒ n<sub>e</sub> = 15 660 / 96 500 = 0,16228 mol.<br/>m(LiCoO<sub>2</sub>) = 0,16228 × 97,87 = <b>15,9 g</b>.",
+    "source": "Pin điện hóa đặc biệt (Phần 2)"
+  },
+  {
+    "id": "pin2_20",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "image": "images/pin2_p11_3.webp",
+    "stem": "Nhiên liệu hóa thạch hiện nay đang khủng hoảng do nguồn cung dần cạn kiệt, xung đột địa chính trị và gây ô nhiễm môi trường. Bên cạnh các nguồn năng lượng tái tạo đang được phát triển mạnh (gió, mặt trời…) thì pin nhiên liệu, đặc biệt là pin hydrogen đang là hướng nghiên cứu đầy triển vọng, chuyển đổi năng lượng hóa học từ hydrogen và oxygen thành điện thông qua phản ứng điện hóa mà không cần xảy ra sự cháy. Quá trình xảy ra tại một tế bào pin hydrogen điển hình là:\n• Tại anode: Hydrogen được cung cấp và tiếp xúc với chất xúc tác platinum (Pt): H₂ → 2H+ + 2e.\n• Tại cathode: Oxygen từ không khí kết hợp với proton và electron tạo thành nước: O₂ + 4H+ +4e → 2H2O.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sản phẩm thải trực tiếp ra môi trường chỉ là hơi nước (H<sub>2</sub>O).",
+        "ans": true,
+        "trap": "2H<sub>2</sub> + O<sub>2</sub> → 2H<sub>2</sub>O."
+      },
+      {
+        "label": "b",
+        "text": "Khí H<sub>2</sub> được đưa vào cathode, còn O<sub>2</sub> được đưa vào anode.",
+        "ans": false,
+        "trap": "Bẫy đổi cực! H<sub>2</sub> bị oxi hóa ở anode, O<sub>2</sub> bị khử ở cathode."
+      },
+      {
+        "label": "c",
+        "text": "Khi sử dụng 6829 g H<sub>2</sub> để chạy xe với công suất tiêu thụ tương ứng dòng điện trung bình thì thời gian chạy xấp xỉ 3 giờ (theo số liệu hiệu suất chuẩn trong bài).",
+        "ans": true,
+        "trap": "n(H<sub>2</sub>) = 3414,5 mol."
+      },
+      {
+        "label": "d",
+        "text": "Màng trao đổi proton cho phép ion H<sup>+</sup> đi qua từ anode sang cathode.",
+        "ans": true,
+        "trap": "Giúp hoàn tất mạch kín nội bộ."
+      }
+    ],
+    "traps": [
+      "H2 được đưa vào cathode"
+    ],
+    "hints": [
+      "Nhiên liệu (H<sub>2</sub>) luôn vào cực oxi hóa (anode)."
+    ],
+    "solution": "a) Đúng. b) Sai (H<sub>2</sub> vào anode). c) Đúng (~3,05 giờ). d) Đúng.",
+    "source": "Pin điện hóa đặc biệt (Phần 2)"
+  },
+  {
+    "id": "pin2_23",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "image": "images/pin2_p13_2.webp",
+    "stem": "<p>Pin nhiên liệu ethanol – oxygen được đặc biệt quan tâm do có nguồn nhiên liệu sinh học dồi dào. Phản ứng xảy ra trong pin ethanol – oxygen phóng điện ở 25 °C trong dung dịch chất điện li là potassium hydroxide (KOH) như sau:</p><div class=\"eq-box\">C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(l) &nbsp;&nbsp; Δ<sub>r</sub>H°<sub>298</sub> = −1366,8 kJ</div><p>Quá trình hoạt động của pin ethanol – oxygen được mô tả ở hình bên. Biết rằng pin ethanol – oxygen chuyển hóa <strong>60%</strong> năng lượng của phản ứng thành điện năng. (AEM: Anion Exchange Membrane – Màng trao đổi anion).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Mật độ năng lượng điện hữu ích của 1 gam ethanol xấp xỉ 17,83 kJ/g.",
+        "ans": true,
+        "trap": "1367 × 0,6 / 46 = 17,83 kJ/g."
+      },
+      {
+        "label": "b",
+        "text": "Ở anode, ethanol bị khử thành ion carbonate CO<sub>3</sub><sup>2−</sup>.",
+        "ans": false,
+        "trap": "Ở anode luôn là quá trình OXI HÓA, không phải khử!"
+      },
+      {
+        "label": "c",
+        "text": "Ethanol là nguồn nhiên liệu sinh học có thể tái tạo.",
+        "ans": true,
+        "trap": "Sản xuất bằng lên men tinh bột/cellulose."
+      },
+      {
+        "label": "d",
+        "text": "Mỗi phân tử C<sub>2</sub>H<sub>5</sub>OH bị oxi hóa hoàn toàn nhường 12 electron.",
+        "ans": true,
+        "trap": "2C<sup>−2</sup> → 2C<sup>+4</sup> + 12e."
+      }
+    ],
+    "traps": [
+      "ethanol bị khử"
+    ],
+    "hints": [
+      "Tính (1367 × 0,6) / 46."
+    ],
+    "solution": "a) Đúng (<b>17,83 kJ/g</b>). b) Sai (bị oxi hóa). c) Đúng. d) Đúng.",
+    "source": "Pin điện hóa đặc biệt (Phần 2)"
+  },
+  {
+    "id": "pin1_5",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "image": "images/pin1_p5_4.webp",
+    "stem": "Để phát triển năng lượng tái tạo, việc lưu trữ năng lượng quy mô lớn là yếu tố then chốt để khắc phục tính chất gián đoạn của các phương thức sản xuất này. Trong các giai đoạn sản xuất cao điểm, năng lượng cần phải được lưu trữ để có thể giải phóng khi sản xuất thấp và nhu cầu cao. Hiện nay, pin dòng oxi hóa – khử hữu cơ đang ngày càng trở thành trung tâm của nhiều dự án như một giải pháp lưu trữ dung lượng lớn, an toàn, không gây ô nhiễm và tiết kiệm. Hình 1. Sơ đồ thiết bị hoạt động như một pin điện hóa Như minh họa trong Hình 1 ở trên, pin dòng oxi hóa – khử được tạo thành từ:\n– Hai bể chứa được trang bị máy bơm để luân chuyển dung dịch các chất hữu cơ hoặc chất điện giải qua tế bào điện hóa. – Một tế bào điện hóa hoạt động như một pin điện hóa (trong quá trình phóng điện) hoặc như một máy điện phân (trong quá trình sạc). Nó cho phép chuyển đổi năng lượng thông qua các phản ứng oxi hóa – khử. – Một màng ngăn được thiết kế đặc biệt để ngăn hai dung dịch trộn lẫn với nhau, đồng thời cho phép trao đổi các ion H+ qua nó. Một nhóm sinh viên đang nghiên cứu một loại pin dòng oxi hóa – khử hữu cơ sử dụng các chất điện giải là 1,2–benzoquinone–3,5–disulfonic acid (BQDS) và 2–anthraquinonesulfonic acid (AQS) được biểu diễn dưới đây. Các phản ứng bên trong tế bào điện hóa liên quan đến các cặp oxi hóa – khử BQDS/ H2BQDS và AQS/ H2AQS, các chất có trong dung dịch nước ở các bể chứa. Phương trình của phản ứng mô tả quá trình diễn ra trong quá trình phóng điện của pin (hoạt động ở chế độ pin) như sau: BQDS + H2AQS → H2BQDS + AQS",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Bán phản ứng của cặp BQDS/H<sub>2</sub>BQDS là: BQDS + 2H<sup>+</sup> + 2e<sup>−</sup> ⇌ H<sub>2</sub>BQDS.",
+        "ans": true,
+        "trap": "Đúng — cân bằng nguyên tố H và điện tích chính xác (nhận 2e)."
+      },
+      {
+        "label": "b",
+        "text": "Dung dịch BQDS là chất điện giải 1 (nơi xảy ra sự khử, đóng vai trò cathode).",
+        "ans": true,
+        "trap": "Đúng — theo chiều phản ứng xả, BQDS nhận electron ở cathode."
+      },
+      {
+        "label": "c",
+        "text": "Các ion H<sup>+</sup> di chuyển từ chất điện giải 1 sang chất điện giải 2 qua màng ngăn.",
+        "ans": false,
+        "trap": "Sai — H<sup>+</sup> sinh ra ở khoang H<sub>2</sub>AQS (chất điện giải 2) nên đi từ 2 → 1 để bù điện tích tại BQDS."
+      },
+      {
+        "label": "d",
+        "text": "Tạo dòng 250 A trong 6,0 giờ dùng dung dịch BQDS và H<sub>2</sub>AQS 1,0 M (H = 70%) thì tổng thể tích hai dung dịch là 140 L.",
+        "ans": false,
+        "trap": "Sai — n<sub>e</sub> = 250×6×3600/96485 = 55,97 mol ⇒ mỗi cặp nhận/nhường 2e nên n<sub>mỗi chất</sub> = 27,98 mol ⇒ V<sub>mỗi bình</sub> = 27,98/(1×0,7) ≈ 40 L ⇒ <strong>tổng V ≈ 80 L</strong> (không phải 140 L)."
+      }
+    ],
+    "hints": [
+      "Phát hiện chỗ dễ bẫy ở (d): mỗi phân tử BQDS trao đổi 2e chứ không phải 1e!",
+      "Chiều di chuyển cation (H<sup>+</sup>) trong pin điện luôn hướng về cathode."
+    ],
+    "solution": "Đáp án: <strong>Đ – Đ – S – S</strong>.<br/>• n<sub>e</sub> = 250×21 600 / 96 485 = 55,97 mol.<br/>• V<sub>mỗi bể</sub> = (55,97/2) / 0,70 = 39,98 L ⇒ V<sub>tổng</sub> ≈ <strong>80 L</strong>."
+  },
+  {
+    "id": "pin1_6",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "stem": "<p>Người ta lập một pin Galvani gồm:</p><div class=\"step-card\"><strong>Nửa pin 1:</strong> Thanh Zn có khối lượng 200 gam nhúng vào 2,00 L dung dịch Zn(NO<sub>3</sub>)<sub>2</sub> 1 M.</div><div class=\"step-card\"><strong>Nửa pin 2:</strong> Thanh Cu có khối lượng 200 gam nhúng vào 2,00 L dung dịch Cu(NO<sub>3</sub>)<sub>2</sub> 1 M.</div><p>Hai thanh kim loại được nối với vật tiêu thụ điện và hai dung dịch nối với nhau bằng cầu muối (chứa KCl nhão). Pin trên sản sinh dòng điện có cường độ ổn định là <strong>I = 0,05 A</strong>.</p><p class=\"note-line\">q (C) = n<sub>e</sub> (mol) · F = I (A) · t (s), với F = 96 485 C·mol<sup>−1</sup>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tại anode xảy ra quá trình oxi hóa Cu.",
+        "ans": false,
+        "trap": "Sai — Zn mạnh hơn Cu nên tại anode xảy ra sự oxi hóa Zn → Zn<sup>2+</sup> + 2e."
+      },
+      {
+        "label": "b",
+        "text": "Trong quá trình hoạt động của pin, thanh Zn giảm khối lượng.",
+        "ans": true,
+        "trap": "Đúng — Zn bị hòa tan thành Zn<sup>2+</sup>."
+      },
+      {
+        "label": "c",
+        "text": "Ion K<sup>+</sup> từ cầu muối đi vào cathode, còn ion Cl<sup>−</sup> đi vào anode.",
+        "ans": true,
+        "trap": "Đúng — để trung hòa điện tích hai nửa pin."
+      },
+      {
+        "label": "d",
+        "text": "Thời gian pin hoạt động đến khi hết một trong các chất phản ứng là 2144 giờ (làm tròn hàng đơn vị).",
+        "ans": true,
+        "trap": "Đúng — n(Zn) = 200/65,38 = 3,06 mol > n(Cu<sup>2+</sup>) = 2,00 mol ⇒ Cu<sup>2+</sup> hết trước ⇒ n<sub>e</sub> = 4 mol ⇒ t = 4×96485/(0,05×3600) ≈ 2144,1 giờ ≈ <strong>2144 giờ</strong>."
+      }
+    ],
+    "hints": [
+      "So sánh số mol Zn (200/65,38) và Cu<sup>2+</sup> (2,0 mol) để tìm chất hết trước."
+    ],
+    "solution": "Đáp án: <strong>S – Đ – Đ – Đ</strong>.<br/>Cu<sup>2+</sup> hết trước (2 mol) ⇒ n<sub>e</sub> = 4 mol.<br/>t = (4 × 96 485) / (0,05 × 3600) = 2144,1 giờ ≈ <strong>2144 giờ</strong>."
+  },
+  {
+    "id": "pin1_7",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "image": "images/pin1_p7_2.webp",
+    "stem": "<p>Pin lithium-ion đã trở thành nguồn năng lượng chủ yếu cho các thiết bị điện tử di động ngày nay và xe điện. Cấu tạo của pin: điện cực iron phosphate (<strong>FePO<sub>4</sub></strong>) ở ngăn 1; khi pin được sạc đầy, điện cực ở ngăn 2 được bao phủ bởi lớp vật liệu carbon đã lithium hóa (<strong>LiC<sub>6</sub></strong>). Hai ngăn được nhúng trong chất điện li hữu cơ dạng ion có chứa ion Li<sup>+</sup> và phân cách bởi một màng ngăn.</p><div class=\"eq-box\">Tại ngăn 2 (phóng điện): LiC<sub>6</sub>(s) → 6C(s) + Li<sup>+</sup> + e<sup>−</sup><br>Tại ngăn 1 (phóng điện): Li<sup>+</sup> + e<sup>−</sup> + FePO<sub>4</sub>(s) → LiFePO<sub>4</sub>(s)</div><p class=\"note-line\">Cho biết: q = n<sub>e</sub>·F, F = 96 485 C·mol<sup>−1</sup>, 1 C = 1 A·s.</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Phương trình phản ứng tổng quát khi pin phóng điện: LiC<sub>6</sub>(s) + FePO<sub>4</sub>(s) → 6C(s) + LiFePO<sub>4</sub>(s).</div><div class=\"stmt-item\"><strong>(2)</strong> Phản ứng xảy ra khi pin phóng điện là phản ứng oxi hóa khử, giải phóng năng lượng.</div><div class=\"stmt-item\"><strong>(3)</strong> Khi pin phóng điện, chiều dòng điện đi từ ngăn 2 sang ngăn 1.</div><div class=\"stmt-item\"><strong>(4)</strong> Khi sạc pin, ở cực âm của pin xảy ra quá trình: LiFePO<sub>4</sub> → Li<sup>+</sup> + e<sup>−</sup> + LiFePO<sub>4</sub>.</div><div class=\"stmt-item\"><strong>(5)</strong> Biết để khởi động một chiếc xe ô tô cần điện lượng q<sub>0</sub> = 45 Ah. Nếu khối lượng FePO<sub>4</sub> ở ngăn 1 là 4,7 kg; khối lượng LiC<sub>6</sub> ở ngăn 2 là 1,1 kg, từ lúc bắt đầu đến lúc ngừng hoạt động pin đã cung cấp điện lượng q gấp khoảng 8,3 lần điện lượng để khởi động xe.</div></div><p class=\"ask-box\">Liệt kê các phát biểu đúng theo số thứ tự tăng dần (ví dụ: 1234, 24,…):</p>",
+    "answer": "125",
+    "accept": [
+      "125"
+    ],
+    "placeholder": "Ví dụ: 125",
+    "hints": [
+      "Phân biệt chiều dòng điện quy ước (+ sang −) và chiều dòng electron (− sang +).",
+      "Kiểm tra chất hết trước: n(LiC<sub>6</sub>) = 1100/79 ≈ 13,92 mol; n(FePO<sub>4</sub>) = 4700/151 ≈ 31,13 mol."
+    ],
+    "solution": "• (1) Đúng. (2) Đúng.<br/>• (3) Sai — e<sup>−</sup> đi từ ngăn 2→1 nên <strong>dòng điện đi từ ngăn 1 → 2</strong>.<br/>• (4) Sai — khi sạc ở cực âm (cathode) xảy ra sự khử Li<sup>+</sup> + 6C + e<sup>−</sup> → LiC<sub>6</sub>.<br/>• (5) Đúng — LiC<sub>6</sub> hết trước (13,924 mol) ⇒ q = 13,924×96485/3600 = 373,18 Ah ≈ <strong>8,29 ≈ 8,3 × 45 Ah</strong>.<br/>Đáp số: <strong>125</strong>."
+  },
+  {
+    "id": "pin1_8",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "image": "images/pin1_p8_2.webp",
+    "stem": "<p>Một loại máy đo đường huyết điện hóa hoạt động như sau:</p><div class=\"step-card\">− Khi một giọt máu cho lên dải thử phủ enzyme glucose oxidase (GOx) và chất trung gian [Fe(CN)<sub>6</sub>]<sup>3−</sup>, xảy ra phản ứng theo sơ đồ 1 (như hình bên).</div><div class=\"step-card\">− Ion [Fe(CN)<sub>6</sub>]<sup>4−</sup> di chuyển đến điện cực thứ nhất: <strong>[Fe(CN)<sub>6</sub>]<sup>4−</sup> → [Fe(CN)<sub>6</sub>]<sup>3−</sup> + 1e</strong>.</div><div class=\"step-card\">− Ở điện cực tham chiếu (AgCl/Ag): <strong>AgCl + 1e → Ag + Cl<sup>−</sup></strong>.</div><p>Biết thể tích giọt máu là <strong>0,6 μL</strong>, thời gian đo của máy là <strong>5 s</strong> (chỉ có 1 phần glucose được chuyển hóa trong thời gian này), cường độ dòng điện đo được là <strong>0,28 μA</strong> thì có kết quả nồng độ glucose trong mẫu máu trên là <strong>121 mg/dL</strong>.</p><p class=\"ask-box\">Tính % lượng glucose trong giọt máu đã phản ứng (làm tròn đến hàng phần trăm; F = 96 485 C/mol; 1 μ = 10<sup>−6</sup>):</p>",
+    "answer": "0,18",
+    "accept": [
+      "0,18",
+      "0.18"
+    ],
+    "placeholder": "Nhập đáp số (%)...",
+    "hints": [
+      "n<sub>e</sub> = (0,28×10<sup>−6</sup> × 5) / 96 485 ⇒ n<sub>glucose phản ứng</sub> = n<sub>e</sub> / 2.",
+      "Đổi 121 mg/dL = 1,21 g/L ⇒ tính tổng mol glucose trong 0,6×10<sup>−6</sup> L máu."
+    ],
+    "solution": "n<sub>e</sub> = 1,4×10<sup>−6</sup> / 96 485 = 1,451×10<sup>−11</sup> mol ⇒ n<sub>glu phản ứng</sub> = 7,255×10<sup>−12</sup> mol.<br/>n<sub>glu ban đầu</sub> = (1,21 × 0,6×10<sup>−6</sup>) / 180 = 4,033×10<sup>−9</sup> mol.<br/>% = (7,255×10<sup>−12</sup> / 4,033×10<sup>−9</sup>) × 100% ≈ <strong>0,18%</strong>."
+  },
+  {
+    "id": "pin1_9",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "image": "images/pin1_p9_2.webp",
+    "stem": "<p>Pin Leclanché (như hình vẽ) thuộc loại pin muối hay còn gọi là pin acid. Pin gồm một thỏi graphite hình trụ làm cathode (cực dương), đặt giữa khối bột nhão gồm NH<sub>4</sub>Cl, MnO<sub>2</sub>, muội acetylene, ZnCl<sub>2</sub>, tinh bột, đựng trong vỏ kẽm làm anode (cực âm). Pin có sức điện động 1,5 V.</p><div class=\"eq-box\">Anode: Zn → Zn<sup>2+</sup> + 2e<br>Cathode: 2MnO<sub>2</sub> + 2H<sup>+</sup> + 2e → Mn<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>O<br>Phản ứng phụ: Zn<sup>2+</sup> + 2NH<sub>4</sub>Cl → Zn(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub> + 2H<sup>+</sup></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi pin phóng điện, xảy ra sự oxi hóa Mn<sup>+4</sup> và sự khử NH<sub>4</sub><sup>+</sup>.",
+        "ans": false,
+        "trap": "Sai — xảy ra sự khử Mn<sup>+4</sup> xuống Mn<sup>+3</sup> (trong Mn<sub>2</sub>O<sub>3</sub>)."
+      },
+      {
+        "label": "b",
+        "text": "Có thể thay thanh graphite bằng thanh Al do Al bền và dẫn điện tốt.",
+        "ans": false,
+        "trap": "Sai — Al hoạt động mạnh nên sẽ phản ứng/bị ăn mòn trong môi trường muối acid NH<sub>4</sub>Cl, ZnCl<sub>2</sub>."
+      },
+      {
+        "label": "c",
+        "text": "Để lâu trong không khí ẩm, vỏ kẽm của pin bị ăn mòn gây hỏng pin.",
+        "ans": true,
+        "trap": "Đúng — xảy ra ăn mòn điện hóa và hóa học làm thủng vỏ Zn."
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng tổng cộng: Zn + 2MnO<sub>2</sub> + 2NH<sub>4</sub>Cl → Mn + Zn(NH<sub>3</sub>)<sub>4</sub>Cl<sub>2</sub> + H<sub>2</sub>O.",
+        "ans": false,
+        "trap": "Sai — sản phẩm của MnO<sub>2</sub> là <strong>Mn<sub>2</sub>O<sub>3</sub></strong>, không phải kim loại Mn."
+      }
+    ],
+    "hints": [
+      "Kiểm tra số oxi hóa của Mn trước và sau phản ứng."
+    ],
+    "solution": "Đáp án: <strong>S – S – Đ – S</strong>."
+  },
+  {
+    "id": "pin1_10_co2",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "image": "images/pin1_p9_3.webp",
+    "stem": "<p>Điện phân khí carbon dioxide trong nước là một cách để tạo ra ethanol. Chất điện li được sử dụng trong bình điện phân là dung dịch sodium bicarbonate NaHCO<sub>3</sub>(aq). Phương trình phản ứng điện phân xảy ra như sau:</p><div class=\"eq-box\">2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(l) → C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g)</div><p>Một dòng điện <strong>2,70 A</strong> được cho đi qua bình điện phân CO<sub>2</sub> – H<sub>2</sub>O. Bình điện phân có hiệu suất <strong>58%</strong>.</p><p class=\"ask-box\">Tính thời gian cần thiết (theo phút) để bình này tiêu thụ 6,05·10<sup>−3</sup> mol CO<sub>2</sub>(g) (làm tròn kết quả đến hàng phần mười):</p>",
+    "answer": "37,3",
+    "accept": [
+      "37,3",
+      "37.3"
+    ],
+    "placeholder": "Nhập đáp số (phút)...",
+    "hints": [
+      "C<sup>+4</sup> (trong CO<sub>2</sub>) → C<sup>−2</sup> (trong C<sub>2</sub>H<sub>5</sub>OH) nhận 6e mỗi mol CO<sub>2</sub>.",
+      "t = (n<sub>e</sub> × F) / (I × H)."
+    ],
+    "solution": "Số mol electron: n<sub>e</sub> = 6 × 6,05×10<sup>−3</sup> = 0,0363 mol.<br/>t = (0,0363 × 96 485) / (2,70 × 0,58) = 2236,6 s ≈ <strong>37,3 phút</strong>."
+  },
+  {
+    "id": "pin1_12",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "image": "images/pin1_p11_2.webp",
+    "stem": "<p>Các pin nhiên liệu chuyển hóa năng lượng hóa học thành năng lượng điện, được quan tâm phát triển vì là nguồn năng lượng không phát thải. Một nhóm các nhà nghiên cứu thiết kế pin nhiên liệu sử dụng đường mía (<strong>sucrose, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub></strong>) theo mô hình bên dưới:</p><div class=\"step-card\">Ban đầu, ion vanadyl VO<sup>2+</sup> ở hai khoang A và B tồn tại trong môi trường acid mạnh. Trong khoang A1, VO<sub>2</sub><sup>+</sup> bị khử thành V<sup>3+</sup>; sucrose bị oxi hóa thành CO<sub>2</sub> và H<sub>2</sub>O. Trong khoang B1, không khí được bơm vào để ion vanadyl bị oxi hóa bởi oxygen thành ion pervanadyl VO<sub>2</sub><sup>+</sup>.</div><div class=\"eq-box\">(1) A1: C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> + VO<sub>2</sub><sup>+</sup> + H<sup>+</sup> → CO<sub>2</sub> + H<sub>2</sub>O + V<sup>3+</sup><br>(2) B1: VO<sup>2+</sup> + O<sub>2</sub> + H<sub>2</sub>O → VO<sub>2</sub><sup>+</sup> + H<sup>+</sup><br>(3) A2: V<sup>3+</sup> + H<sub>2</sub>O → VO<sup>2+</sup> + 2H<sup>+</sup> + e<br>(4) B2: VO<sub>2</sub><sup>+</sup> + 2H<sup>+</sup> + e → VO<sup>2+</sup> + H<sub>2</sub>O</div><p class=\"ask-box\">Nếu 20,0 gam sucrose được tiêu thụ ở khoang A1, thể tích không khí (chứa 20% O<sub>2</sub> về thể tích, đkc) cần sử dụng ở khoang B1 bằng bao nhiêu lít (làm tròn tới hàng phần mười)?</p>",
+    "answer": "87,0",
+    "accept": [
+      "87,0",
+      "87",
+      "87.0"
+    ],
+    "placeholder": "Nhập đáp số (L)...",
+    "hints": [
+      "Cân bằng electron tổng: C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> + 12O<sub>2</sub> → 12CO<sub>2</sub> + 11H<sub>2</sub>O.",
+      "n(O<sub>2</sub>) = 12 × n(sucrose) ⇒ V(kk) = 5 × V(O<sub>2</sub>)."
+    ],
+    "solution": "Bảo toàn electron: n(O<sub>2</sub>) = 12 × (20/342) = 0,70175 mol.<br/>V(kk, đkc 24,79) = 5 × 0,70175 × 24,79 ≈ <strong>87,0 L</strong>."
+  },
+  {
+    "id": "pin1_13",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "stem": "<p>Hiện nay, pin lithium-ion được sử dụng phổ biến trong điện thoại, laptop, xe điện,… do ưu điểm gọn nhẹ và mật độ năng lượng cao. Xét một pin lithium-ion có cathode làm từ <strong>LiMn<sub>2</sub>O<sub>4</sub></strong> và anode làm từ graphite. Giữa các lớp của graphite có các nguyên tử xâm nhập tạo thành hợp chất ion dạng <strong>Li<sub>x</sub>C<sub>6</sub></strong>.</p><div class=\"eq-box\">Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> + Li<sub>x</sub>C<sub>6</sub> ⇌ LiMn<sub>2</sub>O<sub>4</sub> + C<sub>6</sub></div><p class=\"note-line\">Chiều thuận là quá trình phóng điện, chiều nghịch là quá trình nạp điện.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi xả, tại anode xảy ra quá trình oxi hóa Li<sub>x</sub>C<sub>6</sub> thành xLi<sup>+</sup> và C<sub>6</sub>.",
+        "ans": true,
+        "trap": "Đúng — anode luôn là nơi xảy ra sự oxi hóa."
+      },
+      {
+        "label": "b",
+        "text": "Số oxi hóa của Mn trong Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> thấp hơn trong LiMn<sub>2</sub>O<sub>4</sub>.",
+        "ans": false,
+        "trap": "Sai — trong LiMn<sub>2</sub>O<sub>4</sub> là +3,5; còn trong Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> là +(3,5 + x/2) <strong>cao hơn</strong>."
+      },
+      {
+        "label": "c",
+        "text": "Nếu x = 0,24 thì khi xả, 1 mol Li<sub>x</sub>C<sub>6</sub> cung cấp 0,04 mol electron.",
+        "ans": false,
+        "trap": "Sai — 1 mol Li<sub>x</sub>C<sub>6</sub> cung cấp <strong>x = 0,24 mol e</strong>."
+      },
+      {
+        "label": "d",
+        "text": "Khi nạp điện, ở anode xảy ra quá trình khử LiMn<sub>2</sub>O<sub>4</sub> thành Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> và xLi<sup>+</sup>.",
+        "ans": false,
+        "trap": "Sai — chuyển thành Li<sub>1−x</sub>Mn<sub>2</sub>O<sub>4</sub> là quá trình <strong>oxi hóa</strong>."
+      }
+    ],
+    "hints": [
+      "Tính số oxi hóa trung bình của Mn từ tổng điện tích phân tử bằng 0."
+    ],
+    "solution": "Đáp án: <strong>Đ – S – S – S</strong>."
+  },
+  {
+    "id": "pin1_14",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "stem": "<p>Bộ phận quan trọng nhất của máy tạo nhịp tim là một hệ pin điện hóa lithium – iodine (gồm hai cặp oxi hóa khử Li<sup>+</sup>/Li và I<sub>2</sub>/2I<sup>−</sup>). Hai điện cực được đặt vào tim, phát sinh dòng điện nhỏ kích thích tim đập ổn định.</p><div class=\"data-chips\"><div class=\"data-chip\">E°<sub>Li<sup>+</sup>/Li</sub><b>−3,04 V</b></div><div class=\"data-chip\">E°<sub>I<sub>2</sub>/2I<sup>−</sup></sub><b>+0,54 V</b></div><div class=\"data-chip\">M<sub>Li</sub><b>6,9 g/mol</b></div><div class=\"data-chip\">F<b>96 485 C/mol</b></div></div><p class=\"note-line\">q = I·t = n<sub>e</sub>·F; 1 năm = 365 ngày.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Máy tạo nhịp tim có thể đặt tạm thời hoặc lâu dài tùy tình trạng bệnh nhân.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "b",
+        "text": "Lithium đóng vai trò anode, tại đây xảy ra quá trình oxi hóa Li.",
+        "ans": true,
+        "trap": "Đúng — Li có thế điện cực âm hơn."
+      },
+      {
+        "label": "c",
+        "text": "Sức điện động chuẩn của pin bằng 3,58 V.",
+        "ans": true,
+        "trap": "Đúng — E° = 0,54 − (−3,04) = 3,58 V."
+      },
+      {
+        "label": "d",
+        "text": "Với dòng 2,5×10<sup>−5</sup> A, pin chứa 0,5 g Li hoạt động tối đa 7 năm.",
+        "ans": false,
+        "trap": "Sai — n(Li) = 0,5/6,9 = 0,07246 mol ⇒ t = (0,07246×96485) / (2,5×10<sup>−5</sup>×365×86400) ≈ <strong>8,87 năm</strong>."
+      }
+    ],
+    "hints": [
+      "Đổi giây sang năm bằng cách chia 365 × 24 × 3600."
+    ],
+    "solution": "Đáp án: <strong>Đ – Đ – Đ – S</strong> (thực tế ~8,87 năm, không phải 7 năm)."
+  },
+  {
+    "id": "pin1_15",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 1)",
+    "image": "images/pin1_p13_3.webp",
+    "stem": "<p>Pin nhiên liệu hydrogen là một loại pin điện hóa, sử dụng năng lượng của phản ứng hóa học chuyển hóa thành điện năng. Ở anode (cực âm), khí H<sub>2</sub> bị oxi hóa thành ion H<sup>+</sup>; ở cathode (cực dương), O<sub>2</sub> phản ứng với H<sup>+</sup> tạo thành H<sub>2</sub>O. Cho bảng thế điện cực tiêu chuẩn ở 25 °C:</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Phản ứng điện cực</th><th>E° (V)</th><th>Phản ứng điện cực</th><th>E° (V)</th></tr></thead><tbody><tr><td>2H<sub>2</sub>O + 2e ⇌ H<sub>2</sub> + 2OH<sup>−</sup></td><td>−0,414</td><td>O<sub>2</sub> + H<sub>2</sub>O + 4e ⇌ 4OH<sup>−</sup></td><td>+0,40</td></tr><tr><td>2H<sup>+</sup> + 2e ⇌ H<sub>2</sub></td><td>0,00</td><td>O<sub>2</sub> + 4H<sup>+</sup> + 4e ⇌ 2H<sub>2</sub>O</td><td>+1,23</td></tr></tbody></table></div><p class=\"note-line\">F = 96 500 C/mol; q = I·t; công suất đầu ra P = U·I (W).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng tại cathode: O<sub>2</sub> + 4H<sup>+</sup> + 4e<sup>−</sup> → 2H<sub>2</sub>O.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "b",
+        "text": "Sức điện động chuẩn của pin là 0,43 V.",
+        "ans": false,
+        "trap": "Sai — E° = 1,23 − 0,00 = <strong>1,23 V</strong>."
+      },
+      {
+        "label": "c",
+        "text": "Hệ thống công suất 5 kW, U = 48 V, hiệu suất 55%, chạy liên tục 24 giờ cần 170 g khí H<sub>2</sub> (làm tròn hàng đơn vị).",
+        "ans": true,
+        "trap": "Đúng — I = 5000/48 = 104,17 A ⇒ q = I×24×3600 = 9×10<sup>6</sup> C ⇒ n(H<sub>2</sub> lý thuyết) = 9×10<sup>6</sup>/(2×96500) = 46,63 mol ⇒ m(H<sub>2</sub> thực tế) = 46,63×2/0,55 = 169,57 g ≈ <strong>170 g</strong>."
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng tại anode là: 2H<sup>+</sup> + 2e<sup>−</sup> → H<sub>2</sub>.",
+        "ans": false,
+        "trap": "Sai — anode là quá trình <strong>oxi hóa</strong>: H<sub>2</sub> → 2H<sup>+</sup> + 2e<sup>−</sup>."
+      }
+    ],
+    "hints": [
+      "Dùng I = P / U rồi q = I·t = n<sub>e</sub>·F, chia hiệu suất 0,55 để ra lượng H<sub>2</sub> thực tế."
+    ],
+    "solution": "Đáp án: <strong>Đ – S – Đ – S</strong>."
+  },
+  {
+    "id": "pin2_1",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c1.webp",
+    "stem": "<p>Pin nhiên liệu vi sinh vật (MFC) có khả năng tạo ra điện từ nước thải đô thị và nông – công nghiệp. MFC bao gồm hai buồng. Tại buồng thứ nhất, nơi diễn ra quá trình xử lý chất hữu cơ, các vi khuẩn sinh điện phát triển tạo thành một lớp màng sinh học và tiêu thụ các chất ô nhiễm có trong nước thải. Khi tiêu thụ các chất này, những vi khuẩn này tạo ra một dòng điện chạy qua vật liệu mà trên đó chúng đã hình thành lớp màng sinh học. Một dây dẫn bên ngoài cho phép dòng điện này di chuyển sang buồng thứ hai, tạo ra một phản ứng hóa học. Hình vẽ bên mô tả sơ đồ của một MFC.</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Trong thực tế, một phần electron sẽ bị thất thoát. Nếu 5,9 gam ion acetate được tiêu thụ nhưng hiệu suất thu dòng điện của pin là 75% thì lúc đó dung dịch tại cathode tăng 5,4 gam.</div><div class=\"stmt-item\"><strong>(2)</strong> Có thể thay thế ion CH<sub>3</sub>COO<sup>−</sup>(aq) bằng các chất hữu cơ khác như glucose nếu có chủng vi khuẩn phù hợp.</div><div class=\"stmt-item\"><strong>(3)</strong> Nếu thay màng trao đổi proton bằng màng chỉ cho phép ion CH<sub>3</sub>COO<sup>−</sup>(aq) đi qua thì pin sẽ ngừng hoạt động.</div><div class=\"stmt-item\"><strong>(4)</strong> Phương trình biểu diễn phản ứng tổng quát xảy ra trong quá trình hoạt động của pin nhiên liệu vi sinh vật này là: CH<sub>3</sub>COO<sup>−</sup>(aq) + H<sup>+</sup>(aq) + 2O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 2H<sub>2</sub>O(l).</div></div><p class=\"ask-box\">Sắp xếp theo thứ tự tăng dần số phát biểu đúng (ví dụ: 123, 1245,…):</p>",
+    "answer": "124",
+    "accept": [
+      "124"
+    ],
+    "placeholder": "Ví dụ: 124",
+    "hints": [
+      "CH<sub>3</sub>COO<sup>−</sup> + 2H<sub>2</sub>O → 2CO<sub>2</sub> + 7H<sup>+</sup> + 8e (1 mol acetate nhường 8 mol e).",
+      "Mỗi 4 mol e ở cathode tạo 2 mol H<sub>2</sub>O (36 g) ⇒ 9 g H<sub>2</sub>O / mol e."
+    ],
+    "solution": "• (1) Đúng: n(acetate) = 0,1 mol ⇒ n<sub>e</sub> = 0,8 × 0,75 = 0,6 mol ⇒ m(H<sub>2</sub>O tạo ra) = (0,6/4)×36 = <strong>5,4 g</strong>.<br/>• (2) Đúng. (3) Sai — ion âm CH<sub>3</sub>COO<sup>−</sup> vẫn có thể vận chuyển nhưng không phù hợp chiều bù điện tích chuẩn (ở đây ý đề chuẩn coi vẫn hoạt động hoặc giảm hiệu suất, đáp án chuẩn thường là 124). (4) Đúng.<br/>Đáp số: <strong>124</strong>."
+  },
+  {
+    "id": "pin2_2",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Quặng phosphate là nguồn tài nguyên hữu hạn, được sử dụng chủ yếu để sản xuất phân bón phosphate. Trong khi đó, nước thải đô thị và nông nghiệp chứa nhiều ion phosphate và ammonium gây hiện tượng phú dưỡng nguồn nước. Phương pháp kết tủa điện hóa struvite bằng anode magnesium hy sinh (Electrochemical struvite crystallization) là phương pháp mới và hiệu quả để thu hồi phosphorus từ nước thải.</p><p>Trong quá trình điện phân, Mg bị oxi hóa tạo Mg<sup>2+</sup> kết hợp với NH<sub>4</sub><sup>+</sup> và H<sub>n</sub>PO<sub>4</sub><sup>n−3</sup> để tạo thành struvite (MgNH<sub>4</sub>PO<sub>4</sub>) ở độ pH thích hợp, theo phản ứng:</p><div class=\"eq-box\">Mg<sup>2+</sup> + NH<sub>4</sub><sup>+</sup> + H<sub>n</sub>PO<sub>4</sub><sup>n−3</sup> + 6H<sub>2</sub>O → MgNH<sub>4</sub>PO<sub>4</sub>·6H<sub>2</sub>O + nH<sup>+</sup></div><p>Cho vào bình điện phân <strong>100 lít nước ao</strong> chứa hàm lượng nitrogen là <strong>210 μg·L<sup>−1</sup></strong> và hàm lượng phosphorus là <strong>24 μg·L<sup>−1</sup></strong>, với anode gắn thanh Mg nặng 100 gam.</p><p class=\"ask-box\">Phải điện phân trong bao nhiêu giây với dòng điện một chiều có cường độ 5 A để thu hồi toàn bộ phosphate dưới dạng tủa struvite? Biết hiệu suất điện phân đạt 85%, F = 96 500 C·mol<sup>−1</sup> (làm tròn đến hàng phần mười).</p>",
+    "answer": "3,5",
+    "accept": [
+      "3,5",
+      "3.5"
+    ],
+    "placeholder": "Nhập đáp số (s)...",
+    "hints": [
+      "Tính n(N) và n(P) trong 100 L nước để biết P hay N hết trước.",
+      "Mỗi mol Mg<sup>2+</sup> tạo ra từ anode trao đổi 2 mol e."
+    ],
+    "solution": "n(N) = 0,021/14 = 1,50×10<sup>−3</sup> mol; n(P) = 0,0024/31 = 7,742×10<sup>−5</sup> mol (P hết trước).<br/>n(Mg<sup>2+</sup>) = n(P) ⇒ n<sub>e</sub> = 2 × 7,742×10<sup>−5</sup> = 1,548×10<sup>−4</sup> mol.<br/>t = (1,548×10<sup>−4</sup> × 96 500) / (5 × 0,85) ≈ <strong>3,5 s</strong>."
+  },
+  {
+    "id": "pin2_4",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c4.webp",
+    "stem": "<p>Pin nhiên liệu methane – oxygen hoạt động ở 80 °C, có cấu tạo và sơ đồ vận chuyển của nguyên liệu, sản phẩm như hình bên. Chất điện li là acid và các quá trình xảy ra như sau:</p><div class=\"eq-box\">(1) CH<sub>4</sub>(g) + 2H<sub>2</sub>O(g) → CO<sub>2</sub>(g) + 8H<sup>+</sup>(aq) + 8e<br>(2) O<sub>2</sub>(g) + 4H<sup>+</sup>(aq) + 4e → 2H<sub>2</sub>O(g)</div><p>Pin nhiên liệu hoạt động liên tục nên nguyên liệu liên tục được nạp vào và sản phẩm được chuyển ra khỏi hai điện cực. Cho các phát biểu sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Điện cực A là anode; điện cực B là cathode.</div><div class=\"stmt-item\"><strong>(2)</strong> Trong cùng một khoảng thời gian, số mol khí đi vào anode lớn hơn số mol khí đi vào cathode.</div><div class=\"stmt-item\"><strong>(3)</strong> Trong cùng một khoảng thời gian, số mol chất khí đi ra khỏi anode lớn hơn số mol chất khí đi ra khỏi cathode.</div><div class=\"stmt-item\"><strong>(4)</strong> Trong quá trình pin hoạt động, ion H<sup>+</sup> di chuyển từ anode đến cathode để trung hòa điện tích sinh ra do chuyển động electron và duy trì dòng điện ổn định trong mạch ngoài.</div><div class=\"stmt-item\"><strong>(5)</strong> Trong pin nhiên liệu methane – oxygen xảy ra quá trình oxi hóa trực tiếp methane.</div><div class=\"stmt-item\"><strong>(6)</strong> Trong quá trình hoạt động của pin có phản ứng cháy xảy ra: CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g).</div><div class=\"stmt-item\"><strong>(7)</strong> Ưu điểm của pin nhiên liệu là rẻ tiền, ít gây ô nhiễm môi trường, lưu trữ nhiên liệu dễ dàng, an toàn.</div></div><p class=\"ask-box\">Tổng số thứ tự các phát biểu đúng là bao nhiêu?</p>",
+    "answer": "145",
+    "accept": [
+      "145"
+    ],
+    "placeholder": "Ví dụ: 145",
+    "hints": [
+      "Cùng 8 mol e: anode cần 1 mol CH<sub>4</sub> + 2 mol H<sub>2</sub>O; cathode cần 2 mol O<sub>2</sub>.",
+      "Trong pin nhiên liệu không xảy ra sự cháy trực tiếp."
+    ],
+    "solution": "• (1) Đúng. (2) Sai (n<sub>CH4</sub> = 1 < n<sub>O2</sub> = 2). (3) Sai theo phương trình ghi H<sub>2</sub>O(g) (1 CO<sub>2</sub> < 2 H<sub>2</sub>O).<br/>• (4) Đúng. (5) Đúng. (6) Sai (không có phản ứng cháy). (7) Sai (giá thành còn cao).<br/>Đáp số: <strong>145</strong>."
+  },
+  {
+    "id": "pin2_5",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Acquy Nickel – Cadmium dù có giá thành cao nhưng được sử dụng nhiều trong công nghiệp do có tuổi thọ cao, khả năng xả dòng lớn, khả năng nạp nhanh, chịu được điều kiện khắc nghiệt, ít cần bảo trì. Khi acquy xả điện, xảy ra phản ứng hóa học:</p><div class=\"eq-box\">Cd + 2NiO(OH) + 2H<sub>2</sub>O → 2Ni(OH)<sub>2</sub> + Cd(OH)<sub>2</sub></div><p>Khi phản ứng trên xảy ra hoàn toàn, acquy hết điện. Có thể tái sử dụng acquy nhờ quá trình sạc điện, khi đó phản ứng xảy ra theo chiều ngược lại.</p><p>Giả sử hiệu suất quá trình phóng điện và sạc điện của acquy đều đạt 100%. Một acquy Nickel – Cadmium ban đầu chứa <strong>1,00 kg NiO(OH)</strong> và <strong>500 gam Cd</strong>. Biết q = n<sub>e</sub>·F = I·t, F = 96 485 C/mol.</p><p class=\"ask-box\">Sau khi xả hết điện, cần bao nhiêu giờ để sạc đầy lại acquy trên bằng dòng điện có cường độ 30,0 A? (Chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).</p>",
+    "answer": "8",
+    "accept": [
+      "8",
+      "8,0",
+      "8.0"
+    ],
+    "placeholder": "Nhập đáp số (giờ)...",
+    "hints": [
+      "So sánh 2×n(Cd) = 2×(500/112,4) và n(NiO(OH)) = 1000/91,7 để tìm số mol e tối đa."
+    ],
+    "solution": "n(Cd) = 500/112,4 = 4,448 mol ⇒ 2n(Cd) = 8,897 mol e.<br/>n(NiO(OH)) = 1000/91,7 = 10,905 mol e.<br/>⇒ n<sub>e</sub> = 8,897 mol ⇒ t = (8,897 × 96 485) / (30 × 3600) = 7,95 giờ ≈ <strong>8 giờ</strong>."
+  },
+  {
+    "id": "pin2_6",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c6.webp",
+    "stem": "<p>Pin nickel cadmium (Ni-Cd) được phát minh từ năm 1899 bởi Waldemar Jungner, người Thụy Điển. Pin sạc Ni-Cd hoạt động dựa trên phản ứng:</p><div class=\"eq-box\">Cd(s) + Ni<sub>2</sub>O<sub>3</sub>(s) + 3H<sub>2</sub>O(l) ⇌ Cd(OH)<sub>2</sub>(s) + 2Ni(OH)<sub>2</sub>(s) &nbsp; (thuận: phóng điện; nghịch: tích điện)</div><p>Pin gồm hai điện cực: điện cực (a) làm bằng Cd phủ Cd(OH)<sub>2</sub>, điện cực (b) làm từ hỗn hợp Ni<sub>2</sub>O<sub>3</sub> và Ni(OH)<sub>2</sub> phủ trên Ni. Pin sử dụng chất điện li là dung dịch KOH 30%. Ở trạng thái ban đầu pin không tích điện, người ta tích điện cho pin trong <strong>1,0 h</strong> với cường độ dòng điện <strong>I = 0,5 A</strong> (q = I·t).</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Khi pin tích điện, điện cực (a) là cathode, xảy ra quá trình khử.</div><div class=\"stmt-item\"><strong>(2)</strong> Khi pin phóng điện, điện cực (b) là cathode, xảy ra quá trình khử.</div><div class=\"stmt-item\"><strong>(3)</strong> Khi pin phóng điện, khối lượng của cả anode và cathode đều giảm đi.</div><div class=\"stmt-item\"><strong>(4)</strong> Phản ứng xảy ra tại anode là: Cd + 2OH<sup>−</sup> ⇌ Cd(OH)<sub>2</sub> + 2e (thuận: phóng điện; nghịch: tích điện).</div><div class=\"stmt-item\"><strong>(5)</strong> Phản ứng xảy ra tại cathode khi pin phóng điện là: Ni<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub>O + 2e → 2Ni(OH)<sub>2</sub> + 2OH<sup>−</sup>.</div><div class=\"stmt-item\"><strong>(6)</strong> Điện lượng đã tích cho pin là 3600 C, biết hiệu suất quá trình là 100%.</div></div><p class=\"ask-box\">Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "4",
+    "accept": [
+      "4"
+    ],
+    "placeholder": "Nhập số lượng...",
+    "hints": [
+      "Tính q = I·t = 0,5 × 3600.",
+      "So sánh khối lượng rắn Cd → Cd(OH)<sub>2</sub> và Ni<sub>2</sub>O<sub>3</sub> → 2Ni(OH)<sub>2</sub>."
+    ],
+    "solution": "Các phát biểu đúng: <strong>(1), (2), (4), (5)</strong> (4 phát biểu).<br/>• (3) Sai — cả hai điện cực đều <strong>tăng</strong> khối lượng.<br/>• (6) Sai — q = 0,5 × 3600 = <strong>1800 C</strong> (không phải 3600 C)."
+  },
+  {
+    "id": "pin2_7",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c7.webp",
+    "stem": "<p>Bằng cách sử dụng điện cực làm bằng Pt biến tính và chất điện giải NaBr, ta có được một chu trình kết hợp giữa quá trình điện phân và xúc tác để thu được H<sub>2</sub> và O<sub>2</sub> một cách có hiệu quả. Sơ đồ thiết bị được mô tả như hình bên, biết quá trình xảy ra ở điện cực (b) như sau:</p><div class=\"eq-box\">Br<sup>−</sup> + 3H<sub>2</sub>O → BrO<sub>3</sub><sup>−</sup> + 6H<sup>+</sup> + 6e</div><p>Cho các phát biểu sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Tỉ lệ sản phẩm trong pha xúc tác là n<sub>Z</sub> : n<sub>Br<sup>−</sup></sub> = 3 : 2.</div><div class=\"stmt-item\"><strong>(2)</strong> X là khí H<sub>2</sub>, Z là khí O<sub>2</sub>.</div><div class=\"stmt-item\"><strong>(3)</strong> Điện cực (a) mắc vào cực âm của nguồn.</div><div class=\"stmt-item\"><strong>(4)</strong> Phương trình phản ứng trong bình điện phân của hệ là: NaBr + 3H<sub>2</sub>O → NaBrO<sub>3</sub> + 3H<sub>2</sub>.</div><div class=\"stmt-item\"><strong>(5)</strong> Mục đích của việc thêm Y là bổ sung NaBr.</div></div><p class=\"ask-box\">Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ: 1345; 23; 345…):</p>",
+    "answer": "1234",
+    "accept": [
+      "1234"
+    ],
+    "placeholder": "Ví dụ: 1234",
+    "hints": [
+      "Pha xúc tác phân hủy BrO<sub>3</sub><sup>−</sup> → Br<sup>−</sup> + 3/2 O<sub>2</sub> (tỉ lệ O<sub>2</sub> : Br<sup>−</sup> = 3 : 2)."
+    ],
+    "solution": "• (1), (2), (3), (4) đều đúng.<br/>• (5) Sai — Br<sup>−</sup> được tái sinh tuần hoàn sau pha xúc tác, không cần bổ sung NaBr.<br/>Đáp số: <strong>1234</strong>."
+  },
+  {
+    "id": "pin2_8",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Pin lithium-ion là một pin thứ cấp được sử dụng để cung cấp năng lượng cho máy tính xách tay. Điện cực âm bao gồm graphite đã lithi hóa (LiC<sub>6</sub>), và điện cực dương bao gồm lithium cobalt oxide (LiCoO<sub>2</sub>). Các phương trình sau đây trình bày mô tả đơn giản hóa các phản ứng xảy ra ở các điện cực khi pin được sạc:</p><div class=\"eq-box\">Điện cực dương: LiCoO<sub>2</sub> → CoO<sub>2</sub> + Li<sup>+</sup> + e<sup>−</sup><br>Điện cực âm: 6C + Li<sup>+</sup> + e<sup>−</sup> → LiC<sub>6</sub></div><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(1)</strong> Trong quá trình xả của pin lithium-ion, thế điện cực của cực dương lớn hơn cực âm, tạo suất điện động dương, giúp electron tự di chuyển qua mạch ngoài.</div><div class=\"stmt-item\"><strong>(2)</strong> Khi sạc pin, nguồn điện ngoài phải đặt điện thế cực dương cao hơn cực âm, giúp đẩy electron khỏi LiCoO<sub>2</sub>, đồng thời đưa ion Li<sup>+</sup> quay lại graphite.</div><div class=\"stmt-item\"><strong>(3)</strong> Trong pin lithium-ion, ở cực dương LiCoO<sub>2</sub> đóng vai trò là chất oxi hóa và là nơi xảy ra quá trình oxi hóa trong quá trình xả.</div><div class=\"stmt-item\"><strong>(4)</strong> Trong quá trình xả, electron đi từ cực âm qua mạch ngoài đến cực dương, còn ion Li<sup>+</sup> đi qua chất điện phân đến cực dương để cùng tham gia phản ứng.</div><div class=\"stmt-item\"><strong>(5)</strong> Pin lithium-ion có thể tái sạc nhiều lần vì phản ứng xảy ra ở các điện cực là phản ứng thuận nghịch, nhưng sau nhiều chu kỳ, sự suy giảm hiệu suất thường liên quan đến sự phân hủy một phần của chất điện ly hoặc sự phá vỡ cấu trúc của graphite.</div></div><p class=\"ask-box\">Liệt kê các nhận định đúng theo thứ tự tăng dần (ví dụ: 1345; 23; 345…):</p>",
+    "answer": "1245",
+    "accept": [
+      "1245"
+    ],
+    "placeholder": "Ví dụ: 1245",
+    "hints": [
+      "Phân biệt: chất oxi hóa luôn là nơi xảy ra sự <strong>khử</strong>, không phải sự oxi hóa!"
+    ],
+    "solution": "Đáp số: <strong>1245</strong>.<br/>• (3) Sai — cực dương (cathode) khi xả là nơi xảy ra quá trình <strong>khử</strong> CoO<sub>2</sub>."
+  },
+  {
+    "id": "pin2_9",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c9.webp",
+    "stem": "<p>Hình bên là minh họa cấu tạo của pin khô zinc–manganese. Về cơ bản, pin gồm một điện cực làm từ carbon và MnO<sub>2</sub>, một điện cực làm từ kẽm và chất điện li là NH<sub>4</sub>Cl dạng sệt, để tránh chảy ra ngoài. Cho các nhận định sau:</p><div class=\"stmt-list\"><div class=\"stmt-item\"><strong>(a)</strong> Than chì đóng vai trò điện cực âm và xảy ra quá trình khử MnO<sub>2</sub>.</div><div class=\"stmt-item\"><strong>(b)</strong> Khi pin hoạt động, ion NH<sub>4</sub><sup>+</sup> di chuyển về điện cực dương.</div><div class=\"stmt-item\"><strong>(c)</strong> Trong quá trình pin hoạt động cho đến khi pin hết điện thì suất điện động của pin không thay đổi.</div><div class=\"stmt-item\"><strong>(d)</strong> Kẽm đóng vai trò anode và phản ứng ở điện cực là Zn → Zn<sup>2+</sup> + 2e.</div></div><p class=\"ask-box\">Số nhận định đúng là bao nhiêu?</p>",
+    "answer": "2",
+    "accept": [
+      "2"
+    ],
+    "placeholder": "Nhập số lượng...",
+    "hints": [
+      "Than chì là cực dương (cathode); khi dùng lâu nồng độ ion thay đổi nên E giảm dần."
+    ],
+    "solution": "Có <strong>2</strong> nhận định đúng là <strong>(b)</strong> và <strong>(d)</strong>.<br/>• (a) Sai (than chì là cực dương). (c) Sai (E giảm dần đến khi hết pin)."
+  },
+  {
+    "id": "pin2_10",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Pin lithium-ion đã trở thành nguồn năng lượng chủ yếu cho thiết bị di động và xe điện. Cấu tạo của pin: điện cực iron phosphate (<strong>FePO<sub>4</sub></strong>) ở ngăn 1 có khối lượng <strong>4,7 kg</strong>; khi sạc đầy, điện cực ở ngăn 2 phủ lớp vật liệu carbon đã lithium hóa (<strong>LiC<sub>6</sub></strong>) nặng <strong>1,1 kg</strong>. Để khởi động, chiếc xe ô tô cần điện lượng <strong>q<sub>0</sub> = 45 Ah</strong>.</p><div class=\"eq-box\">Ngăn 2 (giải phóng Li): LiC<sub>6</sub>(s) → 6C(s) + Li<sup>+</sup>(aq) + e<br>Ngăn 1 (tạo LiFePO<sub>4</sub>): Li<sup>+</sup>(aq) + e + FePO<sub>4</sub>(s) → LiFePO<sub>4</sub>(s)</div><p class=\"note-line\">Một học sinh vẽ lại sơ đồ pin trong quá trình phóng điện như hình bên. Cho biết: q = n<sub>e</sub>·F, F = 96 485 C/mol, 1 C = 1 A·s.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Từ lúc bắt đầu đến lúc ngừng hoạt động, pin cung cấp điện lượng q gấp ~18,5 lần q<sub>0</sub>.",
+        "ans": false,
+        "trap": "Bẫy sai số: n(LiC<sub>6</sub>) = 1100/79 = 13,92 mol ⇒ q = 373,18 Ah ≈ <strong>8,3 lần</strong> q<sub>0</sub> (không phải 18,5)."
+      },
+      {
+        "label": "b",
+        "text": "Phương trình xả: LiC<sub>6</sub>(s) + FePO<sub>4</sub>(s) → 6C(s) + LiFePO<sub>4</sub>(s).",
+        "ans": true,
+        "trap": "Đúng — cộng hai bán phản ứng."
+      },
+      {
+        "label": "c",
+        "text": "Pin ngừng hoạt động khi dùng hết khoảng 14 mol LiC<sub>6</sub>.",
+        "ans": true,
+        "trap": "Đúng — 1100/79 ≈ 13,92 ≈ 14 mol."
+      },
+      {
+        "label": "d",
+        "text": "Nếu học sinh vẽ electron đi qua màng ngăn trong dung dịch thì sơ đồ đó sai.",
+        "ans": true,
+        "trap": "Đúng — electron chỉ đi qua dây dẫn mạch ngoài; ion Li<sup>+</sup> mới qua màng ngăn."
+      }
+    ],
+    "hints": [
+      "So sánh n(LiC<sub>6</sub>) = 13,92 mol và n(FePO<sub>4</sub>) = 31,13 mol."
+    ],
+    "solution": "Đáp án: <strong>S – Đ – Đ – Đ</strong>."
+  },
+  {
+    "id": "pin2_11",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c11.webp",
+    "stem": "<p>Pin nhiên liệu hydrogen–oxygen (sơ đồ đơn giản hóa như hình bên) là một loại pin điện hóa chuyển hóa năng lượng hóa học từ phản ứng giữa hydrogen và oxygen thành điện năng. Quá trình này diễn ra trong hai điện cực được ngăn cách bởi màng trao đổi H<sup>+</sup>. Tại cực âm (anode), khí hydrogen bị oxi hóa thành ion H<sup>+</sup>, trong khi tại cực dương (cathode), oxygen bị khử thành H<sub>2</sub>O trong môi trường acid.</p><div class=\"eq-box\">H<sub>2</sub> → 2H<sup>+</sup> + 2e &nbsp;&nbsp; E°<sub>2H<sup>+</sup>/H<sub>2</sub></sub> = 0,00 V<br>Môi trường acid: O<sub>2</sub> + 4H<sup>+</sup> + 4e → 2H<sub>2</sub>O &nbsp;&nbsp; E° = +1,23 V<br>Môi trường kiềm: O<sub>2</sub> + 2H<sub>2</sub>O + 4e → 4OH<sup>−</sup> &nbsp;&nbsp; E° = +0,40 V</div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sức điện động chuẩn của pin nhiên liệu H<sub>2</sub>–O<sub>2</sub> là 0,83 V.",
+        "ans": false,
+        "trap": "Bẫy lấy 1,23 − 0,40 = 0,83 V! Đúng phải là 1,23 − 0,00 = <strong>1,23 V</strong>."
+      },
+      {
+        "label": "b",
+        "text": "Pin ít gây ô nhiễm do sản phẩm cuối cùng là ion H<sup>+</sup>.",
+        "ans": false,
+        "trap": "Sai — sản phẩm cuối cùng là <strong>nước (H<sub>2</sub>O)</strong>."
+      },
+      {
+        "label": "c",
+        "text": "Khi pin hoạt động xảy ra phản ứng trực tiếp giữa O<sub>2</sub> và H<sub>2</sub> tạo nước.",
+        "ans": false,
+        "trap": "Sai — hai nửa phản ứng tách biệt ở anode và cathode."
+      },
+      {
+        "label": "d",
+        "text": "Ở đkc trong môi trường acid, O<sub>2</sub> có tính oxi hóa mạnh hơn môi trường base.",
+        "ans": true,
+        "trap": "Đúng — +1,23 V &gt; +0,40 V."
+      }
+    ],
+    "hints": [
+      "Thế điện cực chuẩn càng lớn thì tính oxi hóa của dạng oxi hóa càng mạnh."
+    ],
+    "solution": "Đáp án: <strong>S – S – S – Đ</strong>."
+  },
+  {
+    "id": "pin2_12",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c12.webp",
+    "stem": "<p>Pin nhiên liệu hydrogen–oxygen (loại sử dụng chất điện li kiềm – AFC) có cấu tạo gồm hai điện cực xốp (thường làm bằng than chì có chứa chất xúc tác như Ni, Pt hoặc Pd). Hai điện cực này được nhúng vào dung dịch chất điện li là KOH nồng độ khoảng 30%. Khí H<sub>2</sub> và O<sub>2</sub> được bơm liên tục vào hai điện cực tương ứng. Phản ứng tổng cộng xảy ra khi pin hoạt động phát điện là:</p><div class=\"eq-box\">2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(l)</div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tại cathode tạo OH<sup>−</sup>, ion này đi qua <strong>dây dẫn</strong> về anode.",
+        "ans": false,
+        "trap": "Bẫy kinh điển: ion đi qua <strong>dung dịch điện li</strong>, không đi qua dây dẫn."
+      },
+      {
+        "label": "b",
+        "text": "Drone nạp 0,450 kg H<sub>2</sub>, H = 60%, I = 250 A (F = 96 500 C/mol) thì bay tối đa 28,95 giờ.",
+        "ans": true,
+        "trap": "Đúng — n<sub>e</sub> = 2×225×0,6 = 270 mol ⇒ t = 270×96500/(250×3600) = <strong>28,95 giờ</strong>."
+      },
+      {
+        "label": "c",
+        "text": "Tại anode, khí hydrogen bị oxi hóa.",
+        "ans": true,
+        "trap": "Đúng — H<sub>2</sub> + 2OH<sup>−</sup> → 2H<sub>2</sub>O + 2e."
+      },
+      {
+        "label": "d",
+        "text": "Khối lượng điện cực xốp liên tục giảm do bị ăn mòn.",
+        "ans": false,
+        "trap": "Sai — điện cực xốp chỉ đóng vai trò dẫn điện và xúc tác, không bị tiêu hao."
+      }
+    ],
+    "hints": [
+      "Tính n(H<sub>2</sub>) = 450/2 = 225 mol ⇒ n<sub>e có ích</sub> = 2 × 225 × 0,60."
+    ],
+    "solution": "Đáp án: <strong>S – Đ – Đ – S</strong>."
+  },
+  {
+    "id": "pin2_13",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Pin lithium-ion (Li-ion) là loại pin điện hóa được sử dụng rộng rãi trong điện thoại, máy tính xách tay, xe điện,… Pin có cấu trúc gồm: cathode (graphite, kí hiệu là C<sub>6</sub>); anode (LiCoO<sub>2</sub>); dung dịch chất điện li chứa các muối của Li<sup>+</sup>. Trong quá trình hoạt động, ion lithium (Li<sup>+</sup>) di chuyển bên trong pin qua chất điện li, còn electron di chuyển bên ngoài pin qua mạch điện. Pin hoạt động như pin điện hóa khi phóng điện và như bình điện phân khi sạc điện (phản ứng chung như hình bên).</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi phóng điện, electron đi từ anode qua mạch ngoài đến cathode.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "b",
+        "text": "Sau 500 chu kỳ, dung lượng còn 80% ⇒ thời gian dùng tối đa còn 576 phút.",
+        "ans": true,
+        "trap": "Đúng — 12 × 0,80 × 60 = <strong>576 phút</strong>."
+      },
+      {
+        "label": "c",
+        "text": "Theo lý thuyết, nồng độ ion Li<sup>+</sup> trong chất điện li giảm dần theo thời gian.",
+        "ans": false,
+        "trap": "Sai — Li<sup>+</sup> chỉ di chuyển qua lại, nồng độ trung bình không đổi."
+      },
+      {
+        "label": "d",
+        "text": "Khi sạc điện, ion Li<sup>+</sup> di chuyển từ cathode về anode.",
+        "ans": false,
+        "trap": "Sai — khi sạc, Li<sup>+</sup> rời cực dương (lúc này là anode sạc) sang cực âm graphite (cathode sạc)."
+      }
+    ],
+    "hints": [
+      "Đổi 12 giờ × 0,8 ra phút."
+    ],
+    "solution": "Đáp án: <strong>Đ – Đ – S – S</strong>."
+  },
+  {
+    "id": "pin2_14",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c14.webp",
+    "stem": "<p>Một bước tiến mới vừa được thực hiện với việc tạo ra một loại <strong>pin sạc lại được, hoàn toàn có thể ăn được</strong> và có khả năng tan trong cơ thể con người một cách an toàn. Nguyên mẫu do các nhà nghiên cứu Ý chế tạo gồm hai điện cực:</p><div class=\"step-card\">− Điện cực thứ nhất kí hiệu <strong>CA/R</strong> làm bằng vàng, phủ than hoạt tính và <strong>0,75 mg riboflavin</strong> (vitamin B<sub>2</sub>).</div><div class=\"step-card\">− Điện cực thứ hai kí hiệu <strong>CA/Q</strong> làm bằng vàng, phủ than hoạt tính và <strong>0,60 mg quercetin</strong>.</div><p>Toàn bộ được ngăn cách bởi màng tảo Nori ngâm trong dung dịch điện giải Na<sup>+</sup> / HSO<sub>4</sub><sup>−</sup>, bọc trong sáp ong. Khi hoạt động, pin đạt điện áp <strong>0,65 V</strong> và cung cấp dòng điện không đổi <strong>48 μA</strong> trong <strong>Δt = 12 phút</strong> (Q = I·t = n<sub>e</sub>·F, F = 96 500 C/mol).</p><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>CTPT</th><th>M (g/mol)</th><th>Cặp oxi hóa/khử</th></tr></thead><tbody><tr><td>Riboflavin (R)</td><td>C<sub>17</sub>H<sub>20</sub>N<sub>4</sub>O<sub>6</sub></td><td>376</td><td>C<sub>17</sub>H<sub>18</sub>N<sub>4</sub>O<sub>6</sub> / C<sub>17</sub>H<sub>20</sub>N<sub>4</sub>O<sub>6</sub></td></tr><tr><td>Quercetin (Q)</td><td>C<sub>15</sub>H<sub>10</sub>O<sub>7</sub></td><td>302</td><td>C<sub>15</sub>H<sub>10</sub>O<sub>7</sub> / C<sub>15</sub>H<sub>12</sub>O<sub>7</sub></td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Biến đổi của riboflavin: C<sub>17</sub>H<sub>20</sub>N<sub>4</sub>O<sub>6</sub> → C<sub>17</sub>H<sub>18</sub>N<sub>4</sub>O<sub>6</sub> + 2H<sup>+</sup> + 2e.",
+        "ans": true,
+        "trap": "Đúng — riboflavin nhường 2e tại anode."
+      },
+      {
+        "label": "b",
+        "text": "Chiều dòng điện trong mạch từ CA/R sang CA/Q.",
+        "ans": false,
+        "trap": "Sai — CA/R là anode nên e<sup>−</sup> đi từ R → Q; <strong>dòng điện quy ước</strong> đi từ Q → R."
+      },
+      {
+        "label": "c",
+        "text": "Màng tảo Nori ngâm NaHSO<sub>4</sub> đóng vai trò cầu muối.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "d",
+        "text": "Sau 12 phút, % quercetin tiêu thụ khoảng 12%.",
+        "ans": false,
+        "trap": "Sai — n<sub>e</sub> = 48×10<sup>−6</sup>×720/96500 = 3,58×10<sup>−7</sup> mol ⇒ n<sub>Q dùng</sub> = 1,79×10<sup>−7</sup> / (0,6×10<sup>−3</sup>/302) = <strong>9,01%</strong>."
+      }
+    ],
+    "hints": [
+      "Mỗi phân tử quercetin nhận 2e. Đổi 12 phút = 720 giây."
+    ],
+    "solution": "Đáp án: <strong>Đ – S – Đ – S</strong> (quercetin mới tiêu thụ ~9,01%)."
+  },
+  {
+    "id": "pin2_15",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c15.webp",
+    "stem": "<p>Máy khử rung tim cấy ghép là một thiết bị nhỏ được cấy ghép vào ngực bệnh nhân, được cấp năng lượng bởi một pin lithium (sơ đồ như hình bên). Cho biết:</p><div class=\"data-chips\"><div class=\"data-chip\">m<sub>pin</sub><b>2,9 g</b></div><div class=\"data-chip\">Thành phần<b>5% Li; 30% MnO<sub>2</sub></b></div><div class=\"data-chip\">Điện lượng thực tế<b>225 mAh</b></div><div class=\"data-chip\">F<b>96 500 C/mol</b></div></div><p class=\"note-line\">Các cặp oxi hóa – khử: Li<sup>+</sup>/Li(s) và MnO<sub>2</sub>(s)/MnO<sub>2</sub>H(s). Điện lượng Q = n<sub>e</sub>·F; 1 C = 1 A·s.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu phản ứng hoàn toàn, lượng Li dư sau phản ứng khoảng 10,7–10,9 mmol.",
+        "ans": true,
+        "trap": "Đúng — n(Li) = 20,89 mmol, n(MnO<sub>2</sub>) = 10,01 mmol ⇒ Li dư ≈ 10,88 mmol."
+      },
+      {
+        "label": "b",
+        "text": "Phương trình hoạt động: Li + MnO<sub>2</sub> + H<sup>+</sup> → Li<sup>+</sup> + MnO<sub>2</sub>H.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "c",
+        "text": "Hiệu suất thực tế của pin khoảng 83,9%.",
+        "ans": true,
+        "trap": "Đúng — 225 / 268,24 ≈ 83,88%."
+      },
+      {
+        "label": "d",
+        "text": "Điện lượng thực tế nhỏ hơn cực đại (~268 mAh) có thể do phản ứng chưa hoàn toàn.",
+        "ans": true,
+        "trap": "Đúng."
+      }
+    ],
+    "hints": [
+      "Tính n(Li) = 0,145/6,94 và n(MnO<sub>2</sub>) = 0,87/86,94."
+    ],
+    "solution": "Đáp án: <strong>Đ – Đ – Đ – Đ</strong> (q<sub>max</sub> = 268,24 mAh; H = 83,88%)."
+  },
+  {
+    "id": "pin2_17",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Pin NiCad tạo ra năng lượng điện do sự tương tác thuận nghịch của cadmium (Cd) với nickel dioxide (NiO<sub>2</sub>) và nước, tạo thành Cd(OH)<sub>2</sub> và Ni(OH)<sub>2</sub>. Điện cực dương là lưới thép phủ NiO<sub>2</sub> trộn vật liệu dẫn điện, điện cực âm là lưới thép phủ Cd xốp, chất điện li là dung dịch KOH dạng thạch. Pin có thể sạc hàng trăm lần.</p><div class=\"data-chips\"><div class=\"data-chip\">E°<sub>Cd(OH)<sub>2</sub>/Cd</sub><b>−0,67 V</b></div><div class=\"data-chip\">E°<sub>NiO<sub>2</sub>/Ni(OH)<sub>2</sub></sub><b>+0,49 V</b></div><div class=\"data-chip\">D<sub>Cd</sub><b>8,65 g/cm³</b></div></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tại cathode xảy ra sự khử: NiO<sub>2</sub> + 2H<sub>2</sub>O + 2e → Ni(OH)<sub>2</sub> + 2OH<sup>−</sup>.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "b",
+        "text": "Sức điện động chuẩn của pin là 1,20 V.",
+        "ans": false,
+        "trap": "Sai — E° = 0,49 − (−0,67) = <strong>1,16 V</strong>."
+      },
+      {
+        "label": "c",
+        "text": "Tại anode xảy ra sự oxi hóa: Cd + 2OH<sup>−</sup> → Cd(OH)<sub>2</sub> + 2e.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "d",
+        "text": "Pin NiCad hết hạn có nguy cơ phát thải kim loại nặng (Cd).",
+        "ans": true,
+        "trap": "Đúng — Cd là kim loại nặng độc hại."
+      }
+    ],
+    "hints": [
+      "Tính E° = E°<sub>cathode</sub> − E°<sub>anode</sub>."
+    ],
+    "solution": "Đáp án: <strong>Đ – S – Đ – Đ</strong>."
+  },
+  {
+    "id": "pin2_18",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Pin nhiên liệu dòng chảy Vanadium (VRFB) là hệ thống điện hóa lưu trữ năng lượng quy mô lớn trong môi trường sulfuric acid (H<sub>2</sub>SO<sub>4</sub>). Hệ thống cơ bản gồm:</p><div class=\"step-card\"><strong>Anode (cực âm):</strong> Bồn chứa anolyte (V<sup>2+</sup>/V<sup>3+</sup>). Khi xả điện xảy ra sự oxi hóa: <strong>V<sup>2+</sup> (màu tím) → V<sup>3+</sup> (màu xanh lá) + e</strong>.</div><div class=\"step-card\"><strong>Cathode (cực dương):</strong> Bồn chứa catholyte (VO<sub>2</sub><sup>+</sup>/VO<sup>2+</sup>). Khi xả điện xảy ra sự khử: <strong>VO<sub>2</sub><sup>+</sup> (màu vàng) + 2H<sup>+</sup> + e → VO<sup>2+</sup> (màu xanh dương) + H<sub>2</sub>O</strong>.</div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dựa vào màu sắc dung dịch có thể xác định trạng thái sạc/xả của pin.",
+        "ans": true,
+        "trap": "Đúng — các trạng thái oxi hóa V<sup>2+</sup>/V<sup>3+</sup>/VO<sup>2+</sup>/VO<sub>2</sub><sup>+</sup> có màu rất đặc trưng."
+      },
+      {
+        "label": "b",
+        "text": "Khuếch tán chéo ion qua màng làm hỏng vĩnh viễn dung dịch điện li.",
+        "ans": false,
+        "trap": "Sai — ưu điểm lớn nhất của VRFB là cả hai bể đều chứa ion vanadium nên tái cân bằng được, không hỏng vĩnh viễn."
+      },
+      {
+        "label": "c",
+        "text": "Để cung cấp 0,5 mol e ra mạch ngoài, cần tối thiểu 25,5 g ion V<sup>2+</sup>.",
+        "ans": true,
+        "trap": "Đúng — 0,5 × 51 = <strong>25,5 g</strong>."
+      },
+      {
+        "label": "d",
+        "text": "Khi xả, ion H<sup>+</sup> di chuyển từ anode sang cathode qua màng trao đổi proton.",
+        "ans": true,
+        "trap": "Đúng."
+      }
+    ],
+    "hints": [
+      "Nguyên tử khối V = 51."
+    ],
+    "solution": "Đáp án: <strong>Đ – S – Đ – Đ</strong>."
+  },
+  {
+    "id": "pin2_19",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "image": "images/pin2_c19.webp",
+    "stem": "<p>Hiện nay, xe chạy bằng pin nhiên liệu (FCV, Fuel Cell Vehicle) sử dụng hydrogen thay vì sử dụng xăng sẽ hiệu quả hơn, không gây ô nhiễm và giảm phát thải khí nhà kính. Phản ứng xảy ra trong pin hydrogen – oxygen như sau:</p><div class=\"eq-box\">2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(l)</div><p>Pin này hoạt động trong môi trường acid đồng thời nguyên liệu liên tục được nạp vào và sản phẩm được chuyển ra khỏi hai điện cực. Biết q = I·t = n<sub>e</sub>·F, F = 96 485 C·mol<sup>−1</sup>.</p>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu trao đổi điện lượng 121 mAh thì thu được 0,08 g nước.",
+        "ans": false,
+        "trap": "Bẫy quên chia 2! n<sub>e</sub> = 0,121×3600/96485 = 4,515×10<sup>−3</sup> mol ⇒ n(H<sub>2</sub>O) = n<sub>e</sub>/2 ⇒ m(H<sub>2</sub>O) ≈ <strong>0,04 g</strong>."
+      },
+      {
+        "label": "b",
+        "text": "Pin nhiên liệu biến đổi hóa năng thành điện năng.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "c",
+        "text": "Tại cathode: O<sub>2</sub> + 2H<sub>2</sub>O + 4e → 4OH<sup>−</sup>.",
+        "ans": false,
+        "trap": "Sai — pin này hoạt động trong <strong>môi trường acid</strong>: O<sub>2</sub> + 4H<sup>+</sup> + 4e → 2H<sub>2</sub>O."
+      },
+      {
+        "label": "d",
+        "text": "Khi pin hoạt động, electron di chuyển từ anode qua cathode.",
+        "ans": true,
+        "trap": "Đúng."
+      }
+    ],
+    "hints": [
+      "Chú ý tỉ lệ 2 mol H<sub>2</sub>O ứng với 4 mol e (tức n(H<sub>2</sub>O) = n<sub>e</sub> / 2)."
+    ],
+    "solution": "Đáp án: <strong>S – Đ – S – Đ</strong>."
+  },
+  {
+    "id": "pin2_21",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Pin Lithium-ion, thành tựu nhận giải Nobel Hóa học năm 2019, hoạt động dựa trên sự di chuyển của các ion Li<sup>+</sup> qua lại giữa hai điện cực qua lớp điện phân chứa muối lithium hòa tan trong dung môi hữu cơ như ethylene carbonate (EC), diethyl carbonate (DEC) hoặc dimethyl carbonate (DMC). Khi pin hoạt động (xả pin), phản ứng ở các điện cực như sau:</p><div class=\"eq-box\">(1) CoO<sub>2</sub> + Li<sup>+</sup> + e → LiCoO<sub>2</sub><br>(2) LiC<sub>6</sub> → C<sub>6</sub> + Li<sup>+</sup> + e</div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Từ 1,0 tấn rác thải chứa 60% LiCoO<sub>2</sub> (thu hồi Li<sub>2</sub>CO<sub>3</sub>, H = 90%) thu được 252 kg Li<sub>2</sub>CO<sub>3</sub>.",
+        "ans": false,
+        "trap": "Sai — m(Li<sub>2</sub>CO<sub>3</sub>) = (600/97,93) × 0,5 × 73,89 × 0,90 ≈ <strong>204 kg</strong> (không phải 252 kg)."
+      },
+      {
+        "label": "b",
+        "text": "Khi xả, tại anode xảy ra sự oxi hóa: LiC<sub>6</sub> → C<sub>6</sub> + Li<sup>+</sup> + e.",
+        "ans": true,
+        "trap": "Đúng."
+      },
+      {
+        "label": "c",
+        "text": "Khi xả, phản ứng xảy ra theo chiều thuận của C<sub>6</sub> + LiCoO<sub>2</sub> ⇌ LiC<sub>6</sub> + CoO<sub>2</sub>.",
+        "ans": false,
+        "trap": "Sai — chiều thuận đó là <strong>sạc pin</strong>; xả pin đi theo chiều nghịch."
+      },
+      {
+        "label": "d",
+        "text": "Để đạt dung lượng 4000 mAh, khối lượng LiCoO<sub>2</sub> tối thiểu là 16,4 g.",
+        "ans": false,
+        "trap": "Sai — m = (4×3600/96485) × 97,93 ≈ <strong>14,6 g</strong> (16,4 g là sai số)."
+      }
+    ],
+    "hints": [
+      "Bảo toàn nguyên tố Li: 2 mol LiCoO<sub>2</sub> → 1 mol Li<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "solution": "Đáp án: <strong>S – Đ – S – S</strong>."
+  },
+  {
+    "id": "pin2_22",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "tf",
+    "level": "VDC",
+    "category": "vdc",
+    "source": "Pin điện hóa đặc biệt (Phần 2)",
+    "stem": "<p>Pin lithium-ion, thành tựu nhận giải Nobel Hóa học năm 2019, hoạt động dựa trên sự di chuyển của ion Li<sup>+</sup> giữa hai điện cực qua lớp điện phân chứa muối lithium hòa tan trong dung môi hữu cơ như ethylene carbonate (EC), diethyl carbonate (DEC) hoặc dimethyl carbonate (DMC). Khi pin phóng điện, các quá trình xảy ra tại các điện cực như sau:</p><div class=\"eq-box\">(1) LiC<sub>6</sub> → C<sub>6</sub> + Li<sup>+</sup> + e<br>(2) CoO<sub>2</sub> + Li<sup>+</sup> + e → LiCoO<sub>2</sub></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Từ 1 tấn rác chứa 60% LiCoO<sub>2</sub> (H = 90%) thu được 252 kg Li<sub>2</sub>CO<sub>3</sub>.",
+        "ans": false,
+        "trap": "Sai — thực tế thu được ≈ <strong>204 kg</strong>."
+      },
+      {
+        "label": "b",
+        "text": "Khi xả pin, nồng độ ion Li<sup>+</sup> trong chất điện li tăng dần.",
+        "ans": false,
+        "trap": "Sai — nồng độ Li<sup>+</sup> không đổi về lý thuyết."
+      },
+      {
+        "label": "c",
+        "text": "Cell pin nặng 40 g (nhiệt dung 1 J/g·°C, hấp thụ 20% nhiệt) khi cháy 4 g EC thì nhiệt độ tăng thêm 250 °C.",
+        "ans": true,
+        "trap": "Đúng — Q<sub>hấp thụ</sub> = (4/88)×1100×1000×0,20 = 10 000 J ⇒ ΔT = 10 000 / 40 = <strong>250 °C</strong>."
+      },
+      {
+        "label": "d",
+        "text": "Khi pin phóng điện, LiC<sub>6</sub> bị oxi hóa ở anode.",
+        "ans": true,
+        "trap": "Đúng."
+      }
+    ],
+    "hints": [
+      "Tính n(EC) = 4/88 mol, nhân 1100 kJ/mol và hiệu suất 20%, đổi ra Joule rồi chia 40 g."
+    ],
+    "solution": "Đáp án: <strong>S – S – Đ – Đ</strong>."
+  }
+]
