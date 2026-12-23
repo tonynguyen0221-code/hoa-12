@@ -112,7 +112,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 02",
-    "stem": "Một khoáng vật E (M 690amu) của copper được tạo ra bằng cách cho dung dịch E C u ( N O ) vào dung dịch Na₂CO₃ khuấy liên tục trong nhiều giờ, thu được chất rẳn có màu xanh và khí G không màu thoát ra. Lọc lấy chất rắn, sấy khô thu được sản phẩm E . Khi thực hiện phép phân tích nhiệt với E trong điều kiện không có O₂ đến khối lượng không đổi thu được chất rắn F (màu đen). Hòa tan hoàn toàn 3,76 gam E trong dung dịch HCl lấy dư thu được dung dịch T chỉ chứa một muối và HCl dư, đồng thời thấy tạo ra 0,024 mol khí G duy nhất ( M G M k k = 2 9 ) . Copper(II)sulfate pentahydrate (CuSO .5H O) có khả năng kháng nấm, chống sâu bệnh cho hoa,...Sản xuất 4 2 C u S O .5 H O từ khoáng vật E theo sơ đồ:\nE ( s ) —(t°)→ C u O ( s ) — d—(+dd H₂SO₄ loãng, vừa đủ)→ C u S O ( a q ) —(kết tinh)→ C u S O . 5 H O ( s ) Để sản xuất được 10 tấn CuSO₄·5H₂O cần bao nhiêu tấn khoáng vật E (Làm tròn đến hàng đơn vị) ? Biết hiệu suất của cả quá trình là 94%.",
+    "stem": "Một khoáng vật E (M 690amu) của copper được tạo ra bằng cách cho dung dịch Cu(NO₃)₂ vào dung dịch Na₂CO₃ khuấy liên tục trong nhiều giờ, thu được chất rẳn có màu xanh và khí G không màu thoát ra. Lọc lấy chất rắn, sấy khô thu được sản phẩm E . Khi thực hiện phép phân tích nhiệt với E trong điều kiện không có O₂ đến khối lượng không đổi thu được chất rắn F (màu đen). Hòa tan hoàn toàn 3,76 gam E trong dung dịch HCl lấy dư thu được dung dịch T chỉ chứa một muối và HCl dư, đồng thời thấy tạo ra 0,024 mol khí G duy nhất (M_G / M_kk = 44/29) . Copper(II) sulfate pentahydrate (CuSO₄·5H₂O) có khả năng kháng nấm, chống sâu bệnh cho hoa,...Sản xuất CuSO₄·5H₂O từ khoáng vật E theo sơ đồ:\nE(s) —(t°)→ CuO(s) —(+dd H₂SO₄ loãng, vừa đủ)→ CuSO₄(aq) —(kết tinh)→ CuSO₄·5H₂O(s). Để sản xuất được 10 tấn CuSO₄·5H₂O cần bao nhiêu tấn khoáng vật E (Làm tròn đến hàng đơn vị) ? Biết hiệu suất của cả quá trình là 94%.",
     "answer": "5",
     "tolerance": 0,
     "unit": "tấn",
@@ -144,7 +144,7 @@
       "Số lon bia = 78 343,2 / 52 × 10 = 15 066 lon ⇒ m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.",
       "m<sub>phế thải</sub> = 502,2 × (102/54) / 0,93 / 0,98 (kg)."
     ],
-    "solution": "• Số lon bia tương ứng: 78 343,2 / 52 × 10 = 15 066 lon.<br>• Khối lượng Al thu được: m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al₂O₃</sub> = 502,2 × (102/54) / 0,93 = 1020 kg.<br>• Khối lượng phế thải: m = 1020 / 0,98 = 1040,82 kg ≈ <b>1,04 tấn</b>."
+    "solution": "• Số lon bia tương ứng: 78 343,2 / 52 × 10 = 15 066 lon.<br>• Khối lượng Al thu được: m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al₂O₃</sub> = 502,2 × (102/54) / 0,93 = 10²⁰ kg.<br>• Khối lượng phế thải: m = 10²⁰ / 0,98 = 10⁴⁰,82 kg ≈ <b>1,04 tấn</b>."
   },
   {
     "id": "vdc02_q8",

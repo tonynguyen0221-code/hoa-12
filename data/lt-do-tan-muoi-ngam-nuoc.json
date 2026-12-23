@@ -102,7 +102,7 @@
     "hints": [
       "Tính khối lượng nước không đổi trong 1335 g dung dịch bão hòa ở 12°C, rồi tính lượng CuSO₄ hòa tan thêm khi lên 90°C."
     ],
-    "solution": "Trong 1335 g dd bão hòa ở 12°C: m<sub>H<sub>2</sub>O</sub> = 1335 × 100 / 133,5 = 1000 g; m<sub>CuSO<sub>4</sub></sub> = 335 g. Ở 90°C, 1000 g nước hòa tan tối đa 800 g CuSO<sub>4</sub> ⇒ cần thêm 800 – 335 = <b>465</b> g.",
+    "solution": "Trong 1335 g dd bão hòa ở 12°C: m<sub>H<sub>2</sub>O</sub> = 1335 × 100 / 133,5 = 10⁰⁰ g; m<sub>CuSO<sub>4</sub></sub> = 335 g. Ở 90°C, 10⁰⁰ g nước hòa tan tối đa 800 g CuSO<sub>4</sub> ⇒ cần thêm 800 – 335 = <b>465</b> g.",
     "traps": [
       "Tính sai khối lượng nước trong dung dịch ban đầu."
     ]
@@ -120,7 +120,7 @@
     "hints": [
       "Đặt số mol tinh thể CuSO₄·5H₂O tách ra là x mol (chứa 160x g CuSO₄ và 90x g H₂O), lập tỉ lệ độ tan ở 12°C cho phần dung dịch còn lại."
     ],
-    "solution": "Trong 1877 g dd bão hòa ở 85°C: m<sub>H<sub>2</sub>O</sub> = 1000 g; m<sub>CuSO<sub>4</sub></sub> = 877 g. Gọi n<sub>CuSO<sub>4</sub>·5H<sub>2</sub>O</sub> = x mol: (877 – 160x) / (1000 – 90x) = 35,5 / 100 ⇒ 12 805x = 52 200 ⇒ x = 4,07653 mol ⇒ m = 4,07653 × 250 = 1019,13 g ≈ <b>1019,1</b> g.",
+    "solution": "Trong 1877 g dd bão hòa ở 85°C: m<sub>H<sub>2</sub>O</sub> = 10⁰⁰ g; m<sub>CuSO<sub>4</sub></sub> = 877 g. Gọi n<sub>CuSO<sub>4</sub>·5H<sub>2</sub>O</sub> = x mol: (877 – 160x) / (10⁰⁰ – 90x) = 35,5 / 100 ⇒ 12 805x = 52 200 ⇒ x = 4,07653 mol ⇒ m = 4,07653 × 250 = 10¹⁹,13 g ≈ <b>10¹⁹,1</b> g.",
     "traps": [
       "Quên trừ đi khối lượng nước kết tinh (90x) trong dung dịch còn lại."
     ]
@@ -138,7 +138,7 @@
     "hints": [
       "Đặt số mol MgSO₄·6H₂O tách ra là x mol (M = 228, gồm 120x g MgSO₄ và 108x g H₂O), lập phương trình độ tan ở 20°C."
     ],
-    "solution": "Trong 1642 g dd bão hòa ở 80°C: m<sub>H<sub>2</sub>O</sub> = 1000 g; m<sub>MgSO<sub>4</sub></sub> = 642 g. Gọi n<sub>MgSO<sub>4</sub>·6H<sub>2</sub>O</sub> = x mol: (642 – 120x) / (1000 – 108x) = 44,5 / 100 ⇒ 7194x = 19 700 ⇒ x = 2,73839 mol ⇒ m = 2,73839 × 228 = 624,35 g ≈ <b>624,4</b> g.",
+    "solution": "Trong 1642 g dd bão hòa ở 80°C: m<sub>H<sub>2</sub>O</sub> = 10⁰⁰ g; m<sub>MgSO<sub>4</sub></sub> = 642 g. Gọi n<sub>MgSO<sub>4</sub>·6H<sub>2</sub>O</sub> = x mol: (642 – 120x) / (10⁰⁰ – 108x) = 44,5 / 100 ⇒ 7194x = 19 700 ⇒ x = 2,73839 mol ⇒ m = 2,73839 × 228 = 624,35 g ≈ <b>624,4</b> g.",
     "traps": [
       "Nhầm công thức MgSO₄·7H₂O (M = 246) thay vì MgSO₄·6H₂O (M = 228)."
     ]
@@ -298,7 +298,7 @@
     "level": "VDC",
     "category": "calculation",
     "source": "Chuyên đề Độ tan – Muối ngậm nước",
-    "stem": "<p>Để tách lấy lượng phân bón Kali người ta thường tách KCl khỏi quặng sylvinite (thành phần chính là NaCl, KCl) dựa vào độ tan khác nhau theo nhiệt độ (g/100 g H<sub>2</sub>O):</p><table><thead><tr><th>Nhiệt độ (°C)</th><th>0</th><th>10</th><th>20</th><th>30</th><th>50</th><th>70</th><th>90</th><th>100</th></tr></thead><tbody><tr><td>S của NaCl</td><td>35,6</td><td>35,7</td><td>35,8</td><td>36,7</td><td>37,5</td><td>37,5</td><td>38,5</td><td>39,1</td></tr><tr><td>S của KCl</td><td>28,5</td><td>32,0</td><td>34,7</td><td>42,8</td><td>48,3</td><td>48,3</td><td>53,8</td><td>56,6</td></tr></tbody></table><p><b>Bước 1:</b> Hòa tan quặng sylvinite nghiền nhỏ vào 1000 gam nước ở 100°C, lọc bỏ phần không tan thu được dung dịch bão hòa.<br><b>Bước 2:</b> Làm lạnh dung dịch bão hòa đến 0°C (lượng nước không đổi) thấy tách ra m<sub>1</sub> gam chất rắn.<br><b>Bước 3:</b> Tiếp tục cho m<sub>1</sub> gam chất rắn này vào 100 gam H<sub>2</sub>O ở 10°C, khuấy đều thì tách ra m<sub>2</sub> gam chất rắn không tan.<br>Nhận định nào sau đây đúng?</p>",
+    "stem": "<p>Để tách lấy lượng phân bón Kali người ta thường tách KCl khỏi quặng sylvinite (thành phần chính là NaCl, KCl) dựa vào độ tan khác nhau theo nhiệt độ (g/100 g H<sub>2</sub>O):</p><table><thead><tr><th>Nhiệt độ (°C)</th><th>0</th><th>10</th><th>20</th><th>30</th><th>50</th><th>70</th><th>90</th><th>100</th></tr></thead><tbody><tr><td>S của NaCl</td><td>35,6</td><td>35,7</td><td>35,8</td><td>36,7</td><td>37,5</td><td>37,5</td><td>38,5</td><td>39,1</td></tr><tr><td>S của KCl</td><td>28,5</td><td>32,0</td><td>34,7</td><td>42,8</td><td>48,3</td><td>48,3</td><td>53,8</td><td>56,6</td></tr></tbody></table><p><b>Bước 1:</b> Hòa tan quặng sylvinite nghiền nhỏ vào 10⁰⁰ gam nước ở 100°C, lọc bỏ phần không tan thu được dung dịch bão hòa.<br><b>Bước 2:</b> Làm lạnh dung dịch bão hòa đến 0°C (lượng nước không đổi) thấy tách ra m<sub>1</sub> gam chất rắn.<br><b>Bước 3:</b> Tiếp tục cho m<sub>1</sub> gam chất rắn này vào 100 gam H<sub>2</sub>O ở 10°C, khuấy đều thì tách ra m<sub>2</sub> gam chất rắn không tan.<br>Nhận định nào sau đây đúng?</p>",
     "options": [
       "A. Gia m1 = 281 gam.",
       "B. Trong chất rắn m2 vẫn còn một lượng nhỏ muối NaCl.",
@@ -309,7 +309,7 @@
     "hints": [
       "Tính riêng lượng NaCl và KCl tách ra ở 0°C, rồi xét độ tan của từng muối trong 100 g nước ở 10°C."
     ],
-    "solution": "<p>Ở 100°C trong 1000 g H<sub>2</sub>O hòa tan 391 g NaCl và 566 g KCl. Làm lạnh về 0°C tách ra: NaCl = 391 − 356 = 35 g; KCl = 566 − 285 = 281 g ⇒ m<sub>1</sub> = 316 g.</p><p>Cho vào 100 g H<sub>2</sub>O ở 10°C: NaCl có 35 g &lt; S = 35,7 g nên tan hết; KCl tan tối đa 32 g ⇒ còn rắn KCl tinh khiết m<sub>2</sub> = 281 − 32 = <b>249 g</b>. Chọn <b>D</b>.</p>"
+    "solution": "<p>Ở 100°C trong 10⁰⁰ g H<sub>2</sub>O hòa tan 391 g NaCl và 566 g KCl. Làm lạnh về 0°C tách ra: NaCl = 391 − 356 = 35 g; KCl = 566 − 285 = 281 g ⇒ m<sub>1</sub> = 316 g.</p><p>Cho vào 100 g H<sub>2</sub>O ở 10°C: NaCl có 35 g &lt; S = 35,7 g nên tan hết; KCl tan tối đa 32 g ⇒ còn rắn KCl tinh khiết m<sub>2</sub> = 281 − 32 = <b>249 g</b>. Chọn <b>D</b>.</p>"
   },
   {
     "id": "dt2_q1",
@@ -342,7 +342,7 @@
     "source": "Bổ sung một số bài toán độ tan",
     "stem": "<p>CuSO<sub>4</sub> là hoá chất được sử dụng làm tăng sức đề kháng, chống chọi sâu bệnh cho cây trồng, làm thuốc kháng nấm, diệt sâu bệnh… Độ tan của CuSO<sub>4</sub> ở 85°C và 12°C lần lượt là 87,7 gam và 35,5 gam. Khi làm lạnh 2024 gam dung dịch bão hoà CuSO<sub>4</sub> từ 85°C xuống 12°C thì khối lượng tinh thể CuSO<sub>4</sub>.5H<sub>2</sub>O tách ra là ?</p>",
     "options": [
-      "A. 1099 gam.",
+      "A. 10⁹⁹ gam.",
       "B. 1250 gam.",
       "C. 1461 gam.",
       "D. 925 gam."
@@ -351,7 +351,7 @@
     "hints": [
       "Tính khối lượng CuSO₄ và H₂O trong 2024 g dung dịch ở 85°C, rồi đặt x là mol CuSO₄·5H₂O tách ra."
     ],
-    "solution": "<p>Ở 85°C (S = 87,7): m<sub>H₂O</sub> = 2024×100/187,7 = 1078,32 g; m<sub>CuSO₄</sub> = 945,68 g.</p><p>Gọi x là mol CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250) tách ra ở 12°C (S = 35,5): (945,68 − 160x)/(1078,32 − 90x) = 35,5/100 ⇒ x ≈ 4,3958 mol ⇒ m ≈ <b>1099 gam</b>. Chọn <b>A</b>.</p>"
+    "solution": "<p>Ở 85°C (S = 87,7): m<sub>H₂O</sub> = 2024×100/187,7 = 10⁷⁸,32 g; m<sub>CuSO₄</sub> = 945,68 g.</p><p>Gọi x là mol CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250) tách ra ở 12°C (S = 35,5): (945,68 − 160x)/(10⁷⁸,32 − 90x) = 35,5/100 ⇒ x ≈ 4,3958 mol ⇒ m ≈ <b>10⁹⁹ gam</b>. Chọn <b>A</b>.</p>"
   },
   {
     "id": "dt2_q3",
@@ -363,7 +363,7 @@
     "source": "Bổ sung một số bài toán độ tan",
     "stem": "<p>Hỗn hợp A gồm M, MO, MCO<sub>3</sub> (M là kim loại). Cho 15,8 gam A tác dụng với dung dịch H<sub>2</sub>SO<sub>4</sub> đặc, nóng, dư, thu được 0,2 mol hỗn hợp gồm 2 khí (có tỉ khối so với H<sub>2</sub> bằng 29,5). Mặt khác, hòa tan hết 15,8 gam A trong 100 gam dung dịch H<sub>2</sub>SO<sub>4</sub> loãng thu được 0,1 mol hỗn hợp khí và dung dịch X chỉ chứa muối trung hòa E duy nhất. Làm lạnh X đến 100C thấy tách ra 27,244 gam tinh thể F. Biết ở 100C, 100 gam nước hòa tan tối đa 21,91 gam E, sản phẩm khử của H<sub>2</sub>SO<sub>4</sub> đặc là SO<sub>2</sub> (duy nhất), các phản ứng xảy ra hoàn toàn. Phần trăm khối lượng nguyên tố S trong F là</p>",
     "options": [
-      "A. 10,19%.",
+      "A. 10,¹⁹%.",
       "B. 11,51%.",
       "C. 12,31%.",
       "D. 42,11%."

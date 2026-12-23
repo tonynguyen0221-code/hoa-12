@@ -101,9 +101,9 @@
     ],
     "hints": [
       "ΔrH° = −634,9 − 601,6 + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.",
-      "n(dolomite) = 1000 / 184 mol."
+      "n(dolomite) = 10⁰⁰ / 184 mol."
     ],
-    "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = (−634,9) + (−601,6) + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.</p><p>M<sub>dolomite</sub> = 100 + 84 = 184 g/mol ⇒ Q = (1000 / 184) × 302,8 = 1645,65 kJ. Lấy phần số nguyên được <b>1645 kJ</b>.</p>"
+    "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = (−634,9) + (−601,6) + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.</p><p>M<sub>dolomite</sub> = 100 + 84 = 184 g/mol ⇒ Q = (10⁰⁰ / 184) × 302,8 = 1645,65 kJ. Lấy phần số nguyên được <b>1645 kJ</b>.</p>"
   },
   {
     "id": "vdc18_q6",
@@ -295,9 +295,9 @@
     ],
     "hints": [
       "ΔrH°(nung vôi) = +178,3 kJ/mol; đốt 1 mol C tỏa 393,5 kJ.",
-      "n(C) = (1000/56 × 178,3) / (0,50 × 393,5) kmol ⇒ m(than) = n(C) × 12 / 0,84."
+      "n(C) = (10⁰⁰/56 × 178,3) / (0,50 × 393,5) kmol ⇒ m(than) = n(C) × 12 / 0,84."
     ],
-    "solution": "<p>Δ<sub>r</sub>H°(CaCO<sub>3</sub>) = −635,1 − 393,5 − (−1206,9) = +178,3 kJ/mol.</p><p>n<sub>CaO</sub> = 1000 / 56 kmol ⇒ n<sub>C</sub> = (1000/56 × 178,3) / (0,50 × 393,5) = 16,1826 kmol.</p><p>m<sub>than</sub> = 16,1826 × 12 / 0,84 = 231,18 kg ≈ <b>231 kg</b>.</p>"
+    "solution": "<p>Δ<sub>r</sub>H°(CaCO<sub>3</sub>) = −635,1 − 393,5 − (−1206,9) = +178,3 kJ/mol.</p><p>n<sub>CaO</sub> = 10⁰⁰ / 56 kmol ⇒ n<sub>C</sub> = (10⁰⁰/56 × 178,3) / (0,50 × 393,5) = 16,1826 kmol.</p><p>m<sub>than</sub> = 16,1826 × 12 / 0,84 = 231,18 kg ≈ <b>231 kg</b>.</p>"
   },
   {
     "id": "vdc18_q15",
@@ -316,7 +316,7 @@
     ],
     "hints": [
       "Xét 1 mol ZnS: ΔrH°(1') = −441,3 kJ; ΔrH°(2) = +370,4 kJ ⇒ ΔrH° tổng = −70,9 kJ/mol ZnS.",
-      "n(ZnS) = 10^6 / 97 mol ⇒ Q = (10^6 / 97) × 70,9 kJ."
+      "n(ZnS) = 10^⁶ / 97 mol ⇒ Q = (10^⁶ / 97) × 70,9 kJ."
     ],
     "solution": "<p>Xét 1 mol ZnS chuyển thành 1 mol Zn(g):</p><p>• ZnS + 1,5O<sub>2</sub> → ZnO + SO<sub>2</sub>: Δ<sub>r</sub>H°<sub>1'</sub> = −350,5 − 296,8 − (−206,0) = −441,3 kJ.</p><p>• ZnO + C → Zn(g) + CO: Δ<sub>r</sub>H°<sub>2</sub> = 130,4 − 110,5 − (−350,5) = +370,4 kJ.</p><p>Tổng biến thiên enthalpy cho 1 mol ZnS: Δ<sub>r</sub>H°<sub>tổng</sub> = −441,3 + 370,4 = −70,9 kJ (tỏa nhiệt).</p><p>Với 1 tấn ZnS (M = 97): Q = (10<sup>6</sup> / 97) × 70,9 ≈ 730,93×10<sup>3</sup> kJ ⇒ x ≈ <b>731</b>.</p>"
   },
@@ -349,7 +349,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "VDC Năng lượng hóa học (Câu 19)",
-    "stem": "Glucose (C₆H₁₂O₆) là một loại monosaccharide được tạo ra bởi thực vật và các loại tảo từ quá trình quang hợp. Dung dịch glucose 5% (100 mL dung dịch chứa 5 gam glucose) là dung dịch đường tiêm tĩnh mạch, dùng để cung cấp nước và năng lượng cho cơ thể, đặc biệt là khi cơ thể ốm yếu, mệt mỏi… Phương trình nhiệt hóa học của phản ứng oxi hóa glucose như sau:\nC₆H₁₂O₆(s) + 6O₂(g) → 6CO₂(g) + 6H₂O(l) ΔrH2 0 98 = -2803 kJ. Tính năng lượng tối đa (kJ) thu được từ glucose khi một người bệnh được truyền dịch trong 2 ngày, mỗi ngày 1 chai 250mL dung dịch glucose 5%. (Kết quả được lấy đến hàng đơn vị). Cho H = 1, C = 12, O = 16.",
+    "stem": "Glucose (C₆H₁₂O₆) là một loại monosaccharide được tạo ra bởi thực vật và các loại tảo từ quá trình quang hợp. Dung dịch glucose 5% (100 mL dung dịch chứa 5 gam glucose) là dung dịch đường tiêm tĩnh mạch, dùng để cung cấp nước và năng lượng cho cơ thể, đặc biệt là khi cơ thể ốm yếu, mệt mỏi… Phương trình nhiệt hóa học của phản ứng oxi hóa glucose như sau:\nC₆H₁₂O₆(s) + 6O₂(g) → 6CO₂(g) + 6H₂O(l) ΔᵣH°₂₉₈ = -2803 kJ. Tính năng lượng tối đa (kJ) thu được từ glucose khi một người bệnh được truyền dịch trong 2 ngày, mỗi ngày 1 chai 250mL dung dịch glucose 5%. (Kết quả được lấy đến hàng đơn vị). Cho H = 1, C = 12, O = 16.",
     "answer": "389",
     "tolerance": 1,
     "unit": "kJ",
@@ -399,7 +399,7 @@
     ],
     "hints": [
       "ΔrH° = 2×(−393,5) + 3×(−285,8) − (−277,6) = −1366,8 kJ/mol.",
-      "23 g ethanol = 0,5 mol ⇒ A = 0,5 × 1366,8 × 0,40 × 1000 J; t(giờ) = A / (3 × 3600)."
+      "23 g ethanol = 0,5 mol ⇒ A = 0,5 × 1366,8 × 0,40·10⁰⁰ J; t(giờ) = A / (3 × 3600)."
     ],
     "solution": "<p><b>a) Đúng:</b> Anode là cực âm, nơi nhiên liệu ethanol bị oxi hóa.</p><p><b>b) Đúng:</b> Trong môi trường kiềm (KOH), O<sub>2</sub> bị khử ở cathode: O<sub>2</sub> + 2H<sub>2</sub>O + 4e → 4OH<sup>−</sup>.</p><p><b>c) Sai:</b> Δ<sub>r</sub>H°<sub>298</sub> = 2×(−393,5) + 3×(−285,8) − (−277,6) = −787 − 857,4 + 277,6 = <b>−1366,8 kJ</b>.</p><p><b>d) Đúng:</b> n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 23/46 = 0,5 mol ⇒ Điện năng có ích A = 0,5 × 1366,8 × 40% = 273,36 kJ = 273 360 J ⇒ t = 273 360 / (3 × 3600) = 25,31 giờ ≈ <b>25 giờ</b>.</p>"
   }

@@ -609,7 +609,7 @@
     "type": "sa",
     "level": "Cơ bản",
     "category": "theory",
-    "stem": "Cho các phát biểu về carbohydrate:\n(1) Carbohydrate là hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H₂O)m.\n(2) Nồng độ glucose trong máu người khoẻ mạnh trước khi ăn trong khoảng 4,2–7,2 mmol/L.\n(3) Saccharose, tinh bột, cellulose bị thuỷ phân trong môi trường acid, môi trường base hoặc enzyme xúc tác.\n(4) Phân tử saccharose được tạo bởi một đơn vị α–glucose và một đơn vị β–fructose, liên kết với nhau qua liên kết α–1,4–glycoside.\n(5) Glucose, fructose, saccharose đều có phản ứng tráng bạc với thuốc thử Tollens.\n(6) Thủy phân dung dịch chứa 129,76 gam saccharose thu được dung dịch X. Trung hòa dung dịch X rồi tiếp tục cho tác dụng với lượng dư dung dịch AgNO₃ trong NH₃, đun nóng để tráng bạc một loại gương soi có diện tích bề mặt gương là 104 cm² với độ dày lớp bạc được tráng lên là 10-5 cm. Biết hiệu suất phản ứng thủy phân và tráng bạc đều là 80% và khối lượng riêng của bạc là 10,49 g/cm³. Số gương soi tối đa được tráng bạc là 100 cái. Số phát biểu đúng là",
+    "stem": "Cho các phát biểu về carbohydrate:\n(1) Carbohydrate là hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H₂O)m.\n(2) Nồng độ glucose trong máu người khoẻ mạnh trước khi ăn trong khoảng 4,2–7,2 mmol/L.\n(3) Saccharose, tinh bột, cellulose bị thuỷ phân trong môi trường acid, môi trường base hoặc enzyme xúc tác.\n(4) Phân tử saccharose được tạo bởi một đơn vị α–glucose và một đơn vị β–fructose, liên kết với nhau qua liên kết α–1,4–glycoside.\n(5) Glucose, fructose, saccharose đều có phản ứng tráng bạc với thuốc thử Tollens.\n(6) Thủy phân dung dịch chứa 129,76 gam saccharose thu được dung dịch X. Trung hòa dung dịch X rồi tiếp tục cho tác dụng với lượng dư dung dịch AgNO₃ trong NH₃, đun nóng để tráng bạc một loại gương soi có diện tích bề mặt gương là 104 cm² với độ dày lớp bạc được tráng lên là 10⁻⁵ cm. Biết hiệu suất phản ứng thủy phân và tráng bạc đều là 80% và khối lượng riêng của bạc là 10,⁴⁹ g/cm³. Số gương soi tối đa được tráng bạc là 100 cái. Số phát biểu đúng là",
     "answer": "2",
     "tolerance": 0,
     "unit": "chất",
@@ -651,7 +651,7 @@
     "hints": [
       "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
     ],
-    "solution": "<p>n<sub>glycerol</sub> = 4600×5/92 = 250 mol ⇒ m<sub>chất béo</sub> = 250×884/(0,65×1000) = <b>340 kg</b>.</p>"
+    "solution": "<p>n<sub>glycerol</sub> = 4600×5/92 = 250 mol ⇒ m<sub>chất béo</sub> = 250×884/(0,65·10⁰⁰) = <b>340 kg</b>.</p>"
   },
   {
     "id": "hc6_q41",
@@ -660,7 +660,7 @@
     "type": "sa",
     "level": "Vận dụng",
     "category": "calculation",
-    "stem": "<p>Để tráng một số lượng gương soi có diện tích bề mặt 0,35 m2 với độ dày 0,1 μm người ta đun nóng dung dịch chứa 45 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver (bạc) là 10,49 g/cm3, hiệu suất phản ứng tráng bạc là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được là? (Kết quả làm tròn đến hàng đơn vị).</p>",
+    "stem": "<p>Để tráng một số lượng gương soi có diện tích bề mặt 0,35 m2 với độ dày 0,1 μm người ta đun nóng dung dịch chứa 45 gam glucose với một lượng dung dịch silver nitrate trong ammonia. Biết khối lượng riêng của silver (bạc) là 10,⁴⁹ g/cm3, hiệu suất phản ứng tráng bạc là 80% (tính theo glucose). Số lượng gương soi tối đa sản xuất được là? (Kết quả làm tròn đến hàng đơn vị).</p>",
     "answer": "117",
     "tolerance": 1,
     "unit": "gương",
@@ -745,7 +745,7 @@
     "type": "sa",
     "level": "Vận dụng",
     "category": "theory",
-    "stem": "<p>Thuỷ phân tripeptide X bằng xúc tác enzyme thu được hỗn hợp gồm glycine, arginine và glutamic acid. Giá trị pH mà tại đó amino acid tồn tại chủ yếu ở dạng ion lưỡng cực gọi là pH đẳng điện hay pI. Giá trị pI của glutamic acid, glycine, arginine được cho dưới đây: Chất glutamic acid glycine arginine pI 3,08 5,97 10,76 Đặt hỗn hợp sản phẩm trong điện trường ở pH = 6,0. Cho các nhận định sau về quá trình điện di: (1) Cả ba amino acid đều di chuyển về phía cực âm. (2) Có một amino acid di chuyển về phía cực dương. (3) Có hai amino acid di chuyển về phía cực âm. (4) Có một amino acid hầu như không di chuyển. Liệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ: 12 , 123, 234, …)</p>",
+    "stem": "<p>Thuỷ phân tripeptide X bằng xúc tác enzyme thu được hỗn hợp gồm glycine, arginine và glutamic acid. Giá trị pH mà tại đó amino acid tồn tại chủ yếu ở dạng ion lưỡng cực gọi là pH đẳng điện hay pI. Giá trị pI của glutamic acid, glycine, arginine được cho dưới đây: Chất glutamic acid glycine arginine pI 3,08 5,97 10,⁷⁶ Đặt hỗn hợp sản phẩm trong điện trường ở pH = 6,0. Cho các nhận định sau về quá trình điện di: (1) Cả ba amino acid đều di chuyển về phía cực âm. (2) Có một amino acid di chuyển về phía cực dương. (3) Có hai amino acid di chuyển về phía cực âm. (4) Có một amino acid hầu như không di chuyển. Liệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ: 12 , 123, 234, …)</p>",
     "answer": "24",
     "tolerance": 0,
     "unit": "",
@@ -753,7 +753,7 @@
     "hints": [
       "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
     ],
-    "solution": "<p>Ở pH = 6,0: Glu (pI=3,08) về cực dương; Gly (pI=5,97) hầu như không di chuyển; Arg (pI=10,76) về cực âm ⇒ đúng: (2), (4) ⇒ <b>24</b>.</p>"
+    "solution": "<p>Ở pH = 6,0: Glu (pI=3,08) về cực dương; Gly (pI=5,97) hầu như không di chuyển; Arg (pI=10,⁷⁶) về cực âm ⇒ đúng: (2), (4) ⇒ <b>24</b>.</p>"
   },
   {
     "id": "hc6_q47",
@@ -762,7 +762,7 @@
     "type": "sa",
     "level": "Cơ bản",
     "category": "theory",
-    "stem": "Cho các phát biểu về carbohydrate:\n(1) Carbohydrate là hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H₂O)m.\n(2) Nồng độ glucose trong máu người khoẻ mạnh trước khi ăn trong khoảng 4,2–7,2 mmol/L.\n(3) Saccharose, tinh bột, cellulose bị thuỷ phân trong môi trường acid, môi trường base hoặc enzyme xúc tác.\n(4) Phân tử saccharose được tạo bởi một đơn vị α–glucose và một đơn vị β–fructose, liên kết với nhau qua liên kết α–1,4–glycoside.\n(5) Glucose, fructose, saccharose đều có phản ứng tráng bạc với thuốc thử Tollens.\n(6) Thủy phân dung dịch chứa 129,76 gam saccharose thu được dung dịch X. Trung hòa dung dịch X rồi tiếp tục cho tác dụng với lượng dư dung dịch AgNO₃ trong NH₃, đun nóng để tráng bạc một loại gương soi có diện tích bề mặt gương là 104 cm² với độ dày lớp bạc được tráng lên là 10-5 cm. Biết hiệu suất phản ứng thủy phân và tráng bạc đều là 80% và khối lượng riêng của bạc là 10,49 g/cm³. Số gương soi tối đa được tráng bạc là 100 cái. Số phát biểu đúng là",
+    "stem": "Cho các phát biểu về carbohydrate:\n(1) Carbohydrate là hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H₂O)m.\n(2) Nồng độ glucose trong máu người khoẻ mạnh trước khi ăn trong khoảng 4,2–7,2 mmol/L.\n(3) Saccharose, tinh bột, cellulose bị thuỷ phân trong môi trường acid, môi trường base hoặc enzyme xúc tác.\n(4) Phân tử saccharose được tạo bởi một đơn vị α–glucose và một đơn vị β–fructose, liên kết với nhau qua liên kết α–1,4–glycoside.\n(5) Glucose, fructose, saccharose đều có phản ứng tráng bạc với thuốc thử Tollens.\n(6) Thủy phân dung dịch chứa 129,76 gam saccharose thu được dung dịch X. Trung hòa dung dịch X rồi tiếp tục cho tác dụng với lượng dư dung dịch AgNO₃ trong NH₃, đun nóng để tráng bạc một loại gương soi có diện tích bề mặt gương là 104 cm² với độ dày lớp bạc được tráng lên là 10⁻⁵ cm. Biết hiệu suất phản ứng thủy phân và tráng bạc đều là 80% và khối lượng riêng của bạc là 10,⁴⁹ g/cm³. Số gương soi tối đa được tráng bạc là 100 cái. Số phát biểu đúng là",
     "answer": "3",
     "tolerance": 0,
     "unit": "chất",

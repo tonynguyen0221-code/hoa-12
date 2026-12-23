@@ -39,7 +39,7 @@
       "n(KOH) = 0,05 × 0,1 = 0,005 mol ⇒ m(KOH) = 280 mg.",
       "Chia cho 1,5 g chất béo."
     ],
-    "solution": "<p>n<sub>KOH</sub> = 0,05 × 0,1 = 0,005 mol ⇒ m<sub>KOH</sub> = 0,005 × 56 × 1000 = 280 mg.</p><p>Chỉ số xà phòng hóa = 280 / 1,5 = 186,67 ≈ <b>186,7</b>.</p>"
+    "solution": "<p>n<sub>KOH</sub> = 0,05 × 0,1 = 0,005 mol ⇒ m<sub>KOH</sub> = 0,005 × 56·10⁰⁰ = 280 mg.</p><p>Chỉ số xà phòng hóa = 280 / 1,5 = 186,67 ≈ <b>186,7</b>.</p>"
   },
   {
     "id": "vdc17_q3",
@@ -61,7 +61,7 @@
       "Trong 1 g chất béo có 0,65 g tristearin (M = 890) và 0,23 g triolein (M = 884).",
       "n(KOH) = 3 × (0,65/890 + 0,23/884)."
     ],
-    "solution": "<p>Xét 1 g chất béo: n<sub>tristearin</sub> = 0,65 / 890 mol; n<sub>triolein</sub> = 0,23 / 884 mol.</p><p>Tổng n<sub>KOH</sub> = 3 × (0,65/890 + 0,23/884) ≈ 2,97155×10<sup>−3</sup> mol.</p><p>Chỉ số ester = 2,97155×10<sup>−3</sup> × 56 × 1000 ≈ <b>166,4</b>.</p>"
+    "solution": "<p>Xét 1 g chất béo: n<sub>tristearin</sub> = 0,65 / 890 mol; n<sub>triolein</sub> = 0,23 / 884 mol.</p><p>Tổng n<sub>KOH</sub> = 3 × (0,65/890 + 0,23/884) ≈ 2,97155×10<sup>−3</sup> mol.</p><p>Chỉ số ester = 2,97155×10<sup>−3</sup> × 56·10⁰⁰ ≈ <b>166,4</b>.</p>"
   },
   {
     "id": "vdc17_q4",
@@ -82,7 +82,7 @@
       "M(C₁₇H₃₅COOH) = 284; M((C₁₇H₃₅COO)₃C₃H₅) = 890.",
       "n(KOH) = 0,0355/284 + 3 × 0,89/890."
     ],
-    "solution": "<p>Trong 1 g chất béo:</p><p>• n<sub>stearic acid</sub> = 0,0355 / 284 = 1,25×10<sup>−4</sup> mol ⇒ cần 1,25×10<sup>−4</sup> mol KOH.</p><p>• n<sub>tristearin</sub> = 0,89 / 890 = 10<sup>−3</sup> mol ⇒ cần 3×10<sup>−3</sup> mol KOH.</p><p>Tổng n<sub>KOH</sub> = 3,125×10<sup>−3</sup> mol ⇒ Chỉ số xà phòng hóa = 3,125×10<sup>−3</sup> × 56 × 1000 = <b>175</b>.</p>"
+    "solution": "<p>Trong 1 g chất béo:</p><p>• n<sub>stearic acid</sub> = 0,0355 / 284 = 1,25×10<sup>−4</sup> mol ⇒ cần 1,25×10<sup>−4</sup> mol KOH.</p><p>• n<sub>tristearin</sub> = 0,89 / 890 = 10<sup>−3</sup> mol ⇒ cần 3×10<sup>−3</sup> mol KOH.</p><p>Tổng n<sub>KOH</sub> = 3,125×10<sup>−3</sup> mol ⇒ Chỉ số xà phòng hóa = 3,125×10<sup>−3</sup> × 56·10⁰⁰ = <b>175</b>.</p>"
   },
   {
     "id": "vdc17_q5",
@@ -101,7 +101,7 @@
       "Tính nhầm n(glycerol) = n(NaOH tổng)/3 mà không trừ n(NaOH trung hòa acid)."
     ],
     "hints": [
-      "n(acid béo tự do) = (100 000 × 7×10^-3) / 56 = 12,5 mol = n(H₂O).",
+      "n(acid béo tự do) = (100 000 × 7·10⁻³) / 56 = 12,5 mol = n(H₂O).",
       "n(NaOH tổng) = 14 100 / 40 = 352,5 mol ⇒ n(glycerol) = (352,5 − 12,5)/3 = 340/3 mol.",
       "Áp dụng bảo toàn khối lượng: m(muối) = m(chất béo) + m(NaOH) − m(H₂O) − m(glycerol)."
     ],
@@ -125,7 +125,7 @@
     ],
     "hints": [
       "Bảo toàn khối lượng: m(chất béo) + m(NaOH pư) = m(muối) + m(glycerol) + m(H₂O).",
-      "n(NaOH pư) = 1420/40 − 0,05 = 35,45 mol; n(H₂O) = 10×7 / 56 = 1,25 mol."
+      "n(NaOH pư) = 1420/40 − 0,05 = 35,45 mol; n(H₂O) = 10×⁷ / 56 = 1,25 mol."
     ],
     "solution": "<p><b>Bước 1:</b> n<sub>NaOH ban đầu</sub> = 1420 / 40 = 35,5 mol; n<sub>NaOH dư</sub> = n<sub>HCl</sub> = 0,05 × 1 = 0,05 mol ⇒ n<sub>NaOH pư</sub> = 35,45 mol (m = 1,418 kg).</p><p><b>Bước 2:</b> n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (10 000 × 7×10<sup>−3</sup>) / 56 = 1,25 mol ⇒ m<sub>H<sub>2</sub>O</sub> = 1,25 × 18 = 22,5 g = 0,0225 kg.</p><p><b>Bước 3:</b> Bảo toàn khối lượng:</p><p>m<sub>glycerol</sub> + m<sub>xà phòng</sub> = 10 + 1,418 − 0,0225 = 11,3955 kg ≈ <b>11,40 kg</b>.</p>"
   },
@@ -146,9 +146,9 @@
     ],
     "hints": [
       "n(KOH tổng) = 17,92/56 = 0,32 mol; n(acid tự do) = 100×0,007/56 = 0,0125 mol.",
-      "n(glycerol) = (0,32 − 0,0125)/3 = 0,1025 mol."
+      "n(glycerol) = (0,32 − 0,0125)/3 = 0,10²⁵ mol."
     ],
-    "solution": "<p>n<sub>KOH</sub> = 17,92 / 56 = 0,32 mol; n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (100 × 7×10<sup>−3</sup>) / 56 = 0,0125 mol.</p><p>n<sub>KOH (ester)</sub> = 0,32 − 0,0125 = 0,3075 mol ⇒ n<sub>glycerol</sub> = 0,3075 / 3 = 0,1025 mol.</p><p>Bảo toàn khối lượng: m<sub>muối</sub> = 100 + 17,92 − 0,0125×18 − 0,1025×92 = 108,265 g ≈ <b>108 g</b>.</p>"
+    "solution": "<p>n<sub>KOH</sub> = 17,92 / 56 = 0,32 mol; n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (100 × 7×10<sup>−3</sup>) / 56 = 0,0125 mol.</p><p>n<sub>KOH (ester)</sub> = 0,32 − 0,0125 = 0,3075 mol ⇒ n<sub>glycerol</sub> = 0,3075 / 3 = 0,10²⁵ mol.</p><p>Bảo toàn khối lượng: m<sub>muối</sub> = 100 + 17,92 − 0,0125×18 − 0,10²⁵×92 = 108,265 g ≈ <b>108 g</b>.</p>"
   },
   {
     "id": "vdc17_q8",
@@ -235,7 +235,7 @@
       "Gọi khối lượng chất béo nguyên chất đã phản ứng là m (kg): n(H₂O) = 0,125m (mol); n(glycerol) = (3500 − 0,125m)/3.",
       "Bảo toàn khối lượng tìm m, sau đó chia cho (0,70 × 0,95) rồi đổi sang tấn."
     ],
-    "solution": "<p><b>Bước 1:</b> Khối lượng muối tạo thành: m<sub>muối</sub> = 8677 × 120 × 0,72 = 749 692,8 g = 749,6928 kg.</p><p>Số mol NaOH phản ứng: n<sub>NaOH</sub> = 140 000 / 40 = 3500 mol.</p><p><b>Bước 2:</b> Đặt m (kg) là khối lượng chất béo nguyên chất đã phản ứng:</p><p>n<sub>H<sub>2</sub>O</sub> = 1000m × 0,007 / 56 = 0,125m mol; n<sub>glycerol</sub> = (3500 − 0,125m) / 3 mol.</p><p>Bảo toàn khối lượng (theo gam): 1000m + 140 000 = 749 692,8 + 18(0,125m) + 92(3500 − 0,125m)/3 ⇒ m ≈ 715,89 kg.</p><p><b>Bước 3:</b> Do hiệu suất 70% và chất béo chứa 5% tạp chất (95% nguyên chất):</p><p>m<sub>nguyên liệu</sub> = 715,89 / (0,70 × 0,95) ≈ 1076,5 kg ≈ <b>1,1 tấn</b>.</p>"
+    "solution": "<p><b>Bước 1:</b> Khối lượng muối tạo thành: m<sub>muối</sub> = 8677 × 120 × 0,72 = 749 692,8 g = 749,6928 kg.</p><p>Số mol NaOH phản ứng: n<sub>NaOH</sub> = 140 000 / 40 = 3500 mol.</p><p><b>Bước 2:</b> Đặt m (kg) là khối lượng chất béo nguyên chất đã phản ứng:</p><p>n<sub>H<sub>2</sub>O</sub> = 10⁰⁰m × 0,007 / 56 = 0,125m mol; n<sub>glycerol</sub> = (3500 − 0,125m) / 3 mol.</p><p>Bảo toàn khối lượng (theo gam): 10⁰⁰m + 140 000 = 749 692,8 + 18(0,125m) + 92(3500 − 0,125m)/3 ⇒ m ≈ 715,89 kg.</p><p><b>Bước 3:</b> Do hiệu suất 70% và chất béo chứa 5% tạp chất (95% nguyên chất):</p><p>m<sub>nguyên liệu</sub> = 715,89 / (0,70 × 0,95) ≈ 10⁷⁶,5 kg ≈ <b>1,1 tấn</b>.</p>"
   },
   {
     "id": "vdc17_q12",

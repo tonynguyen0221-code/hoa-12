@@ -160,7 +160,7 @@
     "type": "sa",
     "level": "Cơ bản",
     "category": "calculation",
-    "stem": "Thuốc mỡ xoa bóp Salymet hỗ trợ điều trị các triệu chứng như nhức mỏi do vận động, sưng đau, tê thấp. Thành phần trong Salymet có chứa một hợp chất hữu cơ X. Bằng phương pháp phân tích nguyên tố, xác định được thành phần các nguyên tố của hợp chất X chứa 63,16% carbon, 5,26% hydrogen về khối lượng, còn lại là ôxygen. Phổ IR của X ngoài vùng hấp thụ với peak đặc trưng của liên kết C=O (số sóng 1750 - 1735 cm-1), liên kết C-O (số sóng 1300 - 1000 cm-1) còn có peak đặc trưng của liên kết O-H (số sóng 3600 - 3200 cm-1). Dựa vào phổ khối (MS), xác định được phân tử khối của X là 152 amu. Hợp chất X được điều chế bằng phản ứng giữa một alcohol Y và một hợp chất hữu cơ Z. (biết rằng Z là hợp chất tạp chức có chứa vòng benzene). Có các phát biểu sau:",
+    "stem": "Thuốc mỡ xoa bóp Salymet hỗ trợ điều trị các triệu chứng như nhức mỏi do vận động, sưng đau, tê thấp. Thành phần trong Salymet có chứa một hợp chất hữu cơ X. Bằng phương pháp phân tích nguyên tố, xác định được thành phần các nguyên tố của hợp chất X chứa 63,16% carbon, 5,26% hydrogen về khối lượng, còn lại là ôxygen. Phổ IR của X ngoài vùng hấp thụ với peak đặc trưng của liên kết C=O (số sóng 1750 - 1735 cm-1), liên kết C-O (số sóng 1300 - 10⁰⁰ cm-1) còn có peak đặc trưng của liên kết O-H (số sóng 3600 - 3200 cm-1). Dựa vào phổ khối (MS), xác định được phân tử khối của X là 152 amu. Hợp chất X được điều chế bằng phản ứng giữa một alcohol Y và một hợp chất hữu cơ Z. (biết rằng Z là hợp chất tạp chức có chứa vòng benzene). Có các phát biểu sau:",
     "answer": "59",
     "tolerance": 0,
     "unit": "amu",
@@ -211,7 +211,7 @@
     "type": "sa",
     "level": "Vận dụng",
     "category": "calculation",
-    "stem": "<p>Aniline (C₆H₅NH<sub>2</sub>) là một amine thơm được sử dụng rộng rãi trong công nghiệp để sản xuất phẩm nhuộm, dược phẩm và hóa chất khác. Tuy nhiên, aniline là chất độc và có thể gây hại cho môi trường nếu không được xử lý đúng cách. Một phương pháp xử lý aniline trong nước thải công nghiệp là oxy hóa aniline thành acid picric (2,4,6-trinitrophenol), một chất ít độc hơn và có thể được sử dụng làm thuốc nổ hoặc chất nhuộm. • Bước 1: Nitro hoá aniline để tạo 2,4,6-trinitroaniline C₆H₅NH<sub>2</sub> + 3HNO<sub>3</sub> đặc → C₆H<sub>2</sub>(NO<sub>2</sub>)3NH<sub>2</sub> + 3H<sub>2</sub>O • Bước 2: Oxy hoá 2,4,6-trinitroaniline bằng Na₂Cr₂O₇/H<sup>+</sup> tạo thành 2,4,6-trinitrophenol. Giả sử một nhà máy thải ra 1000 lít nước (khối lượng riêng 1 g/mL) chứa 0,05% khối lượng aniline. Để xử lý toàn bộ lượng aniline này, người ta sử dụng dung dịch HNO<sub>3</sub> 68% (khối lượng riêng 1,42 g/mL). Tính thể tích dung dịch HNO<sub>3</sub> 68% cần dùng (mL, làm tròn đến hàng đơn vị) để nitro hóa hoàn toàn lượng aniline trên.</p>",
+    "stem": "<p>Aniline (C₆H₅NH<sub>2</sub>) là một amine thơm được sử dụng rộng rãi trong công nghiệp để sản xuất phẩm nhuộm, dược phẩm và hóa chất khác. Tuy nhiên, aniline là chất độc và có thể gây hại cho môi trường nếu không được xử lý đúng cách. Một phương pháp xử lý aniline trong nước thải công nghiệp là oxy hóa aniline thành acid picric (2,4,6-trinitrophenol), một chất ít độc hơn và có thể được sử dụng làm thuốc nổ hoặc chất nhuộm. • Bước 1: Nitro hoá aniline để tạo 2,4,6-trinitroaniline C₆H₅NH<sub>2</sub> + 3HNO<sub>3</sub> đặc → C₆H<sub>2</sub>(NO<sub>2</sub>)3NH<sub>2</sub> + 3H<sub>2</sub>O • Bước 2: Oxy hoá 2,4,6-trinitroaniline bằng Na₂Cr₂O₇/H<sup>+</sup> tạo thành 2,4,6-trinitrophenol. Giả sử một nhà máy thải ra 10⁰⁰ lít nước (khối lượng riêng 1 g/mL) chứa 0,05% khối lượng aniline. Để xử lý toàn bộ lượng aniline này, người ta sử dụng dung dịch HNO<sub>3</sub> 68% (khối lượng riêng 1,42 g/mL). Tính thể tích dung dịch HNO<sub>3</sub> 68% cần dùng (mL, làm tròn đến hàng đơn vị) để nitro hóa hoàn toàn lượng aniline trên.</p>",
     "answer": "1052",
     "tolerance": 2,
     "unit": "mL",
@@ -219,7 +219,7 @@
     "hints": [
       "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
     ],
-    "solution": "<p>m<sub>aniline</sub> = 10<sup>6</sup>×0,05% = 500 g ⇒ n<sub>HNO₃</sub> = 3×500/93 mol ⇒ V = (n×63)/(0,68×1,42) ≈ <b>1052 mL</b>.</p>"
+    "solution": "<p>m<sub>aniline</sub> = 10<sup>6</sup>×0,05% = 500 g ⇒ n<sub>HNO₃</sub> = 3×500/93 mol ⇒ V = (n×63)/(0,68×1,42) ≈ <b>10⁵² mL</b>.</p>"
   },
   {
     "id": "hc5_q15",
@@ -263,7 +263,7 @@
     "type": "sa",
     "level": "Vận dụng",
     "category": "calculation",
-    "stem": "<p>Trong cơ thể, glucose là sản phẩm của quá trình thủy phân tinh bột dưới tác dụng của enzyme. Trong quá trình hô hấp tế bào, 1 mol glucose bị oxi hóa hoàn toàn qua các phản ứng sinh hóa tạo thành carbon dioxide, nước và giải phóng năng lượng là 2880 kJ. Trong khẩu phần ăn hằng ngày của một người trưởng thành sử dụng hết 400 gam gạo. Hàm lượng tinh bột trong gạo là 81%. Giả sử 90% lượng tinh bột trong gạo chuyển hóa thành glucose và toàn bộ lượng glucose này tham gia vào quá trình hô hấp tế bào. Năng lượng giải phóng từ sự oxi hóa hoàn toàn glucose còn thiếu so với nhu cầu năng lượng trung bình (2000 Calori/ngày) của một người trưởng thành là x Calori/ngày. Giá trị của x là bao nhiêu? (Kết quả làm tròn đến hàng đơn vị, cho biết: 1 Calori = 1 kcal = 1000 cal = 4184 J).</p>",
+    "stem": "<p>Trong cơ thể, glucose là sản phẩm của quá trình thủy phân tinh bột dưới tác dụng của enzyme. Trong quá trình hô hấp tế bào, 1 mol glucose bị oxi hóa hoàn toàn qua các phản ứng sinh hóa tạo thành carbon dioxide, nước và giải phóng năng lượng là 2880 kJ. Trong khẩu phần ăn hằng ngày của một người trưởng thành sử dụng hết 400 gam gạo. Hàm lượng tinh bột trong gạo là 81%. Giả sử 90% lượng tinh bột trong gạo chuyển hóa thành glucose và toàn bộ lượng glucose này tham gia vào quá trình hô hấp tế bào. Năng lượng giải phóng từ sự oxi hóa hoàn toàn glucose còn thiếu so với nhu cầu năng lượng trung bình (2000 Calori/ngày) của một người trưởng thành là x Calori/ngày. Giá trị của x là bao nhiêu? (Kết quả làm tròn đến hàng đơn vị, cho biết: 1 Calori = 1 kcal = 10⁰⁰ cal = 4184 J).</p>",
     "answer": "761",
     "tolerance": 2,
     "unit": "Calori/ngày",
@@ -351,7 +351,7 @@
     "type": "sa",
     "level": "VDC",
     "category": "calculation",
-    "stem": "<p>Hydrogen hóa chất béo lỏng để chuyển thành chất béo rắn là quá trình phá vỡ các liên kết C=C để chuyển thành các liên kết C-C. Chất béo E có chứa X (cấu tạo hình dưới) và các triglyceride no. Hydrogen hóa hoàn toàn 10 kg E thu được tối đa 10,05 kg chất béo no. Thành phần % theo khối lượng của X có trong E là bao nhiêu %? (Làm tròn kết quả đến hàng phần mười).</p>",
+    "stem": "<p>Hydrogen hóa chất béo lỏng để chuyển thành chất béo rắn là quá trình phá vỡ các liên kết C=C để chuyển thành các liên kết C-C. Chất béo E có chứa X (cấu tạo hình dưới) và các triglyceride no. Hydrogen hóa hoàn toàn 10 kg E thu được tối đa 10,⁰⁵ kg chất béo no. Thành phần % theo khối lượng của X có trong E là bao nhiêu %? (Làm tròn kết quả đến hàng phần mười).</p>",
     "answer": "53.4",
     "tolerance": 0.2,
     "unit": "%",
@@ -369,7 +369,7 @@
     "type": "sa",
     "level": "Vận dụng",
     "category": "calculation",
-    "stem": "Thuốc ritalin là chất kích thích hệ thần kinh trung ương được sử dụng phổ biến nhất trong điều trị rối loạn tăng động giảm chú ý và chứng ngủ rũ. Thuốc ritalin chứa muối methylphenidate hydrochloride (có cấu tạo như hình bên). Cho các phát biểu\n(1) Công thức phân tử của methylphenidate hydrochloride là C₁₄H₂₀NO₂Cl\n(2) 1 mol methylphenidate hydrochloride phản ứng tối đa với 1 mol NaOH\n(3) Độ bất bão hòa của methylphenidate hydrochloride là 4\n(4) Mỗi viên thuốc ritalin chứa 10 mg muối methylphenidate hydrochloride. Để sản xuất 1000 hộp thuốc loại 30 viên/hộp thì cần dùng tối thiểu 300 gam methylphenidate hydrochloride. (Làm tròn đến hàng đơn vị) Liệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "stem": "Thuốc ritalin là chất kích thích hệ thần kinh trung ương được sử dụng phổ biến nhất trong điều trị rối loạn tăng động giảm chú ý và chứng ngủ rũ. Thuốc ritalin chứa muối methylphenidate hydrochloride (có cấu tạo như hình bên). Cho các phát biểu\n(1) Công thức phân tử của methylphenidate hydrochloride là C₁₄H₂₀NO₂Cl\n(2) 1 mol methylphenidate hydrochloride phản ứng tối đa với 1 mol NaOH\n(3) Độ bất bão hòa của methylphenidate hydrochloride là 4\n(4) Mỗi viên thuốc ritalin chứa 10 mg muối methylphenidate hydrochloride. Để sản xuất 10⁰⁰ hộp thuốc loại 30 viên/hộp thì cần dùng tối thiểu 300 gam methylphenidate hydrochloride. (Làm tròn đến hàng đơn vị) Liệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
     "answer": "0.73",
     "tolerance": 0.01,
     "unit": "tấn",
@@ -732,7 +732,7 @@
     "type": "sa",
     "level": "Vận dụng",
     "category": "calculation",
-    "stem": "<p>Một ruột phích có diện tích bề mặt là 0,35 m². Để tráng được 2000 ruột phích như trên với độ dày lớp bạc là 0,1 μm thì cần dùng m kg glucose 10% tác dụng với lượng dư dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub>. Biết hiệu suất phản ứng tráng bạc là 75% và khối lượng riêng của silver là 10,49 g/cm³. Giá trị của m là bao nhiêu? (kết quả làm tròn đến hàng phần trăm).</p>",
+    "stem": "<p>Một ruột phích có diện tích bề mặt là 0,35 m². Để tráng được 2000 ruột phích như trên với độ dày lớp bạc là 0,1 μm thì cần dùng m kg glucose 10% tác dụng với lượng dư dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub>. Biết hiệu suất phản ứng tráng bạc là 75% và khối lượng riêng của silver là 10,⁴⁹ g/cm³. Giá trị của m là bao nhiêu? (kết quả làm tròn đến hàng phần trăm).</p>",
     "answer": "8.16",
     "tolerance": 0.05,
     "unit": "kg",
@@ -740,7 +740,7 @@
     "hints": [
       "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
     ],
-    "solution": "<p>V<sub>Ag</sub> = 70 cm³ ⇒ m<sub>Ag</sub> = 734,3 g ⇒ m<sub>dd glucose 10%</sub> = (734,3/108)/2×180/(0,75×0,1)/1000 ≈ <b>8,16 kg</b>.</p>"
+    "solution": "<p>V<sub>Ag</sub> = 70 cm³ ⇒ m<sub>Ag</sub> = 734,3 g ⇒ m<sub>dd glucose 10%</sub> = (734,3/108)/2×180/(0,75×0,1)/10⁰⁰ ≈ <b>8,16 kg</b>.</p>"
   },
   {
     "id": "hc5_q47",
@@ -1120,6 +1120,6 @@
     "hints": [
       "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
     ],
-    "solution": "<p>Đúng: (b), (c), (d). Sai: (a) sinh H<sup>+</sup> nên pH giảm; (e) m<sub>vit C</sub> = 1,2×5×176 = 1056 mg ≠ 500 mg ⇒ <b>3</b>.</p>"
+    "solution": "<p>Đúng: (b), (c), (d). Sai: (a) sinh H<sup>+</sup> nên pH giảm; (e) m<sub>vit C</sub> = 1,2×5×176 = 10⁵⁶ mg ≠ 500 mg ⇒ <b>3</b>.</p>"
   }
 ]

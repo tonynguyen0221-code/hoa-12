@@ -38,7 +38,7 @@
     "hints": [
       "n<sub>Cl₂</sub> = n<sub>I₂</sub> = ½·n<sub>Na₂S₂O₃</sub>."
     ],
-    "solution": "• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½·n<sub>Na₂S₂O₃</sub> = ½ × 4,3·10<sup>−3</sup> × 0,01 = 2,15·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu: m<sub>Cl₂</sub> = 2,15·10<sup>−4</sup> × 71 × 1000 = 15,265 ≈ <b>15,3 mg/L</b>."
+    "solution": "• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½·n<sub>Na₂S₂O₃</sub> = ½ × 4,3·10<sup>−3</sup> × 0,01 = 2,15·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu: m<sub>Cl₂</sub> = 2,15·10<sup>−4</sup> × 71·10⁰⁰ = 15,265 ≈ <b>15,3 mg/L</b>."
   },
   {
     "id": "vdc05_q3",
@@ -48,7 +48,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Nước Javel là dung dịch chứa hỗn hợp muối NaCl và NaClO (sodium hypochlorite). Muối NaClO có tính oxi hóa mạnh, do đó nước Javel có khả năng tẩy màu và sát trùng, được dùng để tẩy trắng vải, sợi, giấy,… Để phân tích hàm lượng NaClO trong một mẫu nước Javel, người ta thực hiện quy trình sau:\nPha loãng 7,50 mL nước Javel (d = 1,15 g/mL) bằng nước thu được 100,00 mL dung dịch X. Lấy 10,00 mL X cho vào bình tam giác, sau đó thêm 10,00 mL dung dịch H₂SO₄ 1M, lắc đều được dung dịch Y. Thêm tiếp 10,00 mL dung dịch KI 3,00 M vào Y, lắc đều được dung dịch Z. Để phản ứng vừa đủ với lượng iodine trong Z cần 22,25 mL dung dịch Na₂S₂O₃ 0,10 M. Biết các phản ứng xảy ra như sau:\nClO− + 2I− + 2H⁺ → I + Cl− + H O 2 2 I + 2S O₂− → 2I− + S O₂− 2 2 3 4 6 Nồng độ phần trăm (%) của NaClO trong nước Javel là (làm tròn kết quả đến hàng phần trăm). Đáp án:…………….",
+    "stem": "Nước Javel là dung dịch chứa hỗn hợp muối NaCl và NaClO (sodium hypochlorite). Muối NaClO có tính oxi hóa mạnh, do đó nước Javel có khả năng tẩy màu và sát trùng, được dùng để tẩy trắng vải, sợi, giấy,… Để phân tích hàm lượng NaClO trong một mẫu nước Javel, người ta thực hiện quy trình sau:\nPha loãng 7,50 mL nước Javel (d = 1,15 g/mL) bằng nước thu được 100,00 mL dung dịch X. Lấy 10,⁰⁰ mL X cho vào bình tam giác, sau đó thêm 10,⁰⁰ mL dung dịch H₂SO₄ 1M, lắc đều được dung dịch Y. Thêm tiếp 10,⁰⁰ mL dung dịch KI 3,00 M vào Y, lắc đều được dung dịch Z. Để phản ứng vừa đủ với lượng iodine trong Z cần 22,25 mL dung dịch Na₂S₂O₃ 0,10 M. Biết các phản ứng xảy ra như sau:\nClO− + 2I− + 2H⁺ → I + Cl− + H O 2 2 I + 2S O₂− → 2I− + S O₂− 2 2 3 4 6 Nồng độ phần trăm (%) của NaClO trong nước Javel là (làm tròn kết quả đến hàng phần trăm). Đáp án:…………….",
     "answer": "9,61",
     "tolerance": 0.01,
     "unit": "%",
@@ -59,7 +59,7 @@
       "n<sub>NaClO(10 mL X)</sub> = ½·n<sub>S₂O₃</sub> = 1,1125·10<sup>−3</sup> mol ⇒ trong 100 mL X là 0,011125 mol.",
       "m<sub>dd Javel</sub> = 7,50 × 1,15 = 8,625 g."
     ],
-    "solution": "• Trong 10,00 mL X: n<sub>ClO−</sub> = n<sub>I₂</sub> = ½ × 0,02225 × 0,10 = 1,1125·10<sup>−3</sup> mol.<br>• Trong 100,00 mL X (ứng với 7,50 mL Javel): n<sub>NaClO</sub> = 0,011125 mol ⇒ m<sub>NaClO</sub> = 0,011125 × 74,5 = 0,82881 g.<br>• m<sub>dd Javel</sub> = 7,50 × 1,15 = 8,625 g.<br>• C%<sub>NaClO</sub> = (0,82881 / 8,625) × 100% = 9,609% ≈ <b>9,61%</b>."
+    "solution": "• Trong 10,⁰⁰ mL X: n<sub>ClO−</sub> = n<sub>I₂</sub> = ½ × 0,02225 × 0,10 = 1,1125·10<sup>−3</sup> mol.<br>• Trong 100,00 mL X (ứng với 7,50 mL Javel): n<sub>NaClO</sub> = 0,011125 mol ⇒ m<sub>NaClO</sub> = 0,011125 × 74,5 = 0,82881 g.<br>• m<sub>dd Javel</sub> = 7,50 × 1,15 = 8,625 g.<br>• C%<sub>NaClO</sub> = (0,82881 / 8,625) × 100% = 9,609% ≈ <b>9,61%</b>."
   },
   {
     "id": "vdc05_q4",
@@ -89,7 +89,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Để xác định hàm lượng oxygen (O₂) tan trong nước, người ta lấy 100,0 mL nước rồi cho ngay manganese sulphate (MnSO₄, dư) và sodium hydroxide (NaOH) vào nước. Sau khi lắc kĩ (không cho tiếp xúc với không khí), manganese(II) hydroxide (Mn(OH)₂) bị O₂ oxi hóa thành manganese oxohydroxide (MnO(OH)₂). Thêm acid (dư) và cho tiếp potassium iodide (KI, dư) vào hỗn hợp, thì ion idodine (I⁻) bị MnO(OH)₂ oxi hóa thành ioddine (I₂). Lượng I₂ sinh ra phản ứng vừa đủ với 10,5 ml dung dịch Na₂S₂O₃ 0,01M (sodium thiosulphate). Biết các phản ứng xảy ra như sau:\nMn²⁺ + OH⁻ → Mn(OH)₂ (1) Mn(OH)₂ + O₂ → MnO(OH)₂ (2) MnO(OH)₂ + I⁻ + H⁺ → Mn²⁺ + I₂ + H₂O (3) I₂ + Na₂S₂O₃ → Na₂S₄O₆ + NaI (4) Hàm lượng O₂ tan trong nước (tính theo mg O₂/1L) là a. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
+    "stem": "Để xác định hàm lượng oxygen (O₂) tan trong nước, người ta lấy 100,0 mL nước rồi cho ngay manganese sulphate (MnSO₄, dư) và sodium hydroxide (NaOH) vào nước. Sau khi lắc kĩ (không cho tiếp xúc với không khí), manganese(II) hydroxide (Mn(OH)₂) bị O₂ oxi hóa thành manganese oxohydroxide (MnO(OH)₂). Thêm acid (dư) và cho tiếp potassium iodide (KI, dư) vào hỗn hợp, thì ion idodine (I⁻) bị MnO(OH)₂ oxi hóa thành ioddine (I₂). Lượng I₂ sinh ra phản ứng vừa đủ với 10,⁵ ml dung dịch Na₂S₂O₃ 0,01M (sodium thiosulphate). Biết các phản ứng xảy ra như sau:\nMn²⁺ + OH⁻ → Mn(OH)₂ (1) Mn(OH)₂ + O₂ → MnO(OH)₂ (2) MnO(OH)₂ + I⁻ + H⁺ → Mn²⁺ + I₂ + H₂O (3) I₂ + Na₂S₂O₃ → Na₂S₄O₆ + NaI (4) Hàm lượng O₂ tan trong nước (tính theo mg O₂/1L) là a. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
     "answer": "8,4",
     "tolerance": 0.1,
     "unit": "mg/L",
@@ -99,7 +99,7 @@
     "hints": [
       "1 O<sub>2</sub> → 2 MnO(OH)<sub>2</sub> → 2 I<sub>2</sub> → 4 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>O₂</sub> = ¼·n<sub>S₂O₃</sub>."
     ],
-    "solution": "• Theo bảo toàn electron: O<sub>2</sub> + 4e → 2O<sup>2−</sup> và 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → S<sub>4</sub>O<sub>6</sub><sup>2−</sup> + 2e ⇒ n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub>.<br>• Trong 100,0 mL nước: n<sub>O₂</sub> = ¼ × 10,5·10<sup>−3</sup> × 0,01 = 2,625·10<sup>−5</sup> mol.<br>• Trong 1 L nước: m<sub>O₂</sub> = 2,625·10<sup>−4</sup> × 32 × 1000 = <b>8,4 mg/L</b>."
+    "solution": "• Theo bảo toàn electron: O<sub>2</sub> + 4e → 2O<sup>2−</sup> và 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → S<sub>4</sub>O<sub>6</sub><sup>2−</sup> + 2e ⇒ n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub>.<br>• Trong 100,0 mL nước: n<sub>O₂</sub> = ¼ × 10,⁵·10<sup>−3</sup> × 0,01 = 2,625·10<sup>−5</sup> mol.<br>• Trong 1 L nước: m<sub>O₂</sub> = 2,625·10<sup>−4</sup> × 32·10⁰⁰ = <b>8,4 mg/L</b>."
   },
   {
     "id": "vdc05_q6",
@@ -109,7 +109,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Để xác định hàm lượng khí độc CO trong không khí người ta làm như sau: Lấy 23,0 Lít không khí (có khối lượng riêng d = 1,2 g/L). Dẫn toàn bộ mẫu khí đó đi từ từ qua thiết bị có ống đựng với lượng dư I₂O₅ được đốt nóng để oxi hóa toàn bộ lượng CO có trong mẫu thành CO₂ và I₂, lượng I₂ thành hơi và được hấp thụ hết vào bình đựng lượng dư KI tạo ra phức chất KI₃. Sau đó chuẩn độ KI₃ bằng Na₂S₂O₃ thì cần vừa đủ 11,0 mL dung dịch Na₂S₂O₃ 0,002M. Theo các phương trình hóa học sau:\n5CO + I₂O₅ → I₂ + 5CO₂ KI + I₂ → KI₃ I³⁻ + 2S2O32- → 3I⁻ + S₄O₆₂- Biết rằng ppm là số microgam (10-6 gam) chất trong 1 gam mẫu. Hàm lượng CO trong mẫu không khí trên theo số ppm CO là bao nhiêu? (Làm tròn kết quả đến hàng phần mười). Đáp án:…………….",
+    "stem": "Để xác định hàm lượng khí độc CO trong không khí người ta làm như sau: Lấy 23,0 Lít không khí (có khối lượng riêng d = 1,2 g/L). Dẫn toàn bộ mẫu khí đó đi từ từ qua thiết bị có ống đựng với lượng dư I₂O₅ được đốt nóng để oxi hóa toàn bộ lượng CO có trong mẫu thành CO₂ và I₂, lượng I₂ thành hơi và được hấp thụ hết vào bình đựng lượng dư KI tạo ra phức chất KI₃. Sau đó chuẩn độ KI₃ bằng Na₂S₂O₃ thì cần vừa đủ 11,0 mL dung dịch Na₂S₂O₃ 0,002M. Theo các phương trình hóa học sau:\n5CO + I₂O₅ → I₂ + 5CO₂ KI + I₂ → KI₃ I³⁻ + 2S2O32- → 3I⁻ + S₄O₆₂- Biết rằng ppm là số microgam (10⁻⁶ gam) chất trong 1 gam mẫu. Hàm lượng CO trong mẫu không khí trên theo số ppm CO là bao nhiêu? (Làm tròn kết quả đến hàng phần mười). Đáp án:…………….",
     "answer": "55,8",
     "tolerance": 0.1,
     "unit": "ppm",
@@ -139,9 +139,9 @@
     ],
     "hints": [
       "n<sub>[Fe(CN)₆]3− dư</sub> = n<sub>S₂O₃</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.",
-      "n<sub>glucose</sub> = ½·(10,03 − 6,55)·10<sup>−3</sup> mmol trong 0,1 mL máu."
+      "n<sub>glucose</sub> = ½·(10,⁰³ − 6,55)·10<sup>−3</sup> mmol trong 0,1 mL máu."
     ],
-    "solution": "• n<sub>[Fe(CN)₆]3− ban đầu</sub> = 2 × 5,015·10<sup>−3</sup> = 10,03·10<sup>−3</sup> mmol.<br>• n<sub>[Fe(CN)₆]3− dư</sub> = n<sub>S₂O₃ 2−</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.<br>• n<sub>glucose</sub> = ½ × (10,03 − 6,55)·10<sup>−3</sup> = 1,74·10<sup>−3</sup> mmol (trong 0,1 mL máu).<br>• C<sub>M(glucose)</sub> = 1,74·10<sup>−3</sup> / 0,1·10<sup>−3</sup> = 17,4 mmol/L ⇒ C = 17,4·10<sup>−3</sup> × 180 = 3,132 ≈ <b>3,13 g/L</b>."
+    "solution": "• n<sub>[Fe(CN)₆]3− ban đầu</sub> = 2 × 5,015·10<sup>−3</sup> = 10,⁰³·10<sup>−3</sup> mmol.<br>• n<sub>[Fe(CN)₆]3− dư</sub> = n<sub>S₂O₃ 2−</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.<br>• n<sub>glucose</sub> = ½ × (10,⁰³ − 6,55)·10<sup>−3</sup> = 1,74·10<sup>−3</sup> mmol (trong 0,1 mL máu).<br>• C<sub>M(glucose)</sub> = 1,74·10<sup>−3</sup> / 0,1·10<sup>−3</sup> = 17,4 mmol/L ⇒ C = 17,4·10<sup>−3</sup> × 180 = 3,132 ≈ <b>3,13 g/L</b>."
   },
   {
     "id": "vdc05_q8",
@@ -161,7 +161,7 @@
     "hints": [
       "n<sub>Cl₂</sub>(1 L) = 10 × ½ × 2,8·10<sup>−3</sup> × 0,01 mol."
     ],
-    "solution": "• Trong 100 mL mẫu A: n<sub>Cl₂</sub> = ½ × 2,8·10<sup>−3</sup> × 0,01 = 1,4·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu A: m<sub>Cl₂</sub> = 1,4·10<sup>−4</sup> × 71 × 1000 = <b>9,94 mg/L</b>."
+    "solution": "• Trong 100 mL mẫu A: n<sub>Cl₂</sub> = ½ × 2,8·10<sup>−3</sup> × 0,01 = 1,4·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu A: m<sub>Cl₂</sub> = 1,4·10<sup>−4</sup> × 71·10⁰⁰ = <b>9,94 mg/L</b>."
   },
   {
     "id": "vdc05_q9",
@@ -224,7 +224,7 @@
       "V<sub>tb</sub> = (12,65 + 12,6 + 12,6)/3 = 12,6167 mL.",
       "m<sub>Cl₂</sub>(mg/L) = 10 × ½ × V<sub>tb</sub> × 0,01 × 71."
     ],
-    "solution": "• V<sub>tb</sub> = (12,65 + 12,6 + 12,6) / 3 = 12,6167 mL.<br>• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½ × 12,6167·10<sup>−3</sup> × 0,01 = 6,3083·10<sup>−5</sup> mol.<br>• Dư lượng Cl<sub>2</sub> = 6,3083·10<sup>−4</sup> × 71 × 1000 = 44,789 ≈ <b>44,8 mg/L</b>."
+    "solution": "• V<sub>tb</sub> = (12,65 + 12,6 + 12,6) / 3 = 12,6167 mL.<br>• Trong 100 mL mẫu: n<sub>Cl₂</sub> = ½ × 12,6167·10<sup>−3</sup> × 0,01 = 6,3083·10<sup>−5</sup> mol.<br>• Dư lượng Cl<sub>2</sub> = 6,3083·10<sup>−4</sup> × 71·10⁰⁰ = 44,789 ≈ <b>44,8 mg/L</b>."
   },
   {
     "id": "vdc05_q12",
@@ -266,7 +266,7 @@
       "n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub>.",
       "Chia cho 0,1 L để ra đơn vị mmol/L."
     ],
-    "solution": "• Trong 100,0 mL nước: n<sub>O₂</sub> = ¼ × 10,5 × 0,0098 = 0,025725 mmol.<br>• Nồng độ O<sub>2</sub> = 0,025725 / 0,1 = 0,25725 ≈ <b>0,26 mmol/L</b>."
+    "solution": "• Trong 100,0 mL nước: n<sub>O₂</sub> = ¼ × 10,⁵ × 0,0098 = 0,025725 mmol.<br>• Nồng độ O<sub>2</sub> = 0,025725 / 0,1 = 0,25725 ≈ <b>0,26 mmol/L</b>."
   },
   {
     "id": "vdc05_q14",
@@ -276,7 +276,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 05",
-    "stem": "Để xác định hàm lượng oxygen tan trong nước người ta tiến hành theo các bước sau:\n- Bước 1: Thêm MnSO₄ dư vào 100,00mL nước, sau đó thêm tiếp dung dịch kiềm iodide vào, đậy nút và để yên cho kết tủa lắng.\n- Bước 2: Thêm H₂SO₄ đặc, đậy nút chai lắc kĩ để kết tủa tan.\n- Bước 3: Chuẩn độ dung dịch thu được bằng Na₂S₂O₃ thấy vừa hết 10,5 mL Na₂S₂O₃ 9,8.10-3M. Biết các phản ứng xảy ra theo sơ đồ sau:\nMn(OH)₂ + O₂ → MnO(OH)₂ MnO(OH)₂ + H⁺ + Mn²⁺ → Mn³⁺ + H₂O Mn³⁺ + I⁻ → Mn²⁺ + I³⁻ I³⁻ + S₂O₃²⁻ → I⁻ + S₄O₆₂- Hàm lượng (mg/L) của oxygen tan trong nước là? (chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
+    "stem": "Để xác định hàm lượng oxygen tan trong nước người ta tiến hành theo các bước sau:\n- Bước 1: Thêm MnSO₄ dư vào 100,00mL nước, sau đó thêm tiếp dung dịch kiềm iodide vào, đậy nút và để yên cho kết tủa lắng.\n- Bước 2: Thêm H₂SO₄ đặc, đậy nút chai lắc kĩ để kết tủa tan.\n- Bước 3: Chuẩn độ dung dịch thu được bằng Na₂S₂O₃ thấy vừa hết 10,⁵ mL Na₂S₂O₃ 9,8·10⁻³M. Biết các phản ứng xảy ra theo sơ đồ sau:\nMn(OH)₂ + O₂ → MnO(OH)₂ MnO(OH)₂ + H⁺ + Mn²⁺ → Mn³⁺ + H₂O Mn³⁺ + I⁻ → Mn²⁺ + I³⁻ I³⁻ + S₂O₃²⁻ → I⁻ + S₄O₆₂- Hàm lượng (mg/L) của oxygen tan trong nước là? (chỉ làm tròn ở phép tính cuối cùng, làm tròn kết quả đến hàng phần mười) Đáp án:…………….",
     "answer": "8,2",
     "tolerance": 0.1,
     "unit": "mg/L",
@@ -286,7 +286,7 @@
     "hints": [
       "C<sub>M(O₂)</sub> = 0,25725 mmol/L ⇒ m<sub>O₂</sub> = 0,25725 × 32 mg/L."
     ],
-    "solution": "• Theo bảo toàn electron: n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub> = ¼ × 10,5 × 9,8·10<sup>−3</sup> = 0,025725 mmol (trong 0,1 L).<br>• Hàm lượng O<sub>2</sub> = (0,025725 / 0,1) × 32 = 8,232 ≈ <b>8,2 mg/L</b>."
+    "solution": "• Theo bảo toàn electron: n<sub>O₂</sub> = ¼·n<sub>Na₂S₂O₃</sub> = ¼ × 10,⁵ × 9,8·10<sup>−3</sup> = 0,025725 mmol (trong 0,1 L).<br>• Hàm lượng O<sub>2</sub> = (0,025725 / 0,1) × 32 = 8,232 ≈ <b>8,2 mg/L</b>."
   },
   {
     "id": "vdc05_q15",
@@ -328,8 +328,8 @@
     ],
     "hints": [
       "Theo phương trình, n(vitamin C trong 25 mL) = n(I₂) = 0,02925 × 0,00125 mol.",
-      "Nhân với 176 × 1000 để ra mg trong 25 mL, rồi nhân 350/25 = 14."
+      "Nhân với 176·10⁰⁰ để ra mg trong 25 mL, rồi nhân 350/25 = 14."
     ],
-    "solution": "<p><b>Bước 1:</b> Tính số mol vitamin C trong 25 mL mẫu:</p><p>n<sub>C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> (25 mL)</sub> = n<sub>I<sub>2</sub></sub> = 29,25×10<sup>−3</sup> × 0,00125 = 3,65625×10<sup>−5</sup> mol.</p><p><b>Bước 2:</b> Quy đổi sang chai 350 mL (gấp 350/25 = 14 lần):</p><p>m<sub>vitamin C (350 mL)</sub> = 3,65625×10<sup>−5</sup> × 14 × 176 × 1000 = 90,09 mg ≈ <b>90 mg</b>.</p>"
+    "solution": "<p><b>Bước 1:</b> Tính số mol vitamin C trong 25 mL mẫu:</p><p>n<sub>C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> (25 mL)</sub> = n<sub>I<sub>2</sub></sub> = 29,25×10<sup>−3</sup> × 0,00125 = 3,65625×10<sup>−5</sup> mol.</p><p><b>Bước 2:</b> Quy đổi sang chai 350 mL (gấp 350/25 = 14 lần):</p><p>m<sub>vitamin C (350 mL)</sub> = 3,65625×10<sup>−5</sup> × 14 × 176·10⁰⁰ = 90,09 mg ≈ <b>90 mg</b>.</p>"
   }
 ]

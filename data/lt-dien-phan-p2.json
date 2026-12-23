@@ -1045,7 +1045,7 @@
     ],
     "answer": "D",
     "hints": [
-      "M(KCl·MgCl₂·6H₂O) = 277,5 ⇒ m_Mg = 1000 × 0,43 / 277,5 × 24 × 0,75 = 27,89 kg ≈ 27,9 kg."
+      "M(KCl·MgCl₂·6H₂O) = 277,5 ⇒ m_Mg = 10⁰⁰ × 0,43 / 277,5 × 24 × 0,75 = 27,89 kg ≈ 27,9 kg."
     ],
     "solution": "Có <b>3</b> phát biểu đúng là <b>(4), (5), (6)</b>. (1) sai (điện phân nóng chảy); (2), (3) sai cực → chọn <b>D</b>."
   },
@@ -1580,7 +1580,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "80 Câu Trắc Nghiệm & Đúng/Sai Điện Phân (Phần 2)",
-    "stem": "Một nhóm học sinh tiến hành thí nghiệm mạ đồng (copper) lên chiếc thìa kim loại. Giả thuyết được nhóm học sinh đưa ra là: “Nồng độ CuSO₄ trước và sau quá trình mạ là không đổi”. Để kiểm chứng giả thuyết, nhóm học sinh tiến hành quá trình mạ theo các bước như sau:\n• Bước 1: Cân để xác định khối ban đầu của chiếc thìa là 10 gam và của thanh đồng nguyên chất là 15 gam.\n• Bước 2: Nối chiếc thìa với 1 điện cực và thanh đồng với điện cực còn lại của nguồn điện một chiều rồi nhúng vào cốc chứa dung dịch CuSO₄ để tiến hành mạ với hiệu điện thế thích hợp.\n• Bước 3: Sau thời gian 15 phút điện phân, lấy chiếc thìa và thanh đồng ra khỏi cốc, làm khô cẩn thận, đem cân thì thấy khối lượng của chiếc thìa là 10,32 gam, của thanh đồng là 14,68 gam. Biết hiệu suất của quá trình đạt 100%.",
+    "stem": "Một nhóm học sinh tiến hành thí nghiệm mạ đồng (copper) lên chiếc thìa kim loại. Giả thuyết được nhóm học sinh đưa ra là: “Nồng độ CuSO₄ trước và sau quá trình mạ là không đổi”. Để kiểm chứng giả thuyết, nhóm học sinh tiến hành quá trình mạ theo các bước như sau:\n• Bước 1: Cân để xác định khối ban đầu của chiếc thìa là 10 gam và của thanh đồng nguyên chất là 15 gam.\n• Bước 2: Nối chiếc thìa với 1 điện cực và thanh đồng với điện cực còn lại của nguồn điện một chiều rồi nhúng vào cốc chứa dung dịch CuSO₄ để tiến hành mạ với hiệu điện thế thích hợp.\n• Bước 3: Sau thời gian 15 phút điện phân, lấy chiếc thìa và thanh đồng ra khỏi cốc, làm khô cẩn thận, đem cân thì thấy khối lượng của chiếc thìa là 10,³² gam, của thanh đồng là 14,68 gam. Biết hiệu suất của quá trình đạt 100%.",
     "statements": [
       {
         "label": "a",
@@ -1608,7 +1608,7 @@
       }
     ],
     "hints": [
-      "15 – 14,68 = 0,32 g = 10,32 – 10 g ⇒ nồng độ Cu²⁺ trong dung dịch bảo toàn."
+      "15 – 14,68 = 0,32 g = 10,³² – 10 g ⇒ nồng độ Cu²⁺ trong dung dịch bảo toàn."
     ],
     "solution": "a) <b>Đúng</b>.<br>b) <b>Sai</b>.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b>."
   },
@@ -1678,7 +1678,7 @@
         "label": "c",
         "text": "Có thể thay điện cực than chì bằng điện cực Ag hoặc Cu để dẫn điện tốt hơn.",
         "ans": false,
-        "trap": "Ở ~950–1000 °C, Ag (962 °C) bị nóng chảy, Cu bị oxi hóa mạnh và quá đắt."
+        "trap": "Ở ~950–10⁰⁰ °C, Ag (962 °C) bị nóng chảy, Cu bị oxi hóa mạnh và quá đắt."
       },
       {
         "label": "d",
@@ -1688,7 +1688,7 @@
       }
     ],
     "hints": [
-      "Nhiệt độ điện phân Al₂O₃ là ~950–1000 °C."
+      "Nhiệt độ điện phân Al₂O₃ là ~950–10⁰⁰ °C."
     ],
     "solution": "a) <b>Đúng</b>.<br>b) <b>Đúng</b>.<br>c) <b>Sai</b>.<br>d) <b>Đúng</b>."
   },
@@ -1851,7 +1851,7 @@
       }
     ],
     "hints": [
-      "m_Na = (30000 × 48 × 3600 / 96500) × 23 × 0,80 / 1000 = 988,5 kg."
+      "m_Na = (30000 × 48 × 3600 / 96500) × 23 × 0,80 / 10⁰⁰ = 988,5 kg."
     ],
     "solution": "a) <b>Đúng</b>.<br>b) <b>Sai</b>.<br>c) <b>Đúng</b>.<br>d) <b>Sai</b> (chỉ thu được ~988 kg Na).",
     "image": "images/dp2_q71.webp"
@@ -2025,7 +2025,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "80 Câu Trắc Nghiệm & Đúng/Sai Điện Phân (Phần 2)",
-    "stem": "Một nhóm học sinh muốn sử dụng phương pháp điện phân để mạ đồng (copper) cho chiếc chìa khóa làm bằng thép (hợp kim Fe - C). Nhóm học sinh đã lấy một đồng xu bằng hợp kim Cu - Zn chứa khoảng 95% đồng về khối lượng; chuẩn bị dung dịch điện phân là 300mL dung dịch copper (II) sulfate 0,5M. Nhóm học sinh đưa ra dự đoán: “Khi tăng cường độ dòng điện, lượng đồng bám lên chìa khóa thép trong cùng một khoảng thời gian sẽ tăng”. Nhóm học sinh tiến hành thực nghiệm lần lượt như sau:\n- Cân để xác định khối lượng ban đầu của chìa khóa (35,2 gam) và đồng xu (10,3 gam).\n- Nối chìa khóa với điện cực âm và đồng xu với điện cực dương của nguồn điện một chiều, rồi nhúng trong dung dịch điện phân.\n- Điện phân ở hiệu điện thế phù hợp; cường độ dòng điện ban đầu là 2A.\n- Sau mỗi khoảng thời gian x phút điện phân: làm khô, rồi cân để xác định lại khối lượng của chìa khóa; điều chỉnh cường độ dòng điện tăng thêm 0,5A rồi tiếp tục điện phân. Kết quả thực nghiệm của nhóm học sinh ghi lại trong bảng sau:\nThời điểm Ban đầu x phút điện phân 2x phút điện phân 3x phút điện phân\nKhối lượng chìa khoá 35,2 gam 35,6 gam 36,1 gam m gam Giả sử toàn bộ đồng sinh ra bám hết lên chìa khoá. Số mol electron mà nguyên tử hoặc ion đã cho hoặc nhận tính bằng công thức n = I .F t ; I là cường độ dòng điện (ampe), t là thời gian (giây), F = 96500 C/mol.",
+    "stem": "Một nhóm học sinh muốn sử dụng phương pháp điện phân để mạ đồng (copper) cho chiếc chìa khóa làm bằng thép (hợp kim Fe - C). Nhóm học sinh đã lấy một đồng xu bằng hợp kim Cu - Zn chứa khoảng 95% đồng về khối lượng; chuẩn bị dung dịch điện phân là 300mL dung dịch copper (II) sulfate 0,5M. Nhóm học sinh đưa ra dự đoán: “Khi tăng cường độ dòng điện, lượng đồng bám lên chìa khóa thép trong cùng một khoảng thời gian sẽ tăng”. Nhóm học sinh tiến hành thực nghiệm lần lượt như sau:\n- Cân để xác định khối lượng ban đầu của chìa khóa (35,2 gam) và đồng xu (10,³ gam).\n- Nối chìa khóa với điện cực âm và đồng xu với điện cực dương của nguồn điện một chiều, rồi nhúng trong dung dịch điện phân.\n- Điện phân ở hiệu điện thế phù hợp; cường độ dòng điện ban đầu là 2A.\n- Sau mỗi khoảng thời gian x phút điện phân: làm khô, rồi cân để xác định lại khối lượng của chìa khóa; điều chỉnh cường độ dòng điện tăng thêm 0,5A rồi tiếp tục điện phân. Kết quả thực nghiệm của nhóm học sinh ghi lại trong bảng sau:\nThời điểm Ban đầu x phút điện phân 2x phút điện phân 3x phút điện phân\nKhối lượng chìa khoá 35,2 gam 35,6 gam 36,1 gam m gam Giả sử toàn bộ đồng sinh ra bám hết lên chìa khoá. Số mol electron mà nguyên tử hoặc ion đã cho hoặc nhận tính bằng công thức n = I .F t ; I là cường độ dòng điện (ampe), t là thời gian (giây), F = 96500 C/mol.",
     "statements": [
       {
         "label": "a",

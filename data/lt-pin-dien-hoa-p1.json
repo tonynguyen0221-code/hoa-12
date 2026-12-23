@@ -1468,7 +1468,7 @@
     "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
     "stem": "Điện lượng (q) của pin điện liên hệ với số mol electron trao đổi giữa hai điện cực (ne) hoặc thời gian (t, giây) pin hoạt động theo biểu thức sau:\nq ( C ) = n e ( m o l ) F = I ( A ) t ( s ) Với F là hằng số Faraday, F = 96485 C mol-1; I là cường độ dòng điện của pin. Người ta lập một pin Galvani gồm:\nNửa pin 1: Thanh Zn có khối lượng 200 gam nhúng vào 1,00 L dung dịch Zn(NO₃)₂ 1M Nửa pin 2: Thanh Cu có khối lượng 100 gam nhúng và 1,00 L dung dịch Cu(NO₃)₂ 1M. Hai thanh kim loại được nối với vật tiêu thụ điện và hai dung dịch nối với nhau bằng cầu muối (chứa KCl nhão). Pin trên sản sinh dòng điện có cường độ ổn định là I = 0,05A. Xác định thời gian (theo giờ) pin đó hoạt động. Biết rằng pin chỉ dừng hoạt động khi một trong các chất tham gia phản ứng hết. (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
     "options": [
-      "A. 1072.",
+      "A. 10⁷².",
       "B. 1675.",
       "C. 3299.",
       "D. 2912."
@@ -1477,7 +1477,7 @@
     "hints": [
       "Chất tham gia là Zn (200/65,38 ≈ 3,06 mol) và Cu²⁺ (1,00 mol) ⇒ Cu²⁺ hết trước!"
     ],
-    "solution": "Phản ứng: Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu. Ta có n<sub>Zn</sub> ≈ 3,06 mol > n<sub>Cu²⁺</sub> = 1,00 mol ⇒ Cu<sup>2+</sup> hết trước.<br>n<sub>e</sub> = 2 × 1,00 = 2,00 mol ⇒ t = (2 × 96485) / (0,05 × 3600) ≈ <b>1072 giờ</b> → chọn <b>A</b>."
+    "solution": "Phản ứng: Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu. Ta có n<sub>Zn</sub> ≈ 3,06 mol > n<sub>Cu²⁺</sub> = 1,00 mol ⇒ Cu<sup>2+</sup> hết trước.<br>n<sub>e</sub> = 2 × 1,00 = 2,00 mol ⇒ t = (2 × 96485) / (0,05 × 3600) ≈ <b>10⁷² giờ</b> → chọn <b>A</b>."
   },
   {
     "id": "pin1_q80",

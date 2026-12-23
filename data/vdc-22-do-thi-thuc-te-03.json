@@ -134,7 +134,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Đồ thị – Thực tế Phần 3 (Câu 10)",
-    "stem": "Theo quy chuẩn chất lượng nước mặt quốc gia (QCVN 08-MT:2015/BTNMT), nồng độ giới hạn của ion PO₄³⁻ (tính theo P) được chia theo phân hạng chất lượng nước như sau:\nHạng chất lượng nước A1 A2 B1 B2 Nồng độ giới hạn của ion PO₄³⁻ (tính theo P) (mg/lít) 0 - 0,1 0,1 - 0,2 0,2 - 0,3 0,3 - 0,5 Khi đánh giá chất lượng nước ở kênh An Kim Hải (cửa xả Hạ Đoạn) thành phố Hải Phòng (mùa khô năm 2021), các kĩ sư nhà máy nước đã xác định được trong 4,0 lít nước bề mặt có chứa 3,5.10-3 gam ion PO₄³⁻. Nếu đánh giá chất lượng nước dựa vào nồng độ ion PO₄³⁻ (giả sử các chất khác trong nước không chứa P), loại nước trên được xếp vào hạng nào?",
+    "stem": "Theo quy chuẩn chất lượng nước mặt quốc gia (QCVN 08-MT:2015/BTNMT), nồng độ giới hạn của ion PO₄³⁻ (tính theo P) được chia theo phân hạng chất lượng nước như sau:\nHạng chất lượng nước A1 A2 B1 B2 Nồng độ giới hạn của ion PO₄³⁻ (tính theo P) (mg/lít) 0 - 0,1 0,1 - 0,2 0,2 - 0,3 0,3 - 0,5 Khi đánh giá chất lượng nước ở kênh An Kim Hải (cửa xả Hạ Đoạn) thành phố Hải Phòng (mùa khô năm 2021), các kĩ sư nhà máy nước đã xác định được trong 4,0 lít nước bề mặt có chứa 3,5·10⁻³ gam ion PO₄³⁻. Nếu đánh giá chất lượng nước dựa vào nồng độ ion PO₄³⁻ (giả sử các chất khác trong nước không chứa P), loại nước trên được xếp vào hạng nào?",
     "options": [
       "A1.",
       "B2.",
@@ -185,7 +185,7 @@
     ],
     "answer": "C",
     "hints": [
-      "1 m3 = 1000 L; n(H⁺) = 1000 × 10^(−4) = 0,1 mol ⇒ n(CaO) = 0,05 mol."
+      "1 m3 = 10⁰⁰ L; n(H⁺) = 10⁰⁰ × 10^(−4) = 0,1 mol ⇒ n(CaO) = 0,05 mol."
     ],
     "solution": "<p>n<sub>H<sup>+</sup></sub> = 1 000 × 10<sup>−4</sup> = 0,1 mol ⇒ n<sub>CaO</sub> = 0,05 mol ⇒ m<sub>CaO</sub> = 0,05 × 56 = <b>2,80 gam</b>. Chọn <b>C</b>.</p>"
   },

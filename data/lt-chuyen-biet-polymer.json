@@ -1432,7 +1432,7 @@
     "hints": [
       "Cắt liên kết ester thu được glutaric acid HOOC–(CH₂)₃–COOH (M = 132) và neopentyl glycol HOCH₂–C(CH₃)₂–CH₂OH (M = 104)."
     ],
-    "solution": "Hai monomer là HOOC–(CH<sub>2</sub>)<sub>3</sub>–COOH (M = 132) và HOCH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>OH (M = 104).<br>M<sub>mắt xích X</sub> = 132 + 104 − 2×18 = 200.<br>m<sub>monomer lớn hơn</sub> = 1000 × (132 / 200) / 0,80 = <b>825</b> kg.",
+    "solution": "Hai monomer là HOOC–(CH<sub>2</sub>)<sub>3</sub>–COOH (M = 132) và HOCH<sub>2</sub>–C(CH<sub>3</sub>)<sub>2</sub>–CH<sub>2</sub>OH (M = 104).<br>M<sub>mắt xích X</sub> = 132 + 104 − 2×18 = 200.<br>m<sub>monomer lớn hơn</sub> = 10⁰⁰ × (132 / 200) / 0,80 = <b>825</b> kg.",
     "image": "images/poly_q62.webp"
   },
   {
@@ -1449,9 +1449,9 @@
     "unit": "kg",
     "traps": [],
     "hints": [
-      "m = 1000 × (108 / 238) / 0,76."
+      "m = 10⁰⁰ × (108 / 238) / 0,76."
     ],
-    "solution": "M(m-phenylenediamine) = 108; M(mắt xích Nomex) = 238.<br>m = 1000 × (108 / 238) / 0,76 = 597,08 kg → <b>597</b> kg.",
+    "solution": "M(m-phenylenediamine) = 108; M(mắt xích Nomex) = 238.<br>m = 10⁰⁰ × (108 / 238) / 0,76 = 597,08 kg → <b>597</b> kg.",
     "image": "images/poly_q63.webp"
   },
   {
@@ -1480,7 +1480,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Polymer",
-    "stem": "Một loại keo được sử dụng trong quá trình tạo gỗ công nghiệp là keo dán poly (urea-formaldehyde) được sản xuất từ urea và formaldehyde; phần dư formaldehyde trong quá trình sản xuất keo là một hoá chất độc hại đối với sức khoẻ con người. Tại các nước phát triển dư lượng formaldehyde được kiểm soát rất nghiêm ngặt. Một doanh nghiệp ở nước ta đã sử dụng 6,48.10-5 gam keo dán poly (urea-formaldehyde) để tạo 300 kg gỗ (Khối lượng riêng của loại gỗ này là 800 kg/m³) và lô gỗ này đã đủ điều kiện để xuất khẩu sang các nước phát triển do dư lượng formaldehyde đạt mức cho phép (·). Tính lượng formaldehyde (μg) cần để tạo ra lượng keo dán 1m³ gỗ trên. (Kết quả làm tròn đến hàng đơn vị) Biết: Quá trình sản xuất keo dán trên theo phương trình hóa học sau có hiệu suất đạt 90% (tính theo formaldehyde), bỏ qua khối lượng các tạp chất trong keo. n(NH₂)₂CO + nHCHO (t°, p) → (-NH-CO-NH-CH₂-)n + nH₂O (·) Các nước phát triển quy định tiêu chuẩn dư lượng formaldehyde trong gỗ công nghiệp là 120 μg/m³.",
+    "stem": "Một loại keo được sử dụng trong quá trình tạo gỗ công nghiệp là keo dán poly (urea-formaldehyde) được sản xuất từ urea và formaldehyde; phần dư formaldehyde trong quá trình sản xuất keo là một hoá chất độc hại đối với sức khoẻ con người. Tại các nước phát triển dư lượng formaldehyde được kiểm soát rất nghiêm ngặt. Một doanh nghiệp ở nước ta đã sử dụng 6,48·10⁻⁵ gam keo dán poly (urea-formaldehyde) để tạo 300 kg gỗ (Khối lượng riêng của loại gỗ này là 800 kg/m³) và lô gỗ này đã đủ điều kiện để xuất khẩu sang các nước phát triển do dư lượng formaldehyde đạt mức cho phép (·). Tính lượng formaldehyde (μg) cần để tạo ra lượng keo dán 1m³ gỗ trên. (Kết quả làm tròn đến hàng đơn vị) Biết: Quá trình sản xuất keo dán trên theo phương trình hóa học sau có hiệu suất đạt 90% (tính theo formaldehyde), bỏ qua khối lượng các tạp chất trong keo. n(NH₂)₂CO + nHCHO (t°, p) → (-NH-CO-NH-CH₂-)n + nH₂O (·) Các nước phát triển quy định tiêu chuẩn dư lượng formaldehyde trong gỗ công nghiệp là 120 μg/m³.",
     "answer": "80",
     "tolerance": 0,
     "unit": "μg",
@@ -1516,7 +1516,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "68 Câu Lý Thuyết Chuyên Biệt Polymer",
-    "stem": "Trong công nghiệp hiện nay, để hạn chế chất thải ra môi trường và làm tăng hiệu suất của quá trình sản xuất PVC từ ethylene, người ta thực hiện quy trình sản xuất khép kín ứng với các phản ứng (1), (2), (3), (4) theo sơ đồ sau: Cho các phát biểu sau:\n(1) Phản ứng (1) thuộc loại phản ứng cộng, phản ứng (2) thuộc loại phản ứng tách, phản ứng (4) thuộc loại phản ứng trùng hợp.\n(2) Phản ứng (3) giúp tăng hiệu quả sản xuất và hạn chế gây ô nhiễm môi trường.\n(3) PVC thuộc loại polymer nhiệt rắn, bị phân hủy khi đun nóng.\n(4) từ ethylene điều chế được PE bằng phản ứng trùng hợp và PVC theo sơ đồ trên. PE, PVC thuộc loại nhựa tái chế.\n(5) Để sản xuất 1,0 tấn PVC theo sơ đồ trên với hiệu suất của phản ứng (1), (2), (4) lần lượt là 90%, 85%, 95% thì cần 618,44 kg ethylene.\n(6) Chlorinated poly (vinyl chloride) (CPVC) có tính năng tương tự PVC nhưng khả năng chịu nhiệt, chống cháy và chịu được áp suất cao hơn với PVC. Người ta điều chế CPVC bằng cách cho khí chlorine đi vào dung dịch PVC trong dung môi tetrachloroethane ở 50°C – 100°C. Từ 10,0 tấn PVC thu được 12,78 tấn CPVC chứa 68,62% chlorine theo khối lượng. Biết hiệu suất phản ứng đạt 95% (Kết quả làm tròn đến hàng phần trăm). Liệt kê theo thứ tự tăng dần các phát biểu đúng?",
+    "stem": "Trong công nghiệp hiện nay, để hạn chế chất thải ra môi trường và làm tăng hiệu suất của quá trình sản xuất PVC từ ethylene, người ta thực hiện quy trình sản xuất khép kín ứng với các phản ứng (1), (2), (3), (4) theo sơ đồ sau: Cho các phát biểu sau:\n(1) Phản ứng (1) thuộc loại phản ứng cộng, phản ứng (2) thuộc loại phản ứng tách, phản ứng (4) thuộc loại phản ứng trùng hợp.\n(2) Phản ứng (3) giúp tăng hiệu quả sản xuất và hạn chế gây ô nhiễm môi trường.\n(3) PVC thuộc loại polymer nhiệt rắn, bị phân hủy khi đun nóng.\n(4) từ ethylene điều chế được PE bằng phản ứng trùng hợp và PVC theo sơ đồ trên. PE, PVC thuộc loại nhựa tái chế.\n(5) Để sản xuất 1,0 tấn PVC theo sơ đồ trên với hiệu suất của phản ứng (1), (2), (4) lần lượt là 90%, 85%, 95% thì cần 618,44 kg ethylene.\n(6) Chlorinated poly (vinyl chloride) (CPVC) có tính năng tương tự PVC nhưng khả năng chịu nhiệt, chống cháy và chịu được áp suất cao hơn với PVC. Người ta điều chế CPVC bằng cách cho khí chlorine đi vào dung dịch PVC trong dung môi tetrachloroethane ở 50°C – 100°C. Từ 10,⁰ tấn PVC thu được 12,78 tấn CPVC chứa 68,62% chlorine theo khối lượng. Biết hiệu suất phản ứng đạt 95% (Kết quả làm tròn đến hàng phần trăm). Liệt kê theo thứ tự tăng dần các phát biểu đúng?",
     "answer": "1246",
     "tolerance": 0,
     "unit": "",
@@ -1524,7 +1524,7 @@
     "hints": [
       "(3) sai vì PVC là polymer nhiệt dẻo; (5) tính ra 616,44 kg ≠ 618,44 kg; kiểm tra (6) bằng cách đặt thế k nguyên tử Cl."
     ],
-    "solution": "(1), (2), (4) đúng; (3) sai (PVC là polymer nhiệt dẻo).<br>(5) Sai: m<sub>C₂H₄</sub> = 1000 × (28 / 62,5) / (0,90 × 0,85 × 0,95) = <b>616,44 kg</b> ≠ 618,44 kg.<br>(6) Đúng: 10 tấn PVC có n = 160 kmol; đặt thế x mol Cl/mắt xích ở H = 95%: m<sub>CPVC</sub> = 10 + 160×0,95×x×34,5×10<sup>−3</sup> và %Cl = (160×35,5 + 160×0,95×x×35,5) / (m<sub>CPVC</sub>×1000) = 0,6862 ⇒ x ≈ 0,53 ⇒ m<sub>CPVC</sub> = <b>12,78 tấn</b>.<br>Các phát biểu đúng: <b>1246</b>.",
+    "solution": "(1), (2), (4) đúng; (3) sai (PVC là polymer nhiệt dẻo).<br>(5) Sai: m<sub>C₂H₄</sub> = 10⁰⁰ × (28 / 62,5) / (0,90 × 0,85 × 0,95) = <b>616,44 kg</b> ≠ 618,44 kg.<br>(6) Đúng: 10 tấn PVC có n = 160 kmol; đặt thế x mol Cl/mắt xích ở H = 95%: m<sub>CPVC</sub> = 10 + 160×0,95×x×34,5×10<sup>−3</sup> và %Cl = (160×35,5 + 160×0,95×x×35,5) / (m<sub>CPVC</sub>×10⁰⁰) = 0,6862 ⇒ x ≈ 0,53 ⇒ m<sub>CPVC</sub> = <b>12,78 tấn</b>.<br>Các phát biểu đúng: <b>1246</b>.",
     "image": "images/poly_q67.webp"
   },
   {

@@ -314,14 +314,14 @@
     "type": "sa",
     "grade": "12",
     "chapter": "Chương 4: Polymer",
-    "stem": "Một số loại túi nylon có chứa chất phụ gia để đẩy nhanh quá trình phân hủy polymer thành các đoạn mạch ngắn. Một túi nylon chứa 0,28 gam polyethylene phân cắt thành k.1018 đoạn mạch ngắn, mỗi đoạn chứa trung bình 1000 mắt xích. Giá trị của k là bao nhiêu? (làm tròn kết quả đến số nguyên)",
+    "stem": "Một số loại túi nylon có chứa chất phụ gia để đẩy nhanh quá trình phân hủy polymer thành các đoạn mạch ngắn. Một túi nylon chứa 0,28 gam polyethylene phân cắt thành k.10¹⁸ đoạn mạch ngắn, mỗi đoạn chứa trung bình 10⁰⁰ mắt xích. Giá trị của k là bao nhiêu? (làm tròn kết quả đến số nguyên)",
     "answer": "6",
     "tolerance": 0,
     "unit": "",
     "hints": [
       "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
     ],
-    "solution": "n<sub>mắt xích</sub> = 0,28/28 = 0,01 mol ⇒ số đoạn mạch = (0,01/1000) × 6,022×10<sup>23</sup> ≈ 6,02×10<sup>18</sup> ⇒ k = <b>6</b>.",
+    "solution": "n<sub>mắt xích</sub> = 0,28/28 = 0,01 mol ⇒ số đoạn mạch = (0,01/10⁰⁰) × 6,022×10<sup>23</sup> ≈ 6,02×10<sup>18</sup> ⇒ k = <b>6</b>.",
     "traps": [
       "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
     ],

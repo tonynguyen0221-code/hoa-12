@@ -178,7 +178,7 @@
     "hints": [
       "Tỉ lệ 2 NH₃ → 1 (NH₄)₂SO₄; chia cho hiệu suất tổng 0,95 × 0,93."
     ],
-    "solution": "<p>n<sub>(NH₄)₂SO₄</sub> = 7 × 10<sup>6</sup> / 132 = 53 030,30 mol.</p><p>Hiệu suất chung H = 0,95 × 0,93 = 0,8835.</p><p>n<sub>NH₃ cần</sub> = 2 × 53 030,30 / 0,8835 = 120 045,96 mol.</p><p>V<sub>NH₃</sub> = 120 045,96 × 24,79 / 1000 = 2975,94 m<sup>3</sup> ≈ <b>2976 m<sup>3</sup></b>.</p><p><b>Đáp số: 2976</b></p>"
+    "solution": "<p>n<sub>(NH₄)₂SO₄</sub> = 7 × 10<sup>6</sup> / 132 = 53 030,30 mol.</p><p>Hiệu suất chung H = 0,95 × 0,93 = 0,8835.</p><p>n<sub>NH₃ cần</sub> = 2 × 53 030,30 / 0,8835 = 120 045,96 mol.</p><p>V<sub>NH₃</sub> = 120 045,96 × 24,79 / 10⁰⁰ = 2975,94 m<sup>3</sup> ≈ <b>2976 m<sup>3</sup></b>.</p><p><b>Đáp số: 2976</b></p>"
   },
   {
     "id": "vc10_q11",
@@ -286,7 +286,7 @@
     "hints": [
       "Tính n(NH₄⁺) trong 500 000 L nước, sau đó tính lần lượt O₂ và N₂ theo hiệu suất từng giai đoạn."
     ],
-    "solution": "<p>m<sub>NH₄⁺</sub> = 500 000 L × 56 mg/L = 28 000 g = 28 kg ⇒ n<sub>NH₄⁺</sub> = 28 000 / 18 = 1 555,56 mol.</p><p>Bước 1 (H = 95%): n<sub>NH₄⁺ phản ứng</sub> = 1 555,56 × 0,95 = 1 477,78 mol.</p><p>Lượng O<sub>2</sub> tối thiểu cho bước 1: n<sub>O₂</sub> = 2 × 1 477,78 = 2 955,56 mol ⇒ a = 2 955,56 × 32 / 1000 = 94,58 kg (hoặc nếu tính O<sub>2</sub> theo toàn bộ NH<sub>4</sub><sup>+</sup> ban đầu: 99,56 kg; lưu ý theo công thức chuẩn bộ đề: n<sub>O₂</sub> = 2 × n<sub>NH₄⁺ ban đầu</sub> = 3111,11 mol ⇒ a = 99,56 kg).</p><p>Bước 2 (H = 90%): n<sub>N₂</sub> = (1/2) × 1 477,78 × 0,90 = 665,0 mol ⇒ b = 665,0 × 28 / 1000 = 18,62 kg.</p><p>a + b = 99,56 + 18,62 = 118,18 ≈ <b>118</b>.</p><p><b>Đáp số: 118</b></p>"
+    "solution": "<p>m<sub>NH₄⁺</sub> = 500 000 L × 56 mg/L = 28 000 g = 28 kg ⇒ n<sub>NH₄⁺</sub> = 28 000 / 18 = 1 555,56 mol.</p><p>Bước 1 (H = 95%): n<sub>NH₄⁺ phản ứng</sub> = 1 555,56 × 0,95 = 1 477,78 mol.</p><p>Lượng O<sub>2</sub> tối thiểu cho bước 1: n<sub>O₂</sub> = 2 × 1 477,78 = 2 955,56 mol ⇒ a = 2 955,56 × 32 / 10⁰⁰ = 94,58 kg (hoặc nếu tính O<sub>2</sub> theo toàn bộ NH<sub>4</sub><sup>+</sup> ban đầu: 99,56 kg; lưu ý theo công thức chuẩn bộ đề: n<sub>O₂</sub> = 2 × n<sub>NH₄⁺ ban đầu</sub> = 3111,11 mol ⇒ a = 99,56 kg).</p><p>Bước 2 (H = 90%): n<sub>N₂</sub> = (1/2) × 1 477,78 × 0,90 = 665,0 mol ⇒ b = 665,0 × 28 / 10⁰⁰ = 18,62 kg.</p><p>a + b = 99,56 + 18,62 = 118,18 ≈ <b>118</b>.</p><p><b>Đáp số: 118</b></p>"
   },
   {
     "id": "vc10_q19",
@@ -314,7 +314,7 @@
     "level": "Vận dụng",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Vôi sống có nhiều ứng dụng như: sản xuất vật liệu xây dựng, vật liệu chịu nhiệt, khử chua đất trồng, tẩy uế, sát trùng, xử lí nước thải,. Hiện nay, nhiều lò nung vôi thủ công hoạt động tự phát, gây ảnh hưởng xấu đến môi trường xung quanh. Ở các lò nung vôi công nghiệp, quá trình kiểm soát phát thải ô nhiễm được thực hiện chặt chẽ hơn. Xét một lò nung với công nghiệp sử dụng than đá làm nhiên liệu. Giả thiết:\n- Đá vôi chỉ chứa CaCO₃ và để phân hủy 1 kg đá vôi cần cung cấp một nhiệt lượng là 1800 kJ.\n- Đốt cháy 1 kg than đá giải phóng ra một nhiệt lượng là 27000 kJ và có 50% lượng nhiệt này được hấp thụ ở quá trình phân hủy đá vôi.\n- Than đá chứa 1% sulfur (ở dạng vô cơ và hữu cơ như FeS₂, CaSO₄, CxHySH,.) về khối lượng, 80% lượng sulfur bị đốt cháy tạo thành SO₂ và 1,6% lượng SO₂ sinh ra phát thải vào khí quyển.\n- Công suất của lò nung vôi là 420 tấn vôi sống/ngày. Cho các phát biểu sau\n(1) Phản ứng nhiệt phân đá vôi là phản ứng tỏa nhiệt.\n(2) Khối lượng đá vôi mà lò nung vôi trên sử dụng mỗi ngày là 750 tấn.\n(3) Khối lượng than đá mà lò nung vôi trên đã sử dụng mỗi ngày là 100 tấn.\n(4) Giả thiết toàn bộ lượng SO₂ phát ra từ lò nung vôi trên trong 30 ngày chuyển hết thành sufuric acid trong nước mưa với nồng độ H₂SO₄ là 2.10-5M. Khi toàn bộ lượng nước mưa này rơi trên một vùng đất rộng 40 km² thì tạo ra một cơn mưa acid với lượng mưa trung bình là 15 mm. Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "stem": "Vôi sống có nhiều ứng dụng như: sản xuất vật liệu xây dựng, vật liệu chịu nhiệt, khử chua đất trồng, tẩy uế, sát trùng, xử lí nước thải,. Hiện nay, nhiều lò nung vôi thủ công hoạt động tự phát, gây ảnh hưởng xấu đến môi trường xung quanh. Ở các lò nung vôi công nghiệp, quá trình kiểm soát phát thải ô nhiễm được thực hiện chặt chẽ hơn. Xét một lò nung với công nghiệp sử dụng than đá làm nhiên liệu. Giả thiết:\n- Đá vôi chỉ chứa CaCO₃ và để phân hủy 1 kg đá vôi cần cung cấp một nhiệt lượng là 1800 kJ.\n- Đốt cháy 1 kg than đá giải phóng ra một nhiệt lượng là 27000 kJ và có 50% lượng nhiệt này được hấp thụ ở quá trình phân hủy đá vôi.\n- Than đá chứa 1% sulfur (ở dạng vô cơ và hữu cơ như FeS₂, CaSO₄, CxHySH,.) về khối lượng, 80% lượng sulfur bị đốt cháy tạo thành SO₂ và 1,6% lượng SO₂ sinh ra phát thải vào khí quyển.\n- Công suất của lò nung vôi là 420 tấn vôi sống/ngày. Cho các phát biểu sau\n(1) Phản ứng nhiệt phân đá vôi là phản ứng tỏa nhiệt.\n(2) Khối lượng đá vôi mà lò nung vôi trên sử dụng mỗi ngày là 750 tấn.\n(3) Khối lượng than đá mà lò nung vôi trên đã sử dụng mỗi ngày là 100 tấn.\n(4) Giả thiết toàn bộ lượng SO₂ phát ra từ lò nung vôi trên trong 30 ngày chuyển hết thành sufuric acid trong nước mưa với nồng độ H₂SO₄ là 2·10⁻⁵M. Khi toàn bộ lượng nước mưa này rơi trên một vùng đất rộng 40 km² thì tạo ra một cơn mưa acid với lượng mưa trung bình là 15 mm. Liệt kê các phát biểu đúng theo thứ tự tăng dần.",
     "answer": "85",
     "tolerance": 0,
     "unit": "tấn",
@@ -650,7 +650,7 @@
     "hints": [
       "Mg bị ăn mòn 98%, mỗi mol Mg nhường 2 mol electron; chia t (giây) cho 86 400 để ra ngày."
     ],
-    "solution": "<p>Lượng Mg bị oxi hóa (98%): m<sub>Mg</sub> = 293 × 0,98 = 287,14 g ⇒ n<sub>Mg</sub> = 287,14 / 24 = 11,9642 mol.</p><p>n<sub>e</sub> = 2 × n<sub>Mg</sub> = 23,9283 mol.</p><p>t = (n<sub>e</sub> × F) / I = (23,9283 × 96 500) / 0,025 = 92 363 366,7 s.</p><p>Đổi sang ngày (1 ngày = 86 400 s): 92 363 366,7 / 86 400 = 1069,02 ≈ <b>1069 ngày</b>.</p><p><b>Đáp số: 1069</b></p>"
+    "solution": "<p>Lượng Mg bị oxi hóa (98%): m<sub>Mg</sub> = 293 × 0,98 = 287,14 g ⇒ n<sub>Mg</sub> = 287,14 / 24 = 11,9642 mol.</p><p>n<sub>e</sub> = 2 × n<sub>Mg</sub> = 23,9283 mol.</p><p>t = (n<sub>e</sub> × F) / I = (23,9283 × 96 500) / 0,025 = 92 363 366,7 s.</p><p>Đổi sang ngày (1 ngày = 86 400 s): 92 363 366,7 / 86 400 = 10⁶⁹,02 ≈ <b>10⁶⁹ ngày</b>.</p><p><b>Đáp số: 10⁶⁹</b></p>"
   },
   {
     "id": "vc10_q47",
@@ -774,7 +774,7 @@
     "unit": "mg/L",
     "traps": [],
     "hints": [
-      "1 km² = 10⁶ m²; lượng mưa 600 mm = 0,6 m; 1 m³ = 1000 L."
+      "1 km² = 10⁶ m²; lượng mưa 600 mm = 0,6 m; 1 m³ = 10⁰⁰ L."
     ],
     "solution": "<p>Thể tích nước mưa: V = (65 300 × 10<sup>6</sup> m<sup>2</sup>) × 0,6 m = 3,918 × 10<sup>10</sup> m<sup>3</sup> = 3,918 × 10<sup>13</sup> L.</p><p>m<sub>H₂SO₄</sub> = (96 000 / 64) × 98 = 147 000 tấn = 1,47 × 10<sup>14</sup> mg.</p><p>x = (1,47 × 10<sup>14</sup>) / (3,918 × 10<sup>13</sup>) = 3,7519 ≈ <b>3,75 mg/L</b>.</p><p><b>Đáp số: 3.75</b></p>"
   },
@@ -840,7 +840,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Trong một nghiên cứu nguồn gốc sự biến đổi hàm lượng khí CO₂ và động học quá trình thành tạo nhũ đá trong hệ thống hang động Vườn Quốc gia Phong Nha - Kẻ Bàng phục vụ phát triển du lịch bền vững đã xác định “mối liên hệ giữa sự hình thành thạch nhũ và nguồn gốc CO₂”, được tiến hành như sau:\n• Phân tích mối liên hệ giữa đồng vị δ¹³C thạch nhũ và mẫu đá gốc (là mẫu đá vôi nguyên thủy tại khu vực hang động, chưa bị hòa tan hay tác động bởi dòng nước hoặc sinh học).\n• Phân tích đồng vị δ¹³C là một phương pháp quan trọng trong địa hóa học và môi trường dùng để xác định nguồn gốc carbon trong các vật chất.\n+ Ý nghĩa giá trị đồng vị δ¹³C:\nNguồn Giá trị đồng vị δ¹³C (‰ VPDB) Carbon vô cơ (đá vôi, trầm tích biển) ~0% đến +2% Carbon hữu cơ (thực vật, CO₂ sinh học) -10% đến -30% CO₂ khí quyển khoảng -7% đến -8%\n+ Kết quả phân tích đồng vị δ¹³C của mẫu thạch nhũ và đá gốc (‰ VPDB) trong nghiên cứu:\nHang Thiên Đường Động Phong Nha Hang Tiên Sơn Mẫu thạch nhũ Cửa hang Giữa hang Cuối hang Mẫu đá gốc –0,47 –10,96 –9,94 Cho các phát biểu sau:\n(1) Phương trình Ca(HCO₃)₂ ⇌ CaCO₃ + CO₂ + H₂O có thể được sử dụng để giải thích vấn đề hình thành thạch nhũ trong hang động.\n(2) Tăng khí CO₂ do các hoạt động du lịch sẽ làm giảm khả năng kết tủa tạo thạch nhũ nên cần có biện pháp để phát triển du lịch bền vững tại Phong Nha - Kẻ Bàng.\n(3) Một giả thuyết phù hợp với mục tiêu của nghiên cứu trên là: “nếu môi trường hang động có nhiều nguồn làm tăng CO₂ sinh học (như hô hấp của thảm thực vật bề mặt và du khách tham quan) thì giá trị δ¹³C của thạch nhũ sẽ giảm xuống”.\n(4) Phân tích dữ liệu từ kết quả phân tích, cho thấy δ¹³C trong thạch nhũ có giá trị âm hơn rất nhiều với δ¹³C trong đá gốc, chứng minh rằng CO₂ từ môi trường sinh học không ảnh hưởng đến quá trình hình thành thạch nhũ. Liệt kê các phát biểu đúng theo thứ tự tăng dần.(Ví dụ: 123, 134, 23,…)",
+    "stem": "Trong một nghiên cứu nguồn gốc sự biến đổi hàm lượng khí CO₂ và động học quá trình thành tạo nhũ đá trong hệ thống hang động Vườn Quốc gia Phong Nha - Kẻ Bàng phục vụ phát triển du lịch bền vững đã xác định “mối liên hệ giữa sự hình thành thạch nhũ và nguồn gốc CO₂”, được tiến hành như sau:\n• Phân tích mối liên hệ giữa đồng vị δ¹³C thạch nhũ và mẫu đá gốc (là mẫu đá vôi nguyên thủy tại khu vực hang động, chưa bị hòa tan hay tác động bởi dòng nước hoặc sinh học).\n• Phân tích đồng vị δ¹³C là một phương pháp quan trọng trong địa hóa học và môi trường dùng để xác định nguồn gốc carbon trong các vật chất.\n+ Ý nghĩa giá trị đồng vị δ¹³C:\nNguồn Giá trị đồng vị δ¹³C (‰ VPDB) Carbon vô cơ (đá vôi, trầm tích biển) ~0% đến +2% Carbon hữu cơ (thực vật, CO₂ sinh học) -10% đến -30% CO₂ khí quyển khoảng -7% đến -8%\n+ Kết quả phân tích đồng vị δ¹³C của mẫu thạch nhũ và đá gốc (‰ VPDB) trong nghiên cứu:\nHang Thiên Đường Động Phong Nha Hang Tiên Sơn Mẫu thạch nhũ Cửa hang Giữa hang Cuối hang Mẫu đá gốc –0,47 –10,⁹⁶ –9,94 Cho các phát biểu sau:\n(1) Phương trình Ca(HCO₃)₂ ⇌ CaCO₃ + CO₂ + H₂O có thể được sử dụng để giải thích vấn đề hình thành thạch nhũ trong hang động.\n(2) Tăng khí CO₂ do các hoạt động du lịch sẽ làm giảm khả năng kết tủa tạo thạch nhũ nên cần có biện pháp để phát triển du lịch bền vững tại Phong Nha - Kẻ Bàng.\n(3) Một giả thuyết phù hợp với mục tiêu của nghiên cứu trên là: “nếu môi trường hang động có nhiều nguồn làm tăng CO₂ sinh học (như hô hấp của thảm thực vật bề mặt và du khách tham quan) thì giá trị δ¹³C của thạch nhũ sẽ giảm xuống”.\n(4) Phân tích dữ liệu từ kết quả phân tích, cho thấy δ¹³C trong thạch nhũ có giá trị âm hơn rất nhiều với δ¹³C trong đá gốc, chứng minh rằng CO₂ từ môi trường sinh học không ảnh hưởng đến quá trình hình thành thạch nhũ. Liệt kê các phát biểu đúng theo thứ tự tăng dần.(Ví dụ: 123, 134, 23,…)",
     "answer": "123",
     "tolerance": 0,
     "unit": "",
@@ -894,7 +894,7 @@
     "level": "Cơ bản",
     "category": "calculation",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Độ cứng của nước cứng bị ảnh hưởng bởi nhiều yếu tố như thành phần các nguyên tố hòa tan trong nước, độ pH, nhiệt độ; do vậy, một thang đo rất khó mô tả chính xác độ cứng của nước. Phân tích một mẫu nước ngầm ở tỉnh Phú Thọ cho kết quả về nồng độ Ca²⁺, Mg²⁺ như sau:\nCation Ca²⁺ Mg²⁺ Nồng độ (mol/L) 3,0.10-3 1,2.10-4 Tính khối lượng sodium carbonate cần dùng để loại bỏ hoàn toàn Ca²⁺, Mg²⁺ trong 1m3 nước ngầm trên. (làm tròn đến hàng đơn vị)",
+    "stem": "Độ cứng của nước cứng bị ảnh hưởng bởi nhiều yếu tố như thành phần các nguyên tố hòa tan trong nước, độ pH, nhiệt độ; do vậy, một thang đo rất khó mô tả chính xác độ cứng của nước. Phân tích một mẫu nước ngầm ở tỉnh Phú Thọ cho kết quả về nồng độ Ca²⁺, Mg²⁺ như sau:\nCation Ca²⁺ Mg²⁺ Nồng độ (mol/L) 3,0·10⁻³ 1,2·10⁻⁴ Tính khối lượng sodium carbonate cần dùng để loại bỏ hoàn toàn Ca²⁺, Mg²⁺ trong 1m3 nước ngầm trên. (làm tròn đến hàng đơn vị)",
     "answer": "331",
     "tolerance": 0,
     "unit": "g",
@@ -902,7 +902,7 @@
     "hints": [
       "Mỗi mol Ca²⁺ hoặc Mg²⁺ cần 1 mol CO₃²⁻ để kết tủa hoàn toàn."
     ],
-    "solution": "<p>Trong 1 m<sup>3</sup> = 1000 L: tổng n(Ca<sup>2+</sup> + Mg<sup>2+</sup>) = 1000 × (3,0 × 10<sup>−3</sup> + 1,2 × 10<sup>−4</sup>) = 3,12 mol.</p><p>n<sub>Na₂CO₃</sub> = n<sub>CO₃ 2−</sub> = 3,12 mol ⇒ m<sub>Na₂CO₃</sub> = 3,12 × 106 = 330,72 ≈ <b>331 g</b>.</p><p><b>Đáp số: 331</b></p>"
+    "solution": "<p>Trong 1 m<sup>3</sup> = 10⁰⁰ L: tổng n(Ca<sup>2+</sup> + Mg<sup>2+</sup>) = 10⁰⁰ × (3,0 × 10<sup>−3</sup> + 1,2 × 10<sup>−4</sup>) = 3,12 mol.</p><p>n<sub>Na₂CO₃</sub> = n<sub>CO₃ 2−</sub> = 3,12 mol ⇒ m<sub>Na₂CO₃</sub> = 3,12 × 106 = 330,72 ≈ <b>331 g</b>.</p><p><b>Đáp số: 331</b></p>"
   },
   {
     "id": "vc10_q64",
@@ -967,7 +967,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "68 Câu Trả Lời Ngắn Hóa Vô Cơ — Số 10",
-    "stem": "Cho nhiệt độ nóng chảy của một số kim loại như sau:\nKim loại (1) Titannium (2) Vanadium (3) Manganese (4) Đồng\nNhiệt độ nóng chảy (oC) 1541 1917 1244 1084 Số thứ tự (số trong ngoặc đặt trước tên kim loại) của một kim loại thích hợp nhất để chế tạo hợp kim chịu nhiệt là bao nhiêu ?",
+    "stem": "Cho nhiệt độ nóng chảy của một số kim loại như sau:\nKim loại (1) Titannium (2) Vanadium (3) Manganese (4) Đồng\nNhiệt độ nóng chảy (°C) 1541 1917 1244 10⁸⁴ Số thứ tự (số trong ngoặc đặt trước tên kim loại) của một kim loại thích hợp nhất để chế tạo hợp kim chịu nhiệt là bao nhiêu ?",
     "answer": "2",
     "tolerance": 0,
     "unit": "",

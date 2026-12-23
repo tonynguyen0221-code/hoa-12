@@ -208,7 +208,7 @@
       "Anethole là chất lỏng nhẹ hơn nước, làm mất màu dung dịch nước bromine.",
       "Trong phân tử anethole có bốn liên kết π.",
       "Có thể tách anethole từ hỗn hợp với nước bằng phương pháp chiết ở điều kiện thường.",
-      "Phần trăm khối lượng carbon trong phân tử anethole là 10,81%."
+      "Phần trăm khối lượng carbon trong phân tử anethole là 10,⁸¹%."
     ],
     "answer": "D",
     "traps": [
@@ -217,7 +217,7 @@
     "hints": [
       "Công thức phân tử của anethole là CH<sub>3</sub>O–C<sub>6</sub>H<sub>4</sub>–CH=CH–CH<sub>3</sub> (C<sub>10</sub>H<sub>12</sub>O, M = 148)."
     ],
-    "solution": "<p>Anethole có CTPT C<sub>10</sub>H<sub>12</sub>O (M = 148):<br>• A đúng: D = 0,998 &lt; 1 g/cm³ và có liên kết đôi C=C ở nhánh nên làm mất màu nước Br<sub>2</sub>.<br>• B đúng: có 3 liên kết π trong vòng benzene + 1 liên kết π ở nhánh = 4 liên kết π.<br>• C đúng: không tan trong nước nên tách bằng phương pháp chiết.<br>• D <strong>sai</strong>: %m<sub>C</sub> = (120 / 148) × 100% = <strong>81,08%</strong> (còn 10,81% là %m<sub>O</sub>) → Chọn <strong>D</strong>.</p>"
+    "solution": "<p>Anethole có CTPT C<sub>10</sub>H<sub>12</sub>O (M = 148):<br>• A đúng: D = 0,998 &lt; 1 g/cm³ và có liên kết đôi C=C ở nhánh nên làm mất màu nước Br<sub>2</sub>.<br>• B đúng: có 3 liên kết π trong vòng benzene + 1 liên kết π ở nhánh = 4 liên kết π.<br>• C đúng: không tan trong nước nên tách bằng phương pháp chiết.<br>• D <strong>sai</strong>: %m<sub>C</sub> = (120 / 148) × 100% = <strong>81,08%</strong> (còn 10,⁸¹% là %m<sub>O</sub>) → Chọn <strong>D</strong>.</p>"
   },
   {
     "id": "vdc25_q10",
@@ -252,7 +252,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Tách & Tinh chế Hợp chất Hữu cơ (Câu 11)",
-    "stem": "<p>Biết độ tan trong nước của monosodium glutamate (mì chính hay bột ngọt) ở 60 °C là 112 g/100 g nước; ở 25 °C là 74 g/100 g nước. Có bao nhiêu gam monosodium glutamate kết tinh khi làm nguội 1000 g dung dịch monosodium glutamate bão hòa ở 60 °C xuống 25 °C? (giả thiết lượng nước bay hơi không đáng kể)</p>",
+    "stem": "<p>Biết độ tan trong nước của monosodium glutamate (mì chính hay bột ngọt) ở 60 °C là 112 g/100 g nước; ở 25 °C là 74 g/100 g nước. Có bao nhiêu gam monosodium glutamate kết tinh khi làm nguội 10⁰⁰ g dung dịch monosodium glutamate bão hòa ở 60 °C xuống 25 °C? (giả thiết lượng nước bay hơi không đáng kể)</p>",
     "options": [
       "38 gam.",
       "103,1 gam.",
@@ -265,9 +265,9 @@
     ],
     "hints": [
       "Cứ 212 g dung dịch bão hòa ở 60 °C làm nguội xuống 25 °C thì kết tinh 112 − 74 = 38 g.",
-      "Với 1000 g dung dịch: m<sub>kết tinh</sub> = 1000 × 38 / 212."
+      "Với 10⁰⁰ g dung dịch: m<sub>kết tinh</sub> = 10⁰⁰ × 38 / 212."
     ],
-    "solution": "<p>Ở 60 °C, 100 g H<sub>2</sub>O hòa tan tối đa 112 g chất tan tạo 212 g dung dịch bão hòa.<br>Khi hạ xuống 25 °C, 100 g H<sub>2</sub>O chỉ hòa tan tối đa 74 g ⇒ kết tinh 112 − 74 = 38 g.<br>Vậy với 1000 g dung dịch bão hòa ở 60 °C:<br>m<sub>kết tinh</sub> = 1000 × (38 / 212) ≈ <strong>179,24 gam</strong> → Chọn <strong>C</strong>.</p>"
+    "solution": "<p>Ở 60 °C, 100 g H<sub>2</sub>O hòa tan tối đa 112 g chất tan tạo 212 g dung dịch bão hòa.<br>Khi hạ xuống 25 °C, 100 g H<sub>2</sub>O chỉ hòa tan tối đa 74 g ⇒ kết tinh 112 − 74 = 38 g.<br>Vậy với 10⁰⁰ g dung dịch bão hòa ở 60 °C:<br>m<sub>kết tinh</sub> = 10⁰⁰ × (38 / 212) ≈ <strong>179,24 gam</strong> → Chọn <strong>C</strong>.</p>"
   },
   {
     "id": "vdc25_q12",

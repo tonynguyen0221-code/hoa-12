@@ -37,7 +37,7 @@
     ],
     "hints": [
       "Δ<sub>r</sub>H° = −985 − (−635 − 286) = −64 kJ/mol.",
-      "Q<sub>cần</sub> = 210 × 4,18 × 30 / 1000 = 26,334 kJ."
+      "Q<sub>cần</sub> = 210 × 4,18 × 30 / 10⁰⁰ = 26,334 kJ."
     ],
     "solution": "• Nhiệt lượng cần làm nóng cà phê: Q<sub>ích</sub> = 210 × 4,18 × (40 − 10) = 26 334 J = 26,334 kJ.<br>• Nhiệt lượng phản ứng phải tỏa ra (H = 80%): Q<sub>tỏa</sub> = 26,334 / 0,80 = 32,9175 kJ.<br>• Δ<sub>r</sub>H° = −985 − (−635 − 286) = −64 kJ/mol ⇒ n<sub>CaO</sub> = 32,9175 / 64 = 0,5143 mol.<br>• m<sub>CaO</sub> = 0,5143 × 56 = 28,80 ≈ <b>29 g</b>."
   },
@@ -71,7 +71,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Methane hydrate hay còn được gọi là methane clathrate, có công thức (CH₄)x(H₂O)y. Đây là hợp chất kết tinh, có khả năng cung cấp nhu cầu khi đốt có giá trị và được tìm thấy với trữ lượng lớn ở đây hồ Baikal, Nga. Đốt cháy hoàn toàn một mẫu methane hydrate đã nêu trong bình kín với lượng dư oxygen. Sau khi làm nguội thu được 27,9 gam nước và khi lắc với nước vôi dư, tạo ra 20 gam kết tủa CaCO₃. Cho các phát biểu sau:\n1. Methane hydrate thuộc nhóm carbohydrate. 2. Giá trị của tỉ lệ x: y trong mẫu methane hydrate đã nếu là xấp xỉ 0,17. 3. Với ước tính 6,67 × 1011 kg methane hydrate ở đáy hồ Baikal thì thể tích methane thu được nếu chúng thoát ra hết ở điều kiện chuẩn là khoảng 8 × 1013 m3. 4. Nếu mẫu methane hydrate trên có khối lượng mol là 956 g/mol và khối lượng riêng là 0,95 g/cm3 thì thể tích của khối tinh thể methane hydrate dưới đáy hồ Baikal là khoảng 2 × 1011 m3. Liệt kê phát biểu sai theo thứ tự tăng dần",
+    "stem": "Methane hydrate hay còn được gọi là methane clathrate, có công thức (CH₄)x(H₂O)y. Đây là hợp chất kết tinh, có khả năng cung cấp nhu cầu khi đốt có giá trị và được tìm thấy với trữ lượng lớn ở đây hồ Baikal, Nga. Đốt cháy hoàn toàn một mẫu methane hydrate đã nêu trong bình kín với lượng dư oxygen. Sau khi làm nguội thu được 27,9 gam nước và khi lắc với nước vôi dư, tạo ra 20 gam kết tủa CaCO₃. Cho các phát biểu sau:\n1. Methane hydrate thuộc nhóm carbohydrate. 2. Giá trị của tỉ lệ x: y trong mẫu methane hydrate đã nếu là xấp xỉ 0,17. 3. Với ước tính 6,67·10¹¹ kg methane hydrate ở đáy hồ Baikal thì thể tích methane thu được nếu chúng thoát ra hết ở điều kiện chuẩn là khoảng 8·10¹³ m3. 4. Nếu mẫu methane hydrate trên có khối lượng mol là 956 g/mol và khối lượng riêng là 0,95 g/cm3 thì thể tích của khối tinh thể methane hydrate dưới đáy hồ Baikal là khoảng 2·10¹¹ m3. Liệt kê phát biểu sai theo thứ tự tăng dần",
     "answer": "134",
     "tolerance": 0,
     "unit": "",
@@ -102,9 +102,9 @@
     ],
     "hints": [
       "ΔH<sub>hòa tan</sub> = +646 − 621 = +25 kJ/mol (thu nhiệt ⇒ nhiệt độ giảm).",
-      "ΔT = (n × 25 000) / (1056,56 × 4,184) = 4,00 °C."
+      "ΔT = (n × 25 000) / (10⁵⁶,56 × 4,184) = 4,00 °C."
     ],
-    "solution": "• ΔH<sub>hòa tan</sub> = +646 + (−621) = +25 kJ/mol &gt; 0 (quá trình thu nhiệt).<br>• n<sub>NH₄NO₃</sub> = 56,56 / 80 = 0,707 mol ⇒ Q<sub>thu</sub> = 0,707 × 25 000 = 17 675 J.<br>• m<sub>dd</sub> = 1000 + 56,56 = 1056,56 g ⇒ ΔT = 17 675 / (1056,56 × 4,184) = 4,00 °C.<br>• Nhiệt độ sau hòa tan: a = 25 − 4 = <b>21 °C</b>."
+    "solution": "• ΔH<sub>hòa tan</sub> = +646 + (−621) = +25 kJ/mol &gt; 0 (quá trình thu nhiệt).<br>• n<sub>NH₄NO₃</sub> = 56,56 / 80 = 0,707 mol ⇒ Q<sub>thu</sub> = 0,707 × 25 000 = 17 675 J.<br>• m<sub>dd</sub> = 10⁰⁰ + 56,56 = 10⁵⁶,56 g ⇒ ΔT = 17 675 / (10⁵⁶,56 × 4,184) = 4,00 °C.<br>• Nhiệt độ sau hòa tan: a = 25 − 4 = <b>21 °C</b>."
   },
   {
     "id": "vdc04_q6",
@@ -114,7 +114,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Một nhà máy nhiệt điện khí có sản lượng điện 106 kWh/ngày (1 kWh = 3600 kJ) sử dụng khí thiên nhiên hóa lỏng LNG làm nhiên liệu đã giảm được a% khí thải CO₂ so với nhà máy nhiệt điện than (sử dụng than đá làm nhiên liệu) có cùng sản lượng điện. Biết rằng:\n- Khí thiên nhiên hóa lỏng LNG chứa 95% CH₄ và 5% C₂H₆ về thể tích. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 mol CH₄ là 890 kJ; 1 mol C₂H₆ là 1560 kJ và có 64% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn LNG được chuyển hóa thành điện năng.\n- Than đá chứa 78% carbon về khối lượng, còn lại là các tạp chất không chứa carbon. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 tấn than đá là 3.107 kJ và chỉ có 50% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn than đá được chuyển hóa thành điện năng. Tính giá trị của a (làm tròn đến hàng đơn vị).",
+    "stem": "Một nhà máy nhiệt điện khí có sản lượng điện 10⁶ kWh/ngày (1 kWh = 3600 kJ) sử dụng khí thiên nhiên hóa lỏng LNG làm nhiên liệu đã giảm được a% khí thải CO₂ so với nhà máy nhiệt điện than (sử dụng than đá làm nhiên liệu) có cùng sản lượng điện. Biết rằng:\n- Khí thiên nhiên hóa lỏng LNG chứa 95% CH₄ và 5% C₂H₆ về thể tích. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 mol CH₄ là 890 kJ; 1 mol C₂H₆ là 1560 kJ và có 64% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn LNG được chuyển hóa thành điện năng.\n- Than đá chứa 78% carbon về khối lượng, còn lại là các tạp chất không chứa carbon. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 tấn than đá là 3.107 kJ và chỉ có 50% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn than đá được chuyển hóa thành điện năng. Tính giá trị của a (làm tròn đến hàng đơn vị).",
     "answer": "59",
     "tolerance": 1,
     "unit": "%",
@@ -144,9 +144,9 @@
     ],
     "hints": [
       "Δ<sub>r</sub>H° = −1366,8 kJ/mol; n<sub>ethanol pư</sub> = 5 × 0,60 = 3 mol.",
-      "t = (3 × 1366,8 × 1000) / (15 × 3600)."
+      "t = (3 × 1366,8·10⁰⁰) / (15 × 3600)."
     ],
-    "solution": "• Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−285,8) − (−277,6) = −1366,8 kJ/mol.<br>• n<sub>ethanol pư</sub> = (230 / 46) × 60% = 3,0 mol ⇒ A = 3,0 × 1366,8 × 1000 = 4 100 400 J.<br>• Tổng công suất P = 5 × 3 = 15 W ⇒ t = 4 100 400 / (15 × 3600) = 75,93 ≈ <b>76 giờ</b>."
+    "solution": "• Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−285,8) − (−277,6) = −1366,8 kJ/mol.<br>• n<sub>ethanol pư</sub> = (230 / 46) × 60% = 3,0 mol ⇒ A = 3,0 × 1366,8·10⁰⁰ = 4 100 400 J.<br>• Tổng công suất P = 5 × 3 = 15 W ⇒ t = 4 100 400 / (15 × 3600) = 75,93 ≈ <b>76 giờ</b>."
   },
   {
     "id": "vdc04_q8",
@@ -156,7 +156,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Một nhà máy nhiệt điện khí có sản lượng điện 106 kWh/ngày (1kWh = 3600 kJ) đã sử dụng khí thiên nhiên hóa lỏng LNG (chứa 96% CH₄, 4% C₂H₆ về thể tích) làm nhiên liệu. Các nhiên liệu bị đốt cháy hoàn toàn tạo ra sản phẩm khí (biết 64% nhiệt lượng tỏa ra của quá trình đốt cháy được chuyển hóa thành điện năng). Khối lượng khí CO₂ mà nhà máy này thải ra trong 1 ngày là m tấn (làm tròn kết quả đến hàng phần trăm). Biết nhiệt bay hơi của H₂O(l) ở 25°C và 1 bar là 44 kJ/mol; coi enthalpy của phản ứng không thay đổi theo nhiệt độ; CH₄ và C₂H₆ cháy theo các phương trình nhiệt hóa học CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l) ΔrH2 0 98 = -893 kJ C₂H₆(g) + 3,5O₂(g) → 2CO₂(g) + 3H₂O(l) ΔrH2 0 98 = -1560 kJ Giá trị của m là? Làm tròn kết quả đến hàng đơn vị.",
+    "stem": "Một nhà máy nhiệt điện khí có sản lượng điện 10⁶ kWh/ngày (1kWh = 3600 kJ) đã sử dụng khí thiên nhiên hóa lỏng LNG (chứa 96% CH₄, 4% C₂H₆ về thể tích) làm nhiên liệu. Các nhiên liệu bị đốt cháy hoàn toàn tạo ra sản phẩm khí (biết 64% nhiệt lượng tỏa ra của quá trình đốt cháy được chuyển hóa thành điện năng). Khối lượng khí CO₂ mà nhà máy này thải ra trong 1 ngày là m tấn (làm tròn kết quả đến hàng phần trăm). Biết nhiệt bay hơi của H₂O(l) ở 25°C và 1 bar là 44 kJ/mol; coi enthalpy của phản ứng không thay đổi theo nhiệt độ; CH₄ và C₂H₆ cháy theo các phương trình nhiệt hóa học CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(l) ΔᵣH°₂₉₈ = -893 kJ C₂H₆(g) + 3,5O₂(g) → 2CO₂(g) + 3H₂O(l) ΔᵣH°₂₉₈ = -1560 kJ Giá trị của m là? Làm tròn kết quả đến hàng đơn vị.",
     "answer": "310",
     "tolerance": 1,
     "unit": "tấn",
@@ -207,7 +207,7 @@
     ],
     "hints": [
       "Q = m·c·ΔT = 20 × 4,184 × 9,6 = 803,33 J.",
-      "a = Q / (n<sub>NaOH</sub> × 1000)."
+      "a = Q / (n<sub>NaOH</sub> × 10⁰⁰)."
     ],
     "solution": "• n<sub>NaOH</sub> = 0,750 / 40 = 0,01875 mol; ΔT = 34,6 − 25,0 = 9,6 °C.<br>• Nhiệt lượng nước thu vào: Q = 20,0 × 4,184 × 9,6 = 803,33 J = 0,80333 kJ.<br>• a = 0,80333 / 0,01875 = 42,84 ≈ <b>43 kJ/mol</b> (nếu tính theo m<sub>dd</sub> = 20,75 g thì a ≈ 44 kJ/mol)."
   },
