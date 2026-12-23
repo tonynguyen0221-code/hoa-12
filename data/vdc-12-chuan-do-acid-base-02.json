@@ -1,0 +1,176 @@
+{
+  "id": "vdc-12-chuan-do-acid-base-02",
+  "title": "VDC 12 — Chuẩn độ Acid – Base Số 02 (7 câu)",
+  "group": "Chuyên đề VDC",
+  "questions": [
+    {
+      "id": "vdc12_q1",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Chuẩn độ Acid–Base VDC Số 02",
+      "stem": "<p>Để xác định nồng độ của một dung dịch HCl, người ta tiến hành chuẩn độ bằng dung dịch NaOH 0,1 M. Để chuẩn độ 10 mL dung dịch HCl này cần 15 mL dung dịch NaOH. Nồng độ của dung dịch HCl trên bằng bao nhiêu M? <em>(Làm tròn kết quả đến hàng phần trăm)</em></p>",
+      "answer": "0,15",
+      "tolerance": 0.01,
+      "unit": "M",
+      "traps": [
+        "Lấy nhầm 10/15 thay vì 15/10"
+      ],
+      "hints": [
+        "C(HCl)·V(HCl) = C(NaOH)·V(NaOH)."
+      ],
+      "solution": "<p>Phản ứng chuẩn độ: HCl + NaOH → NaCl + H<sub>2</sub>O.<br>C<sub>M</sub>(HCl) = (15 × 0,1) / 10 = <strong>0,15 M</strong>.</p>"
+    },
+    {
+      "id": "vdc12_q2",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Chuẩn độ Acid–Base VDC Số 02",
+      "stem": "<p>Để xác định nồng độ của một dung dịch H<sub>2</sub>SO<sub>4</sub>, người ta tiến hành chuẩn độ bằng dung dịch KOH 0,2 M. Để chuẩn độ 10 mL dung dịch H<sub>2</sub>SO<sub>4</sub> này cần 10 mL dung dịch KOH. Nồng độ của dung dịch H<sub>2</sub>SO<sub>4</sub> trên bằng bao nhiêu M? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+      "answer": "0,1",
+      "tolerance": 0.01,
+      "unit": "M",
+      "traps": [
+        "Quên H₂SO₄ là acid 2 nấc (2H⁺) nên tính ra 0,2 M"
+      ],
+      "hints": [
+        "2·C(H₂SO₄)·V(H₂SO₄) = C(KOH)·V(KOH)."
+      ],
+      "solution": "<p>Phản ứng: H<sub>2</sub>SO<sub>4</sub> + 2KOH → K<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O.<br>2 × C<sub>M</sub>(H<sub>2</sub>SO<sub>4</sub>) × 10 = 0,2 × 10 ⇒ C<sub>M</sub>(H<sub>2</sub>SO<sub>4</sub>) = <strong>0,1 M</strong>.</p>"
+    },
+    {
+      "id": "vdc12_q3",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Chuẩn độ Acid–Base VDC Số 02",
+      "stem": "<p>Vỏ trứng có chứa calcium ở dạng CaCO<sub>3</sub>. Để xác định hàm lượng CaCO<sub>3</sub> trong vỏ trứng, người ta lấy 1,0 g vỏ trứng khô đã làm sạch, hòa tan hoàn toàn trong 50 mL dung dịch HCl 0,4 M. Lọc dung dịch sau phản ứng thu được 50 mL dung dịch A. Lấy 10 mL dung dịch A chuẩn độ với dung dịch NaOH 0,1 M thấy hết 5,6 mL. Phần trăm khối lượng CaCO<sub>3</sub> trong vỏ trứng là bao nhiêu %? <em>(Giả thiết các tạp chất khác không phản ứng với HCl; làm tròn đến hàng đơn vị)</em></p>",
+      "answer": "86",
+      "tolerance": 1,
+      "unit": "%",
+      "traps": [
+        "Quên nhân hệ số 50/10 = 5 khi tính lượng HCl dư trong 50 mL A",
+        "Quên chia 2 cho tỉ lệ 1CaCO₃ : 2HCl"
+      ],
+      "hints": [
+        "n(HCl dư trong 50 mL A) = 5 × n(NaOH).",
+        "n(CaCO₃) = [n(HCl ban đầu) − n(HCl dư)] / 2."
+      ],
+      "solution": "<p>n(HCl ban đầu) = 0,050 × 0,4 = 0,020 mol.<br>n(HCl dư trong 50 mL A) = 5 × (0,0056 × 0,1) = 0,0028 mol.<br>n(HCl phản ứng với CaCO<sub>3</sub>) = 0,020 − 0,0028 = 0,0172 mol.<br>⇒ n(CaCO<sub>3</sub>) = 0,0172 / 2 = 0,0086 mol ⇒ m(CaCO<sub>3</sub>) = 0,86 g.<br>%m(CaCO<sub>3</sub>) = (0,86 / 1,0) × 100% = <strong>86%</strong>.</p>"
+    },
+    {
+      "id": "vdc12_q4",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Chuẩn độ Acid–Base VDC Số 02",
+      "stem": "<p>NaOH khi để lâu ngày sẽ hấp thụ hơi nước và khí carbonic, chuyển hóa một phần thành Na<sub>2</sub>CO<sub>3</sub>. Lấy một mẫu NaOH đó đem làm khô thu được chất rắn X. Cân 1,0 g mẫu X hòa tan hoàn toàn trong 100,0 mL dung dịch HCl 0,5 M, đun nóng đuổi hết CO<sub>2</sub> thu được 100,0 mL dung dịch Y. Chuẩn độ 10,0 mL dung dịch Y với chỉ thị phenolphthalein đến khi xuất hiện màu hồng nhạt thì hết 26,3 mL dung dịch NaOH 0,1 M. Thành phần % theo khối lượng của Na<sub>2</sub>CO<sub>3</sub> trong mẫu X là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+      "answer": "21,2",
+      "tolerance": 0.1,
+      "unit": "%",
+      "traps": [
+        "Quên nhân 10 cho lượng HCl dư trong 100 mL Y",
+        "Nhầm số mol HCl phản ứng với Na₂CO₃ là 1 thay vì 2"
+      ],
+      "hints": [
+        "Đặt n(NaOH) = x, n(Na₂CO₃) = y trong 1,0 g X.",
+        "Giải hệ: 40x + 106y = 1,0 và x + 2y = n(HCl phản ứng)."
+      ],
+      "solution": "<p>n(HCl ban đầu) = 0,100 × 0,5 = 0,050 mol.<br>n(HCl dư trong 100 mL Y) = 10 × (0,0263 × 0,1) = 0,0263 mol.<br>⇒ n(HCl phản ứng) = 0,050 − 0,0263 = 0,0237 mol.<br>Đặt n(NaOH) = x, n(Na<sub>2</sub>CO<sub>3</sub>) = y:<br>Hệ phương trình: 40x + 106y = 1,0 và x + 2y = 0,0237.<br>Giải hệ: y = (1,0 − 40×0,0237) / 26 = 0,002 mol; x = 0,0197 mol.<br>⇒ %m(Na<sub>2</sub>CO<sub>3</sub>) = (0,002 × 106 / 1,0) × 100% = <strong>21,2%</strong>.</p>"
+    },
+    {
+      "id": "vdc12_q5",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Chuẩn độ Acid–Base VDC Số 02",
+      "stem": "<p>Trong phòng thí nghiệm, KOH để lâu ngày bị chuyển hóa một phần thành K<sub>2</sub>CO<sub>3</sub>, làm khô thu được mẫu X. Cân 1,3792 gam mẫu X hòa tan hoàn toàn trong 100 mL dung dịch HCl 0,5 M, đun nóng đuổi hết CO<sub>2</sub> thu được 100 mL dung dịch Y. Chuẩn độ 10 mL dung dịch Y với chỉ thị phenolphthalein đến khi xuất hiện màu hồng nhạt thì hết 26,3 mL dung dịch NaOH 0,1 M. Hàm lượng phần trăm khối lượng K<sub>2</sub>CO<sub>3</sub> trong mẫu X là <em>x</em>%. Giá trị của <em>x</em> bằng bao nhiêu? <em>(Làm tròn kết quả đến hàng đơn vị)</em></p>",
+      "answer": "20",
+      "tolerance": 0.5,
+      "unit": "%",
+      "traps": [
+        "Quên nhân 10 cho lượng HCl dư trong 100 mL Y",
+        "Nhầm M(K₂CO₃) = 138 với M(Na₂CO₃) = 106"
+      ],
+      "hints": [
+        "Đặt n(KOH) = a, n(K₂CO₃) = b trong 1,3792 g X.",
+        "Giải hệ: 56a + 138b = 1,3792 và a + 2b = 0,0237."
+      ],
+      "solution": "<p>n(HCl phản ứng) = 0,050 − 10 × (0,0263 × 0,1) = 0,0237 mol.<br>Đặt n(KOH) = a, n(K<sub>2</sub>CO<sub>3</sub>) = b:<br>56a + 138b = 1,3792 và a + 2b = 0,0237.<br>⇒ 26b = 1,3792 − 56×0,0237 = 0,052 ⇒ b = 0,002 mol.<br>⇒ %m(K<sub>2</sub>CO<sub>3</sub>) = (0,002 × 138 / 1,3792) × 100% = 20,01% ≈ <strong>20%</strong>.</p>"
+    },
+    {
+      "id": "vdc12_q6",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Chuẩn độ Acid–Base VDC Số 02",
+      "stem": "<p>Một mẫu NaOH kỹ thuật (đã hút ẩm và bị carbonate hóa). Để xác định % NaOH đã bị carbonate hóa, người ta tiến hành:</p><p><strong>Bước 1:</strong> Cân 5,0 gam mẫu hòa tan và định mức thành 250 mL dung dịch trong chai kín.</p><p><strong>Bước 2:</strong> Hút 5 mL dung dịch ở Bước 1 vào bình tam giác, thêm 20 mL nước cất và 3 giọt phenolphthalein. Chuẩn độ bằng HCl 0,1 M đến khi mất màu (CO<sub>3</sub><sup>2−</sup> chuyển hết sang HCO<sub>3</sub><sup>−</sup>) thì hết 18,7 mL. Thêm tiếp 2 giọt methyl orange 0,1% rồi tiếp tục chuẩn độ đến khi dung dịch chuyển từ vàng sang đỏ (HCO<sub>3</sub><sup>−</sup> chuyển hết sang CO<sub>2</sub>) thì tổng thể tích HCl tiêu tốn là 21,3 mL.</p><p>Lượng NaOH ban đầu đã bị carbonate hóa là bao nhiêu %? <em>(Làm tròn kết quả đến hàng phần mười)</em></p>",
+      "answer": "24,4",
+      "tolerance": 0.1,
+      "unit": "%",
+      "traps": [
+        "Tính nhầm (21,3 − 18,7)/21,3 = 12,2% (quên rằng 1 mol Na₂CO₃ sinh ra từ 2 mol NaOH!)",
+        "Chia nhầm cho V₁ = 18,7 thay vì tổng NaOH ban đầu tương ứng V_tổng = 21,3 mL"
+      ],
+      "hints": [
+        "Gọi V₁ = 18,7 mL (ứng với OH⁻ + CO₃²⁻) và V₂ = 21,3 − 18,7 = 2,6 mL (ứng với HCO₃⁻ = CO₃²⁻).",
+        "Do 2NaOH + CO₂ → Na₂CO₃ + H₂O, lượng NaOH đã bị carbonate hóa tương ứng 2·V₂, còn tổng NaOH ban đầu tương ứng (V₁ − V₂) + 2·V₂ = V₁ + V₂ = 21,3 mL."
+      ],
+      "solution": "<p>Trong 5 mL dung dịch chuẩn độ (tỉ lệ trực tiếp theo thể tích HCl 0,1 M):<br>• Giai đoạn 1 (phenolphthalein): OH<sup>−</sup> + H<sup>+</sup> → H<sub>2</sub>O và CO<sub>3</sub><sup>2−</sup> + H<sup>+</sup> → HCO<sub>3</sub><sup>−</sup> ⇒ V<sub>1</sub> = 18,7 mL.<br>• Giai đoạn 2 (methyl orange): HCO<sub>3</sub><sup>−</sup> + H<sup>+</sup> → CO<sub>2</sub> + H<sub>2</sub>O ⇒ V<sub>2</sub> = 21,3 − 18,7 = 2,6 mL.<br>⇒ n(CO<sub>3</sub><sup>2−</sup>) tỉ lệ với 2,6 mL; n(OH<sup>−</sup> còn lại) tỉ lệ với 18,7 − 2,6 = 16,1 mL.<br>Vì 2NaOH + CO<sub>2</sub> → Na<sub>2</sub>CO<sub>3</sub> + H<sub>2</sub>O nên:<br>– Lượng NaOH đã bị carbonate hóa tỉ lệ với 2 × 2,6 = 5,2 mL.<br>– Tổng lượng NaOH ban đầu tỉ lệ với 16,1 + 5,2 = 21,3 mL.<br>⇒ %NaOH bị carbonate hóa = (5,2 / 21,3) × 100% = 24,41% ≈ <strong>24,4%</strong>.</p>"
+    },
+    {
+      "id": "vdc12_q7",
+      "grade": "11",
+      "chapter": "Cân bằng hóa học",
+      "type": "tf",
+      "level": "VDC",
+      "category": "calc",
+      "source": "Chuẩn độ Acid–Base VDC Số 02",
+      "stem": "<p>Học sinh A tìm hiểu quá trình làm giấm ăn từ dung dịch ethyl alcohol loãng với giả thuyết: <em>“Khi nhiệt độ tăng thì tốc độ lên men giấm càng nhanh”</em>. Học sinh chuẩn bị 1 lít rượu vang trắng (khoảng 10°), 1 ly giấm nuôi và 5 cốc 200 mL: lấy 200 mL rượu vang trắng vào cốc thứ nhất (mẫu trắng), cho giấm nuôi vào phần rượu còn lại rồi chia vào 4 cốc (mỗi cốc 200 mL) ủ ở 0 °C (mẫu 1), 10 °C (mẫu 2), 30 °C (mẫu 3) và 50 °C (mẫu 4). Sau 1 tháng, lọc sạch (thể tích giữ nguyên 200 mL), lấy 5 mL mỗi mẫu pha loãng thành 100 mL rồi chuẩn độ bằng NaOH 0,1 M (chỉ thị phenolphthalein):</p><table class='data-table'><tr><th>Mẫu</th><th>Mẫu trắng</th><th>Mẫu 1 (0 °C)</th><th>Mẫu 2 (10 °C)</th><th>Mẫu 3 (30 °C)</th><th>Mẫu 4 (50 °C)</th></tr><tr><td>V<sub>NaOH 0,1 M</sub> (mL)</td><td>4,8</td><td>5,2</td><td>7,4</td><td>25,2</td><td>8,6</td></tr></table><p>Biết trong các mẫu chỉ chứa C<sub>2</sub>H<sub>5</sub>OH, CH<sub>3</sub>COOH và H<sub>2</sub>O.</p>",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Trong thí nghiệm trên, nhiệt độ tối ưu cho quá trình lên men giấm là 30 °C.",
+          "ans": true,
+          "trap": ""
+        },
+        {
+          "label": "b",
+          "text": "Trong rượu vang trắng đã có sẵn một lượng CH<sub>3</sub>COOH.",
+          "ans": true,
+          "trap": ""
+        },
+        {
+          "label": "c",
+          "text": "Từ kết quả thí nghiệm, kết luận giả thuyết của học sinh A là đúng.",
+          "ans": false,
+          "trap": "Ở 50 °C thể tích NaOH giảm mạnh xuống 8,6 mL do vi khuẩn giấm bị ức chế ở nhiệt độ cao"
+        },
+        {
+          "label": "d",
+          "text": "Trong thí nghiệm trên, lượng CH<sub>3</sub>COOH được tạo thành nhiều nhất trong một mẫu (200 mL) là 4,896 gam.",
+          "ans": true,
+          "trap": ""
+        }
+      ],
+      "hints": [
+        "Khi tính lượng CH₃COOH ĐƯỢC TẠO THÀNH ở mẫu 3, phải trừ đi lượng acid có sẵn trong mẫu trắng: ΔV = 25,2 − 4,8 = 20,4 mL.",
+        "Nhân hệ số 200/5 = 40 để quy về mẫu 200 mL."
+      ],
+      "solution": "<p>• <strong>a) Đúng:</strong> Ở 30 °C (mẫu 3), thể tích NaOH tiêu tốn lớn nhất (25,2 mL) ⇒ nhiệt độ tối ưu là 30 °C.<br>• <strong>b) Đúng:</strong> Mẫu trắng (không thêm giấm nuôi) vẫn tiêu tốn 4,8 mL NaOH 0,1 M, chứng tỏ rượu vang trắng đã có sẵn một lượng CH<sub>3</sub>COOH.<br>• <strong>c) Sai:</strong> Khi tăng từ 30 °C lên 50 °C, lượng acid tạo thành giảm mạnh (từ 25,2 xuống 8,6 mL) vì enzyme/vi khuẩn lên men giấm bị ức chế ở nhiệt độ cao ⇒ giả thuyết sai.<br>• <strong>d) Đúng:</strong> Lượng CH<sub>3</sub>COOH tạo thêm ở mẫu 3 (200 mL):<br>n(CH<sub>3</sub>COOH tạo thành) = (200 / 5) × (25,2 − 4,8)×10<sup>−3</sup> × 0,1 = 0,0816 mol<br>⇒ m = 0,0816 × 60 = <strong>4,896 gam</strong>.</p>"
+    }
+  ]
+}

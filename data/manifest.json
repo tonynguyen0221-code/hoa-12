@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 1264,
+  "totalQuestions": 1315,
   "totalImages": 306,
   "banks": [
     {
@@ -1239,6 +1239,70 @@
       ],
       "path": "data/vdc-10-chuan-do-acid-base.json",
       "sizeKB": 22.7
+    },
+    {
+      "id": "vdc-11-chuan-do-oxi-hoa-khu",
+      "title": "VDC 11 — Chuẩn độ Oxi hóa – Khử Nâng cao (38 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 38,
+      "byType": {
+        "sa": 27,
+        "tf": 11
+      },
+      "byLevel": {
+        "VDC": 38
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+        "Pin điện và điện phân"
+      ],
+      "path": "data/vdc-11-chuan-do-oxi-hoa-khu.json",
+      "sizeKB": 86.6
+    },
+    {
+      "id": "vdc-12-chuan-do-acid-base-02",
+      "title": "VDC 12 — Chuẩn độ Acid – Base Số 02 (7 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 7,
+      "byType": {
+        "sa": 6,
+        "tf": 1
+      },
+      "byLevel": {
+        "VDC": 7
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng hóa học"
+      ],
+      "path": "data/vdc-12-chuan-do-acid-base-02.json",
+      "sizeKB": 13.4
+    },
+    {
+      "id": "vdc-13-ph-acid-base-yeu",
+      "title": "VDC 13 — Bài toán pH Acid – Base Yếu (6 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 6,
+      "byType": {
+        "sa": 6
+      },
+      "byLevel": {
+        "VDC": 6
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng hóa học"
+      ],
+      "path": "data/vdc-13-ph-acid-base-yeu.json",
+      "sizeKB": 7.9
     }
-  ]
+  ],
+  "totalBanks": 42
 }
