@@ -96,13 +96,244 @@
 
     function highlightTraps(html, traps, enabled) {
       if (!enabled || !traps || !traps.length) return html;
-      let out = html;
+      const parts = String(html).split(/(<[^>]+>)/g);
       traps.forEach(t => {
         if (!t) return;
         const safe = t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        out = out.replace(new RegExp(`(${safe})`, 'gi'), '<span class="trap-hl">$1</span>');
+        const rx = new RegExp(`(${safe})`, 'gi');
+        for (let i = 0; i < parts.length; i += 2) {
+          parts[i] = parts[i].replace(rx, '<span class="trap-hl">$1</span>');
+        }
       });
-      return out;
+      return parts.join('');
+    }
+
+    // =========================================================================
+    // AUTHENTIC EXAM LAYOUT FORMATTER (v2.5)
+    // =========================================================================
+    function formatExamNotes(htmlText) {
+      return htmlText.replace(
+        /(\((?:Kết quả|Làm tròn|Cho biết|Biết rằng|Biết |Giả sử|Giả thiết|Cho nguyên tử khối|Nguyên tử khối|Cho M\b|Với |Lấy |Coi )[^()]{8,}\))/g,
+        '<span class="exam-note">$1</span>'
+      );
+    }
+
+    function isStandaloneEquation(line) {
+      const t = line.trim();
+      if (!t || !/[→⇌⇋⟶⇄]/.test(t)) return false;
+      // Numbered equation like "(1) Fe + I2 -> FeI2"
+      if (/^\([1-9]\)\s+/.test(t)) return true;
+      // Remove inline HTML tags to inspect plain content
+      const plain = t.replace(/<[^>]+>/g, '').trim();
+      const arrowIdx = plain.search(/[→⇌⇋⟶⇄]/);
+      const before = plain.slice(0, arrowIdx).trim();
+      // If the text before the arrow starts with a long Vietnamese prose clause, not a standalone eq
+      if (/^(?:Khi |Nếu |Trong |Cho |Một |Để |Tại |Ở |Sau |Trước |Quá trình |Phản ứng |Thí nghiệm |Dung dịch |Hỗn hợp |Người ta |Học sinh |Phương pháp |Ở điều kiện )/i.test(before)) {
+        return false;
+      }
+      // Count lowercase Vietnamese words (excluding state labels (s), (l), (g), (aq), (k) and short catalysts)
+      const vnWords = before.replace(/\((?:s|l|g|aq|k|r|dd)\)/gi, '').match(/[a-zàáảãạăắằẳẵặâấầẩẫậđèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵ]{4,}/gi) || [];
+      return vnWords.length <= 3;
+    }
+
+    function splitInlineEquations(line) {
+      let t = line.trim();
+      if (!/[→⇌⇋⟶⇄]/.test(t)) return [t];
+
+      // Case A: Multiple numbered equations on one line: "(1) ... -> ...; (2) ... -> ..."
+      if (/\(1\)/.test(t) && /\(2\)/.test(t) && /[→⇌⇋⟶⇄]/.test(t)) {
+        // Split lead-in before (1) if preceded by ":"
+        let s = t.replace(/(:)\s*(\(1\)\s+)/, '$1\n$2');
+        s = s.replace(/[;.]\s*(\(\d+\)\s+)/g, '\n$1');
+        // Split trailing Vietnamese question after the last equation
+        s = s.replace(/([.])\s+((?:Chiều |Số |Nếu |Khi |Trong |Hãy |Phát biểu |Nhận định |Các |Cho |Tính |Biết |Giá trị |Tổng |Ở |Tại |Kết luận |Từ )[^→⇌⇋⟶⇄]+)$/, '$1\n$2');
+        const out = [];
+        s.split('\n').forEach(p => { if (p.trim()) out.push(p.trim()); });
+        if (out.length > 1) return out;
+      }
+
+      // Case B: Prose ending with ":" followed by an equation (and optional trailing sentence)
+      const colonIdx = t.indexOf(':');
+      if (colonIdx > 4 && colonIdx < t.length - 6) {
+        const left = t.slice(0, colonIdx + 1).trim();
+        const right = t.slice(colonIdx + 1).trim();
+        if (/[→⇌⇋⟶⇄]/.test(right) && !/[→⇌⇋⟶⇄]/.test(left) && !/^\([1-9]\)/.test(left)) {
+          const rightParts = splitInlineEquations(right);
+          if (rightParts.length && isStandaloneEquation(rightParts[0])) {
+            return [left, ...rightParts];
+          }
+        }
+      }
+
+      // Case C: Already a standalone equation — check if a Vietnamese prose sentence follows it
+      if (isStandaloneEquation(t)) {
+        const mTrail = t.match(/^(.+?[→⇌⇋⟶⇄].+?(?:\.|\)|kJ(?:\/mol)?))\s+((?:Một |Khi |Để |Nếu |Biết |Cho |Có các |Tính |Trong |Sau |Ở |Tại |Giá trị |Khối lượng |Thể tích |Phần trăm |Số |Hiệu suất |Tổng |Giả |Nhiệt |Người ta |Phản ứng |Cần |Hòa tan |Đốt cháy )[^→⇌⇋⟶⇄]+)$/);
+        if (mTrail) {
+          return [mTrail[1].trim(), mTrail[2].trim()];
+        }
+        return [t];
+      }
+
+      return [t];
+    }
+
+    function tryParsePipeTable(line) {
+      const t = line.replace(/^\s*[-•+]\s*/, '').trim();
+      if (!t.includes('|') || t.includes('||')) return null;
+      const cols = t.split('|').map(c => c.trim()).filter(Boolean);
+      if (cols.length < 3) return null;
+      // Require key: value pairs in at least 75% of cells
+      const pairs = cols.map(c => {
+        const i = c.indexOf(':');
+        if (i <= 0 || i >= c.length - 1) return null;
+        return [c.slice(0, i).trim(), c.slice(i + 1).trim()];
+      });
+      if (pairs.filter(Boolean).length < Math.ceil(cols.length * 0.75)) return null;
+      if (pairs.some(p => !p)) return null;
+      const ths = pairs.map(([k]) => `<th>${k}</th>`).join('');
+      const tds = pairs.map(([, v]) => `<td>${v}</td>`).join('');
+      return `<div class="table-wrap"><table class="exam-table"><thead><tr>${ths}</tr></thead><tbody><tr>${tds}</tr></tbody></table></div>`;
+    }
+
+    function formatExamStem(raw, traps, trapOn) {
+      if (!raw) return '';
+      const str = String(raw).trim();
+      // Preserve existing block-HTML formatted stems verbatim
+      if (/<(?:p|div|table|ul|ol)\b/i.test(str)) {
+        return highlightTraps(str, traps, trapOn);
+      }
+
+      let s = str.replace(/\r\n?/g, '\n');
+
+      // 1. Break before Stages / Steps / Experiments when inline after punctuation
+      s = s.replace(/([.:;?!])\s+((?:[-•–]\s*)?(?:Giai đoạn|Bước|Thí nghiệm|Trường hợp)\s*\d+\s*[:.])/g, '$1\n$2');
+
+      // 2. Break "Cho các phát biểu sau:" / "Cho các nhận định sau:" onto its own line after a sentence
+      s = s.replace(/([.?!])\s+((?:Cho các phát biểu|Cho các nhận định|Có các nhận định|Có các phát biểu)[^\n:]{0,60}:)/g, '$1\n$2');
+
+      // 2b. Break inline (a), (b), (c), (d)... list items when both (a) and (b) exist
+      if (/\(a\)/.test(s) && /\(b\)/.test(s)) {
+        s = s.replace(/([\n]|[.:;?!]|\s+)(\([a-g]\)\s+)/g, (m, pre, lbl) => (pre === '\n' ? '\n' + lbl : pre.trimEnd() + '\n' + lbl));
+      } else if (/(?:^|[:\n])\s*a\)\s+/.test(s) && /\sb\)\s+/.test(s)) {
+        s = s.replace(/([\n]|[.:;?!]|\s+)([a-f]\)\s+)/g, (m, pre, lbl) => (pre === '\n' ? '\n' + lbl : pre.trimEnd() + '\n' + lbl));
+      }
+
+      // 3. Break closing question after the last (a)-(g) or (1)-(6) item
+      s = s.replace(/([.?!])\s+((?:Các nhận định (?:không )?đúng|Các nhận định sai|Số nhận định (?:không )?đúng|Số nhận định sai|Các phát biểu (?:không )?đúng|Các phát biểu sai|Số phát biểu (?:không )?đúng|Số phát biểu sai|Phát biểu (?:không )?đúng|Nhận định (?:không )?đúng|Phát biểu nào sau đây|Nhận định nào sau đây|Những phát biểu nào|Những nhận định nào|Tổng số phát biểu|Thứ tự đúng|Cặp nhận định|Số thí nghiệm|Số chất|Số phản ứng|Có bao nhiêu)[^\n]{0,140})$/gm, '$1\n$2');
+
+      // 4. Split lines and further extract inline chemical equations
+      const rawLines = s.split('\n').map(l => l.trim()).filter(Boolean);
+      const lines = [];
+      rawLines.forEach(l => {
+        splitInlineEquations(l).forEach(part => {
+          if (part) lines.push(part);
+        });
+      });
+
+      // 5. Render each line into authentic exam HTML blocks
+      const blocks = [];
+      let listBuf = [];
+      const flushList = () => {
+        if (listBuf.length) {
+          blocks.push(`<div class="exam-list">${listBuf.join('')}</div>`);
+          listBuf = [];
+        }
+      };
+
+      const closingRx = /^(?:Các nhận định (?:không )?đúng|Các nhận định sai|Số nhận định (?:không )?đúng|Số nhận định sai|Các phát biểu (?:không )?đúng|Các phát biểu sai|Số phát biểu (?:không )?đúng|Số phát biểu sai|Phát biểu (?:không )?đúng|Nhận định (?:không )?đúng|Phát biểu nào sau đây|Nhận định nào sau đây|Những phát biểu|Những nhận định|Tổng số phát biểu|Thứ tự đúng|Cặp nhận định|Có bao nhiêu phát biểu|Có bao nhiêu nhận định)/i;
+
+      lines.forEach((line, idx) => {
+        // Pipe-separated mini data table
+        const tbl = tryParsePipeTable(line);
+        if (tbl) {
+          flushList();
+          blocks.push(tbl);
+          return;
+        }
+
+        // Standalone or numbered chemical equation
+        if (isStandaloneEquation(line)) {
+          flushList();
+          const mNum = line.match(/^(\(\d+\))\s+(.+)$/);
+          if (mNum) {
+            blocks.push(`<div class="exam-eq exam-eq-numbered"><span class="exam-eq-num">${mNum[1]}</span><span class="exam-eq-body">${formatExamNotes(mNum[2])}</span></div>`);
+          } else {
+            blocks.push(`<div class="exam-eq">${formatExamNotes(line)}</div>`);
+          }
+          return;
+        }
+
+        // Step / Stage / Experiment
+        const mStep = line.match(/^(?:[-•–+]\s*)?((?:Giai đoạn|Bước|Thí nghiệm|Trường hợp)\s*\d+\s*[:.])\s*(.*)$/);
+        if (mStep) {
+          flushList();
+          blocks.push(`<div class="exam-step"><strong class="exam-step-label">${mStep[1]}</strong>${formatExamNotes(mStep[2])}</div>`);
+          return;
+        }
+
+        // Statement item: (a) ... or a) ...
+        const mItem = line.match(/^(\([a-g]\)|[a-f]\))\s+(.+)$/);
+        if (mItem) {
+          listBuf.push(`<div class="exam-item"><span class="exam-item-lbl">${mItem[1]}</span><span>${formatExamNotes(mItem[2])}</span></div>`);
+          return;
+        }
+
+        flushList();
+
+        // Bullet sub-item: + ..., - ..., • ...
+        const mBul = line.match(/^([-•+])\s+(.+)$/);
+        if (mBul) {
+          blocks.push(`<div class="exam-bullet"><span class="exam-bullet-mark">${mBul[1]}</span><span>${formatExamNotes(mBul[2])}</span></div>`);
+          return;
+        }
+
+        // Closing question prompt (when after multiple lines)
+        if (idx > 0 && closingRx.test(line)) {
+          blocks.push(`<p class="exam-ask">${formatExamNotes(line)}</p>`);
+          return;
+        }
+
+        // Normal paragraph
+        blocks.push(`<p class="exam-p">${formatExamNotes(line)}</p>`);
+      });
+
+      flushList();
+      return highlightTraps(blocks.join(''), traps, trapOn);
+    }
+
+    function formatExamOption(op) {
+      const m = String(op || '').trim().match(/^([A-D]\.)\s*(.*)$/s);
+      if (!m) return op;
+      return `<strong class="exam-opt-lbl">${m[1]}</strong><span>${m[2]}</span>`;
+    }
+
+    function mcqGridClass(options) {
+      if (!Array.isArray(options) || !options.length) return 'grid grid-cols-1 sm:grid-cols-2 gap-2';
+      const maxLen = Math.max(...options.map(o => String(o || '').replace(/<[^>]+>/g, '').trim().length));
+      if (maxLen <= 16) return 'grid grid-cols-2 sm:grid-cols-4 gap-2';
+      if (maxLen <= 56) return 'grid grid-cols-1 sm:grid-cols-2 gap-2';
+      return 'grid grid-cols-1 gap-2';
+    }
+
+    function getExamSectionBanner(ex) {
+      const item = ex.items[ex.idx];
+      if (!item) return '';
+      const part = item.part;
+      let first = -1, last = -1;
+      ex.items.forEach((it, i) => {
+        if (it.part === part) {
+          if (first === -1) first = i + 1;
+          last = i + 1;
+        }
+      });
+      const range = first === last ? `câu ${first}` : `từ câu ${first} đến câu ${last}`;
+      if (part === 'I') {
+        return `<div class="exam-section-banner"><strong>PHẦN I. Câu trắc nghiệm nhiều phương án lựa chọn.</strong> <em>Thí sinh trả lời ${range}. Mỗi câu hỏi thí sinh chỉ chọn một phương án.</em></div>`;
+      }
+      if (part === 'II') {
+        return `<div class="exam-section-banner"><strong>PHẦN II. Câu trắc nghiệm đúng sai.</strong> <em>Thí sinh trả lời ${range}. Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.</em></div>`;
+      }
+      return `<div class="exam-section-banner"><strong>PHẦN III. Câu trắc nghiệm yêu cầu trả lời ngắn.</strong> <em>Thí sinh trả lời ${range}.</em></div>`;
     }
 
     function normalizeNum(s) {
@@ -242,7 +473,7 @@
 
       let bodyHtml = '';
       if (q.type === 'mcq') {
-        bodyHtml = `<div class="grid sm:grid-cols-2 gap-2 mt-3" data-q-mcq="${q.id}">` +
+        bodyHtml = `<div class="${mcqGridClass(q.options)} mt-3.5" data-q-mcq="${q.id}">` +
           q.options.map((op) => {
             const letter = op.trim()[0];
             const isSel = prev && prev.userAns === letter;
@@ -251,7 +482,7 @@
               if (letter === q.answer) cls = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 font-semibold';
               else if (isSel) cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200';
             }
-            return `<button type="button" data-pick-mcq="${q.id}" data-val="${letter}" class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition chem ${cls}">${op}</button>`;
+            return `<button type="button" data-pick-mcq="${q.id}" data-val="${letter}" class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition chem flex items-baseline ${cls}">${formatExamOption(op)}</button>`;
           }).join('') + `</div>`;
       } else if (q.type === 'tf') {
         bodyHtml = `<div class="space-y-2 mt-3" data-q-tf="${q.id}">` +
@@ -282,8 +513,8 @@
         </div>`;
       }
 
-      const imgHtml = q.image ? `<div class="mt-3">
-        <img src="${q.image}" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter + ' — ' + q.source)}" alt="Sơ đồ minh họa" class="diagram-thumb max-h-60 w-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" />
+      const imgHtml = q.image ? `<div class="exam-fig-wrap">
+        <img src="${q.image}" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter + ' — ' + q.source)}" alt="Sơ đồ minh họa" class="diagram-thumb max-h-64 w-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" />
         <p class="text-[11px] text-slate-400 mt-1 flex items-center gap-1"><i data-lucide="zoom-in" class="w-3 h-3"></i>Nhấn vào hình để phóng to</p>
       </div>` : '';
 
@@ -311,7 +542,7 @@
           </button>
         </div>
 
-        <div class="q-stem text-[14px] sm:text-[15px] leading-relaxed chem text-slate-800 dark:text-slate-100">${highlightTraps(q.stem, q.traps, trapOn)}</div>
+        <div class="q-stem text-[14px] sm:text-[15px] leading-relaxed chem text-slate-800 dark:text-slate-100">${formatExamStem(q.stem, q.traps, trapOn)}</div>
         ${imgHtml}
         ${bodyHtml}
 
@@ -962,11 +1193,11 @@
       let inputHtml = '';
       if (q.type === 'mcq') {
         const opts = displayOptions || q.options;
-        inputHtml = `<div class="grid sm:grid-cols-2 gap-2.5 mt-4">` +
+        inputHtml = `<div class="${mcqGridClass(opts)} mt-4">` +
           opts.map(op => {
             const letter = op.trim()[0];
             const sel = curAns === letter;
-            return `<button type="button" data-ex-mcq="${letter}" class="text-left px-4 py-3 rounded-xl border text-sm transition chem break-words overflow-hidden ${sel ? 'bg-blue-600 text-white border-blue-600 font-semibold' : 'border-slate-200 dark:border-slate-700 hover:border-blue-400'}">${op}</button>`;
+            return `<button type="button" data-ex-mcq="${letter}" class="text-left px-4 py-3 rounded-xl border text-sm transition chem break-words overflow-hidden flex items-baseline ${sel ? 'bg-blue-600 text-white border-blue-600 font-semibold' : 'border-slate-200 dark:border-slate-700 hover:border-blue-400'}">${formatExamOption(op)}</button>`;
           }).join('') + `</div>`;
       } else if (q.type === 'tf') {
         const arr = Array.isArray(curAns) ? curAns : [];
@@ -986,6 +1217,7 @@
       }
 
       card.innerHTML = `
+        ${getExamSectionBanner(ex)}
         <div class="flex items-start justify-between gap-2 mb-3 flex-wrap">
           <div class="flex items-center gap-2 flex-wrap">
             <span class="px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold">Câu ${ex.idx + 1}</span>
@@ -995,8 +1227,8 @@
           </div>
           <span class="text-xs text-slate-400">${q.chapter}</span>
         </div>
-        <div class="q-stem text-[14px] sm:text-[15.5px] leading-relaxed chem">${q.stem}</div>
-        ${q.image ? `<img src="${q.image}" loading="lazy" decoding="async" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter)}" class="diagram-thumb mt-3 max-h-64 w-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" alt="Sơ đồ" />` : ''}
+        <div class="q-stem text-[14px] sm:text-[15.5px] leading-relaxed chem">${formatExamStem(q.stem, q.traps, false)}</div>
+        ${q.image ? `<div class="exam-fig-wrap"><img src="${q.image}" loading="lazy" decoding="async" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter)}" class="diagram-thumb max-h-72 w-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" alt="Sơ đồ" /><p class="text-[11px] text-slate-400 mt-1 flex items-center gap-1"><i data-lucide="zoom-in" class="w-3 h-3"></i>Nhấn vào hình để phóng to</p></div>` : ''}
         ${inputHtml}
       `;
 
@@ -1640,6 +1872,20 @@
         document.documentElement.classList.toggle('dark');
         saveState();
       });
+
+      const btnPaper = document.getElementById('btn-exam-paper');
+      if (btnPaper) {
+        if (localStorage.getItem('hoa12_paper_mode') === '1') {
+          document.body.classList.add('exam-paper-mode');
+          btnPaper.classList.add('paper-active');
+        }
+        btnPaper.addEventListener('click', () => {
+          const on = document.body.classList.toggle('exam-paper-mode');
+          btnPaper.classList.toggle('paper-active', on);
+          localStorage.setItem('hoa12_paper_mode', on ? '1' : '0');
+          toast(on ? 'Đã bật kiểu chữ Đề thi giấy (Serif)' : 'Đã về kiểu chữ hiện đại');
+        });
+      }
 
       ['filter-grade', 'filter-chapter', 'filter-type', 'toggle-trap-chapters'].forEach(id => {
         document.getElementById(id).addEventListener('change', renderChapters);
