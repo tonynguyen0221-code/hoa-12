@@ -1,0 +1,291 @@
+[
+  {
+    "id": "vdc06_q1",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Loại bỏ sắt trong nước ngầm bằng khí chlorine và Ca(HCO<sub>3</sub>)<sub>2</sub> theo phương trình: 2Fe(HCO<sub>3</sub>)<sub>2</sub> + Cl<sub>2</sub> + Ca(HCO<sub>3</sub>)<sub>2</sub> → 2Fe(OH)<sub>3</sub>↓ + CaCl<sub>2</sub> + 6CO<sub>2</sub>. Sục 7,00 gam khí Cl<sub>2</sub> vào 30 000 L nước ngầm chứa 38 982 mg Fe(HCO<sub>3</sub>)<sub>2</sub> và đã thêm 16,2 gam Ca(HCO<sub>3</sub>)<sub>2</sub>. Tính khối lượng (gam) kết tủa Fe(OH)<sub>3</sub> thu được (phản ứng hoàn toàn, làm tròn đến hàng phần mười).</p>",
+    "answer": "21,1",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Không so sánh chất phản ứng hết mà tính trực tiếp theo Fe(HCO<sub>3</sub>)<sub>2</sub>"
+    ],
+    "hints": [
+      "Tính số mol cả 3 chất: n<sub>Cl2</sub> = 7/71 = 0,09859; n<sub>Fe(HCO3)2</sub> = 38,982/178 = 0,219; n<sub>Ca(HCO3)2</sub> = 16,2/162 = 0,100.",
+      "Cl<sub>2</sub> phản ứng hết (0,09859 &lt; 0,100 &lt; 0,1095)."
+    ],
+    "solution": "• n<sub>Cl2</sub> = 7,00 / 71 = 0,09859 mol; n<sub>Fe(HCO3)2</sub> = 38,982 / 178 = 0,219 mol; n<sub>Ca(HCO3)2</sub> = 16,2 / 162 = 0,100 mol.<br>• So sánh tỉ lệ theo phương trình: 0,09859/1 &lt; 0,100/1 &lt; 0,219/2 ⇒ Cl<sub>2</sub> phản ứng hết.<br>• n<sub>Fe(OH)3</sub> = 2·n<sub>Cl2</sub> = 0,19718 mol ⇒ m<sub>Fe(OH)3</sub> = 0,19718 × 107 = 21,10 ≈ <b>21,1 g</b>."
+  },
+  {
+    "id": "vdc06_q2",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Nước ao nuôi tôm thẻ chân trắng bị giảm pH xuống 4 do rửa trôi phèn. Lượng vôi sống (CaO) cần thiết để điều chỉnh pH của 100 m<sup>3</sup> nước ao từ pH = 4 lên pH = 8 là m gam. Tính giá trị của m (làm tròn đến hàng phần mười).</p>",
+    "answer": "282,8",
+    "tolerance": 0.1,
+    "unit": "g",
+    "traps": [
+      "Quên cộng thêm lượng OH<sup>−</sup> cần để nâng pH từ 7 lên 8 ([OH<sup>−</sup>] = 10<sup>−6</sup> M)"
+    ],
+    "hints": [
+      "100 m<sup>3</sup> = 10<sup>5</sup> L; n<sub>OH− cần</sub> = (10<sup>−4</sup> + 10<sup>−6</sup>) × 10<sup>5</sup> = 10,1 mol.",
+      "n<sub>CaO</sub> = ½·n<sub>OH−</sub>."
+    ],
+    "solution": "• 100 m<sup>3</sup> = 10<sup>5</sup> L.<br>• Để trung hòa H<sup>+</sup> (pH = 4 ⇒ [H<sup>+</sup>] = 10<sup>−4</sup> M) và tạo dư OH<sup>−</sup> ở pH = 8 ([OH<sup>−</sup>] = 10<sup>−6</sup> M):<br>n<sub>OH−</sub> = (10<sup>−4</sup> + 10<sup>−6</sup>) × 10<sup>5</sup> = 10,1 mol.<br>• CaO + H<sub>2</sub>O → Ca(OH)<sub>2</sub> ⇒ n<sub>CaO</sub> = ½·n<sub>OH−</sub> = 5,05 mol.<br>• m<sub>CaO</sub> = 5,05 × 56 = <b>282,8 g</b>."
+  },
+  {
+    "id": "vdc06_q3",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Đánh giá khả năng hấp phụ ion Pb<sup>2+</sup> của than tồn tính (từ vỏ trấu) so với cát bằng cách cho nước nhiễm chì chảy qua 100 g cát hoặc hỗn hợp (100 g cát + 15 g than tồn tính) theo sơ đồ trong hình. Kết quả mức độ hấp phụ A%:</p><table><tr><th>Thể tích nước xử lý</th><th>0 L</th><th>4 L</th><th>8 L</th><th>12 L</th><th>16 L</th></tr><tr><td>A<sub>1</sub>% (100 g cát)</td><td>0</td><td>16,7</td><td>10,3</td><td>9,1</td><td>3,7</td></tr><tr><td>A<sub>2</sub>% (100 g cát + 15 g than)</td><td>0</td><td>84,5</td><td>80,2</td><td>72,0</td><td>60,4</td></tr></table><p>Tại cuối thời điểm xử lý 8 lít nước nhiễm chì, mức độ hấp phụ ion chì của 1 gam than tồn tính là bao nhiêu % (làm tròn đến hàng phần mười)?</p>",
+    "answer": "4,7",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên trừ phần hấp phụ của 100 g cát (10,3%) trước khi chia cho 15 g than"
+    ],
+    "hints": [
+      "Tại 8 L: phần do 15 g than hấp phụ = 80,2% − 10,3% = 69,9%."
+    ],
+    "solution": "• Tại thời điểm 8 L: mức độ hấp phụ của riêng 15 g than tồn tính = A<sub>2</sub> − A<sub>1</sub> = 80,2% − 10,3% = 69,9%.<br>• Mức độ hấp phụ của 1 gam than tồn tính = 69,9% / 15 = 4,66% ≈ <b>4,7%</b>.",
+    "image": "images/vdc06_q3_than_ton_tinh.webp"
+  },
+  {
+    "id": "vdc06_q4",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Một bể nước giếng thể tích 2 m<sup>3</sup> chứa Ca<sup>2+</sup> (0,01 M), Mg<sup>2+</sup> (0,008 M), Fe<sup>3+</sup> (0,004 M), Al<sup>3+</sup> (0,006 M). Dùng soda khan (Na<sub>2</sub>CO<sub>3</sub>) để làm mềm nước và xử lý phèn. Xét các nhận định:<br>(1) Soda làm mềm nước cứng nhờ tạo kết tủa với Ca<sup>2+</sup> và Mg<sup>2+</sup>.<br>(2) Soda chuyển ion Fe<sup>3+</sup> và Al<sup>3+</sup> thành kết tủa hydroxide.<br>(3) Khối lượng tối thiểu soda khan cần dùng là 6 696 gam.<br>(4) Phản ứng của Fe<sup>3+</sup> và Al<sup>3+</sup> với soda sinh ra khí CO<sub>2</sub>.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "124",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Tính nhầm hệ số 3/2 mol CO<sub>3</sub><sup>2−</sup> cho 1 mol M<sup>3+</sup>"
+    ],
+    "hints": [
+      "2M<sup>3+</sup> + 3CO<sub>3</sub><sup>2−</sup> + 3H<sub>2</sub>O → 2M(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑.",
+      "Tổng n<sub>Na2CO3</sub> = (0,01 + 0,008 + 1,5×0,004 + 1,5×0,006) × 2000 = 66 mol."
+    ],
+    "solution": "• (1) <b>Đúng</b>: tạo kết tủa CaCO<sub>3</sub>, MgCO<sub>3</sub>.<br>• (2), (4) <b>Đúng</b>: 2M<sup>3+</sup> + 3CO<sub>3</sub><sup>2−</sup> + 3H<sub>2</sub>O → 2M(OH)<sub>3</sub>↓ + 3CO<sub>2</sub>↑.<br>• (3) <b>Sai</b>: Trong 2000 L có 20 mol Ca<sup>2+</sup>, 16 mol Mg<sup>2+</sup>, 8 mol Fe<sup>3+</sup>, 12 mol Al<sup>3+</sup> ⇒ n<sub>Na2CO3</sub> = 20 + 16 + 1,5×(8 + 12) = 66 mol ⇒ m = 66 × 106 = 6 996 g (≠ 6 696 g).<br>⇒ Đáp số: <b>124</b>."
+  },
+  {
+    "id": "vdc06_q5",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Làm mềm nước cứng bằng nhựa trao đổi cation theo phương trình: M<sup>2+</sup> + 2(–SO<sub>3</sub>X) → (–SO<sub>3</sub>)<sub>2</sub>M + 2X<sup>+</sup> (X<sup>+</sup> là H<sup>+</sup> hoặc Na<sup>+</sup>). Một loại nhựa cationite chứa 8,05% lưu huỳnh (S) về khối lượng. Nếu dùng 500 gam nhựa cationite đó thì tổng số mol Mg<sup>2+</sup>, Ca<sup>2+</sup> tối đa có thể loại bỏ là x mol. Giá trị của x là bao nhiêu (làm tròn đến hàng phần trăm)?</p>",
+    "answer": "0,63",
+    "tolerance": 0.01,
+    "unit": "mol",
+    "traps": [
+      "Quên chia đôi số mol nhóm –SO<sub>3</sub>X (vì 1 ion M<sup>2+</sup> cần 2 nhóm –SO<sub>3</sub>X)"
+    ],
+    "hints": [
+      "n<sub>S</sub> = n<sub>–SO3X</sub> = (500 × 8,05%) / 32 = 1,2578 mol.",
+      "n<sub>M2+ tối đa</sub> = ½·n<sub>S</sub>."
+    ],
+    "solution": "• n<sub>–SO3X</sub> = n<sub>S</sub> = (500 × 8,05%) / 32 = 1,2578 mol.<br>• Theo phương trình trao đổi: n<sub>M2+ tối đa</sub> = ½·n<sub>–SO3X</sub> = 0,6289 ≈ <b>0,63 mol</b>."
+  },
+  {
+    "id": "vdc06_q6",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Sản xuất CuSO<sub>4</sub>·5H<sub>2</sub>O từ đồng kim loại qua 2 giai đoạn: (1) ngâm bột Cu trong H<sub>2</sub>SO<sub>4</sub> loãng và sục O<sub>2</sub> liên tục; (2) kết tinh thu CuSO<sub>4</sub>·5H<sub>2</sub>O. Cho các phát biểu:<br>(1) Phương trình ở giai đoạn 1: 2Cu(s) + 2H<sub>2</sub>SO<sub>4</sub>(aq) + O<sub>2</sub>(g) → 2CuSO<sub>4</sub>(aq) + 2H<sub>2</sub>O(l).<br>(2) Từ 1,6 tấn đồng tái chế chứa 76,8% Cu (H = 80%) sản xuất được 4,8 tấn CuSO<sub>4</sub>·5H<sub>2</sub>O.<br>(3) Ao nuôi thủy sản diện tích 6 000 m<sup>2</sup>, sâu 2,0 m bị phú dưỡng; xử lý 3 lần trong 15 ngày, mỗi lần dùng 0,5 kg CuSO<sub>4</sub> và 30 kg CaO cho 1 000 m<sup>3</sup> nước ⇒ cần 28,125 kg CuSO<sub>4</sub>·5H<sub>2</sub>O và 1 080 kg CaO.<br>(4) Dùng trực tiếp Cu với H<sub>2</sub>SO<sub>4</sub> đặc sẽ tiết kiệm H<sub>2</sub>SO<sub>4</sub> hơn và bảo vệ môi trường.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "13",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Quên nhân hiệu suất 80% ở phát biểu (2)",
+      "Nhầm CuSO<sub>4</sub> khan (M = 160) với CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250) ở phát biểu (3)"
+    ],
+    "hints": [
+      "(2): m = 1,6 × 0,768 / 64 × 250 × 0,80 = 3,84 tấn.",
+      "(3): V = 12 000 m<sup>3</sup> ⇒ m<sub>CuSO4</sub> = 12×0,5×3 = 18 kg ⇒ m<sub>CuSO4·5H2O</sub> = 18×250/160 = 28,125 kg."
+    ],
+    "solution": "• (1) <b>Đúng</b>.<br>• (2) <b>Sai</b>: m<sub>CuSO4·5H2O</sub> = (1,6 × 76,8% / 64) × 250 × 80% = 3,84 tấn (≠ 4,8 tấn).<br>• (3) <b>Đúng</b>: V = 6000 × 2,0 = 12 000 m<sup>3</sup> ⇒ m<sub>CuSO4</sub> = 12 × 0,5 × 3 = 18 kg ⇒ m<sub>CuSO4·5H2O</sub> = 18 × (250/160) = 28,125 kg; m<sub>CaO</sub> = 12 × 30 × 3 = 1 080 kg.<br>• (4) <b>Sai</b>: Cu + 2H<sub>2</sub>SO<sub>4</sub> đặc → CuSO<sub>4</sub> + SO<sub>2</sub>↑ + 2H<sub>2</sub>O tốn gấp đôi H<sub>2</sub>SO<sub>4</sub> và thải khí độc SO<sub>2</sub>.<br>⇒ Đáp số: <b>13</b>."
+  },
+  {
+    "id": "vdc06_q7",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Một mẫu nước nhiễm sắt dạng Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> và FeSO<sub>4</sub> với tỉ lệ mol 1 : 8. Để tách loại hoàn toàn sắt trong 10 m<sup>3</sup> mẫu nước cần dùng vừa đủ 122,1 gam Ca(OH)<sub>2</sub> rồi sục không khí theo các phương trình: Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + 3Ca(OH)<sub>2</sub> → 2Fe(OH)<sub>3</sub>↓ + 3CaSO<sub>4</sub>; 4FeSO<sub>4</sub> + 4Ca(OH)<sub>2</sub> + O<sub>2</sub> + 2H<sub>2</sub>O → 4Fe(OH)<sub>3</sub>↓ + 4CaSO<sub>4</sub>. Xác định hàm lượng sắt (mg/L) trong mẫu nước (làm tròn đến hàng phần mười).</p>",
+    "answer": "8,4",
+    "tolerance": 0.1,
+    "unit": "mg/L",
+    "traps": [
+      "Quên hệ số 2 nguyên tử Fe trong 1 phân tử Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>"
+    ],
+    "hints": [
+      "Đặt n<sub>Fe2(SO4)3</sub> = a, n<sub>FeSO4</sub> = 8a ⇒ n<sub>Ca(OH)2</sub> = 3a + 8a = 11a = 122,1/74 = 1,65 mol.",
+      "Tổng n<sub>Fe</sub> = 10a = 1,5 mol trong 10 000 L."
+    ],
+    "solution": "• Đặt n<sub>Fe2(SO4)3</sub> = a, n<sub>FeSO4</sub> = 8a ⇒ n<sub>Ca(OH)2</sub> = 3a + 8a = 11a = 122,1 / 74 = 1,65 mol ⇒ a = 0,15 mol.<br>• Tổng n<sub>Fe</sub> = 2a + 8a = 10a = 1,5 mol ⇒ m<sub>Fe</sub> = 1,5 × 56 = 84 g = 84 000 mg.<br>• Hàm lượng sắt = 84 000 / 10 000 = <b>8,4 mg/L</b>."
+  },
+  {
+    "id": "vdc06_q8",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Một ao nuôi thủy sản có diện tích bề mặt 2 000 m<sup>2</sup>, độ sâu trung bình 0,7 m đang bị phú dưỡng. Người dân cho CuSO<sub>4</sub>·5H<sub>2</sub>O vào ao trong 3 ngày, mỗi ngày 1 lần, mỗi lần 0,25 g cho 1 m<sup>3</sup> nước. Tính tổng khối lượng (kg) CuSO<sub>4</sub>·5H<sub>2</sub>O cần dùng.</p>",
+    "answer": "1,05",
+    "tolerance": 0.01,
+    "unit": "kg",
+    "traps": [
+      "Quên nhân với 3 ngày hoặc quên đổi gam sang kg"
+    ],
+    "hints": [
+      "V<sub>ao</sub> = 2 000 × 0,7 = 1 400 m<sup>3</sup>."
+    ],
+    "solution": "• Thể tích nước trong ao: V = 2 000 × 0,7 = 1 400 m<sup>3</sup>.<br>• Tổng khối lượng CuSO<sub>4</sub>·5H<sub>2</sub>O = 1 400 × 0,25 × 3 = 1 050 g = <b>1,05 kg</b>."
+  },
+  {
+    "id": "vdc06_q9",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Một mẫu nước thải có pH = 3. Để nâng pH của 3 m<sup>3</sup> nước thải từ 3 lên 7 (bỏ qua sự thủy phân của muối) cần dùng m gam vôi sống (CaO). Tính giá trị của m (làm tròn đến hàng đơn vị).</p>",
+    "answer": "84",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [
+      "Quên chia đôi n<sub>H+</sub> khi tính n<sub>CaO</sub> (1 CaO cung cấp 2 OH<sup>−</sup>)"
+    ],
+    "hints": [
+      "n<sub>H+</sub> = 3 000 × 10<sup>−3</sup> = 3 mol ⇒ n<sub>CaO</sub> = 1,5 mol."
+    ],
+    "solution": "• 3 m<sup>3</sup> = 3 000 L; pH = 3 ⇒ [H<sup>+</sup>] = 10<sup>−3</sup> M ⇒ n<sub>H+</sub> = 3,0 mol.<br>• CaO + 2H<sup>+</sup> → Ca<sup>2+</sup> + H<sub>2</sub>O ⇒ n<sub>CaO</sub> = 1,5 mol.<br>• m = 1,5 × 56 = <b>84 g</b>."
+  },
+  {
+    "id": "vdc06_q10",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Theo QCVN 01-1:2018/BYT, hàm lượng sắt trong nước sinh hoạt không vượt quá 0,3 mg/L. Một mẫu nước nhiễm phèn sắt có hàm lượng sắt cao gấp 44,8 lần ngưỡng cho phép, tồn tại ở dạng FeSO<sub>4</sub> và Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> với tỉ lệ mol 8 : 1. Tính khối lượng (gam, làm tròn đến hàng đơn vị) Ca(OH)<sub>2</sub> ít nhất cần dùng để xử lí sắt trong 10 m<sup>3</sup> mẫu nước trên <b>về giới hạn cho phép</b> (0,3 mg/L), biết sắt tách ra dưới dạng Fe(OH)<sub>3</sub>.</p>",
+    "answer": "191",
+    "tolerance": 1,
+    "unit": "g",
+    "traps": [
+      "Loại bỏ toàn bộ 44,8×0,3 mg/L thay vì xử lý về mức giới hạn 0,3 mg/L (giảm 43,8×0,3 mg/L)"
+    ],
+    "hints": [
+      "Lượng Fe cần loại bỏ = (44,8 − 1) × 0,3 mg/L × 10 000 L = 131,4 g.",
+      "Với tỉ lệ mol FeSO<sub>4</sub> : Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> = 8 : 1 thì n<sub>Ca(OH)2</sub> = 1,1 × n<sub>Fe</sub>."
+    ],
+    "solution": "• Hàm lượng Fe cần loại bỏ = (44,8 − 1) × 0,3 = 13,14 mg/L ⇒ trong 10 m<sup>3</sup> cần loại 131,4 g Fe (n<sub>Fe</sub> = 131,4/56 = 2,3464 mol).<br>• Đặt n<sub>Fe2(SO4)3</sub> = a, n<sub>FeSO4</sub> = 8a ⇒ tổng n<sub>Fe</sub> = 10a và n<sub>Ca(OH)2</sub> = 3a + 8a = 11a = 1,1·n<sub>Fe</sub>.<br>• n<sub>Ca(OH)2</sub> = 1,1 × 2,3464 = 2,5811 mol ⇒ m<sub>Ca(OH)2</sub> = 2,5811 × 74 = <b>191 g</b>."
+  },
+  {
+    "id": "vdc06_q11a",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Trong công nghiệp, CuSO<sub>4</sub>·5H<sub>2</sub>O được sản xuất từ Cu theo 2 giai đoạn: (1) 2Cu + O<sub>2</sub> + 2H<sub>2</sub>SO<sub>4</sub> → 2CuSO<sub>4</sub> + 2H<sub>2</sub>O; (2) kết tinh CuSO<sub>4</sub>·5H<sub>2</sub>O. Tính khối lượng (kg, làm tròn đến hàng đơn vị) CuSO<sub>4</sub>·5H<sub>2</sub>O rắn thu được từ 1 tấn nguyên liệu chứa 96% Cu đơn chất, hiệu suất cả quá trình 80%.</p>",
+    "answer": "3000",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Dùng M<sub>CuSO4</sub> = 160 thay vì M<sub>CuSO4·5H2O</sub> = 250"
+    ],
+    "hints": [
+      "n<sub>Cu</sub> = 960 / 64 = 15 kmol; m = 15 × 250 × 80%."
+    ],
+    "solution": "• m<sub>Cu</sub> = 1 000 × 96% = 960 kg ⇒ n<sub>Cu</sub> = 960 / 64 = 15 kmol.<br>• m<sub>CuSO4·5H2O</sub> = 15 × 250 × 80% = <b>3000 kg</b>."
+  },
+  {
+    "id": "vdc06_q11b",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Một ao nuôi thủy sản có diện tích bề mặt 1 000 m<sup>2</sup>, độ sâu trung bình 1,5 m đang có hiện tượng phú dưỡng. Để xử lí tảo xanh, người dân cho CuSO<sub>4</sub>·5H<sub>2</sub>O vào ao trong 3 ngày, mỗi ngày 1 lần, mỗi lần 0,25 gam cho 1 m<sup>3</sup> nước. Tính tổng khối lượng (gam) CuSO<sub>4</sub>·5H<sub>2</sub>O cần sử dụng.</p>",
+    "answer": "1125",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [
+      "Đổi nhầm đơn vị sang kg thay vì gam theo yêu cầu"
+    ],
+    "hints": [
+      "V = 1 000 × 1,5 = 1 500 m<sup>3</sup>; m = 1 500 × 0,25 × 3."
+    ],
+    "solution": "• V<sub>ao</sub> = 1 000 × 1,5 = 1 500 m<sup>3</sup>.<br>• Tổng khối lượng CuSO<sub>4</sub>·5H<sub>2</sub>O = 1 500 × 0,25 × 3 = <b>1125 g</b>.<br><i>(Phú dưỡng là hiện tượng dư thừa dinh dưỡng N, P làm tảo phát triển bùng nổ, gây thiếu oxygen hòa tan và chết sinh vật thủy sinh.)</i>"
+  },
+  {
+    "id": "vdc06_q11c",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Tính số miligam (mg, làm tròn đến hàng đơn vị) tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O cần dùng để pha chế 500 mL dung dịch CuSO<sub>4</sub> 10<sup>−4</sup> M dùng diệt vi sinh vật.</p>",
+    "answer": "13",
+    "tolerance": 0.5,
+    "unit": "mg",
+    "traps": [
+      "Dùng M = 160 của CuSO<sub>4</sub> khan thay vì M = 250 của CuSO<sub>4</sub>·5H<sub>2</sub>O"
+    ],
+    "hints": [
+      "n = 0,5 × 10<sup>−4</sup> = 5×10<sup>−5</sup> mol ⇒ m = 5×10<sup>−5</sup> × 250 g = 12,5 mg."
+    ],
+    "solution": "• n<sub>CuSO4·5H2O</sub> = n<sub>CuSO4</sub> = 0,5 × 10<sup>−4</sup> = 5×10<sup>−5</sup> mol.<br>• m = 5×10<sup>−5</sup> × 250 × 1000 = 12,5 mg ≈ <b>13 mg</b>."
+  },
+  {
+    "id": "vdc06_q12",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 06",
+    "stem": "<p>Một mẫu nước nhiễm sắt có hàm lượng sắt cao gấp n lần ngưỡng cho phép (0,30 mg/L), chỉ tồn tại ở dạng Fe<sup>3+</sup> và Fe<sup>2+</sup> với tỉ lệ mol Fe<sup>3+</sup> : Fe<sup>2+</sup> = 1 : 3. Cần tối thiểu 149,85 gam Ca(OH)<sub>2</sub> để kết tủa hoàn toàn sắt (thành Fe(OH)<sub>3</sub> khi có O<sub>2</sub>) trong 8 m<sup>3</sup> mẫu nước. Giá trị của n là bao nhiêu?</p>",
+    "answer": "42",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Tính nhầm số mol OH<sup>−</sup> cần cho Fe<sup>2+</sup> là 3 mol thay vì 2 mol (vì 4Fe<sup>2+</sup> + 8OH<sup>−</sup> + O<sub>2</sub> + 2H<sub>2</sub>O → 4Fe(OH)<sub>3</sub>)"
+    ],
+    "hints": [
+      "Đặt n<sub>Fe3+</sub> = a, n<sub>Fe2+</sub> = 3a ⇒ n<sub>OH−</sub> = 3a + 6a = 9a ⇒ n<sub>Ca(OH)2</sub> = 4,5a = 149,85/74."
+    ],
+    "solution": "• 4Fe<sup>2+</sup> + 8OH<sup>−</sup> + O<sub>2</sub> + 2H<sub>2</sub>O → 4Fe(OH)<sub>3</sub>↓; Fe<sup>3+</sup> + 3OH<sup>−</sup> → Fe(OH)<sub>3</sub>↓.<br>• Đặt n<sub>Fe3+</sub> = a, n<sub>Fe2+</sub> = 3a ⇒ n<sub>OH−</sub> = 3a + 2(3a) = 9a ⇒ n<sub>Ca(OH)2</sub> = 4,5a = 149,85 / 74 = 2,025 mol ⇒ a = 0,45 mol.<br>• Tổng n<sub>Fe</sub> = 4a = 1,8 mol ⇒ m<sub>Fe</sub> = 1,8 × 56 = 100,8 g trong 8 000 L ⇒ C<sub>Fe</sub> = 12,6 mg/L.<br>• n = 12,6 / 0,30 = <b>42</b>."
+  }
+]

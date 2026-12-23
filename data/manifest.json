@@ -1,8 +1,8 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 1140,
-  "totalImages": 296,
+  "totalQuestions": 1264,
+  "totalImages": 306,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -1002,6 +1002,243 @@
       ],
       "path": "data/de-spt-dhsphn-2027.json",
       "sizeKB": 39.7
+    },
+    {
+      "id": "vdc-01-oleum-nhiet-ozone",
+      "title": "VDC 01 — Oleum, Bio-ethanol, Ozone phân & Gibbs",
+      "group": "Chuyên đề VDC",
+      "count": 10,
+      "byType": {
+        "sa": 10
+      },
+      "byLevel": {
+        "VDC": 10
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Hydrocarbon",
+        "Nhiệt hóa học",
+        "Pin điện hóa đặc biệt",
+        "Sulfur & Hợp chất"
+      ],
+      "path": "data/vdc-01-oleum-nhiet-ozone.json",
+      "sizeKB": 20.0
+    },
+    {
+      "id": "vdc-02-luyen-kim-quang",
+      "title": "VDC 02 — Luyện kim, Gang thép & Quặng kim loại",
+      "group": "Chuyên đề VDC",
+      "count": 14,
+      "byType": {
+        "sa": 14
+      },
+      "byLevel": {
+        "VDC": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-02-luyen-kim-quang.json",
+      "sizeKB": 20.3
+    },
+    {
+      "id": "vdc-03-chat-beo-xa-phong",
+      "title": "VDC 03 — Chất béo, Chỉ số Acid/Xà phòng hóa",
+      "group": "Chuyên đề VDC",
+      "count": 12,
+      "byType": {
+        "sa": 12
+      },
+      "byLevel": {
+        "VDC": 12
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Ester – Lipid"
+      ],
+      "path": "data/vdc-03-chat-beo-xa-phong.json",
+      "sizeKB": 16.8
+    },
+    {
+      "id": "vdc-04-nhiet-hoa-hoc-nang-luong",
+      "title": "VDC 04 — Nhiệt hóa học, Băng cháy & Pin nhiên liệu",
+      "group": "Chuyên đề VDC",
+      "count": 14,
+      "byType": {
+        "sa": 14
+      },
+      "byLevel": {
+        "VDC": 14
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Hydrocarbon",
+        "Nhiệt hóa học",
+        "Pin điện hóa đặc biệt"
+      ],
+      "path": "data/vdc-04-nhiet-hoa-hoc-nang-luong.json",
+      "sizeKB": 22.2
+    },
+    {
+      "id": "vdc-05-chuan-do-iodine",
+      "title": "VDC 05 — Chuẩn độ Iodine – Thiosulfate",
+      "group": "Chuyên đề VDC",
+      "count": 14,
+      "byType": {
+        "sa": 14
+      },
+      "byLevel": {
+        "VDC": 14
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Halogen",
+        "Hữu cơ & Chuẩn độ",
+        "Kim loại chuyển tiếp & Chuẩn độ",
+        "Phản ứng oxi hóa – khử",
+        "Sulfur & Hợp chất"
+      ],
+      "path": "data/vdc-05-chuan-do-iodine.json",
+      "sizeKB": 19.9
+    },
+    {
+      "id": "vdc-06-xu-ly-nuoc-phen",
+      "title": "VDC 06 — Xử lý nước ngầm, Nước thải & Nhiễm phèn",
+      "group": "Chuyên đề VDC",
+      "count": 14,
+      "byType": {
+        "sa": 14
+      },
+      "byLevel": {
+        "VDC": 14
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Cân bằng hóa học & pH",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Kim loại nhóm IA – IIA",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-06-xu-ly-nuoc-phen.json",
+      "sizeKB": 20.2
+    },
+    {
+      "id": "vdc-07-do-cung-nuoc-edta",
+      "title": "VDC 07 — Độ cứng nước, Chuẩn độ EDTA & NH₄⁺",
+      "group": "Chuyên đề VDC",
+      "count": 12,
+      "byType": {
+        "sa": 12
+      },
+      "byLevel": {
+        "VDC": 12
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Kim loại nhóm IA – IIA",
+        "Nitrogen – Sulfur",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-07-do-cung-nuoc-edta.json",
+      "sizeKB": 19.6
+    },
+    {
+      "id": "vdc-08-moi-truong-mua-acid",
+      "title": "VDC 08 — Môi trường, Mưa acid, Khử SO₂ & AQI",
+      "group": "Chuyên đề VDC",
+      "count": 9,
+      "byType": {
+        "sa": 9
+      },
+      "byLevel": {
+        "VDC": 9
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Halogen",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nhiệt hóa học",
+        "Nitrogen – Sulfur",
+        "Sulfur & Hợp chất",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-08-moi-truong-mua-acid.json",
+      "sizeKB": 16.2
+    },
+    {
+      "id": "vdc-09-haber-ammonia-phan-bon",
+      "title": "VDC 09 — Quy trình Haber–Bosch, NH₃ & Phân bón",
+      "group": "Chuyên đề VDC",
+      "count": 10,
+      "byType": {
+        "sa": 10
+      },
+      "byLevel": {
+        "VDC": 10
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng & Quy trình Haber",
+        "Nitrogen – Sulfur"
+      ],
+      "path": "data/vdc-09-haber-ammonia-phan-bon.json",
+      "sizeKB": 16.8
+    },
+    {
+      "id": "vdc-10-chuan-do-acid-base",
+      "title": "VDC 10 — Chuẩn độ Acid – Base Nâng cao",
+      "group": "Chuyên đề VDC",
+      "count": 15,
+      "byType": {
+        "sa": 14,
+        "tf": 1
+      },
+      "byLevel": {
+        "Vận dụng": 1,
+        "VDC": 14
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Cân bằng hóa học & pH",
+        "Kim loại nhóm IA – IIA",
+        "Sulfur & Hợp chất"
+      ],
+      "path": "data/vdc-10-chuan-do-acid-base.json",
+      "sizeKB": 22.7
     }
   ]
 }

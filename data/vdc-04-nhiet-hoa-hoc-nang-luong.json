@@ -1,0 +1,297 @@
+[
+  {
+    "id": "vdc04_q1",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Lượng nhiệt tỏa ra khi đốt cháy hoàn toàn 1 gam nhiên liệu (Q, tính theo kJ·g<sup>−1</sup>) của ethanol lỏng và khí đốt G (chứa propane và butane tỉ lệ mol 1 : 2) lần lượt là Q<sub>E</sub> và Q<sub>G</sub>. Cho nhiệt tạo thành chuẩn (kJ/mol): C<sub>2</sub>H<sub>5</sub>OH(l) = −277,6; C<sub>3</sub>H<sub>8</sub>(g) = −105,0; C<sub>4</sub>H<sub>10</sub>(g) = −129,0; CO<sub>2</sub>(g) = −393,5; H<sub>2</sub>O(l) = −285,8. Đặt k = Q<sub>E</sub> / Q<sub>G</sub>, giá trị của k bằng bao nhiêu (làm tròn đến hàng phần trăm)?</p>",
+    "answer": "0,60",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Tính nhầm tỉ lệ k = Q<sub>G</sub>/Q<sub>E</sub> thay vì Q<sub>E</sub>/Q<sub>G</sub>"
+    ],
+    "hints": [
+      "Tính Δ<sub>r</sub>H° đốt cháy 1 mol C<sub>2</sub>H<sub>5</sub>OH (−1366,8 kJ), C<sub>3</sub>H<sub>8</sub> (−2218,7 kJ), C<sub>4</sub>H<sub>10</sub> (−2874,0 kJ).",
+      "Q<sub>G</sub> = (1×2218,7 + 2×2874,0) / (44 + 2×58)."
+    ],
+    "solution": "• Đốt 1 mol C<sub>2</sub>H<sub>5</sub>OH: |Δ<sub>r</sub>H°| = 2(393,5) + 3(285,8) − 277,6 = 1366,8 kJ ⇒ Q<sub>E</sub> = 1366,8 / 46 = 29,713 kJ/g.<br>• Đốt 1 mol C<sub>3</sub>H<sub>8</sub>: |Δ<sub>r</sub>H°| = 3(393,5) + 4(285,8) − 105,0 = 2218,7 kJ.<br>• Đốt 1 mol C<sub>4</sub>H<sub>10</sub>: |Δ<sub>r</sub>H°| = 4(393,5) + 5(285,8) − 129,0 = 2874,0 kJ.<br>• Với hỗn hợp G (1 mol C<sub>3</sub>H<sub>8</sub> : 2 mol C<sub>4</sub>H<sub>10</sub>, tổng khối lượng 160 g): Q<sub>G</sub> = (2218,7 + 2×2874,0) / 160 = 49,792 kJ/g.<br>• k = Q<sub>E</sub> / Q<sub>G</sub> = 29,713 / 49,792 = 0,5967 ≈ <b>0,60</b>."
+  },
+  {
+    "id": "vdc04_q2",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Lon cà phê tự làm nóng sử dụng phản ứng CaO + H<sub>2</sub>O(l) → Ca(OH)<sub>2</sub>. Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol) của CaO, H<sub>2</sub>O(l), Ca(OH)<sub>2</sub> lần lượt là −635; −286; −985. Biết nhiệt dung riêng của cà phê là 4,18 J/g·K (d = 1,0 g/mL) và nhiệt thất thoát ra môi trường là 20%. Tính khối lượng CaO (gam, làm tròn đến hàng đơn vị) cần để làm nóng 210 mL cà phê từ 10 °C lên 40 °C.</p>",
+    "answer": "29",
+    "tolerance": 1,
+    "unit": "g",
+    "traps": [
+      "Quên chia cho hiệu suất truyền nhiệt 80%"
+    ],
+    "hints": [
+      "Δ<sub>r</sub>H° = −985 − (−635 − 286) = −64 kJ/mol.",
+      "Q<sub>cần</sub> = 210 × 4,18 × 30 / 1000 = 26,334 kJ."
+    ],
+    "solution": "• Nhiệt lượng cần làm nóng cà phê: Q<sub>ích</sub> = 210 × 4,18 × (40 − 10) = 26 334 J = 26,334 kJ.<br>• Nhiệt lượng phản ứng phải tỏa ra (H = 80%): Q<sub>tỏa</sub> = 26,334 / 0,80 = 32,9175 kJ.<br>• Δ<sub>r</sub>H° = −985 − (−635 − 286) = −64 kJ/mol ⇒ n<sub>CaO</sub> = 32,9175 / 64 = 0,5143 mol.<br>• m<sub>CaO</sub> = 0,5143 × 56 = 28,80 ≈ <b>29 g</b>."
+  },
+  {
+    "id": "vdc04_q3",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Methane hydrate (“băng cháy”) có công thức (CH<sub>4</sub>)<sub>x</sub>(H<sub>2</sub>O)<sub>23</sub>, trong đó nguyên tố hydrogen chiếm 12,971% về khối lượng. Nếu phá huỷ hoàn toàn 1 tấn tinh thể methane hydrate rồi đốt cháy hoàn toàn lượng CH<sub>4</sub> thu được thì năng lượng sinh ra tối đa tương đương bao nhiêu kWh (làm tròn đến hàng đơn vị)? Biết 1 kWh = 3 600 kJ và Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol) của CH<sub>4</sub>(g), CO<sub>2</sub>(g), H<sub>2</sub>O(l) lần lượt là −74,6; −393,5; −285,8.</p>",
+    "answer": "2070",
+    "tolerance": 1,
+    "unit": "kWh",
+    "traps": [
+      "Tìm sai chỉ số x trong (CH<sub>4</sub>)<sub>x</sub>(H<sub>2</sub>O)<sub>23</sub>"
+    ],
+    "hints": [
+      "Giải (4x + 46)/(16x + 414) = 0,12971 ⇒ x = 4 (M = 478).",
+      "Đốt 1 mol CH<sub>4</sub> tỏa 890,5 kJ; đổi kJ sang kWh bằng cách chia 3 600."
+    ],
+    "solution": "• %H = (4x + 46) / (16x + 23×18) = 0,12971 ⇒ x = 4 ⇒ công thức (CH<sub>4</sub>)<sub>4</sub>(H<sub>2</sub>O)<sub>23</sub> (M = 478).<br>• Trong 1 tấn = 10<sup>6</sup> g tinh thể có n<sub>CH4</sub> = 4 × (10<sup>6</sup> / 478) = 8368,20 mol.<br>• CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(l) có Δ<sub>r</sub>H° = −393,5 + 2(−285,8) − (−74,6) = −890,5 kJ/mol.<br>• Năng lượng sinh ra: E = (8368,20 × 890,5) / 3600 = 2069,97 ≈ <b>2070 kWh</b>.",
+    "image": "images/vdc04_q3_methane_hydrate.webp"
+  },
+  {
+    "id": "vdc04_q4",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Đốt cháy hoàn toàn một mẫu methane hydrate (CH<sub>4</sub>)<sub>x</sub>(H<sub>2</sub>O)<sub>y</sub> trong bình kín với O<sub>2</sub> dư, sau khi làm nguội thu được 27,9 gam H<sub>2</sub>O và hấp thụ CO<sub>2</sub> bằng nước vôi dư tạo 20 gam kết tủa CaCO<sub>3</sub>. Cho các phát biểu:<br>(1) Methane hydrate thuộc nhóm carbohydrate.<br>(2) Tỉ lệ x : y trong mẫu trên xấp xỉ 0,17.<br>(3) Với 6,67×10<sup>11</sup> kg methane hydrate ở đáy hồ Baikal, thể tích CH<sub>4</sub> thoát ra ở đkc khoảng 8×10<sup>13</sup> m<sup>3</sup>.<br>(4) Nếu khối lượng mol là 956 g/mol và khối lượng riêng 0,95 g/cm<sup>3</sup> thì thể tích khối tinh thể ở hồ Baikal khoảng 2×10<sup>11</sup> m<sup>3</sup>.<br>Liệt kê các phát biểu <b>sai</b> theo thứ tự tăng dần.</p>",
+    "answer": "134",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Quên trừ lượng H<sub>2</sub>O sinh ra từ phản ứng cháy của CH<sub>4</sub> (0,40 mol) khi tính y"
+    ],
+    "hints": [
+      "n<sub>CH4</sub> = n<sub>CO2</sub> = 0,20 mol ⇒ n<sub>H2O trong tinh thể</sub> = 1,55 − 2×0,20 = 1,15 mol ⇒ x : y = 4 : 23 ≈ 0,174.",
+      "Kiểm tra lại lũy thừa 10 ở phát biểu (3) và (4)."
+    ],
+    "solution": "• n<sub>CH4</sub> = n<sub>CaCO3</sub> = 0,20 mol; n<sub>H2O tổng</sub> = 27,9/18 = 1,55 mol ⇒ n<sub>H2O(hydrate)</sub> = 1,55 − 0,40 = 1,15 mol ⇒ x : y = 0,20 : 1,15 = 4 : 23 ≈ 0,174.<br>• (1) <b>Sai</b>: Methane hydrate là hợp chất bao (clathrate), không phải carbohydrate.<br>• (2) <b>Đúng</b> (x : y ≈ 0,17).<br>• (3) <b>Sai</b>: V<sub>CH4</sub> = (6,67×10<sup>14</sup> / 478) × 4 × 24,79 × 10<sup>−3</sup> ≈ 1,38×10<sup>11</sup> m<sup>3</sup> (≠ 8×10<sup>13</sup> m<sup>3</sup>).<br>• (4) <b>Sai</b>: V<sub>tinh thể</sub> = 6,67×10<sup>11</sup> kg / 950 kg/m<sup>3</sup> ≈ 7,02×10<sup>8</sup> m<sup>3</sup> (≠ 2×10<sup>11</sup> m<sup>3</sup>).<br>⇒ Các phát biểu sai: <b>134</b>."
+  },
+  {
+    "id": "vdc04_q5",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Cho 56,56 gam muối NH<sub>4</sub>NO<sub>3</sub> vào 1 000 gam nước ở 25 °C. Biết năng lượng phân li thành ion của NH<sub>4</sub>NO<sub>3</sub> là +646 kJ/mol, tổng năng lượng hydrate hóa của NH<sub>4</sub><sup>+</sup> và NO<sub>3</sub><sup>−</sup> là −621 kJ/mol, nhiệt dung riêng dung dịch là 4,184 J/g·K. Sau quá trình hòa tan, nhiệt độ của dung dịch là a °C. Giá trị của a là bao nhiêu (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "21",
+    "tolerance": 0,
+    "unit": "°C",
+    "traps": [
+      "Quên cộng khối lượng muối 56,56 g vào khối lượng dung dịch (1056,56 g)",
+      "Cộng thay vì trừ ΔT vì quá trình thu nhiệt"
+    ],
+    "hints": [
+      "ΔH<sub>hòa tan</sub> = +646 − 621 = +25 kJ/mol (thu nhiệt ⇒ nhiệt độ giảm).",
+      "ΔT = (n × 25 000) / (1056,56 × 4,184) = 4,00 °C."
+    ],
+    "solution": "• ΔH<sub>hòa tan</sub> = +646 + (−621) = +25 kJ/mol &gt; 0 (quá trình thu nhiệt).<br>• n<sub>NH4NO3</sub> = 56,56 / 80 = 0,707 mol ⇒ Q<sub>thu</sub> = 0,707 × 25 000 = 17 675 J.<br>• m<sub>dd</sub> = 1000 + 56,56 = 1056,56 g ⇒ ΔT = 17 675 / (1056,56 × 4,184) = 4,00 °C.<br>• Nhiệt độ sau hòa tan: a = 25 − 4 = <b>21 °C</b>."
+  },
+  {
+    "id": "vdc04_q6",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Một nhà máy nhiệt điện khí công suất 10<sup>6</sup> kWh/ngày (1 kWh = 3 600 kJ) dùng LNG (95% CH<sub>4</sub>, 5% C<sub>2</sub>H<sub>6</sub> về thể tích; nhiệt cháy CH<sub>4</sub> = 890 kJ/mol, C<sub>2</sub>H<sub>6</sub> = 1 560 kJ/mol; hiệu suất chuyển hóa thành điện 64%) giảm được a% lượng khí thải CO<sub>2</sub> so với nhà máy nhiệt điện than cùng sản lượng (than chứa 78% C, nhiệt cháy 3×10<sup>7</sup> kJ/tấn, hiệu suất 50%). Tính giá trị của a (làm tròn đến hàng đơn vị).</p>",
+    "answer": "59",
+    "tolerance": 1,
+    "unit": "%",
+    "traps": [
+      "Quên hệ số 2 mol CO<sub>2</sub> khi đốt 1 mol C<sub>2</sub>H<sub>6</sub>"
+    ],
+    "hints": [
+      "Điện năng 1 ngày = 3,6×10<sup>9</sup> kJ.",
+      "Tính n<sub>CO2(LNG)</sub> = 6,396×10<sup>6</sup> mol và n<sub>CO2(than)</sub> = 15,6×10<sup>6</sup> mol."
+    ],
+    "solution": "• Điện năng 1 ngày: E = 10<sup>6</sup> × 3 600 = 3,6×10<sup>9</sup> kJ.<br>• Với LNG: Q<sub>LNG</sub> = 3,6×10<sup>9</sup> / 0,64 = 5,625×10<sup>9</sup> kJ. Trung bình 1 mol LNG tỏa 0,95×890 + 0,05×1560 = 923,5 kJ và sinh 0,95 + 2×0,05 = 1,05 mol CO<sub>2</sub> ⇒ n<sub>CO2(LNG)</sub> = (5,625×10<sup>9</sup> / 923,5) × 1,05 = 6,3955×10<sup>6</sup> mol.<br>• Với than đá: Q<sub>than</sub> = 3,6×10<sup>9</sup> / 0,50 = 7,2×10<sup>9</sup> kJ ⇒ m<sub>than</sub> = 7,2×10<sup>9</sup> / (3×10<sup>7</sup>) = 240 tấn ⇒ n<sub>CO2(than)</sub> = 240×10<sup>6</sup> × 0,78 / 12 = 15,6×10<sup>6</sup> mol.<br>• Tỉ lệ giảm: a = (1 − 6,3955 / 15,6) × 100% = 59,00% = <b>59%</b>."
+  },
+  {
+    "id": "vdc04_q7",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Pin nhiên liệu ethanol–oxygen hoạt động theo phản ứng: C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(l). Pin dùng để thắp sáng 5 bóng đèn LED (mỗi bóng 3 W) liên tục trong t giờ, tiêu thụ 230 gam ethanol với hiệu suất oxi hoá ở anode 60%. Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): C<sub>2</sub>H<sub>5</sub>OH(l) = −277,6; CO<sub>2</sub>(g) = −393,5; H<sub>2</sub>O(l) = −285,8. Giá trị của t là bao nhiêu (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "76",
+    "tolerance": 1,
+    "unit": "giờ",
+    "traps": [
+      "Quên nhân tổng công suất của 5 bóng đèn (5 × 3 = 15 W)"
+    ],
+    "hints": [
+      "Δ<sub>r</sub>H° = −1366,8 kJ/mol; n<sub>ethanol pư</sub> = 5 × 0,60 = 3 mol.",
+      "t = (3 × 1366,8 × 1000) / (15 × 3600)."
+    ],
+    "solution": "• Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−285,8) − (−277,6) = −1366,8 kJ/mol.<br>• n<sub>ethanol pư</sub> = (230 / 46) × 60% = 3,0 mol ⇒ A = 3,0 × 1366,8 × 1000 = 4 100 400 J.<br>• Tổng công suất P = 5 × 3 = 15 W ⇒ t = 4 100 400 / (15 × 3600) = 75,93 ≈ <b>76 giờ</b>."
+  },
+  {
+    "id": "vdc04_q8",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Một nhà máy nhiệt điện khí công suất 10<sup>6</sup> kWh/ngày dùng LNG (96% CH<sub>4</sub>, 4% C<sub>2</sub>H<sub>6</sub> về thể tích), đốt cháy hoàn toàn tạo sản phẩm <b>khí</b> (64% nhiệt lượng chuyển thành điện). Biết nhiệt bay hơi của H<sub>2</sub>O(l) là 44 kJ/mol và nhiệt cháy tạo H<sub>2</sub>O(l) của CH<sub>4</sub> là −893 kJ/mol, của C<sub>2</sub>H<sub>6</sub> là −1 560 kJ/mol. Tính khối lượng khí CO<sub>2</sub> (tấn, làm tròn đến hàng đơn vị) nhà máy thải ra trong 1 ngày.</p>",
+    "answer": "310",
+    "tolerance": 1,
+    "unit": "tấn",
+    "traps": [
+      "Quên trừ nhiệt hóa hơi của H<sub>2</sub>O (2×44 kJ cho CH<sub>4</sub> và 3×44 kJ cho C<sub>2</sub>H<sub>6</sub>) vì sản phẩm ở thể khí"
+    ],
+    "hints": [
+      "Δ<sub>r</sub>H(tạo H<sub>2</sub>O khí): CH<sub>4</sub> = −805 kJ/mol; C<sub>2</sub>H<sub>6</sub> = −1428 kJ/mol.",
+      "Tính n<sub>LNG</sub> rồi suy ra m<sub>CO2</sub>."
+    ],
+    "solution": "• Vì sản phẩm là hơi nước H<sub>2</sub>O(g):<br>– |Δ<sub>r</sub>H(CH<sub>4</sub>)| = 893 − 2×44 = 805 kJ/mol.<br>– |Δ<sub>r</sub>H(C<sub>2</sub>H<sub>6</sub>)| = 1560 − 3×44 = 1428 kJ/mol.<br>• Tổng nhiệt cần: Q = 3,6×10<sup>9</sup> / 0,64 = 5,625×10<sup>9</sup> kJ.<br>• 1 mol LNG tỏa 0,96×805 + 0,04×1428 = 829,92 kJ ⇒ n<sub>LNG</sub> = 6,7778×10<sup>6</sup> mol.<br>• n<sub>CO2</sub> = 6,7778×10<sup>6</sup> × (0,96 + 2×0,04) = 7,0489×10<sup>6</sup> mol ⇒ m<sub>CO2</sub> = 7,0489×10<sup>6</sup> × 44 / 10<sup>6</sup> = 310,15 ≈ <b>310 tấn</b>."
+  },
+  {
+    "id": "vdc04_q10",
+    "grade": "11",
+    "chapter": "Alcohol",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>PETN (pentaerythritol tetranitrate, C(CH<sub>2</sub>ONO<sub>2</sub>)<sub>4</sub>) là chất nổ mạnh có năng lượng nổ 5,8 MJ/kg, cũng dùng làm thuốc giãn mạch (thuốc tim Lentonitrat gần như là PETN tinh khiết). Cho các phát biểu:<br>(1) Trong phản ứng phân hủy nổ của PETN, cứ 1 gam PETN tạo ra 0,784 L hơi (CO<sub>2</sub>, CO, N<sub>2</sub>, H<sub>2</sub>O) ở đkc.<br>(2) Khi phân hủy nổ, 1 gam PETN tạo ra lượng nhiệt nhiều hơn khi đốt cháy 1 gam butane (30% năng lượng nổ PETN chuyển thành nhiệt; đốt 1 mol butane tỏa 2 875 kJ).<br>(3) Để sản xuất 1 kg PETN từ pentaerythritol C(CH<sub>2</sub>OH)<sub>4</sub> và HNO<sub>3</sub> đặc (H = 80%) cần 0,538 kg alcohol.<br>(4) Thuốc tim Lentonitrat chứa PETN và 7% sáp; để sản xuất 100 gam thuốc Lentonitrat cần 7 gam PETN.<br>Liệt kê các phát biểu <b>sai</b> theo thứ tự tăng dần.</p>",
+    "answer": "124",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Quên rằng ở đkc (24,79 L/mol) 11 mol khí/mol PETN cho 0,863 L chứ không phải 0,784 L"
+    ],
+    "hints": [
+      "C<sub>5</sub>H<sub>8</sub>N<sub>4</sub>O<sub>12</sub> (M = 316) → 3CO<sub>2</sub> + 2CO + 4H<sub>2</sub>O + 2N<sub>2</sub> (11 mol khí).",
+      "Kiểm tra nhiệt của 1 g PETN (1,74 kJ) vs 1 g butane (49,57 kJ)."
+    ],
+    "solution": "• (1) <b>Sai</b>: C<sub>5</sub>H<sub>8</sub>N<sub>4</sub>O<sub>12</sub> (M = 316) → 3CO<sub>2</sub> + 2CO + 4H<sub>2</sub>O + 2N<sub>2</sub> (11 mol khí/mol PETN) ⇒ 1 g PETN tạo (11/316)×24,79 = 0,863 L (≠ 0,784 L).<br>• (2) <b>Sai</b>: 1 g PETN tỏa nhiệt 5,8 × 30% = 1,74 kJ &lt;&lt; 1 g butane tỏa 2875/58 = 49,57 kJ.<br>• (3) <b>Đúng</b>: m<sub>C(CH2OH)4</sub> = 1 × (136/316) / 0,80 = 0,538 kg.<br>• (4) <b>Sai</b>: Lentonitrat chứa 7% sáp và 93% PETN ⇒ 100 g thuốc cần 93 g PETN.<br>⇒ Các phát biểu sai: <b>124</b>."
+  },
+  {
+    "id": "vdc04_q11",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Cho 0,750 gam NaOH rắn vào 20,00 mL nước (D = 1,0 g/mL) ở 25,0 °C trong nhiệt lượng kế (hiệu suất 100%), nhiệt độ cuối cùng là 34,6 °C. Biết để nâng nhiệt độ 1 gam nước lên 1 °C cần 4,184 J. Biến thiên enthalpy của quá trình NaOH(s) → NaOH(aq) là −a kJ/mol. Ghi lại giá trị của a (làm tròn đến hàng đơn vị).</p>",
+    "answer": "43",
+    "tolerance": 1,
+    "unit": "kJ/mol",
+    "traps": [
+      "Quên chia cho số mol NaOH (0,01875 mol) để tính theo đơn vị kJ/mol"
+    ],
+    "hints": [
+      "Q = m·c·ΔT = 20 × 4,184 × 9,6 = 803,33 J.",
+      "a = Q / (n<sub>NaOH</sub> × 1000)."
+    ],
+    "solution": "• n<sub>NaOH</sub> = 0,750 / 40 = 0,01875 mol; ΔT = 34,6 − 25,0 = 9,6 °C.<br>• Nhiệt lượng nước thu vào: Q = 20,0 × 4,184 × 9,6 = 803,33 J = 0,80333 kJ.<br>• a = 0,80333 / 0,01875 = 42,84 ≈ <b>43 kJ/mol</b> (nếu tính theo m<sub>dd</sub> = 20,75 g thì a ≈ 44 kJ/mol)."
+  },
+  {
+    "id": "vdc04_q12",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Lượng nhiệt tỏa ra khi đốt cháy hoàn toàn 1 gam nhiên liệu (kJ·g<sup>−1</sup>) của ethanol lỏng và khí đốt G (chứa propane và butane tỉ lệ mol 1 : 3) lần lượt là Q<sub>E</sub> và Q<sub>G</sub>. Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): C<sub>2</sub>H<sub>5</sub>OH(l) = −277,6; C<sub>3</sub>H<sub>8</sub>(g) = −105,0; C<sub>4</sub>H<sub>10</sub>(g) = −129,0; CO<sub>2</sub>(g) = −393,5; H<sub>2</sub>O(l) = −285,8. Đặt k = Q<sub>G</sub> / Q<sub>E</sub>, giá trị của k là bao nhiêu (làm tròn đến hàng phần trăm)?</p>",
+    "answer": "1,67",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Nhầm tỉ lệ k = Q<sub>E</sub>/Q<sub>G</sub> với Q<sub>G</sub>/Q<sub>E</sub>"
+    ],
+    "hints": [
+      "Q<sub>E</sub> = 1366,8 / 46 = 29,713 kJ/g.",
+      "Q<sub>G</sub> = (2218,7 + 3×2874,0) / (44 + 3×58) = 49,728 kJ/g."
+    ],
+    "solution": "• Q<sub>E</sub> = 1366,8 / 46 = 29,713 kJ/g.<br>• Q<sub>G</sub> = (1×2218,7 + 3×2874,0) / (44 + 3×58) = 10 840,7 / 218 = 49,728 kJ/g.<br>• k = Q<sub>G</sub> / Q<sub>E</sub> = 49,728 / 29,713 = 1,6736 ≈ <b>1,67</b>."
+  },
+  {
+    "id": "vdc04_q13",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Saccharose được thực vật quang hợp theo phương trình: 12CO<sub>2</sub>(g) + 11H<sub>2</sub>O(l) → C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>(s) + 12O<sub>2</sub>(g); Δ<sub>r</sub>H°<sub>298</sub> = +5 645 kJ. Mỗi ngày khoảng 5,13 gam saccharose được tạo ra trên 1 m<sup>2</sup> bề mặt Trái Đất, sử dụng 0,1% năng lượng ánh sáng Mặt Trời chiếu tới. Tổng năng lượng Mặt Trời cung cấp cho mỗi m<sup>2</sup> là a×10<sup>3</sup> kJ. Ghi lại giá trị của a (làm tròn đến hàng phần mười).</p>",
+    "answer": "84,7",
+    "tolerance": 0.1,
+    "unit": "",
+    "traps": [
+      "Chia cho 0,1 thay vì 0,1% = 0,001"
+    ],
+    "hints": [
+      "n<sub>saccharose</sub> = 5,13 / 342 = 0,015 mol.",
+      "E<sub>tổng</sub> = (0,015 × 5645) / 0,001 = 84 675 kJ."
+    ],
+    "solution": "• n<sub>C12H22O11</sub> = 5,13 / 342 = 0,015 mol.<br>• Năng lượng quang hợp sử dụng: Q = 0,015 × 5 645 = 84,675 kJ.<br>• Tổng năng lượng Mặt Trời chiếu xuống: E = 84,675 / 0,1% = 84 675 kJ = 84,675×10<sup>3</sup> kJ ⇒ a ≈ <b>84,7</b>."
+  },
+  {
+    "id": "vdc04_q14",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Trong pin nhiên liệu hydrogen–oxygen: H<sub>2</sub>(g) + ½O<sub>2</sub>(g) → H<sub>2</sub>O(l), đốt cháy 1 mol H<sub>2</sub> sinh ra năng lượng 237,18 kJ. Một bóng đèn COMPACT tiêu thụ 180,00 kJ mỗi giờ (hiệu suất sử dụng năng lượng 100%) được thắp sáng liên tục bằng pin này với 218,57 gam H<sub>2</sub> (hiệu suất oxi hóa H<sub>2</sub> là 75%). Thời gian bóng đèn sáng liên tục là bao nhiêu giờ (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "108",
+    "tolerance": 1,
+    "unit": "giờ",
+    "traps": [
+      "Quên nhân hiệu suất oxi hóa 75%"
+    ],
+    "hints": [
+      "n<sub>H2 pư</sub> = (218,57 / 2) × 75%.",
+      "t = (n<sub>H2 pư</sub> × 237,18) / 180,00."
+    ],
+    "solution": "• n<sub>H2 pư</sub> = (218,57 / 2) × 75% = 81,96375 mol.<br>• Năng lượng pin cung cấp: E = 81,96375 × 237,18 = 19 440,16 kJ.<br>• Thời gian thắp sáng: t = 19 440,16 / 180,00 = 108,00 ≈ <b>108 giờ</b>."
+  },
+  {
+    "id": "vdc04_q15",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 04",
+    "stem": "<p>Phản ứng phân hủy nổ ammonium nitrate: 2NH<sub>4</sub>NO<sub>3</sub>(s) → 2N<sub>2</sub>(g) + O<sub>2</sub>(g) + 4H<sub>2</sub>O(g). Biết Δ<sub>f</sub>H°<sub>298</sub> của NH<sub>4</sub>NO<sub>3</sub>(s) và H<sub>2</sub>O(g) lần lượt là −365,6 kJ/mol và −242 kJ/mol. Nhiệt lượng tỏa ra khi phân hủy 1 tấn NH<sub>4</sub>NO<sub>3</sub> là a×10<sup>4</sup> kJ. Ghi lại giá trị của a.</p>",
+    "answer": "148",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Quên chia đôi Δ<sub>r</sub>H° của phương trình có hệ số 2 mol NH<sub>4</sub>NO<sub>3</sub>"
+    ],
+    "hints": [
+      "Δ<sub>r</sub>H° (cho 2 mol NH<sub>4</sub>NO<sub>3</sub>) = 4(−242) − 2(−365,6) = −236,8 kJ ⇒ 1 mol tỏa 118,4 kJ."
+    ],
+    "solution": "• Δ<sub>r</sub>H°<sub>298</sub> = 4×(−242) − 2×(−365,6) = −236,8 kJ (ứng với 2 mol NH<sub>4</sub>NO<sub>3</sub>).<br>• n<sub>NH4NO3</sub> = 10<sup>6</sup> / 80 = 12 500 mol.<br>• Nhiệt lượng tỏa ra: Q = (12 500 / 2) × 236,8 = 1 480 000 kJ = 148×10<sup>4</sup> kJ ⇒ a = <b>148</b>."
+  }
+]

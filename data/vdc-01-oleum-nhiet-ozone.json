@@ -1,0 +1,218 @@
+[
+  {
+    "id": "vdc01_q1",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Oleum Z (H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>) được tạo thành khi cho 100 kg dung dịch H<sub>2</sub>SO<sub>4</sub> 98% hấp thụ hoàn toàn 30 kg SO<sub>3</sub>. Phần trăm khối lượng SO<sub>3</sub> trong Z là b%. Xác định giá trị của b (không làm tròn kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).</p>",
+    "answer": "16,2",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên rằng 2 kg H<sub>2</sub>O trong dung dịch H<sub>2</sub>SO<sub>4</sub> 98% sẽ phản ứng với SO<sub>3</sub> tạo thêm H<sub>2</sub>SO<sub>4</sub> trước khi tạo oleum"
+    ],
+    "hints": [
+      "Tính khối lượng H<sub>2</sub>O trong 100 kg dung dịch 98%: 2 kg → n<sub>H2O</sub> = 2000/18 mol.",
+      "m<sub>SO3 dư trong Z</sub> = 30000 − (2000/18)×80 (g); tổng khối lượng Z = 130 kg."
+    ],
+    "solution": "Trong 100 kg dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 98 kg H<sub>2</sub>SO<sub>4</sub> và 2 kg H<sub>2</sub>O.<br>• Phản ứng: SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub>.<br>• n<sub>SO3 phản ứng</sub> = n<sub>H2O</sub> = 2/18 = 1/9 (kmol) ⇒ m<sub>SO3 phản ứng</sub> = (1/9)×80 = 80/9 ≈ 8,889 kg.<br>• Khối lượng SO<sub>3</sub> còn lại trong oleum Z: m<sub>SO3 dư</sub> = 30 − 80/9 = 190/9 ≈ 21,111 kg.<br>• Khối lượng oleum Z = 100 + 30 = 130 kg.<br>• %m<sub>SO3</sub> = (190/9) / 130 × 100% = 16,239% ≈ <b>16,2%</b>."
+  },
+  {
+    "id": "vdc01_q2",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Trong công nghiệp sản xuất sulfuric acid, người ta dùng dung dịch H<sub>2</sub>SO<sub>4</sub> 98% để hấp thụ hoàn toàn SO<sub>3</sub> tạo ra sản phẩm là oleum (H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>). Lấy 5,0 gam oleum sinh ra ở trên pha loãng với nước cất thu được 1000 mL dung dịch H<sub>2</sub>SO<sub>4</sub> loãng (dung dịch X). Chuẩn độ 10,0 mL dung dịch X bằng dung dịch chuẩn NaOH 0,1 M với chỉ thị phenolphthalein (chuyển từ không màu sang hồng bền 30 giây). Kết quả 3 lần chuẩn độ:</p><table><tr><th>Lần chuẩn độ</th><th>1</th><th>2</th><th>3</th></tr><tr><td>V<sub>NaOH</sub> đã dùng (mL)</td><td>11,7</td><td>11,8</td><td>11,7</td></tr></table><p>Để sản xuất được 15 tấn oleum ở trên cần dùng m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98%. Tính giá trị của m (làm tròn đến hàng phần mười).</p>",
+    "answer": "4,6",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [
+      "Không bảo toàn H khi tính từ dung dịch H<sub>2</sub>SO<sub>4</sub> 98% (cả H<sub>2</sub>SO<sub>4</sub> và H<sub>2</sub>O đều chuyển thành H<sub>2</sub>SO<sub>4</sub> trong oleum)"
+    ],
+    "hints": [
+      "Tính V<sub>tb</sub> = (11,7 + 11,8 + 11,7)/3 = 11,733 mL ⇒ n<sub>H2SO4</sub> trong 1000 mL X.",
+      "Trong 5,0 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>: 98x + 80y = 5,0 và x + y = n<sub>H2SO4(X)</sub>. Bảo toàn nguyên tố H để tìm m tấn dung dịch 98%."
+    ],
+    "solution": "• V<sub>NaOH trung bình</sub> = (11,7 + 11,8 + 11,7)/3 = 35,2/3 (mL).<br>• Trong 10,0 mL X: n<sub>H2SO4</sub> = ½·n<sub>NaOH</sub> = ½ × 0,1 × (35,2/3)·10<sup>−3</sup> ⇒ trong 1000 mL X có n<sub>H2SO4(X)</sub> = 0,058667 mol.<br>• Coi 5,0 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>:<br>98x + 80y = 5,0 và x + y = 0,058667 ⇒ 18x = 5,0 − 80×0,058667 = 0,30667 ⇒ x = 0,017037 mol.<br>• Trong 15 tấn oleum có n<sub>H2SO4</sub> = 15 × (0,017037 / 5,0) = 0,051111 Mmol.<br>• Trong m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 0,98m tấn H<sub>2</sub>SO<sub>4</sub> và 0,02m tấn H<sub>2</sub>O; bảo toàn H: n<sub>H2SO4(oleum)</sub> = 0,98m/98 + 0,02m/18 = m×(0,01 + 1/900) = m/90.<br>• Suy ra m = 0,051111 × 90 = <b>4,6 tấn</b>."
+  },
+  {
+    "id": "vdc01_q3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Cồn sinh học (bio-ethanol) được sản xuất từ nguyên liệu chứa 1620 kg cellulose thu được V lít ethanol (D = 0,8 kg/L) theo hai giai đoạn (hiệu suất mỗi giai đoạn đều đạt 90%): Cellulose → Glucose → Ethanol. Quá trình đốt cháy hoàn toàn lượng ethanol lỏng có trong 1 lít xăng E5 trong buồng đốt động cơ tạo thành khí CO<sub>2</sub> và hơi nước giải phóng Q kJ nhiệt. Cho bảng enthalpy tạo thành chuẩn:</p><table><tr><th>Chất</th><th>C<sub>2</sub>H<sub>5</sub>OH(l)</th><th>O<sub>2</sub>(g)</th><th>CO<sub>2</sub>(g)</th><th>H<sub>2</sub>O(g)</th></tr><tr><td>Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol)</td><td>−277,6</td><td>0,0</td><td>−393,5</td><td>−241,8</td></tr></table><p>Cho các phát biểu:<br>(1) Hiệu suất chung của quá trình chuyển hoá cellulose thành ethanol là 90%.<br>(2) Giá trị của V là 931,5.<br>(3) Năng suất toả nhiệt của ethanol lỏng là 26 843 kJ/kg.<br>(4) Giá trị của Q là 1 470 kJ.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "23",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm hiệu suất chung 2 giai đoạn là 90% thay vì 90% × 90% = 81%",
+      "Quên nhân khối lượng riêng D = 0,8 kg/L khi tính khối lượng ethanol trong 1 L xăng E5 (50 mL = 40 g)"
+    ],
+    "hints": [
+      "H<sub>chung</sub> = 0,9 × 0,9 = 81%.",
+      "Δ<sub>r</sub>H° = 2×(−393,5) + 3×(−241,8) − (−277,6) = −1234,8 kJ/mol."
+    ],
+    "solution": "• (1) <b>Sai</b>: H<sub>chung</sub> = 90% × 90% = 81%.<br>• (2) <b>Đúng</b>: n<sub>cellulose</sub> = 1620/162 = 10 kmol ⇒ n<sub>C2H5OH</sub> = 10 × 2 × 0,81 = 16,2 kmol ⇒ m = 16,2 × 46 = 745,2 kg ⇒ V = 745,2 / 0,8 = 931,5 L.<br>• (3) <b>Đúng</b>: C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(g) có Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,5) + 3(−241,8) − (−277,6) = −1234,8 kJ/mol ⇒ Năng suất tỏa nhiệt = 1234,8 / 46 × 1000 = 26 843,5 ≈ 26 843 kJ/kg.<br>• (4) <b>Sai</b>: 1 L xăng E5 chứa 0,05 L = 0,04 kg ethanol ⇒ Q = 0,04 × 26 843,5 = 1073,7 kJ (≠ 1470 kJ).<br>⇒ Các phát biểu đúng: <b>23</b>."
+  },
+  {
+    "id": "vdc01_q4",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Liên kết đôi C=C bị oxi hóa bằng phản ứng ozone phân khử (1. O<sub>3</sub>; 2. (CH<sub>3</sub>)<sub>2</sub>S) tạo aldehyde/ketone hoặc ozone phân oxi hóa (1. O<sub>3</sub>; 2. H<sub>2</sub>O<sub>2</sub>) tạo carboxylic acid/ketone theo các sơ đồ trong hình.</p><p>Cho các phát biểu:<br>(1) X có tên thường gọi là acetone.<br>(2) Dung dịch Y có nồng độ từ 2–5% được gọi là giấm ăn.<br>(3) Nếu chất đầu là but-2-ene, thực hiện ozone phân và oxi hóa ngay bằng H<sub>2</sub>O<sub>2</sub> sẽ tạo thành chất Y.<br>(4) Nếu chất đầu là but-2-ene, thực hiện ozone phân rồi khử ngay bằng (CH<sub>3</sub>)<sub>2</sub>S thì thu được acetaldehyde.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "1234",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm sản phẩm ozone phân oxi hóa của nhóm =CH–R thành aldehyde thay vì carboxylic acid RCOOH"
+    ],
+    "hints": [
+      "Cắt liên kết đôi C=C trong (CH<sub>3</sub>)<sub>2</sub>C=C(CH<sub>3</sub>)<sub>2</sub> thu được 2 phân tử CH<sub>3</sub>COCH<sub>3</sub> (X).",
+      "Cắt CH<sub>3</sub>–CH=C(CH<sub>3</sub>)<sub>2</sub> trong môi trường H<sub>2</sub>O<sub>2</sub> thu được CH<sub>3</sub>COCH<sub>3</sub> (X) và CH<sub>3</sub>COOH (Y)."
+    ],
+    "solution": "• Từ sơ đồ 1: (CH<sub>3</sub>)<sub>2</sub>C=C(CH<sub>3</sub>)<sub>2</sub> → 2 CH<sub>3</sub>COCH<sub>3</sub> ⇒ X là acetone ⇒ (1) <b>Đúng</b>.<br>• Từ sơ đồ 2: CH<sub>3</sub>–CH=C(CH<sub>3</sub>)<sub>2</sub> + O<sub>3</sub>/H<sub>2</sub>O<sub>2</sub> → CH<sub>3</sub>COCH<sub>3</sub> (X) + CH<sub>3</sub>COOH (Y) ⇒ Y là acetic acid, dung dịch 2–5% là giấm ăn ⇒ (2) <b>Đúng</b>.<br>• (3) <b>Đúng</b>: CH<sub>3</sub>–CH=CH–CH<sub>3</sub> + O<sub>3</sub>/H<sub>2</sub>O<sub>2</sub> → 2 CH<sub>3</sub>COOH (chất Y).<br>• (4) <b>Đúng</b>: CH<sub>3</sub>–CH=CH–CH<sub>3</sub> + O<sub>3</sub>/(CH<sub>3</sub>)<sub>2</sub>S → 2 CH<sub>3</sub>CHO (acetaldehyde).<br>⇒ Đáp số: <b>1234</b>.",
+    "image": "images/vdc01_q4_ozone.webp"
+  },
+  {
+    "id": "vdc01_q5",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Cho công thức tính biến thiên năng lượng tự do Gibbs: Δ<sub>r</sub>G = Δ<sub>r</sub>H − T·Δ<sub>r</sub>S (phản ứng tự xảy ra khi Δ<sub>r</sub>G &lt; 0). Tính giá trị của T (K, làm tròn đến hàng đơn vị) để phản ứng sau bắt đầu tự xảy ra ở điều kiện chuẩn:<br>2NaHCO<sub>3</sub>(s) → Na<sub>2</sub>CO<sub>3</sub>(s) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l)</p><p>Cho biết Δ<sub>r</sub>S = 215,6 J·K<sup>−1</sup> và nhiệt tạo thành chuẩn của các chất (coi Δ<sub>r</sub>H, Δ<sub>r</sub>S không phụ thuộc nhiệt độ):</p><table><tr><th>Chất</th><th>NaHCO<sub>3</sub>(s)</th><th>Na<sub>2</sub>CO<sub>3</sub>(s)</th><th>CO<sub>2</sub>(g)</th><th>H<sub>2</sub>O(l)</th></tr><tr><td>Δ<sub>f</sub>H° (kJ/mol)</td><td>−947,7</td><td>−1130,8</td><td>−393,5</td><td>−285,8</td></tr></table>",
+    "answer": "396",
+    "tolerance": 1,
+    "unit": "K",
+    "traps": [
+      "Quên đổi đơn vị Δ<sub>r</sub>H từ kJ sang J (hoặc Δ<sub>r</sub>S từ J sang kJ)"
+    ],
+    "hints": [
+      "Tính Δ<sub>r</sub>H° = (−1130,8 − 393,5 − 285,8) − 2×(−947,7) = +85,3 kJ.",
+      "Đặt Δ<sub>r</sub>G = 0 ⇒ T = Δ<sub>r</sub>H / Δ<sub>r</sub>S."
+    ],
+    "solution": "• Δ<sub>r</sub>H° = [−1130,8 + (−393,5) + (−285,8)] − 2×(−947,7) = −1810,1 + 1895,4 = +85,3 kJ = +85 300 J.<br>• Phản ứng bắt đầu tự xảy ra khi Δ<sub>r</sub>G = 0 ⇔ T = Δ<sub>r</sub>H / Δ<sub>r</sub>S = 85 300 / 215,6 = 395,64 K ≈ <b>396 K</b>."
+  },
+  {
+    "id": "vdc01_q6",
+    "grade": "12",
+    "chapter": "Pin điện hóa đặc biệt",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Pin nhiên liệu ethanol–oxygen hoạt động ở 298 K trong đó C<sub>2</sub>H<sub>5</sub>OH(l) bị oxi hóa thành CO<sub>2</sub>(g) và H<sub>2</sub>O(l) (hình vẽ). Cho bảng số liệu:</p><table><tr><th>Chất</th><th>O<sub>2</sub>(g)</th><th>H<sub>2</sub>O(l)</th><th>C<sub>2</sub>H<sub>5</sub>OH(l)</th><th>CO<sub>2</sub>(g)</th></tr><tr><td>Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol)</td><td>0</td><td>−285,83</td><td>−277,69</td><td>−393,51</td></tr><tr><td>S°<sub>298</sub> (J/mol·K)</td><td>205,14</td><td>69,91</td><td>160,70</td><td>213,74</td></tr></table><p>Một bóng đèn LED công suất 1,5 W được thắp sáng bằng pin này. Tính thời gian (theo giờ, làm tròn đến hàng phần mười) bóng đèn được thắp sáng liên tục khi dùng 20,0 gam ethanol, biết hiệu suất oxi hóa ethanol ở anode là 40,0% và công có ích bằng |Δ<sub>r</sub>G°<sub>298</sub>| (A = P·t).</p>",
+    "answer": "42,7",
+    "tolerance": 0.1,
+    "unit": "giờ",
+    "traps": [
+      "Dùng |Δ<sub>r</sub>H°| thay vì |Δ<sub>r</sub>G°| = |Δ<sub>r</sub>H° − T·Δ<sub>r</sub>S°|",
+      "Quên đổi đơn vị J sang kJ hoặc giây sang giờ"
+    ],
+    "hints": [
+      "Tính Δ<sub>r</sub>H° = −1366,82 kJ/mol và Δ<sub>r</sub>S° = −138,91 J/mol·K.",
+      "Δ<sub>r</sub>G°<sub>298</sub> = −1366,82 − 298×(−0,13891) = −1325,425 kJ/mol."
+    ],
+    "solution": "• Phản ứng: C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(l).<br>• Δ<sub>r</sub>H°<sub>298</sub> = 2(−393,51) + 3(−285,83) − (−277,69) = −1366,82 kJ/mol.<br>• Δ<sub>r</sub>S°<sub>298</sub> = 2(213,74) + 3(69,91) − [160,70 + 3(205,14)] = −138,91 J/mol·K = −0,13891 kJ/mol·K.<br>• Δ<sub>r</sub>G°<sub>298</sub> = −1366,82 − 298×(−0,13891) = −1325,425 kJ/mol.<br>• n<sub>ethanol phản ứng</sub> = (20,0 / 46) × 40% = 4/23 mol.<br>• Công có ích A = (4/23) × 1325,425 × 1000 = 230 508,7 J.<br>• Thời gian t = A / (P × 3600) = 230 508,7 / (1,5 × 3600) = 42,687 giờ ≈ <b>42,7 giờ</b>.",
+    "image": "images/vdc01_q6_pin_ethanol.webp"
+  },
+  {
+    "id": "vdc01_q7",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Liên kết đôi C=C bị oxi hóa bằng phản ứng ozone phân khử với (CH<sub>3</sub>)<sub>2</sub>S theo sơ đồ trong hình. Cho hydrocarbon X mạch hở có công thức phân tử C<sub>9</sub>H<sub>16</sub> ozone phân khử thu được 3 chất hữu cơ là CH<sub>3</sub>COCH<sub>3</sub>, CH<sub>2</sub>(CHO)<sub>2</sub> và CH<sub>3</sub>CH<sub>2</sub>CHO. Cho X tác dụng với Br<sub>2</sub> (CCl<sub>4</sub>) thu được chất hữu cơ Y (C<sub>9</sub>H<sub>16</sub>Br<sub>4</sub>). Khi đánh số trên mạch chính để gọi tên Y theo danh pháp IUPAC thì tổng chỉ số vị trí nhánh và nhóm thế là bao nhiêu?</p>",
+    "answer": "18",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Đánh số mạch chính từ đầu sai (từ đầu không có nhánh CH<sub>3</sub>)",
+      "Quên cộng vị trí nhánh 2-methyl vào tổng chỉ số"
+    ],
+    "hints": [
+      "Ghép 3 mảnh tại vị trí C=O: (CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>2</sub>–CH=CH–CH<sub>2</sub>–CH<sub>3</sub>.",
+      "Cộng 2 phân tử Br<sub>2</sub> vào 2 nối đôi → 2,3,5,6-tetrabromo-2-methyloctane."
+    ],
+    "solution": "• Ghép các mảnh carbonyl bằng liên kết đôi C=C:<br>(CH<sub>3</sub>)<sub>2</sub>C=O + O=CH–CH<sub>2</sub>–CH=O + O=CH–CH<sub>2</sub>–CH<sub>3</sub><br>⇒ X là (CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>2</sub>–CH=CH–CH<sub>2</sub>–CH<sub>3</sub> (2-methylocta-2,5-diene).<br>• Cộng Br<sub>2</sub> dư thu được Y: CH<sub>3</sub>–C(CH<sub>3</sub>)(Br)–CH(Br)–CH<sub>2</sub>–CH(Br)–CH(Br)–CH<sub>2</sub>–CH<sub>3</sub>.<br>• Đánh số từ đầu trái (ưu tiên tổng chỉ số vị trí nhỏ nhất): C1–C2(CH<sub>3</sub>,Br)–C3(Br)–C4–C5(Br)–C6(Br)–C7–C8.<br>• Tên IUPAC của Y: 2,3,5,6-tetrabromo-2-methyloctane.<br>• Tổng chỉ số vị trí nhánh và nhóm thế = 2 + 3 + 5 + 6 + 2 = <b>18</b>.",
+    "image": "images/vdc01_q7_ozone.webp"
+  },
+  {
+    "id": "vdc01_q8",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Oleum Z (H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>) được tạo thành khi cho 100 kg dung dịch H<sub>2</sub>SO<sub>4</sub> 98% hấp thụ hoàn toàn 25 kg SO<sub>3</sub>. Phần trăm khối lượng SO<sub>3</sub> trong Z là b%. Xác định giá trị của b (không làm tròn kết quả trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).</p>",
+    "answer": "12,9",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên trừ lượng SO<sub>3</sub> đã phản ứng với 2 kg H<sub>2</sub>O trong dung dịch H<sub>2</sub>SO<sub>4</sub> 98%"
+    ],
+    "hints": [
+      "m<sub>SO3 phản ứng</sub> = (2/18)×80 = 80/9 kg.",
+      "b = (25 − 80/9) / 125 × 100%."
+    ],
+    "solution": "• Trong 100 kg dung dịch H<sub>2</sub>SO<sub>4</sub> 98% có 2 kg H<sub>2</sub>O.<br>• SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub> ⇒ m<sub>SO3 phản ứng</sub> = (2/18)×80 = 80/9 kg.<br>• m<sub>SO3 dư trong Z</sub> = 25 − 80/9 = 145/9 kg; tổng khối lượng oleum Z = 100 + 25 = 125 kg.<br>• b = (145/9) / 125 × 100% = 12,889% ≈ <b>12,9%</b>."
+  },
+  {
+    "id": "vdc01_q9",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Để đánh giá mức độ tự diễn biến của phản ứng tại nhiệt độ T, dùng Δ<sub>r</sub>G°<sub>T</sub> = Δ<sub>r</sub>H°<sub>T</sub> − T·Δ<sub>r</sub>S°<sub>T</sub> (tự xảy ra khi Δ<sub>r</sub>G°<sub>T</sub> &lt; 0). Tính giá trị thấp nhất của T (K, làm tròn đến hàng đơn vị) để phản ứng sau tự xảy ra:<br>CaCO<sub>3</sub>(s) → CaO(s) + CO<sub>2</sub>(g)</p><p>Biết Δ<sub>r</sub>S°<sub>298</sub> = 159,26 J/mol·K và nhiệt tạo thành chuẩn (coi Δ<sub>r</sub>H°, Δ<sub>r</sub>S° không đổi theo nhiệt độ): CaCO<sub>3</sub>(s) = −1207,0 kJ/mol; CaO(s) = −635,0 kJ/mol; CO<sub>2</sub>(g) = −393,5 kJ/mol.</p>",
+    "answer": "1121",
+    "tolerance": 1,
+    "unit": "K",
+    "traps": [
+      "Quên đổi kJ sang J khi chia cho Δ<sub>r</sub>S°"
+    ],
+    "hints": [
+      "Δ<sub>r</sub>H° = (−635,0 − 393,5) − (−1207,0) = +178,5 kJ/mol.",
+      "T = 178 500 / 159,26."
+    ],
+    "solution": "• Δ<sub>r</sub>H°<sub>298</sub> = (−635,0 − 393,5) − (−1207,0) = +178,5 kJ/mol = 178 500 J/mol.<br>• Để Δ<sub>r</sub>G°<sub>T</sub> &lt; 0 ⇔ T &gt; Δ<sub>r</sub>H° / Δ<sub>r</sub>S° = 178 500 / 159,26 = 1120,81 K.<br>• Giá trị thấp nhất (làm tròn đến hàng đơn vị): <b>1121 K</b>."
+  },
+  {
+    "id": "vdc01_q10",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 01",
+    "stem": "<p>Trong công nghiệp sản xuất sulfuric acid, người ta dùng dung dịch H<sub>2</sub>SO<sub>4</sub> 98% hấp thụ hoàn toàn SO<sub>3</sub> tạo thành oleum. Lấy 5,16 gam oleum pha loãng với nước cất thu được 1000 mL dung dịch H<sub>2</sub>SO<sub>4</sub> loãng (dung dịch X). Chuẩn độ 10,0 mL dung dịch X bằng dung dịch chuẩn NaOH 0,1 M với chỉ thị phenolphthalein. Kết quả 3 lần chuẩn độ: 12,1 mL; 12,0 mL; 11,9 mL. Để sản xuất được 20 tấn oleum ở trên cần dùng m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98%. Tính giá trị của m (làm tròn đến hàng phần trăm).</p>",
+    "answer": "6,98",
+    "tolerance": 0.01,
+    "unit": "tấn",
+    "traps": [
+      "Không tính đúng lượng H<sub>2</sub>SO<sub>4</sub> ban đầu trong oleum trước khi bảo toàn H"
+    ],
+    "hints": [
+      "V<sub>NaOH tb</sub> = 12,0 mL ⇒ n<sub>H2SO4(X)</sub> = 0,06 mol.",
+      "Giải hệ 98x + 80y = 5,16 và x + y = 0,06 ⇒ x = 0,02 mol (oleum là H<sub>2</sub>SO<sub>4</sub>·2SO<sub>3</sub>)."
+    ],
+    "solution": "• V<sub>NaOH tb</sub> = (12,1 + 12,0 + 11,9)/3 = 12,0 mL ⇒ trong 1000 mL X có n<sub>H2SO4</sub> = 100 × ½ × 0,1 × 0,012 = 0,06 mol.<br>• Trong 5,16 g oleum gồm x mol H<sub>2</sub>SO<sub>4</sub> và y mol SO<sub>3</sub>:<br>98x + 80y = 5,16 và x + y = 0,06 ⇒ x = 0,02 mol; y = 0,04 mol (H<sub>2</sub>SO<sub>4</sub>·2SO<sub>3</sub>, M = 258).<br>• Trong 20 tấn oleum có n<sub>H2SO4</sub> = 20 × (0,02 / 5,16) = 20 / 258 (Mmol).<br>• Bảo toàn H với m tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 98%: m/90 = 20/258 ⇒ m = 1800 / 258 = 6,9767 ≈ <b>6,98 tấn</b>."
+  }
+]

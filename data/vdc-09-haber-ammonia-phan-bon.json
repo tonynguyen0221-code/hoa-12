@@ -1,0 +1,208 @@
+[
+  {
+    "id": "vdc09_q1",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Sản xuất NH<sub>3</sub> theo quy trình Haber gồm: (a) CH<sub>4</sub>(g) + 2H<sub>2</sub>O(g) → CO<sub>2</sub>(g) + 4H<sub>2</sub>(g); (b) CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g); (c) N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) (Δ<sub>r</sub>H° = −92 kJ). 80% nhiệt tỏa ra từ (b) cung cấp cho (a). Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): CH<sub>4</sub>(g) = −74,6; CO<sub>2</sub>(g) = −393,5; H<sub>2</sub>O(g) = −241,8. Để sản xuất 0,36 tấn H<sub>2</sub> cần m tấn CH<sub>4</sub> và thải V m<sup>3</sup> CO<sub>2</sub> (đkc). Cho các phát biểu:<br>(1) Phản ứng (a) có Δ<sub>r</sub>H°<sub>298</sub> = +164,7 kJ.<br>(2) Cả (a), (b), (c) đều thuận lợi về mặt năng lượng.<br>(3) Giá trị m xấp xỉ 0,905 tấn.<br>(4) Giá trị V xấp xỉ 1 402,2 m<sup>3</sup>.<br>(5) Để tăng hiệu suất tổng hợp NH<sub>3</sub> cần giảm nhiệt độ về nhiệt độ phòng.<br>(6) Nên hóa lỏng và tách NH<sub>3</sub> ra ngoài để tăng hiệu suất.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "1346",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Cho rằng hạ nhiệt độ về nhiệt độ phòng có lợi cho công nghiệp (thực tế tốc độ phản ứng quá chậm)"
+    ],
+    "hints": [
+      "Δ<sub>r</sub>H°(a) = +164,7 kJ; Δ<sub>r</sub>H°(b) = −802,5 kJ.",
+      "n<sub>CH4(a)</sub> = 0,045 Mmol; n<sub>CH4(b)</sub> = (0,045×164,7)/(0,8×802,5) = 0,011544 Mmol."
+    ],
+    "solution": "• (1) <b>Đúng</b>: Δ<sub>r</sub>H°(a) = −393,5 − [−74,6 + 2(−241,8)] = +164,7 kJ.<br>• (2) <b>Sai</b>: Phản ứng (a) thu nhiệt mạnh (Δ<sub>r</sub>H° &gt; 0), không thuận lợi về năng lượng.<br>• (3) <b>Đúng</b>: n<sub>H2</sub> = 0,18 Mmol ⇒ n<sub>CH4(a)</sub> = 0,045 Mmol; Δ<sub>r</sub>H°(b) = −802,5 kJ ⇒ n<sub>CH4(b)</sub> = (0,045×164,7)/(0,8×802,5) = 0,011544 Mmol ⇒ m = (0,045 + 0,011544)×16 = 0,9047 ≈ 0,905 tấn.<br>• (4) <b>Đúng</b>: n<sub>CO2</sub> = n<sub>CH4</sub> ≈ 0,905/16 = 0,05656 Mmol ⇒ V ≈ 1 402,2 m<sup>3</sup>.<br>• (5) <b>Sai</b>: Nhiệt độ phòng làm tốc độ phản ứng quá chậm (công nghiệp dùng 400–450 °C).<br>• (6) <b>Đúng</b>.<br>⇒ Đáp số: <b>1346</b>."
+  },
+  {
+    "id": "vdc09_q2",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Sản xuất NH<sub>3</sub> từ không khí, hơi nước và CH<sub>4</sub> theo các phản ứng (1) CH<sub>4</sub> + 2H<sub>2</sub>O → CO<sub>2</sub> + 4H<sub>2</sub> và (2) CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O (hiệu suất 100%). Nếu lấy 420,85 m<sup>3</sup> không khí (21,03% O<sub>2</sub>; 78,02% N<sub>2</sub>) thì cần lấy x m<sup>3</sup> CH<sub>4</sub> (cùng điều kiện) để thu đủ N<sub>2</sub> và H<sub>2</sub> theo tỉ lệ thể tích 1 : 3. Tính x (làm tròn đến hàng đơn vị).</p>",
+    "answer": "291",
+    "tolerance": 1,
+    "unit": "m³",
+    "traps": [
+      "Quên lượng CH<sub>4</sub> dùng để khử O<sub>2</sub> trong không khí ở phản ứng (2)"
+    ],
+    "hints": [
+      "V<sub>CH4(2)</sub> = 0,5·V<sub>O2</sub>; V<sub>CH4(1)</sub> = ¾·V<sub>N2</sub> (vì cần V<sub>H2</sub> = 3·V<sub>N2</sub>)."
+    ],
+    "solution": "• V<sub>O2</sub> = 420,85 × 21,03% = 88,505 m<sup>3</sup> ⇒ V<sub>CH4(2)</sub> = 0,5 × 88,505 = 44,252 m<sup>3</sup>.<br>• V<sub>N2</sub> = 420,85 × 78,02% = 328,347 m<sup>3</sup> ⇒ cần V<sub>H2</sub> = 3·V<sub>N2</sub> ⇒ V<sub>CH4(1)</sub> = (3/4)·V<sub>N2</sub> = 246,260 m<sup>3</sup>.<br>• Tổng x = 44,252 + 246,260 = 290,51 ≈ <b>291 m<sup>3</sup></b>."
+  },
+  {
+    "id": "vdc09_q4",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Sản xuất phân urea (NH<sub>2</sub>)<sub>2</sub>CO (độ dinh dưỡng 46% N) từ 991,6 m<sup>3</sup> (đkc) hỗn hợp N<sub>2</sub> và H<sub>2</sub> (tỉ lệ mol 1 : 3) và 400 kg đá vôi (80% CaCO<sub>3</sub>) với hiệu suất: nhiệt phân đá vôi 80%, tổng hợp NH<sub>3</sub> 18%, tổng hợp urea 75%. Tính khối lượng phân urea (kg, làm tròn đến hàng phần mười) thu được.</p>",
+    "answer": "82,2",
+    "tolerance": 0.1,
+    "unit": "kg",
+    "traps": [
+      "Không xác định chất phản ứng hết giữa NH<sub>3</sub> và CO<sub>2</sub> hoặc quên quy đổi sang phân urea độ dinh dưỡng 46%"
+    ],
+    "hints": [
+      "n<sub>N2</sub> = 10 000 mol ⇒ n<sub>NH3</sub> = 3 600 mol; n<sub>CO2</sub> = 2 560 mol ⇒ NH<sub>3</sub> hết.",
+      "n<sub>urea</sub> = 1 800 × 75% = 1 350 mol ⇒ m<sub>phân</sub> = (1350×28/1000) / 0,46."
+    ],
+    "solution": "• n<sub>khí X</sub> = 991 600 / 24,79 = 40 000 mol ⇒ n<sub>N2</sub> = 10 000 mol, n<sub>H2</sub> = 30 000 mol ⇒ n<sub>NH3</sub> = 20 000 × 18% = 3 600 mol.<br>• n<sub>CaCO3</sub> = (400 000 × 80%) / 100 = 3 200 mol ⇒ n<sub>CO2</sub> = 3 200 × 80% = 2 560 mol.<br>• CO<sub>2</sub> + 2NH<sub>3</sub> → (NH<sub>2</sub>)<sub>2</sub>CO + H<sub>2</sub>O: vì 3 600/2 = 1 800 &lt; 2 560 nên tính theo NH<sub>3</sub>.<br>• n<sub>urea</sub> = 1 800 × 75% = 1 350 mol ⇒ m<sub>N</sub> = 1 350 × 28 = 37 800 g = 37,8 kg.<br>• Khối lượng phân urea độ dinh dưỡng 46% = 37,8 / 0,46 = 82,17 ≈ <b>82,2 kg</b>."
+  },
+  {
+    "id": "vdc09_q5",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Sản xuất ammonia theo chu trình Haber–Bosch từ không khí, hơi nước và CH<sub>4</sub> theo sơ đồ trong hình. Nếu lấy 1 000 m<sup>3</sup> không khí (21% O<sub>2</sub>, 78% N<sub>2</sub>, còn lại CO<sub>2</sub>) thì cần V m<sup>3</sup> CH<sub>4</sub> (cùng điều kiện, giai đoạn 1 hoàn toàn) để thu N<sub>2</sub> và H<sub>2</sub> theo tỉ lệ thể tích 1 : 3. Tính V (làm tròn đến hàng đơn vị).</p>",
+    "answer": "690",
+    "tolerance": 0,
+    "unit": "m³",
+    "traps": [
+      "Quên tính lượng CH<sub>4</sub> khử O<sub>2</sub>"
+    ],
+    "hints": [
+      "V<sub>CH4</sub> = 0,5·V<sub>O2</sub> + 0,75·V<sub>N2</sub>."
+    ],
+    "solution": "• V<sub>O2</sub> = 210 m<sup>3</sup> ⇒ V<sub>CH4(khử O2)</sub> = 105 m<sup>3</sup>.<br>• V<sub>N2</sub> = 780 m<sup>3</sup> ⇒ V<sub>H2</sub> = 3×780 = 2 340 m<sup>3</sup> ⇒ V<sub>CH4(tạo H2)</sub> = 2 340 / 4 = 585 m<sup>3</sup>.<br>• Tổng V = 105 + 585 = <b>690 m<sup>3</sup></b>.",
+    "image": "images/vdc09_q5_haber_bosch.webp"
+  },
+  {
+    "id": "vdc09_q6",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Sản xuất 6,63 tấn khí NH<sub>3</sub> (hiệu suất tổng hợp H = 25%) từ N<sub>2</sub> và H<sub>2</sub> (tỉ lệ 1 : 3) điều chế bằng phản ứng hoàn toàn của không khí (21% O<sub>2</sub>, 78% N<sub>2</sub>), hơi nước và CH<sub>4</sub>: (1) CH<sub>4</sub> + 2H<sub>2</sub>O → CO<sub>2</sub> + 4H<sub>2</sub>; (2) CH<sub>4</sub> + 2O<sub>2</sub> → CO<sub>2</sub> + 2H<sub>2</sub>O (hơi nước sinh ra ở (2) được tận dụng cho (1)). Gọi m (tấn) là tổng khối lượng CH<sub>4</sub> và hơi nước cần cấp từ ngoài. Giá trị của m là bao nhiêu (làm tròn đến hàng phần mười)?</p>",
+    "answer": "28,3",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [
+      "Quên trừ lượng H<sub>2</sub>O sinh ra ở phản ứng (2) đã được tuần hoàn lại cho phản ứng (1)"
+    ],
+    "hints": [
+      "n<sub>NH3</sub> = 0,39 Mmol ⇒ n<sub>N2 cần</sub> = 0,78 Mmol, n<sub>H2 cần</sub> = 2,34 Mmol.",
+      "n<sub>O2</sub> = 0,78×(21/78) = 0,21 Mmol ⇒ n<sub>CH4</sub> = 0,69 Mmol; n<sub>H2O cấp thêm</sub> = 1,17 − 0,21 = 0,96 Mmol."
+    ],
+    "solution": "• n<sub>NH3</sub> = 6,63 / 17 = 0,39 Mmol; với H = 25% cần n<sub>N2</sub> = 0,39 / (2×0,25) = 0,78 Mmol và n<sub>H2</sub> = 2,34 Mmol.<br>• Từ không khí (21% O<sub>2</sub>, 78% N<sub>2</sub>): n<sub>O2</sub> = 0,78 × (21/78) = 0,21 Mmol.<br>• Phản ứng (2): dùng 0,105 Mmol CH<sub>4</sub>, sinh ra 0,21 Mmol H<sub>2</sub>O.<br>• Phản ứng (1): tạo 2,34 Mmol H<sub>2</sub> cần 0,585 Mmol CH<sub>4</sub> và 1,17 Mmol H<sub>2</sub>O ⇒ lượng H<sub>2</sub>O cần cấp thêm = 1,17 − 0,21 = 0,96 Mmol.<br>• Tổng m = (0,105 + 0,585)×16 + 0,96×18 = 11,04 + 17,28 = 28,32 ≈ <b>28,3 tấn</b>."
+  },
+  {
+    "id": "vdc09_q7",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Sản xuất NH<sub>3</sub> từ 841,7 m<sup>3</sup> không khí (21,03% O<sub>2</sub>; 78,02% N<sub>2</sub>), x m<sup>3</sup> khí CH<sub>4</sub> và y m<sup>3</sup> hơi nước (tận dụng hơi nước sinh ra từ phản ứng khử O<sub>2</sub>) để thu đủ N<sub>2</sub> và H<sub>2</sub> theo tỉ lệ 1 : 3. Giá trị của x + y là bao nhiêu (làm tròn đến số nguyên gần nhất)?</p>",
+    "answer": "1389",
+    "tolerance": 1,
+    "unit": "m³",
+    "traps": [
+      "Quên trừ lượng hơi nước sinh ra ở phản ứng khử O<sub>2</sub>"
+    ],
+    "hints": [
+      "x = 0,5·V<sub>O2</sub> + 0,75·V<sub>N2</sub>; y = 1,5·V<sub>N2</sub> − V<sub>O2</sub>."
+    ],
+    "solution": "• V<sub>O2</sub> = 841,7 × 21,03% = 177,01 m<sup>3</sup>; V<sub>N2</sub> = 841,7 × 78,02% = 656,69 m<sup>3</sup>.<br>• x = 0,5·V<sub>O2</sub> + 0,75·V<sub>N2</sub> = 88,505 + 492,52 = 581,03 m<sup>3</sup>.<br>• y = 1,5·V<sub>N2</sub> − V<sub>O2</sub> = 985,04 − 177,01 = 808,03 m<sup>3</sup>.<br>• x + y = 581,03 + 808,03 = 1389,06 ≈ <b>1389 m<sup>3</sup></b>."
+  },
+  {
+    "id": "vdc09_q8",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Tổng hợp NH<sub>3</sub> theo dây chuyền Haber (hình vẽ): dòng khí N<sub>2</sub> và H<sub>2</sub> (tỉ lệ mol 1 : 3) đi qua điểm X vào tháp tổng hợp với tốc độ 800 mol/s xảy ra phản ứng N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H°<sub>298</sub> = −91,8 kJ (*). Cho các phát biểu:<br>(1) Khi giảm áp suất, cân bằng (*) chuyển dịch theo chiều thuận.<br>(2) Dòng khí qua điểm Y vào tháp làm lạnh có tốc độ nhỏ hơn 800 mol/s.<br>(3) Nếu tốc độ dòng khí tái sử dụng qua điểm Z là 640 mol/s thì hiệu suất phản ứng (*) là 40%.<br>(4) Phản ứng (*) là phản ứng tỏa nhiệt.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "24",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm hiệu suất 40% ở phát biểu (3): dòng khí tại Z là N<sub>2</sub> và H<sub>2</sub> còn dư (640 mol/s) nên đã phản ứng 160/800 = 20%"
+    ],
+    "hints": [
+      "Tại Z sau khi tách NH<sub>3</sub> lỏng, chỉ còn N<sub>2</sub> và H<sub>2</sub> dư = 640 mol/s ⇒ lượng phản ứng = 800 − 640 = 160 mol/s."
+    ],
+    "solution": "• (1) <b>Sai</b>: Giảm áp suất làm cân bằng chuyển dịch về phía nhiều phân tử khí hơn (chiều nghịch).<br>• (2) <b>Đúng</b>: Phản ứng thuận làm giảm số mol khí nên tốc độ dòng khí tại Y &lt; 800 mol/s.<br>• (3) <b>Sai</b>: Dòng khí tái sử dụng tại Z là N<sub>2</sub> + H<sub>2</sub> dư = 640 mol/s ⇒ đã phản ứng 800 − 640 = 160 mol/s ⇒ H = 160 / 800 = 20% (≠ 40%).<br>• (4) <b>Đúng</b> (Δ<sub>r</sub>H° &lt; 0).<br>⇒ Đáp số: <b>24</b>.",
+    "image": "images/vdc09_q8_day_chuyen_haber.webp"
+  },
+  {
+    "id": "vdc09_q9",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Từ nguồn nguyên liệu gồm 448 m<sup>3</sup> (đktc, 22,4 L/mol) hỗn hợp N<sub>2</sub> và H<sub>2</sub> (tỉ lệ mol 1 : 3) và 200 kg đá vôi (80% CaCO<sub>3</sub>), điều chế được m kg phân urea (NH<sub>2</sub>)<sub>2</sub>CO có độ dinh dưỡng 46% N. Biết hiệu suất tổng hợp NH<sub>3</sub>, nung vôi và sản xuất urea lần lượt là 18%, 80% và 75%. Tính giá trị của m (làm tròn đến hàng đơn vị).</p>",
+    "answer": "41",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Tính theo CO<sub>2</sub> thay vì NH<sub>3</sub> (NH<sub>3</sub> phản ứng hết)"
+    ],
+    "hints": [
+      "n<sub>N2</sub> = 5 kmol ⇒ n<sub>NH3</sub> = 1,8 kmol; n<sub>CO2</sub> = 1,28 kmol ⇒ tính theo NH<sub>3</sub>."
+    ],
+    "solution": "• n<sub>hỗn hợp</sub> = 448 / 22,4 = 20 kmol ⇒ n<sub>N2</sub> = 5 kmol ⇒ n<sub>NH3</sub> = 10 × 18% = 1,8 kmol.<br>• n<sub>CO2</sub> = (200 × 80% / 100) × 80% = 1,28 kmol.<br>• Vì 1,8/2 = 0,9 &lt; 1,28 nên tính theo NH<sub>3</sub>: n<sub>urea</sub> = 0,9 × 75% = 0,675 kmol.<br>• m<sub>N</sub> = 0,675 × 28 = 18,9 kg ⇒ m<sub>phân urea (46%)</sub> = 18,9 / 0,46 = 41,09 ≈ <b>41 kg</b>."
+  },
+  {
+    "id": "vdc09_q10",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Sản xuất (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> qua 2 giai đoạn: (1) 2NH<sub>3</sub> + CO<sub>2</sub> + H<sub>2</sub>O → (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub> (H<sub>1</sub> = 80%); (2) (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub> + CaSO<sub>4</sub>·2H<sub>2</sub>O → (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> + CaCO<sub>3</sub> + 2H<sub>2</sub>O (H<sub>2</sub> = 90%). Muốn điều chế 2,64 tấn (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> cần ít nhất x tấn NH<sub>3</sub>, y tấn CO<sub>2</sub> và z tấn CaSO<sub>4</sub>·2H<sub>2</sub>O (mỗi giá trị làm tròn đến chữ số thập phân thứ 2). Tính tổng x + y + z.</p>",
+    "answer": "5,98",
+    "tolerance": 0.02,
+    "unit": "tấn",
+    "traps": [
+      "Chia CaSO<sub>4</sub>·2H<sub>2</sub>O cho cả H<sub>1</sub> và H<sub>2</sub> (thực tế CaSO<sub>4</sub>·2H<sub>2</sub>O chỉ tham gia giai đoạn 2 nên chỉ chia cho H<sub>2</sub> = 90%)"
+    ],
+    "hints": [
+      "n<sub>(NH4)2SO4</sub> = 2,64/132 = 0,02 Mmol.",
+      "z chỉ tính qua H<sub>2</sub> = 90%; x, y tính qua cả H<sub>1</sub> = 80% và H<sub>2</sub> = 90%."
+    ],
+    "solution": "• n<sub>(NH4)2SO4</sub> = 2,64 / 132 = 0,02 Mmol.<br>• Ở giai đoạn 2 (H<sub>2</sub> = 90%): n<sub>CaSO4·2H2O</sub> = n<sub>(NH4)2CO3</sub> = 0,02 / 0,90 = 0,02222 Mmol ⇒ z = 0,02222 × 172 = 3,82 tấn.<br>• Ở giai đoạn 1 (H<sub>1</sub> = 80%): n<sub>CO2</sub> = 0,02222 / 0,80 = 0,02778 Mmol ⇒ y = 0,02778 × 44 = 1,22 tấn; n<sub>NH3</sub> = 2×0,02778 ⇒ x = 0,05556 × 17 = 0,94 tấn.<br>• Tổng x + y + z = 0,94 + 1,22 + 3,82 = <b>5,98 tấn</b>."
+  },
+  {
+    "id": "vdc09_q11",
+    "grade": "11",
+    "chapter": "Cân bằng & Quy trình Haber",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 09",
+    "stem": "<p>Sản xuất NH<sub>3</sub> từ 120 m<sup>3</sup> không khí (20% O<sub>2</sub>, 80% N<sub>2</sub>), x m<sup>3</sup> CH<sub>4</sub> và y m<sup>3</sup> hơi nước (tận dụng hơi nước sinh ra ở phản ứng khử O<sub>2</sub>) để thu N<sub>2</sub> và H<sub>2</sub> theo tỉ lệ 1 : 3. Tổng giá trị x + y là bao nhiêu (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "204",
+    "tolerance": 0,
+    "unit": "m³",
+    "traps": [
+      "Quên trừ 24 m<sup>3</sup> hơi nước tạo thành ở phản ứng khử O<sub>2</sub>"
+    ],
+    "hints": [
+      "V<sub>O2</sub> = 24 m<sup>3</sup>, V<sub>N2</sub> = 96 m<sup>3</sup> ⇒ x = 12 + 72 = 84 m<sup>3</sup>; y = 144 − 24 = 120 m<sup>3</sup>."
+    ],
+    "solution": "• V<sub>O2</sub> = 24 m<sup>3</sup>; V<sub>N2</sub> = 96 m<sup>3</sup> ⇒ cần V<sub>H2</sub> = 288 m<sup>3</sup>.<br>• x = 0,5×24 + 288/4 = 12 + 72 = 84 m<sup>3</sup>.<br>• y = 288/2 − 24 = 144 − 24 = 120 m<sup>3</sup>.<br>• Tổng x + y = 84 + 120 = <b>204 m<sup>3</sup></b>."
+  }
+]

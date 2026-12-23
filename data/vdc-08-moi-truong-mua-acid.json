@@ -1,0 +1,187 @@
+[
+  {
+    "id": "vdc08_q1",
+    "grade": "10",
+    "chapter": "Halogen",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Xử lí ion cyanide (CN<sup>−</sup>) trong nước thải bằng khí Cl<sub>2</sub> ở pH = 9: 2CN<sup>−</sup> + 5Cl<sub>2</sub> + 8OH<sup>−</sup> → 2CO<sub>2</sub> + N<sub>2</sub> + 10Cl<sup>−</sup> + 4H<sub>2</sub>O. Dùng 84 m<sup>3</sup> khí Cl<sub>2</sub> (đkc, 24,79 L/mol) để xử lí 400 m<sup>3</sup> nước thải có hàm lượng CN<sup>−</sup> ban đầu là x mg/L. Sau xử lí còn lại 0,07 mg/L CN<sup>−</sup>. Giá trị của x là bao nhiêu (làm tròn đến hàng phần mười)?</p>",
+    "answer": "88,2",
+    "tolerance": 0.1,
+    "unit": "mg/L",
+    "traps": [
+      "Quên cộng lại 0,07 mg/L CN<sup>−</sup> còn dư sau xử lí"
+    ],
+    "hints": [
+      "n<sub>Cl2</sub> = 84 000 / 24,79 = 3388,46 mol ⇒ n<sub>CN− bị khử</sub> = (2/5)·n<sub>Cl2</sub>.",
+      "Đổi sang mg/L trong 400 000 L rồi cộng 0,07."
+    ],
+    "solution": "• n<sub>Cl2</sub> = 84 000 / 24,79 = 3388,463 mol ⇒ n<sub>CN− phản ứng</sub> = (2/5) × 3388,463 = 1355,385 mol.<br>• m<sub>CN− bị khử</sub> = 1355,385 × 26 = 35 240 g = 3,524×10<sup>7</sup> mg.<br>• Hàm lượng CN<sup>−</sup> giảm đi = 3,524×10<sup>7</sup> / 400 000 = 88,10 mg/L.<br>• Hàm lượng ban đầu: x = 88,10 + 0,07 = 88,17 ≈ <b>88,2 mg/L</b>."
+  },
+  {
+    "id": "vdc08_q2",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Nghiên cứu xác định hàm lượng NH<sub>4</sub><sup>+</sup> trong nước bề mặt (so với chuẩn &lt; 3 mg/L): pha loãng mẫu nước <b>10 lần</b> tạo mẫu thử, đo bằng phương pháp indophenol thu được hàm lượng NH<sub>4</sub><sup>+</sup> trong mẫu thử là 1,44 mg/L. Cho các phát biểu:<br>(1) Phú dưỡng làm tăng nồng độ O<sub>2</sub> hòa tan trong nước.<br>(2) Hàm lượng nguyên tố N ở dạng NH<sub>4</sub><sup>+</sup> trong mẫu thử là 1,12 mg/L.<br>(3) Kết quả chứng tỏ NH<sub>4</sub><sup>+</sup> có nguồn gốc từ phân bón đồng ruộng.<br>(4) Kết quả khẳng định nước không có ion NO<sub>3</sub><sup>−</sup>.<br>(5) Mục đích thí nghiệm là kiểm tra hàm lượng NH<sub>4</sub><sup>+</sup> có vượt chuẩn cho phép không.<br>(6) Hàm lượng NH<sub>4</sub><sup>+</sup> trong mẫu nước ban đầu là 1,44 mg/L.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "25",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Quên rằng mẫu đã pha loãng 10 lần nên nồng độ ban đầu là 14,4 mg/L chứ không phải 1,44 mg/L"
+    ],
+    "hints": [
+      "(2): m<sub>N</sub> = 1,44 × (14/18) = 1,12 mg/L.",
+      "(1) sai vì phú dưỡng làm giảm O<sub>2</sub> hòa tan."
+    ],
+    "solution": "• (1) <b>Sai</b>: Phú dưỡng làm giảm nồng độ O<sub>2</sub> hòa tan.<br>• (2) <b>Đúng</b>: Hàm lượng N = 1,44 × (14/18) = 1,12 mg/L.<br>• (3), (4) <b>Sai</b>: Không đủ dữ kiện kết luận nguồn gốc NH<sub>4</sub><sup>+</sup> hay sự vắng mặt của NO<sub>3</sub><sup>−</sup>.<br>• (5) <b>Đúng</b>.<br>• (6) <b>Sai</b>: Mẫu đã pha loãng 10 lần nên nồng độ ban đầu = 14,4 mg/L.<br>⇒ Đáp số: <b>25</b>."
+  },
+  {
+    "id": "vdc08_q3",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Điều chế CuSO<sub>4</sub>·5H<sub>2</sub>O từ quặng Cu<sub>2</sub>S theo sơ đồ: Cu<sub>2</sub>S → CuO → CuSO<sub>4</sub>(aq) → CuSO<sub>4</sub>·5H<sub>2</sub>O(s). Cho các phát biểu:<br>(1) CuSO<sub>4</sub>·5H<sub>2</sub>O có màu trắng, CuSO<sub>4</sub> khan có màu xanh.<br>(2) Từ 2,0 tấn nguyên liệu chứa 96% Cu<sub>2</sub>S (H = 85%) điều chế được 5 100 kg CuSO<sub>4</sub>·5H<sub>2</sub>O.<br>(3) Ao nuôi 3 000 m<sup>2</sup>, sâu 0,7 m, xử lý 3 ngày × 0,25 g/m<sup>3</sup> cần 1,575 kg CuSO<sub>4</sub>·5H<sub>2</sub>O.<br>(4) Để pha 1,0 L dung dịch CuSO<sub>4</sub> 10<sup>−4</sup> M cần 25,0 mg CuSO<sub>4</sub>·5H<sub>2</sub>O.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "234",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm ngược màu của CuSO<sub>4</sub> khan (trắng) và CuSO<sub>4</sub>·5H<sub>2</sub>O (xanh lam)"
+    ],
+    "hints": [
+      "Kiểm tra từng phép tính ở (2), (3), (4)."
+    ],
+    "solution": "• (1) <b>Sai</b>: CuSO<sub>4</sub>·5H<sub>2</sub>O màu xanh lam, còn CuSO<sub>4</sub> khan màu trắng.<br>• (2) <b>Đúng</b>: (2000×0,96/160)×2×250×0,85 = 5 100 kg.<br>• (3) <b>Đúng</b>: 3000 × 0,7 × 3 × 0,25 = 1 575 g = 1,575 kg.<br>• (4) <b>Đúng</b>: 1,0 × 10<sup>−4</sup> × 250 × 1000 = 25,0 mg.<br>⇒ Đáp số: <b>234</b>."
+  },
+  {
+    "id": "vdc08_q4",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Xử lí nước sau lũ dùng phèn chua (30,0 g/m<sup>3</sup>) hoặc PAC (poly aluminium chloride, 9,0 g/m<sup>3</sup>). Cho các phát biểu:<br>(1) Phèn chua và PAC làm trong nước nhờ ion Al<sup>3+</sup> thủy phân tạo kết tủa keo Al(OH)<sub>3</sub> lắng các hạt phù sa.<br>(2) PAC dạng bột dễ hút ẩm, tạo môi trường điện li thúc đẩy ăn mòn kim loại nên bảo quản kín, không đựng trong vật dụng kim loại.<br>(3) Để làm trong 3 000 L nước phù sa cần 90 gam phèn chua hoặc 27 gam PAC.<br>(4) Để khử trùng 3 000 L nước bằng cloramin-B (1 viên 250 mg dùng cho 30 L nước) cần 100 viên.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "1234",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm đơn vị 3 000 L = 3 m<sup>3</sup>"
+    ],
+    "hints": [
+      "Kiểm tra từng phát biểu: 3 m<sup>3</sup> × 30 g = 90 g; 3 m<sup>3</sup> × 9 g = 27 g; 3000/30 = 100 viên."
+    ],
+    "solution": "• Cả 4 phát biểu (1), (2), (3), (4) đều <b>Đúng</b>: 3 000 L = 3 m<sup>3</sup> cần 3×30 = 90 g phèn chua (hoặc 3×9 = 27 g PAC) và 3 000/30 = 100 viên cloramin-B.<br>⇒ Đáp số: <b>1234</b>."
+  },
+  {
+    "id": "vdc08_q6",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Cho các phát biểu về hiện tượng mưa acid:<br>(1) Khi nước mưa có pH nhỏ hơn 4,5 thì gọi là hiện tượng mưa acid.<br>(2) Tác nhân chính gây mưa acid là SO<sub>2</sub> và CH<sub>4</sub>.<br>(3) Mưa acid gây tác động xấu đến môi trường, ăn mòn công trình đá và kim loại.<br>(4) Đốt cháy 30 kg lưu huỳnh tạo SO<sub>2</sub>; 25% lượng SO<sub>2</sub> bay vào khí quyển chuyển hết thành H<sub>2</sub>SO<sub>4</sub> trong nước mưa có nồng độ 1,25×10<sup>−5</sup> M thì thể tích nước mưa bị nhiễm acid là 18 750 m<sup>3</sup>.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm ngưỡng pH của mưa acid là 4,5 (đúng là pH &lt; 5,6)"
+    ],
+    "hints": [
+      "(4): n<sub>H2SO4</sub> = (30 000/32) × 25% = 234,375 mol ⇒ V = 234,375 / (1,25×10<sup>−5</sup>) L."
+    ],
+    "solution": "• (1) <b>Sai</b>: Mưa acid là nước mưa có pH &lt; 5,6.<br>• (2) <b>Sai</b>: Tác nhân chính là SO<sub>2</sub> và các oxide của nitrogen (NO<sub>x</sub>), không phải CH<sub>4</sub>.<br>• (3) <b>Đúng</b>.<br>• (4) <b>Đúng</b>: n<sub>H2SO4</sub> = (30 000/32) × 25% = 234,375 mol ⇒ V = 234,375 / 1,25·10<sup>−5</sup> = 18 750 000 L = 18 750 m<sup>3</sup>.<br>⇒ Đáp số: <b>34</b>."
+  },
+  {
+    "id": "vdc08_q7",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Một lò nung vôi công nghiệp công suất 420 tấn CaO/ngày: phân hủy 1 kg CaCO<sub>3</sub> cần 1 800 kJ; đốt 1 kg than đá tỏa 27 000 kJ (50% nhiệt truyền cho đá vôi). Than chứa 1% S, 80% S cháy thành SO<sub>2</sub> và 1,6% lượng SO<sub>2</sub> phát thải ra khí quyển. Cho các phát biểu:<br>(1) Phản ứng nhiệt phân đá vôi là phản ứng tỏa nhiệt.<br>(2) Khối lượng đá vôi sử dụng mỗi ngày là 750 tấn.<br>(3) Khối lượng than đá sử dụng mỗi ngày là 100 tấn.<br>(4) Toàn bộ SO<sub>2</sub> phát thải trong 30 ngày chuyển thành H<sub>2</sub>SO<sub>4</sub> 2×10<sup>−5</sup> M rơi trên vùng đất 40 km<sup>2</sup> tạo cơn mưa acid có lượng mưa trung bình 15 mm.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "234",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Đổi sai đơn vị giữa km<sup>2</sup>, m<sup>3</sup> và mm ở phát biểu (4)"
+    ],
+    "hints": [
+      "(2): m<sub>CaCO3</sub> = 420 × 100/56 = 750 tấn.",
+      "(3): m<sub>than</sub> = (750×1800)/(27000×0,5) = 100 tấn.",
+      "(4): n<sub>SO2(30 ngày)</sub> = 12 000 mol ⇒ V = 6×10<sup>5</sup> m<sup>3</sup>; h = V / (40×10<sup>6</sup> m<sup>2</sup>) = 0,015 m = 15 mm."
+    ],
+    "solution": "• (1) <b>Sai</b>: Nhiệt phân đá vôi là phản ứng thu nhiệt.<br>• (2) <b>Đúng</b>: m<sub>CaCO3</sub> = 420 × (100/56) = 750 tấn/ngày.<br>• (3) <b>Đúng</b>: Q<sub>cần</sub> = 750×10<sup>3</sup> × 1800 = 1,35×10<sup>9</sup> kJ ⇒ m<sub>than</sub> = 1,35×10<sup>9</sup> / (27 000 × 0,5) = 100 tấn/ngày.<br>• (4) <b>Đúng</b>: Trong 30 ngày đốt 3 000 tấn than ⇒ m<sub>S phát thải</sub> = 3 000×10<sup>6</sup> × 1% × 80% × 1,6% = 384 000 g ⇒ n<sub>H2SO4</sub> = 12 000 mol ⇒ V<sub>mưa</sub> = 12 000 / (2×10<sup>−5</sup>) = 6×10<sup>8</sup> L = 6×10<sup>5</sup> m<sup>3</sup> ⇒ h = 6×10<sup>5</sup> / (40×10<sup>6</sup>) = 0,015 m = 15 mm.<br>⇒ Đáp số: <b>234</b>."
+  },
+  {
+    "id": "vdc08_q8",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Tách SO<sub>2</sub> trong khí thải nhà máy nhiệt điện (lưu lượng 10 000 m<sup>3</sup>/giờ ở đkc, chứa 0,15% thể tích SO<sub>2</sub>) bằng thiết bị khử lưu huỳnh ướt (hình vẽ). Cho các phát biểu:<br>(1) Phương trình tạo mưa acid từ SO<sub>2</sub>: SO<sub>2</sub> + ½O<sub>2</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub>.<br>(2) Mưa acid bào mòn đá vôi (CaCO<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> → CaSO<sub>4</sub> + CO<sub>2</sub> + H<sub>2</sub>O) và phá hủy sắt (Fe + H<sub>2</sub>SO<sub>4</sub> → FeSO<sub>4</sub> + H<sub>2</sub>).<br>(3) Sữa đá vôi hấp thụ SO<sub>2</sub> theo nguyên tắc ngược chiều: CaCO<sub>3</sub> + SO<sub>2</sub> + ½O<sub>2</sub> + 2H<sub>2</sub>O → CaSO<sub>4</sub>·2H<sub>2</sub>O + CO<sub>2</sub>.<br>(4) Khối lượng CaCO<sub>3</sub> tối thiểu tiêu thụ mỗi ngày đêm (24 giờ) để loại bỏ 95% lượng SO<sub>2</sub> là 1 380 kg.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "1234",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Quên nhân 24 giờ cho mỗi ngày đêm ở phát biểu (4)"
+    ],
+    "hints": [
+      "V<sub>SO2(1 ngày)</sub> = 10 000 × 24 × 0,15% = 360 m<sup>3</sup> = 360 000 L."
+    ],
+    "solution": "• (1), (2), (3) đều <b>Đúng</b>.<br>• (4) <b>Đúng</b>: V<sub>SO2/ngày</sub> = 10 000 × 24 × 0,15% = 360 m<sup>3</sup> ⇒ n<sub>SO2</sub> = 360 000 / 24,79 = 14 521,98 mol.<br>m<sub>CaCO3</sub> = 14 521,98 × 95% × 100 / 1000 = 1379,59 ≈ 1 380 kg.<br>⇒ Đáp số: <b>1234</b>.",
+    "image": "images/vdc08_q8_khu_so2_uot.webp"
+  },
+  {
+    "id": "vdc08_q9",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Theo QCVN về khí thải nhiệt điện: C<sub>max</sub> = C · K<sub>p</sub> · K<sub>v</sub> (K<sub>p</sub> = 0,85; khu vực loại 1 có K<sub>v</sub> = 0,6; loại 2 có K<sub>v</sub> = 0,8). Giá trị C (mg/m<sup>3</sup>): NO<sub>2</sub> (than: 650; khí: 250), SO<sub>2</sub> (than: 500; khí: 300). Cho các phát biểu:<br>(1) 5 thông số AQI chủ yếu của EPA gồm: ozone mặt đất, bụi mịn PM2.5/PM10, CO, SO<sub>2</sub> và NO<sub>2</sub>.<br>(2) C<sub>max</sub> của NO<sub>2</sub> với nhiệt điện than ở khu vực loại 1 là 331,5 mg/m<sup>3</sup>.<br>(3) C<sub>max</sub> của NO<sub>2</sub> với nhiệt điện than ở khu vực loại 2 là 442 mg/m<sup>3</sup>.<br>(4) C<sub>max</sub> của SO<sub>2</sub> với nhiệt điện khí ở khu vực loại 2 là 204 mg/m<sup>3</sup>.<br>(5) Phân tích 40 lít không khí gần nhiệt điện than khu vực loại 1 thấy có 1,875×10<sup>−4</sup> mol SO<sub>2</sub> ⇒ nồng độ SO<sub>2</sub> gấp quá hai lần mức cho phép.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "1234",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Đổi sai 40 lít = 0,04 m<sup>3</sup> ở phát biểu (5)"
+    ],
+    "hints": [
+      "(5): C<sub>max</sub>(SO<sub>2</sub> than, loại 1) = 500 × 0,85 × 0,6 = 255 mg/m<sup>3</sup>; đo được = (1,875×10<sup>−4</sup>×64×1000)/0,04 = 300 mg/m<sup>3</sup>."
+    ],
+    "solution": "• (1) <b>Đúng</b>.<br>• (2) <b>Đúng</b>: 650 × 0,85 × 0,6 = 331,5 mg/m<sup>3</sup>.<br>• (3) <b>Đúng</b>: 650 × 0,85 × 0,8 = 442 mg/m<sup>3</sup>.<br>• (4) <b>Đúng</b>: 300 × 0,85 × 0,8 = 204 mg/m<sup>3</sup>.<br>• (5) <b>Sai</b>: C<sub>max</sub> = 500 × 0,85 × 0,6 = 255 mg/m<sup>3</sup>; nồng độ đo được = (1,875·10<sup>−4</sup> × 64 × 1000) / 0,04 = 300 mg/m<sup>3</sup> (chỉ gấp 1,18 lần, không quá 2 lần).<br>⇒ Đáp số: <b>1234</b>."
+  },
+  {
+    "id": "vdc08_q10",
+    "grade": "10",
+    "chapter": "Nhiệt hóa học",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 08",
+    "stem": "<p>Hydrogen được coi là nguồn năng lượng thứ cấp sạch của tương lai với các phương trình nhiệt hóa học:<br>• 2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(g) &nbsp;&nbsp; Δ<sub>r</sub>H°<sub>298</sub> = −483,6 kJ<br>• 2H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2H<sub>2</sub>O(l) &nbsp;&nbsp; Δ<sub>r</sub>H°<sub>298</sub> = −571,6 kJ<br>Nếu đốt cháy hoàn toàn 1 kg khí H<sub>2</sub> bằng khí O<sub>2</sub> tạo thành nước <b>thể hơi</b> thì lượng nhiệt tỏa ra là bao nhiêu kJ?</p>",
+    "answer": "120900",
+    "tolerance": 1,
+    "unit": "kJ",
+    "traps": [
+      "Dùng nhầm Δ<sub>r</sub>H° của nước thể lỏng (−571,6 kJ) hoặc quên chia 2 cho hệ số 2 mol H<sub>2</sub>"
+    ],
+    "hints": [
+      "1 kg H<sub>2</sub> = 500 mol H<sub>2</sub>; 2 mol H<sub>2</sub> tỏa 483,6 kJ ⇒ 1 mol H<sub>2</sub> tỏa 241,8 kJ."
+    ],
+    "solution": "• n<sub>H2</sub> = 1 000 / 2 = 500 mol.<br>• Theo phương trình tạo H<sub>2</sub>O(g), 2 mol H<sub>2</sub> tỏa 483,6 kJ ⇒ 500 mol H<sub>2</sub> tỏa: Q = (500 / 2) × 483,6 = <b>120 900 kJ</b>.<br><i>(Bổ sung lý thuyết bài đọc: Hiện nay khí thiên nhiên (CNG, LNG) là nguồn năng lượng ưu tiên nhưng không vô tận vì là nhiên liệu hóa thạch; H<sub>2</sub> là năng lượng tương lai có thể tái tạo từ nước; ưu điểm của khí thiên nhiên so với than đá/dầu mỏ là cháy sạch, ít phát thải và hiệu suất năng lượng cao.)</i>"
+  }
+]

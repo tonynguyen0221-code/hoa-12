@@ -1,0 +1,249 @@
+[
+  {
+    "id": "vdc07_q1",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Độ cứng của nước được tính bằng tổng lượng Ca<sup>2+</sup> và Mg<sup>2+</sup> quy đổi về mg CaCO<sub>3</sub>/L. Theo quy chuẩn, nước mềm có độ cứng &lt; 60 mg/L. Để làm mềm 100 m<sup>3</sup> nước có độ cứng 120 mg/L (đưa về ngưỡng nước mềm 60 mg/L) cần tối thiểu m kg Na<sub>2</sub>CO<sub>3</sub>. Giá trị của m là bao nhiêu (làm tròn đến hàng phần trăm)?</p>",
+    "answer": "6,36",
+    "tolerance": 0.01,
+    "unit": "kg",
+    "traps": [
+      "Tính loại bỏ hết 120 mg/L (12,72 kg) thay vì chỉ giảm từ 120 xuống ngưỡng nước mềm 60 mg/L"
+    ],
+    "hints": [
+      "Lượng độ cứng tối thiểu cần giảm = 120 − 60 = 60 mg CaCO<sub>3</sub>/L = 0,6 mmol/L.",
+      "Trong 100 m<sup>3</sup> (10<sup>5</sup> L): n<sub>Na2CO3</sub> = 60 mol."
+    ],
+    "solution": "• Để đạt ngưỡng nước mềm (&lt; 60 mg/L), độ cứng cần giảm tối thiểu = 120 − 60 = 60 mg CaCO<sub>3</sub>/L = 0,6 mmol/L.<br>• Trong 100 m<sup>3</sup> = 10<sup>5</sup> L: n<sub>Na2CO3</sub> = n<sub>M2+ cần tách</sub> = 0,6·10<sup>−3</sup> × 10<sup>5</sup> = 60 mol.<br>• m<sub>Na2CO3</sub> = 60 × 106 = 6 360 g = <b>6,36 kg</b>."
+  },
+  {
+    "id": "vdc07_q2",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Cho 5,0 lít nước máy tác dụng với dung dịch BaCl<sub>2</sub> dư thu được 3,606×10<sup>−3</sup> gam kết tủa Ba<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> (M = 601). Xác định nồng độ PO<sub>4</sub><sup>3−</sup> trong nước máy theo mg/L (làm tròn đến hàng phần trăm).</p>",
+    "answer": "0,23",
+    "tolerance": 0.01,
+    "unit": "mg/L",
+    "traps": [
+      "Quên hệ số 2 ion PO<sub>4</sub><sup>3−</sup> trong 1 phân tử Ba<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>"
+    ],
+    "hints": [
+      "n<sub>Ba3(PO4)2</sub> = 3,606×10<sup>−3</sup> / 601 = 6×10<sup>−6</sup> mol ⇒ n<sub>PO4 3−</sub> = 1,2×10<sup>−5</sup> mol."
+    ],
+    "solution": "• n<sub>Ba3(PO4)2</sub> = 3,606·10<sup>−3</sup> / 601 = 6·10<sup>−6</sup> mol ⇒ n<sub>PO4 3−</sub> = 1,2·10<sup>−5</sup> mol (trong 5,0 L).<br>• Nồng độ PO<sub>4</sub><sup>3−</sup> = (1,2·10<sup>−5</sup> × 95 × 1000) / 5,0 = 0,228 ≈ <b>0,23 mg/L</b> (đạt tiêu chuẩn WHO ≤ 0,35 mg/L)."
+  },
+  {
+    "id": "vdc07_q3",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Một mẫu nước chứa các ion Mg<sup>2+</sup>, Ca<sup>2+</sup>, SO<sub>4</sub><sup>2−</sup> (0,0004 M), HCO<sub>3</sub><sup>−</sup> (0,00042 M), Cl<sup>−</sup> (0,0003 M). Tính độ cứng của mẫu nước theo đơn vị mg CaCO<sub>3</sub>/L (làm tròn đến hàng đơn vị).</p>",
+    "answer": "76",
+    "tolerance": 0,
+    "unit": "mg/L",
+    "traps": [
+      "Quên hệ số 2 trước nồng độ SO<sub>4</sub><sup>2−</sup> khi bảo toàn điện tích"
+    ],
+    "hints": [
+      "Bảo toàn điện tích: 2([Ca<sup>2+</sup>] + [Mg<sup>2+</sup>]) = 2(0,0004) + 0,00042 + 0,0003."
+    ],
+    "solution": "• Bảo toàn điện tích: 2([Ca<sup>2+</sup>] + [Mg<sup>2+</sup>]) = 2×0,0004 + 0,00042 + 0,0003 = 0,00152 M.<br>• Tổng [M<sup>2+</sup>] = 0,00076 M = 0,76 mmol/L.<br>• Độ cứng = 0,76 × 100 = <b>76 mg CaCO<sub>3</sub>/L</b> (thuộc loại nước hơi cứng)."
+  },
+  {
+    "id": "vdc07_q4",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Theo quy ước, 1 đơn vị độ cứng ứng với 0,5 mmol Ca<sup>2+</sup> hoặc Mg<sup>2+</sup> trong 1,0 lít nước. Để làm mềm hoàn toàn 10 lít nước cứng chứa Ca<sup>2+</sup>, HCO<sub>3</sub><sup>−</sup> và Cl<sup>−</sup> cần dùng vừa đủ 100 mL dung dịch chứa NaOH 0,2 M và Na<sub>3</sub>PO<sub>4</sub> 0,2 M. Số đơn vị độ cứng của mẫu nước đó là a. Tính a.</p>",
+    "answer": "10",
+    "tolerance": 0,
+    "unit": "đơn vị",
+    "traps": [
+      "Tính sai tỉ lệ 3 Ca<sup>2+</sup> : 2 PO<sub>4</sub><sup>3−</sup> trong Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>"
+    ],
+    "hints": [
+      "0,02 mol OH<sup>−</sup> chuyển 0,02 mol HCO<sub>3</sub><sup>−</sup> thành 0,02 mol CO<sub>3</sub><sup>2−</sup> → kết tủa 0,02 mol Ca<sup>2+</sup>.",
+      "0,02 mol PO<sub>4</sub><sup>3−</sup> → kết tủa 0,03 mol Ca<sup>2+</sup>."
+    ],
+    "solution": "• n<sub>OH−</sub> = 0,02 mol ⇒ tạo 0,02 mol CO<sub>3</sub><sup>2−</sup> ⇒ kết tủa 0,02 mol Ca<sup>2+</sup>.<br>• n<sub>PO4 3−</sub> = 0,02 mol ⇒ theo 3Ca<sup>2+</sup> + 2PO<sub>4</sub><sup>3−</sup> → Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub>↓ kết tủa 0,03 mol Ca<sup>2+</sup>.<br>• Tổng n<sub>Ca2+</sub> trong 10 L = 0,05 mol ⇒ trong 1 L có 5 mmol Ca<sup>2+</sup>.<br>• Số đơn vị độ cứng: a = 5 / 0,5 = <b>10</b>."
+  },
+  {
+    "id": "vdc07_q5",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Phân tích một loại nước tự nhiên thấy có 300,8 mg/L Ca(HCO<sub>3</sub>)<sub>2</sub>; 42,6 mg/L MgSO<sub>4</sub> và 80,5 mg/L NaHCO<sub>3</sub>. Theo thang độ cứng: mềm (0–60), hơi cứng (61–120), cứng trung bình (121–180), cứng (181–300), rất cứng (&gt; 300 mg CaCO<sub>3</sub>/L). Cho các phát biểu:<br>(1) Tổng khối lượng ion Ca<sup>2+</sup> và Mg<sup>2+</sup> là 78,6 mg/L.<br>(2) Nước trên thuộc loại nước cứng trung bình.<br>(3) Có thể làm mềm loại nước trên bằng phương pháp trao đổi ion.<br>(4) Có thể làm mềm loại nước trên bằng cách đun sôi.<br>(5) Có thể làm mềm loại nước trên bằng cách dùng Na<sub>2</sub>CO<sub>3</sub>.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "35",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Cho rằng đun sôi làm mềm được nước có tính cứng toàn phần (chứa cả MgSO<sub>4</sub>)"
+    ],
+    "hints": [
+      "n<sub>Ca2+</sub> = 300,8/162 = 1,857 mmol/L; n<sub>Mg2+</sub> = 42,6/120 = 0,355 mmol/L."
+    ],
+    "solution": "• n<sub>Ca2+</sub> = 300,8/162 = 1,8568 mmol/L (m<sub>Ca2+</sub> = 74,27 mg/L); n<sub>Mg2+</sub> = 42,6/120 = 0,355 mmol/L (m<sub>Mg2+</sub> = 8,52 mg/L).<br>• (1) <b>Sai</b>: m<sub>Ca2+</sub> + m<sub>Mg2+</sub> = 82,79 mg/L (≠ 78,6).<br>• (2) <b>Sai</b>: Độ cứng = (1,8568 + 0,355) × 100 = 221,2 mg CaCO<sub>3</sub>/L → nước cứng (181–300), không phải cứng trung bình.<br>• (3), (5) <b>Đúng</b>.<br>• (4) <b>Sai</b>: Có MgSO<sub>4</sub> (độ cứng vĩnh cửu) nên đun sôi không làm mềm hết được.<br>⇒ Đáp số: <b>35</b>."
+  },
+  {
+    "id": "vdc07_q6",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Lõi lọc nước “Edition Mg<sup>2+</sup>” quảng cáo thay thế khoảng 80% ion Ca<sup>2+</sup> bằng Mg<sup>2+</sup>. Kiểm chứng bằng nước máy X (có [Ca<sup>2+</sup>] = 2,2 mmol/L và tổng [Ca<sup>2+</sup> + Mg<sup>2+</sup>] = 2,3 mmol/L): cho X qua lõi lọc thu được nước Y. Chuẩn độ 100 mL nước Y bằng EDTA 0,01 M: tại pH &gt; 12 (chỉ chuẩn độ Ca<sup>2+</sup>) hết 8,8 mL; tại pH 9–10 (tổng Ca<sup>2+</sup> và Mg<sup>2+</sup>) hết 10,8 mL. Xét các nhận định:<br>(1) Nồng độ Ca<sup>2+</sup> trong nước đã lọc Y là 0,88 mmol/L.<br>(2) Nồng độ Mg<sup>2+</sup> trong nước đã lọc Y lớn hơn 0,20 mmol/L.<br>(3) Hiệu quả của lõi lọc không đúng như quảng cáo.<br>(4) Để làm mất hoàn toàn tính cứng của 2 L nước máy X cần ít nhất 243,8 mg Na<sub>2</sub>CO<sub>3</sub>.<br>Có bao nhiêu nhận định <b>đúng</b>?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "nhận định",
+    "traps": [
+      "Quên nhân 2 L ở nhận định (4) (243,8 mg chỉ là lượng cho 1 L nước X)"
+    ],
+    "hints": [
+      "Trong Y: [Ca<sup>2+</sup>] = 0,88 mmol/L; [Mg<sup>2+</sup>] = (10,8 − 8,8)×0,01/0,1 = 0,20 mmol/L.",
+      "Lượng Ca<sup>2+</sup> giảm = (2,2 − 0,88)/2,2 = 60% (&lt; 80%)."
+    ],
+    "solution": "• (1) <b>Đúng</b>: [Ca<sup>2+</sup>]<sub>Y</sub> = (8,8 × 0,01) / 100 × 1000 = 0,88 mmol/L.<br>• (2) <b>Sai</b>: [Mg<sup>2+</sup>]<sub>Y</sub> = (10,8 − 8,8) × 0,01 / 0,1 = 0,20 mmol/L (bằng 0,20, không lớn hơn).<br>• (3) <b>Đúng</b>: Chỉ thay thế 60% Ca<sup>2+</sup> và Mg<sup>2+</sup> chỉ tăng 0,10 mmol/L (không đúng quảng cáo 80%).<br>• (4) <b>Sai</b>: 2 L nước X có 4,6 mmol M<sup>2+</sup> ⇒ cần 4,6 × 106 = 487,6 mg Na<sub>2</sub>CO<sub>3</sub> (≠ 243,8 mg).<br>⇒ Có <b>2</b> nhận định đúng (1 và 3).",
+    "image": "images/vdc07_q6_loi_loc_mg.webp"
+  },
+  {
+    "id": "vdc07_q7",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Hồ chứa 4 000 m<sup>3</sup> nước thải bị nhiễm NH<sub>4</sub><sup>+</sup> nồng độ 30 mg/L (quy chuẩn ≤ 5 mg/L). Xử lý qua 2 bước: Bước 1 dùng nước vôi trong chuyển NH<sub>4</sub><sup>+</sup> thành NH<sub>3</sub> (H = 86,2%); Bước 2 dùng Cl<sub>2</sub> oxi hóa NH<sub>3</sub> thành N<sub>2</sub> (H = 85% theo NH<sub>3</sub>). Cho các phát biểu:<br>(1) Có thể quan sát hiện tượng phú dưỡng qua sự xuất hiện dày đặc của tảo xanh.<br>(2) Khối lượng khí Cl<sub>2</sub> đã dùng ở bước 2 xấp xỉ 520,2 kg.<br>(3) Nước sau xử lý có nồng độ NH<sub>4</sub><sup>+</sup> vẫn không đạt quy chuẩn.<br>(4) Ở bước 1, NH<sub>4</sub><sup>+</sup> thể hiện tính khử.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "12",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Nhầm phản ứng trao đổi proton NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup> → NH<sub>3</sub> + H<sub>2</sub>O thành phản ứng oxi hóa – khử"
+    ],
+    "hints": [
+      "Nồng độ NH<sub>4</sub><sup>+</sup> còn lại = 30 × (1 − 86,2%) = 4,14 mg/L &lt; 5 mg/L.",
+      "2NH<sub>3</sub> + 3Cl<sub>2</sub> → N<sub>2</sub> + 6HCl."
+    ],
+    "solution": "• (1) <b>Đúng</b>.<br>• (2) <b>Đúng</b>: n<sub>NH4+ ban đầu</sub> = (4×10<sup>6</sup> × 30·10<sup>−3</sup>)/18 = 6666,67 mol ⇒ n<sub>NH3</sub> = 6666,67 × 86,2% = 5746,67 mol ⇒ n<sub>Cl2</sub> = 1,5 × 5746,67 × 85% = 7327 mol ⇒ m<sub>Cl2</sub> = 7327 × 71 / 1000 = 520,22 kg.<br>• (3) <b>Sai</b>: Nồng độ NH<sub>4</sub><sup>+</sup> còn lại = 30 × (1 − 0,862) = 4,14 mg/L &lt; 5 mg/L (đạt quy chuẩn).<br>• (4) <b>Sai</b>: NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup> → NH<sub>3</sub> + H<sub>2</sub>O là phản ứng acid–base (NH<sub>4</sub><sup>+</sup> là acid Brønsted).<br>⇒ Đáp số: <b>12</b>."
+  },
+  {
+    "id": "vdc07_q8",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Xác định độ tan của NH<sub>4</sub>Cl: lấy 5,0 mL dung dịch bão hòa pha loãng thành 250 mL dung dịch A. Lấy 20,0 mL dung dịch A cho vào 10,0 mL NaOH 0,40 M, đun nhẹ đuổi hết NH<sub>3</sub> (dung dịch B). Chuẩn độ NaOH dư trong B bằng HCl 0,125 M hết 14,7 mL. Tính độ tan của NH<sub>4</sub>Cl theo đơn vị g·L<sup>−1</sup> (làm tròn đến hàng đơn vị).</p>",
+    "answer": "289",
+    "tolerance": 1,
+    "unit": "g/L",
+    "traps": [
+      "Quên hệ số pha loãng 50 lần và hệ số lấy mẫu 20/250"
+    ],
+    "hints": [
+      "n<sub>NH4Cl(20 mL A)</sub> = n<sub>NaOH bđ</sub> − n<sub>HCl</sub> = 4,0 − 1,8375 = 2,1625 mmol.",
+      "C<sub>M(bão hòa)</sub> = (2,1625 × 250/20) / 5,0 = 5,40625 M."
+    ],
+    "solution": "• Trong 20,0 mL A: n<sub>NH4Cl</sub> = 10,0×0,40 − 14,7×0,125 = 4,0 − 1,8375 = 2,1625 mmol.<br>• Trong 250 mL A (= 5,0 mL dung dịch bão hòa): n<sub>NH4Cl</sub> = 2,1625 × (250/20) = 27,03125 mmol.<br>• C<sub>M(bão hòa)</sub> = 27,03125 / 5,0 = 5,40625 mol/L.<br>• Độ tan S = 5,40625 × 53,5 = 289,23 ≈ <b>289 g/L</b>."
+  },
+  {
+    "id": "vdc07_q9",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Khảo sát ảnh hưởng của nồng độ Fe<sup>3+</sup> đến hiệu suất hấp phụ ion phosphate bằng bùn thải Fe(OH)<sub>3</sub> thu được bảng số liệu (đạt cực đại ở C<sub>Fe</sub> = 3,00 mg/L với 99,3%; 99,2%; 100%, sau đó giảm dần ở 4,00–6,00 mg/L xuống ~88,5%). Cho các phát biểu:<br>(1) Nồng độ Fe<sup>3+</sup> càng tăng, khả năng hấp phụ ion phosphate càng cao.<br>(2) Quá trình hấp phụ ion phosphate không bị ảnh hưởng bởi độ pH.<br>(3) Tại nồng độ 3 mg/L, khả năng hấp phụ ion phosphate là tốt nhất.<br>(4) Khi nồng độ Fe<sup>3+</sup> &gt; 3,00 mg/L, lượng Fe(OH)<sub>3</sub> tạo thành nhiều bám vào bột bùn làm giảm diện tích bề mặt hấp phụ.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Không để ý hiệu suất giảm sau mốc 3,00 mg/L"
+    ],
+    "hints": [
+      "Đọc xu hướng bảng số liệu: tăng từ 0 đến 3,00 mg/L rồi giảm từ 4,00 đến 6,00 mg/L."
+    ],
+    "solution": "• (1) <b>Sai</b>: Hiệu suất chỉ tăng đến C<sub>Fe</sub> = 3,00 mg/L rồi giảm dần.<br>• (2) <b>Sai</b>: pH ảnh hưởng mạnh đến sự tạo kết tủa Fe(OH)<sub>3</sub> và điện tích bề mặt hấp phụ.<br>• (3), (4) <b>Đúng</b>.<br>⇒ Đáp số: <b>34</b>."
+  },
+  {
+    "id": "vdc07_q10",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Xử lí 1 000 m<sup>3</sup> nước thải có hàm lượng NH<sub>4</sub><sup>+</sup> là 192 mg/L về ngưỡng cho phép 5 mg/L bằng phương pháp Anammox gồm 2 giai đoạn:<br>• Giai đoạn 1 (HCO<sub>3</sub><sup>−</sup> dùng dư 10%): 2NH<sub>4</sub><sup>+</sup> + 3O<sub>2</sub> + 4HCO<sub>3</sub><sup>−</sup> → 2NO<sub>2</sub><sup>−</sup> + 4CO<sub>2</sub> + 6H<sub>2</sub>O<br>• Giai đoạn 2: NH<sub>4</sub><sup>+</sup> + NO<sub>2</sub><sup>−</sup> → N<sub>2</sub> + 2H<sub>2</sub>O<br>Tính khối lượng (kg, làm tròn đến hàng đơn vị) NaHCO<sub>3</sub> tối thiểu cần dùng.</p>",
+    "answer": "960",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Quên cộng 2 giai đoạn để thấy tỉ lệ tổng n<sub>HCO3− pư</sub> = n<sub>NH4+ tổng</sub> (chỉ một nửa NH<sub>4</sub><sup>+</sup> bị oxi hóa ở giai đoạn 1)"
+    ],
+    "hints": [
+      "Phương trình tổng: 4NH<sub>4</sub><sup>+</sup> + 3O<sub>2</sub> + 4HCO<sub>3</sub><sup>−</sup> → 2N<sub>2</sub> + 4CO<sub>2</sub> + 10H<sub>2</sub>O ⇒ n<sub>HCO3− pư</sub> = n<sub>NH4+</sub>.",
+      "Lượng NH<sub>4</sub><sup>+</sup> cần xử lí = (192 − 5) mg/L × 10<sup>6</sup> L = 187 kg."
+    ],
+    "solution": "• Lượng NH<sub>4</sub><sup>+</sup> cần loại bỏ = (192 − 5) × 10<sup>6</sup> mg = 187 kg ⇒ n<sub>NH4+</sub> = 187 000 / 18 = 10 388,89 mol.<br>• Cộng 2 phương trình (nhân đôi giai đoạn 2): 4NH<sub>4</sub><sup>+</sup> + 3O<sub>2</sub> + 4HCO<sub>3</sub><sup>−</sup> → 2N<sub>2</sub> + 4CO<sub>2</sub> + 10H<sub>2</sub>O ⇒ n<sub>HCO3− phản ứng</sub> = n<sub>NH4+</sub>.<br>• Do dùng dư 10%: n<sub>NaHCO3</sub> = 1,1 × 10 388,89 = 11 427,78 mol ⇒ m = 11 427,78 × 84 / 1000 = 959,93 ≈ <b>960 kg</b>."
+  },
+  {
+    "id": "vdc07_q11",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Chuẩn độ 50 mL mẫu nước giếng khoan (thêm đệm pH = 10 và chỉ thị Eriochrome Black T — tự do màu xanh da trời, tạo phức với Ca<sup>2+</sup>/Mg<sup>2+</sup> màu đỏ rượu vang) bằng dung dịch EDTA 0,01 M qua 3 lần hết 17,5 mL; 17,6 mL; 17,5 mL. Cho các phát biểu:<br>(1) Cần dùng chất chỉ thị vì phản ứng của EDTA với M<sup>2+</sup> không đổi màu rõ rệt; khi chuẩn độ dung dịch chuyển từ đỏ rượu vang sang xanh da trời.<br>(2) Nước cứng là nước chứa nhiều ion Ca<sup>2+</sup> và Mg<sup>2+</sup>.<br>(3) Độ cứng của mẫu nước là 350,7 mg CaCO<sub>3</sub>/L, thuộc loại nước rất cứng (&gt; 180 mg/L).<br>(4) Để làm mềm mẫu nước trên chỉ cần dùng Ca(OH)<sub>2</sub> vì đây là nước có tính cứng tạm thời.<br>Liệt kê các phát biểu <b>đúng</b> theo thứ tự tăng dần.</p>",
+    "answer": "123",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Khẳng định mẫu nước giếng khoan chỉ có tính cứng tạm thời dù phép chuẩn độ EDTA chỉ đo tổng Ca<sup>2+</sup>, Mg<sup>2+</sup>"
+    ],
+    "hints": [
+      "V<sub>EDTA tb</sub> = 17,533 mL ⇒ C<sub>M2+</sub> = 17,533×0,01/50 = 3,5067 mmol/L ⇒ 350,7 mg CaCO<sub>3</sub>/L."
+    ],
+    "solution": "• (1), (2) <b>Đúng</b>.<br>• (3) <b>Đúng</b>: V<sub>tb</sub> = (17,5 + 17,6 + 17,5)/3 = 17,533 mL ⇒ tổng [M<sup>2+</sup>] = (17,533 × 0,01)/50 = 3,5067 mmol/L ⇒ độ cứng = 350,7 mg CaCO<sub>3</sub>/L (&gt; 180, rất cứng).<br>• (4) <b>Sai</b>: Phép chuẩn độ EDTA không xác định anion nên không thể khẳng định chỉ có tính cứng tạm thời.<br>⇒ Đáp số: <b>123</b>."
+  },
+  {
+    "id": "vdc07_q12",
+    "grade": "12",
+    "chapter": "Kim loại nhóm IA – IIA",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 07",
+    "stem": "<p>Đo độ cứng mẫu nước giếng khoan bằng EDTA 0,001 M: lấy 10 mL mẫu nước thêm đệm pH ≈ 10 và chỉ thị Eriochrome Black T rồi chuẩn độ đến màu xanh da trời. Thể tích EDTA 0,001 M qua 3 lần là 25,0 mL; 25,2 mL; 24,9 mL. Tính độ cứng của mẫu nước theo đơn vị mg CaCO<sub>3</sub>/L (làm tròn đến hàng đơn vị).</p>",
+    "answer": "250",
+    "tolerance": 1,
+    "unit": "mg/L",
+    "traps": [
+      "Nhầm nồng độ EDTA 0,001 M thành 0,01 M"
+    ],
+    "hints": [
+      "V<sub>tb</sub> = 25,033 mL ⇒ tổng [M<sup>2+</sup>] = 25,033 × 0,001 / 10 = 2,5033 mmol/L."
+    ],
+    "solution": "• V<sub>tb</sub> = (25,0 + 25,2 + 24,9) / 3 = 25,0333 mL.<br>• Tổng [M<sup>2+</sup>] = (25,0333 × 0,001) / 10 = 2,5033×10<sup>−3</sup> M = 2,5033 mmol/L.<br>• Độ cứng = 2,5033 × 100 = 250,33 ≈ <b>250 mg CaCO<sub>3</sub>/L</b>."
+  }
+]

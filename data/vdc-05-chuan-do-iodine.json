@@ -1,0 +1,291 @@
+[
+  {
+    "id": "vdc05_q1",
+    "grade": "12",
+    "chapter": "Hữu cơ & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Định lượng glucose trong mẫu dược phẩm bằng phương pháp chuẩn độ ngược với iodine: cho 10 mL dung dịch glucose phản ứng hoàn toàn với 70 mL nước iodine 0,1 M (dư). Thêm vài giọt hồ tinh bột rồi chuẩn độ lượng I<sub>2</sub> dư bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,1 M đến khi mất màu xanh. Kết quả 3 lần chuẩn độ hết 29,9 mL; 30,0 mL và 30,1 mL. Tính nồng độ mol/L của glucose trong mẫu thử.</p>",
+    "answer": "0,55",
+    "tolerance": 0.01,
+    "unit": "M",
+    "traps": [
+      "Quên tỉ lệ 1 I<sub>2</sub> : 2 Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> khi tính I<sub>2</sub> dư"
+    ],
+    "hints": [
+      "n<sub>I2 ban đầu</sub> = 7 mmol; n<sub>I2 dư</sub> = ½·n<sub>Na2S2O3</sub> = 1,5 mmol.",
+      "n<sub>glucose</sub> = n<sub>I2 phản ứng</sub> = 5,5 mmol trong 10 mL."
+    ],
+    "solution": "• Các phản ứng: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + I<sub>2</sub> + H<sub>2</sub>O → C<sub>6</sub>H<sub>12</sub>O<sub>7</sub> + 2HI; I<sub>2</sub> + 2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> → 2NaI + Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub>.<br>• V<sub>tb(Na2S2O3)</sub> = (29,9 + 30,0 + 30,1)/3 = 30,0 mL ⇒ n<sub>I2 dư</sub> = ½ × 30,0 × 0,1 = 1,5 mmol.<br>• n<sub>glucose</sub> = n<sub>I2 phản ứng</sub> = 70 × 0,1 − 1,5 = 5,5 mmol.<br>• C<sub>M(glucose)</sub> = 5,5 / 10 = <b>0,55 M</b>.<br><i>(Lưu ý: Cơm giàu tinh bột thủy phân thành glucose nên bệnh nhân tiểu đường vẫn cần kiểm soát khẩu phần cơm; X là hồ tinh bột làm chất chỉ thị màu xanh tím với I<sub>2</sub>.)</i>"
+  },
+  {
+    "id": "vdc05_q2",
+    "grade": "10",
+    "chapter": "Halogen",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Xác định dư lượng Cl<sub>2</sub> bằng phương pháp chuẩn độ iodine–thiosulfate: Cl<sub>2</sub> + 2KI → 2KCl + I<sub>2</sub>; I<sub>2</sub> + 2Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> → 2NaI + Na<sub>2</sub>S<sub>4</sub>O<sub>6</sub>. Chuẩn độ 100 mL dung dịch mẫu bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,01 M hết trung bình 4,3 mL. Tính khối lượng Cl<sub>2</sub> (mg) trong 1 lít mẫu sản phẩm (làm tròn đến hàng phần mười).</p>",
+    "answer": "15,3",
+    "tolerance": 0.1,
+    "unit": "mg/L",
+    "traps": [
+      "Quên nhân 10 để quy đổi từ 100 mL sang 1 lít"
+    ],
+    "hints": [
+      "n<sub>Cl2</sub> = n<sub>I2</sub> = ½·n<sub>Na2S2O3</sub>."
+    ],
+    "solution": "• Trong 100 mL mẫu: n<sub>Cl2</sub> = ½·n<sub>Na2S2O3</sub> = ½ × 4,3·10<sup>−3</sup> × 0,01 = 2,15·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu: m<sub>Cl2</sub> = 2,15·10<sup>−4</sup> × 71 × 1000 = 15,265 ≈ <b>15,3 mg/L</b>."
+  },
+  {
+    "id": "vdc05_q3",
+    "grade": "10",
+    "chapter": "Halogen",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Pha loãng 7,50 mL nước Javel (d = 1,15 g/mL) bằng nước thành 100,00 mL dung dịch X. Lấy 10,00 mL X thêm 10,00 mL H<sub>2</sub>SO<sub>4</sub> 1 M và 10,00 mL KI 3,00 M (ClO<sup>−</sup> + 2I<sup>−</sup> + 2H<sup>+</sup> → I<sub>2</sub> + Cl<sup>−</sup> + H<sub>2</sub>O). Lượng I<sub>2</sub> sinh ra phản ứng vừa đủ với 22,25 mL dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,10 M. Tính nồng độ phần trăm (%) của NaClO trong nước Javel (làm tròn đến hàng phần trăm).</p>",
+    "answer": "9,61",
+    "tolerance": 0.01,
+    "unit": "%",
+    "traps": [
+      "Quên hệ số pha loãng 10 lần (chỉ chuẩn độ 10 mL trong 100 mL X)"
+    ],
+    "hints": [
+      "n<sub>NaClO(10 mL X)</sub> = ½·n<sub>S2O3</sub> = 1,1125·10<sup>−3</sup> mol ⇒ trong 100 mL X là 0,011125 mol.",
+      "m<sub>dd Javel</sub> = 7,50 × 1,15 = 8,625 g."
+    ],
+    "solution": "• Trong 10,00 mL X: n<sub>ClO−</sub> = n<sub>I2</sub> = ½ × 0,02225 × 0,10 = 1,1125·10<sup>−3</sup> mol.<br>• Trong 100,00 mL X (ứng với 7,50 mL Javel): n<sub>NaClO</sub> = 0,011125 mol ⇒ m<sub>NaClO</sub> = 0,011125 × 74,5 = 0,82881 g.<br>• m<sub>dd Javel</sub> = 7,50 × 1,15 = 8,625 g.<br>• C%<sub>NaClO</sub> = (0,82881 / 8,625) × 100% = 9,609% ≈ <b>9,61%</b>."
+  },
+  {
+    "id": "vdc05_q4",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Hòa tan 0,5 gam mẫu hợp kim C60600 (Cu–Al) trong H<sub>2</sub>SO<sub>4</sub> đặc, pha loãng rồi thêm I<sup>−</sup> dư: 2Cu<sup>2+</sup> + 4I<sup>−</sup> → 2CuI↓ + I<sub>2</sub>. Chuẩn độ lượng I<sub>2</sub> sinh ra cần vừa đủ 14,85 mL dung dịch S<sub>2</sub>O<sub>3</sub><sup>2−</sup> 0,50 M. Tính hàm lượng % khối lượng Cu trong mẫu hợp kim (làm tròn đến hàng đơn vị).</p>",
+    "answer": "95",
+    "tolerance": 1,
+    "unit": "%",
+    "traps": [
+      "Nhầm tỉ lệ mol n<sub>Cu2+</sub> = ½·n<sub>S2O3</sub> (đúng là tỉ lệ 1 : 1)"
+    ],
+    "hints": [
+      "2Cu<sup>2+</sup> → 1 I<sub>2</sub> → 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>Cu</sub> = n<sub>S2O3</sub>."
+    ],
+    "solution": "• Từ các phương trình: n<sub>Cu2+</sub> = 2·n<sub>I2</sub> = n<sub>S2O3 2−</sub> = 14,85·10<sup>−3</sup> × 0,50 = 7,425·10<sup>−3</sup> mol.<br>• m<sub>Cu</sub> = 7,425·10<sup>−3</sup> × 64 = 0,4752 g.<br>• %Cu = (0,4752 / 0,5) × 100% = 95,04% ≈ <b>95%</b>."
+  },
+  {
+    "id": "vdc05_q5",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Xác định hàm lượng O<sub>2</sub> hòa tan trong 100,0 mL nước (phương pháp Winkler): cho MnSO<sub>4</sub> dư và NaOH để O<sub>2</sub> oxi hóa Mn(OH)<sub>2</sub> thành MnO(OH)<sub>2</sub>; thêm acid dư và KI dư tạo I<sub>2</sub>. Chuẩn độ lượng I<sub>2</sub> sinh ra hết 10,5 mL dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,01 M. Tính hàm lượng O<sub>2</sub> tan trong nước theo mg/L (làm tròn đến hàng phần mười).</p>",
+    "answer": "8,4",
+    "tolerance": 0.1,
+    "unit": "mg/L",
+    "traps": [
+      "Nhầm hệ số tỉ lệ 1 O<sub>2</sub> : 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> thay vì 1 : 4"
+    ],
+    "hints": [
+      "1 O<sub>2</sub> → 2 MnO(OH)<sub>2</sub> → 2 I<sub>2</sub> → 4 S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>O2</sub> = ¼·n<sub>S2O3</sub>."
+    ],
+    "solution": "• Theo bảo toàn electron: O<sub>2</sub> + 4e → 2O<sup>2−</sup> và 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → S<sub>4</sub>O<sub>6</sub><sup>2−</sup> + 2e ⇒ n<sub>O2</sub> = ¼·n<sub>Na2S2O3</sub>.<br>• Trong 100,0 mL nước: n<sub>O2</sub> = ¼ × 10,5·10<sup>−3</sup> × 0,01 = 2,625·10<sup>−5</sup> mol.<br>• Trong 1 L nước: m<sub>O2</sub> = 2,625·10<sup>−4</sup> × 32 × 1000 = <b>8,4 mg/L</b>."
+  },
+  {
+    "id": "vdc05_q6",
+    "grade": "10",
+    "chapter": "Phản ứng oxi hóa – khử",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Dẫn 23,0 lít không khí (d = 1,2 g/L) qua ống đựng I<sub>2</sub>O<sub>5</sub> dư đốt nóng: 5CO + I<sub>2</sub>O<sub>5</sub> → I<sub>2</sub> + 5CO<sub>2</sub>. Hấp thụ hết hơi I<sub>2</sub> vào dung dịch KI dư tạo KI<sub>3</sub> rồi chuẩn độ cần vừa đủ 11,0 mL dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,002 M. Tính hàm lượng CO trong mẫu không khí theo đơn vị ppm (μg CO / g không khí, làm tròn đến hàng phần mười).</p>",
+    "answer": "55,8",
+    "tolerance": 0.1,
+    "unit": "ppm",
+    "traps": [
+      "Quên hệ số 5 trong phản ứng 5CO + I<sub>2</sub>O<sub>5</sub> → I<sub>2</sub> + 5CO<sub>2</sub>"
+    ],
+    "hints": [
+      "n<sub>I2</sub> = ½·n<sub>S2O3</sub> = 1,1·10<sup>−5</sup> mol ⇒ n<sub>CO</sub> = 5·n<sub>I2</sub> = 5,5·10<sup>−5</sup> mol.",
+      "m<sub>không khí</sub> = 23,0 × 1,2 = 27,6 g."
+    ],
+    "solution": "• n<sub>I2</sub> = ½ × 11,0·10<sup>−3</sup> × 0,002 = 1,1·10<sup>−5</sup> mol ⇒ n<sub>CO</sub> = 5×1,1·10<sup>−5</sup> = 5,5·10<sup>−5</sup> mol.<br>• m<sub>CO</sub> = 5,5·10<sup>−5</sup> × 28 = 1,54·10<sup>−3</sup> g = 1 540 μg.<br>• Khối lượng mẫu không khí = 23,0 × 1,2 = 27,6 g.<br>• Hàm lượng CO = 1 540 / 27,6 = 55,797 ≈ <b>55,8 ppm</b>."
+  },
+  {
+    "id": "vdc05_q7",
+    "grade": "12",
+    "chapter": "Hữu cơ & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Định lượng glucose trong máu theo phương pháp Hagedorn–Jensen: lấy 0,1 mL máu thêm 2 mL dung dịch Na<sub>3</sub>[Fe(CN)<sub>6</sub>] 5,015 mmol/L đun cách thủy. Làm nguội, thêm ZnCl<sub>2</sub>, KI và CH<sub>3</sub>COOH dư, chuẩn độ I<sub>3</sub><sup>−</sup> sinh ra bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 5 mmol/L hết 1,31 mL. Biết tỉ lệ phản ứng: 1 glucose : 2 [Fe(CN)<sub>6</sub>]<sup>3−</sup>; 2 [Fe(CN)<sub>6</sub>]<sup>3−</sup> dư : 1 I<sub>3</sub><sup>−</sup> : 2 S<sub>2</sub>O<sub>3</sub><sup>2−</sup>. Tính nồng độ glucose trong máu (g/L, làm tròn đến hàng phần trăm).</p>",
+    "answer": "3,13",
+    "tolerance": 0.01,
+    "unit": "g/L",
+    "traps": [
+      "Quên hệ số 2 khi chuyển từ số mol [Fe(CN)<sub>6</sub>]<sup>3−</sup> phản ứng sang số mol glucose"
+    ],
+    "hints": [
+      "n<sub>[Fe(CN)6]3− dư</sub> = n<sub>S2O3</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.",
+      "n<sub>glucose</sub> = ½·(10,03 − 6,55)·10<sup>−3</sup> mmol trong 0,1 mL máu."
+    ],
+    "solution": "• n<sub>[Fe(CN)6]3− ban đầu</sub> = 2 × 5,015·10<sup>−3</sup> = 10,03·10<sup>−3</sup> mmol.<br>• n<sub>[Fe(CN)6]3− dư</sub> = n<sub>S2O3 2−</sub> = 1,31 × 5·10<sup>−3</sup> = 6,55·10<sup>−3</sup> mmol.<br>• n<sub>glucose</sub> = ½ × (10,03 − 6,55)·10<sup>−3</sup> = 1,74·10<sup>−3</sup> mmol (trong 0,1 mL máu).<br>• C<sub>M(glucose)</sub> = 1,74·10<sup>−3</sup> / 0,1·10<sup>−3</sup> = 17,4 mmol/L ⇒ C = 17,4·10<sup>−3</sup> × 180 = 3,132 ≈ <b>3,13 g/L</b>."
+  },
+  {
+    "id": "vdc05_q8",
+    "grade": "10",
+    "chapter": "Halogen",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Xác định dư lượng chlorine trong thực phẩm bằng phương pháp chuẩn độ iodine–thiosulfate: chuẩn độ 100 mL dung dịch mẫu A bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,01 M hết trung bình 2,8 mL. Dư lượng chlorine có trong mẫu A bằng bao nhiêu mg/L (làm tròn đến hàng phần trăm)?</p>",
+    "answer": "9,94",
+    "tolerance": 0.01,
+    "unit": "mg/L",
+    "traps": [
+      "Quên hệ số ½ giữa Cl<sub>2</sub> và Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>"
+    ],
+    "hints": [
+      "n<sub>Cl2</sub>(1 L) = 10 × ½ × 2,8·10<sup>−3</sup> × 0,01 mol."
+    ],
+    "solution": "• Trong 100 mL mẫu A: n<sub>Cl2</sub> = ½ × 2,8·10<sup>−3</sup> × 0,01 = 1,4·10<sup>−5</sup> mol.<br>• Trong 1 lít mẫu A: m<sub>Cl2</sub> = 1,4·10<sup>−4</sup> × 71 × 1000 = <b>9,94 mg/L</b>."
+  },
+  {
+    "id": "vdc05_q9",
+    "grade": "11",
+    "chapter": "Sulfur & Hợp chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Hòa tan 6,50 gam KIO<sub>3</sub> trong nước thành 1 lít dung dịch X. Lấy 10 mL dung dịch X thêm 0,5 gam KI, hồ tinh bột, 10 mL mẫu nước thải chứa H<sub>2</sub>S và 10 mL HCl 3,5 M. Sau 5 phút, chuẩn độ lượng I<sub>2</sub> dư bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,1 M hết 13,5 mL. Biết các phản ứng: IO<sub>3</sub><sup>−</sup> + 5I<sup>−</sup> + 6H<sup>+</sup> → 3I<sub>2</sub> + 3H<sub>2</sub>O; H<sub>2</sub>S + I<sub>2</sub> → S + 2HI; I<sub>2</sub> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup>. Tính hàm lượng H<sub>2</sub>S trong mẫu nước thải theo g/L (làm tròn đến hàng phần mười).</p>",
+    "answer": "0,8",
+    "tolerance": 0.1,
+    "unit": "g/L",
+    "traps": [
+      "Cân bằng sai phản ứng IO<sub>3</sub><sup>−</sup> + 5I<sup>−</sup> + 6H<sup>+</sup> → 3I<sub>2</sub> + 3H<sub>2</sub>O (1 IO<sub>3</sub><sup>−</sup> sinh 3 I<sub>2</sub>)"
+    ],
+    "hints": [
+      "n<sub>I2 ban đầu</sub> = 3 × (0,065 / 214) = 9,112·10<sup>−4</sup> mol.",
+      "n<sub>I2 dư</sub> = ½ × 0,0135 × 0,1 = 6,75·10<sup>−4</sup> mol."
+    ],
+    "solution": "• Trong 10 mL X có n<sub>KIO3</sub> = (6,50 / 214) × 0,01 = 3,0374·10<sup>−4</sup> mol ⇒ n<sub>I2 sinh ra</sub> = 3·n<sub>KIO3</sub> = 9,1121·10<sup>−4</sup> mol.<br>• n<sub>I2 dư</sub> = ½ × 13,5·10<sup>−3</sup> × 0,1 = 6,75·10<sup>−4</sup> mol.<br>• n<sub>H2S</sub> (trong 10 mL) = 9,1121·10<sup>−4</sup> − 6,75·10<sup>−4</sup> = 2,3621·10<sup>−4</sup> mol.<br>• Hàm lượng H<sub>2</sub>S = 2,3621·10<sup>−4</sup> × 100 × 34 = 0,803 ≈ <b>0,8 g/L</b>."
+  },
+  {
+    "id": "vdc05_q10",
+    "grade": "12",
+    "chapter": "Hữu cơ & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Cân 2,08125 g mẫu dược phẩm chứa glucose hòa tan vào 100 mL nước, thêm 120 mL nước iodine 0,1 M (dư) và 10 mL NaOH 5%, để chỗ tối 20 phút rồi acid hóa bằng H<sub>2</sub>SO<sub>4</sub> 10%. Chuẩn độ lượng I<sub>2</sub> dư bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,1 M (hồ tinh bột) sau 3 lần hết 17,9 mL; 18,1 mL; 18,0 mL. Phần trăm khối lượng glucose trong mẫu là x%. Tính x (làm tròn đến hàng đơn vị).</p>",
+    "answer": "96",
+    "tolerance": 0,
+    "unit": "%",
+    "traps": [
+      "Quên hệ số ½ giữa I<sub>2</sub> và Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>"
+    ],
+    "hints": [
+      "V<sub>tb</sub> = 18,0 mL ⇒ n<sub>I2 dư</sub> = 0,9 mmol.",
+      "n<sub>glucose</sub> = 12 − 0,9 = 11,1 mmol."
+    ],
+    "solution": "• n<sub>I2 ban đầu</sub> = 0,12 × 0,1 = 0,012 mol; V<sub>tb(Na2S2O3)</sub> = 18,0 mL ⇒ n<sub>I2 dư</sub> = ½ × 0,018 × 0,1 = 0,0009 mol.<br>• n<sub>glucose</sub> = n<sub>I2 phản ứng</sub> = 0,012 − 0,0009 = 0,0111 mol ⇒ m<sub>glucose</sub> = 0,0111 × 180 = 1,998 g.<br>• %glucose = (1,998 / 2,08125) × 100% = <b>96%</b>."
+  },
+  {
+    "id": "vdc05_q11",
+    "grade": "10",
+    "chapter": "Halogen",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Xác định dư lượng chlorine trong 100 mL dung dịch mẫu thực phẩm bằng chuẩn độ iodine–thiosulfate (dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,01 M, burette 25 mL). Thể tích Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> qua 3 lần chuẩn độ là 12,65 mL; 12,6 mL; 12,6 mL. Tính dư lượng Cl<sub>2</sub> (mg/L) trong mẫu sản phẩm (làm tròn kết quả cuối cùng đến hàng phần mười).</p>",
+    "answer": "44,8",
+    "tolerance": 0.1,
+    "unit": "mg/L",
+    "traps": [
+      "Làm tròn thể tích trung bình quá sớm"
+    ],
+    "hints": [
+      "V<sub>tb</sub> = (12,65 + 12,6 + 12,6)/3 = 12,6167 mL.",
+      "m<sub>Cl2</sub>(mg/L) = 10 × ½ × V<sub>tb</sub> × 0,01 × 71."
+    ],
+    "solution": "• V<sub>tb</sub> = (12,65 + 12,6 + 12,6) / 3 = 12,6167 mL.<br>• Trong 100 mL mẫu: n<sub>Cl2</sub> = ½ × 12,6167·10<sup>−3</sup> × 0,01 = 6,3083·10<sup>−5</sup> mol.<br>• Dư lượng Cl<sub>2</sub> = 6,3083·10<sup>−4</sup> × 71 × 1000 = 44,789 ≈ <b>44,8 mg/L</b>."
+  },
+  {
+    "id": "vdc05_q12",
+    "grade": "12",
+    "chapter": "Hữu cơ & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Cân 2,103 g mẫu dược phẩm chứa glucose hòa tan vào 100 mL nước, thêm 120 mL nước iodine 0,1 M (dư) và 10 mL NaOH 5%, để tối 20 phút rồi acid hóa. Chuẩn độ lượng I<sub>2</sub> dư bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,1 M sau 3 lần hết 27,0 mL; 27,1 mL; 27,1 mL. Phần trăm khối lượng glucose trong mẫu là x%. Tính x (làm tròn đến hàng đơn vị).</p>",
+    "answer": "91",
+    "tolerance": 1,
+    "unit": "%",
+    "traps": [
+      "Quên trừ lượng I<sub>2</sub> dư từ kết quả chuẩn độ"
+    ],
+    "hints": [
+      "V<sub>tb</sub> = 27,067 mL ⇒ n<sub>I2 dư</sub> = 1,3533 mmol.",
+      "n<sub>glucose</sub> = 12 − 1,3533 = 10,6467 mmol."
+    ],
+    "solution": "• V<sub>tb</sub> = (27,0 + 27,1 + 27,1) / 3 = 27,0667 mL ⇒ n<sub>I2 dư</sub> = ½ × 0,0270667 × 0,1 = 0,0013533 mol.<br>• n<sub>glucose</sub> = 0,012 − 0,0013533 = 0,0106467 mol ⇒ m<sub>glucose</sub> = 0,0106467 × 180 = 1,9164 g.<br>• %glucose = (1,9164 / 2,103) × 100% = 91,13% ≈ <b>91%</b>."
+  },
+  {
+    "id": "vdc05_q13",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Xác định hàm lượng oxygen hòa tan trong 100,0 mL nước theo phương pháp Winkler: cho MnSO<sub>4</sub> dư và NaOH tạo Mn(OH)<sub>2</sub> bị O<sub>2</sub> oxi hóa thành MnO(OH)<sub>2</sub>; thêm H<sub>2</sub>SO<sub>4</sub> loãng dư và KI dư sinh I<sub>2</sub>. Chuẩn độ toàn bộ I<sub>2</sub> bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,0098 M hết 10,5 mL. Tính hàm lượng O<sub>2</sub> theo đơn vị mmol·L<sup>−1</sup> (làm tròn đến chữ số thập phân thứ hai).</p>",
+    "answer": "0,26",
+    "tolerance": 0.01,
+    "unit": "mmol/L",
+    "traps": [
+      "Tính ra mg/L thay vì mmol/L như đề yêu cầu"
+    ],
+    "hints": [
+      "n<sub>O2</sub> = ¼·n<sub>Na2S2O3</sub>.",
+      "Chia cho 0,1 L để ra đơn vị mmol/L."
+    ],
+    "solution": "• Trong 100,0 mL nước: n<sub>O2</sub> = ¼ × 10,5 × 0,0098 = 0,025725 mmol.<br>• Nồng độ O<sub>2</sub> = 0,025725 / 0,1 = 0,25725 ≈ <b>0,26 mmol/L</b>."
+  },
+  {
+    "id": "vdc05_q14",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 05",
+    "stem": "<p>Xác định hàm lượng O<sub>2</sub> tan trong 100,00 mL nước theo phương pháp Winkler (Mn(OH)<sub>2</sub> → MnO(OH)<sub>2</sub> → Mn<sup>3+</sup> → I<sub>3</sub><sup>−</sup> → chuẩn độ bằng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>). Thể tích dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 9,8×10<sup>−3</sup> M tiêu tốn là 10,5 mL. Tính hàm lượng O<sub>2</sub> tan trong nước theo mg/L (làm tròn đến hàng phần mười).</p>",
+    "answer": "8,2",
+    "tolerance": 0.1,
+    "unit": "mg/L",
+    "traps": [
+      "Quên nhân M<sub>O2</sub> = 32 khi đổi từ mmol/L sang mg/L"
+    ],
+    "hints": [
+      "C<sub>M(O2)</sub> = 0,25725 mmol/L ⇒ m<sub>O2</sub> = 0,25725 × 32 mg/L."
+    ],
+    "solution": "• Theo bảo toàn electron: n<sub>O2</sub> = ¼·n<sub>Na2S2O3</sub> = ¼ × 10,5 × 9,8·10<sup>−3</sup> = 0,025725 mmol (trong 0,1 L).<br>• Hàm lượng O<sub>2</sub> = (0,025725 / 0,1) × 32 = 8,232 ≈ <b>8,2 mg/L</b>."
+  }
+]
