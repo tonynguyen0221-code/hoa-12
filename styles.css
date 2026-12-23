@@ -921,3 +921,15 @@ body.exam-paper-mode .q-stem .exam-item {
   transform: skewX(45deg);
   transform-origin: top left;
 }
+
+/* Strict Exam Mode — Anti-copy & anti-select while keeping short-answer inputs usable */
+body.strict-exam-active #exam-question-card {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+body.strict-exam-active #exam-question-card input,
+body.strict-exam-active #exam-question-card textarea {
+  user-select: text;
+  -webkit-user-select: text;
+}

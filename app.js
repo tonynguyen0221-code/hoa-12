@@ -1463,10 +1463,20 @@
       document.getElementById('exam-result').classList.add('hidden');
       document.getElementById('exam-active').classList.remove('hidden');
       document.getElementById('hero-stats')?.classList.add('hidden');
+      if (window.Hoa12StrictExam && window.Hoa12StrictExam.isEnabled()) {
+        window.Hoa12StrictExam.start({
+          getExam: () => state.exam,
+          onAutoSubmit: (reason) => submitExam(reason),
+          onToast: toast
+        });
+      }
       renderExamQuestion();
       examTimerId = setInterval(() => {
         if (!state.exam) return;
         state.exam.elapsedSec += 1;
+        if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) {
+          window.Hoa12StrictExam.persistSession();
+        }
         if (state.exam.remainingSec !== null) {
           state.exam.remainingSec -= 1;
           const tStr = formatClock(state.exam.remainingSec);
@@ -1485,6 +1495,9 @@
 
     function renderExamQuestion() {
       const ex = state.exam;
+      if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) {
+        window.Hoa12StrictExam.persistSession();
+      }
       const item = ex.items[ex.idx];
       const { q, part, displayOptions } = item;
       const timerText = ex.remainingSec !== null ? formatClock(ex.remainingSec) : formatClock(ex.elapsedSec);
@@ -1603,8 +1616,10 @@
       if (window.lucide) lucide.createIcons({ nodes: [card] });
     }
 
-    function submitExam() {
+    function submitExam(autoReason) {
       if (!state.exam) return;
+      const strictReason = (typeof autoReason === 'string' && autoReason.trim()) ? autoReason.trim() : '';
+      if (window.Hoa12StrictExam) window.Hoa12StrictExam.stop();
       recordExamTime();
       clearInterval(examTimerId);
       const ex = state.exam;
@@ -1671,8 +1686,12 @@
         : '';
       const res = document.getElementById('exam-result');
       res.classList.remove('hidden');
+      const strictNoticeHtml = strictReason
+        ? `<div class="p-3.5 rounded-xl bg-rose-50 dark:bg-rose-950/50 border border-rose-300 dark:border-rose-800 text-rose-800 dark:text-rose-200 text-xs sm:text-sm font-semibold flex items-start gap-2"><span>🛡️</span><span>${escapeHtml(strictReason)}</span></div>`
+        : '';
       res.innerHTML = `
         <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 space-y-5">
+          ${strictNoticeHtml}
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-4">
             <div>
               <div class="flex flex-wrap items-center gap-2"><h2 class="text-xl font-bold">Kết quả: ${escapeHtml(ex.presetLabel)}</h2>${thBadgeHtml}</div>
@@ -2023,6 +2042,10 @@
     state.practiceMode = 'chapters';
 
     function switchTab(tab) {
+      if (tab !== 'exam' && window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) {
+        toast('🛡️ Đang trong Chế độ thi nghiêm túc — hãy nộp bài trước khi rời khỏi phòng thi!');
+        return;
+      }
       let targetView = tab;
       let topTab = tab;
       if (tab === 'practice') {
@@ -2562,6 +2585,16 @@
       updateTinhHoaPoolBadge();
       renderBankLibrary();
       renderChapters();
+      if (window.Hoa12StrictExam) {
+        window.Hoa12StrictExam.initToggleUI();
+        window.Hoa12StrictExam.checkAbandonedSession(state.questions, (examObj, reason) => {
+          state.exam = examObj;
+          switchTab('exam');
+          document.getElementById('exam-lobby')?.classList.add('hidden');
+          submitExam(reason);
+          toast('🛡️ Đã tự động nộp bài thi nghiêm túc trước đó do tải lại / thoát trang.');
+        });
+      }
       lucide.createIcons();
     }
 
