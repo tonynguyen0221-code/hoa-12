@@ -1,7 +1,7 @@
 {
   "version": "2.0.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 1415,
+  "totalQuestions": 1568,
   "totalImages": 306,
   "banks": [
     {
@@ -1098,12 +1098,12 @@
       "id": "vdc-05-chuan-do-iodine",
       "title": "VDC 05 — Chuẩn độ Iodine – Thiosulfate",
       "group": "Chuyên đề VDC",
-      "count": 14,
+      "count": 16,
       "byType": {
-        "sa": 14
+        "sa": 16
       },
       "byLevel": {
-        "VDC": 14
+        "VDC": 16
       },
       "grades": [
         "10",
@@ -1111,14 +1111,16 @@
         "12"
       ],
       "chapters": [
+        "Ester – Lipid & Chuẩn độ",
         "Halogen",
         "Hữu cơ & Chuẩn độ",
         "Kim loại chuyển tiếp & Chuẩn độ",
         "Phản ứng oxi hóa – khử",
-        "Sulfur & Hợp chất"
+        "Sulfur & Hợp chất",
+        "Đại cương kim loại & Chuẩn độ"
       ],
       "path": "data/vdc-05-chuan-do-iodine.json",
-      "sizeKB": 19.9
+      "sizeKB": 23.7
     },
     {
       "id": "vdc-06-xu-ly-nuoc-phen",
@@ -1366,7 +1368,213 @@
       ],
       "path": "data/vdc-16-do-tan-muoi-ngam-nuoc.json",
       "sizeKB": 62.1
+    },
+    {
+      "id": "vdc-17-chi-so-chat-beo",
+      "title": "VDC 17: Chỉ số Chất béo (Acid – Xà phòng hóa – Ester)",
+      "group": "Chuyên đề VDC",
+      "count": 12,
+      "byType": {
+        "sa": 12
+      },
+      "byLevel": {
+        "VDC": 12
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Ester – Lipid"
+      ],
+      "path": "data/vdc-17-chi-so-chat-beo.json",
+      "sizeKB": 17.2
+    },
+    {
+      "id": "vdc-18-nang-luong-hoa-hoc",
+      "title": "VDC 18: Năng lượng Hóa học – Enthalpy & Nhiên liệu",
+      "group": "Chuyên đề VDC",
+      "count": 18,
+      "byType": {
+        "mcq": 2,
+        "sa": 15,
+        "tf": 1
+      },
+      "byLevel": {
+        "VDC": 18
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Năng lượng hóa học",
+        "Năng lượng hóa học & Carbohydrate",
+        "Năng lượng hóa học & Kim loại",
+        "Năng lượng hóa học & Kim loại nhóm IIA",
+        "Năng lượng hóa học & Lipid",
+        "Năng lượng hóa học & Nitrogen",
+        "Năng lượng hóa học & Đại cương kim loại",
+        "Pin điện & Năng lượng hóa học"
+      ],
+      "path": "data/vdc-18-nang-luong-hoa-hoc.json",
+      "sizeKB": 28.0
+    },
+    {
+      "id": "vdc-19-so-do-bien-hoa-vo-co",
+      "title": "VDC 19: Sơ đồ Biến hóa Vô cơ (Tổng hợp 1 & 2)",
+      "group": "Chuyên đề VDC",
+      "count": 38,
+      "byType": {
+        "mcq": 38
+      },
+      "byLevel": {
+        "VDC": 38
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp & Kiềm",
+        "Kim loại chuyển tiếp (Fe)",
+        "Kim loại nhóm IA – IIA",
+        "Nhôm & Hợp chất",
+        "Nhôm – Sắt – Kiềm",
+        "Nitrogen – Sulfur",
+        "Phi kim & Hợp chất",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-19-so-do-bien-hoa-vo-co.json",
+      "sizeKB": 46.7
+    },
+    {
+      "id": "vdc-20-do-thi-thuc-te-01",
+      "title": "VDC 20: Đồ thị – Bảng biểu – Thực tế (Phần 1)",
+      "group": "Chuyên đề VDC",
+      "count": 22,
+      "byType": {
+        "sa": 22
+      },
+      "byLevel": {
+        "VDC": 22
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng trong dung dịch nước",
+        "Ester – Lipid",
+        "Hydrocarbon thơm (Arene)",
+        "Phức chất & Nguyên tố chuyển tiếp",
+        "Pin điện & Điện phân"
+      ],
+      "path": "data/vdc-20-do-thi-thuc-te-01.json",
+      "sizeKB": 34.9
+    },
+    {
+      "id": "vdc-21-do-thi-thuc-te-02",
+      "title": "VDC 21: Đồ thị – Bảng biểu – Thực tế (Phần 2)",
+      "group": "Chuyên đề VDC",
+      "count": 27,
+      "byType": {
+        "sa": 27
+      },
+      "byLevel": {
+        "VDC": 27
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Alcohol – Aldehyde",
+        "Amine – Amino acid – Protein",
+        "Amine – Phenol",
+        "Carbohydrate",
+        "Carbohydrate & Hợp chất tự nhiên",
+        "Cân bằng trong dung dịch nước",
+        "Ester – Lipid",
+        "Hydrocarbon không no",
+        "Kim loại nhóm IIA",
+        "Nitrogen – Sulfur",
+        "Tốc độ phản ứng",
+        "Ăn mòn kim loại",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-21-do-thi-thuc-te-02.json",
+      "sizeKB": 29.7
+    },
+    {
+      "id": "vdc-22-do-thi-thuc-te-03",
+      "title": "VDC 22: Đồ thị – Bảng biểu – Thực tế (Phần 3)",
+      "group": "Chuyên đề VDC",
+      "count": 19,
+      "byType": {
+        "mcq": 11,
+        "tf": 5,
+        "sa": 3
+      },
+      "byLevel": {
+        "VDC": 19
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine – Amino acid – Protein",
+        "Carboxylic acid",
+        "Cân bằng & Tách chất",
+        "Cân bằng trong dung dịch nước",
+        "Ester – Hợp chất tự nhiên",
+        "Ester – Lipid",
+        "Hợp chất tự nhiên",
+        "Kim loại nhóm IA",
+        "Môi trường & Dung dịch",
+        "Nitrogen – Sulfur",
+        "Polymer",
+        "Ăn mòn kim loại"
+      ],
+      "path": "data/vdc-22-do-thi-thuc-te-03.json",
+      "sizeKB": 25.5
+    },
+    {
+      "id": "vdc-23-do-thi-thuc-te-04",
+      "title": "VDC 23: Đồ thị – Bảng biểu – Thực tế (Phần 4)",
+      "group": "Chuyên đề VDC",
+      "count": 15,
+      "byType": {
+        "tf": 8,
+        "sa": 7
+      },
+      "byLevel": {
+        "VDC": 15
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Hấp phụ & Môi trường",
+        "Kim loại chuyển tiếp (Fe)",
+        "Phức chất & Đại cương kim loại",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Tốc độ phản ứng & Cân bằng"
+      ],
+      "path": "data/vdc-23-do-thi-thuc-te-04.json",
+      "sizeKB": 24.3
     }
   ],
-  "totalBanks": 45
+  "totalBanks": 52
 }

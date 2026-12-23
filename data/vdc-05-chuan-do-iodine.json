@@ -287,5 +287,49 @@
       "C<sub>M(O2)</sub> = 0,25725 mmol/L ⇒ m<sub>O2</sub> = 0,25725 × 32 mg/L."
     ],
     "solution": "• Theo bảo toàn electron: n<sub>O2</sub> = ¼·n<sub>Na2S2O3</sub> = ¼ × 10,5 × 9,8·10<sup>−3</sup> = 0,025725 mmol (trong 0,1 L).<br>• Hàm lượng O<sub>2</sub> = (0,025725 / 0,1) × 32 = 8,232 ≈ <b>8,2 mg/L</b>."
+  },
+  {
+    "id": "vdc05_q15",
+    "grade": "12",
+    "chapter": "Đại cương kim loại & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "VDC Chuẩn độ Iodine (Câu 3)",
+    "stem": "<p>Theo TCVN 5353:1991, để xác định hàm lượng sắt trong quặng graphite, người ta xử lí 2,32 g mẫu quặng để chuyển toàn bộ sắt thành Fe<sup>3+</sup>, thêm dung dịch HCl 20% và 2 g KI dư, rồi chuẩn độ lượng I<sub>2</sub> sinh ra bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> 0,05 M (chỉ thị hồ tinh bột). Các phản ứng xảy ra:</p><div class=\"eq-box\">2Fe<sup>3+</sup> + 2I<sup>−</sup> → 2Fe<sup>2+</sup> + I<sub>2</sub><br>I<sub>2</sub> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup></div><p>Biết thể tích dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> trung bình sau ba lần chuẩn độ là 15,00 mL. Xác định phần trăm khối lượng của Fe trong loại quặng này (làm tròn đến hàng phần trăm; lấy M<sub>Fe</sub> = 56).</p>",
+    "answer": "1,81",
+    "tolerance": 0.02,
+    "unit": "%",
+    "traps": [
+      "Nhầm tỉ lệ mol n(Fe3+) = 2·n(Na2S2O3) thay vì tỉ lệ 1 : 1.",
+      "Quên đổi 15,00 mL sang lít (0,015 L) khi tính số mol."
+    ],
+    "hints": [
+      "Từ hai phương trình: 2Fe3+ → 1 I2 → 2 S2O3^2−, suy ra n(Fe3+) = n(Na2S2O3).",
+      "Tính m(Fe) = n(Fe) × 56 rồi chia cho 2,32 g."
+    ],
+    "solution": "<p><b>Bước 1:</b> Lập tỉ lệ mol theo chuỗi phản ứng:</p><p>2Fe<sup>3+</sup> → I<sub>2</sub> → 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> ⇒ n<sub>Fe</sub> = n<sub>Fe<sup>3+</sup></sub> = n<sub>Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub></sub> = 0,015 × 0,05 = 7,5×10<sup>−4</sup> mol.</p><p><b>Bước 2:</b> Tính phần trăm khối lượng Fe trong quặng:</p><p>%m<sub>Fe</sub> = (7,5×10<sup>−4</sup> × 56 / 2,32) × 100% ≈ <b>1,81%</b>.</p>"
+  },
+  {
+    "id": "vdc05_q16",
+    "grade": "12",
+    "chapter": "Ester – Lipid & Chuẩn độ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "VDC Chuẩn độ Iodine (Câu 4)",
+    "stem": "<p>Hàm lượng vitamin C (ascorbic acid, C<sub>6</sub>H<sub>8</sub>O<sub>6</sub>, M = 176) trong đồ uống thể thao được xác định bằng phương pháp chuẩn độ với dung dịch I<sub>2</sub> (chỉ thị hồ tinh bột) theo phản ứng:</p><div class=\"eq-box\">C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> + I<sub>2</sub> → C<sub>6</sub>H<sub>6</sub>O<sub>6</sub> + 2HI</div><p>Lấy 25 mL mẫu đồ uống đem chuẩn độ cần dùng vừa đủ 29,25 mL dung dịch I<sub>2</sub> 0,00125 M. Xác định khối lượng vitamin C (tính bằng mg) chứa trong chai 350 mL đồ uống thể thao đó (chỉ làm tròn ở phép tính cuối cùng, làm tròn đến hàng đơn vị).</p>",
+    "answer": "90",
+    "tolerance": 0.5,
+    "unit": "mg",
+    "traps": [
+      "Quên nhân hệ số pha loãng/quy đổi từ 25 mL sang chai 350 mL (×14).",
+      "Quên đổi đơn vị từ gam sang miligam (×1000)."
+    ],
+    "hints": [
+      "Theo phương trình, n(vitamin C trong 25 mL) = n(I2) = 0,02925 × 0,00125 mol.",
+      "Nhân với 176 × 1000 để ra mg trong 25 mL, rồi nhân 350/25 = 14."
+    ],
+    "solution": "<p><b>Bước 1:</b> Tính số mol vitamin C trong 25 mL mẫu:</p><p>n<sub>C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> (25 mL)</sub> = n<sub>I<sub>2</sub></sub> = 29,25×10<sup>−3</sup> × 0,00125 = 3,65625×10<sup>−5</sup> mol.</p><p><b>Bước 2:</b> Quy đổi sang chai 350 mL (gấp 350/25 = 14 lần):</p><p>m<sub>vitamin C (350 mL)</sub> = 3,65625×10<sup>−5</sup> × 14 × 176 × 1000 = 90,09 mg ≈ <b>90 mg</b>.</p>"
   }
 ]

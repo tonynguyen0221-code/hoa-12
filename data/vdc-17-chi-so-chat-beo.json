@@ -1,0 +1,267 @@
+{
+  "id": "vdc-17-chi-so-chat-beo",
+  "title": "VDC 17: Chỉ số Chất béo (Acid – Xà phòng hóa – Ester)",
+  "group": "Chuyên đề VDC",
+  "questions": [
+    {
+      "id": "vdc17_q1",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 5)",
+      "stem": "<p>Chỉ số acid là số mg KOH cần dùng để trung hòa lượng acid béo tự do có trong 1 gam chất béo. Để trung hòa lượng acid béo tự do có trong 14 gam một mẫu chất béo cần dùng vừa đủ 15 mL dung dịch NaOH 0,1 M. Chỉ số acid của mẫu chất béo trên bằng bao nhiêu? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "6",
+      "tolerance": 0.1,
+      "unit": "",
+      "traps": [
+        "Lấy M(NaOH) = 40 thay vì quy đổi sang khối lượng KOH (M = 56) theo định nghĩa chỉ số acid."
+      ],
+      "hints": [
+        "n(KOH tương đương) = n(NaOH) = 0,015 × 0,1 = 0,0015 mol.",
+        "Chỉ số acid = m(KOH, mg) / m(chất béo, g)."
+      ],
+      "solution": "<p>Số mol acid béo tự do trong 14 g chất béo: n<sub>RCOOH</sub> = n<sub>NaOH</sub> = 0,015 × 0,1 = 1,5×10<sup>−3</sup> mol.</p><p>Khối lượng KOH tương đương: m<sub>KOH</sub> = 1,5×10<sup>−3</sup> × 56 = 0,084 g = 84 mg.</p><p>Chỉ số acid = 84 / 14 = <b>6</b>.</p>"
+    },
+    {
+      "id": "vdc17_q2",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 7)",
+      "stem": "<p>Chỉ số xà phòng hóa của chất béo là số mg KOH cần để xà phòng hóa hoàn toàn 1 g chất béo (gồm triglyceride và acid béo tự do). Tính chỉ số xà phòng hóa của một loại chất béo, biết rằng khi xà phòng hóa hoàn toàn 1,5 g chất béo đó cần vừa đủ 50 mL dung dịch KOH 0,1 M. (Làm tròn đến hàng phần mười)</p>",
+      "answer": "186,7",
+      "tolerance": 0.1,
+      "unit": "",
+      "traps": [
+        "Quên đổi gam KOH sang miligam (×1000)."
+      ],
+      "hints": [
+        "n(KOH) = 0,05 × 0,1 = 0,005 mol ⇒ m(KOH) = 280 mg.",
+        "Chia cho 1,5 g chất béo."
+      ],
+      "solution": "<p>n<sub>KOH</sub> = 0,05 × 0,1 = 0,005 mol ⇒ m<sub>KOH</sub> = 0,005 × 56 × 1000 = 280 mg.</p><p>Chỉ số xà phòng hóa = 280 / 1,5 = 186,67 ≈ <b>186,7</b>.</p>"
+    },
+    {
+      "id": "vdc17_q3",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 8)",
+      "stem": "<p>Số miligam KOH dùng để xà phòng hóa hết lượng triglyceride có trong 1 g chất béo được gọi là chỉ số ester của loại chất béo đó. Tính chỉ số ester của một loại chất béo chứa 65% tristearin và 23% triolein về khối lượng. (Làm tròn đến hàng phần mười)</p>",
+      "answer": "166,4",
+      "tolerance": 0.1,
+      "unit": "",
+      "traps": [
+        "Quên nhân hệ số 3 vì mỗi phân tử triglyceride phản ứng với 3 phân tử KOH.",
+        "Nhầm M(tristearin) = 890 và M(triolein) = 884."
+      ],
+      "hints": [
+        "Trong 1 g chất béo có 0,65 g tristearin (M = 890) và 0,23 g triolein (M = 884).",
+        "n(KOH) = 3 × (0,65/890 + 0,23/884)."
+      ],
+      "solution": "<p>Xét 1 g chất béo: n<sub>tristearin</sub> = 0,65 / 890 mol; n<sub>triolein</sub> = 0,23 / 884 mol.</p><p>Tổng n<sub>KOH</sub> = 3 × (0,65/890 + 0,23/884) ≈ 2,97155×10<sup>−3</sup> mol.</p><p>Chỉ số ester = 2,97155×10<sup>−3</sup> × 56 × 1000 ≈ <b>166,4</b>.</p>"
+    },
+    {
+      "id": "vdc17_q4",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 9)",
+      "stem": "<p>Một loại chất béo chứa 3,55% stearic acid và 89% tristearin về khối lượng, còn lại là các chất không tham gia phản ứng với KOH. Tính chỉ số xà phòng hóa của chất béo trên. (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "175",
+      "tolerance": 0.5,
+      "unit": "",
+      "traps": [
+        "Nhân 3 cho cả stearic acid (acid đơn chức chỉ tác dụng tỉ lệ 1:1 với KOH)."
+      ],
+      "hints": [
+        "M(C17H35COOH) = 284; M((C17H35COO)3C3H5) = 890.",
+        "n(KOH) = 0,0355/284 + 3 × 0,89/890."
+      ],
+      "solution": "<p>Trong 1 g chất béo:</p><p>• n<sub>stearic acid</sub> = 0,0355 / 284 = 1,25×10<sup>−4</sup> mol ⇒ cần 1,25×10<sup>−4</sup> mol KOH.</p><p>• n<sub>tristearin</sub> = 0,89 / 890 = 10<sup>−3</sup> mol ⇒ cần 3×10<sup>−3</sup> mol KOH.</p><p>Tổng n<sub>KOH</sub> = 3,125×10<sup>−3</sup> mol ⇒ Chỉ số xà phòng hóa = 3,125×10<sup>−3</sup> × 56 × 1000 = <b>175</b>.</p>"
+    },
+    {
+      "id": "vdc17_q5",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 10)",
+      "stem": "<p>Để xà phòng hóa hoàn toàn 100 kg triolein (có lẫn acid béo tự do, chỉ số acid bằng 7) cần dùng vừa đủ 14,1 kg NaOH. Khối lượng xà phòng (muối của acid béo) thu được là bao nhiêu gam? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "103448",
+      "tolerance": 2,
+      "unit": "g",
+      "traps": [
+        "Quên trừ khối lượng nước sinh ra từ phản ứng trung hòa acid béo tự do.",
+        "Tính nhầm n(glycerol) = n(NaOH tổng)/3 mà không trừ n(NaOH trung hòa acid)."
+      ],
+      "hints": [
+        "n(acid béo tự do) = (100 000 × 7×10^-3) / 56 = 12,5 mol = n(H2O).",
+        "n(NaOH tổng) = 14 100 / 40 = 352,5 mol ⇒ n(glycerol) = (352,5 − 12,5)/3 = 340/3 mol.",
+        "Áp dụng bảo toàn khối lượng: m(muối) = m(chất béo) + m(NaOH) − m(H2O) − m(glycerol)."
+      ],
+      "solution": "<p><b>Bước 1:</b> n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (100×10<sup>3</sup> × 7×10<sup>−3</sup>) / 56 = 12,5 mol.</p><p><b>Bước 2:</b> n<sub>NaOH</sub> = 14 100 / 40 = 352,5 mol ⇒ n<sub>NaOH (ester)</sub> = 352,5 − 12,5 = 340 mol ⇒ n<sub>glycerol</sub> = 340/3 mol.</p><p><b>Bước 3:</b> Bảo toàn khối lượng:</p><p>m<sub>muối</sub> = 100 000 + 14 100 − 12,5×18 − (340/3)×92 = 103 448,33 g ≈ <b>103448 g</b>.</p>"
+    },
+    {
+      "id": "vdc17_q6",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 11)",
+      "stem": "<p>Để xà phòng hóa 10 kg một loại chất béo có chỉ số acid bằng 7, người ta đun chất béo với dung dịch chứa 1,42 kg NaOH. Sau khi phản ứng hoàn toàn, muốn trung hòa lượng kiềm dư trong hỗn hợp cần dùng 50 mL dung dịch HCl 1 M. Tổng khối lượng glycerol và khối lượng xà phòng nguyên chất đã tạo ra bằng bao nhiêu kg? (Làm tròn đến hàng phần trăm)</p>",
+      "answer": "11,40",
+      "tolerance": 0.02,
+      "unit": "kg",
+      "traps": [
+        "Quên trừ lượng NaOH dư (0,05 mol = 2 g) trước khi bảo toàn khối lượng.",
+        "Quên trừ khối lượng nước (n(H2O) = n(acid tự do) = 1,25 mol)."
+      ],
+      "hints": [
+        "Bảo toàn khối lượng: m(chất béo) + m(NaOH pư) = m(muối) + m(glycerol) + m(H2O).",
+        "n(NaOH pư) = 1420/40 − 0,05 = 35,45 mol; n(H2O) = 10×7 / 56 = 1,25 mol."
+      ],
+      "solution": "<p><b>Bước 1:</b> n<sub>NaOH ban đầu</sub> = 1420 / 40 = 35,5 mol; n<sub>NaOH dư</sub> = n<sub>HCl</sub> = 0,05 × 1 = 0,05 mol ⇒ n<sub>NaOH pư</sub> = 35,45 mol (m = 1,418 kg).</p><p><b>Bước 2:</b> n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (10 000 × 7×10<sup>−3</sup>) / 56 = 1,25 mol ⇒ m<sub>H<sub>2</sub>O</sub> = 1,25 × 18 = 22,5 g = 0,0225 kg.</p><p><b>Bước 3:</b> Bảo toàn khối lượng:</p><p>m<sub>glycerol</sub> + m<sub>xà phòng</sub> = 10 + 1,418 − 0,0225 = 11,3955 kg ≈ <b>11,40 kg</b>.</p>"
+    },
+    {
+      "id": "vdc17_q7",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 12)",
+      "stem": "<p>Để phản ứng vừa đủ với 100 gam một loại chất béo có chỉ số acid bằng 7 phải dùng hết 17,92 gam KOH. Khối lượng muối (xà phòng) thu được là bao nhiêu gam? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "108",
+      "tolerance": 0.5,
+      "unit": "g",
+      "traps": [
+        "Tính n(glycerol) = n(KOH)/3 mà quên trừ lượng KOH trung hòa acid tự do."
+      ],
+      "hints": [
+        "n(KOH tổng) = 17,92/56 = 0,32 mol; n(acid tự do) = 100×0,007/56 = 0,0125 mol.",
+        "n(glycerol) = (0,32 − 0,0125)/3 = 0,1025 mol."
+      ],
+      "solution": "<p>n<sub>KOH</sub> = 17,92 / 56 = 0,32 mol; n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (100 × 7×10<sup>−3</sup>) / 56 = 0,0125 mol.</p><p>n<sub>KOH (ester)</sub> = 0,32 − 0,0125 = 0,3075 mol ⇒ n<sub>glycerol</sub> = 0,3075 / 3 = 0,1025 mol.</p><p>Bảo toàn khối lượng: m<sub>muối</sub> = 100 + 17,92 − 0,0125×18 − 0,1025×92 = 108,265 g ≈ <b>108 g</b>.</p>"
+    },
+    {
+      "id": "vdc17_q8",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 13)",
+      "stem": "<p>Cho 200 gam một loại chất béo có chỉ số acid bằng 7 tác dụng vừa đủ với một lượng NaOH, thu được 207,55 gam hỗn hợp muối khan. Khối lượng NaOH đã tham gia phản ứng bằng bao nhiêu gam? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "31",
+      "tolerance": 0.5,
+      "unit": "g",
+      "traps": [
+        "Quên lập ẩn n(NaOH) = x rồi biểu diễn n(glycerol) = (x − 0,025)/3."
+      ],
+      "hints": [
+        "n(acid tự do) = n(H2O) = 200 × 0,007 / 56 = 0,025 mol.",
+        "Đặt n(NaOH) = x ⇒ 200 + 40x = 207,55 + 0,025×18 + ((x − 0,025)/3)×92."
+      ],
+      "solution": "<p>n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (200 × 7×10<sup>−3</sup>) / 56 = 0,025 mol.</p><p>Đặt n<sub>NaOH</sub> = x mol ⇒ n<sub>glycerol</sub> = (x − 0,025) / 3 mol.</p><p>Bảo toàn khối lượng: 200 + 40x = 207,55 + 0,025×18 + 92(x − 0,025)/3 ⇒ (28/3)x = 21,7/3 ⇒ x = 0,775 mol.</p><p>m<sub>NaOH</sub> = 0,775 × 40 = <b>31 g</b>.</p>"
+    },
+    {
+      "id": "vdc17_q9",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 14)",
+      "stem": "<p>Để tác dụng vừa đủ với 120 gam một loại chất béo có chỉ số acid bằng 7 phải dùng 15,36 gam NaOH, thu được m gam muối. Giá trị của m bằng bao nhiêu? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "124",
+      "tolerance": 0.5,
+      "unit": "g",
+      "traps": [
+        "Nhầm n(acid tự do) tính theo M(NaOH) = 40 thay vì M(KOH) = 56."
+      ],
+      "hints": [
+        "n(acid tự do) = 120 × 0,007 / 56 = 0,015 mol; n(NaOH) = 15,36 / 40 = 0,384 mol.",
+        "n(glycerol) = (0,384 − 0,015)/3 = 0,123 mol."
+      ],
+      "solution": "<p>n<sub>NaOH</sub> = 15,36 / 40 = 0,384 mol; n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (120 × 7×10<sup>−3</sup>) / 56 = 0,015 mol.</p><p>n<sub>glycerol</sub> = (0,384 − 0,015) / 3 = 0,123 mol.</p><p>Bảo toàn khối lượng: m = 120 + 15,36 − 0,015×18 − 0,123×92 = 123,774 g ≈ <b>124 g</b>.</p>"
+    },
+    {
+      "id": "vdc17_q10",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 15)",
+      "stem": "<p>Cho một loại chất béo còn chứa một lượng acid béo tự do (RCOOH). Người ta nấu 2,145 kg chất béo đó với một lượng vừa đủ dung dịch chứa 0,26 kg NaOH. Sau khi phản ứng xảy ra hoàn toàn thu được 0,184 kg glycerol. Khối lượng xà phòng thu được bằng bao nhiêu gam? Biết rằng trong loại xà phòng đó có chứa 72% khối lượng là muối sodium của các acid béo. (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "3072",
+      "tolerance": 2,
+      "unit": "g",
+      "traps": [
+        "Quên tính lượng nước sinh ra từ acid béo tự do (n(H2O) = n(NaOH) − 3·n(glycerol)).",
+        "Nhân 0,72 thay vì chia 0,72 khi tính khối lượng xà phòng từ khối lượng muối."
+      ],
+      "hints": [
+        "n(NaOH) = 260/40 = 6,5 mol; n(glycerol) = 184/92 = 2 mol.",
+        "n(acid tự do) = 6,5 − 3×2 = 0,5 mol = n(H2O).",
+        "m(muối) = 2145 + 260 − 184 − 0,5×18 = 2212 g ⇒ m(xà phòng) = 2212 / 0,72."
+      ],
+      "solution": "<p><b>Bước 1:</b> n<sub>NaOH</sub> = 260 / 40 = 6,5 mol; n<sub>glycerol</sub> = 184 / 92 = 2 mol.</p><p>n<sub>NaOH (acid)</sub> = n<sub>H<sub>2</sub>O</sub> = 6,5 − 3×2 = 0,5 mol.</p><p><b>Bước 2:</b> Bảo toàn khối lượng: m<sub>muối</sub> = 2145 + 260 − 184 − 0,5×18 = 2212 g.</p><p><b>Bước 3:</b> Khối lượng xà phòng (72% muối): m<sub>xà phòng</sub> = 2212 / 0,72 = 3072,22 g ≈ <b>3072 g</b>.</p>"
+    },
+    {
+      "id": "vdc17_q11",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 18)",
+      "stem": "<p>Một nhà máy sản xuất xà phòng trong một ngày sản xuất được 8 677 bánh xà phòng (mỗi bánh nặng 120 gam, chứa 72% muối của acid béo), tổng lượng NaOH đã tham gia phản ứng là 140 kg. Biết hiệu suất các phản ứng đạt 70% tính theo chất béo. Hỏi cần dùng bao nhiêu tấn chất béo (có chỉ số acid bằng 7, chứa 5% tạp chất trơ) để sản xuất số bánh xà phòng trên trong 1 ngày? (Làm tròn đến hàng phần mười)</p>",
+      "answer": "1,1",
+      "tolerance": 0.1,
+      "unit": "tấn",
+      "traps": [
+        "Quên chia cho cả hiệu suất 70% lẫn độ tinh khiết 95% của chất béo nguyên liệu."
+      ],
+      "hints": [
+        "m(muối) = 8677 × 120 × 0,72 = 749,6928 kg; n(NaOH) = 140 000 / 40 = 3500 mol.",
+        "Gọi khối lượng chất béo nguyên chất đã phản ứng là m (kg): n(H2O) = 0,125m (mol); n(glycerol) = (3500 − 0,125m)/3.",
+        "Bảo toàn khối lượng tìm m, sau đó chia cho (0,70 × 0,95) rồi đổi sang tấn."
+      ],
+      "solution": "<p><b>Bước 1:</b> Khối lượng muối tạo thành: m<sub>muối</sub> = 8677 × 120 × 0,72 = 749 692,8 g = 749,6928 kg.</p><p>Số mol NaOH phản ứng: n<sub>NaOH</sub> = 140 000 / 40 = 3500 mol.</p><p><b>Bước 2:</b> Đặt m (kg) là khối lượng chất béo nguyên chất đã phản ứng:</p><p>n<sub>H<sub>2</sub>O</sub> = 1000m × 0,007 / 56 = 0,125m mol; n<sub>glycerol</sub> = (3500 − 0,125m) / 3 mol.</p><p>Bảo toàn khối lượng (theo gam): 1000m + 140 000 = 749 692,8 + 18(0,125m) + 92(3500 − 0,125m)/3 ⇒ m ≈ 715,89 kg.</p><p><b>Bước 3:</b> Do hiệu suất 70% và chất béo chứa 5% tạp chất (95% nguyên chất):</p><p>m<sub>nguyên liệu</sub> = 715,89 / (0,70 × 0,95) ≈ 1076,5 kg ≈ <b>1,1 tấn</b>.</p>"
+    },
+    {
+      "id": "vdc17_q12",
+      "grade": "12",
+      "chapter": "Ester – Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Chỉ số chất béo (Câu 19)",
+      "stem": "<p>Một loại chất béo trung tính có chứa 89% tristearin về khối lượng (phần còn lại là tạp chất không phải ester). Để sản xuất 5 000 bánh xà phòng cần dùng tối thiểu x kg loại chất béo trên cho phản ứng với dung dịch NaOH, đun nóng. Biết rằng mỗi bánh xà phòng nặng 100 gam và chứa 73,44% muối sodium stearate. Tính giá trị của x. (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "400",
+      "tolerance": 0.5,
+      "unit": "kg",
+      "traps": [
+        "Quên chia tỉ lệ 3 khi tính n(tristearin) từ n(C17H35COONa).",
+        "Quên chia cho hàm lượng 89% tristearin trong chất béo."
+      ],
+      "hints": [
+        "m(C17H35COONa) = 5000 × 100 × 0,7344 = 367 200 g ⇒ n = 1200 mol (M = 306).",
+        "n(tristearin) = 1200 / 3 = 400 mol ⇒ m(tristearin) = 356 kg ⇒ x = 356 / 0,89."
+      ],
+      "solution": "<p><b>Bước 1:</b> Khối lượng và số mol sodium stearate (C<sub>17</sub>H<sub>35</sub>COONa, M = 306):</p><p>m<sub>muối</sub> = 5000 × 100 × 73,44% = 367 200 g ⇒ n<sub>muối</sub> = 367 200 / 306 = 1200 mol.</p><p><b>Bước 2:</b> (C<sub>17</sub>H<sub>35</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub> → 3C<sub>17</sub>H<sub>35</sub>COONa ⇒ n<sub>tristearin</sub> = 1200 / 3 = 400 mol.</p><p>m<sub>tristearin</sub> = 400 × 890 = 356 000 g = 356 kg ⇒ x = 356 / 0,89 = <b>400 kg</b>.</p>"
+    }
+  ]
+}

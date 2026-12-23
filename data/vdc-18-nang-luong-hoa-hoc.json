@@ -1,0 +1,411 @@
+{
+  "id": "vdc-18-nang-luong-hoa-hoc",
+  "title": "VDC 18: Năng lượng Hóa học – Enthalpy & Nhiên liệu",
+  "group": "Chuyên đề VDC",
+  "questions": [
+    {
+      "id": "vdc18_q1",
+      "grade": "10",
+      "chapter": "Năng lượng hóa học",
+      "type": "mcq",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 1)",
+      "stem": "<p>Ammonia được tạo ra theo phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Biết năng lượng liên kết E<sub>b</sub> (kJ/mol) ở 25 °C, 1 bar: E<sub>b</sub>(N≡N) = 946; E<sub>b</sub>(N–H) = 389; E<sub>b</sub>(H–H) = 436. Biến thiên enthalpy chuẩn của phản ứng tính theo năng lượng liên kết có giá trị là</p>",
+      "options": [
+        "993 kJ.",
+        "−959 kJ.",
+        "1476 kJ.",
+        "−80 kJ."
+      ],
+      "answer": "D",
+      "hints": [
+        "ΔrH° = ΣEb(chất đầu) − ΣEb(sản phẩm). Trong 2NH3 có 6 liên kết N–H."
+      ],
+      "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = E<sub>b</sub>(N≡N) + 3·E<sub>b</sub>(H–H) − 6·E<sub>b</sub>(N–H) = 946 + 3×436 − 6×389 = 2254 − 2334 = <b>−80 kJ</b>. Chọn <b>D</b>.</p>"
+    },
+    {
+      "id": "vdc18_q2",
+      "grade": "10",
+      "chapter": "Năng lượng hóa học",
+      "type": "mcq",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 2)",
+      "stem": "<p>Cho phương trình nhiệt hóa học: 3H<sub>2</sub>(g) + N<sub>2</sub>(g) → 2NH<sub>3</sub>(g) với Δ<sub>r</sub>H°<sub>298</sub> = −105 kJ. Biết E<sub>b</sub>(H–H) = 432 kJ/mol và E<sub>b</sub>(N≡N) = 945 kJ/mol. Năng lượng liên kết của liên kết N–H là</p>",
+      "options": [
+        "−391 kJ/mol.",
+        "782 kJ/mol.",
+        "391 kJ/mol.",
+        "−782 kJ/mol."
+      ],
+      "answer": "C",
+      "hints": [
+        "Năng lượng liên kết luôn dương. 3×432 + 945 − 6·Eb(N–H) = −105."
+      ],
+      "solution": "<p>Ta có: 3×432 + 945 − 6·E<sub>b</sub>(N–H) = −105 ⇒ 6·E<sub>b</sub>(N–H) = 2346 ⇒ E<sub>b</sub>(N–H) = <b>391 kJ/mol</b>. Chọn <b>C</b>.</p>"
+    },
+    {
+      "id": "vdc18_q3",
+      "grade": "10",
+      "chapter": "Năng lượng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 3)",
+      "stem": "<p>Trong lò luyện gang xảy ra phản ứng: Fe<sub>3</sub>O<sub>4</sub>(s) + CO(g) → 3FeO(s) + CO<sub>2</sub>(g). Cho nhiệt tạo thành chuẩn Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): Fe<sub>3</sub>O<sub>4</sub>(s) = −1118,4; CO(g) = −110,5; FeO(s) = −272,0; CO<sub>2</sub>(g) = −393,5. Giá trị biến thiên enthalpy chuẩn Δ<sub>r</sub>H°<sub>298</sub> của phản ứng bằng bao nhiêu kJ?</p>",
+      "answer": "19,4",
+      "tolerance": 0.1,
+      "unit": "kJ",
+      "traps": [
+        "Trừ ngược chất đầu trừ sản phẩm (nhầm công thức tính theo năng lượng liên kết)."
+      ],
+      "hints": [
+        "ΔrH° = ΣΔfH°(sản phẩm) − ΣΔfH°(chất đầu).",
+        "3×(−272,0) + (−393,5) − (−1118,4) − (−110,5)."
+      ],
+      "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = 3×(−272,0) + (−393,5) − [(−1118,4) + (−110,5)] = −1209,5 + 1228,9 = <b>19,4 kJ</b>.</p>"
+    },
+    {
+      "id": "vdc18_q4",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 4)",
+      "stem": "<p>Xét phản ứng đốt cháy tripalmitin trong dầu ăn tái chế:</p><div class=\"eq-box\">(C<sub>15</sub>H<sub>31</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>(s) + 145/2 O<sub>2</sub>(g) → 51CO<sub>2</sub>(g) + 49H<sub>2</sub>O(l)</div><p>Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): tripalmitin(s) = −2468,7; CO<sub>2</sub>(g) = −393,5; H<sub>2</sub>O(l) = −285,8. Trung bình, 1 gam tripalmitin cung cấp bao nhiêu kJ năng lượng? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "39",
+      "tolerance": 0.5,
+      "unit": "kJ",
+      "traps": [
+        "Nhầm phân tử khối tripalmitin (M = 806, không phải 890 của tristearin)."
+      ],
+      "hints": [
+        "ΔrH° = 51×(−393,5) + 49×(−285,8) − (−2468,7) = −31 604 kJ/mol.",
+        "Chia |ΔrH°| cho M(tripalmitin) = 806."
+      ],
+      "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = 51×(−393,5) + 49×(−285,8) − (−2468,7) = −31 604 kJ/mol.</p><p>M<sub>tripalmitin</sub> = 806 g/mol ⇒ 1 gam tripalmitin cung cấp: 31 604 / 806 ≈ 39,21 kJ ≈ <b>39 kJ</b>.</p>"
+    },
+    {
+      "id": "vdc18_q5",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Kim loại nhóm IIA",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 5)",
+      "stem": "<p>Trong công nghiệp, dolomite được nung để sản xuất MgO theo phản ứng: CaCO<sub>3</sub>·MgCO<sub>3</sub>(s) → CaO(s) + MgO(s) + 2CO<sub>2</sub>(g). Cho nhiệt tạo thành chuẩn (kJ/mol) của CaCO<sub>3</sub>·MgCO<sub>3</sub>(s), CaO(s), MgO(s) và CO<sub>2</sub>(g) lần lượt là −2326,3; −634,9; −601,6 và −393,5. Quá trình phân hủy hoàn toàn 1 kg dolomite theo phản ứng trên đã hấp thụ bao nhiêu kJ nhiệt? (Chỉ lấy phần số nguyên trong kết quả)</p>",
+      "answer": "1645",
+      "tolerance": 1,
+      "unit": "kJ",
+      "traps": [
+        "Quên hệ số 2 trước CO2 khi tính ΔrH°.",
+        "Tính sai M(CaCO3·MgCO3) = 100 + 84 = 184."
+      ],
+      "hints": [
+        "ΔrH° = −634,9 − 601,6 + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.",
+        "n(dolomite) = 1000 / 184 mol."
+      ],
+      "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = (−634,9) + (−601,6) + 2×(−393,5) − (−2326,3) = +302,8 kJ/mol.</p><p>M<sub>dolomite</sub> = 100 + 84 = 184 g/mol ⇒ Q = (1000 / 184) × 302,8 = 1645,65 kJ. Lấy phần số nguyên được <b>1645 kJ</b>.</p>"
+    },
+    {
+      "id": "vdc18_q6",
+      "grade": "10",
+      "chapter": "Năng lượng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 6)",
+      "stem": "<p>Adenosine triphosphate còn được gọi là ATP (M = 507 g/mol) chứa hai liên kết phosphate năng lượng cao (mỗi liên kết giải phóng 30 514 J/mol khi thủy phân) và một liên kết phosphate năng lượng thấp (giải phóng 14 212 J/mol khi thủy phân). Khi thủy phân hoàn toàn các liên kết phosphate trong 50,7 gam ATP thì giải phóng bao nhiêu J năng lượng? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "7524",
+      "tolerance": 1,
+      "unit": "J",
+      "traps": [
+        "Quên nhân 2 cho hai liên kết phosphate năng lượng cao."
+      ],
+      "hints": [
+        "n(ATP) = 50,7 / 507 = 0,1 mol.",
+        "1 mol ATP thủy phân hoàn toàn giải phóng 2×30 514 + 14 212 = 75 240 J."
+      ],
+      "solution": "<p>n<sub>ATP</sub> = 50,7 / 507 = 0,1 mol.</p><p>Năng lượng giải phóng = 0,1 × (2×30 514 + 14 212) = 0,1 × 75 240 = <b>7524 J</b>.</p>"
+    },
+    {
+      "id": "vdc18_q7",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Lipid",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 7)",
+      "stem": "<p>Mỗi ngày, một học sinh lớp 12 cần năng lượng 9 120 kJ, trong đó 20% năng lượng này được cung cấp từ chất béo. Biết trung bình mỗi gam chất béo cung cấp 38 kJ năng lượng. Học sinh trên nên ăn bao nhiêu gam chất béo mỗi ngày cho phù hợp?</p>",
+      "answer": "48",
+      "tolerance": 0.1,
+      "unit": "g",
+      "traps": [
+        "Quên nhân 20% mà lấy toàn bộ 9 120 kJ chia cho 38."
+      ],
+      "hints": [
+        "Năng lượng từ chất béo = 9 120 × 20% = 1 824 kJ.",
+        "m(chất béo) = 1 824 / 38."
+      ],
+      "solution": "<p>Năng lượng cần từ chất béo: Q = 9 120 × 20% = 1 824 kJ.</p><p>Khối lượng chất béo cần ăn mỗi ngày: m = 1 824 / 38 = <b>48 g</b>.</p>"
+    },
+    {
+      "id": "vdc18_q8",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Carbohydrate",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 8)",
+      "stem": "<p>Khi vận động mạnh không đủ oxygen, cơ thể chuyển hóa glucose thành lactic acid (C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>) theo phương trình:</p><div class=\"eq-box\">C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(aq) → 2C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>(aq) &nbsp; Δ<sub>r</sub>H°<sub>298</sub> = −150 kJ</div><p>Biết rằng cơ thể cung cấp 98% năng lượng từ quá trình oxi hóa glucose bằng oxygen, năng lượng còn lại (2%) nhờ quá trình chuyển hóa glucose thành lactic acid. Giả sử một người chạy bộ tiêu tốn 250 kcal. Tính khối lượng lactic acid (gam) tạo ra từ quá trình chuyển hóa đó, biết 1 cal = 4,184 J. (Làm tròn đến hàng phần mười)</p>",
+      "answer": "25,1",
+      "tolerance": 0.1,
+      "unit": "g",
+      "traps": [
+        "Quên nhân hệ số 2 vì 1 mol glucose tạo ra 2 mol lactic acid.",
+        "Quên đổi kcal sang kJ (×4,184)."
+      ],
+      "hints": [
+        "Năng lượng từ chuyển hóa tạo lactic acid = 250 × 2% × 4,184 = 20,92 kJ.",
+        "n(glucose) = 20,92 / 150 mol ⇒ n(lactic acid) = 2·n(glucose); M(C3H6O3) = 90."
+      ],
+      "solution": "<p><b>Bước 1:</b> Năng lượng do quá trình tạo lactic acid cung cấp: Q = 250 × 2% × 4,184 = 20,92 kJ.</p><p><b>Bước 2:</b> n<sub>glucose</sub> = 20,92 / 150 mol ⇒ n<sub>lactic acid</sub> = 2 × (20,92 / 150) ≈ 0,27893 mol.</p><p><b>Bước 3:</b> m<sub>lactic acid</sub> = 0,27893 × 90 = 25,104 g ≈ <b>25,1 g</b>.</p>"
+    },
+    {
+      "id": "vdc18_q9",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Kim loại",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 9)",
+      "stem": "<p>Phản ứng nhiệt nhôm dùng hỗn hợp thermite (Al và Fe<sub>2</sub>O<sub>3</sub>) để hàn đường ray tàu hỏa: 2Al(s) + Fe<sub>2</sub>O<sub>3</sub>(s) → 2Fe(s) + Al<sub>2</sub>O<sub>3</sub>(s). Cho Δ<sub>f</sub>H°<sub>298</sub>(Al<sub>2</sub>O<sub>3</sub>(s)) = −1675,7 kJ/mol và Δ<sub>f</sub>H°<sub>298</sub>(Fe<sub>2</sub>O<sub>3</sub>(s)) = −824,2 kJ/mol. Khi cho 42,8 gam hỗn hợp Al và Fe<sub>2</sub>O<sub>3</sub> (tỉ lệ mol tương ứng 2 : 1) phản ứng hoàn toàn thì lượng nhiệt tỏa ra bằng bao nhiêu kJ? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "170",
+      "tolerance": 0.5,
+      "unit": "kJ",
+      "traps": [
+        "Tính sai số mol hỗn hợp: 2·M(Al) + M(Fe2O3) = 54 + 160 = 214 g cho mỗi mol phản ứng."
+      ],
+      "hints": [
+        "ΔrH° = −1675,7 − (−824,2) = −851,5 kJ cho 1 mol Fe2O3 (214 g hỗn hợp).",
+        "42,8 / 214 = 0,2 mol phản ứng."
+      ],
+      "solution": "<p>Δ<sub>r</sub>H°<sub>298</sub> = −1675,7 − (−824,2) = −851,5 kJ.</p><p>Đặt n<sub>Fe<sub>2</sub>O<sub>3</sub></sub> = x ⇒ n<sub>Al</sub> = 2x ⇒ 160x + 27×2x = 42,8 ⇒ 214x = 42,8 ⇒ x = 0,2 mol.</p><p>Lượng nhiệt tỏa ra: Q = 0,2 × 851,5 = 170,3 kJ ≈ <b>170 kJ</b>.</p>"
+    },
+    {
+      "id": "vdc18_q10",
+      "grade": "10",
+      "chapter": "Năng lượng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 10)",
+      "stem": "<p>Một bình gas chứa hỗn hợp propane (C<sub>3</sub>H<sub>8</sub>) và butane (C<sub>4</sub>H<sub>10</sub>) với tỉ lệ mol 1 : 2. Biết năng lượng liên kết E<sub>b</sub> (kJ/mol): C–C = 347; C–H = 414; O=O = 498; C=O = 736; O–H = 469. Toàn bộ nhiệt lượng đốt gas dùng để đun nóng 2 lít nước (d = 1 g/mL, c = 4 200 J/(kg·°C)) từ 25 °C lên 100 °C với hiệu suất hấp thụ nhiệt 71%. Khối lượng gas cần đốt là bao nhiêu gam? (Làm tròn đến hàng phần mười)</p>",
+      "answer": "23,7",
+      "tolerance": 0.2,
+      "unit": "g",
+      "traps": [
+        "Đếm thiếu số liên kết C–C (C3H8 có 2, C4H10 có 3) hoặc nhân sai số liên kết C=O (mỗi CO2 có 2 liên kết C=O).",
+        "Nhân 0,71 thay vì chia 0,71 khi tính nhiệt lượng cần đốt."
+      ],
+      "hints": [
+        "ΔrH°(C3H8) = 2×347 + 8×414 + 5×498 − (6×736 + 8×469) = −1672 kJ/mol.",
+        "ΔrH°(C4H10) = 3×347 + 10×414 + 6,5×498 − (8×736 + 10×469) = −2160 kJ/mol.",
+        "Q(nước) = 2 × 4,2 × 75 = 630 kJ ⇒ Q(đốt) = 630 / 0,71 kJ."
+      ],
+      "solution": "<p><b>Bước 1:</b> Tính nhiệt đốt cháy theo năng lượng liên kết:</p><p>• C<sub>3</sub>H<sub>8</sub> + 5O<sub>2</sub> → 3CO<sub>2</sub> + 4H<sub>2</sub>O: Δ<sub>r</sub>H°<sub>1</sub> = 2×347 + 8×414 + 5×498 − (6×736 + 8×469) = −1672 kJ/mol.</p><p>• C<sub>4</sub>H<sub>10</sub> + 6,5O<sub>2</sub> → 4CO<sub>2</sub> + 5H<sub>2</sub>O: Δ<sub>r</sub>H°<sub>2</sub> = 3×347 + 10×414 + 6,5×498 − (8×736 + 10×469) = −2160 kJ/mol.</p><p><b>Bước 2:</b> Nhiệt lượng nước cần hấp thụ: Q<sub>thu</sub> = 2 × 4,2 × (100 − 25) = 630 kJ ⇒ Q<sub>tỏa</sub> = 630 / 0,71 ≈ 887,32 kJ.</p><p><b>Bước 3:</b> Đặt n<sub>C<sub>3</sub>H<sub>8</sub></sub> = x, n<sub>C<sub>4</sub>H<sub>10</sub></sub> = 2x ⇒ x(1672 + 2×2160) = 887,32 ⇒ x = 0,14808 mol.</p><p>m<sub>gas</sub> = 0,14808 × (44 + 2×58) = 23,69 g ≈ <b>23,7 g</b>.</p>"
+    },
+    {
+      "id": "vdc18_q11",
+      "grade": "10",
+      "chapter": "Năng lượng hóa học",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 11)",
+      "stem": "<p>Một hộ gia đình trung bình mỗi ngày dùng hết 2,0 kg than đá chứa 90% carbon và 1,2% sulfur về khối lượng (còn lại là tạp chất trơ không cháy). Biết nhiệt đốt cháy của C(s) là −393,5 kJ/mol, của S(s) là −296,8 kJ/mol và hiệu suất sử dụng nhiệt là 37,5%. Nhiệt lượng có ích cung cấp từ việc đốt than trong một ngày tương đương bao nhiêu số điện (1 số điện = 1 kWh = 3 600 kJ)? (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "6",
+      "tolerance": 0.2,
+      "unit": "kWh",
+      "traps": [
+        "Quên cộng thêm nhiệt lượng tỏa ra từ 1,2% lưu huỳnh (dù nhỏ nhưng cần tính đủ).",
+        "Quên nhân hiệu suất sử dụng nhiệt 37,5%."
+      ],
+      "hints": [
+        "n(C) = 1800/12 = 150 mol; n(S) = 24/32 = 0,75 mol.",
+        "Q(có ích) = (150×393,5 + 0,75×296,8) × 0,375 rồi chia 3600."
+      ],
+      "solution": "<p>Trong 2 000 g than đá: n<sub>C</sub> = 1800/12 = 150 mol; n<sub>S</sub> = 24/32 = 0,75 mol.</p><p>Q<sub>có ích</sub> = (150×393,5 + 0,75×296,8) × 37,5% = 22 217,85 kJ.</p><p>Số kWh tương đương = 22 217,85 / 3 600 = 6,17 ≈ <b>6 số điện</b>.</p>"
+    },
+    {
+      "id": "vdc18_q12",
+      "grade": "11",
+      "chapter": "Năng lượng hóa học & Nitrogen",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 13)",
+      "stem": "<p>Trong nhà máy sản xuất ammonia, giai đoạn sản xuất H<sub>2</sub> từ methane thực hiện theo phản ứng (1): CH<sub>4</sub>(g) + H<sub>2</sub>O(g) → CO(g) + 3H<sub>2</sub>(g). Nhiệt thu của phản ứng (1) được cung cấp từ việc đốt cháy hoàn toàn CH<sub>4</sub> theo phản ứng (2): CH<sub>4</sub>(g) + 2O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g), với 90% nhiệt tỏa ra từ (2) được cấp cho (1). Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): CH<sub>4</sub>(g) = −74,6; CO<sub>2</sub>(g) = −393,5; CO(g) = −110,5; H<sub>2</sub>O(g) = −241,8. Tính tổng khối lượng CH<sub>4</sub> (theo tấn, làm tròn đến hàng phần trăm) cần thiết để sản xuất 0,30 tấn H<sub>2</sub>(g) (hiệu suất chuyển hóa 100%).</p>",
+      "answer": "1,03",
+      "tolerance": 0.02,
+      "unit": "tấn",
+      "traps": [
+        "Chỉ tính lượng CH4 đốt ở (2) mà quên cộng 0,8 tấn CH4 làm nguyên liệu ở (1)."
+      ],
+      "hints": [
+        "ΔrH°(1) = +205,9 kJ/mol; ΔrH°(2) = −802,5 kJ/mol.",
+        "0,30 tấn H2 = 0,15 triệu mol ⇒ n(CH4 ở 1) = 0,05 triệu mol (0,80 tấn).",
+        "n(CH4 ở 2) = (0,05 × 205,9) / (0,90 × 802,5) triệu mol."
+      ],
+      "solution": "<p><b>Bước 1:</b> Δ<sub>r</sub>H°<sub>(1)</sub> = −110,5 − (−74,6 − 241,8) = +205,9 kJ; Δ<sub>r</sub>H°<sub>(2)</sub> = −393,5 + 2×(−241,8) − (−74,6) = −802,5 kJ.</p><p><b>Bước 2:</b> n<sub>H<sub>2</sub></sub> = 0,30 / 2 = 0,15 Mmol ⇒ n<sub>CH<sub>4</sub>(1)</sub> = 0,05 Mmol.</p><p><b>Bước 3:</b> Lượng CH<sub>4</sub> đốt ở (2): n<sub>CH<sub>4</sub>(2)</sub> = (0,05 × 205,9) / (0,90 × 802,5) ≈ 0,014254 Mmol.</p><p>Tổng m<sub>CH<sub>4</sub></sub> = (0,05 + 0,014254) × 16 = 1,028 tấn ≈ <b>1,03 tấn</b>.</p>"
+    },
+    {
+      "id": "vdc18_q13",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Kim loại nhóm IIA",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 14)",
+      "stem": "<p>Quá trình nung vôi CaCO<sub>3</sub>(s) → CaO(s) + CO<sub>2</sub>(g) (1) dùng nhiệt từ việc đốt cháy khí thiên nhiên hóa lỏng LNG (96% CH<sub>4</sub> và 4% C<sub>2</sub>H<sub>6</sub> về thể tích; 95% nhiệt tỏa ra được cấp cho (1)). Biết Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): CaCO<sub>3</sub>(s) = −1207,6; CaO(s) = −634,9; CO<sub>2</sub>(g) = −393,5; và năng lượng liên kết E<sub>b</sub> (kJ/mol): C–H = 414; C–C = 347; O=O = 498; C=O(CO<sub>2</sub>) = 799; O–H = 464. Tính khối lượng LNG (tấn, làm tròn đến hàng phần mười) cần để sản xuất 280 tấn CaO(s) (hiệu suất chuyển hóa CaCO<sub>3</sub> là 100%).</p>",
+      "answer": "18,9",
+      "tolerance": 0.2,
+      "unit": "tấn",
+      "traps": [
+        "Tính sai M trung bình của LNG (0,96×16 + 0,04×30 = 16,56 g/mol)."
+      ],
+      "hints": [
+        "ΔrH°(1) = +179,2 kJ/mol; 280 tấn CaO = 5 triệu mol ⇒ Q cần = 896 triệu kJ.",
+        "Theo Eb: ΔrH°(CH4) = −802 kJ/mol; ΔrH°(C2H6) = −1406 kJ/mol."
+      ],
+      "solution": "<p><b>Bước 1:</b> Δ<sub>r</sub>H°<sub>(1)</sub> = −634,9 − 393,5 − (−1207,6) = +179,2 kJ/mol. Với 280 tấn CaO (5 Mmol): Q<sub>cần</sub> = 5 × 179,2 = 896×10<sup>6</sup> kJ.</p><p><b>Bước 2:</b> Nhiệt đốt cháy tính theo E<sub>b</sub>: Δ<sub>r</sub>H°(CH<sub>4</sub>) = 4×414 + 2×498 − (2×799 + 4×464) = −802 kJ/mol; Δ<sub>r</sub>H°(C<sub>2</sub>H<sub>6</sub>) = 347 + 6×414 + 3,5×498 − (4×799 + 6×464) = −1406 kJ/mol.</p><p><b>Bước 3:</b> 1 mol LNG tỏa: 0,96×802 + 0,04×1406 = 826,16 kJ ⇒ n<sub>LNG</sub> = 896 / (0,95 × 826,16) = 1,14162 Mmol.</p><p>m<sub>LNG</sub> = 1,14162 × (0,96×16 + 0,04×30) = 18,91 tấn ≈ <b>18,9 tấn</b>.</p>"
+    },
+    {
+      "id": "vdc18_q14",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Kim loại nhóm IIA",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 15)",
+      "stem": "<p>Ở một lò nung vôi công nghiệp, để sản xuất 1 000 kg vôi sống (CaO) cần dùng m kg than đá chứa 84% carbon (còn lại tạp chất trơ), biết 50% nhiệt lượng đốt than được hấp thụ để phân hủy CaCO<sub>3</sub>. Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): CaCO<sub>3</sub>(s) = −1206,9; CaO(s) = −635,1; CO<sub>2</sub>(g) = −393,5. Giá trị của m bằng bao nhiêu? (Làm tròn đến phần nguyên)</p>",
+      "answer": "231",
+      "tolerance": 1,
+      "unit": "kg",
+      "traps": [
+        "Quên chia cho hàm lượng 84% C trong than đá."
+      ],
+      "hints": [
+        "ΔrH°(nung vôi) = +178,3 kJ/mol; đốt 1 mol C tỏa 393,5 kJ.",
+        "n(C) = (1000/56 × 178,3) / (0,50 × 393,5) kmol ⇒ m(than) = n(C) × 12 / 0,84."
+      ],
+      "solution": "<p>Δ<sub>r</sub>H°(CaCO<sub>3</sub>) = −635,1 − 393,5 − (−1206,9) = +178,3 kJ/mol.</p><p>n<sub>CaO</sub> = 1000 / 56 kmol ⇒ n<sub>C</sub> = (1000/56 × 178,3) / (0,50 × 393,5) = 16,1826 kmol.</p><p>m<sub>than</sub> = 16,1826 × 12 / 0,84 = 231,18 kg ≈ <b>231 kg</b>.</p>"
+    },
+    {
+      "id": "vdc18_q15",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Đại cương kim loại",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 16)",
+      "stem": "<p>Trong công nghiệp luyện kẽm từ quặng zinc blende (ZnS) xảy ra hai phản ứng: (1) 2ZnS(s) + 3O<sub>2</sub>(g) → 2ZnO(s) + 2SO<sub>2</sub>(g); (2) ZnO(s) + C(s) → Zn(g) + CO(g). Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): ZnS(s) = −206,0; ZnO(s) = −350,5; Zn(g) = +130,4; SO<sub>2</sub>(g) = −296,8; CO(g) = −110,5. Quá trình chuyển hóa 1 tấn ZnS(s) thành Zn(g) theo hai phản ứng trên tỏa ra x·10<sup>3</sup> kJ nhiệt. Giá trị của x bằng bao nhiêu? (Làm tròn đến phần nguyên)</p>",
+      "answer": "731",
+      "tolerance": 1,
+      "unit": "",
+      "traps": [
+        "Không chia đôi ΔrH° của phản ứng (1) trước khi cộng với phản ứng (2) (vì (1) có hệ số 2ZnS)."
+      ],
+      "hints": [
+        "Xét 1 mol ZnS: ΔrH°(1') = −441,3 kJ; ΔrH°(2) = +370,4 kJ ⇒ ΔrH° tổng = −70,9 kJ/mol ZnS.",
+        "n(ZnS) = 10^6 / 97 mol ⇒ Q = (10^6 / 97) × 70,9 kJ."
+      ],
+      "solution": "<p>Xét 1 mol ZnS chuyển thành 1 mol Zn(g):</p><p>• ZnS + 1,5O<sub>2</sub> → ZnO + SO<sub>2</sub>: Δ<sub>r</sub>H°<sub>1'</sub> = −350,5 − 296,8 − (−206,0) = −441,3 kJ.</p><p>• ZnO + C → Zn(g) + CO: Δ<sub>r</sub>H°<sub>2</sub> = 130,4 − 110,5 − (−350,5) = +370,4 kJ.</p><p>Tổng biến thiên enthalpy cho 1 mol ZnS: Δ<sub>r</sub>H°<sub>tổng</sub> = −441,3 + 370,4 = −70,9 kJ (tỏa nhiệt).</p><p>Với 1 tấn ZnS (M = 97): Q = (10<sup>6</sup> / 97) × 70,9 ≈ 730,93×10<sup>3</sup> kJ ⇒ x ≈ <b>731</b>.</p>"
+    },
+    {
+      "id": "vdc18_q16",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Kim loại nhóm IIA",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 17)",
+      "stem": "<p>Để sản xuất vôi sống CaO theo phản ứng CaCO<sub>3</sub>(s) → CaO(s) + CO<sub>2</sub>(g) (1), người ta đốt cháy hoàn toàn 14,4 tấn carbon (graphite) theo phản ứng C(s) + O<sub>2</sub>(g) → CO<sub>2</sub>(g) (2), với 85% nhiệt lượng tỏa ra từ (2) cung cấp cho (1). Cho Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): CaCO<sub>3</sub>(s) = −1206,9; CO<sub>2</sub>(g) = −393,5; CaO(s) = −635,1. Tính khối lượng CaO sản xuất được (tấn, làm tròn đến hàng đơn vị; hiệu suất chuyển hóa CaCO<sub>3</sub> là 100%).</p>",
+      "answer": "126",
+      "tolerance": 1,
+      "unit": "tấn",
+      "traps": [
+        "Chia 0,85 thay vì nhân 0,85 vào lượng nhiệt tỏa ra từ việc đốt than."
+      ],
+      "hints": [
+        "n(C) = 14,4 / 12 = 1,2 triệu mol ⇒ Q cấp = 1,2 × 393,5 × 0,85 triệu kJ.",
+        "n(CaO) = Q cấp / 178,3 ⇒ m(CaO) = n(CaO) × 56."
+      ],
+      "solution": "<p>Δ<sub>r</sub>H°<sub>(1)</sub> = +178,3 kJ/mol; n<sub>C</sub> = 14,4 / 12 = 1,2 Mmol.</p><p>Nhiệt lượng cấp cho lò nung: Q = 1,2 × 393,5 × 85% = 401,37×10<sup>6</sup> kJ.</p><p>n<sub>CaO</sub> = 401,37 / 178,3 = 2,2511 Mmol ⇒ m<sub>CaO</sub> = 2,2511 × 56 = 126,06 tấn ≈ <b>126 tấn</b>.</p>"
+    },
+    {
+      "id": "vdc18_q17",
+      "grade": "12",
+      "chapter": "Năng lượng hóa học & Carbohydrate",
+      "type": "sa",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 19)",
+      "stem": "<p>Dung dịch glucose 5% (100 mL dung dịch chứa 5 gam glucose) được dùng truyền tĩnh mạch cung cấp năng lượng. Biết phương trình nhiệt hóa học: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>(s) + 6O<sub>2</sub>(g) → 6CO<sub>2</sub>(g) + 6H<sub>2</sub>O(l), Δ<sub>r</sub>H°<sub>298</sub> = −2803 kJ. Tính năng lượng tối đa (kJ) thu được khi một người bệnh được truyền dịch trong 2 ngày, mỗi ngày 1 chai 250 mL dung dịch glucose 5%. (Làm tròn đến hàng đơn vị)</p>",
+      "answer": "389",
+      "tolerance": 1,
+      "unit": "kJ",
+      "traps": [
+        "Quên nhân 2 ngày (chỉ tính cho 1 chai 250 mL)."
+      ],
+      "hints": [
+        "2 ngày = 500 mL dung dịch 5% ⇒ m(glucose) = 25 g ⇒ n = 25/180 mol.",
+        "Q = (25/180) × 2803 kJ."
+      ],
+      "solution": "<p>Tổng thể tích dung dịch truyền trong 2 ngày: 2 × 250 = 500 mL ⇒ m<sub>glucose</sub> = 5 × (500/100) = 25 g.</p><p>Năng lượng tối đa thu được: Q = (25 / 180) × 2803 = 389,31 kJ ≈ <b>389 kJ</b>.</p>"
+    },
+    {
+      "id": "vdc18_q18",
+      "grade": "12",
+      "chapter": "Pin điện & Năng lượng hóa học",
+      "type": "tf",
+      "level": "VDC",
+      "category": "calc",
+      "source": "VDC Năng lượng hóa học (Câu 20)",
+      "stem": "<p>Một pin nhiên liệu ethanol–oxygen hoạt động ở 25 °C trong dung dịch KOH theo phản ứng: C<sub>2</sub>H<sub>5</sub>OH(l) + 3O<sub>2</sub>(g) → 2CO<sub>2</sub>(g) + 3H<sub>2</sub>O(l). Pin dùng để thắp sáng bóng đèn LED công suất 3 W liên tục trong t giờ, tiêu thụ hết 23 gam ethanol với hiệu suất oxi hóa ethanol ở anode là 40%. Biết công cực đại A ≈ |Δ<sub>r</sub>H°<sub>298</sub>|, 1 W = 1 J/s và Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): C<sub>2</sub>H<sub>5</sub>OH(l) = −277,6; O<sub>2</sub>(g) = 0; CO<sub>2</sub>(g) = −393,5; H<sub>2</sub>O(l) = −285,8.</p>",
+      "statements": [
+        {
+          "label": "a",
+          "text": "Ở anode xảy ra quá trình oxi hóa ethanol.",
+          "ans": true,
+          "trap": ""
+        },
+        {
+          "label": "b",
+          "text": "Quá trình khử ở cathode: O<sub>2</sub> + 2H<sub>2</sub>O + 4e → 4OH<sup>−</sup>.",
+          "ans": true,
+          "trap": ""
+        },
+        {
+          "label": "c",
+          "text": "Biến thiên enthalpy chuẩn của phản ứng oxi hóa ethanol là Δ<sub>r</sub>H°<sub>298</sub> = −1325,3 kJ.",
+          "ans": false,
+          "trap": "Tính sai: 2×(−393,5) + 3×(−285,8) − (−277,6) = −1366,8 kJ, không phải −1325,3 kJ."
+        },
+        {
+          "label": "d",
+          "text": "Giá trị của t khi làm tròn đến hàng đơn vị là 25.",
+          "ans": true,
+          "trap": ""
+        }
+      ],
+      "hints": [
+        "ΔrH° = 2×(−393,5) + 3×(−285,8) − (−277,6) = −1366,8 kJ/mol.",
+        "23 g ethanol = 0,5 mol ⇒ A = 0,5 × 1366,8 × 0,40 × 1000 J; t(giờ) = A / (3 × 3600)."
+      ],
+      "solution": "<p><b>a) Đúng:</b> Anode là cực âm, nơi nhiên liệu ethanol bị oxi hóa.</p><p><b>b) Đúng:</b> Trong môi trường kiềm (KOH), O<sub>2</sub> bị khử ở cathode: O<sub>2</sub> + 2H<sub>2</sub>O + 4e → 4OH<sup>−</sup>.</p><p><b>c) Sai:</b> Δ<sub>r</sub>H°<sub>298</sub> = 2×(−393,5) + 3×(−285,8) − (−277,6) = −787 − 857,4 + 277,6 = <b>−1366,8 kJ</b>.</p><p><b>d) Đúng:</b> n<sub>C<sub>2</sub>H<sub>5</sub>OH</sub> = 23/46 = 0,5 mol ⇒ Điện năng có ích A = 0,5 × 1366,8 × 40% = 273,36 kJ = 273 360 J ⇒ t = 273 360 / (3 × 3600) = 25,31 giờ ≈ <b>25 giờ</b>.</p>"
+    }
+  ]
+}
