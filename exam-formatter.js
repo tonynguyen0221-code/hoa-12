@@ -55,6 +55,10 @@
       // Positive unit exponents: g/cm3, m3, m2
       t = t.replace(/([\s(/·.])(cm|dm|mm|km|m)3\b/g, '$1$2³');
       t = t.replace(/([\s(/·.])(cm|dm|mm|km|m)2\b/g, '$1$2²');
+      // Standard electrode potential Eo / E0 -> E° and ASCII ion charges like X+/X, Y2+/Y, Pt2+
+      t = t.replace(/\bE[o0](?=\s*[\(=])/g, 'E°');
+      t = t.replace(/\b([XYZTM]|Pt)(2\+|3\+|\+)(?=[\/\s,.;:)>\]])/g, (_, sym, chg) =>
+        sym + (chg === '2+' ? '²⁺' : chg === '3+' ? '³⁺' : '⁺'));
       // Glued ion superscripts + Vietnamese words (e.g. Ca²⁺được)
       t = t.replace(/([⁺⁻])([a-zàáảãạăắằẳẵặâấầẩẫậđèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵ]{2,})/g, '$1 $2');
       // Common OCR broken Vietnamese words
@@ -95,7 +99,7 @@
   }
 
   global.Hoa12Sanitizer = {
-    version: '1.1.0',
+    version: '1.2.0',
     sanitizeChemText: sanitizeChemText,
     prepareExamStem: prepareExamStem
   };
