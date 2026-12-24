@@ -1,8 +1,8 @@
 {
-  "version": "2.17.0",
+  "version": "2.18.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 4689,
-  "totalImages": 881,
+  "totalQuestions": 4829,
+  "totalImages": 902,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -3851,7 +3851,152 @@
       ],
       "path": "data/de-nap-20-lan1-chuyen-vi-thanh-hg-2025.json",
       "sizeKB": 28.8
+    },
+    {
+      "id": "de-nap-21-lan1-so-quang-binh-2025",
+      "title": "Đề 21: Đề thi thử Lần 1 – Sở GD&ĐT Quảng Bình (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-21-lan1-so-quang-binh-2025.json",
+      "sizeKB": 31.2
+    },
+    {
+      "id": "de-nap-22-lan1-thanh-chuong-1-na-2025",
+      "title": "Đề 22: Đề thi thử Lần 1 – THPT Thanh Chương 1, Nghệ An (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-22-lan1-thanh-chuong-1-na-2025.json",
+      "sizeKB": 31.5
+    },
+    {
+      "id": "de-nap-23-so-ha-noi-2025",
+      "title": "Đề 23: Đề thi thử – Sở GD&ĐT Hà Nội (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-23-so-ha-noi-2025.json",
+      "sizeKB": 29.5
+    },
+    {
+      "id": "de-nap-24-chuyen-le-hong-phong-nd-2025",
+      "title": "Đề 24: Đề thi thử – THPT Chuyên Lê Hồng Phong, Nam Định (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 8
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-24-chuyen-le-hong-phong-nd-2025.json",
+      "sizeKB": 32.9
+    },
+    {
+      "id": "de-nap-25-lan1-chuyen-ha-long-qn-2025",
+      "title": "Đề 25: Đề thi thử Lần 1 – THPT Chuyên Hạ Long, Quảng Ninh (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-25-lan1-chuyen-ha-long-qn-2025.json",
+      "sizeKB": 28.5
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-24"
 }

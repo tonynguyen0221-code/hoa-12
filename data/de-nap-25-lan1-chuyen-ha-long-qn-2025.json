@@ -1,0 +1,563 @@
+[
+  {
+    "id": "nap25-q01",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Cấu hình electron ở phân lớp ngoài cùng của ion R⁺ là 2p⁶. Nguyên tử R là",
+    "options": [
+      "A. ₁₁Na.",
+      "B. ₁₉K.",
+      "C. ₂₀Ca.",
+      "D. ₁₀Ne."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Ion R⁺ có cấu hình 1s²2s²2p⁶ (10e) → nguyên tử R có 11e (1s²2s²2p⁶3s¹), đó là ₁₁Na."
+  },
+  {
+    "id": "nap25-q02",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Cho cơ chế phản ứng của propene với H₂O như hình dưới.\nPhát biểu nào sau đây sai?",
+    "options": [
+      "A. Nếu thay H₂O bằng HBr thì cơ chế phản ứng xảy ra tương tự.",
+      "B. Ở bước 1, quá trình proton hóa liên kết đôi C=C của propene tạo thành carbocation.",
+      "C. Sản phẩm của phản ứng là sản phẩm chính theo quy tắc Markovnikov.",
+      "D. Ở bước 2, quá trình tách proton để tạo thành alcohol."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Quá trình tách proton H⁺ để tạo thành alcohol xảy ra ở bước 3, không phải bước 2 (bước 2 là phân tử H₂O tấn công vào carbocation).",
+    "image": "images/nap25_q02.webp"
+  },
+  {
+    "id": "nap25-q03",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Cho polymer có cấu tạo như sau: (-HN-[CH₂]₆-NH-CO-[CH₂]₄-CO-)ₙ. Polymer trên được dùng sản xuất loại vật liệu polymer nào sau đây?",
+    "options": [
+      "A. Cao su.",
+      "B. Keo dán.",
+      "C. Tơ.",
+      "D. Chất dẻo."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Đây là nylon-6,6, được sử dụng chủ yếu để sản xuất tơ (tơ polyamide)."
+  },
+  {
+    "id": "nap25-q04",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Dung dịch nào sau đây có pH > 7?",
+    "options": [
+      "A. CH₃COOH.",
+      "B. NaCl.",
+      "C. H₂SO₄.",
+      "D. NaOH."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Dung dịch NaOH có môi trường kiềm nên pH > 7."
+  },
+  {
+    "id": "nap25-q05",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Sức điện động chuẩn của pin điện hóa gồm hai điện cực M²⁺/M và Ag⁺/Ag bằng 0,936 V, theo bảng sau:\n\n| Cặp oxi hóa – khử | Fe²⁺/Fe | Ni²⁺/Ni | Sn²⁺/Sn | Cu²⁺/Cu | Ag⁺/Ag |\n| --- | --- | --- | --- | --- | --- |\n| Thế điện cực chuẩn (V) | -0,44 | -0,257 | -0,137 | +0,34 | +0,799 |\n\nKim loại M là",
+    "options": [
+      "A. Sn.",
+      "B. Ni.",
+      "C. Fe.",
+      "D. Cu."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "E°pin = E°(Ag⁺/Ag) - E°(M²⁺/M) = 0,936 V → E°(M²⁺/M) = 0,799 - 0,936 = -0,137 V → M là Sn."
+  },
+  {
+    "id": "nap25-q06",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Hợp chất nào sau đây là hydrocarbon?",
+    "options": [
+      "A. C₂H₅OH.",
+      "B. CH₃COOCH₃.",
+      "C. CH₄.",
+      "D. C₃H₇Cl."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Hydrocarbon chỉ chứa hai nguyên tố C và H → CH₄."
+  },
+  {
+    "id": "nap25-q07",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Pin điện hóa Zn–C đã được sử dụng từ lâu. Pin Zn–C có giá rẻ phù hợp cho các thiết bị tiêu thụ ít điện năng như điều khiển tivi, đồng hồ treo tường, đèn pin, đồ chơi,... Tuy nhiên, điện trở trong của loại pin này lớn, không phù hợp cho các thiết bị như máy ảnh. Phát biểu nào sau đây là đúng?",
+    "options": [
+      "A. Khi pin này hoạt động thì Zn đóng vai trò cực âm, C đóng vai trò cực dương.",
+      "B. Khi pin này hoạt động thì ở điện cực âm, anode xảy ra quá trình khử Zn.",
+      "C. Khi pin này hoạt động thì không phát sinh dòng điện.",
+      "D. Khi pin này hoạt động thì dòng electron chuyển từ cực dương sang cực âm."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Trong pin Zn–C, Zn đóng vai trò cực âm (anode, bị oxi hóa) và thanh than chì C đóng vai trò cực dương (cathode); electron di chuyển từ cực âm sang cực dương."
+  },
+  {
+    "id": "nap25-q08",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Phát biểu nào sau đây sai khi nói về enzyme?",
+    "options": [
+      "A. Tốc độ phản ứng có xúc tác enzyme thường chậm hơn nhiều lần so với xúc tác hóa học.",
+      "B. Enzyme có tính chọn lọc cao, mỗi enzyme chỉ xúc tác cho một hoặc một số phản ứng nhất định.",
+      "C. Phần lớn enzyme là những protein xúc tác cho các phản ứng hóa học và sinh hóa.",
+      "D. Tốc độ phản ứng có xúc tác enzyme thường nhanh hơn nhiều lần so với xúc tác hóa học."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Enzyme có hoạt tính xúc tác rất cao, làm tốc độ phản ứng nhanh hơn nhiều lần so với xúc tác hóa học thông thường → A sai."
+  },
+  {
+    "id": "nap25-q09",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Một mẫu nước được thử nghiệm định tính để xác định sự có mặt của một số ion. Mẫu nước được cho vào 4 ống nghiệm, sau đó nhỏ mỗi loại thuốc thử vào mỗi ống nghiệm và ghi nhận hiện tượng như bảng dưới đây:\n\n| Ống | Thuốc thử | Hiện tượng |\n| --- | --- | --- |\n| 1 | Sodium carbonate (Na₂CO₃) | Xuất hiện kết tủa |\n| 2 | Silver nitrate (AgNO₃) | Xuất hiện kết tủa |\n| 3 | Sodium hydroxide (NaOH) | Xuất hiện kết tủa |\n| 4 | Nitric acid (HNO₃) | Sủi bọt khí |\n\nMẫu nước trên có thể chứa những ion nào trong số các ion sau đây: (1) H⁺; (2) Ca²⁺; (3) Cl⁻; (4) HCO₃⁻; (5) CO₃²⁻?",
+    "options": [
+      "A. (1), (2), (3).",
+      "B. (2), (3), (4).",
+      "C. (3), (4), (5).",
+      "D. (2), (3), (5)."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "- Ống 1 tạo kết tủa CaCO₃ → có Ca²⁺ (2) (nên không thể chứa đồng thời CO₃²⁻).\n- Ống 2 tạo kết tủa AgCl → có Cl⁻ (3).\n- Ống 3 (NaOH) tạo kết tủa CaCO₃ và ống 4 (HNO₃) sủi bọt khí CO₂ → có HCO₃⁻ (4).\nVậy mẫu nước chứa (2), (3), (4)."
+  },
+  {
+    "id": "nap25-q10",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Có thể dùng tối đa bao nhiêu cách trong các cách sau đây để dập tắt đám cháy xăng dầu?\n(a) Dùng chăn thấm ướt;\n(b) Dùng cát;\n(c) Dùng bình carbon dioxide;\n(d) Dùng nước;\n(e) Dùng bình bột khô ABC;\n(g) Dùng bình chữa cháy dạng bọt.",
+    "options": [
+      "A. 6.",
+      "B. 4.",
+      "C. 3.",
+      "D. 5."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Không dùng nước (d) để dập đám cháy xăng dầu vì xăng dầu nhẹ hơn nước, nổi lên trên làm đám cháy lan rộng. 5 cách còn lại (a), (b), (c), (e), (g) đều dùng được."
+  },
+  {
+    "id": "nap25-q11",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Nguyên tử nguyên tố R có số electron là 25, vị trí của R trong bảng tuần hoàn là",
+    "options": [
+      "A. chu kì 4, phân nhóm IIA.",
+      "B. chu kì 4, phân nhóm VB.",
+      "C. chu kì 4, phân nhóm VIIA.",
+      "D. chu kì 4, phân nhóm VIIB."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Z = 25 (Mn): [Ar]3d⁵4s² → có 4 lớp electron (chu kì 4), nguyên tố d với 5 + 2 = 7 electron hóa trị → phân nhóm VIIB."
+  },
+  {
+    "id": "nap25-q12",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Cho phản ứng hóa học: Fe + CuSO₄ → FeSO₄ + Cu. Trong phản ứng trên xảy ra",
+    "options": [
+      "A. sự khử Fe²⁺ và sự oxi hóa Cu.",
+      "B. sự khử Fe²⁺ và sự khử Cu²⁺.",
+      "C. sự oxi hóa Fe và sự khử Cu²⁺.",
+      "D. sự oxi hóa Fe và sự oxi hóa Cu."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Fe nhường 2e (sự oxi hóa Fe thành Fe²⁺) và Cu²⁺ nhận 2e (sự khử Cu²⁺ thành Cu)."
+  },
+  {
+    "id": "nap25-q13",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Tinh bột chứa hỗn hợp chất nào sau đây?",
+    "options": [
+      "A. Amylose và amylopectin.",
+      "B. Glucose và galactose.",
+      "C. Amylose và cellulose.",
+      "D. Glucose và fructose."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Tinh bột là hỗn hợp của hai polysaccharide là amylose và amylopectin."
+  },
+  {
+    "id": "nap25-q14",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Ở điều kiện thường, trạng thái tồn tại của amino acid là",
+    "options": [
+      "A. thể lỏng.",
+      "B. thể rắn và lỏng.",
+      "C. thể rắn.",
+      "D. thể khí."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Các amino acid tồn tại ở dạng ion lưỡng cực nên ở điều kiện thường là chất rắn kết tinh."
+  },
+  {
+    "id": "nap25-q15",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Cách làm nào sau đây là đúng trong việc khử chua bằng vôi và bón phân đạm cho lúa?",
+    "options": [
+      "A. Bón đạm và vôi cùng lúc.",
+      "B. Bón đạm trước rồi vài ngày sau mới bón vôi khử chua.",
+      "C. Bón vôi khử chua trước rồi vài ngày sau mới bón đạm.",
+      "D. Bón vôi khử chua trước rồi bón đạm ngay sau khi bón vôi."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Cần bón vôi khử chua trước vài ngày rồi mới bón đạm để tránh vôi (Ca(OH)₂) phản ứng với phân đạm ammonium giải phóng khí NH₃ gây thất thoát đạm."
+  },
+  {
+    "id": "nap25-q16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Hợp chất nào dưới đây thuộc loại ester?",
+    "options": [
+      "A. CH₃CH₂COOCH₃.",
+      "B. HOCH₂CH₂CHO.",
+      "C. CH₃CH₂CH₂COOH.",
+      "D. HOCH₂COCH₃."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "CH₃CH₂COOCH₃ (methyl propionate) thuộc loại ester."
+  },
+  {
+    "id": "nap25-q17",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Dung dịch nào sau đây xảy ra phản ứng với ethyl acetate?",
+    "options": [
+      "A. NaCl.",
+      "B. NaOH (t°).",
+      "C. [Ag(NH₃)₂]OH.",
+      "D. C₂H₅OH."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Ethyl acetate bị thủy phân trong dung dịch NaOH đun nóng: CH₃COOC₂H₅ + NaOH → (t°) CH₃COONa + C₂H₅OH."
+  },
+  {
+    "id": "nap25-q18",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Bradykinin là một peptide được sản sinh từ huyết thanh trong máu, là chất làm giãn mạch mạnh và gây co cơ trơn, chất trung gian gây ra tình trạng viêm. Công thức cấu tạo của bradykinin như hình dưới.\nThủy phân hoàn toàn 1 mol bradykinin thu được mấy loại amino acid khác nhau?",
+    "options": [
+      "A. 6.",
+      "B. 5.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Bradykinin là nonapeptide Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg, gồm 5 loại amino acid khác nhau: Arg, Pro, Gly, Phe, Ser.",
+    "image": "images/nap25_q18.webp"
+  },
+  {
+    "id": "nap25-tf1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Một nhóm học sinh đã thực hiện phản ứng điều chế ethyl acetate từ nguyên liệu ban đầu là acetic acid và ethanol trong phòng thí nghiệm. Khi phản ứng kết thúc, nhóm đã thu được hỗn hợp sản phẩm gồm ethyl acetate và acetic acid, ethanol còn dư theo phương trình hóa học:\nCH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O  (H₂SO₄ đặc, t°)",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng trên được gọi là phản ứng xà phòng hóa.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Vì ethyl acetate không phân cực, còn acetic acid và ethanol đều phân cực nên nhóm có thể dùng dung môi hữu cơ không phân cực diethyl ether (C₂H₅OC₂H₅) để chiết ethyl acetate ra khỏi hỗn hợp sau phản ứng.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Có thể thay dung dịch sulfuric acid đặc bằng dung dịch hydrochloric acid đặc.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Do diethyl ether có nhiệt độ sôi thấp hơn nhiều so với ethyl acetate (34,6°C so với 77,1°C) nên để thu được ethyl acetate có thể dùng nước nóng liên tục tưới lên bình cầu trong phương pháp chưng cất đơn giản để tách ethyl acetate ra khỏi dung môi diethyl ether sau khi chiết.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Sai: đây là phản ứng ester hóa.\nb. Đúng.\nc. Sai: H₂SO₄ đặc vừa làm xúc tác vừa hút nước giúp chuyển dịch cân bằng theo chiều thuận; HCl đặc không có tính hút nước và dễ bay hơi.\nd. Đúng."
+  },
+  {
+    "id": "nap25-tf2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Trong công nghiệp sản xuất bia có các bước chính như sơ đồ dưới đây.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Thành phần trong hạt đại mạch bị thủy phân tạo ra maltose, glucose là tinh bột.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Để biết được thời điểm kết thúc quá trình thủy phân tinh bột ta có thể kiểm tra bằng thuốc thử là dung dịch I₂ trong KI.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Maltose và glucose thuộc nhóm monosaccharide, khi lên men thu được ethanol.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Sản phẩm thủy phân của tinh bột (hạt đại mạch), ngoài maltose và glucose còn thu được sản phẩm phụ là fructose.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Đúng.\nb. Đúng: tinh bột tạo màu xanh tím với dung dịch I₂/KI, khi hết màu xanh tím nghĩa là tinh bột đã thủy phân hoàn toàn.\nc. Sai: maltose là disaccharide, không phải monosaccharide.\nd. Sai: tinh bột chỉ cấu tạo từ các gốc α-glucose nên thủy phân không tạo fructose.",
+    "image": "images/nap25_tf2.webp"
+  },
+  {
+    "id": "nap25-tf3",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Trong công nghiệp, xút (sodium hydroxide) được sản xuất bằng phương pháp điện phân dung dịch sodium chloride có màng ngăn xốp. Bằng phương pháp này, người ta cũng thu được khí chlorine. Chất khí này được làm khô (loại hơi nước) rồi hóa lỏng để làm nguyên liệu quan trọng cho nhiều ngành công nghiệp chế biến và sản xuất hóa chất.\nTừ quá trình điện phân nêu trên, một lượng chlorine và hydrogen sinh ra được tận dụng để sản xuất hydrochloric acid đặc thương phẩm (37%, D = 1,19 g/mL ở 20°C).\nMột nhà máy với quy mô sản xuất 200 tấn xút mỗi ngày thì đồng thời sản xuất được V m³ acid thương phẩm trên (ở 20°C). Biết rằng, tại nhà máy này, 60% khối lượng chlorine sinh ra được dùng tổng hợp hydrochloric acid và hiệu suất của toàn bộ quá trình từ chlorine đến acid thương phẩm là 80%.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Có thể dùng sulfuric acid đặc làm khô khí chlorine thoát ra.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Trong thí nghiệm điện phân thì Cl₂ sẽ thoát ra tại cực cathode.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Nếu không sử dụng màng ngăn xốp thì phương trình điện phân dung dịch NaCl là: 2NaCl + 2H₂O → (đpdd) 2NaOH + H₂ + Cl₂.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Giá trị của V là 237 (làm tròn đến hàng phần mười).",
+        "ans": false
+      }
+    ],
+    "solution": "a. Đúng: H₂SO₄ đặc hút ẩm tốt và không phản ứng với Cl₂.\nb. Sai: Cl₂ thoát ra tại anode (cực dương).\nc. Sai: không có màng ngăn, Cl₂ tác dụng với NaOH tạo nước Javel (NaCl + H₂O → NaClO + H₂).\nd. Sai: n(NaOH) = 200 / 40 = 5 Mmol → n(Cl₂) = 2,5 Mmol → n(HCl) = 2,5 × 60% × 2 × 80% = 2,4 Mmol.\nm(HCl) = 2,4 × 36,5 = 87,6 tấn → m(dd HCl) = 87,6 / 37% = 236,76 tấn → V = 236,76 / 1,19 ≈ 199 m³ (không phải 237)."
+  },
+  {
+    "id": "nap25-tf4",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Trong bình kín có hệ cân bằng hóa học sau: CO₂(g) + H₂(g) ⇌ CO(g) + H₂O(g); ΔrH°₂₉₈ > 0.\nCho các phát biểu về các tác động đến hệ cân bằng dưới đây, hãy xét tính đúng sai của các phát biểu đó.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tăng nhiệt độ của hệ thì cân bằng chuyển dịch theo chiều thuận.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Thêm chất xúc tác thì cân bằng chuyển dịch theo chiều thuận.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Giảm áp suất chung của hệ thì cân bằng chuyển dịch theo chiều nghịch.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Nếu nồng độ ban đầu CO₂ và H₂ đều là 0,03 M; tại cân bằng [CO] = 0,018 M thì giá trị Kc là 1,5.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Đúng: phản ứng thuận thu nhiệt (ΔrH > 0) nên tăng nhiệt độ làm cân bằng chuyển dịch theo chiều thuận.\nb. Sai: chất xúc tác không làm chuyển dịch cân bằng.\nc. Sai: tổng số mol khí hai vế bằng nhau (2 mol = 2 mol) nên áp suất không ảnh hưởng cân bằng.\nd. Sai: tại cân bằng [CO] = [H₂O] = 0,018 M; [CO₂] = [H₂] = 0,03 - 0,018 = 0,012 M → Kc = (0,018 × 0,018) / (0,012 × 0,012) = 2,25."
+  },
+  {
+    "id": "nap25-sa1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Xà phòng hóa hoàn toàn 17,24 gam chất béo cần vừa đủ 0,06 mol NaOH. Cô cạn dung dịch sau phản ứng thu được khối lượng xà phòng là bao nhiêu gam? (làm tròn đáp án đến hàng phần mười)",
+    "answer": "17,8",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "n(glycerol) = n(NaOH) / 3 = 0,06 / 3 = 0,02 mol.\nBảo toàn khối lượng: m(xà phòng) = 17,24 + 0,06 × 40 - 0,02 × 92 = 17,8 gam."
+  },
+  {
+    "id": "nap25-sa2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Fructose có công thức phân tử C₆H₁₂O₆. Tương tự glucose, fructose tồn tại đồng thời dạng mạch hở và mạch vòng (α và β). Ở dạng mạch vòng α-fructose, tổng số nhóm -OH hemiacetal và -OH hemiketal trong phân tử fructose là bao nhiêu?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Ở dạng mạch vòng, fructose có 1 nhóm -OH hemiketal (tại C2) và không có nhóm -OH hemiacetal → tổng bằng 1."
+  },
+  {
+    "id": "nap25-sa3",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Hòa tan m gam tinh thể CuSO₄·5H₂O vào nước thu được dung dịch X. Điện phân dung dịch X với điện cực trơ và cường độ dòng điện không đổi. Nếu thời gian điện phân là t (s) thì thu được kim loại Cu ở cathode và 208,236 mL khí tại anode. Nếu thời gian điện phân là 2t (s) thì thu được 713,952 mL khí. Biết thể tích các khí đo ở đkc. Tính giá trị của m (làm tròn đáp án đến hàng phần mười).",
+    "answer": "5,4",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Tại t giây: n(O₂) = 208,236 / 24 790 = 8,4 mmol.\nTại 2t giây: n(O₂) = 8,4 × 2 = 16,8 mmol; tổng n(khí) = 713,952 / 24 790 = 28,8 mmol → n(H₂(cathode)) = 28,8 - 16,8 = 12 mmol.\nBảo toàn e: 2n(Cu) + 2n(H₂) = 4n(O₂) → n(Cu) = 2 × 16,8 - 12 = 21,6 mmol = 0,0216 mol.\nm(CuSO₄·5H₂O) = 0,0216 × 250 = 5,4 gam."
+  },
+  {
+    "id": "nap25-sa4",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "KMnO₄ là chất oxi hóa thường dùng để xác định nồng độ các chất khử trong phòng thí nghiệm, nhưng KMnO₄ thường chứa tạp chất nên có thể ảnh hưởng đến kết quả thí nghiệm. Để xác định nồng độ chuẩn của dung dịch KMnO₄ có nồng độ x·10⁻² (M) dùng dung dịch oxalic acid gốc theo các bước như sau:\n- Hòa tan hoàn toàn 0,505 gam oxalic acid ngậm nước H₂C₂O₄·2H₂O (M = 126,07) trong nước rồi pha thành 100 mL dung dịch X.\n- Chuẩn độ 10,00 mL dung dịch X (trong môi trường sulfuric acid loãng, dư) bằng dung dịch KMnO₄ trên đến khi xuất hiện màu hồng nhạt thì dừng. Cho biết oxalic acid bị KMnO₄ oxi hóa thành CO₂ và H₂O trong môi trường acid.\n- Lặp lại thí nghiệm chuẩn độ trên thêm 2 lần nữa. Thể tích trung bình của dung dịch KMnO₄ sau 3 lần chuẩn độ là 12,75 mL.\nTính giá trị của x (làm tròn đáp án đến hàng phần mười).",
+    "answer": "1,3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "5H₂C₂O₄ + 2KMnO₄ + 3H₂SO₄ → 10CO₂ + 2MnSO₄ + K₂SO₄ + 8H₂O\nn(H₂C₂O₄(100) mL) = 0,505 / 126,07 = 4,0057 × 10⁻³ mol → trong 10 mL có 4,0057 × 10⁻⁴ mol.\nn(KMnO₄) = (2/5) × 4,0057 × 10⁻⁴ = 1,6023 × 10⁻⁴ mol.\nCM(KMnO₄) = 1,6023 × 10⁻⁴ / 0,01275 = 0,01257 M ≈ 1,3 × 10⁻² M → x = 1,3."
+  },
+  {
+    "id": "nap25-sa5",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Ứng với công thức phân tử C₂H₇O₂N có bao nhiêu chất vừa phản ứng được với dung dịch NaOH, vừa phản ứng được với dung dịch HCl?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Có 2 muối ammonium của carboxylic acid thỏa mãn: CH₃COONH₄ (ammonium acetate) và HCOONH₃CH₃ (methylammonium formate)."
+  },
+  {
+    "id": "nap25-sa6",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 25 – THPT Chuyên Hạ Long, Quảng Ninh Lần 1 (2024–2025)",
+    "stem": "Ở điều kiện chuẩn, cần phải đốt cháy hoàn toàn bao nhiêu gam methane CH₄(g) (làm tròn đến hàng phần trăm) để cung cấp nhiệt cho phản ứng tạo 1,5 mol CaO bằng cách nung CaCO₃. Giả thiết hiệu suất các quá trình đều là 100%. Phương trình nhiệt của phản ứng nung vôi và đốt cháy methane như sau:\n(1) CaCO₃(s) → CaO(s) + CO₂(g)\n(2) CH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O(g)\nBiết nhiệt tạo thành (ΔfH°₂₉₈) của các chất ở điều kiện chuẩn được cho trong bảng sau:\n\n| Chất | CH₄(g) | CO₂(g) | H₂O(g) | CaCO₃(s) | CaO(s) |\n| --- | --- | --- | --- | --- | --- |\n| ΔfH°₂₉₈ (kJ/mol) | -74,6 | -393,5 | -241,8 | -1207 | -635 |",
+    "answer": "5,34",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "(1) ΔrH°₂₉₈ = (-635) + (-393,5) - (-1207) = +178,5 kJ/mol.\nNhiệt cần cung cấp cho 1,5 mol CaO: Q = 1,5 × 178,5 = 267,75 kJ.\n(2) ΔrH°₂₉₈ = (-393,5) + 2 × (-241,8) - (-74,6) = -802,5 kJ/mol.\nn(CH₄) = 267,75 / 802,5 = 0,333645 mol → m(CH₄) = 0,333645 × 16 = 5,338 ≈ 5,34 gam."
+  }
+]
