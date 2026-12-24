@@ -933,3 +933,26 @@ body.strict-exam-active #exam-question-card textarea {
   user-select: text;
   -webkit-user-select: text;
 }
+
+/* Mobile-only (< 640px) layout fix — zero impact on iPad (>= 768px) or Desktop */
+@media (max-width: 639px) {
+  #bank-library-card {
+    overflow: hidden;
+  }
+  #bank-group-pills {
+    max-width: 100%;
+    -webkit-overflow-scrolling: touch;
+  }
+  #bank-library-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  #bank-library-grid > div {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+  #bank-library-grid > div > div:first-child {
+    min-width: 0;
+    flex: 1 1 0%;
+  }
+}
