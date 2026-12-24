@@ -1,0 +1,1021 @@
+[
+  {
+    "id": "hc10_q1",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Cho bốn amine sau: Chất nào trong các chất trên là aniline?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Chất <b>(1)</b> là aniline (C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>).",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q1.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q2",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Amine là dẫn xuất của ammonia, trong đó nguyên tử hydrogen trong phân tử ammonia được thay thế bằng gốc hydrocarbon. Cho các amine có công thức cấu tạo dưới đây:\nTrong các amine trên, amine bậc ba có bao nhiêu nguyên tử C?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Thay thế 1 nguyên tử H trong NH<sub>3</sub> bằng 1 gốc hydrocarbon thu được amine bậc <b>1</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q8",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Cho các polymer: (1) polyethylene, (2) poly(methyl methacrylate), (3) polybuta-1,3-diene, (4) polystyrene, (5) poly(vinyl acetate) và (6) tơ nylon-6,6. Trong các polymer trên, số polymer có thể bị thuỷ phân trong dung dịch acid và dung dịch kiềm là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "polymer",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "3 polymer bị thủy phân trong cả dung dịch acid và kiềm: (2) PMMA, (5) poly(vinyl acetate) và (6) nylon-6,6.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q11",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Khi chlorine hoá PVC ta thu được một loại tơ clorin chứa 66,18% chlorine về khối lượng. Hỏi trung bình có bao nhiêu mắt xích PVC kết hợp với 1 phân tử chlorine? (Làm tròn đến hàng đơn vị)",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "mắt xích",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Phương trình: C<sub>2k</sub>H<sub>3k</sub>Cl<sub>k</sub> + Cl<sub>2</sub> → C<sub>2k</sub>H<sub>3k–1</sub>Cl<sub>k+1</sub> + HCl. %Cl = 35,5(k+1)/(62,5k+34,5) = 0,6618 ⇒ k = 2,16 ≈ <b>2</b> mắt xích.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q12",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Cao su lưu hóa có 2% sulfur (S) về khối lượng. Khoảng bao nhiêu mắt xích isoprene có một cầu disulfide (–S–S–)? Giả thiết rằng S đã thay thế cho H ở cầu methylene (–CH<sub>2</sub>–) trong mạch cao su. (Làm tròn đến hàng đơn vị)",
+    "answer": "46",
+    "tolerance": 0,
+    "unit": "mắt xích",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Cứ k mắt xích isoprene (68k) có 1 cầu –S–S– (thay 2 H bằng 2 S, tăng 62): %S = 64/(68k + 62) = 0,02 ⇒ k = 46,15 ≈ <b>46</b> mắt xích.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q13",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Một ha rừng cây bạch đàn 5 tuổi có mật độ trung bình là 1 cây/2m². Mỗi cây thu hoạch được 100 kg gỗ (chứa 60% cellulose). Từ 1 ha rừng trên sản xuất được m tấn giấy (chứa 95% cellulose, 5% chất phụ gia). Biết hiệu suất chung của quá trình là 80%, giá trị m là? (Làm tròn đến hàng đơn vị)",
+    "answer": "253",
+    "tolerance": 1,
+    "unit": "tấn",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "1 ha = 10 000 m<sup>2</sup> ⇒ 5000 cây ⇒ 500 tấn gỗ ⇒ 300 tấn cellulose. Sau hiệu suất 80% còn 240 tấn cellulose ⇒ m<sub>giấy</sub> = 240 / 0,95 = 252,63 tấn ≈ <b>253</b> tấn.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q14",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Cho các phát biểu sau: (1) Cao su thiên nhiên chứa các mắt xích isoprene, liên kết đôi trong mạch đều ở dạng cis. (2) Vật liệu composite thường gồm hai thành phần chính là vật liệu cốt và vật liệu nền. (3) Phương pháp xử lí rác thải nhựa không gây ô nhiễm môi trường là đốt cháy. (4) Tơ tằm có thành phần chính là protein, chúng rất bền nhiệt và bền trong môi trường kiềm. (5) Keo dán epoxy có thành phần chính là chất hữu cơ có nhóm –COOH và -NH<sub>2</sub> ở hai đầu.\nLiệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ: 12 , 123, 234, …)",
+    "answer": "12",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (1), (2). Sai: (3) đốt nhựa sinh khí độc; (4) tơ tằm kém bền nhiệt và kiềm; (5) keo epoxy có nhóm epoxy. Đáp án: <b>12</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q15",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Cho các phát biểu sau: (1) Oxi hóa glucose bằng thuốc thử Tollens tạo ra gluconic acid. (2) Dung dịch của glucose, saccharose đều có thể hòa tan Cu(OH)<sub>2</sub> ở điều kiện thường. (3) Cellulose trinitrate là nguyên liệu để sản xuất tơ nhân tạo và thuốc súng không khói. (4) Trong cellulose, các gốc β-glucose chỉ liên kết với nhau bằng liên kết β-1,4-glycoside. (5) Glucose và fructose có thể chuyển hóa lẫn nhau trong môi trường kiềm. (6) Glucose là hợp chất hữu cơ đa chức.\nLiệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ: 12 , 123, 234, …)",
+    "answer": "245",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (2), (4), (5). Sai: (1) tạo ammonium gluconate; (3) không sản xuất tơ nhân tạo; (6) tạp chức. Đáp án: <b>245</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q16",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Thủy phân hoàn toàn 1 mol peptide mạch hở X, thu được 2 mol Gly; 2 mol Ala và 1 mol Val. Mặt khác, thủy phân không hoàn toàn X, thu được hỗn hợp các amino acid và các peptide (trong đó có Gly-AlaVal). Có bao nhiêu công thức cấu tạo phù hợp với tính chất của X?",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "CTCT",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Coi khối G = Gly-Ala-Val là 1 đơn vị, kết hợp với 1 Gly và 1 Ala còn lại tạo 3! = <b>6</b> CTCT thỏa mãn.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q17",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Cho các phát biểu sau đây: (1) Thủy phân hoàn toàn tinh bột thu được fructose. (2) Dung dịch glucose làm mất màu nước bromine. (3) Cellulose là chất rắn vô định hình, dễ tan trong nước nóng. (4) Amylopectin có cấu trúc mạch không phân nhánh. (5) Maltose thuộc loại disacharide.\nLiệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "25",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (2), (5). Sai: (1) thu được glucose; (3) không tan trong nước; (4) phân nhánh. Đáp án: <b>25</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q18",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Thực hiện các thí nghiệm hóa học được đánh số thứ tự từ 1 đến 4 như sau: (1) Cho dung dịch glucose vào ống nghiệm chứa Cu(OH)<sub>2</sub> và dung dịch NaOH, đun nóng. (2) Cho dung dịch aniline loãng vào ống nghiệm chứa 1 mL dung dịch bromine. (3) Cho dung dịch methylamine đến dư vào ống nghiệm chứa dung dịch copper(II) sulfate. (4) Cho vài giọt dung dịch HNO<sub>3</sub> đặc vào ống nghiệm chứa 2 mL dung dịch lòng trắng trứng. Gán số thứ tự thí nghiệm theo hiện tượng quan sát được trong ống nghiệm: xuất hiện kết tủa vàng, xuất hiện kết tủa trắng, xuất hiện dung dịch màu xanh lam, xuất hiện kết tủa đỏ gạch và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 3124, 1234, ...).",
+    "answer": "4231",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Vàng (4), trắng (2), xanh lam (3), đỏ gạch (1). Đáp án: <b>4231</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q19",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Isoleucine là một amino acid thiết yếu (có nghĩa là cơ thể không thể tự tổng hợp được mà phải lấy từ thức ăn). Isoleucine đóng vai trò quan trọng trong việc xây dựng protein và phát triển cơ bắp. Isoleucine có công thức như hình bên: Cho các phát biểu sau về isoleucine: (1) Công thức phân tử của isoleucine là C₆H₁₃NO<sub>2</sub>. (2) Vì phân tử có 1 nhóm –COOH và 1 nhóm –NH<sub>2</sub> nên ở môi trường có pH = 2, isoleucine hầu như không di chuyển về các điện cực trong điện trường. (3) Isoleucine là chất lưỡng tính. (4) Dạng tồn tại chính của isoleucine là ion lưỡng cực.\nLiệt kê phát biểu đúng theo thứ tự tăng dần:",
+    "answer": "134",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (1), (3), (4). Sai: (2) ở pH = 2 isoleucine tích điện dương nên di chuyển về cực âm. Đáp án: <b>134</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q19.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q20",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Cho các thí nghiệm sau: (a) saccharose + Cu(OH)<sub>2</sub> (b) Fructose + H<sub>2</sub> (Ni, to) (c) Fructose + AgNO<sub>3</sub>/NH<sub>3</sub>dư (to) (d) glucose + H<sub>2</sub> (Ni, to) (e) saccharose + AgNO<sub>3</sub>/NH<sub>3</sub>dư (g) glucose + Cu(OH)<sub>2</sub> Số thí nghiệm có xảy ra phản ứng hóa học là",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "thí nghiệm",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "5 thí nghiệm xảy ra phản ứng: (a), (b), (c), (d), (g) (trừ (e) saccharose không tráng bạc).",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q21",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Khi cho polyisoprene tham gia phản ứng cộng với HCl thu được một loại polymer có chứa 14,76% chlorine về khối lượng. Trung bình một phân tử HCl phản ứng với k mắt xích trong mạch polymer theo sơ đồ: CH 2 C = C CH 2 ) ( + HCl | → C5k H8k → C5k H8k +1Cl (( )) ⇌ CH₃ ( )k Giá trị của k là",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "%Cl = 35,5 / (68k + 36,5) = 0,1476 ⇒ 68k + 36,5 = 240,5 ⇒ k = <b>3</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q22",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Cho các phát biểu sau: (a) Phản ứng thủy phân ester trong dung dịch kiềm là phản ứng một chiều. (b) Linoleic acid thuộc loại acid béo omega-3. (c) Glucose tác dụng với methanol khi có mặt của HCl khan tạo thành sản phẩm chỉ có methyl α-glucoside. (d) Tất cả protein đều tan được trong nước tạo thành dung dịch keo. (e) Các polymer bán tổng hợp đều có nguồn gốc từ các polymer thiên nhiên. (f) Ethylamine, dimethylamine và aniline đều là alkylamine. Có bao nhiêu phát biểu đúng trong các phát biểu sau?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (a), (e). Tổng = <b>2</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q24",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Glucose trong cơ thể được hình thành từ quá trình thủy phân tinh bột dưới tác dụng của enzyme. Trong quá trình hô hấp tế bào, cứ 1 mol glucose bị oxi hóa hoàn toàn thông qua các phản ứng sinh hóa tạo thành carbon dioxide, nước và giải phóng năng lượng là 2803 kJ. Trong khẩu phần ăn hằng ngày của một người trưởng thành có 300 gam gạo. Hàm lượng tinh bột trong gạo là 80 %. Giả sử 60 % lượng tinh bột trong gạo chuyển hoá thành glucose và toàn bộ lượng glucose này tham gia vào quá trình hô hấp tế bào. Năng lượng giải phóng từ sự oxi hoá hoàn toàn glucose chiếm x % so với nhu cầu năng lượng trung bình (2500 Calo/ ngày) của một người trưởng thành. Tính giá trị của x (kết quả làm tròn đến hàng phần mười). Cho biết: 1 Calo = 4,18 kJ.",
+    "answer": "23.8",
+    "tolerance": 0.1,
+    "unit": "%",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "m<sub>tinh bột</sub> = 240 g ⇒ n<sub>glucose</sub> = (240/162)×0,6 = 0,8889 mol ⇒ Q = 0,8889×2803 = 2491,56 kJ. Nhu cầu = 2500×4,18 = 10 450 kJ ⇒ x = (2491,56/10 450)×100% = 23,84% ≈ <b>23,8%</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q25",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Cho các chất: glucose, fructose, glycerol, saccharose, tripalmitin, có bao nhiêu chất phản ứng với Cu(OH)<sub>2</sub> trong môi trường kiềm tạo phức màu xanh lam?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "chất",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "4 chất hòa tan Cu(OH)<sub>2</sub> tạo phức xanh lam: glucose, fructose, glycerol, saccharose.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q26",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Công thức cấu tạo của peptide X như sau: Trong một phân tử X có bao nhiêu liên kết peptide?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "liên kết",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Peptide X là tetrapeptide Val-Gly-Ala-Gly nên có <b>3</b> liên kết peptide.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q26.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q29",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Cho các polymer sau: PE, PVC, cao su buna, poly(methyl methacrylate), tơ olon, tơ nylon-6,6. Số polymer được điều chế bằng phản ứng trùng hợp là",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "polymer",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "5 polymer trùng hợp: PE, PVC, cao su buna, PMMA, tơ olon (trừ nylon-6,6).",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q30",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "stem": "Một hợp chất (A) chứa nitrogen có trong cơ thể người và là chất chống oxy hóa quan trọng, bảo vệ tế bào khỏi tổn thương. Công thức của (A) như sau Biết rằng 1 nhóm S-H phản ứng với 1 phân tử NaOH. Khi đun nóng 0,15 mol (A) với dung dịch NaOH thì số mol NaOH phản ứng tối đa là bao nhiêu mol? (Làm tròn số đến hàng phần trăm)",
+    "answer": "0.6",
+    "tolerance": 0.01,
+    "unit": "mol",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Glutathione (A) có 2 nhóm –COOH, 2 liên kết peptide (nhưng chỉ tạo 3 nhóm –COOH khi thủy phân tổng cộng) và 1 nhóm –SH ⇒ 1 mol (A) phản ứng tối đa với 4 mol NaOH. Vậy 0,15 mol (A) cần 0,15 × 4 = <b>0,6</b> mol NaOH.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q30.webp",
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q31",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Cho các nhận định sau (1) Cellulose là một loại carbohydrate phổ biến trong thực vật, bị thủy phân thành glucose nên được dùng làm thức ăn cung cấp dinh dưỡng cho cơ thể. (2) Glycerol là carbohydrate được lưu trữ trong gan và cơ bắp giúp cung cấp năng lượng nhanh chóng cho cơ khi cần. (3) Quá trình tổng hợp glucose và tinh bột trong cây xanh giúp giảm lượng khí gây hiệu ứng nhà kính không không khí. (4) Nước tiểu của người bệnh tiểu đường (đái tháo đường) chứa hàm lượng đường cao, chủ yếu là glucose. Hãy sắp xếp các phát biểu đúng theo số thứ tự từ nhỏ đến lớn tăng dần (ví dụ: 12, 134,..).",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (3), (4). Sai: (1) cơ thể người không có enzyme thủy phân cellulose; (2) phải là glycogen (không phải glycerol). Đáp án: <b>34</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q32",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Cho các phát biểu sau: (1) Phân tử Valine có 5 nguyên tử C. (2) Có thể dùng nước bromine để phân biệt glucose và fructose. (3) Ứng với CTPT C₃H₇O<sub>2</sub>N có 2 đồng phân amino acid. (4) Protein dạng hình cầu như albumin có thể tan trong nước cho dung dịch keo.\nLiệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ: 12 , 123, 234, …)",
+    "answer": "1234",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Cả 4 phát biểu (1), (2), (3), (4) đều đúng. Đáp án: <b>1234</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q33",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Glutamic acid được sử dụng bởi hầu hết các sinh vật sống trong quá trình sinh tổng hợp ra protein, được xác định trong DNA bằng mã di truyền GAA hay GAG. Nó không phải là hoạt chất thiết yếu trong cơ thể người, có nghĩa là cơ thể có thể tự tổng hợp nó. Điểm đẳng điện (pI) của glutamic acid bằng 3,2. Cho các nhận xét sau: (1) Glutamic acid là một α-amino acid. (2) Glutamic acid tác dụng với NaOH theo tỉ lệ mol 1:2. (3) Glutamic acid là nguyên liệu được dùng để sản xuất MSG làm bột ngọt (mì chính). (4) Đặt glutamic acid ở pH = 6,0 vào một điện trường, glutamic acid dịch chuyển về phía điện cực dương.\nLiệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ: 12 , 123, 234, …)",
+    "answer": "1234",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Cả 4 phát biểu đều đúng (pH = 6,0 > pI = 3,2 nên tích điện âm, di chuyển về cực dương). Đáp án: <b>1234</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q34",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Keo dán dùng để kết dính các vật liệu và được sử dụng rộng rãi trong đời sống, sản xuất. Cho các phát biểu sau đây: (a) Nhựa vá săm là dung dịch keo của cao su trong dung môi hữu cơ dùng để vá săm xe. (b) Keo dán epoxy gồm hai thành phần là hợp chất có chứa hai nhóm epoxy ở hai đầu và chất đóng rắn. (c) Bản chất của keo dán epoxy là tạo ra polymer có cấu trúc mạng không gian bền chắc, giúp gắn kết tốt hai vật liệu lại với nhau. (d) Khi sử dụng keo dán poly(urea-formaldehyde) cần bổ sung chất đóng rắn để tạo polymer có mạch phân nhánh. (e) Keo dán là vật liệu polymer có khả năng tạo liên kết hydrogen giữa các vật liệu được kết dính.\nSố phát biểu đúng là",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (a), (b), (c). Sai: (d) tạo mạng không gian; (e) không phải keo dán nào cũng tạo liên kết hydrogen với vật liệu. Tổng = <b>3</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q35",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Cho các phát biểu sau: (1) Sợi bông và tơ tằm có thể phân biệt bằng cách đốt nóng. (2) Dùng nước Br<sub>2</sub> có thể phân biệt benzene và aniline. (3) Amylose có cấu tạo mạch không phân nhánh. (4) Nhỏ dung dịch iodine vào mặt cắt quả chuối xanh, thấy xuất hiện màu tím đặc trưng. (5) Dầu thực vật và dầu bôi trơn máy đều có cùng thành phần nguyên tố. (6) Cellulose trinitrate là nguyên liệu để sản xuất thuốc súng không khói. Liệt kê theo tuần tự số phát biểu đúng?",
+    "answer": "12346",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (1), (2), (3), (4), (6). Sai: (5) dầu bôi trơn là hydrocarbon (C, H), dầu thực vật là ester (C, H, O). Đáp án: <b>12346</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q36",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Cho các chất: dung dịch lòng trắng trứng (1), methylamine (2), Ala-Gly-Ala (3), ethylene glycol (4), methyl acetate (5), saccharose (6). Có bao nhiêu chất hòa tan được Cu(OH)<sub>2</sub> trong môi trường kiềm ở nhiệt độ thường?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "chất",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "5 chất hòa tan được Cu(OH)<sub>2</sub>/OH<sup>–</sup> ở đkt: (1) lòng trắng trứng, (2) methylamine, (3) Ala-Gly-Ala, (4) ethylene glycol, (6) saccharose (trừ (5) methyl acetate).",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q37",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "stem": "Một viên dầu cá “Now Omega-3 Fish Oil” cung cấp tới 1000 mg Fish Oil trong đó có 180 mg EPA + 120 mg DHA. Các nghiên cứu cho thấy liều lượng omega-3 cao, từ 200 – 2200 mg kết hợp EPA và DHA mỗi ngày có thể làm các triệu chứng trầm cảm và lo lắng. Một em học sinh lớp 12 mắc chứng trầm cảm và lo lắng vì áp lực trước kì thi đại học sắp tới nên đã sử dụng một liều lượng khoảng 1200 mg kết hợp EPA và DHA mỗi ngày trong suốt 9 tháng (coi như 1 tháng có 30 ngày). Có tổng bao nhiêu lọ “Now Omega-3 Fish Oil” loại 100 viên đã được mua để sử dụng (biết nhà phân phối, cửa hàng không bán lẻ từng viên)?",
+    "answer": "11",
+    "tolerance": 0,
+    "unit": "lọ",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Mỗi viên chứa 180 + 120 = 300 mg (EPA+DHA) ⇒ mỗi ngày dùng 1200/300 = 4 viên. Trong 9 tháng (270 ngày) cần 270×4 = 1080 viên ⇒ cần mua ⌈1080/100⌉ = <b>11</b> lọ.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q38",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Aspartame là một chất tạo ngọt nhân tạo, được sử dụng để thay thế đường trong thực phẩm và đồ uống. Aspartame ngọt gấp 200 lần so với saccharose. Aspartame đã được Cục quản lí Thực phẩm và Dược phẩm Hoa Kì (FDA) cho phép sử dụng làm chất phụ gia thực phẩm trong một số điều kiện nhất định. Aspartame có công thức cấu tạo như sau: Aspartame có phân tử khối là bao nhiêu?",
+    "answer": "294",
+    "tolerance": 0,
+    "unit": "amu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Aspartame có CTPT C<sub>14</sub>H<sub>18</sub>N<sub>2</sub>O<sub>5</sub> ⇒ M = 14×12 + 18 + 28 + 80 = <b>294</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q38.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q39",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Thủy phân một tripeptide X thu được 3 amino acid là Ala, Gly và Val. a. Số liên kết peptide trong X là 3. b. Công thức phân tử của X là C₁₀H₁₉N₃O₄. c. Có 6 công thức cấu tạo phù hợp với X. d. Thủy phân hoàn toàn 1 mol X cần 3 mol HCl.",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "tripeptide",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "3! = <b>6</b> tripeptide.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q40",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Có bao nhiêu tripeptide (mạch hở) khi thuỷ phân hoàn toàn đều thu được sản phẩm gồm alanine và glycine?",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "tripeptide",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Số tripeptide chứa cả Ala và Gly = 2<sup>3</sup> – 2 = <b>6</b> (trừ Ala-Ala-Ala và Gly-Gly-Gly).",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q42",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "stem": "Tiến hành thí nghiệm phản ứng giữa glucose với thuốc thử Tollens theo các bước sau: Bước 1: Lấy 2 mL dung dịch AgNO<sub>3</sub> 1% vào ống nghiệm sạch. Bước 2: Nhỏ từ từ dung dịch NH<sub>3</sub> 5% vào ống nghiệm, lắc đều cho đến khi kết tủa tan hết. Bước 3: Thêm tiếp vào 2 mL dung dịch glucose 2%, lắc đều. Sau đó, ngâm ống nghiệm vào cốc thủy tinh chứa nước nóng trong vài phút. Cho các nhận định sau: (1 Sau bước 3, xuất hiện kết tủa màu trắng bạc bám vào thành ống nghiệm. (2) Ở bước 3, xảy ra phản ứng oxi hóa glucose. (3) Sau bước 3, thu được sản phẩm hữu cơ có chứa 15 nguyên tử hydrogen. (4) Thí nghiệm trên, chứng minh glucose có tính chất polyalcohol.\nLiệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ: 12 , 123, 234, …)",
+    "answer": "123",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (1), (2), (3) (sản phẩm hữu cơ là ammonium gluconate C<sub>6</sub>H<sub>15</sub>O<sub>7</sub>N có 15 H). Sai: (4) chứng minh tính aldehyde. Đáp án: <b>123</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q43",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "stem": "Cấu trúc của một loại triglyceride (X) được biểu diễn như sau: Khi thủy phân X trong môi trường acid, thu được sản phẩm có chứa acid béo omega-3 và omega-9. Số nguyên tử hydrogen trong một phân tử acid béo omega-3 trên là bao nhiêu?",
+    "answer": "30",
+    "tolerance": 0,
+    "unit": "nguyên tử H",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Gốc acid béo dưới cùng có 18C và 3 nối đôi ở vị trí ω-3 là α-linolenic acid (C<sub>17</sub>H<sub>29</sub>COOH = C<sub>18</sub>H<sub>30</sub>O<sub>2</sub>) ⇒ có <b>30</b> nguyên tử H.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q43.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q44",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Tiến hành thí nghiệm về tính tan của cellulose trong nước Schweizer theo các bước sau (không theo trình tự): (1) Thêm 50 mL dung dịch NH<sub>3</sub> đặc, khuấy đều đến khi kết tủa tan hết. (2) Cho 50 mL dung dịch CuSO<sub>4</sub> 1M vào cốc 250 mL. Thêm 20 mL dung dịch NaOH 20%, lắc đều. (3) Thêm một lượng nhỏ bông vào 30 mL nước Schweizer, khuấy đều trong khoảng 3 phút. (4) Lọc lấy kết tủa, cho vào cốc thủy tinh 250 mL. Hãy sắp xếp các bước thực hiện thí nghiệm trên theo đúng trình tự hợp lý? (ví dụ: 1234, 4321, …).",
+    "answer": "2413",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Trình tự: (2) tạo Cu(OH)<sub>2</sub> → (4) lọc kết tủa → (1) hòa tan trong NH<sub>3</sub> đặc tạo nước Schweizer → (3) hòa tan bông. Đáp án: <b>2413</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q45",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Một nhóm học sinh tiến hành thí nghiệm thủy phân hoàn toàn tinh bột để điều chế glucose, sau đó thử tính chất của glucose bằng thuốc thử Fehling. Do quá trình xảy ra các hiện tượng không thể quan sát được nên để biết tiến trình của phản ứng thủy phân có thể sử dụng thêm iodine làm chất nhận biết. Các bước trong thí nghiệm này như sau: (1) Sau khoảng 20 phút, hút lấy 1 – 2 giọt dung dịch trong ống nghiệm (a) nhỏ vào ống nghiệm (b) để kiểm tra tiến trình thủy phân. (2) Cho vào ống nghiệm (a) dung dịch hồ tinh bột 2% và dung dịch H<sub>2</sub>SO<sub>4</sub> 10% lắc đều rồi đặt ống nghiệm trong nồi nước sôi. Cho vào ống nghiệm (b) dung dịch I₂ trong KI. (3) Thêm tiếp vào ống nghiệm (c) vài giọt dung dịch CuSO<sub>4</sub> 5%, lắc đều rồi đun nóng ống nghiệm. (4) Lấy khoảng 1 mL dung dịch đã thủy phân hoàn toàn sang ống nghiệm (c), thêm dần từng giọt dung dịch NaOH 10% cho đến môi trường kiềm. Hãy sắp xếp số thứ tự các bước theo trình tự thành dãy bốn số để thực hiện thí nghiệm ở trên (Ví dụ: 1234, 4213, …).",
+    "answer": "2143",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Trình tự: (2) → (1) → (4) → (3). Đáp án: <b>2143</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q46",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Cho các chất mạch vòng sau: β-glucose (1), α-fructose (2), methyl α-glucoside (3), saccharose (4), β fructose (5). Chọn số thứ tự các chất có khả năng mở vòng trong dung môi nước và sắp xếp chúng từ nhỏ đến lớn để được dãy số (ví dụ: 1234; 234; 34;…)",
+    "answer": "125",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Các chất có nhóm –OH hemiacetal/hemiketal mở vòng được trong nước: (1) β-glucose, (2) α-fructose, (5) β-fructose. Đáp án: <b>125</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q47",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Thực hiện các thí nghiệm được đánh số thứ tự như sau: (1) Thêm vài giọt HNO<sub>3</sub> đặc vào ống nghiệm chứa 2 mL dung dịch lòng trắng trứng. (2) Cho vài giọt dung dịch aniline loãng vào ống nghiệm chứa nước bromine. (3) Nhỏ vào giọt dung dịch iodine trong KI vào ống nghiệm chứa 2 mL dung dịch hồ tinh bột. (4) Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, thêm 0,5 mL dung dịch CuSO<sub>4</sub> 5% vào, lắc nhẹ. Thêm tiếp 3 mL dung dịch glucose 2% vào và lắc đều. (5) Cho 1 mL dung dịch NaOH 30% vào ống nghiệm, thêm vài giọt dung dịch CuSO<sub>4</sub> 5% vào, lắc nhẹ. Thêm tiếp 3 mL dung dịch lòng trắng trứng vào và lắc đều. (6) Đưa bình chứa hỗn hợp chlorine và benzene ra ngoài ánh nắng. Gán số thứ tự của thí nghiệm trên lần lượt theo các hiện tượng của phản ứng: a) dung dịch màu xanh lam; b) chất rắn màu vàng; c) khói trắng và chất bột trắng; d) dung dịch màu tím.",
+    "answer": "4165",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "a) xanh lam → (4); b) chất rắn vàng → (1); c) khói trắng và bột trắng → (6); d) dung dịch tím → (5). Đáp án: <b>4165</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q48",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "stem": "Tiến hành thí nghiệm theo các bước sau: • Bước 1: Cho vào hai ống nghiệm mỗi ống 2 mL ethyl acetate • Bước 2: Thêm 2 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 20% vào ống nghiệm thứ nhất, 4 mL dung dịch NaOH 30% vào ống thứ hai. • Bước 3: Lắc đều cả hai ống nghiệm, lắp ống sinh hàn, đun sôi nhẹ trong khoảng 5 phút, để nguội. Cho các phát biểu sau: (a) Sau bước 2, chất lỏng trong ống thứ nhất phân thành hai lớp, ống thứ 2 đồng nhất. (b) Sau bước 3, chất lỏng trong cả hai ống nghiệm đều phân lớp. (c) Sau bước 3, ở ống thứ 2 có lớp chất rắn màu trắng nổi lên. (d) Ở bước 3, có thể thay việc đun sôi nhẹ bằng đun cách thủy (ngâm trong nước nóng). (e) Ống sinh hàn có tác dụng hạn chế sự thất thoát của các chất lỏng trong ống nghiệm.\nSố phát biểu đúng là?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (d), (e). Sai: (a) cả hai ống đều phân lớp; (b) ống 2 tạo dd đồng nhất; (c) ống 2 không có chất rắn nổi lên. Tổng = <b>2</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q49",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Alanine và glutamic acid tồn tại trong môi trường pH như sau: pH 6,00 3,22 Dạng tồn tại Cho các nhận định sau: (a) Trong môi trường pH = 10, glutamic acid bị di chuyển về phía cực dương của điện trường. (b) Trong môi trường pH = 10, alanine tồn tại chủ yếu dưới dạng anion. (c) Trong môi trường pH = 6, glutamic acid tồn tại dưới dạng cation. (d) Trong môi trường pH = 2, alanine bị di chuyển về phía cực âm của điện trường.\nSố nhận định đúng là",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "nhận định",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (a), (b), (d). Sai: (c) pH = 6 > 3,22 nên glutamic acid tồn tại dạng anion. Tổng = <b>3</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q49.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q50",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Cho các phát biểu sau: (a) Oxi hóa glucose bằng nước bromine thu được gluconic acid. (b) Phản ứng thủy phân cellulose xảy ra được trong dạ dày của động vật ăn cỏ. (c) Glucose, fructose và maltose đều có phản ứng với thước thử tollens. (d) Saccharose bị hóa đen trong H<sub>2</sub>SO<sub>4</sub> đậm đặc. (e) Trong công nghiệp dược phẩm, saccharose được dùng để pha chế thuốc.\nSố phát biểu đúng là?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Cả <b>5</b> phát biểu (a), (b), (c), (d), (e) đều đúng.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q51",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Protein có thể thay đổi cấu trúc và tính chất khi chịu tác động của các yếu tố như nhiệt độ, pH, … Một nhóm học sinh đưa ra dự đoán “ Khi pH giảm hoặc khi tăng nhiệt độ thì protein sẽ bị đông tụ”. Từ đó học sinh tiến hành thí nghiệm kiểm chứng cho dự đoán trên bằng một mẫu sữa tươi không đường của một nhãn hàng X. Bước 1: Chuẩn bị 2 cốc thuỷ tinh. Đổ 100 ml sữa vào mỗi cốc thuỷ tinh. Đo pH ban đầu của sữa bằng pH kế (giá trị khoảng 6,5) Bước 2: Đun nóng sữa ở cốc 1 từ từ trên bếp, khuấy đều.Tiếp tục khuấy đến khi sữa đạt từ 70-80 °C quan sát thấy sự xuất hiện của các khối đông tụ. Bước 3: Thêm từ từ giấm vào sữa, khuấy đều. Theo dõi sự thay đổi pH của sữa bằng pH kế thì thấy ở pH bằng 4,6 thì có sự hình thành các khối đông tụ và chất lỏng trong suốt. Lặp lại thí nghiệm ở bước 3 nhưng thay giấm bằng nước cốt chanh. Cho các phát biểu sau: (a) Sự đông tụ của sữa chỉ xảy ra ở ở nhiệt độ cao. (b) Ở bước thứ 3, khi thay thế giấm bằng nước cốt chanh thì kết quả vẫn không thay đổi. (c) Khi sữa đông tụ, chất lỏng trong suốt tách ra và chứa chủ yếu là chất béo. (d) Sự đông tụ của sữa là một quá trình thuận nghịch, có thể phục hồi lại trạng thái ban đầu bằng cách khuấy đều.\nSố phát biểu đúng?",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Chỉ (b) đúng (giấm và chanh đều làm giảm pH về 4,6). (a) sai vì xảy ra cả khi hạ pH; (c) chất lỏng trong suốt chủ yếu là nước và lactose; (d) đông tụ protein là bất thuận nghịch. Tổng = <b>1</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q52",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Cho các phương trình hóa học hoặc sơ đồ phản ứng hóa học của acetaldehyde như sau: (1) CH₃CHO + 4NaOH + 3I₂ → CHI₃ + HCOONa + 3NaI + 3H<sub>2</sub>O o t → CH₃COONH₄ + 2Ag + 3NH<sub>3</sub> + H<sub>2</sub>O (2) CH₃CHO + 2[Ag(NH<sub>3</sub>)₂]OH → LiAlH 4 (3) CH₃CHO → CH₃-CH<sub>2</sub>-OH (4) CH₃CHO + HCN → CH₃-CH(OH)-CN Gán số thứ tự phương trình hoặc sơ đồ các phản ứng hóa học theo tên gọi: tráng bạc, cộng, khử, tạo iodoform và sắp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321,...).",
+    "answer": "2431",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Tráng bạc (2), cộng (4), khử (3), tạo iodoform (1). Đáp án: <b>2431</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q53",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Insulin (C₂₅₇H₃₈₃N₆₅O₇₇S₆) là một loại hormone từ các tế bào đảo tụy ở tuyến tụy tiết ra. Chúng có tác dụng chuyến hóa carbohydrate trong cơ thể điều tiết lượng đường trong máu. Một protein đơn (monomer) cùa insulin người chứa 51 amino acid gồm hai chuỗi peptide liên kết với nhau bởi các cầu nối disulfur. Hình vẽ dưới đây mô tả đơn giản cấu tạo của insulin. Thủy phân một phần insulin thu được heptapeptide (X). Khi thủy phân không hoàn toàn X thu được hỗn hợp các peptide trong đó có các peptide sau: Ser-His-Leu; Val-Glu-Ala; His-Leu-Val; Gly-Ser-His. Cho các phát biểu sau:\n(1) Có 50 liên kết peptide trong một phân tử insulin.\n(2) Insulin thuộc loại protein đơn giản.\n(3) Một protein đơn của insulin người có khối lượng phân tử là 5808 amu.\n(4) Insulin thúc đẩy sự hấp thu glucose của các tế bào và dự trữ glucose dư thừa trong gan và cơ.\n(5) Nếu đánh số amino acid đầu N trong X là số 1 thì amino acid ở vị trí số 2 và số 6 lần lượt là Ser và Glu.\nLiệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "245",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "<p>(1) <b>Sai</b>: insulin gồm 2 chuỗi polypeptide với tổng 51 amino acid nên có 51 − 2 = 49 liên kết peptide (không phải 50).</p><p>(2) <b>Đúng</b>: insulin là protein đơn giản.</p><p>(3) <b>Sai</b>: M(C₂₅₇H₃₈₃N₆₅O₇₇S₆) = 257×12 + 383 + 65×14 + 77×16 + 6×32 = 5801 amu (≠ 5808 amu).</p><p>(4) <b>Đúng</b>: insulin thúc đẩy hấp thu glucose vào tế bào và dự trữ glycogen ở gan, cơ.</p><p>(5) <b>Đúng</b>: ghép các đoạn thu được heptapeptide Gly(1)–Ser(2)–His(3)–Leu(4)–Val(5)–Glu(6)–Ala(7) ⇒ vị trí 2 là Ser, vị trí 6 là Glu.</p><p>⇒ Các phát biểu đúng: <b>245</b>.</p>",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q54",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Aniline dễ tham gia phản ứng với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline. Phân tử khối của 2,4,6-tribromoaniline là bao nhiêu?",
+    "answer": "330",
+    "tolerance": 0,
+    "unit": "amu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "2,4,6-tribromoaniline C<sub>6</sub>H<sub>4</sub>NBr<sub>3</sub> có M = 93 – 3 + 3×80 = <b>330</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q55",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Cho các thí nghiệm sau: 1. Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, sau đó thêm 0,5 mL dung dịch CuSO<sub>4</sub> 5% vào, cho tiếp 3 mL dung dịch glucose 2% vào ống nghiệm lắc đều, sau phản ứng thu được dung dịch có màu… 2. Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, sau đó thêm 0,5 mL dung dịch CuSO<sub>4</sub> 5% vào, cho tiếp 3 mL dung dịch glucose 2% vào ống nghiệm lắc đều, đun nóng nhẹ ống nghiệm thu được kết tủa màu … 3. Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, sau đó thêm 0,5 mL dung dịch CuSO<sub>4</sub> 5% vào, cho tiếp 3 mL dung dịch lòng trắng trứng vào ống nghiệm lắc đều, sau phản ứng thu được dung dịch có màu… 4. Thêm vài giọt nước bromine vào ống nghiệm chứa dung dịch potassium iodide và hồ tinh bột lắc đều thu được hợp chất có màu … Gắn các số thứ tự ở trên theo thứ tự các cụm từ sau: đỏ gạch, xanh lam, xanh tím, tím và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321,...).",
+    "answer": "2143",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đỏ gạch (2), xanh lam (1), xanh tím (4), tím (3). Đáp án: <b>2143</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q56",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Để làm đậu phụ từ đậu tương, ban đầu người ta xay đậu tương với nước sạch và đun sôi. Sau đó, thêm nước chua vào dung dịch nước đậu tương đã được nấu chín, khi đó \"óc đậu\" sẽ bị kết tủa. Sau khi trải qua quá trình lọc, ép, chế biến, sẽ thu được thành phẩm đậu phụ. Nước chua có thể làm từ nước đậu phụ lên men hoặc giấm ăn. Để thu hồi đậu phụ nhanh và mịn, thay vì dùng nước chua để làm óc đậu, người ta có thể sử dụng thạch cao với hàm lượng an toàn với sức khỏe là không quá 1 gam/kg đậu phụ. Cho các phát biểu sau: (1) Bản chất sự tạo thành \"óc đậu\" từ dung dịch nước đậu tương xảy ra sự đông tụ protein. (2) Nước chua có tính acid làm protein trong dung dịch nước đậu tương bị đông tụ. (3) Thành phần chính của thạch cao là calcium carbonate. (4) Nếu hàm lượng thạch cao vượt ngưỡng 1 gam / kg đậu phụ thì ảnh hưởng không tốt đến sức khỏe người dùng. Liệt kê theo thứ tự từ nhỏ đến lớn các nhận định đúng (ví dụ 123; 234 ; ….)",
+    "answer": "124",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (1), (2), (4). Sai: (3) thạch cao là CaSO<sub>4</sub>·2H<sub>2</sub>O (không phải CaCO<sub>3</sub>). Đáp án: <b>124</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q57",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Dopamine (3,4-dihydroxyphenethylamine) là một chất có chức năng vừa là hormone vừa là chất dẫn truyền thần kinh, đồng thời đóng vai trò quan trọng trong việc điều khiển hệ thần kinh trung ương, đặc biệt ảnh hưởng đến việc tạo cảm giác hứng thú, động lực trong học tập, kiểm soát hành vi tư duy, trí nhớ và ngôn ngữ,… Trong y học, dopamine là một loại thuốc để tiêm tĩnh mạch, tác dụng ngoại biên của nó giúp ích trong điều trị suy tim hoặc sốc, đặc biệt là ở trẻ sơ sinh. Dopamine có công thức cấu tạo như hình dưới đây: Cho các phát biểu sau: (1) Dopamine thuộc loại arylamine. (2) Trong phân tử dopamine có chứa các nhóm chức phenol và amine. (3) Khi tác dụng với dung dịch HCl, dopamine tạo ra hợp chất có công thức phân tử C₈H₁₁O<sub>2</sub>NCl. (4) Mỗi phân tử dopamine tác dụng tối đa với 2 phân tử KOH. Có bao nhiêu phát biểu sai trong số các phát biểu trên?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Phát biểu sai: (1) dopamine là alkylamine (–NH<sub>2</sub> không gắn trực tiếp vòng benzene) và (3) muối có CTPT C<sub>8</sub>H<sub>12</sub>O<sub>2</sub>NCl (12 H). Số phát biểu sai = <b>2</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q58",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "stem": "Triglyceride đóng vai trò là nguồn cung cấp năng lượng và chuyên chở các chất béo trong quá trình trao đổi chất. Cho triglyceride X có công thức cấu tạo như hình sau:\nCho các phát biểu sau:\n(a) Acid béo có gốc kí hiệu (2) thuộc loại acid béo omega-3. (b) Xà phòng hóa hoàn toàn 170,8 kg triglyceride X bằng NaOH thu được 176,4 kg muối. (c) Triglyceride X công thức phân tử C₅₅H₉₈O₆. (d) Triglyceride X làm mất màu dung dịch bromine.\nSố nhận định đúng là",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đếm từ đầu –CH<sub>3</sub> ở nhánh (3), liên kết đôi C=C đầu tiên ở vị trí C3 ⇒ omega-<b>3</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q58.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q59",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Có bao nhiêu đồng phân cấu tạo amino acid ứng với công thức phân tử C4H9O<sub>2</sub>N?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "đồng phân",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "C<sub>4</sub>H<sub>9</sub>O<sub>2</sub>N có <b>5</b> đồng phân cấu tạo amino acid.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q60",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "stem": "Cho chất béo (triglyceride) có công thức khung phân tử như sau: Phân tử khối của chất béo trên là?",
+    "answer": "884",
+    "tolerance": 0,
+    "unit": "amu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Cả 3 gốc acid béo trong hình đều là oleic acid (18C, 1 nối đôi cis ở C9–C10) ⇒ triolein (C<sub>17</sub>H<sub>33</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>, M = <b>884</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q60.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q61",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Trong số 6 carbohydrate sau: glucose, fructose, saccharose, maltose, tinh bột và cellulose, số carbohydrate cho được phản ứng thuỷ phân là",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "carbohydrate",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "4 carbohydrate bị thủy phân: saccharose, maltose, tinh bột, cellulose.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q62",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Cho các dung dịch sau: acetic acid, propanal, formic acid, glycerol, glucose, fructose, ethyl amine, saccharose và maltose. Có bao nhiêu dung dịch có thể tác dụng với Cu(OH)<sub>2</sub> trong môi trường kiềm đun nóng tạo kết tủa đỏ gạch ?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "dung dịch",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "5 dung dịch tạo kết tủa đỏ gạch với Cu(OH)<sub>2</sub>/OH<sup>–</sup>, t°: propanal, formic acid, glucose, fructose, maltose.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q63",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Cho các phát biểu sau: 1) Glucose và fructose không tham gia phản ứng thủy phân. 2) Có thể phân biệt glucose và fructose bằng nước bromine. 3) Carbohydrate là những hợp chất hữu cơ tạp chức, thường có công thức chung là Cn(H<sub>2</sub>O)m. 4) Chất béo không phải là carbohydrate.\nSố phát biểu đúng là",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "phát biểu",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Cả <b>4</b> phát biểu đều đúng.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q65",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Trong 100 gam trái nho tươi cung cấp trung bình khoảng 18 gam đường (gồm glucose và fructose), cùng nhiều chất cần thiết cho con người. Tại một nhà máy sản xuất rượu vang, cứ 1 tấn nho tươi sẽ sản xuất được bao nhiêu m³ rượu vang 130? (cho khối lượng riêng của ethanol nguyên chất là 0,8 g/cm³, hiệu suất của quá trình sản xuất là 75%, biết rằng chỉ có glucose và fructose lên men tạo thành ethanol và khí carbonic với các enzyme xúc tác khác nhau, kết quả làm tròn đến hàng phần trăm).",
+    "answer": "0.66",
+    "tolerance": 0.01,
+    "unit": "m³",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "m<sub>đường</sub> = 180 kg ⇒ n<sub>C₂H₅OH</sub> = (180/180)×2×0,75 = 1,5 kmol ⇒ m<sub>C₂H₅OH</sub> = 69 kg ⇒ V<sub>C₂H₅OH</sub> = 69/0,8 = 86,25 L ⇒ V<sub>rượu 13°</sub> = 86,25/0,13 = 663,5 L ≈ <b>0,66</b> m<sup>3</sup>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q66",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "stem": "Enzyme pepsin có khả năng xúc tác cho phản ứng thủy phân protein. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân protein diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,…Một nhóm học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để khảo sát thời gian thủy phân hết anbumin bằng enzyme pepsin. Khoảng pH nhóm học sinh khảo sát là từ 1 đến 7. Nhóm học sinh vẽ được đồ thị như hình bên. Cho các phát biểu sau: (1) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme pepsin cao nhất tại pH = 2. (2) Từ kết quả thí nghiệm nhóm học sinh khác nhận định anbumin sẽ bị thủy phân hoàn toàn bởi enzyme pepsin trong dung dịch NaHCO<sub>3</sub>. (3) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme pepsin giảm liên tục khi pH tăng. (4) Theo số liệu thu được, phản ứng thủy phân anbumin ở pH = 1 diễn ra nhanh hơn ở pH = 5.\nLiệt kê các phát biểu đúng theo số thứ tự tăng dần. (Ví dụ: 12 , 123, 234, …)",
+    "answer": "14",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "Đúng: (1) tại pH = 2 thời gian ngắn nhất (40 s) nên hoạt tính cao nhất; (4) tại pH = 1 mất 120 s < 140 s ở pH = 5 nên phản ứng nhanh hơn. Sai: (2) môi trường kiềm NaHCO<sub>3</sub> làm mất hoạt tính pepsin; (3) hoạt tính tăng từ pH = 1 → 2 rồi mới giảm. Đáp án: <b>14</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q66.webp",
+    "level": "Cơ bản"
+  },
+  {
+    "id": "hc10_q67",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Salicin là một thuốc chống viêm được sản xuất từ vỏ cây liễu. Salicin có cấu tạo như bên. Về mặt hóa học, salicin có quan hệ gần gũi với aspirin và cũng có tác dụng tương tự trên cơ thể người. Salicin được chuyển hóa thành salicylic acid qua 2 phản ứng sau: Giả sử hiệu suất chuyển hóa của mỗi giai đoạn là 70%. Từ 1,0 tấn salicin (chứa 25% tạp chất trơ) người ta điều chế được m kg salicylic acid theo quy trình trên. Tính giá trị của m.",
+    "answer": "177.3",
+    "tolerance": 0.2,
+    "unit": "kg",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "m<sub>salicin tinh khiết</sub> = 750 kg (M = 286). M<sub>salicylic acid</sub> = 138. Hiệu suất 2 giai đoạn = 0,7×0,7 = 0,49 ⇒ m = (750/286)×138×0,49 = 177,33 kg ≈ <b>177,3</b> kg.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "image": "images/hc10_q67.webp",
+    "level": "Vận dụng"
+  },
+  {
+    "id": "hc10_q68",
+    "type": "sa",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "stem": "Một hợp chất T có công thức phân tử C₂₈H₃₈O₁₉ được tạo ra bởi phản ứng giữa saccharose với acetic anhydride (điều kiện xúc tác đầy đủ), dùng làm chất nhũ hoá, chất kháng nấm trong các chế phẩm thuộc lĩnh vực dược phẩm, mĩ phẩm, chất phụ gia thực phẩm, chất chống cắn móng tay và mút ngón tay ở trẻ do tính chất rất đắng của nó. Cho các phát biểu sau về T: (1) T hòa tan Cu(OH)<sub>2</sub> ở điều kiện thường. (2) Một phân tử T phản ứng tối đa với 6 mol NaOH. (3) T không độc nên được sử dụng làm dược phẩm, mỹ phẩm. (4) Theo phương pháp “Hoá học xanh”, người ta tiến hành ester hoá saccharose trong điều kiện chiếu xạ siêu âm, cho 10 gam saccharose phản ứng với 30 ml acetic anhydride (D = 1,08 g/ml) hiệu suất phản ứng là 75% thu được khối lượng của T (làm tròn đến hàng phần mười) là 14,9 gam.\nLiệt kê các phát biểu đúng theo thứ tự từ bé đến lớn.",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài, viết công thức hoặc phương trình phản ứng và kiểm tra quy tắc làm tròn."
+    ],
+    "solution": "T là sucrose octaacetate C<sub>28</sub>H<sub>38</sub>O<sub>19</sub> (M = 678): (1) sai (không còn nhóm –OH); (2) sai (phản ứng với 8 NaOH); (3) đúng; (4) đúng: n<sub>saccharose</sub> = 10/342 = 0,02924 mol, n<sub>(CH₃CO)₂O</sub> = 32,4/102 = 0,3176 mol (dư so với 8×0,02924) ⇒ m<sub>T</sub> = 0,02924×678×0,75 = 14,87 g ≈ 14,9 g. Đáp án: <b>34</b>.",
+    "traps": [
+      "Chú ý đơn vị, hiệu suất phản ứng và thứ tự sắp xếp chữ số tăng dần (nếu có)."
+    ],
+    "level": "Vận dụng"
+  }
+]

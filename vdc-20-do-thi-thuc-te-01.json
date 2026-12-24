@@ -1,0 +1,452 @@
+[
+  {
+    "id": "vdc20_q1",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 1)",
+    "stem": "<p>Quan sát các đồ thị trong Hình 13.6, hãy cho biết có bao nhiêu yếu tố ảnh hưởng đến hoạt tính sinh học của enzyme?</p>",
+    "answer": "4",
+    "tolerance": 0.01,
+    "unit": "yếu tố",
+    "traps": [
+      "Đếm nhầm số đường cong thay vì số yếu tố khảo sát (nhiệt độ, pH, nồng độ cơ chất, nồng độ enzyme)."
+    ],
+    "hints": [
+      "Đếm 4 biểu đồ con a), b), c), d) trong Hình 13.6."
+    ],
+    "solution": "<p>Có <b>4</b> yếu tố ảnh hưởng đến hoạt tính của enzyme được biểu diễn trong hình: (a) Nhiệt độ, (b) pH, (c) Nồng độ cơ chất, (d) Nồng độ enzyme.</p>",
+    "image": "images/vdc20_q1_enzyme_factors.webp"
+  },
+  {
+    "id": "vdc20_q2",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 2)",
+    "stem": "<p>Đồ thị dưới đây biểu diễn tốc độ của một phản ứng sinh hóa trong cơ thể người với sự xúc tác của một enzyme theo nhiệt độ. Cho các phát biểu:<br>(a) Ở 37 °C, enzyme có hoạt tính tối đa làm tốc độ phản ứng xảy ra nhanh nhất.<br>(b) Enzyme bất hoạt hoàn toàn ở khoảng 51 °C.<br>(c) Tốc độ phản ứng thấp hơn ở nhiệt độ trên hoặc dưới 37 °C.<br>(d) Tốc độ phản ứng tăng khi nhiệt độ tăng từ 0 °C đến 37 °C; khi vượt quá 37 °C, enzyme bị biến tính và tốc độ phản ứng bắt đầu giảm.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "4",
+    "tolerance": 0.01,
+    "unit": "phát biểu",
+    "traps": [
+      "Đọc nhầm điểm cắt trục hoành sau 50 °C (khoảng 51 °C là lúc tốc độ bằng 0)."
+    ],
+    "hints": [
+      "Đỉnh đồ thị nằm đúng 37 °C và đồ thị cắt trục hoành ngay sau vạch 50 °C."
+    ],
+    "solution": "<p>Cả <b>4</b> phát biểu (a), (b), (c), (d) đều đúng dựa trên đồ thị.</p>",
+    "image": "images/vdc20_q2_enzyme_temp.webp"
+  },
+  {
+    "id": "vdc20_q3",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 4)",
+    "stem": "Enzyme protease là một protein có khả năng xúc tác cho phản ứng thủy phân protein. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân protein diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,... Một nhóm học sinh dự đoán “pH càng giảm thì hoạt tính xúc tác của enzyme protease càng cao”. Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra dự đoán trên. Kết quả thí nghiệm được ghi lại trong bảng sau:\n| pH | 4 | 5 | 6 | 7 | 8 |\n| Thời gian thủy phân (giây) | 30 | 60 | 90 | 120 | 150 |\nCho các phát biểu sau:\n(1) Theo số liệu thu được, phản ứng thủy phân protein ở pH = 4 diễn ra nhanh hơn ở pH = 5.\n(2) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme protease cao nhất tại pH = 4.\n(3) Dự đoán ban đầu của nhóm học sinh là đúng.\n(4) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme protease giảm khi pH tăng.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "1234",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Nhầm lẫn giữa thời gian thủy phân ngắn (phản ứng nhanh, hoạt tính cao) với thời gian dài."
+    ],
+    "hints": [
+      "Thời gian càng ngắn → tốc độ càng nhanh → hoạt tính enzyme càng cao."
+    ],
+    "solution": "<p>Thời gian thủy phân tăng dần từ 30 s (pH = 4) đến 150 s (pH = 8), nghĩa là pH càng giảm thì phản ứng càng nhanh và hoạt tính càng cao. Cả 4 phát biểu đều đúng ⇒ <b>1234</b>.</p>"
+  },
+  {
+    "id": "vdc20_q4",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 5)",
+    "stem": "Enzyme catalase là một protein có khả năng xúc tác cho phản ứng phân hủy hydrogen peroxide (H₂O₂). Hoạt tính xúc tác của enzyme càng cao thì phản ứng phân hủy H₂O₂ diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,... Một nhóm học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để xác định pH tối ưu của enzyme catalase. Kết quả thí nghiệm được ghi lại trong bảng sau:\n| pH | 5 | 6 | 7 | 8 | 9 |\n| Thời gian phân hủy (giây) | 150 | 120 | 60 | 90 | 120 |\nCho các phát biểu sau:\n(1) Theo số liệu thu được, phản ứng phân hủy H₂O₂ ở pH = 7 diễn ra nhanh hơn ở pH = 6.\n(2) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme catalase cao nhất tại pH = 7.\n(3) pH tối ưu của enzyme catalase là pH trung tính.\n(4) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme catalase tăng khi pH tăng.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "123",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Cho rằng (4) đúng mà quên mất sau pH = 7, thời gian tăng lên nên hoạt tính giảm."
+    ],
+    "hints": [
+      "Tại pH = 7, thời gian ngắn nhất (60 s) ⇒ hoạt tính cực đại; sau đó pH tăng lên 8, 9 thì hoạt tính giảm."
+    ],
+    "solution": "<p>Các phát biểu (1), (2), (3) đúng; (4) sai vì từ pH 7 → 9 hoạt tính giảm. Đáp số: <b>123</b>.</p>"
+  },
+  {
+    "id": "vdc20_q5",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 6)",
+    "stem": "Enzyme lipase là một protein có khả năng xúc tác cho phản ứng thủy phân lipid. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân lipid diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,... Một nhóm học sinh dự đoán “pH càng tăng thì hoạt tính xúc tác của enzyme lipase càng giảm”. Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra dự đoán trên. Kết quả thí nghiệm được ghi lại trong bảng sau:\n| pH | 6 | 7 | 8 | 9 | 10 |\n| Thời gian thủy phân (giây) | 80 | 60 | 90 | 120 | 150 |\nCho các phát biểu sau:\n(1) Theo số liệu thu được, phản ứng thủy phân lipid ở pH = 7 diễn ra nhanh hơn ở pH = 8.\n(2) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme lipase cao nhất tại pH = 7.\n(3) Dự đoán ban đầu của nhóm học sinh là đúng.\n(4) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme lipase giảm khi pH tăng.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "12",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Quên kiểm tra khoảng pH = 6 → 7: thời gian giảm từ 80 s xuống 60 s tức hoạt tính TĂNG, nên dự đoán ban đầu sai."
+    ],
+    "hints": [
+      "Từ pH 6 → 7 hoạt tính tăng, từ pH 7 → 10 hoạt tính giảm."
+    ],
+    "solution": "<p>(1) và (2) đúng; (3) và (4) sai vì khi pH tăng từ 6 lên 7, hoạt tính tăng (thời gian giảm từ 80 s xuống 60 s). Đáp số: <b>12</b>.</p>"
+  },
+  {
+    "id": "vdc20_q6",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 7)",
+    "stem": "Enzyme cellulase là một protein có khả năng xúc tác cho phản ứng thủy phân cellulose. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân cellulose diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,... Một nhóm học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để xác định pH tối ưu của enzyme cellulase. Kết quả thí nghiệm được ghi lại trong bảng sau:\n| pH | 4 | 5 | 6 | 7 | 8 |\n| Thời gian thủy phân (giây) | 180 | 120 | 90 | 60 | 120 |\nCho các phát biểu sau:\n(1) Theo số liệu thu được, phản ứng thủy phân cellulose ở pH = 7 diễn ra nhanh hơn ở pH = 6.\n(2) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme cellulase cao nhất tại pH = 7.\n(3) pH tối ưu của enzyme cellulase là pH trung tính.\n(4) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme cellulase tăng khi pH tăng từ 4 đến 7.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "1234",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Đọc vội (4) tưởng nói tăng trên toàn khoảng pH — thực ra (4) giới hạn rõ 'từ 4 đến 7'."
+    ],
+    "hints": [
+      "Từ pH 4 đến 7, thời gian giảm liên tục 180 → 120 → 90 → 60 s."
+    ],
+    "solution": "<p>Cả 4 phát biểu (1), (2), (3), (4) đều đúng. Đáp số: <b>1234</b>.</p>"
+  },
+  {
+    "id": "vdc20_q7",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 8)",
+    "stem": "Enzyme pectinase là một protein có khả năng xúc tác cho phản ứng thủy phân pectin. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân pectin diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,... Một nhóm học sinh dự đoán “pH càng giảm thì hoạt tính xúc tác của enzyme pectinase càng tăng”. Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra dự đoán trên. Kết quả thí nghiệm được ghi lại trong bảng sau:\n| pH | 3 | 4 | 5 | 6 | 7 |\n| Thời gian thủy phân (giây) | 40 | 60 | 80 | 100 | 120 |\nCho các phát biểu sau:\n(1) Theo số liệu thu được, phản ứng thủy phân pectin ở pH = 3 diễn ra nhanh hơn ở pH = 4.\n(2) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme pectinase cao nhất tại pH = 3.\n(3) Dự đoán ban đầu của nhóm học sinh là đúng.\n(4) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme pectinase giảm khi pH tăng.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "1234",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Nhầm chiều tăng của thời gian với chiều tăng của hoạt tính."
+    ],
+    "hints": [
+      "Thời gian nhỏ nhất ở pH = 3 (40 s) và tăng đều đến pH = 7 (120 s)."
+    ],
+    "solution": "<p>Cả 4 phát biểu đều đúng ⇒ <b>1234</b>.</p>"
+  },
+  {
+    "id": "vdc20_q8",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 9)",
+    "stem": "Sự phụ thuộc của tốc độ thủy phân tinh bột (r) vào nhiệt độ (T) của phản ứng được xúc tác bởi một loại enzyme amylase (có cấu tạo từ protein) được mô tả như hình bên. Cho các phát biểu sau:\n(1) Ở nhiệt độ cao (khoảng 60°C – 70°C), tốc độ phản ứng giảm do phản ứng tỏa nhiệt nên cân bằng bị chuyển dịch.\n(2) Trong khoảng nhiệt độ nghiên cứu, tốc độ phản ứng tăng khi nhiệt độ tăng do phản ứng được xúc tác bởi enzyme.\n(3) Ở nhiệt độ cao (khoảng 60°C – 70°C), tốc độ phản ứng giảm do cấu trúc của protein trong enzyme bị biến đổi làm giảm khả năng xúc tác.\n(4) Tốc độ phản ứng thủy phân không phụ thuộc vào nhiệt độ do nhiệt độ không ảnh hưởng tới cấu trúc enzyme cấu tạo từ protein chứa các liên kết peptide bền vững.\nLiệt kê phát biểu sai theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "124",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Đọc nhầm yêu cầu liệt kê phát biểu ĐÚNG thay vì phát biểu SAI."
+    ],
+    "hints": [
+      "Chỉ có (3) đúng: nhiệt độ cao làm biến tính protein của enzyme."
+    ],
+    "solution": "<p>Phát biểu (3) đúng; các phát biểu sai là (1), (2), (4) ⇒ <b>124</b>.</p>",
+    "image": "images/vdc20_q8_amylase_temp.webp"
+  },
+  {
+    "id": "vdc20_q9",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 10)",
+    "stem": "Enzyme là một thành phần thiết yếu của các chất giặt rửa cao cấp và việc sử dụng chúng mang lại cho người tiêu dùng những lợi ích rõ rệt. Những lợi ích này bao gồm khả năng làm việc ở nhiệt độ thấp, tiết kiệm nước, đồng thời loại bỏ nhu cầu sử dụng các hoá chất khắc nghiệt, gây tác động tiêu cực đến môi trường. Ngoài ra, enzyme có thể phân huỷ sinh học nên không để lại dư lượng độc hại. Protease là loại enzyme không thể thiếu trong tất cả các loại hoá chất giặt rửa, nhất là trong bột giặt, do protease thích hợp để dễ loại bỏ các vết bẩn do thức ăn, máu và các dịch do cơ thể con người tiết ra. Để khảo sát độ hoạt động của protease theo nhiệt độ, người ta tiến hành thí nghiệm nghiên cứu tốc độ phân huỷ chất bẩn bởi protease. Kết quả cho bởi biểu đồ bên. Cho các phát biểu sau:\n(1) Chất giặt rửa chứa enzyme protease phân hủy chất bẩn tốt hơn nhưng gây ô nhiểm môi trường, để lại dư lượng chất độc hại.\n(2) Chất giặt rửa chứa enzyme protease hoạt động tối ưu ở nhiệt độ 40°C.\n(3) Khi tăng nhiệt độ, tốc độ phân hủy của các vết bẩn trên trong quần, áo sẽ nhanh hơn vì hoạt động của enzyme protease tăng dần.\n(4) Tỉ lệ tốc độ phân hủy của chất bẩn ở nhiêt độ 40°C và 20°C tương ứng là 5: 2.\n(5) Do có tính chọn lọc cao, phải sử dụng ở một nhiệt độ nghiêm ngặt nên người ta đang dần thay thế chất giặt rửa chứa enzyme bằng chất giặt có chứa các chất tẩy rửa mạnh.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "24",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Không kiểm tra tỉ lệ 12,5 / 5,0 = 2,5 = 5: 2 trên trục tung."
+    ],
+    "hints": [
+      "Từ biểu đồ: 20 °C → 5,0; 40 °C → 12,5 (cực đại); 60 °C → 5,6."
+    ],
+    "solution": "<p>(2) Đúng (đỉnh tại 40 °C = 12,5 µmol/phút); (4) Đúng (12,5 / 5,0 = 5: 2). Các ý (1), (3), (5) sai ⇒ <b>24</b>.</p>",
+    "image": "images/vdc20_q9_protease_temp.webp"
+  },
+  {
+    "id": "vdc20_q10",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 11)",
+    "stem": "Omega-3 là một loại acid béo mang lại nhiều lợi ích cho sức khỏe con người như thanh lọc máu, ngăn ngừa sự lão hóa ở não bộ, phát triển thị lực... Có ba loại acid béo omega-3 chính là DHA, EPA và ALA. Có thể bổ sung omega-3 cho cơ thể bằng cách sử dụng dầu cá. Một loại dầu cá có hàm lượng 1000mg/viên, mỗi viên chứa 300mg Omega-3 (180 mg EPA, 120mg DHA). Cho biết EPA và HDA có công thức như sau:\nCho các phát biểu sau:\n(1) EPA, DHA đều có lợi cho sức khỏe tim mạch, ngăn ngừa các bệnh về tim, động mạch vành...\n(2) EPA, DHA đều là acid béo không thiết yếu, cơ thể tự tổng hợp được.\n(3) 1500 lọ dầu cá (loại 90 viên/lọ) chứa 24,3 kg EPA.\n(4) Số liên kết π trong EPA và DHA lần lượt là 5 và 6 Liệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "13",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Quên cộng thêm 1 liên kết π của nhóm –COOH trong EPA (tổng 6 π) và DHA (tổng 7 π) nên tưởng (4) đúng!"
+    ],
+    "hints": [
+      "m(EPA) = 1500 × 90 × 180 mg = 24,3 kg; chú ý nhóm –COOH có thêm 1 liên kết π."
+    ],
+    "solution": "<p>(1) Đúng; (2) Sai (omega-3 là acid béo thiết yếu, cơ thể không tự tổng hợp được); (3) Đúng (1500 × 90 × 180×10<sup>−6</sup> = 24,3 kg); (4) Sai (EPA có 5 + 1 = 6 liên kết π; DHA có 6 + 1 = 7 liên kết π). Đáp số: <b>13</b>.</p>"
+  },
+  {
+    "id": "vdc20_q11",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 12)",
+    "stem": "Pin nhiên liệu cung cấp năng lượng điện và giải phóng nhiệt khi pin hoạt động. Ngoài ra, việc vận hành pin nhiên liệu không phát sinh tiếng ồn và giải phóng nước, không làm ô nhiễm môi trường như nhiên liệu hóa thạch. Nhiều hãng sản xuất xe đã nghiên cứu xe sử dụng năng lượng tái tạo là hydrogen, sử dụng tế bào nhiên liệu để chuyển hóa năng lượng và dùng động cơ điện để vận hành. Anode (–): 2H₂ + 4OH⁻ → 4H₂O + 4e (E°anode = -0,40V) Cathode (+): O₂ + 4e + 2H₂O → 4OH⁻ (E°cathode = 0,83V) Phương trình hóa học của phản ứng xảy ra: 2H₂ + O₂ → 2H₂O\n(1) Sức điện động của pin nhiên liệu trên là 0,43 V.\n(2) Pin nhiên liệu có ưu điểm là không phát thải khí gây ô nhiễm môi trường do chỉ thải ra hơi nước.\n(3) Về phương diện hóa học, pin nhiên liệu có phản ứng tương đương với sự điện phân.\n(4) Pin nhiên liệu có thể bị rò rỉ hydrogen, gây nguy hiểm nếu không được bảo quản đúng cách.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "24",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Tính nhầm E°pin = 0,83 + (−0,40) = 0,43 V thay vì 0,83 − (−0,40) = 1,23 V."
+    ],
+    "hints": [
+      "E°pin = E°cathode − E°anode = 0,83 − (−0,40) = 1,23 V; pin là quá trình ngược với điện phân."
+    ],
+    "solution": "<p>(1) Sai (E°<sub>pin</sub> = 1,23 V); (2) Đúng; (3) Sai (pin điện hóa chuyển hóa năng thành điện năng, ngược với điện phân); (4) Đúng. Đáp số: <b>24</b>.</p>"
+  },
+  {
+    "id": "vdc20_q12",
+    "grade": "11",
+    "chapter": "Hydrocarbon thơm (Arene)",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 14)",
+    "stem": "Cumene (isopropylbenzene) là một arene ở thể lỏng trong điều kiện thường, có mùi dễ chịu. Cumene được sản xuất từ quá trình chưng cất nhựa than đá và các phân đoạn dầu mỏ hoặc bằng cách alkyl hoá benzene với propene, xúc tác là acid. Khoảng 95% cumene được sử dụng làm chất trung gian trong sản xuất phenol và acetone. Các ứng dụng khác như trong sản xuất styrene, α-methylstyrene, acetophenone, chất tẩy rửa; làm chất pha loãng cho sơn; làm dung môi cho chất béo và nhựa; in ấn và sản xuất cao su. Một lượng nhỏ được sử dụng trong pha chế xăng và là thành phần của nhiên liệu hàng không có chỉ số octane cao. Đã có bằng chứng rõ rệt về khả năng gây ung thư của cumene đối với chuột, ở người, cumene thuộc nhóm có thể gây ung thư. Cumene được thải ra từ quá trình đốt cháy không hoàn toàn nhiên liệu hoá thạch từ các phương tiện giao thông, dầu tràn, vận chuyển và phân phối nhiên liệu hoá thạch hoặc bốc hơi từ các trạm xăng. Ngoài ra, các nguồn thải khác từ việc sử dụng cumene làm dung môi, từ các nhà máy dệt và kể cả từ khói thuốc lá,. cũng là một trong những nguyên nhân gây nên bệnh ung thư ở người. Bảng sau đây thống kê một số nguồn sản sinh cumene trong đời sống, sinh hoạt, sản xuất. Nguồn Tỉ lệ phát thải Ghi chú 0,08 kg/tấn cumene Được kiểm soát Sản xuất 0,27 kg/tấn cumene Không được kiểm soát 0,0002-0,0009 g/km Có bộ chuyển đổi xúc tác Xe chạy động cơ xăng 0,002 g/km Không có bộ chuyển đổi xúc tác Máy photocopy 140-220 μg/h Hoạt động liên tục Xét các phát biểu sau:\n(1) Bộ chuyển đổi xúc tác trong động cơ xăng có khả năng giảm thiểu tối đa 90% cumene so với trường hợp không có bộ chuyển đổi xúc tác\n(2) Có 3,285 tấn cumene tối đa phát thải từ 100000 xe ô tô chạy động cơ xăng (có bộ chuyển đổi xúc tác) trong 1 năm (365 ngày)? Giả sử bình quân một ngày mỗi xe ô tô chạy 100km.\n(3) Một cửa hàng có 3 máy photocopy. Bình quân mỗi máy hoạt động liên tục 12 giờ/ngày. Trong một tháng (30 ngày), có 2376 gam cumene tối đa phát thải từ 1000⁰ cửa hàng có quy mô như trên\n(4) Cumene được thải ra từ quá trình đốt cháy không hoàn toàn nhiên liệu hoá thạch từ các phương tiện giao thông, dầu tràn, vận chuyển và phân phối nhiên liệu hoá thạch hoặc bốc hơi từ các trạm xăng. Ngoài ra, các nguồn thải khác từ việc sử dụng cumene làm dung môi, từ các nhà máy dệt và kể cả từ khói thuốc lá,. cũng là một trong những nguyên nhân gây nên bệnh ung thư ở người.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "1234",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Đổi sai đơn vị μg sang gam (1 g = 10^6 μg) hoặc g sang tấn (1 tấn = 10^6 g)."
+    ],
+    "hints": [
+      "(1) (0,002−0,0002)/0,002 = 90%; (2) 10⁵ × 365 × 100 × 0,0009 g = 3,285 tấn; (3) 10⁴ × 3 × 12 × 30 × 220 μg = 2376 g."
+    ],
+    "solution": "<p>(1) Đúng: giảm tối đa (0,002 − 0,0002)/0,002 = 90%.<br>(2) Đúng: 100 000 × 365 × 100 × 0,0009 = 3,285×10<sup>6</sup> g = 3,285 tấn.<br>(3) Đúng: 10 000 × 3 × 12 × 30 × 220×10<sup>−6</sup> = 2 376 g.<br>(4) Đúng. Đáp số: <b>1234</b>.</p>"
+  },
+  {
+    "id": "vdc20_q13",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 15)",
+    "stem": "Người ta có thể thực hiện tổng hợp chất hữu cơ Y từ chất hữu cơ X và ethyl alcohol theo phương trình hóa học sau:\nPhổ MS của Y xuất hiện peak của ion phân tử M⁺ có giá trị m/z bằng 145. Theo các nghiên cứu khoa học thì X có thể giúp giảm nguy cơ rối loạn tâm thần điều trị chứng chán ăn và tăng cường lưu thông máu lên não. Ngoài ra X cũng được cho là có tác dụng tăng cường chức năng gan, mật, giảm khả năng mất ngủ… Một người trưởng thành nặng 70kg thực hiện ăn uống khoa học theo khuyến nghị của một chuyên gia dinh dưỡng. Một ngày người đó chỉ sử dụng 50 gam thịt bò, 50 gam thịt ức gà, 50 gam đậu nành, 50 gam cá ngừ, 100 gam sữa chua trắng, 200 gam rau xanh. Biết rằng, theo chuyên gia dinh dưỡng thì lượng amino acid thiết yếu khuyến nghị hằng ngày cho người trưởng thành được liệt kê trong bảng sau:\nAmino acid mg/1 kg trọng lượng cơ thể mg/70 kg mg/100 kg Histidine 10 700 1000 Isoleucine 20 1400 2000 Leucine 39 2730 3900 Lysine 30 2100 3000 Methionine + Cysteine 10.⁴ + 4.1 (tổng cộng 15) 1050 1500 Phenylalanine + Tyrosine 25 (tổng cộng) 1750 2500 Threonine 15 1050 1500 Tryptophan 4 280 400 Valine 26 1820 2600 và trung bình hàm lượng chất X có trong thực phẩm mà người trưởng thành trên sử dụng là Thực phẩm Hàm lượng X trong 100g thực phẩm Thịt bò 1,4 gam Thịt ức gà 1.2 gam Đậu nành 0,32 gam Cá ngừ 1,3 gam Sữa chua trắng 0,47 gam Rau xanh 0,4 gam Xét các phát biểu sau:\n(1) Cả X và Y đều tác dụng được với acid mạnh và base mạnh vì chúng có tính lưỡng tính.\n(2) X là hợp chất tạp chức chứa đồng thời nhóm amino và carboxyl.\n(3) Người trưởng thành trên sử dụng thực phẩm chưa đủ để cung cấp lượng chất X hàng ngày cho cơ thể.\n(4) X là Lysine (một trong những amino acid thiết yếu mà cơ thể không tự tổng hợp được).\nLiệt kê phát biểu sai theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "134",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Quên rằng ester Y không còn nhóm –COOH nên không còn tính lưỡng tính (chỉ tác dụng với NaOH theo phản ứng thủy phân)."
+    ],
+    "hints": [
+      "M(X) = 145 − 28 = 117 ⇒ X là Valine (C₅H₁₁NO₂). Tổng lượng X nạp vào = 3,38 g = 3380 mg > 1820 mg."
+    ],
+    "solution": "<p>M<sub>X</sub> = M<sub>Y</sub> − 28 = 145 − 28 = 117 ⇒ X là <b>Valine</b> (C<sub>5</sub>H<sub>11</sub>NO<sub>2</sub>), nên (4) sai. Y là ester không có tính lưỡng tính ⇒ (1) sai. Tổng lượng X trong khẩu phần: 0,5×1,4 + 0,5×1,2 + 0,5×0,32 + 0,5×1,3 + 1×0,47 + 2×0,4 = 3,38 g = 3 380 mg &gt; 1 820 mg ⇒ thừa đủ, nên (3) sai. Chỉ (2) đúng. Các phát biểu sai: <b>134</b>.</p>"
+  },
+  {
+    "id": "vdc20_q14",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 16)",
+    "stem": "Enzyme đóng vai trò xúc tác cho nhiều phản ứng, phổ biến trong phản ứng hữu cơ, môi trường hoạt động ở nhiệt độ không cao. Sự khác nhau về năng lượng hoạt hóa của phản ứng có sử dụng và không sử dụng enzyme xúc tác như sau:\nXét các phát biểu sau:\n(1) Đường biểu diễn với năng lượng hoạt hóa thấp hơn Ea(2) đại diện cho phản ứng có sử dụng enzyme làm xúc tác.\n(2) Đường biểu diễn với năng lượng hoạt hóa cao hơn Ea(1) đại diện cho phản ứng không sử dụng enzyme làm xúc tác.\n(3) Sự có mặt của enzyme làm giảm năng lượng hoạt hóa cần thiết để phản ứng xảy ra.\n(4) Trong điều kiện không có enzyme, phản ứng sẽ không thể xảy ra dù có cung cấp đủ năng lượng.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "123",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Tưởng (4) đúng — thực tế không có enzyme phản ứng vẫn xảy ra được nếu cung cấp đủ năng lượng vượt rào Ea(1), chỉ là chậm hơn."
+    ],
+    "hints": [
+      "Enzyme hạ thấp năng lượng hoạt hóa từ Ea(1) xuống Ea(2)."
+    ],
+    "solution": "<p>Các phát biểu (1), (2), (3) đúng; (4) sai vì phản ứng vẫn xảy ra khi đủ năng lượng hoạt hóa E<sub>a</sub>(1). Đáp số: <b>123</b>.</p>",
+    "image": "images/vdc20_q14_ea_enzyme.webp"
+  },
+  {
+    "id": "vdc20_q15",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 17)",
+    "stem": "Sau khi quan sát biểu đồ trên, có các phát biểu sau:\na. Quá trình tập thế dục diễn ra trong khoảng 70 phút. b. Lượng đường huyết giảm khi bắt đầu tập thể dục và xuống mức thấp nhất sau khoảng 20 phút tập. c. Lượng đường huyết tăng lên mức cao nhất sau khi tập thể dục được khoảng 55 phút. d. Sau khi tập thể dục xong, lượng đường huyết có xu hướng giảm. e. Khi tập thể dục, việc sử dụng cơ bắp giúp đốt cháy glucose. Vì vậy lượng đường huyết thường giảm trong giai đoạn đầu và sau khi kết thúc hoạt động. f. Nếu tập luyện diễn ra lâu hoặc với cường độ cao lượng đường trong máu có thể tăng lên. Do cơ thể lúc này sản sinh hormone adrenaline giúp tăng lượng oxygen đến não và các cơ. Adrenaline sẽ làm tăng nồng độ glucose trong máu bằng cách kích thích gan giải phóng glucose, dẫn đến lượng đường huyết tăng lên. Có bao nhiêu phát biểu trong số các phát biểu trên là đúng?",
+    "answer": "6",
+    "tolerance": 0.01,
+    "unit": "phát biểu",
+    "traps": [
+      "Đọc nhầm mốc 40 phút là 'sau khi tập 40 phút' thay vì 'sau khi tập 20 phút' (vì bắt đầu tập ở phút thứ 20)."
+    ],
+    "hints": [
+      "Thời gian tập từ phút 20 đến phút 90 (= 70 phút); thấp nhất ở phút 40 (sau 20' tập); cao nhất ở phút 75 (sau 55' tập)."
+    ],
+    "solution": "<p>Cả <b>6</b> phát biểu (a), (b), (c), (d), (e), (f) đều chính xác theo đồ thị và cơ chế sinh hóa.</p>",
+    "image": "images/vdc20_q15_blood_glucose.webp"
+  },
+  {
+    "id": "vdc20_q16",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 19)",
+    "stem": "<p>Dựa vào giản đồ năng lượng khi proton hóa hai amine (alkylamine R–NH<sub>2</sub> và arylamine C<sub>6</sub>H<sub>5</sub>–NH<sub>2</sub>) như hình bên, cho các phát biểu:<br>(1) Arylamine có mức năng lượng thấp hơn alkylamine.<br>(2) Khi proton hóa, arylamine cần cung cấp năng lượng lớn hơn alkylamine.<br>(3) Tính base của arylamine yếu hơn alkylamine.<br>(4) Quá trình proton hóa hai amine trên là quá trình thu nhiệt.<br>(5) Gốc phenyl hút electron làm giảm mật độ electron trên N, còn gốc alkyl đẩy electron làm tăng mật độ electron trên N.<br>(6) Trên nguyên tử N của amine còn 1 cặp electron chưa liên kết nên có khả năng nhận H<sup>+</sup> (tính base).<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "6",
+    "tolerance": 0.01,
+    "unit": "phát biểu",
+    "traps": [
+      "Nhìn nhầm mũi tên năng lượng — mức năng lượng sản phẩm (ion ammonium) cao hơn chất đầu nên quá trình thu nhiệt."
+    ],
+    "hints": [
+      "Đường dưới (arylamine) thấp hơn và có chênh lệch năng lượng lên trạng thái proton hóa lớn hơn alkylamine."
+    ],
+    "solution": "<p>Cả <b>6</b> phát biểu (1)–(6) đều đúng với giản đồ và lý thuyết cấu tạo amine.</p>",
+    "image": "images/vdc20_q16_amine_energy.webp"
+  },
+  {
+    "id": "vdc20_q17",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 20)",
+    "stem": "<p>Tổng năng lượng (kcal) và lượng chất béo (g) trong một suất thức ăn nhanh cho ở bảng sau (biết 1 g chất béo giải phóng 9 kcal):</p><table><tr><th>Thức ăn nhanh (suất)</th><th>Tổng năng lượng (kcal)</th><th>Chất béo (g)</th></tr><tr><td>Thịt gà chiên rán</td><td>830</td><td>46</td></tr><tr><td>Bánh mì kẹp phô mai</td><td>520</td><td>29</td></tr><tr><td>Bánh mì kẹp hamburger</td><td>254</td><td>7</td></tr><tr><td>Bánh pizza</td><td>560</td><td>18</td></tr><tr><td>Khoai tây chiên</td><td>279</td><td>13</td></tr><tr><td>Xúc xích cỡ lớn</td><td>180</td><td>18</td></tr></table><p>Cho các phát biểu:<br>(1) Một suất thịt gà chiên rán cung cấp nhiều năng lượng nhất.<br>(2) Năng lượng từ chất béo trong bánh mì kẹp hamburger ít nhất.<br>(3) Năng lượng từ chất béo trong khoai tây chiên là 117 kcal.<br>(4) Chất béo đóng góp khoảng 50% năng lượng trong bánh mì kẹp phô mai.<br>(5) Chất béo đóng góp khoảng 29% năng lượng trong pizza.<br>(6) Xúc xích cỡ lớn có tỉ lệ % năng lượng từ chất béo cao nhất.<br>(7) Thịt gà chiên rán, bánh mì kẹp phô mai, khoai tây chiên, xúc xích cỡ lớn giàu chất béo, ăn nhiều dễ gây béo phì.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "7",
+    "tolerance": 0.01,
+    "unit": "phát biểu",
+    "traps": [
+      "Quên nhân số gam chất béo với 9 kcal/g trước khi chia cho tổng năng lượng."
+    ],
+    "hints": [
+      "Phô mai: 29×9/520 = 50,2%; Pizza: 18×9/560 = 28,9%; Xúc xích: 18×9/180 = 90%."
+    ],
+    "solution": "<p>Kiểm tra: (3) 13×9 = 117 kcal; (4) 29×9/520 = 50,2% ≈ 50%; (5) 18×9/560 = 28,9% ≈ 29%; (6) Xúc xích = 90% (cao nhất). Cả <b>7</b> phát biểu đều đúng.</p>"
+  },
+  {
+    "id": "vdc20_q18",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 21)",
+    "stem": "Thực hiện thí nghiệm theo các bước như sau:\nBước 1: Thêm 4 ml benzyl alcohol và 4 ml acetic acid kết tinh và khoảng 2 ml H₂SO₄ đặc vào ống nghiệm khô. Lắc đều.\nBước 2: Đưa ống nghiệm vào nồi nước sôi từ 10⁻¹⁵ phút. Sau đó lấy ra và làm lạnh.\nBước 3: Cho hỗn hợp trong ống nghiệm vào một ống nghiệm lớn hơn chứa 10 ml nước đá lạnh. Cho các phát biểu sau:\n(a) Tại bước 2 xảy ra phản ứng xà phòng hóa. (b) Sau bước 3, hỗn hợp chất lỏng đồng nhất. (c) Có thể thay nước lạnh trong ống nghiệm lớn ở bước 3 bằng dung dịch NaCl bão hòa. (d) Sau bước 3, hỗn hợp chất lỏng thu được có mùi hoa nhài. (e) H₂SO₄ đặc đóng vai trò chất xúc tác và hút nước để chuyển dịch cân bằng. (f) Mặt khác, tiến hành ester hóa 1 mol alcohol benzyl alcohol với 1 mol acetic acid. Sau mỗi lần 2 giờ, lấy hỗn hợp phản ứng để xác định lượng axit còn lại. Kết quả thu được cho ở bảng sau:\n| Thời gian (giờ) | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 |\n| Acid còn lại (mol) | 0,571 | 0,422 | 0,370 | 0,343 | 0,333 | 0,320 | 0,320 | 0,320 |\n Từ bảng trên, kỹ thuật viên kết luận rằng lượng este lớn nhất thu được là 102 gam Số phát biểu đúng là",
+    "answer": "4",
+    "tolerance": 0.01,
+    "unit": "phát biểu",
+    "traps": [
+      "Nhầm khối lượng mol benzyl acetate (CH₃COOCH₂C₆H₅, M = 150)."
+    ],
+    "hints": [
+      "(a) Sai (phản ứng ester hóa); (b) Sai (tách lớp vì ester ít tan); (f) (1 − 0,32) × 150 = 102 g."
+    ],
+    "solution": "<p>Các phát biểu đúng là (c), (d), (e), (f) — với (f): n<sub>ester</sub> = 1 − 0,320 = 0,680 mol ⇒ m = 0,680 × 150 = 102 g. Có <b>4</b> phát biểu đúng.</p>"
+  },
+  {
+    "id": "vdc20_q19",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 22)",
+    "stem": "Thuốc ritalin là chất kích thích hệ thần kinh trung ương được sử dụng phổ biến nhất trong điều trị rối loạn tăng động giảm chú ý và chứng ngủ rũ. Thuốc ritalin chứa muối methylphenidate hydrochloride (có cấu tạo như hình bên). Cho các phát biểu\n(1) Công thức phân tử của methylphenidate hydrochloride là C₁₄H₂₀NO₂Cl\n(2) 1 mol methylphenidate hydrochloride phản ứng tối đa với 1 mol NaOH\n(3) Độ bất bão hòa của methylphenidate hydrochloride là 4\n(4) Mỗi viên thuốc ritalin chứa 10 mg muối methylphenidate hydrochloride. Để sản xuất 1000 hộp thuốc loại 30 viên/hộp thì cần dùng tối thiểu 300 gam methylphenidate hydrochloride. (Làm tròn đến hàng đơn vị) Liệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "14",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Quên nhóm muối amine hydrochloride (–NH₂+Cl−) cũng phản ứng với NaOH cùng với nhóm ester –COOCH₃ (tổng 2 mol NaOH)."
+    ],
+    "hints": [
+      "(2) 1 mol phản ứng tối đa 2 mol NaOH; (3) k = 4 (vòng benzene) + 1 (vòng no) + 1 (C=O) = 6."
+    ],
+    "solution": "<p>(1) Đúng (C<sub>14</sub>H<sub>20</sub>NO<sub>2</sub>Cl); (2) Sai (tác dụng tối đa 2 mol NaOH); (3) Sai (k = 6); (4) Đúng (1000 × 30 × 10 mg = 300 g). Đáp số: <b>14</b>.</p>",
+    "image": "images/vdc20_q19_ritalin.webp"
+  },
+  {
+    "id": "vdc20_q20",
+    "grade": "12",
+    "chapter": "Phức chất & Nguyên tố chuyển tiếp",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 23)",
+    "stem": "Hemoglobin (Hb) là một loại protein chiếm khoảng 35% trọng lượng của hồng cầu. Hb có nhiệm vụ nhận oxygen từ phổi và vận chuyển đi khắp cơ thể. Thành phần cấu tạo nên hemoglobin bao gồm nhân heme và globin:\nNhân heme: Một heme sẽ bao gồm một ion Fe²⁺ ở chính giữa và một vòng porphyrin bao xung quanh. Một phân tử Hb sẽ có chứa bốn nhân heme chiếm 5% trọng lượng hemoglobin. Globin: Được tạo từ các loại amino acid liên kết với nhau bằng các liên kết peptide để tạo thành chuỗi polypeptide. Mỗi nguyên tử trung tâm trong nhân heme chỉ liên kết tối đa với 1 phân tử O₂. Cho các phát biểu sau:\n(1) Dạng hình học của phức chất Fe(II) trong nhân heme là bát diện.\n(2) Mỗi phân tử hemoglobin có thể hấp thụ tối đa bốn phân tử oxygen.\n(3) Trong các nhân heme, nguyên tử trung tâm liên kết với phối tử qua các nguyên tử nitrogen.\n(4) Trong hemoglobin, iron chiếm 5% theo khối lượng.\nLiệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
+    "answer": "123",
+    "tolerance": 0.01,
+    "unit": "",
+    "traps": [
+      "Nhầm 5% là phần trăm của nguyên tố Fe (thực tế 5% là của cả 4 nhân heme; riêng Fe chỉ chiếm khoảng 0,33%)."
+    ],
+    "hints": [
+      "4 nhân heme chiếm 5% khối lượng Hb, không phải riêng sắt."
+    ],
+    "solution": "<p>(1), (2), (3) đúng; (4) sai vì 5% là khối lượng của bốn nhân heme, còn Fe chỉ chiếm khoảng 0,33%. Đáp số: <b>123</b>.</p>",
+    "image": "images/vdc20_q20_hemoglobin.webp"
+  },
+  {
+    "id": "vdc20_q21",
+    "grade": "12",
+    "chapter": "Amine – Amino acid – Protein",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 24)",
+    "stem": "Ở nước ta, nước mắm truyền thống được sản xuất thủ công từ cá cơm theo các giai đoạn chính như:\n- Giai đoạn 1: rửa sạch cá cơm rồi trộn cá với muối ăn theo tỉ lệ nhất định.\n- Giai đoạn 2: ủ hỗn hợp (cá cơm và muối ăn) trong các thùng gỗ, chum, sành từ 6 đến 24 tháng.\n- Giai đoạn 3: thu được nước cốt của mắm (gọi là mắm nhĩ) có hàm lượng đạm rất cao.\n- Giai đoạn 4: lọc mắm nhĩ, pha chế và đóng chai. Trước đây, người ta thường dùng than củi sạch trong quá trình lọc mắm. Cho các phát biểu sau:\n(a) Quá trình làm nước mắm có bản chất là thủy phân protein trong cá cơm thành các amino acid bởi base. (b) Không nhất thiết phải sử dụng muối ăn làm nguyên liệu để sản xuất nước mắm. (c) Hàm lượng đạm trong nước mắm được tính theo hàm lượng nguyên tố oxygen. (d) Than củi sạch có tác dụng hấp phụ các tạp chất, bụi bẩn có trong nước mắm. (e) Chai nước mắm khi sử dụng lâu ngày có thể có tinh thể muối ăn đóng cặn ở đáy chai. (g) Ở giai đoạn 2, thời gian ủ càng lâu thì chất lượng mắm càng cao.\nSố phát biểu đúng là bao nhiêu?",
+    "answer": "2",
+    "tolerance": 0.01,
+    "unit": "phát biểu",
+    "traps": [
+      "Nhầm (a) thủy phân bởi base (thực tế là nhờ enzyme protease trong ruột cá) và (c) độ đạm tính theo N chứ không phải O."
+    ],
+    "hints": [
+      "Chỉ có (d) và (e) đúng; ủ quá lâu mắm bị đen và biến chất."
+    ],
+    "solution": "<p>(a) Sai (nhờ enzyme); (b) Sai (muối ăn kìm hãm vi khuẩn gây thối); (c) Sai (tính theo nitrogen); (d) Đúng; (e) Đúng; (g) Sai (ủ quá thời gian thích hợp làm giảm chất lượng). Có <b>2</b> phát biểu đúng.</p>"
+  },
+  {
+    "id": "vdc20_q22",
+    "grade": "11",
+    "chapter": "Cân bằng trong dung dịch nước",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Đồ thị – Thực tế Phần 1 (Câu 25)",
+    "stem": "Acid trong dịch dạ dày có thành phần chủ yếu là HCl. Khi nồng độ acid trong dịch dạ dày quá cao sẽ dẫn đến tình trạng dư thừa acid, gây ra nhiều bệnh lí. Sữa magiê có dạng huyền phù, chứa thành phần chính là Mg(OH)₂ được sử dụng như một loại thuốc kháng acid trong dạ dày. Nếu dạ dày chứa 200 mL dung dịch HCl có pH = 1,5 thì khối lượng tối thiểu Mg(OH)₂ trong sữa magiê cần dùng để trung hòa toàn bộ lượng HCl này là bao nhiêu (làm tròn kết quả đến chữ số hàng đơn vị) ?",
+    "answer": "183",
+    "tolerance": 1,
+    "unit": "mg",
+    "traps": [
+      "Quên chia 2 khi tính n(Mg(OH)₂) = n(HCl) / 2.",
+      "Quên đổi từ gam sang miligam."
+    ],
+    "hints": [
+      "n(HCl) = 0,2 × 10^(−1,5) mol; n(Mg(OH)₂) = 0,5·n(HCl); M(Mg(OH)₂) = 58."
+    ],
+    "solution": "<p>n<sub>HCl</sub> = 0,2 × 10<sup>−1,5</sup> ≈ 6,3246×10<sup>−3</sup> mol ⇒ n<sub>Mg(OH)<sub>2</sub></sub> = 3,1623×10<sup>−3</sup> mol.</p><p>m<sub>Mg(OH)<sub>2</sub></sub> = 3,1623×10<sup>−3</sup> × 58·1000 = 183,41 mg ≈ <b>183 mg</b>.</p>"
+  }
+]

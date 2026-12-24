@@ -1,0 +1,705 @@
+[
+  {
+    "id": "dn-q01",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Nguyên tử của nguyên tố X có tổng số electron trong các phân lớp p là 8. Vị trí của X trong bảng tuần hoàn là:",
+    "options": [
+      "A. Ô số 12, chu kì 3, nhóm IIA.",
+      "B. Ô số 13, chu kì 3, nhóm IIIA.",
+      "C. Ô số 14, chu kì 3, nhóm IVA.",
+      "D. Ô số 15, chu kì 3, nhóm VA."
+    ],
+    "answer": "C",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Cấu hình electron: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>2</sup> (Z = 14, Si) ⇒ ô 14, chu kì 3, nhóm IVA. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "dn-q02",
+    "grade": "12",
+    "chapter": "Pin điện và Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Cho hai phản ứng: (1) Fe + I₂ —(t°)→ FeI₂; (2) 2FeCl₃ + 2KI → I₂ + 2FeCl₂ + 2KCl. Chiều tăng dần tính oxi hóa của các chất và ion là:",
+    "options": [
+      "A. Fe³⁺, Fe²⁺, I₂.",
+      "B. Fe²⁺, I₂, Fe³⁺.",
+      "C. Fe³⁺, I₂, Fe²⁺.",
+      "D. I₂, Fe²⁺, Fe³⁺."
+    ],
+    "answer": "B",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>(1) chứng tỏ I₂ mạnh hơn Fe²⁺; (2) chứng tỏ Fe³⁺ mạnh hơn I₂. Thứ tự tăng dần: Fe²⁺ < I₂ < Fe³⁺. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dn-q03",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Cho các cân bằng:<br>(1) C(s) + CO₂(g) ⇌ 2CO(g)<br>(2) 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)<br>(3) CO(g) + H₂O(g) ⇌ H₂(g) + CO₂(g)<br>(4) CO(g) + Cl₂(g) ⇌ COCl₂(g)<br>Nếu tăng áp suất của hệ thì có bao nhiêu cân bằng chuyển dịch theo chiều thuận?",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Tăng áp suất làm cân bằng dịch theo chiều giảm số mol khí: gồm (2) (3→ 2) và (4) (2→ 1). Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dn-q04",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Cho các phản ứng có cùng dạng X(g) + Y(g) → Z(g) nghiên cứu ở điều kiện như nhau. Đồ thị năng lượng theo tiến trình phản ứng nào ở hình vẽ mô tả phản ứng xảy ra chậm nhất?",
+    "options": [
+      "A. Đồ thị A.",
+      "B. Đồ thị B.",
+      "C. Đồ thị C.",
+      "D. Đồ thị D."
+    ],
+    "answer": "B",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Đồ thị B có hàng rào năng lượng hoạt hóa Eₐ (khoảng cách từ X+Y đến đỉnh chuyển tiếp) lớn nhất nên phản ứng xảy ra chậm nhất. Chọn <b>B</b>.</p>",
+    "image": "images/hsg_dn_q4.webp"
+  },
+  {
+    "id": "dn-q05",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Để phân biệt but-2-yne với but-1-yne có thể dùng thuốc thử nào sau đây?",
+    "options": [
+      "A. Dung dịch HCl.",
+      "B. Dung dịch AgNO₃ trong NH₃.",
+      "C. Nước bromine.",
+      "D. Dung dịch KMnO₄."
+    ],
+    "answer": "B",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>But-1-yne là alk-1-yne phản ứng với AgNO₃/NH₃ tạo kết tủa vàng nhạt; but-2-yne không phản ứng. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dn-q06",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Ethanal không tham gia phản ứng với:",
+    "options": [
+      "A. nước bromine.",
+      "B. thuốc thử Tollens.",
+      "C. Cu(OH)₂ ở điều kiện thường.",
+      "D. I₂ trong môi trường kiềm."
+    ],
+    "answer": "C",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Aldehyde phản ứng với Cu(OH)₂/OH⁻ khi <b>đun nóng</b> (tạo kết tủa đỏ gạch Cu₂O), không phản ứng ở điều kiện thường. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "dn-q07",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Trong các chất glucose, fructose, saccharose, tinh bột, có bao nhiêu chất tác dụng với thuốc thử Tollens sinh ra Ag?",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Gồm glucose và fructose (2 chất). Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dn-q08",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Glucose không có ứng dụng nào sau đây?",
+    "options": [
+      "A. Nguyên liệu sản xuất chất dẻo PVC.",
+      "B. Tráng gương, tráng ruột phích.",
+      "C. Nguyên liệu sản xuất ethyl alcohol.",
+      "D. Làm thực phẩm dinh dưỡng và thuốc tăng lực."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>PVC được sản xuất bằng trùng hợp vinyl chloride, không đi từ glucose. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dn-q09",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Tơ tằm, sợi bông, len thuộc loại tơ nào sau đây?",
+    "options": [
+      "A. Tơ tự nhiên.",
+      "B. Tơ tổng hợp.",
+      "C. Tơ bán tổng hợp.",
+      "D. Tơ nhân tạo."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Tơ tằm, sợi bông, len đều có nguồn gốc tự nhiên. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dn-q10",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Polymer X là chất rắn trong suốt, cho ánh sáng truyền qua tốt nên dùng chế tạo thủy tinh hữu cơ. Tên gọi của X là:",
+    "options": [
+      "A. poly(methyl methacrylate).",
+      "B. poly(phenol-formaldehyde).",
+      "C. polyethylene.",
+      "D. poly(vinyl chloride)."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Thủy tinh hữu cơ (plexiglas) là poly(methyl methacrylate) (PMMA). Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dn-q11",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Hình vẽ mô tả tính chất vật lí nào của kim loại? (Hình tròn to là ion kim loại, hình tròn nhỏ là electron tự do).",
+    "options": [
+      "A. Tính dẻo.",
+      "B. Tính dẫn điện.",
+      "C. Tính dẫn nhiệt.",
+      "D. Tính ánh kim."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Khi chịu ngoại lực (búa đập), các lớp cation kim loại trượt lên nhau nhưng vẫn được liên kết bởi các electron tự do ⇒ tính dẻo. Chọn <b>A</b>.</p>",
+    "image": "images/hsg_dn_q11.webp"
+  },
+  {
+    "id": "dn-q12",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Một nhà máy luyện kim cần nung chảy một khối đồng (Cu) nặng 64 kg để sản xuất các chi tiết máy. Đồng (Cu) có các thông số sau:\n- Nhiệt dung riêng (nhiệt lượng cần để tăng nhiệt độ của 1 gam Cu lên 1 độ) là 0,385 J·g⁻¹·K⁻¹.\n- Nhiệt nóng chảy (nhiệt lượng cần để làm 1 mol Cu nóng chảy) là 13,05 kJ·mol⁻¹.\n- Nhiệt độ nóng chảy: 1085 °C.\nTổng nhiệt lượng (kJ) cần thiết để nung chảy khối đồng trên khi nhiệt độ ban đầu 25 °C là",
+    "options": [
+      "A. 39168,4 kJ.",
+      "B. 13050 kJ.",
+      "C. 13068,4 kJ.",
+      "D. 26118,4 kJ."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Q = m c Δ T + n Δ H<sub>nc</sub> = (64000× 0,385× (1085-25))/1000 + 64000/64× 13,05 = 26118,4 + 13050 = 39168,4 kJ. Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dn-q13",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Thủy phân tristearin ((C₁₇H₃₅COO)₃C₃H₅) trong dung dịch KOH thu được muối có công thức là:",
+    "options": [
+      "A. C₁₇H₃₃COONa.",
+      "B. C₁₇H₃₅COONa.",
+      "C. C₁₇H₃₃COOK.",
+      "D. C₁₇H₃₅COOK."
+    ],
+    "answer": "D",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Muối tạo thành là potassium stearate C₁₇H₃₅COOK. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "dn-q14",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Chất X là một hợp chất hữu cơ được cho vào bánh kẹo. X có thể là:",
+    "options": [
+      "A. Methanol vì khả năng hòa tan giúp hỗ trợ tiêu hóa.",
+      "B. Oxalic acid vì tạo môi trường acid chống nấm mốc.",
+      "C. Isoamyl acetate vì có mùi chuối chín, được dùng làm hương liệu.",
+      "D. Vinyl acetate vì trùng hợp tạo polymer giúp kết dính."
+    ],
+    "answer": "C",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Isoamyl acetate có mùi chuối chín, an toàn làm hương liệu thực phẩm. Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "dn-q15",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Liên kết glycoside trong saccharose là liên kết nào sau đây?",
+    "options": [
+      "A. Liên kết α-1,4-glycoside.",
+      "B. Liên kết β-1,4-glycoside.",
+      "C. Liên kết β-1,2-glycoside.",
+      "D. Liên kết α-1,2-glycoside."
+    ],
+    "answer": "D",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Saccharose gồm α-glucose liên kết với β-fructose qua liên kết α-1,2-glycoside. Chọn <b>D</b>.</p>"
+  },
+  {
+    "id": "dn-q16",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Cao su buna–N được tổng hợp bằng cách đồng trùng hợp buta-1,3-diene với chất nào sau đây?",
+    "options": [
+      "A. Isoprene.",
+      "B. Aniline.",
+      "C. Acrylonitrile.",
+      "D. Styrene."
+    ],
+    "answer": "C",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Cao su buna-N là sản phẩm đồng trùng hợp buta-1,3-diene với acrylonitrile (CH₂=CH-CN). Chọn <b>C</b>.</p>"
+  },
+  {
+    "id": "dn-q17",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Cellulose không có tính chất nào sau đây?",
+    "options": [
+      "A. Hòa tan Cu(OH)₂ ở nhiệt độ thường.",
+      "B. Tan được trong nước Schweizer.",
+      "C. Phản ứng với HNO₃, H₂SO₄ đặc, t°.",
+      "D. Bị thủy phân trong môi trường acid."
+    ],
+    "answer": "A",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Cellulose không hòa tan Cu(OH)₂ ở điều kiện thường (chỉ tan trong nước Schweizer [Cu(NH₃)₄](OH)₂). Chọn <b>A</b>.</p>"
+  },
+  {
+    "id": "dn-q18",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Trong công nghiệp, người ta dùng bột kẽm đẩy vàng ra khỏi dung dịch phức: 2K[Au(CN)₂](aq) + Zn(s) → K₂[Zn(CN)₄] + 2Au(s). Phương pháp tách kim loại đã áp dụng là:",
+    "options": [
+      "A. Nhiệt luyện.",
+      "B. Thủy luyện.",
+      "C. Điện phân dung dịch.",
+      "D. Điện phân nóng chảy."
+    ],
+    "answer": "B",
+    "hints": [
+      "Đọc kỹ dữ kiện đề bài và kiểm tra từng phát biểu."
+    ],
+    "solution": "<p>Dùng kim loại hoạt động hơn khử ion kim loại yếu hơn trong dung dịch là phương pháp thủy luyện. Chọn <b>B</b>.</p>"
+  },
+  {
+    "id": "dn-tf01",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Đồ thị bên cạnh biểu diễn sự biến thiên pH của dung dịch thu được khi cho từ từ dung dịch X nồng độ 0,20 M vào 50,0 mL dung dịch chất Y (chưa biết nồng độ). Biết rằng X, Y là hai chất không theo thứ tự gồm HCl và NaOH.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong quá trình trên, dung dịch X là HCl, dung dịch Y là NaOH.",
+        "ans": false,
+        "trap": "Ban đầu pH ≈ 1 (acid) và tăng lên ~13 → Y là HCl, X là NaOH."
+      },
+      {
+        "label": "b",
+        "text": "Tại điểm tương đương, X và Y phản ứng vừa đủ nên pH được xác định dựa vào sự phân li của H₂O.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trước điểm tương đương, dung dịch X dư nên pH được xác định bằng nồng độ X không phản ứng.",
+        "ans": false,
+        "trap": "Trước điểm tương đương dung dịch Y (HCl) dư."
+      },
+      {
+        "label": "d",
+        "text": "Khi đã dùng hết 30,0 mL dung dịch X, dung dịch thu được có [OH⁻] < 0,01 M.",
+        "ans": false,
+        "trap": "Điểm tương đương ở 25 mL → ở 30 mL dư 5 mL NaOH 0,2 M trong 80 mL → [OH⁻] = 0,0125 M."
+      }
+    ],
+    "hints": [
+      "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
+    ],
+    "solution": "<p><b>a) Sai</b> (Y là HCl, X là NaOH). <b>b) Đúng</b> (muối NaCl trung tính, pH=7). <b>c) Sai</b> (Y dư). <b>d) Sai:</b> điểm tương đương tại V<sub>X</sub> = 25 mL; tại 30 mL, [OH<sup>-</sup>] = (5× 0,20)/(50 + 30) = 0,0125 M > 0,01 M.</p>",
+    "image": "images/hsg_dn_tf1.webp"
+  },
+  {
+    "id": "dn-tf02",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Sulfuric acid là một trong những hóa chất quan trọng nhất được sử dụng trong công nghiệp; được sản xuất hàng trăm triệu tấn mỗi năm, chiếm nhiều nhất trong ngành công nghiệp hóa chất. Phương pháp sản xuất sulfuric acid phổ biến nhất là phương pháp tiếp xúc, theo đó acid có thể được sản xuất từ quặng pyrite qua ba giai đoạn chính sau:\n- Giai đoạn 1: Sản xuất sulfur dioxide (SO₂).\n4FeS₂(s) + 11O₂(g) —(t°)→ 2Fe₂O₃(s) + 8SO₂(g)\n- Giai đoạn 2: Sản xuất sulfur trioxide (SO₃): Oxi hóa sulfur dioxide bằng oxygen hoặc lượng dư không khí ở nhiệt độ 450 °C – 500 °C, chất xúc tác vanadium(V) oxide (V₂O₅).\n2SO₂(g) + O₂(g) ⇌ 2SO₃(g) (xt V₂O₅, 450–500 °C); ΔᵣH°₂₉₈ = -198,4 kJ\n- Giai đoạn 3: Sản xuất sulfuric acid (H₂SO₄).\n+ Dùng dung dịch H₂SO₄ 98% hấp thụ SO₃, thu được oleum.\nH₂SO₄(aq) + nSO₃(g) → H₂SO₄·nSO₃(l) (oleum)\n+ Sau đó dùng lượng nước thích hợp pha loãng oleum thu được dung dịch H₂SO₄ đặc.\nH₂SO₄·nSO₃(l) + nH₂O(l) → (n + 1)H₂SO₄(aq)",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi pha loãng dung dịch H₂SO₄ đặc, cần cho từ từ nước vào dung dịch acid và khuấy đều.",
+        "ans": false,
+        "trap": "Phải cho từ từ acid vào nước, tuyệt đối không làm ngược lại."
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng chuyển SO₂ thành SO₃ ở giai đoạn (2) là phản ứng thu nhiệt.",
+        "ans": false,
+        "trap": "ΔrH° = -198,4 kJ < 0 là phản ứng tỏa nhiệt."
+      },
+      {
+        "label": "c",
+        "text": "Cách thực hiện hiệu quả nhất ở giai đoạn (3) là phun SO₃(g) từ trên tháp xuống, bơm H₂SO₄(aq) từ dưới lên.",
+        "ans": false,
+        "trap": "Phun lỏng H₂SO₄ đặc từ trên xuống và bơm khí SO₃ từ dưới lên ngược chiều."
+      },
+      {
+        "label": "d",
+        "text": "Cho 100 kg dung dịch H₂SO₄ 98% hấp thụ hoàn toàn 30 kg SO₃ tạo oleum Z. Phần trăm khối lượng SO₃ trong Z là 16% (làm tròn đến hàng đơn vị).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
+    ],
+    "solution": "<p><b>a), b), c) đều sai.</b> <b>d) Đúng:</b> 100 kg H<sub>2</sub>SO<sub>4</sub> 98% chứa 2 kg H<sub>2</sub>O phản ứng với 2/18× 80 = 8,89 kg SO<sub>3</sub> ⇒ m<sub>SO<sub>3</sub> còn</sub> = 21,11 kg ⇒ %SO<sub>3</sub> = 21,11/130× 100% = 16,24% ≈ 16%.</p>"
+  },
+  {
+    "id": "dn-tf03",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Đặc điểm của phản ứng ester hóa là phản ứng diễn ra chậm, thuận nghịch nên cần tác động một số yếu tố để làm tăng tốc độ phản ứng. Một nhóm học sinh dự đoán \"Nhiệt độ càng cao thì hiệu suất phản ứng ester hóa càng cao\". Từ đó học sinh tiến hành thí nghiệm tổng hợp isoamyl acetate với nồng độ isoamylic alcohol và acetic acid không đổi nhưng thay đổi nhiệt độ phản ứng để kiểm tra dự đoán trên như sau:\n- Bước 1: Cho 14,8 mL isoamyl alcohol, 12,6 mL acetic acid và 6,75 mL H₂SO₄ đặc vào bình cầu, lắc đều.\n- Bước 2: Lắp sinh hàn thẳng hồi lưu và đun trên bếp cách thủy có điều chỉnh nhiệt độ ở 140 °C trong 1 giờ. Tắt bếp và để nguội bình phản ứng.\n- Bước 3: Chưng cất hỗn hợp sản phẩm, tách ester bằng phễu chiết, rửa sạch, làm khô bằng CaCl₂ khan.\n- Bước 4: Tiến hành chưng cất lại ester bằng hệ sinh hàn ở khoảng nhiệt độ 140 °C, thu sản phẩm ester và đong thể tích ester thu được bằng ống đong.\nLặp lại thí nghiệm trên, chỉ thay đổi nhiệt độ (°C) trong bước 1 lần lượt là 140; 145; 150; 155; 170; 180. Nhóm học sinh ghi lại thể tích ester thu được với thời gian thí nghiệm tương ứng và kết quả ở bảng sau:\n- Nhiệt độ (°C): 140 | 145 | 150 | 155 | 170 | 180\n- Thể tích ester (mL): 11,3 | 11,7 | 12,0 | 12,2 | 11,7 | 11,4",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở bước 4, thay vì chưng cất có thể kết tinh lại trong methanol ở nhiệt độ thường để tinh chế isoamyl acetate.",
+        "ans": false,
+        "trap": "Isoamyl acetate là chất lỏng ở nhiệt độ thường, không thể kết tinh lại."
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng ester hóa ở 170°C có hiệu suất cao hơn ở 150°C.",
+        "ans": false,
+        "trap": "Ở 170°C thu 11,7 mL < ở 150°C thu 12,0 mL."
+      },
+      {
+        "label": "c",
+        "text": "Ở bước 3 có thể thay CaCl₂ khan bằng dung dịch H₂SO₄ đặc để làm khô ester.",
+        "ans": false,
+        "trap": "H₂SO₄ đặc gây thủy phân/phản ứng phụ với ester."
+      },
+      {
+        "label": "d",
+        "text": "Từ kết quả thí nghiệm kết luận giả thuyết 'Nhiệt độ càng cao hiệu suất ester hóa càng cao' là đúng.",
+        "ans": false,
+        "trap": "Trên 155°C thể tích ester giảm nên giả thuyết sai."
+      }
+    ],
+    "hints": [
+      "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
+    ],
+    "solution": "<p>Cả 4 phát biểu a, b, c, d đều <b>Sai</b> (hiệu suất đạt cực đại ở 155°C rồi giảm dần do phản ứng phụ/bay hơi).</p>"
+  },
+  {
+    "id": "dn-tf04",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Để nghiên cứu sự ăn mòn kim loại, một học sinh chuẩn bị hai thanh nhôm đã làm sạch bề mặt có kích thước, khối lượng như nhau và tiến hành các thí nghiệm như sau:\n- Thí nghiệm 1: Nhúng một thanh nhôm vào dung dịch H₂SO₄ 0,5 M.\n- Thí nghiệm 2: Nhúng thanh nhôm còn lại vào dung dịch H₂SO₄ cùng thanh đồng và nối chúng với nhau bằng dây dẫn.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong TN2 vừa có ăn mòn hóa học vừa có ăn mòn điện hóa; ở TN1 chỉ có ăn mòn điện hóa.",
+        "ans": false,
+        "trap": "TN1 chỉ có ăn mòn hóa học."
+      },
+      {
+        "label": "b",
+        "text": "Ở TN2 có bọt khí thoát ra trên bề mặt thanh đồng, chứng tỏ thanh đồng bị ăn mòn điện hóa.",
+        "ans": false,
+        "trap": "Thanh nhôm (anode) bị ăn mòn điện hóa; thanh đồng là cathode chỉ thoát H₂."
+      },
+      {
+        "label": "c",
+        "text": "Sau một thời gian, khối lượng thanh nhôm ở TN1 lớn hơn khối lượng thanh nhôm ở TN2.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Ở TN1 có bọt khí thoát ra trên bề mặt thanh nhôm, chứng tỏ thanh nhôm bị ăn mòn điện hóa.",
+        "ans": false,
+        "trap": "TN1 là ăn mòn hóa học."
+      }
+    ],
+    "hints": [
+      "Phân tích từng ý a, b, c, d dựa trên bản chất hóa học và số liệu đã cho."
+    ],
+    "solution": "<p><b>a), b), d) đều Sai.</b> <b>c) Đúng:</b> TN2 xảy ra ăn mòn điện hóa nên Al tan nhanh hơn, khối lượng còn lại nhỏ hơn TN1.</p>"
+  },
+  {
+    "id": "dn-sa01",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp - Phức chất",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Một loại quặng bauxite trong tự nhiên có thành phần gồm Al₂O₃, Fe₂O₃, SiO₂ và H₂O. Trước khi sử dụng loại quặng này để sản xuất nhôm, người ta phải tiến hành phân tích thành phần của quặng để đưa ra phương pháp xử lí thích hợp. Quy trình phân tích mẫu quặng trên như sau:\n- Cân 20 gam quặng, nghiền nhỏ cho vào chén platinum nặng 50 gam rồi nung trong lò điện đến khan, cân lại thấy khối lượng chén nặng 67,3 gam.\n- Mặt khác, cân 20 gam quặng rồi hòa tan trong 200 mL dung dịch H₂SO₄ 2 M. Lọc chất rắn không tan đem sấy khô rồi cân lại được 0,76 gam. Phần nước lọc đem pha loãng bằng nước cất để được 500 mL dung dịch X. Lấy 100 mL dung dịch X cho vào bình tam giác, dùng hóa chất vừa đủ để khử hoàn toàn Fe³⁺ về Fe²⁺. Sau khi các phản ứng xảy ra hoàn toàn, nhỏ từ từ dung dịch KMnO₄ 0,05 M vào bình, đến khi trong bình bắt đầu xuất hiện màu tím thì dừng lại, lúc này thể tích dung dịch KMnO₄ đã dùng là 16 mL. Biết rằng, trong môi trường acid, toàn bộ KMnO₄ bị khử thành Mn²⁺.\nThành phần % khối lượng của Al₂O₃ trong mẫu quặng trên là bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần mười).",
+    "answer": "74.7",
+    "tolerance": 0.1,
+    "unit": "%",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>m<sub>H<sub>2</sub>O</sub> = 70 - 67,3 = 2,7 g; m<sub>SiO<sub>2</sub></sub> = 0,76 g.</p><p>Trong 100 mL X: n<sub>Fe<sup>2+</sup></sub> = 5n<sub>KMnO<sub>4</sub></sub> = 5× 0,016× 0,05 = 0,004 mol ⇒ trong 500 mL X có 0,02 mol Fe ⇒ n<sub>Fe<sub>2</sub>O<sub>3</sub></sub> = 0,01 mol ⇒ m<sub>Fe<sub>2</sub>O<sub>3</sub></sub> = 1,6 g.</p><p>m<sub>Al<sub>2</sub>O<sub>3</sub></sub> = 20 - 2,7 - 0,76 - 1,6 = 14,94 g ⇒ % = 74,7%.</p>"
+  },
+  {
+    "id": "dn-sa02",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Xét phản ứng chính trong quá trình luyện gang từ quặng hematite và than cốc (C) như sau:\n3C(s) + 2Fe₂O₃(s) → 4Fe(s) + 3CO₂(g)\nCho biết: ΔᵣS°ₜ = 558,4 J·K⁻¹ và enthalpy tạo thành chuẩn của các chất như sau:\n- Fe₂O₃(s): ΔfH°₂₉₈ = -825,5 kJ·mol⁻¹\n- CO₂(g): ΔfH°₂₉₈ = -393,5 kJ·mol⁻¹\nGiả sử ΔᵣH°ₜ và ΔᵣS°ₜ của phản ứng không phụ thuộc vào nhiệt độ. Giá trị thấp nhất của T (K) để phản ứng trên tự diễn biến là bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+    "answer": "843",
+    "tolerance": 1,
+    "unit": "K",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>Δ<sub>r</sub> H° = 3(-393,5) - 2(-825,5) = +470,5 kJ = 470500 J.</p><p>Phản ứng tự diễn biến khi Δ<sub>r</sub> G° = Δ<sub>r</sub> H° - TΔ<sub>r</sub> S° < 0 ⇒ T > 470500/558,4 = 842,59 K ⇒ T<sub>min</sub> = <b>843</b> K.</p>"
+  },
+  {
+    "id": "dn-sa03",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Cellulose triacetate (CTA, [C₆H₇O₂(OOCCH₃)₃]ₙ) là polymer được sản xuất thương mại lần đầu tiên ở Mỹ vào năm 1954. Polymer này được sử dụng để sản xuất tơ sợi chống nhăn, màng cho màn hình tinh thể lỏng. Một đoạn mạch cellulose triacetate có phân tử khối là 345600 thì chứa bao nhiêu mắt xích?",
+    "answer": "1200",
+    "tolerance": 0,
+    "unit": "mắt xích",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>M<sub>mắt xích</sub> = 288 ⇒ n = 345600/288 = <b>1200</b>.</p>"
+  },
+  {
+    "id": "dn-sa04",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Cho bốn lá kẽm giống nhau vào bốn dung dịch có nồng độ mol và thể tích như nhau (lấy dư), đựng trong bốn ống nghiệm riêng biệt được đánh số thứ tự (1), (2), (3), (4). Giả sử toàn bộ kim loại sinh ra đều bám vào lá kẽm.\nHãy ghép các ống nghiệm chứa dung dịch phù hợp với khối lượng của lá kẽm sau khi phản ứng xảy ra hoàn toàn. (Câu trả lời ghi số thứ tự ống nghiệm ở cột B ứng với thứ tự (a)-(b)-(c)-(d) ở cột A).\nCột A (Khối lượng lá kẽm sau phản ứng): (a) Giảm nhiều hơn; (b) Không thay đổi; (c) Giảm ít hơn; (d) Tăng.\nCột B (Ống nghiệm chứa dung dịch): (1) CuSO₄; (2) AgNO₃; (3) FeCl₂; (4) MgCl₂.",
+    "answer": "3412",
+    "tolerance": 0,
+    "unit": "",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>(a) Giảm nhiều hơn: (3) FeCl₂ (Δ m = 56 - 65 = -9 g/mol). (b) Không đổi: (4) MgCl₂ (không phản ứng). (c) Giảm ít hơn: (1) CuSO₄ (Δ m = 64 - 65 = -1 g/mol). (d) Tăng: (2) AgNO₃ (Δ m = 216 - 65 = +151 g/mol). Đáp số: <b>3412</b>.</p>"
+  },
+  {
+    "id": "dn-sa05",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Trong y học, glucose làm thuốc tăng lực cho người bệnh, dễ hấp thu và cung cấp khá nhiều năng lượng. Dung dịch glucose (dung dịch C₆H₁₂O₆ 5%) có khối lượng riêng 1,02 g/mL, phản ứng oxi hóa 1 mol glucose tạo thành CO₂ và H₂O tỏa ra một nhiệt lượng là 2803 kJ. Năng lượng tối đa sinh ra từ phản ứng oxi hóa hoàn toàn glucose trong một chai chứa 500 mL dung dịch glucose 5% là bao nhiêu kJ? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+    "answer": "397",
+    "tolerance": 1,
+    "unit": "kJ",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>m<sub>glucose</sub> = 500× 1,02× 5% = 25,5 g ⇒ Q = 25,5/180× 2803 = 397,09 ≈ <b>397</b> kJ.</p>"
+  },
+  {
+    "id": "dn-sa06",
+    "grade": "12",
+    "chapter": "Tổng hợp hóa học",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "Quá trình tạo và cung cấp đạm nitrate cho đất từ nước mưa được biểu diễn theo sơ đồ:\nN₂ —(+O₂, 3000 °C)→ NO —(+O₂)→ NO₂ —(+O₂ + H₂O)→ HNO₃ → NO₃⁻\nSố phản ứng oxi hóa – khử trong sơ đồ là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "phản ứng",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>3 phản ứng đầu đều có sự thay đổi số oxi hóa của N (0 → +2 → +4 → +5); bước cuối là sự điện li không đổi số oxi hóa. Đáp số: <b>3</b>.</p>"
+  },
+  {
+    "id": "dn-sa07",
+    "grade": "12",
+    "chapter": "Ester - Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "[Tự luận Câu 2d quy đổi] X là một hydrocarbon (chứa vòng benzene), khi tác dụng với chlorine (chiếu sáng) thu một sản phẩm thế monochloro Y duy nhất. Biết Y có chứa 25,2669% chlorine về khối lượng. Từ X có thể tổng hợp diethyl phthalate (DEP) được dùng làm thuốc điều trị bệnh ghẻ và giảm triệu chứng sưng tấy ở vùng da bị côn trùng cắn, theo sơ đồ: X —(KMnO₄, H₂SO₄)→ Y —(C₂H₅OH, xt, t°)⇌ DEP (C₆H₄(COOC₂H₅)₂). Biết mỗi hộp 10 gam thuốc mỡ chứa 9,5 gam diethyl phthalate. Tính số hộp thuốc mỡ có thể sản xuất được từ 5,3 tấn X, biết hiệu suất của toàn bộ quá trình tổng hợp diethyl phthalate từ X là 60%.",
+    "answer": "701052",
+    "tolerance": 5,
+    "unit": "hộp",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>M<sub>Y</sub> = 35,5/0,252669 = 140,5 ⇒ M<sub>X</sub> = 106\\ (C<sub>8</sub>H<sub>10</sub>), tạo DEP nên X là o-xylene.</p><p>n<sub>X</sub> = 5,3· 10<sup>6</sup>/106 = 50000 mol ⇒ m<sub>DEP</sub> = 50000× 0,6× 222 = 6,66· 10<sup>6</sup> g.</p><p>Số hộp = (6,66· 10<sup>6</sup>)/9,5 = 701052,6 ⇒ <b>701052</b> hộp.</p>"
+  },
+  {
+    "id": "dn-sa08",
+    "grade": "12",
+    "chapter": "Pin điện và Điện phân",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "[Tự luận Câu 4.2a quy đổi] Một trong các phương pháp thông dụng để bảo vệ kim loại khỏi sự ăn mòn đó là phủ lên kim loại cần bảo vệ một lớp kim loại khác bền hơn (phương pháp mạ kim loại). Cho một thanh kim loại hình trụ có bán kính 20 mm và chiều cao 0,5 m cần được phủ lên bề mặt một lớp kim loại nickel có bề dày 200 μm bằng phương pháp điện phân. Bình điện phân được thiết kế cho thí nghiệm này chứa 5,4 kg NiSO₄·7H₂O và 7,2 lít nước với cathode là kim loại cần mạ và anode là điện cực graphite. Cường độ dòng điện là 2,2 A. Biết khối lượng riêng của Ni là 8,9 g/cm³, của nước là 1,0 g/cm³. Xác định nồng độ % của NiSO₄ tại thời điểm ban đầu (làm tròn đến hàng phần trăm).",
+    "answer": "21.5",
+    "tolerance": 0.2,
+    "unit": "%",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>S<sub>tp</sub> = 2π r h + 2π r<sup>2</sup> = 2π(2)(50) + 2π(4) = 653,45 cm<sup>2</sup> ⇒ m<sub>Ni</sub> = 653,45× 0,02× 8,9 = 116,31 g (1,971 mol).</p><p>n<sub>NiSO<sub>4</sub> bđ</sub> = 5400/281 = 19,217 mol; m<sub>dd bđ</sub> = 12600 g (C%<sub>bđ</sub> = 23,6%).</p><p>Phản ứng: NiSO<sub>4</sub> + H<sub>2</sub>O —(đpdd)→ Ni + 1/2O<sub>2</sub> + H<sub>2</sub>SO<sub>4</sub>.</p><p>m<sub>dd sau</sub> = 12600 - 116,31 - 0,5× 1,971× 32 = 12452,15 g ⇒ C%<sub>sau</sub> = ((19,217 - 1,971)× 155)/12452,15× 100% = <b>21,5%</b>.</p>"
+  },
+  {
+    "id": "dn-sa09",
+    "grade": "12",
+    "chapter": "Pin điện và Điện phân",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề HSG Môn Hóa Lớp 12 Tỉnh Đồng Nai 2025-2026",
+    "stem": "[Tự luận Câu 4.2b quy đổi] Một trong các phương pháp thông dụng để bảo vệ kim loại khỏi sự ăn mòn đó là phủ lên kim loại cần bảo vệ một lớp kim loại khác bền hơn (phương pháp mạ kim loại). Cho một thanh kim loại hình trụ có bán kính 20 mm và chiều cao 0,5 m cần được phủ lên bề mặt một lớp kim loại nickel có bề dày 200 μm bằng phương pháp điện phân. Bình điện phân chứa 5,4 kg NiSO₄·7H₂O và 7,2 lít nước với cathode là kim loại cần mạ và anode là điện cực graphite. Cường độ dòng điện là 2,2 A. Biết khối lượng riêng của Ni là 8,9 g/cm³, F = 96500 C/mol. Tính thời gian cần thiết (theo giờ) để kết thúc quá trình điện phân, giả sử hiệu suất của quá trình điện phân là 90% (làm tròn đến hàng phần mười).",
+    "answer": "53.4",
+    "tolerance": 0.5,
+    "unit": "giờ",
+    "hints": [
+      "Kiểm tra đơn vị, hệ số cân bằng và quy tắc làm tròn."
+    ],
+    "traps": [],
+    "solution": "<p>m<sub>Ni</sub> = 116,31 g. Áp dụng định luật Faraday với hiệu suất 90%:</p><p>t = (m· n· F)/(M· I· H) = (116,31× 2× 96500)/(59× 2,2× 0,90) = 192184 s ≈ <b>53,4</b> giờ (nếu lấy Ni = 58,7 thì là 53,7 giờ).</p>"
+  }
+]

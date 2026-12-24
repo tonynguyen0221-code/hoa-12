@@ -1,0 +1,667 @@
+[
+  {
+    "id": "b12-th24-01",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Nước cứng gây nhiều trở ngại cho đời sống thường ngày. Các nguồn nước ngầm hoặc nước ở các ao hồ, sống suối thường có độ cứng cao bởi quá trình hòa tan các ion Ca²⁺, Mg²⁺ có trong thành phần của lớp trầm tích đá vôi. Dựa vào chỉ số tổng nồng độ của các ion Ca²⁺ và Mg²⁺ để phân chia độ cứng thành các cấp độ khác nhau như hình sau:\n(1) Có thể dùng Na₂CO₃ để làm mềm nước có tính cứng toàn phần.\n(2) Nước có tổng nồng độ ion Ca²⁺, Mg²⁺ bằng 150 mg/L thuộc loại nước cứng vừa.\n(3) Nước cứng làm cho xà phòng có ít bọt, giảm tác dụng của xà phòng, gây hư hại cho quần áo.\n(4) Nước tự nhiên có chứa ion Ca²⁺, Mg²⁺, HCO₃⁻ gọi là nước có tính cứng vĩnh cửu.\n(5) Để loại bỏ lớp cặn trong ấm đun nước lâu ngày có thể dùng dung dịch giấm ăn.\n(6) Phương pháp trao đổi ion là một phương pháp chủ yếu để làm mềm nước cứng trong thực tiễn. Một loại nhựa chứa nhóm chức sulfonate (-SO₃⁻) với hàm lượng sulfur bằng 14,4% về khối lượng có khả năng trao đổi với các cation Ca²⁺ và Mg²⁺ theo phương trình dạng: 2CₓHᵧSO₃⁻ + Ca²⁺/Mg²⁺ → (CₓHᵧSO₃)₂Ca/Mg. Với hiệu suất trao đổi ion của nhựa này là 60% thì khi sử dụng 1,0 kg loại nhựa này sẽ xử lí được tối đa 0,9 m³ nước có độ cứng bằng 150 thành nước mềm theo quy chuẩn ở trên.\nSố phát biểu đúng là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [
+      "Chứa HCO₃⁻ là nước có tính cứng tạm thời."
+    ],
+    "solution": "(a), (b), (d) đúng; (c) sai (tính cứng tạm thời) ⇒ 3 phát biểu đúng. Chọn C."
+  },
+  {
+    "id": "b12-th24-02",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Trong quá trình hoạt động của pin Zn - Pb, quá trình xảy ra ở cathode là:",
+    "options": [
+      "A. Pb → Pb²⁺ + 2e.",
+      "B. Zn → Zn²⁺ + 2e.",
+      "C. Zn²⁺ + 2e → Zn.",
+      "D. Pb²⁺ + 2e → Pb."
+    ],
+    "answer": "D",
+    "hints": [
+      "Pb đứng sau Zn nên là cathode (xảy ra sự khử Pb²⁺)."
+    ],
+    "solution": "Tại cathode: Pb²⁺ + 2e → Pb. Chọn D."
+  },
+  {
+    "id": "b12-th24-03",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Eicosapentaenoic acid (EPA) có trong một số loại cá biển và tảo. Công thức của EPA như sau:\nCho các nhận định sau:\n(a) Eicosapentaenoic acid có công thức phân tử là C₂₀H₃₀O₂. (b) Eicosapentaenoic acid thuộc nhóm acid béo omega-3. (c) Eicosapentaenoic acid là một chất béo lỏng. (d) Một phân tử Eicosapentaenoic acid tác dụng tối đa với năm phân tử hydrogen ở điều kiện thích hợp.\nCác nhận định đúng là:",
+    "options": [
+      "A. (b), (c), (d).",
+      "B. (a), (b), (c).",
+      "C. (a), (b), (c), (d).",
+      "D. (a), (b), (d)."
+    ],
+    "answer": "D",
+    "hints": [
+      "EPA là ACID BÉO, không phải chất béo (triglyceride)!"
+    ],
+    "solution": "(a), (b), (d) đúng; (c) sai vì EPA là acid béo, không phải chất béo. Chọn D.",
+    "image": "images/b12_th24_q3.webp"
+  },
+  {
+    "id": "b12-th24-04",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Điện phân dung dịch NaCl bão hòa với điện cực trơ thu được khí nào ở cathode?",
+    "options": [
+      "A. Cl₂.",
+      "B. HCl.",
+      "C. H₂.",
+      "D. O₂."
+    ],
+    "answer": "C",
+    "hints": [
+      "Tại cathode, nước bị khử tạo H₂ và OH⁻."
+    ],
+    "solution": "2H₂O + 2e → H₂↑ + 2OH⁻. Chọn C."
+  },
+  {
+    "id": "b12-th24-05",
+    "grade": "12",
+    "chapter": "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Phức chất trisoxalatoferrate(III) [Fe(C₂O₄)₃]³⁻ có công thức cấu tạo như hình bên. Số lượng phối tử trong phức chất trên là:",
+    "options": [
+      "A. 3.",
+      "B. 6.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": "A",
+    "hints": [
+      "Phân biệt số lượng phối tử (3 ion oxalate C₂O₄²⁻) với số phối trí (6)."
+    ],
+    "solution": "Có 3 phối tử oxalate (C₂O₄²⁻) (mỗi phối tử 2 càng). Chọn A.",
+    "image": "images/b12_th24_q5.webp"
+  },
+  {
+    "id": "b12-th24-06",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Trong công nghiệp, nguyên liệu thường dùng để sản xuất phân lân là quặng apatite. Thành phần chính của quặng apatite là:",
+    "options": [
+      "A. Ca₃(PO₄)₂.",
+      "B. CaCO₃.",
+      "C. Ca(H₂PO₄)₂.",
+      "D. CaSO₄."
+    ],
+    "answer": "A",
+    "hints": [
+      "Quặng apatite và phosphorite đều có thành phần chính là Ca₃(PO₄)₂."
+    ],
+    "solution": "Thành phần chính của quặng apatite là Ca₃(PO₄)₂. Chọn A."
+  },
+  {
+    "id": "b12-th24-07",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Công thức cấu tạo thu gọn của ethyl propionate là:",
+    "options": [
+      "A. C₂H₅COOC₂H₅.",
+      "B. C₃H₇COOC₂H₅.",
+      "C. CH₃COOCH₃.",
+      "D. CH₃COOC₂H₅."
+    ],
+    "answer": "A",
+    "hints": [
+      "Propionate (C₂H₅COO⁻) + ethyl (-C₂H₅)."
+    ],
+    "solution": "Ethyl propionate là C₂H₅COOC₂H₅. Chọn A."
+  },
+  {
+    "id": "b12-th24-08",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Bơ thực vật là loại bơ nhân tạo, được chế biến từ dầu thực vật bằng cách chuyển hóa chất béo lỏng thành chất béo rắn. Để chuyển hóa dầu thực vật thành bơ thực vật người ta thực hiện quá trình:",
+    "options": [
+      "A. cô cạn dầu thực vật ở nhiệt độ cao.",
+      "B. làm lạnh nhanh dầu thực vật.",
+      "C. hydrogen hóa dầu thực vật.",
+      "D. xà phòng hóa dầu thực vật."
+    ],
+    "answer": "C",
+    "hints": [
+      "Hydrogen hóa chuyển gốc acid béo không no thành no."
+    ],
+    "solution": "Hydrogen hóa dầu thực vật. Chọn C."
+  },
+  {
+    "id": "b12-th24-09",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Gold (Au) tồn tại trong tự nhiên ở dạng đơn chất. Tuy nhiên, hàm lượng Au trong quặng hoặc trong đất thường rất thấp, vì vậy rất khó tách Au bằng phương pháp cơ học. Trong công nghiệp, người ta tách Au từ quặng theo sơ đồ sau:\nPhương pháp điều chế kim loại nào đã được sử dụng trong quá trình sản xuất Au theo sơ đồ trên?",
+    "options": [
+      "A. Điện phân dung dịch.",
+      "B. Điện phân nóng chảy.",
+      "C. Nhiệt luyện.",
+      "D. Thủy luyện."
+    ],
+    "answer": "D",
+    "hints": [
+      "Hòa tan quặng thành dung dịch phức rồi dùng kim loại mạnh hơn (Zn) đẩy ra là phương pháp thủy luyện."
+    ],
+    "solution": "Đây là phương pháp thủy luyện. Chọn D."
+  },
+  {
+    "id": "b12-th24-10",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Có thể dùng dao hoặc kéo cắt kim loại nhóm IA dễ dàng là do:",
+    "options": [
+      "A. dễ bị oxi hóa trong không khí.",
+      "B. thế điện cực chuẩn nhỏ.",
+      "C. nhiệt độ nóng chảy thấp.",
+      "D. lực liên kết kim loại trong tinh thể yếu."
+    ],
+    "answer": "D",
+    "hints": [
+      "Độ cứng thấp do bán kính nguyên tử lớn, mật độ electron tự do nhỏ nên liên kết kim loại yếu."
+    ],
+    "solution": "Lực liên kết kim loại trong tinh thể kim loại kiềm yếu. Chọn D."
+  },
+  {
+    "id": "b12-th24-11",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Thêm chromium vào thép để tăng cường tính chất nào sau đây?",
+    "options": [
+      "A. Tính dễ dát mỏng.",
+      "B. Chống ăn mòn.",
+      "C. Tính dẻo.",
+      "D. Tính dẫn điện."
+    ],
+    "answer": "B",
+    "hints": [
+      "Thép không gỉ (inox) chứa Cr, Ni chống ăn mòn rất tốt."
+    ],
+    "solution": "Chromium giúp tăng khả năng chống ăn mòn (tạo màng oxide bảo vệ). Chọn B."
+  },
+  {
+    "id": "b12-th24-12",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Cho một số hiện tượng sau:\n(a) Nhỏ nitric acid vào lỏng trắng trứng thấy xuất hiện kết tủa vàng. (b) Luộc chín trứng gà. (c) Mỡ lợn bị đóng rắn khi làm lạnh (d) Khi nấu canh cua thấy có chất rắn (gạch cua) nổi lên. Số hiện tượng có sự đông tụ protein là",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 1.",
+      "D. 2."
+    ],
+    "answer": "A",
+    "hints": [
+      "(a) đông tụ bởi acid + phản ứng màu với HNO₃; (b) đông tụ bởi nhiệt; (d) đông tụ bởi nhiệt; (c) là sự đông đặc chất béo."
+    ],
+    "solution": "(a), (b), (d) đều có sự đông tụ protein ⇒ 3 hiện tượng. Chọn A."
+  },
+  {
+    "id": "b12-th24-13",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Dựa vào hình 6 kí hiệu nhựa tái chế, polymer có kí hiệu số 3 (PVC) được điều chế từ phản ứng trùng hợp monomer nào?",
+    "options": [
+      "A. CH₂=CH₂.",
+      "B. CH₂=CH-Cl.",
+      "C. CH₂=CH-C₆H₅.",
+      "D. CH₂=CH-CH₃."
+    ],
+    "answer": "B",
+    "hints": [
+      "Số 3 là PVC (poly(vinyl chloride))."
+    ],
+    "solution": "Trùng hợp CH₂=CH-Cl tạo PVC. Chọn B.",
+    "image": "images/b12_th24_q13.webp"
+  },
+  {
+    "id": "b12-th24-14",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Khi đun nóng ester X (có công thức cấu tạo thu gọn CH3COOR, là ester của acetic acid với alcohol no, đơn chức, mạch hở ROH) trong dung dịch NaOH, phản ứng hoá học xảy ra như sau:\nCH3COOR + NaOH → CH₃COONa + ROH (*) Cơ chế của phản ứng xảy ra như sau:\nNhận định nào sau đây không đúng?",
+    "options": [
+      "A. Phản ứng (*) thuộc loại phản ứng xà phòng hóa.",
+      "B. Giai đoạn (1) có sự hình thành liên kết π.",
+      "C. Trong phân tử ROH chỉ có liên kết σ.",
+      "D. Trong giai đoạn (1) có sự phân cắt liên kết π."
+    ],
+    "answer": "B",
+    "hints": [
+      "Ở giai đoạn (1), OH⁻ tấn công vào C=O làm PHÂN CẮT liên kết π C=O tạo chất trung gian tứ diện (không phải hình thành liên kết π)."
+    ],
+    "solution": "Giai đoạn (1) phân cắt liên kết π C=O (giai đoạn 2 mới tái tạo liên kết π C=O) ⇒ B sai. Chọn B.",
+    "image": "images/b12_th24_q14.webp"
+  },
+  {
+    "id": "b12-th24-15",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Tên bán hệ thống của amino acid H₂N-CH(CH₃)-COOH là:",
+    "options": [
+      "A. alanine.",
+      "B. α-aminopropionic acid.",
+      "C. β-aminopropionic acid.",
+      "D. aminoacetic acid."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tên bán hệ thống dùng chữ cái Hy Lạp α, β + tên thông thường của acid."
+    ],
+    "solution": "Tên bán hệ thống của alanine là α-aminopropionic acid. Chọn B."
+  },
+  {
+    "id": "b12-th24-16",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Công thức phân tử của saccharose là:",
+    "options": [
+      "A. C₁₂H₂₂O₁₁.",
+      "B. (C₆H₁₀O₅)ₙ.",
+      "C. C₆H₁₂O₆.",
+      "D. C₃H₆O₃."
+    ],
+    "answer": "A",
+    "hints": [
+      "Saccharose là disaccharide C₁₂H₂₂O₁₁."
+    ],
+    "solution": "Saccharose có CTPT C₁₂H₂₂O₁₁. Chọn A."
+  },
+  {
+    "id": "b12-th24-17",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "“Chưng cất là phương pháp tách và tinh chế chất lỏng dựa trên sự khác nhau về ... của các chất trong hỗn hợp ở áp suất nhất định”.",
+    "options": [
+      "A. nhiệt độ sôi.",
+      "B. khối lượng riêng.",
+      "C. độ tan.",
+      "D. nhiệt độ nóng chảy."
+    ],
+    "answer": "A",
+    "hints": [
+      "Chưng cất dựa vào sự chênh lệch nhiệt độ sôi."
+    ],
+    "solution": "Nhiệt độ sôi. Chọn A."
+  },
+  {
+    "id": "b12-th24-18",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Mức độ phản ứng với nước của các kim loại từ Li, Na, K biến đổi như thế nào?",
+    "options": [
+      "A. Giảm dần.",
+      "B. Không đổi.",
+      "C. Tăng dần.",
+      "D. Không theo quy luật."
+    ],
+    "answer": "C",
+    "hints": [
+      "Đi từ trên xuống dưới nhóm IA, tính khử tăng dần nên phản ứng với nước càng mãnh liệt."
+    ],
+    "solution": "Mức độ phản ứng với nước tăng dần từ Li đến K. Chọn C."
+  },
+  {
+    "id": "b12-th24-19",
+    "grade": "12",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Trong công nghiệp, sodium hydrogencarbonate (baking soda) và sodium carbonate (soda) được sản xuất bằng phương pháp Solvay theo sơ đồ sau:\nTrong quá trình Solvay xảy ra các phương trình hoá học sau:\n(1) CaCO₃ (s) —(t°)→ CaO (s) + CO₂ (g)\n(2) NaCl (aq) + NH₃ (aq) + CO₂ (aq) + H₂O (l) ⇌ NaHCO₃ (s) + NH₄Cl (aq)\n(3) 2NaHCO₃ (s) —(t°)→ Na₂CO₃ (s) + CO₂ (g) + H₂O (g)\n(4) 2NH₄Cl (aq) + CaO (s) → 2NH₃ (g) + CaCl₂ (aq) + H₂O (l) Cho các phát biểu về quy trình sản xuất bằng phương pháp Solvay:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nguyên liệu của quá trình sản xuất là CaCO₃, NaCl, H₂O, NH₃.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Do NaHCO₃ ít tan hơn các chất khác trong dung dịch nên được tách ra bằng phương pháp kết tinh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Ngoài sản phẩm NaHCO₃, Na₂CO₃ thì chất thải ra khỏi quy trình sản xuất là CaCl₂.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Do NH₃ chuyển hóa thành NH₄Cl nên một lượng lớn NH₃ bị tiêu tốn trong quá trình sản xuất.",
+        "ans": false,
+        "trap": "NH₃ được tái sinh tuần hoàn nhờ phản ứng (4) giữa NH₄Cl và CaO nên hầu như không bị tiêu tốn."
+      }
+    ],
+    "hints": [
+      "Phương pháp Solvay tái sử dụng cả NH₃ và một phần CO₂ theo chu trình khép kín."
+    ],
+    "solution": "• a), b), c) Đúng.\n• d) Sai: NH₃ được thu hồi tuần hoàn ở phản ứng (4).",
+    "image": "images/b12_th24_tf1.webp"
+  },
+  {
+    "id": "b12-th24-20",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Học sinh A tìm hiểu quá trình làm giấm ăn từ dung dịch ethyl alcohol loãng với giả thiết “khi nhiệt độ tăng thì tốc độ lên men giấm càng nhanh”. Để kiểm tra giả thiết này, học sinh A đã tiến hành thí nghiệm như sau:\n- Chuẩn bị: 1 lít rượu vang trắng (nồng độ ethyl alcohol khoảng 10°), 1 ly giấm nuôi, 5 cốc thủy tinh chia vạch loại 200 mL.\n- Cách làm: Lấy 200 mL rượu vang trắng vào cốc thứ nhất (mẫu trắng). Cho giấm nuôi vào lượng rượu còn lại, rồi cho vào 4 cốc thủy tinh đến vạch định mức, đậy nắp bằng tấm bìa giấy. Bảo quản các cốc trong điều kiện ít chiếu sáng ở các nhiệt độ: 0°C (mẫu 1); 10°C (mẫu 2); 30°C (mẫu 3); 50°C (mẫu 4). Sau 1 tháng, lấy các mẫu đem lọc sạch, để ổn định ở nhiệt độ môi trường thì thấy thể tích dung dịch trong các mẫu hầu như không thay đổi. Lần lượt lấy 5 mL các mẫu: mẫu trắng và các mẫu 1; 2; 3; 4 rồi pha loãng thành 100 mL và tiến hành chuẩn độ bằng dung dịch NaOH 0,1 M với chỉ thị phenolpthalein. Kết quả thu được như bảng sau:\n| Mẫu | Mẫu trắng | Mẫu 1 | Mẫu 2 | Mẫu 3 | Mẫu 4 |\n| V NaOH 0,1M (mL) | 4,8 | 5,2 | 7,4 | 25,2 | 8,6 |\n Biết trong các mẫu chỉ chứa C₂H₅OH, CH₃COOH và H₂O",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong thí nghiệm trên, nhiệt độ tối ưu cho quá trình lên men giấm là 30°C.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Trong rượu vang trắng đã có một lượng CH₃COOH.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Từ kết quả thí nghiệm, kết luận giả thuyết 'nhiệt độ càng tăng tốc độ lên men càng nhanh' là đúng.",
+        "ans": false,
+        "trap": "Ở 50°C lượng acid giảm mạnh (8,6 mL < 25,2 mL) do enzyme/vi khuẩn giấm bị ức chế ở nhiệt độ cao."
+      },
+      {
+        "label": "d",
+        "text": "Lượng CH₃COOH được tạo thành nhiều nhất trong một mẫu (200 mL) là 4,896 gam.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Trừ đi lượng acid có sẵn ở mẫu trắng (25,2 - 4,8 = 20,4 mL cho 5 mL mẫu) rồi nhân 40 cho 200 mL!"
+    ],
+    "solution": "• a) Đúng (mẫu 3 ở 30°C tạo nhiều acid nhất).\n• b) Đúng (mẫu trắng tốn 4,8 mL NaOH).\n• c) Sai (ở 50°C hiệu suất giảm mạnh).\n• d) Đúng: n(CH₃COOH tạo thêm trong 200 mL) = (200/5) × (25,2 - 4,8)×10⁻³ × 0,1 = 0,0816 mol ⇒ m = 0,0816 × 60 = 4,896 gam."
+  },
+  {
+    "id": "b12-th24-21",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Glutamine và glutamic acid là những amino acid không thiết yếu. Tuy nhiên chúng được sử dụng bởi hầu hết các sinh vật sống trong quá trình sinh tổng hợp ra protein. Trong máu ở người, glutamine là amino acid tự do có hàm lượng cao nhất. Về cấu tao, từ phân tử glutamic acid, thay thế nhóm chức carboxyl (ở phía xa nhóm -NH₂) bởi nhóm chức amide (-CONH₂) ta được glutamine.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Công thức phân tử của glutamine là C₅H₁₀O₃N₂.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Glutamine có số loại nhóm chức nhiều hơn số loại nhóm chức của glutamic acid.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Tại pH bất kỳ, trong điện trường, glutamine và glutamic acid sẽ di chuyển về 2 điện cực khác nhau.",
+        "ans": false,
+        "trap": "Ở pH rất thấp (như pH = 1) cả hai đều là cation nên cùng về cực âm; ở pH rất cao (pH = 12) cả hai đều là anion nên cùng về cực dương."
+      },
+      {
+        "label": "d",
+        "text": "Glutamine và glutamic acid đều thuộc loại α-amino acid.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "hints": [
+      "Glutamine H₂N-CO-CH₂-CH₂-CH(NH₂)-COOH có 3 loại nhóm chức (-NH₂, -COOH, -CONH₂) so với 2 loại ở glutamic acid."
+    ],
+    "solution": "• a) Đúng: C₅H₁₀N₂O₃.\n• b) Đúng (3 loại nhóm chức > 2 loại).\n• c) Sai: ở pH quá thấp hoặc quá cao cả hai cùng di chuyển về một cực.\n• d) Đúng."
+  },
+  {
+    "id": "b12-th24-22",
+    "grade": "12",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Một nhóm học sinh nghiên cứu sự ăn mòn kim loại của một sợi nhôm với giả thuyết: “trong cùng điều kiện, tốc độ ăn mòn điện hóa nhanh hơn tốc độ ăn mòn hóa học”. Để kiểm tra giả thuyết của mình, nhóm học sinh trên đã chuẩn bị 2 sợi nhôm (loại làm lõi dây điện đơn) đã làm sạch bề mặt, có kích thước, khối lượng như nhau và tiến hành các thì nghiệm như sau:\n- Thí nghiệm 1: Nhúng một sợi nhôm vào dung dịch H₂SO₄ 0,5M (hình 1).\n- Thí nghiệm 2: Nhúng sợi nhôm còn lại vào dung dịch H₂SO₄ 0,5M cùng với một sợi đồng và nối chúng lại qua vôn kế (hình 2).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở TN2 có bọt khí thoát ra trên sợi đồng, chứng tỏ sợi đồng bị ăn mòn hóa học.",
+        "ans": false,
+        "trap": "Sợi Cu là cathode (nơi khử H⁺ thành H₂), Cu không bị ăn mòn."
+      },
+      {
+        "label": "b",
+        "text": "Bọt khí thoát trên sợi nhôm ở TN1 nhanh hơn trên sợi nhôm ở TN2, chứng tỏ giả thuyết sai.",
+        "ans": false,
+        "trap": "Ở TN2 khí H₂ chuyển sang thoát mạnh ở cực Cu, còn Al tan nhanh hơn ở TN1."
+      },
+      {
+        "label": "c",
+        "text": "Sau 3 phút, khối lượng sợi nhôm ở TN1 lớn hơn sợi nhôm ở TN2, chứng tỏ giả thuyết đúng.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Vôn kế luôn chỉ giá trị cố định là 2,016 V.",
+        "ans": false,
+        "trap": "Không có Cu²⁺ 1 M và nồng độ H⁺ giảm dần theo thời gian nên suất điện động không cố định ở 2,016 V."
+      }
+    ],
+    "hints": [
+      "Trong TN2, Al là anode (bị ăn mòn nhanh hơn) và Cu là cathode (thoát H₂, không bị ăn mòn)."
+    ],
+    "solution": "• a) Sai (Cu không bị ăn mòn).\n• b) Sai (vì H₂ chủ yếu thoát ở cực Cu).\n• c) Đúng (Al ở TN2 tan nhiều hơn nên khối lượng còn lại nhỏ hơn).\n• d) Sai (pin là Al - H⁺ không chuẩn và nồng độ thay đổi liên tục).",
+    "image": "images/b12_th24_tf4.webp"
+  },
+  {
+    "id": "b12-th24-23",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Ở điều kiện thường, hợp chất hữu cơ X tồn tại ở trạng thái lỏng. Khi phân tích thành phần nguyên tố của hợp chất hữu cơ X thu được kết quả %C; %H;, %O (theo khối lượng) lần lượt là 60,00%; 13,33%; 26,67%. Cho các nhận định sau về X:\n(1) Công thức phân tử của X là C₃H₈O.\n(2) X là alcohol.\n(3) X có phản ứng iodoform.\n(4) Giữa các phân tử X có liên kết hydrogen. Hãy sắp xếp các nhận định đúng theo thứ tự tăng dần.",
+    "answer": "124",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "C₃H₈O có 3 đồng phân: CH₃OC₂H₅ (khí, t°s = 7,4°C), propan-1-ol (lỏng) và propan-2-ol (lỏng). Vì X ở thể lỏng nên chắc chắn là alcohol (propan-1-ol hoặc propan-2-ol), nhưng chưa chắc có phản ứng iodoform (propan-1-ol không có)!"
+    ],
+    "hints": [
+      "Tìm CTĐGN C₃H₈O ⇒ CTPT C₃H₈O. Loại ether vì ở thể khí ở điều kiện thường."
+    ],
+    "solution": "C: H: O = 60/12: 13,33/1: 26,67/16 = 3: 8: 1 ⇒ C₃H₈O.\nDo X lỏng ở đk thường nên loại CH₃OC₂H₅ (t°s = 7,4°C, khí) ⇒ X chắc chắn là alcohol (propan-1-ol hoặc propan-2-ol) ⇒ (1), (2), (4) chắc chắn đúng; (3) không chắc đúng vì có thể là propan-1-ol. Đáp số: 124."
+  },
+  {
+    "id": "b12-th24-24",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Trong công nghiệp, sản xuất nước Javel xảy ra qua hai giai đoạn chính sau:\n- Giai đoạn 1: điện phân dung dịch NaCl bão hòa không có màng ngăn điện cực:\n2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + H₂(g) + Cl₂(g)\n- Giai đoạn 2: khí Cl₂ phản ứng với dung dịch NaOH tạo ra nước Javel:\nCl₂(g) + 2NaOH(aq) → NaCl(aq) + NaClO(aq) + H₂O(l) Một loại nước Javel (có khối lượng riêng 1,15 g/cm³) được bán trên thị trường với chai dung tích 1,0 L có nồng độ NaClO, NaCl và NaOH lần lượt là 10%; 8% và 0,8%. Để sản xuất 1000 chai nước Javel ở trên cần bao nhiêu kg dung dịch NaCl 18,5% (làm tròn kết đến hàng đơn vị)? Trang 4",
+    "answer": "1058",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Dùng bảo toàn nguyên tố Na: toàn bộ Na trong NaClO, NaCl và NaOH đều đi từ NaCl ban đầu!"
+    ],
+    "hints": [
+      "m(1000 chai) = 1150 kg ⇒ n(NaCl ban đầu) = n(NaClO) + n(NaCl dư) + n(NaOH dư)."
+    ],
+    "solution": "m(1000 chai) = 1000 × 1,0 × 1,15 = 1150 kg.\nTheo bảo toàn Na: n(NaCl ban đầu) = 1150×0,10/⁷⁴,5 + 1150×0,08/58,5 + 1150×0,008/40 = 1,5436 + 1,5726 + 0,2300 = 3,3463 kmol.\nm(dd NaCl 18,5%) = 3,3463 × 58,5 / 0,185 = 1058,15 ≈ 1058 kg."
+  },
+  {
+    "id": "b12-th24-25",
+    "grade": "12",
+    "chapter": "Chương 1: Ester - Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calculation",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "DEP (diethyl phthalatate) được dùng làm thuốc điều trị bệnh ghẻ và giảm triệu chứng sưng tấy ở vùng da bị côn trùng cắn. Có thể điều chế DEP từ o-xylene qua 2 giai đoạn (hiệu suất lần lượt là 75% và 80%) được mô tả như sau:\nMột loại thuốc DEP thành phẩm trên thị trường có hàm lượng diethyl phthalatate là 95% (về khối lượng). Biết mỗi lọ thuốc có chứa 10 gam gồm diethyl phthalatate và tá dược. Hãy tính số lọ thuốc loại này sản xuất được từ 20 kg o-xylene? (làm tròn đến hàng đơn vị).",
+    "answer": "2645",
+    "tolerance": 1,
+    "unit": "lọ",
+    "traps": [
+      "Tính khối lượng DEP tạo thành, chia 0,95 ra khối lượng thuốc thành phẩm rồi chia 10 g."
+    ],
+    "hints": [
+      "m(DEP) = (20000 / 106) × 222 × 0,75 × 0,80."
+    ],
+    "solution": "m(DEP) = (20000 / 106) × 222 × 0,75 × 0,80 = 25132,08 g.\nSố lọ = (25132,08 / 0,95) / 10 = 2645,48 ≈ 2645 lọ.",
+    "image": "images/b12_th24_sa3.webp"
+  },
+  {
+    "id": "b12-th24-26",
+    "grade": "12",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Cho thế điện cực chuẩn của các cặp oxi hoá - khử như bảng sau:\n| Cặp oxi hóa – khử | Cu²⁺/Cu | Ni²⁺/Ni | Zn²⁺/Zn | Fe²⁺/Fe | Mg²⁺/Mg | Fe³⁺/Fe²⁺ | Ag⁺/Ag |\n| E° (V) | 0,340 | –0,26 | –0,762 | –0,440 | –2,356 | 0,771 | 0,799 |\n Trong số các kim loại: Fe, Ni, Cu, Mg, Ag và Zn, ở điều kiện chuẩn có bao nhiêu kim loại tác dụng được với dung dịch Fe(NO₃)₃?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Mọi kim loại có E° < E°(Fe³⁺/Fe²⁺) = +0,771 V đều phản ứng với Fe³⁺ (kể cả Cu!)."
+    ],
+    "hints": [
+      "So sánh E° của 6 kim loại với +0,771 V."
+    ],
+    "solution": "Các kim loại đứng trước cặp Fe³⁺/Fe²⁺ (+0,771 V) gồm: Fe, Ni, Cu, Mg, Zn (5 kim loại). Chỉ Ag (+0,799 V) không phản ứng. Đáp số: 5."
+  },
+  {
+    "id": "b12-th24-27",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Cho các hydrocarbon: ethylene, buta-1,3-diene, propyne, methane, styrene, propene. Có bao nhiêu chất có thể trùng hợp tạo polymer?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Propyne có liên kết ba C≡C vẫn có thể trùng hợp tạo polymer (polypropyne); chỉ methane no không trùng hợp."
+    ],
+    "hints": [
+      "Các hydrocarbon không no (alkene, alkadiene, alkyne, styrene) đều có thể trùng hợp."
+    ],
+    "solution": "Có 5 chất trùng hợp được: ethylene, buta-1,3-diene, propyne, styrene, propene (chỉ trừ methane). Đáp số: 5."
+  },
+  {
+    "id": "b12-th24-28",
+    "grade": "12",
+    "chapter": "Tổng hợp hữu cơ",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calculation",
+    "source": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+    "stem": "Một nhà máy nhiệt điện khí có sản lượng điện 10⁶ kWh/ngày (1 kWh = 3600 kJ) sử dụng khí thiên nhiên hóa lỏng LNG làm nhiên liệu đã giảm được x% khí thải CO₂ so với nhà máy nhiệt điện than (sử dụng than đá làm nhiên liệu) có cùng sản lượng điện. Biết rằng:\n- Khí thiên nhiên hóa lỏng LNG chứa 94% CH₄ và 6% C₂H₆ về thể tích. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 mol CH₄ là 890 kJ; 1 mol C₂H₆ là 1560 kJ và có 64% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn LNG được chuyển hóa thành điện năng.\n- Than đá chứa 78% carbon về khối lượng, còn lại là các tạp chất không chứa carbon. Năng lượng tỏa ra khi đốt cháy hoàn toàn 1 tấn than đá là 3.107 kJ và chỉ có 40% nhiệt lượng tỏa ra của quá trình đốt cháy hoàn toàn than đá được chuyển hóa thành điện năng. Tính giá trị của x (làm tròn đến hàng phần mười). Trang 5",
+    "answer": "67.1",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Tính lượng CO₂ thải ra cho cùng 1 đơn vị điện năng (không phụ thuộc 10⁶ kWh) rồi lấy (1 - CO₂_khí / CO₂_than) × 100%."
+    ],
+    "hints": [
+      "Tính mol CO₂ trên 1 kJ điện năng của LNG và của than đá."
+    ],
+    "solution": "Xét 1 kJ điện năng:\n• LNG: 1 mol khí tỏa 0,94×890 + 0,06×1560 = 930,2 kJ và sinh 0,94 + 2×0,06 = 1,06 mol CO₂ ⇒ n(CO₂/kJ điện) = (1 / 0,64) × (1,06 / 930,2) = 1,7805×10⁻³ mol.\n• Than đá: 1 tấn tỏa 3×10⁷ kJ và sinh 780000/12 = 65000 mol CO₂ ⇒ n(CO₂/kJ điện) = (1 / 0,40) × (65000 / 3×10⁷) = 5,4167×10⁻³ mol.\n⇒ x = (1 - 1,7805 / 5,4167) × 100% = 67,13% ≈ 67,1%."
+  }
+]

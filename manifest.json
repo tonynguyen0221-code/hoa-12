@@ -1,0 +1,4085 @@
+{
+  "version": "2.19.1",
+  "title": "Hóa Học 12 Studio",
+  "totalQuestions": 4969,
+  "totalImages": 945,
+  "banks": [
+    {
+      "id": "de-nap-30-lan1-so-tuyen-quang-2025",
+      "title": "Đề 30: Đề thi thử Lần 1 – Sở GD&ĐT Tuyên Quang (2024–2025)",
+      "file": "data/de-nap-30-lan1-so-tuyen-quang-2025.json",
+      "category": "Đề thi thử",
+      "grade": "12",
+      "count": 28,
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ]
+    },
+    {
+      "id": "de-nap-29-lan1-so-thanh-hoa-2025",
+      "title": "Đề 29: Đề thi thử Lần 1 – Sở GD&ĐT Thanh Hóa (2024–2025)",
+      "file": "data/de-nap-29-lan1-so-thanh-hoa-2025.json",
+      "category": "Đề thi thử",
+      "grade": "12",
+      "count": 28,
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Đại cương kim loại",
+        "Tổng hợp vô cơ"
+      ]
+    },
+    {
+      "id": "de-nap-28-lan1-chuyen-nguyen-tat-thanh-kt-2025",
+      "title": "Đề 28: Đề thi thử Lần 1 – THPT Chuyên Nguyễn Tất Thành, Kon Tum (2024–2025)",
+      "file": "data/de-nap-28-lan1-chuyen-nguyen-tat-thanh-kt-2025.json",
+      "category": "Đề thi thử",
+      "grade": "12",
+      "count": 28,
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ]
+    },
+    {
+      "id": "de-nap-27-lan1-chuyen-khtn-2025",
+      "title": "Đề 27: Đề thi thử Lần 1 – THPT Chuyên KHTN (2024–2025)",
+      "file": "data/de-nap-27-lan1-chuyen-khtn-2025.json",
+      "category": "Đề thi thử",
+      "grade": "12",
+      "count": 28,
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Đại cương kim loại",
+        "Tổng hợp vô cơ"
+      ]
+    },
+    {
+      "id": "de-nap-26-lan1-so-bac-giang-2025",
+      "title": "Đề 26: Đề thi thử Lần 1 – Sở GD&ĐT Bắc Giang (2024–2025)",
+      "file": "data/de-nap-26-lan1-so-bac-giang-2025.json",
+      "category": "Đề thi thử",
+      "grade": "12",
+      "count": 28,
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Đại cương kim loại",
+        "Tổng hợp vô cơ"
+      ]
+    },
+    {
+      "id": "chuyen-de-nhiet-hydrocarbon",
+      "title": "Nhiệt hóa học & Hydrocarbon",
+      "group": "Chuyên đề Nhiệt & Hydrocarbon",
+      "count": 45,
+      "byType": {
+        "sa": 20,
+        "mcq": 25
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 18,
+        "VDC": 4
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amino acid & Kết tinh",
+        "Cân bằng & Quy trình Haber",
+        "Ester – Lipid & Biodiesel",
+        "Hydrocarbon & Nhiên liệu",
+        "Nhiệt hóa học – Bình gas"
+      ],
+      "path": "data/chuyen-de-nhiet-hydrocarbon.json",
+      "sizeKB": 68.9
+    },
+    {
+      "id": "chuyen-de-pin-dien-hoa",
+      "title": "Pin điện hóa đặc biệt (P1 & P2)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 36,
+      "byType": {
+        "tf": 23,
+        "sa": 13
+      },
+      "byLevel": {
+        "VDC": 23,
+        "Vận dụng": 11,
+        "Cơ bản": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Pin điện hóa đặc biệt"
+      ],
+      "path": "data/chuyen-de-pin-dien-hoa.json",
+      "sizeKB": 85.5
+    },
+    {
+      "id": "chuyen-de-dien-phan-ma-dien",
+      "title": "Điện phân, Mạ điện & Tinh chế",
+      "group": "Chuyên đề Điện hóa",
+      "count": 55,
+      "byType": {
+        "sa": 28,
+        "tf": 27
+      },
+      "byLevel": {
+        "VDC": 24,
+        "Cơ bản": 13,
+        "Vận dụng": 18
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Pin điện hóa đặc biệt",
+        "Điện phân – Tinh chế – Mạ điện"
+      ],
+      "path": "data/chuyen-de-dien-phan-ma-dien.json",
+      "sizeKB": 93.3
+    },
+    {
+      "id": "de-tong-hop-khac",
+      "title": "Đề luyện tập tổng hợp",
+      "group": "Tổng hợp",
+      "count": 2,
+      "byType": {
+        "sa": 2
+      },
+      "byLevel": {
+        "Cơ bản": 1,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Điện phân – Tinh chế – Mạ điện"
+      ],
+      "path": "data/de-tong-hop-khac.json",
+      "sizeKB": 1.7
+    },
+    {
+      "id": "de-son-dong-1-bn",
+      "title": "THPT Sơn Động số 1 – BN",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "sa": 6,
+        "tf": 4
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 5,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Ester – Lipid & Biodiesel",
+        "Nhận biết & Tổng hợp",
+        "Pin điện hóa đặc biệt",
+        "Polymer",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-son-dong-1-bn.json",
+      "sizeKB": 37.1
+    },
+    {
+      "id": "de-duong-xa-hn",
+      "title": "THPT Dương Xá – HN",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "sa": 6,
+        "tf": 4
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 6,
+        "VDC": 3
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Amino acid & Kết tinh",
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Carboxylic acid & Ester",
+        "Cân bằng & Quy trình Haber",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Hydrocarbon & Nhiên liệu",
+        "Hữu cơ & Chuẩn độ",
+        "Nhiệt hóa học – Bình gas",
+        "Nitrogen – Sulfur",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-duong-xa-hn.json",
+      "sizeKB": 32.9
+    },
+    {
+      "id": "de-han-thuyen-bn",
+      "title": "THPT Hàn Thuyên – BN",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "tf": 4,
+        "sa": 6,
+        "mcq": 18
+      },
+      "byLevel": {
+        "VDC": 2,
+        "Cơ bản": 19,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Cân bằng & Quy trình Haber",
+        "Ester – Lipid",
+        "Hữu cơ & Chuẩn độ",
+        "Nhiệt hóa học",
+        "Pin điện hóa",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-han-thuyen-bn.json",
+      "sizeKB": 31.5
+    },
+    {
+      "id": "de-le-xoay-pt",
+      "title": "THPT Lê Xoay – Phú Thọ",
+      "group": "Đề thi thử",
+      "count": 27,
+      "byType": {
+        "sa": 5,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "VDC": 3,
+        "Cơ bản": 18,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Ester – Lipid",
+        "Nhiệt hóa học",
+        "Nhận biết & Tổng hợp",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-le-xoay-pt.json",
+      "sizeKB": 37.4
+    },
+    {
+      "id": "de-an-thi-hy",
+      "title": "THPT Ân Thi – Hưng Yên",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "Vận dụng": 8,
+        "Cơ bản": 18,
+        "VDC": 2
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Hydrocarbon & Nhiên liệu",
+        "Hữu cơ & Chuẩn độ",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-an-thi-hy.json",
+      "sizeKB": 33.0
+    },
+    {
+      "id": "de-so-bac-ninh-104",
+      "title": "Sở Bắc Ninh Lần 1 (Mã 104)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "Vận dụng": 7,
+        "Cơ bản": 19,
+        "VDC": 2
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Ester – Lipid",
+        "Ester – Lipid & Biodiesel",
+        "Hydrocarbon & Nhiên liệu",
+        "Nhiệt hóa học",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-so-bac-ninh-104.json",
+      "sizeKB": 33.4
+    },
+    {
+      "id": "de-chuyen-son-tay-hn",
+      "title": "Chuyên Sơn Tây – HN (2315)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "tf": 4,
+        "sa": 6,
+        "mcq": 18
+      },
+      "byLevel": {
+        "Vận dụng": 4,
+        "VDC": 3,
+        "Cơ bản": 21
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Carbohydrate",
+        "Carbonyl & Carboxylic acid",
+        "Cân bằng & Quy trình Haber",
+        "Ester – Lipid",
+        "Hydrocarbon & Nhiên liệu",
+        "Nhiệt hóa học",
+        "Nhiệt hóa học – Bình gas",
+        "Pin điện hóa",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-chuyen-son-tay-hn.json",
+      "sizeKB": 39.3
+    },
+    {
+      "id": "de-luong-tai-2-bn",
+      "title": "THPT Lương Tài số 2 – BN",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "VDC": 3,
+        "Cơ bản": 18,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Carbonyl & Carboxylic acid",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Ester – Lipid & Biodiesel",
+        "Hydrocarbon & Nhiên liệu",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-luong-tai-2-bn.json",
+      "sizeKB": 37.7
+    },
+    {
+      "id": "de-le-van-thinh-bn",
+      "title": "THPT Lê Văn Thịnh – BN (2201)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "Vận dụng": 3,
+        "Cơ bản": 24,
+        "VDC": 1
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Carbohydrate",
+        "Carboxylic acid & Phenol",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl",
+        "Sulfur & Hợp chất",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương Hóa học hữu cơ"
+      ],
+      "path": "data/de-le-van-thinh-bn.json",
+      "sizeKB": 37.2
+    },
+    {
+      "id": "de-cum-bac-ninh-3001",
+      "title": "Cụm THPT Bắc Ninh (3001)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "sa": 6,
+        "mcq": 18,
+        "tf": 4
+      },
+      "byLevel": {
+        "VDC": 2,
+        "Cơ bản": 1,
+        "Nhận biết": 12,
+        "Thông hiểu": 9,
+        "VD": 4
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử – BTH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Liên kết hóa học",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Năng lượng – Nhiên liệu",
+        "Thí nghiệm hóa học",
+        "Tổng hợp hữu cơ"
+      ],
+      "path": "data/de-cum-bac-ninh-3001.json",
+      "sizeKB": 45.3
+    },
+    {
+      "id": "de-my-hao-hy",
+      "title": "THPT Mỹ Hào – HY (0302)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 8,
+        "VDC": 1
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Carboxylic acid & Phenol",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl",
+        "Năng lượng hóa học",
+        "Polymer",
+        "Sulfur & Hợp chất",
+        "Đại cương Hóa học",
+        "Đại cương Hóa học hữu cơ",
+        "Đại cương kim loại & Pin điện"
+      ],
+      "path": "data/de-my-hao-hy.json",
+      "sizeKB": 39.2
+    },
+    {
+      "id": "de-chuyen-ha-long-0304",
+      "title": "Chuyên Hạ Long (0304)",
+      "group": "Đề thi thử",
+      "count": 53,
+      "byType": {
+        "mcq": 34,
+        "tf": 8,
+        "sa": 11
+      },
+      "byLevel": {
+        "Nhận biết": 33,
+        "Thông hiểu": 13,
+        "VD": 5,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Polymer"
+      ],
+      "path": "data/de-chuyen-ha-long-0304.json",
+      "sizeKB": 71.9
+    },
+    {
+      "id": "lt-co-ban-huu-co-01",
+      "title": "100 Lý thuyết cơ bản (Đề 01)",
+      "group": "Lý thuyết cơ bản",
+      "count": 99,
+      "byType": {
+        "mcq": 99
+      },
+      "byLevel": {
+        "Nhận biết": 63,
+        "Cơ bản": 32,
+        "Vận dụng": 2,
+        "VDC": 2
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Phenol",
+        "Polymer",
+        "Thí nghiệm hóa học"
+      ],
+      "path": "data/lt-co-ban-huu-co-01.json",
+      "sizeKB": 113.2
+    },
+    {
+      "id": "lt-dem-nang-cao",
+      "title": "200 Câu Lý Thuyết Đếm Nâng Cao",
+      "group": "Chuyên đề Lý thuyết Đếm",
+      "count": 194,
+      "byType": {
+        "mcq": 194
+      },
+      "byLevel": {
+        "Thông hiểu": 101,
+        "Vận dụng": 68,
+        "Nhận biết": 18,
+        "VDC": 7
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Carboxylic acid & Ester",
+        "Cân bằng hóa học",
+        "Cân bằng hóa học & pH",
+        "Cấu tạo nguyên tử – BTH",
+        "Dẫn xuất halogen",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hydrocarbon & Nhiên liệu",
+        "Hợp chất Carbonyl",
+        "Liên kết hóa học",
+        "Nhận biết & Tổng hợp",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Năng lượng – Nhiên liệu",
+        "Pin điện hóa",
+        "Polymer",
+        "Thí nghiệm hóa học",
+        "Tổng hợp hữu cơ",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương Hóa học hữu cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/lt-dem-nang-cao.json",
+      "sizeKB": 410.7
+    },
+    {
+      "id": "ds-nang-cao-03",
+      "title": "Đúng-Sai Nâng Cao – Đề 03",
+      "group": "Chuyên đề nâng cao",
+      "count": 38,
+      "byType": {
+        "mcq": 0,
+        "tf": 38,
+        "sa": 0
+      },
+      "byLevel": {
+        "VDC": 17,
+        "Vận dụng": 21
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine",
+        "Amine – Amino acid – Protein",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng & Quy trình Haber",
+        "Cân bằng hóa học",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Ester – Lipid & Biodiesel",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl",
+        "Hữu cơ & Chuẩn độ",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Pin điện hóa đặc biệt",
+        "Polymer",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-03.json",
+      "sizeKB": 120.1
+    },
+    {
+      "id": "ds-nang-cao-07",
+      "title": "Đúng-Sai Nâng Cao – Đề 07",
+      "group": "Chuyên đề nâng cao",
+      "count": 37,
+      "byType": {
+        "mcq": 0,
+        "tf": 37,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 22,
+        "VDC": 15
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol & Phenol",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng & Quy trình Haber",
+        "Ester – Lipid",
+        "Liên kết hóa học",
+        "Năng lượng hóa học",
+        "Pin điện hóa đặc biệt",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương hữu cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-07.json",
+      "sizeKB": 108.2
+    },
+    {
+      "id": "ds-nang-cao-08",
+      "title": "Đúng-Sai Nâng Cao – Đề 08",
+      "group": "Chuyên đề nâng cao",
+      "count": 31,
+      "byType": {
+        "mcq": 0,
+        "tf": 31,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 18,
+        "VDC": 13
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Dẫn xuất halogen – Alcohol – Phenol",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nguyên tố nhóm IA & IIA",
+        "Năng lượng hóa học",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-08.json",
+      "sizeKB": 78.3
+    },
+    {
+      "id": "ds-nang-cao-09",
+      "title": "Đúng-Sai Nâng Cao – Đề 09",
+      "group": "Chuyên đề nâng cao",
+      "count": 36,
+      "byType": {
+        "mcq": 0,
+        "tf": 36,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 19,
+        "VDC": 17
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Carboxylic acid",
+        "Cân bằng hóa học",
+        "Cấu tạo & Dung dịch",
+        "Dẫn xuất halogen – Alcohol – Phenol",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nguyên tố nhóm IA & IIA",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-09.json",
+      "sizeKB": 90.7
+    },
+    {
+      "id": "ds-nang-cao-10",
+      "title": "Đúng-Sai Nâng Cao – Đề 10",
+      "group": "Chuyên đề nâng cao",
+      "count": 30,
+      "byType": {
+        "mcq": 0,
+        "tf": 30,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 18,
+        "VDC": 12
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử & Bảng tuần hoàn",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nguyên tố nhóm IA & IIA",
+        "Nitrogen – Sulfur",
+        "Phản ứng oxi hóa – khử",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Đại cương hóa hữu cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-nang-cao-10.json",
+      "sizeKB": 75.6
+    },
+    {
+      "id": "ds-nang-cao-19",
+      "title": "Đúng-Sai Nâng Cao – Đề 19",
+      "group": "Chuyên đề nâng cao",
+      "count": 38,
+      "byType": {
+        "mcq": 0,
+        "tf": 38,
+        "sa": 0
+      },
+      "byLevel": {
+        "Vận dụng": 21,
+        "VDC": 17
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Carboxylic acid & Phenol",
+        "Cân bằng & Quy trình Haber",
+        "Cân bằng hóa học & pH",
+        "Cấu tạo nguyên tử",
+        "Dẫn xuất halogen – Alcohol",
+        "Ester – Lipid",
+        "Halogen",
+        "Hydrocarbon",
+        "Kim loại chuyển tiếp & Chuẩn độ",
+        "Kim loại nhóm IA – IIA",
+        "Liên kết hóa học",
+        "Nitrogen – Sulfur",
+        "Phức chất & Kim loại chuyển tiếp",
+        "Polymer",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/ds-nang-cao-19.json",
+      "sizeKB": 105.7
+    },
+    {
+      "id": "de-nguyen-khuyen-hcm",
+      "title": "THPT Lê Thánh Tông – Nguyễn Khuyến TP.HCM (912)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 16,
+        "Vận dụng": 6,
+        "VDC": 6
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hydrocarbon & Nhiên liệu",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Điện phân – Tinh chế – Mạ điện"
+      ],
+      "path": "data/de-nguyen-khuyen-hcm.json",
+      "sizeKB": 46.0
+    },
+    {
+      "id": "de-tam-duong-pt",
+      "title": "THPT Tam Dương – Phú Thọ (0301)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 9,
+        "Vận dụng": 15,
+        "VDC": 4
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Dẫn xuất halogen – Alcohol",
+        "Ester – Lipid",
+        "Hydrocarbon"
+      ],
+      "path": "data/de-tam-duong-pt.json",
+      "sizeKB": 38.2
+    },
+    {
+      "id": "de-bo-gddt-2026-l2",
+      "title": "Bộ GD&ĐT – Chính thức 2026 Lần 2 (0344)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 7,
+        "VDC": 3
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Bảng tuần hoàn",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Kim loại chuyển tiếp & Chuẩn độ",
+        "Kim loại nhóm IA – IIA",
+        "Nitrogen – Sulfur",
+        "Phức chất & Kim loại chuyển tiếp",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-bo-gddt-2026-l2.json",
+      "sizeKB": 39.0
+    },
+    {
+      "id": "de-chuyen-pbc-na",
+      "title": "Chuyên Phan Bội Châu – Nghệ An (0301)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 15,
+        "Vận dụng": 8,
+        "VDC": 5
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine",
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Dẫn xuất halogen – Alcohol",
+        "Ester – Lipid",
+        "Halogen",
+        "Hydrocarbon",
+        "Hydrocarbon & Nhiên liệu",
+        "Liên kết hóa học",
+        "Nitrogen – Sulfur",
+        "Polymer",
+        "Đại cương hữu cơ"
+      ],
+      "path": "data/de-chuyen-pbc-na.json",
+      "sizeKB": 45.1
+    },
+    {
+      "id": "de-spt-dhsphn-2027",
+      "title": "ĐGNL SPT – ĐH Sư Phạm Hà Nội (2027)",
+      "group": "Đề thi thử",
+      "count": 30,
+      "byType": {
+        "mcq": 20,
+        "tf": 2,
+        "sa": 8
+      },
+      "byLevel": {
+        "Vận dụng": 15,
+        "Cơ bản": 8,
+        "VDC": 7
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amino acid – Peptide – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Kim loại chuyển tiếp & Chuẩn độ",
+        "Kim loại nhóm IA – IIA",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Phức chất & Kim loại chuyển tiếp",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Tốc độ phản ứng",
+        "Điện phân – Tinh chế – Mạ điện",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-spt-dhsphn-2027.json",
+      "sizeKB": 46.3
+    },
+    {
+      "id": "vdc-01-oleum-nhiet-ozone",
+      "title": "VDC 01 — Oleum, Bio-ethanol, Ozone phân & Gibbs",
+      "group": "Chuyên đề VDC",
+      "count": 10,
+      "byType": {
+        "sa": 10
+      },
+      "byLevel": {
+        "VDC": 10
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Hydrocarbon",
+        "Nhiệt hóa học",
+        "Pin điện hóa đặc biệt",
+        "Sulfur & Hợp chất"
+      ],
+      "path": "data/vdc-01-oleum-nhiet-ozone.json",
+      "sizeKB": 22.5
+    },
+    {
+      "id": "vdc-02-luyen-kim-quang",
+      "title": "VDC 02 — Luyện kim, Gang thép & Quặng kim loại",
+      "group": "Chuyên đề VDC",
+      "count": 14,
+      "byType": {
+        "sa": 14
+      },
+      "byLevel": {
+        "VDC": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-02-luyen-kim-quang.json",
+      "sizeKB": 23.8
+    },
+    {
+      "id": "vdc-03-chat-beo-xa-phong",
+      "title": "VDC 03 — Chất béo, Chỉ số Acid/Xà phòng hóa",
+      "group": "Chuyên đề VDC",
+      "count": 12,
+      "byType": {
+        "sa": 12
+      },
+      "byLevel": {
+        "VDC": 12
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Ester – Lipid"
+      ],
+      "path": "data/vdc-03-chat-beo-xa-phong.json",
+      "sizeKB": 20.8
+    },
+    {
+      "id": "vdc-04-nhiet-hoa-hoc-nang-luong",
+      "title": "VDC 04 — Nhiệt hóa học, Băng cháy & Pin nhiên liệu",
+      "group": "Chuyên đề VDC",
+      "count": 14,
+      "byType": {
+        "sa": 14
+      },
+      "byLevel": {
+        "VDC": 14
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Hydrocarbon",
+        "Nhiệt hóa học",
+        "Pin điện hóa đặc biệt"
+      ],
+      "path": "data/vdc-04-nhiet-hoa-hoc-nang-luong.json",
+      "sizeKB": 26.8
+    },
+    {
+      "id": "vdc-05-chuan-do-iodine",
+      "title": "VDC 05 — Chuẩn độ Iodine – Thiosulfate",
+      "group": "Chuyên đề VDC",
+      "count": 16,
+      "byType": {
+        "sa": 16
+      },
+      "byLevel": {
+        "VDC": 16
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Ester – Lipid & Chuẩn độ",
+        "Halogen",
+        "Hữu cơ & Chuẩn độ",
+        "Kim loại chuyển tiếp & Chuẩn độ",
+        "Phản ứng oxi hóa – khử",
+        "Sulfur & Hợp chất",
+        "Đại cương kim loại & Chuẩn độ"
+      ],
+      "path": "data/vdc-05-chuan-do-iodine.json",
+      "sizeKB": 31.3
+    },
+    {
+      "id": "vdc-06-xu-ly-nuoc-phen",
+      "title": "VDC 06 — Xử lý nước ngầm, Nước thải & Nhiễm phèn",
+      "group": "Chuyên đề VDC",
+      "count": 14,
+      "byType": {
+        "sa": 14
+      },
+      "byLevel": {
+        "VDC": 14
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Cân bằng hóa học & pH",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Kim loại nhóm IA – IIA",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-06-xu-ly-nuoc-phen.json",
+      "sizeKB": 27.5
+    },
+    {
+      "id": "vdc-07-do-cung-nuoc-edta",
+      "title": "VDC 07 — Độ cứng nước, Chuẩn độ EDTA & NH₄⁺",
+      "group": "Chuyên đề VDC",
+      "count": 12,
+      "byType": {
+        "sa": 12
+      },
+      "byLevel": {
+        "VDC": 12
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Kim loại nhóm IA – IIA",
+        "Nitrogen – Sulfur",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-07-do-cung-nuoc-edta.json",
+      "sizeKB": 27.6
+    },
+    {
+      "id": "vdc-08-moi-truong-mua-acid",
+      "title": "VDC 08 — Môi trường, Mưa acid, Khử SO₂ & AQI",
+      "group": "Chuyên đề VDC",
+      "count": 9,
+      "byType": {
+        "sa": 9
+      },
+      "byLevel": {
+        "VDC": 9
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Halogen",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nhiệt hóa học",
+        "Nitrogen – Sulfur",
+        "Sulfur & Hợp chất",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-08-moi-truong-mua-acid.json",
+      "sizeKB": 29.6
+    },
+    {
+      "id": "vdc-09-haber-ammonia-phan-bon",
+      "title": "VDC 09 — Quy trình Haber–Bosch, NH₃ & Phân bón",
+      "group": "Chuyên đề VDC",
+      "count": 10,
+      "byType": {
+        "sa": 10
+      },
+      "byLevel": {
+        "VDC": 10
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng & Quy trình Haber",
+        "Nitrogen – Sulfur"
+      ],
+      "path": "data/vdc-09-haber-ammonia-phan-bon.json",
+      "sizeKB": 23.5
+    },
+    {
+      "id": "vdc-10-chuan-do-acid-base",
+      "title": "VDC 10 — Chuẩn độ Acid – Base Nâng cao",
+      "group": "Chuyên đề VDC",
+      "count": 15,
+      "byType": {
+        "sa": 14,
+        "tf": 1
+      },
+      "byLevel": {
+        "Vận dụng": 1,
+        "VDC": 14
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Cân bằng hóa học & pH",
+        "Kim loại nhóm IA – IIA",
+        "Sulfur & Hợp chất"
+      ],
+      "path": "data/vdc-10-chuan-do-acid-base.json",
+      "sizeKB": 31.8
+    },
+    {
+      "id": "vdc-11-chuan-do-oxi-hoa-khu",
+      "title": "VDC 11 — Chuẩn độ Oxi hóa – Khử Nâng cao (38 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 38,
+      "byType": {
+        "sa": 27,
+        "tf": 11
+      },
+      "byLevel": {
+        "VDC": 38
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp dãy thứ nhất & Phức chất",
+        "Pin điện và điện phân"
+      ],
+      "path": "data/vdc-11-chuan-do-oxi-hoa-khu.json",
+      "sizeKB": 86.3
+    },
+    {
+      "id": "vdc-12-chuan-do-acid-base-02",
+      "title": "VDC 12 — Chuẩn độ Acid – Base Số 02 (7 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 7,
+      "byType": {
+        "sa": 6,
+        "tf": 1
+      },
+      "byLevel": {
+        "VDC": 7
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng hóa học"
+      ],
+      "path": "data/vdc-12-chuan-do-acid-base-02.json",
+      "sizeKB": 14.2
+    },
+    {
+      "id": "vdc-13-ph-acid-base-yeu",
+      "title": "VDC 13 — Bài toán pH Acid – Base Yếu (6 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 6,
+      "byType": {
+        "sa": 6
+      },
+      "byLevel": {
+        "VDC": 6
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng hóa học"
+      ],
+      "path": "data/vdc-13-ph-acid-base-yeu.json",
+      "sizeKB": 7.7
+    },
+    {
+      "id": "vdc-14-hang-so-can-bang",
+      "title": "VDC 14 — Hằng số Cân bằng & Đồ thị (16 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 16,
+      "byType": {
+        "sa": 16
+      },
+      "byLevel": {
+        "VDC": 16
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng hóa học"
+      ],
+      "path": "data/vdc-14-hang-so-can-bang.json",
+      "sizeKB": 26.5
+    },
+    {
+      "id": "vdc-15-chuan-do-sat-ii-mo-rong",
+      "title": "VDC 15 — Chuẩn độ Sắt (II) Mở rộng (29 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 29,
+      "byType": {
+        "mcq": 16,
+        "sa": 7,
+        "tf": 6
+      },
+      "byLevel": {
+        "VDC": 29
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp dãy thứ nhất & Phức chất"
+      ],
+      "path": "data/vdc-15-chuan-do-sat-ii-mo-rong.json",
+      "sizeKB": 44.7
+    },
+    {
+      "id": "vdc-16-do-tan-muoi-ngam-nuoc",
+      "title": "VDC 16 — Độ tan & Muối ngậm nước (55 câu)",
+      "group": "Chuyên đề VDC",
+      "count": 55,
+      "byType": {
+        "mcq": 28,
+        "tf": 2,
+        "sa": 25
+      },
+      "byLevel": {
+        "VDC": 55
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Nguyên tố nhóm IA và nhóm IIA"
+      ],
+      "path": "data/vdc-16-do-tan-muoi-ngam-nuoc.json",
+      "sizeKB": 60.5
+    },
+    {
+      "id": "vdc-17-chi-so-chat-beo",
+      "title": "VDC 17: Chỉ số Chất béo (Acid – Xà phòng hóa – Ester)",
+      "group": "Chuyên đề VDC",
+      "count": 12,
+      "byType": {
+        "sa": 12
+      },
+      "byLevel": {
+        "VDC": 12
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Ester – Lipid"
+      ],
+      "path": "data/vdc-17-chi-so-chat-beo.json",
+      "sizeKB": 17.2
+    },
+    {
+      "id": "vdc-18-nang-luong-hoa-hoc",
+      "title": "VDC 18: Năng lượng Hóa học – Enthalpy & Nhiên liệu",
+      "group": "Chuyên đề VDC",
+      "count": 18,
+      "byType": {
+        "mcq": 2,
+        "sa": 15,
+        "tf": 1
+      },
+      "byLevel": {
+        "VDC": 18
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Năng lượng hóa học",
+        "Năng lượng hóa học & Carbohydrate",
+        "Năng lượng hóa học & Kim loại",
+        "Năng lượng hóa học & Kim loại nhóm IIA",
+        "Năng lượng hóa học & Lipid",
+        "Năng lượng hóa học & Nitrogen",
+        "Năng lượng hóa học & Đại cương kim loại",
+        "Pin điện & Năng lượng hóa học"
+      ],
+      "path": "data/vdc-18-nang-luong-hoa-hoc.json",
+      "sizeKB": 30.4
+    },
+    {
+      "id": "vdc-19-so-do-bien-hoa-vo-co",
+      "title": "VDC 19: Sơ đồ Biến hóa Vô cơ (Tổng hợp 1 & 2)",
+      "group": "Chuyên đề VDC",
+      "count": 38,
+      "byType": {
+        "mcq": 38
+      },
+      "byLevel": {
+        "VDC": 38
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp & Kiềm",
+        "Kim loại chuyển tiếp (Fe)",
+        "Kim loại nhóm IA – IIA",
+        "Nhôm & Hợp chất",
+        "Nhôm – Sắt – Kiềm",
+        "Nitrogen – Sulfur",
+        "Phi kim & Hợp chất",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-19-so-do-bien-hoa-vo-co.json",
+      "sizeKB": 45.6
+    },
+    {
+      "id": "vdc-20-do-thi-thuc-te-01",
+      "title": "VDC 20: Đồ thị – Bảng biểu – Thực tế (Phần 1)",
+      "group": "Chuyên đề VDC",
+      "count": 22,
+      "byType": {
+        "sa": 22
+      },
+      "byLevel": {
+        "VDC": 22
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng trong dung dịch nước",
+        "Ester – Lipid",
+        "Hydrocarbon thơm (Arene)",
+        "Phức chất & Nguyên tố chuyển tiếp",
+        "Pin điện & Điện phân"
+      ],
+      "path": "data/vdc-20-do-thi-thuc-te-01.json",
+      "sizeKB": 44.1
+    },
+    {
+      "id": "vdc-21-do-thi-thuc-te-02",
+      "title": "VDC 21: Đồ thị – Bảng biểu – Thực tế (Phần 2)",
+      "group": "Chuyên đề VDC",
+      "count": 27,
+      "byType": {
+        "sa": 27
+      },
+      "byLevel": {
+        "VDC": 27
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Alcohol – Aldehyde",
+        "Amine – Amino acid – Protein",
+        "Amine – Phenol",
+        "Carbohydrate",
+        "Carbohydrate & Hợp chất tự nhiên",
+        "Cân bằng trong dung dịch nước",
+        "Ester – Lipid",
+        "Hydrocarbon không no",
+        "Kim loại nhóm IIA",
+        "Nitrogen – Sulfur",
+        "Tốc độ phản ứng",
+        "Ăn mòn kim loại",
+        "Đại cương kim loại"
+      ],
+      "path": "data/vdc-21-do-thi-thuc-te-02.json",
+      "sizeKB": 37.8
+    },
+    {
+      "id": "vdc-22-do-thi-thuc-te-03",
+      "title": "VDC 22: Đồ thị – Bảng biểu – Thực tế (Phần 3)",
+      "group": "Chuyên đề VDC",
+      "count": 19,
+      "byType": {
+        "mcq": 11,
+        "tf": 5,
+        "sa": 3
+      },
+      "byLevel": {
+        "VDC": 19
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine – Amino acid – Protein",
+        "Carboxylic acid",
+        "Cân bằng & Tách chất",
+        "Cân bằng trong dung dịch nước",
+        "Ester – Hợp chất tự nhiên",
+        "Ester – Lipid",
+        "Hợp chất tự nhiên",
+        "Kim loại nhóm IA",
+        "Môi trường & Dung dịch",
+        "Nitrogen – Sulfur",
+        "Polymer",
+        "Ăn mòn kim loại"
+      ],
+      "path": "data/vdc-22-do-thi-thuc-te-03.json",
+      "sizeKB": 31.5
+    },
+    {
+      "id": "vdc-23-do-thi-thuc-te-04",
+      "title": "VDC 23: Đồ thị – Bảng biểu – Thực tế (Phần 4)",
+      "group": "Chuyên đề VDC",
+      "count": 15,
+      "byType": {
+        "tf": 8,
+        "sa": 7
+      },
+      "byLevel": {
+        "VDC": 15
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Hấp phụ & Môi trường",
+        "Kim loại chuyển tiếp (Fe)",
+        "Phức chất & Đại cương kim loại",
+        "Pin điện & Điện phân",
+        "Polymer",
+        "Tốc độ phản ứng & Cân bằng"
+      ],
+      "path": "data/vdc-23-do-thi-thuc-te-04.json",
+      "sizeKB": 27.7
+    },
+    {
+      "id": "vdc-24-nitrogen-sulfur-oleum",
+      "title": "VDC 24: Nitrogen – Sulfur – Ammonia – Oleum",
+      "group": "Chuyên đề VDC",
+      "count": 42,
+      "byType": {
+        "mcq": 28,
+        "sa": 14
+      },
+      "byLevel": {
+        "Vận dụng": 28,
+        "Cơ bản": 13,
+        "VDC": 1
+      },
+      "grades": [
+        "11"
+      ],
+      "chapters": [
+        "Cân bằng hóa học & pH",
+        "Nitrogen – Sulfur"
+      ],
+      "path": "data/vdc-24-nitrogen-sulfur-oleum.json",
+      "sizeKB": 61.9
+    },
+    {
+      "id": "vdc-25-tach-tinh-che-huu-co",
+      "title": "VDC 25: Tách và Tinh chế Chất hữu cơ",
+      "group": "Chuyên đề VDC",
+      "count": 29,
+      "byType": {
+        "mcq": 14,
+        "tf": 12,
+        "sa": 3
+      },
+      "byLevel": {
+        "Vận dụng": 17,
+        "Cơ bản": 11,
+        "VDC": 1
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Ester – Lipid",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/vdc-25-tach-tinh-che-huu-co.json",
+      "sizeKB": 53.3
+    },
+    {
+      "id": "vdc-26-pccc-phan-bon-co-che",
+      "title": "VDC 26: PCCC – Phân bón – Cơ chế phản ứng",
+      "group": "Chuyên đề VDC",
+      "count": 48,
+      "byType": {
+        "mcq": 48
+      },
+      "byLevel": {
+        "Vận dụng": 17,
+        "Cơ bản": 30,
+        "VDC": 1
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Cháy nổ & An toàn hóa học",
+        "Cơ chế phản ứng hữu cơ",
+        "Phân bón hóa học"
+      ],
+      "path": "data/vdc-26-pccc-phan-bon-co-che.json",
+      "sizeKB": 73.1
+    },
+    {
+      "id": "de-hung-nhan-hy-2026",
+      "title": "Đề thi thử THPT Hưng Nhân – Hưng Yên (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 16,
+        "Vận dụng": 8,
+        "VDC": 4
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Ester – Lipid",
+        "Kim loại nhóm IA & IIA",
+        "Năng lượng hóa học",
+        "Pin điện hóa",
+        "Polymer",
+        "Điện phân",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-hung-nhan-hy-2026.json",
+      "sizeKB": 36.5
+    },
+    {
+      "id": "de-que-vo-3-bn-2026",
+      "title": "Đề thi thử THPT Quế Võ 3 – Bắc Ninh (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 4,
+        "VDC": 2
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Pin điện hóa"
+      ],
+      "path": "data/de-que-vo-3-bn-2026.json",
+      "sizeKB": 35.9
+    },
+    {
+      "id": "de-luong-tai-2-bn-l1-2026",
+      "title": "Đề thi thử THPT Lương Tài 2 – Bắc Ninh Lần 1 (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 5,
+        "VDC": 3
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Tốc độ phản ứng",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/de-luong-tai-2-bn-l1-2026.json",
+      "sizeKB": 33.9
+    },
+    {
+      "id": "de-han-thuyen-bn-l1-2026",
+      "title": "Đề thi thử THPT Hàn Thuyên – Bắc Ninh (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 9
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Ester – Lipid",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/de-han-thuyen-bn-l1-2026.json",
+      "sizeKB": 32.7
+    },
+    {
+      "id": "de-cum-tt1-qv1-lvt-bn-2026",
+      "title": "Đề thi thử Cụm TT1–QV1–LVT – Bắc Ninh (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Cấu tạo nguyên tử – BTH",
+        "Ester – Lipid",
+        "Halogen",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl – Carboxylic acid",
+        "Liên kết hóa học",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Tốc độ phản ứng",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/de-cum-tt1-qv1-lvt-bn-2026.json",
+      "sizeKB": 33.9
+    },
+    {
+      "id": "de-chuyen-bac-ninh-l1-2026",
+      "title": "Đề thi thử THPT Chuyên Bắc Ninh Lần 1 (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 12,
+        "Cơ bản": 14,
+        "VDC": 2
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Carbohydrate",
+        "Cháy nổ & An toàn hóa học",
+        "Cân bằng hóa học & pH",
+        "Cơ chế phản ứng hữu cơ",
+        "Ester – Lipid",
+        "Halogen",
+        "Hydrocarbon",
+        "Hợp chất Carbonyl – Carboxylic acid",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Phân bón hóa học"
+      ],
+      "path": "data/de-chuyen-bac-ninh-l1-2026.json",
+      "sizeKB": 37.2
+    },
+    {
+      "id": "de-cum-hh1-nsl-td1-bn-2026",
+      "title": "Đề thi thử Cụm HH1–NSL–TD1 – Bắc Ninh (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 11
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Nhận biết & Tổng hợp"
+      ],
+      "path": "data/de-cum-hh1-nsl-td1-bn-2026.json",
+      "sizeKB": 35.6
+    },
+    {
+      "id": "de-dong-dau-pt-l1-2026",
+      "title": "Đề thi thử THPT Đồng Đậu – Phú Thọ Lần 1 (2025–2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 9
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Cân bằng hóa học & pH",
+        "Cấu tạo nguyên tử – BTH",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hydrocarbon & Nhiên liệu",
+        "Hợp chất Carbonyl – Carboxylic acid",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Năng lượng hóa học",
+        "Tốc độ phản ứng",
+        "Đại cương hóa hữu cơ"
+      ],
+      "path": "data/de-dong-dau-pt-l1-2026.json",
+      "sizeKB": 36.0
+    },
+    {
+      "id": "lt-chuyen-biet-polymer",
+      "title": "67 Câu Lý Thuyết Chuyên Biệt Polymer",
+      "group": "Lý thuyết cơ bản",
+      "count": 67,
+      "byType": {
+        "mcq": 49,
+        "tf": 8,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 47,
+        "Vận dụng": 17,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Polymer"
+      ],
+      "path": "data/lt-chuyen-biet-polymer.json",
+      "sizeKB": 84.0
+    },
+    {
+      "id": "lt-polymer-tong-hop-01-03",
+      "title": "Luyện tập Polymer Tổng hợp (Đề 01–03)",
+      "group": "Lý thuyết cơ bản",
+      "count": 70,
+      "byType": {
+        "mcq": 45,
+        "tf": 10,
+        "sa": 15
+      },
+      "byLevel": {
+        "Cơ bản": 51,
+        "Vận dụng": 19
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Polymer"
+      ],
+      "path": "data/lt-polymer-tong-hop-01-03.json",
+      "sizeKB": 76.7
+    },
+    {
+      "id": "lt-chuong-3-nitrogen-01-03",
+      "title": "Luyện tập Chương 3 – Hợp chất chứa Nitrogen (Đề 01–03)",
+      "group": "Lý thuyết cơ bản",
+      "count": 82,
+      "byType": {
+        "mcq": 52,
+        "tf": 12,
+        "sa": 18
+      },
+      "byLevel": {
+        "Cơ bản": 58,
+        "Vận dụng": 24
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein"
+      ],
+      "path": "data/lt-chuong-3-nitrogen-01-03.json",
+      "sizeKB": 92.1
+    },
+    {
+      "id": "ds-chuong-3-nitrogen-01",
+      "title": "Bài tập Đúng/Sai Chương 3 – Hợp chất chứa Nitrogen (Số 01)",
+      "group": "Chuyên đề nâng cao",
+      "count": 24,
+      "byType": {
+        "tf": 24
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein"
+      ],
+      "path": "data/ds-chuong-3-nitrogen-01.json",
+      "sizeKB": 35.6
+    },
+    {
+      "id": "lt-chuyen-biet-dai-cuong-kl-01",
+      "title": "66 Câu Lý Thuyết Chuyên Biệt Đại Cương Kim Loại (Số 01)",
+      "group": "Lý thuyết cơ bản",
+      "count": 66,
+      "byType": {
+        "mcq": 48,
+        "tf": 8,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 47,
+        "Vận dụng": 19
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Đại cương kim loại"
+      ],
+      "path": "data/lt-chuyen-biet-dai-cuong-kl-01.json",
+      "sizeKB": 76.9
+    },
+    {
+      "id": "lt-pin-dien-hoa-p1",
+      "title": "71 Câu Trắc Nghiệm Pin Điện Hóa & Thế Điện Cực (Phần 1)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 71,
+      "byType": {
+        "mcq": 71
+      },
+      "byLevel": {
+        "Cơ bản": 53,
+        "Vận dụng": 16,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Pin điện & Điện phân"
+      ],
+      "path": "data/lt-pin-dien-hoa-p1.json",
+      "sizeKB": 74.4
+    },
+    {
+      "id": "lt-dien-phan-p2",
+      "title": "78 Câu Trắc Nghiệm & Đúng/Sai Điện Phân (Phần 2)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 78,
+      "byType": {
+        "mcq": 50,
+        "tf": 28
+      },
+      "byLevel": {
+        "Cơ bản": 54,
+        "Vận dụng": 14,
+        "VDC": 10
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Pin điện & Điện phân"
+      ],
+      "path": "data/lt-dien-phan-p2.json",
+      "sizeKB": 116.2
+    },
+    {
+      "id": "lt-do-tan-muoi-ngam-nuoc",
+      "title": "Bài Toán Độ Tan – Muối Ngậm Nước (Trắc Nghiệm)",
+      "group": "Chuyên đề nâng cao",
+      "count": 20,
+      "byType": {
+        "sa": 8,
+        "mcq": 12
+      },
+      "byLevel": {
+        "Cơ bản": 5,
+        "Vận dụng": 9,
+        "VDC": 6
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Độ tan & Muối ngậm nước"
+      ],
+      "path": "data/lt-do-tan-muoi-ngam-nuoc.json",
+      "sizeKB": 24.7
+    },
+    {
+      "id": "lt-phuc-chat",
+      "title": "57 Câu Trắc Nghiệm & Đúng/Sai Bổ Sung Về Phức Chất",
+      "group": "Lý thuyết cơ bản",
+      "count": 57,
+      "byType": {
+        "mcq": 27,
+        "tf": 21,
+        "sa": 9
+      },
+      "byLevel": {
+        "Cơ bản": 43,
+        "Vận dụng": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp & Phức chất"
+      ],
+      "path": "data/lt-phuc-chat.json",
+      "sizeKB": 76.6
+    },
+    {
+      "id": "lt-kim-loai-chuyen-tiep",
+      "title": "68 Câu Trắc Nghiệm & Đúng/Sai Về Kim Loại Chuyển Tiếp",
+      "group": "Lý thuyết cơ bản",
+      "count": 68,
+      "byType": {
+        "mcq": 49,
+        "tf": 12,
+        "sa": 7
+      },
+      "byLevel": {
+        "Cơ bản": 51,
+        "Vận dụng": 14,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại chuyển tiếp & Phức chất"
+      ],
+      "path": "data/lt-kim-loai-chuyen-tiep.json",
+      "sizeKB": 81.9
+    },
+    {
+      "id": "lt-chuyen-biet-kiem-kiem-tho-01",
+      "title": "64 Câu Lý Thuyết Chuyên Biệt Kim Loại Kiềm – Kiềm Thổ (Số 01)",
+      "group": "Lý thuyết cơ bản",
+      "count": 64,
+      "byType": {
+        "mcq": 48,
+        "tf": 6,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 38,
+        "Vận dụng": 23,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại nhóm IA – IIA"
+      ],
+      "path": "data/lt-chuyen-biet-kiem-kiem-tho-01.json",
+      "sizeKB": 78.7
+    },
+    {
+      "id": "lt-chuyen-biet-kiem-kiem-tho-02",
+      "title": "64 Câu Lý Thuyết Chuyên Biệt Kim Loại Kiềm – Kiềm Thổ (Số 02)",
+      "group": "Lý thuyết cơ bản",
+      "count": 64,
+      "byType": {
+        "mcq": 46,
+        "tf": 8,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 35,
+        "Vận dụng": 26,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại nhóm IA – IIA"
+      ],
+      "path": "data/lt-chuyen-biet-kiem-kiem-tho-02.json",
+      "sizeKB": 81.4
+    },
+    {
+      "id": "ds-kiem-kiem-tho-01",
+      "title": "23 Câu Bài Tập Đúng/Sai Chủ Đề Kim Loại Kiềm – Kiềm Thổ",
+      "group": "Chuyên đề nâng cao",
+      "count": 23,
+      "byType": {
+        "tf": 23
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Kim loại nhóm IA – IIA"
+      ],
+      "path": "data/ds-kiem-kiem-tho-01.json",
+      "sizeKB": 35.4
+    },
+    {
+      "id": "lt-chuyen-biet-dai-cuong-kl-02",
+      "title": "60 Câu Lý Thuyết Chuyên Biệt Đại Cương Kim Loại (Số 02)",
+      "group": "Lý thuyết cơ bản",
+      "count": 60,
+      "byType": {
+        "mcq": 44,
+        "tf": 7,
+        "sa": 9
+      },
+      "byLevel": {
+        "Cơ bản": 31,
+        "Vận dụng": 26,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Đại cương kim loại"
+      ],
+      "path": "data/lt-chuyen-biet-dai-cuong-kl-02.json",
+      "sizeKB": 75.1
+    },
+    {
+      "id": "ds-dai-cuong-kl-01-02",
+      "title": "67 Câu Bài Tập Đúng/Sai Đại Cương Kim Loại (Số 01 & 02)",
+      "group": "Chuyên đề nâng cao",
+      "count": 67,
+      "byType": {
+        "tf": 67
+      },
+      "byLevel": {
+        "Cơ bản": 53,
+        "Vận dụng": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Đại cương kim loại"
+      ],
+      "path": "data/ds-dai-cuong-kl-01-02.json",
+      "sizeKB": 108.2
+    },
+    {
+      "id": "sa-huu-co-05",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 05",
+      "group": "Chuyên đề nâng cao",
+      "count": 65,
+      "path": "data/sa-huu-co-05.json",
+      "byType": {
+        "sa": 65
+      },
+      "byLevel": {
+        "Cơ bản": 41,
+        "Vận dụng": 22,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Ester – Lipid"
+      ],
+      "sizeKB": 71.4
+    },
+    {
+      "id": "sa-huu-co-06",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 06",
+      "group": "Chuyên đề nâng cao",
+      "count": 63,
+      "path": "data/sa-huu-co-06.json",
+      "byType": {
+        "sa": 63
+      },
+      "byLevel": {
+        "Cơ bản": 45,
+        "Vận dụng": 17,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine – Amino acid – Protein",
+        "Carbohydrate",
+        "Ester – Lipid"
+      ],
+      "sizeKB": 67.9
+    },
+    {
+      "id": "sa-huu-co-07",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 07",
+      "group": "Chuyên đề nâng cao",
+      "count": 58,
+      "path": "data/sa-huu-co-07.json",
+      "byType": {
+        "sa": 58
+      },
+      "byLevel": {
+        "Cơ bản": 39,
+        "Vận dụng": 19
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 76.0
+    },
+    {
+      "id": "sa-huu-co-08",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 08",
+      "group": "Chuyên đề nâng cao",
+      "count": 66,
+      "path": "data/sa-huu-co-08.json",
+      "byType": {
+        "sa": 66
+      },
+      "byLevel": {
+        "Cơ bản": 53,
+        "Vận dụng": 12,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 81.1
+    },
+    {
+      "id": "sa-huu-co-09",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 09",
+      "group": "Chuyên đề nâng cao",
+      "count": 52,
+      "path": "data/sa-huu-co-09.json",
+      "byType": {
+        "sa": 52
+      },
+      "byLevel": {
+        "Vận dụng": 9,
+        "Cơ bản": 43
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 61.9
+    },
+    {
+      "id": "sa-huu-co-10",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 10",
+      "group": "Chuyên đề nâng cao",
+      "count": 56,
+      "path": "data/sa-huu-co-10.json",
+      "byType": {
+        "sa": 56
+      },
+      "byLevel": {
+        "Cơ bản": 44,
+        "Vận dụng": 12
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 73.4
+    },
+    {
+      "id": "lt-chuyen-biet-klct-phuc-chat-01",
+      "title": "68 Câu Lý Thuyết Chuyên Biệt KLCT – Phức Chất — Số 01",
+      "group": "Lý thuyết cơ bản",
+      "count": 65,
+      "path": "data/lt-chuyen-biet-klct-phuc-chat-01.json",
+      "byType": {
+        "mcq": 48,
+        "tf": 7,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 61,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
+      ],
+      "sizeKB": 93.8
+    },
+    {
+      "id": "lt-chuyen-biet-klct-phuc-chat-02",
+      "title": "68 Câu Lý Thuyết Chuyên Biệt KLCT – Phức Chất — Số 02",
+      "group": "Lý thuyết cơ bản",
+      "count": 55,
+      "path": "data/lt-chuyen-biet-klct-phuc-chat-02.json",
+      "byType": {
+        "mcq": 37,
+        "tf": 8,
+        "sa": 10
+      },
+      "byLevel": {
+        "Cơ bản": 46,
+        "Vận dụng": 9
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
+      ],
+      "sizeKB": 88.6
+    },
+    {
+      "id": "ds-klct-phuc-chat-01",
+      "title": "Bài Tập Đúng Sai Về KLCT Và Phức Chất",
+      "group": "Chuyên đề nâng cao",
+      "count": 29,
+      "path": "data/ds-klct-phuc-chat-01.json",
+      "byType": {
+        "tf": 29
+      },
+      "byLevel": {
+        "Cơ bản": 26,
+        "Vận dụng": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
+      ],
+      "sizeKB": 63.4
+    },
+    {
+      "id": "sa-chuan-do-sat-ii-01",
+      "title": "Bài Toán Chuẩn Độ Sắt(II) — Bổ Sung 01",
+      "group": "Chuyên đề nâng cao",
+      "count": 17,
+      "path": "data/sa-chuan-do-sat-ii-01.json",
+      "byType": {
+        "sa": 17
+      },
+      "byLevel": {
+        "Cơ bản": 5,
+        "Vận dụng": 11,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất"
+      ],
+      "sizeKB": 23.0
+    },
+    {
+      "id": "de-on-tap-tong-hop-01",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp — Số 01",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-on-tap-tong-hop-01.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 10,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Đại cương Hóa hữu cơ"
+      ],
+      "sizeKB": 32.8
+    },
+    {
+      "id": "de-on-tap-tong-hop-03",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp — Số 03",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-on-tap-tong-hop-03.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 8
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Đại cương Hóa hữu cơ"
+      ],
+      "sizeKB": 34.5
+    },
+    {
+      "id": "de-on-tap-tong-hop-04",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp — Số 04",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-on-tap-tong-hop-04.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 34.7
+    },
+    {
+      "id": "de-tinh-hoa-01",
+      "title": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 01",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-tinh-hoa-01.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 7,
+        "Vận dụng": 17,
+        "VDC": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Chuẩn độ acid–base",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử",
+        "Hydrocarbon",
+        "Hóa sinh – Hợp chất hữu cơ",
+        "Hóa vô cơ ứng dụng",
+        "Nhiệt hóa học",
+        "Tốc độ phản ứng",
+        "Tổng hợp hữu cơ",
+        "Đại cương Hóa hữu cơ"
+      ],
+      "sizeKB": 52.2
+    },
+    {
+      "id": "de-tinh-hoa-03",
+      "title": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 03",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-tinh-hoa-03.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "VDC": 11,
+        "Cơ bản": 4,
+        "Vận dụng": 13
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chuẩn độ acid–base",
+        "Chuẩn độ oxi hóa – khử",
+        "Chương 1: Ester – Lipid",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 6: Đại cương kim loại",
+        "Hydrocarbon",
+        "Hóa học thực tiễn",
+        "Hóa môi trường – Anammox",
+        "Hóa vô cơ ứng dụng",
+        "Nhiệt hóa học",
+        "Nhiệt hóa học – Xăng sinh học",
+        "Phổ MS – IR & Nhiệt hóa học",
+        "Phổ hồng ngoại IR",
+        "Sulfuric acid",
+        "Tốc độ phản ứng",
+        "Ăn mòn kim loại",
+        "Điện phân – Công nghiệp chlorine-kiềm",
+        "Độ tan – Muối ngậm nước"
+      ],
+      "sizeKB": 52.1
+    },
+    {
+      "id": "de-tinh-hoa-05",
+      "title": "Đề Tinh Hoa Đặc Biệt Môn Hóa — Số 05",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-tinh-hoa-05.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 11,
+        "Cơ bản": 3,
+        "VDC": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phản ứng iodoform",
+        "Chuẩn độ acid–base",
+        "Chuẩn độ oxi hóa – khử",
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 8: Kim loại chuyển tiếp và phức chất",
+        "Hydrocarbon – Cơ chế phản ứng",
+        "Liên kết hóa học",
+        "Liên kết ion – Mạng tinh thể",
+        "Nhiệt hóa học",
+        "Nitrogen – Phân đạm",
+        "Phân tích định lượng",
+        "Tách và tinh chế chất hữu cơ",
+        "Tốc độ phản ứng",
+        "Tổng hợp Lý thuyết Hữu cơ",
+        "Tổng hợp hữu cơ",
+        "Điện phân – Công nghiệp chlorine-kiềm",
+        "Độ tan – Muối ngậm nước"
+      ],
+      "sizeKB": 58.6
+    },
+    {
+      "id": "sa-vo-co-09",
+      "title": "Trả Lời Ngắn Hóa Vô Cơ — Số 09 (52 câu chọn lọc)",
+      "group": "Chuyên đề nâng cao",
+      "count": 52,
+      "path": "data/sa-vo-co-09.json",
+      "byType": {
+        "sa": 52
+      },
+      "byLevel": {
+        "Cơ bản": 37,
+        "Vận dụng": 13,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Hóa vô cơ tổng hợp",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Kim loại nhóm IA & IIA",
+        "Pin điện và điện phân",
+        "Tốc độ & Cân bằng hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 74.3
+    },
+    {
+      "id": "sa-vo-co-10",
+      "title": "Trả Lời Ngắn Hóa Vô Cơ — Số 10 (54 câu chọn lọc)",
+      "group": "Chuyên đề nâng cao",
+      "count": 54,
+      "path": "data/sa-vo-co-10.json",
+      "byType": {
+        "sa": 54
+      },
+      "byLevel": {
+        "Cơ bản": 36,
+        "Vận dụng": 16,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Hóa vô cơ tổng hợp",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Kim loại nhóm IA & IIA",
+        "Pin điện và điện phân",
+        "Tốc độ & Cân bằng hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 81.4
+    },
+    {
+      "id": "de-tinh-hoa-06",
+      "title": "Đề Tinh Hoa Đặc Biệt Số 06",
+      "group": "Đề thi thử",
+      "count": 28,
+      "path": "data/de-tinh-hoa-06.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 10,
+        "Cơ bản": 7,
+        "VDC": 11
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Hợp chất chứa Nitrogen",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Kim loại nhóm IA - IIA",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 50.0
+    },
+    {
+      "id": "de-hsg-ninh-binh-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Ninh Bình (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 32,
+      "path": "data/de-hsg-ninh-binh-2026.json",
+      "byType": {
+        "mcq": 20,
+        "tf": 6,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 4,
+        "VDC": 14,
+        "Vận dụng": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Hợp chất chứa Nitrogen",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học"
+      ],
+      "sizeKB": 57.3
+    },
+    {
+      "id": "de-hsg-dong-nai-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Đồng Nai (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 31,
+      "path": "data/de-hsg-dong-nai-2026.json",
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 9
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 8,
+        "VDC": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 37.7
+    },
+    {
+      "id": "de-hsg-le-van-thinh-bn-2026",
+      "title": "Đề HSG Hóa 12 - THPT Lê Văn Thịnh Bắc Ninh (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 44,
+      "path": "data/de-hsg-le-van-thinh-bn-2026.json",
+      "byType": {
+        "mcq": 30,
+        "tf": 8,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 18,
+        "VDC": 8
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Hợp chất chứa Nitrogen",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Kim loại nhóm IA - IIA",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 73.6
+    },
+    {
+      "id": "de-hsg-phu-tho-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Phú Thọ (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 43,
+      "path": "data/de-hsg-phu-tho-2026.json",
+      "byType": {
+        "mcq": 32,
+        "tf": 4,
+        "sa": 7
+      },
+      "byLevel": {
+        "Cơ bản": 15,
+        "Vận dụng": 19,
+        "VDC": 9
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Hợp chất chứa Nitrogen",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Kim loại nhóm IA - IIA",
+        "Pin điện và Điện phân",
+        "Polymer",
+        "Tổng hợp hóa học",
+        "Đại cương kim loại"
+      ],
+      "sizeKB": 60.9
+    },
+    {
+      "id": "de-hsg-bac-ninh-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 44,
+      "path": "data/de-hsg-bac-ninh-2026.json",
+      "byType": {
+        "mcq": 30,
+        "tf": 8,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 17,
+        "Cơ bản": 13,
+        "VDC": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "sizeKB": 81.1
+    },
+    {
+      "id": "de-hsg-hung-yen-2026",
+      "title": "Đề HSG Hóa 12 - Sở GD&ĐT Hưng Yên (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 32,
+      "path": "data/de-hsg-hung-yen-2026.json",
+      "byType": {
+        "mcq": 20,
+        "tf": 6,
+        "sa": 6
+      },
+      "byLevel": {
+        "VDC": 16,
+        "Vận dụng": 14,
+        "Cơ bản": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "sizeKB": 60.0
+    },
+    {
+      "id": "de-thi-thu-truc-ninh-nb-2026",
+      "title": "Đề Thi Thử - THPT Trực Ninh, Ninh Bình (2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 5,
+        "VDC": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-thi-thu-truc-ninh-nb-2026.json",
+      "sizeKB": 34.9
+    },
+    {
+      "id": "de-thi-thu-nguyen-van-troi-ht-2026",
+      "title": "Đề Thi Thử Lần 1 - THPT Nguyễn Văn Trỗi, Hà Tĩnh (2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 9,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-thi-thu-nguyen-van-troi-ht-2026.json",
+      "sizeKB": 36.0
+    },
+    {
+      "id": "de-on-tap-tong-hop-28",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp Số 28",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 11,
+        "Vận dụng": 9,
+        "VDC": 8
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-on-tap-tong-hop-28.json",
+      "sizeKB": 40.5
+    },
+    {
+      "id": "de-thi-thu-chuyen-le-thanh-tong-dn-2026",
+      "title": "Đề Thi Thử - THPT Chuyên Lê Thánh Tông, Đà Nẵng (2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 13,
+        "Vận dụng": 13,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-thi-thu-chuyen-le-thanh-tong-dn-2026.json",
+      "sizeKB": 33.9
+    },
+    {
+      "id": "de-on-tap-tong-hop-24",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp Số 24",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 7,
+        "VDC": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester - Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Chương 8: Sơ lược về dãy kim loại chuyển tiếp thứ nhất và phức chất",
+        "Tổng hợp hữu cơ",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-on-tap-tong-hop-24.json",
+      "sizeKB": 36.0
+    },
+    {
+      "id": "de-thi-thu-so-bac-ninh-lan-1-2026",
+      "title": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Bắc Ninh (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 7,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp"
+      ],
+      "path": "data/de-thi-thu-so-bac-ninh-lan-1-2026.json",
+      "sizeKB": 34.4
+    },
+    {
+      "id": "de-on-tap-tong-hop-27",
+      "title": "Đề Ôn Tập Hóa Học Tổng Hợp Số 27",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 6,
+        "VDC": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nhóm IA - IIA",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-on-tap-tong-hop-27.json",
+      "sizeKB": 40.4
+    },
+    {
+      "id": "de-khao-sat-nguyen-khuyen-ltt-tphcm-2026",
+      "title": "Đề Khảo Sát - THPT Nguyễn Khuyến & Lê Thánh Tông TP.HCM (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 19,
+        "Vận dụng": 8,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Tổng hợp"
+      ],
+      "path": "data/de-khao-sat-nguyen-khuyen-ltt-tphcm-2026.json",
+      "sizeKB": 37.3
+    },
+    {
+      "id": "de-thi-thu-so-ninh-binh-lan-1-2026",
+      "title": "Đề Khảo Sát Lần 1 - Sở GD&ĐT Ninh Bình (2025-2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 10,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp"
+      ],
+      "path": "data/de-thi-thu-so-ninh-binh-lan-1-2026.json",
+      "sizeKB": 33.5
+    },
+    {
+      "id": "de-thi-thu-le-quy-don-nb-2026",
+      "title": "Đề Thi Thử Lần 1 - THPT Lê Quý Đôn, Ninh Bình (2026)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 10,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester - Lipid",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp"
+      ],
+      "path": "data/de-thi-thu-le-quy-don-nb-2026.json",
+      "sizeKB": 35.8
+    },
+    {
+      "id": "de-nap-01-tham-khao-2025",
+      "title": "Đề 01: Đề thi Tham khảo THPT 2025 (Bộ GD&ĐT)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 9,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Chuẩn độ oxi hóa – khử",
+        "Cháy nổ & An toàn hóa học",
+        "Cơ chế phản ứng hữu cơ",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Nguyên tố nhóm IA và IIA",
+        "Nhiệt hóa học",
+        "Phân bón hóa học",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Đại cương Hóa học hữu cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-01-tham-khao-2025.json",
+      "sizeKB": 31.8
+    },
+    {
+      "id": "de-nap-02-tot-nghiep-2025",
+      "title": "Đề 02: Đề thi Tốt nghiệp THPT 2025",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 10
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Carboxylic acid",
+        "Chuẩn độ oxi hóa – khử",
+        "Cân bằng hóa học",
+        "Cơ chế phản ứng hữu cơ",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Nguyên tố nhóm IA và IIA",
+        "Nhiệt hóa học",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Sulfur & Hợp chất",
+        "Ăn mòn kim loại",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-02-tot-nghiep-2025.json",
+      "sizeKB": 29.6
+    },
+    {
+      "id": "de-nap-03-hk1-so-dak-nong-2025",
+      "title": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 21,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-03-hk1-so-dak-nong-2025.json",
+      "sizeKB": 25.3
+    },
+    {
+      "id": "de-nap-04-hk1-so-bac-ninh-2025",
+      "title": "Đề 04: Đề thi Cuối HK1 – Sở GD&ĐT Bắc Ninh (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 27,
+        "Vận dụng": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp hữu cơ",
+        "Đại cương Hóa học hữu cơ"
+      ],
+      "path": "data/de-nap-04-hk1-so-bac-ninh-2025.json",
+      "sizeKB": 23.7
+    },
+    {
+      "id": "de-nap-05-hk1-so-bac-giang-2025",
+      "title": "Đề 05: Đề thi Cuối HK1 – Sở GD&ĐT Bắc Giang (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 25,
+        "Vận dụng": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-05-hk1-so-bac-giang-2025.json",
+      "sizeKB": 24.4
+    },
+    {
+      "id": "de-nap-06-hk1-so-ha-nam-2025",
+      "title": "Đề 06: Sở GD&ĐT Tỉnh Hà Nam (HK1 2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 8,
+        "Cơ bản": 18,
+        "Vận dụng cao": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-06-hk1-so-ha-nam-2025.json",
+      "sizeKB": 27.9
+    },
+    {
+      "id": "de-nap-07-hk1-nguyen-thuong-hien-tphcm-2025",
+      "title": "Đề 07: THPT Nguyễn Thượng Hiền – TP.HCM (HK1 2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 10,
+        "Vận dụng cao": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-07-hk1-nguyen-thuong-hien-tphcm-2025.json",
+      "sizeKB": 28.1
+    },
+    {
+      "id": "de-nap-08-hk1-phan-dinh-phung-hn-2025",
+      "title": "Đề 08: THPT Phan Đình Phùng – Hà Nội (HK1 2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 5,
+        "Vận dụng cao": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Polymer"
+      ],
+      "path": "data/de-nap-08-hk1-phan-dinh-phung-hn-2025.json",
+      "sizeKB": 30.6
+    },
+    {
+      "id": "de-nap-09-hk1-chuyen-hung-vuong-pt-2025",
+      "title": "Đề 09: THPT Chuyên Hùng Vương – Phú Thọ (HK1 2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 16,
+        "Vận dụng": 11,
+        "Vận dụng cao": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-09-hk1-chuyen-hung-vuong-pt-2025.json",
+      "sizeKB": 30.4
+    },
+    {
+      "id": "de-nap-10-hk1-so-bac-giang-tap-huan-2025",
+      "title": "Đề 10: Sở GD&ĐT Tỉnh Bắc Giang – Đề tập huấn (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-10-hk1-so-bac-giang-tap-huan-2025.json",
+      "sizeKB": 24.7
+    },
+    {
+      "id": "de-nap-11-hk1-so-can-tho-2025",
+      "title": "Đề 11: Đề thi Cuối HK1 – Sở GD&ĐT TP Cần Thơ (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 25,
+        "Vận dụng": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-11-hk1-so-can-tho-2025.json",
+      "sizeKB": 27.0
+    },
+    {
+      "id": "de-nap-12-hk1-so-nam-dinh-2025",
+      "title": "Đề 12: Đề thi Cuối HK1 – Sở GD&ĐT Tỉnh Nam Định (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 25,
+        "Vận dụng": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-12-hk1-so-nam-dinh-2025.json",
+      "sizeKB": 30.2
+    },
+    {
+      "id": "de-nap-13-lan1-so-ninh-binh-2025",
+      "title": "Đề 13: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Ninh Bình (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Polymer"
+      ],
+      "path": "data/de-nap-13-lan1-so-ninh-binh-2025.json",
+      "sizeKB": 32.7
+    },
+    {
+      "id": "de-nap-14-lan1-so-vinh-phuc-2025",
+      "title": "Đề 14: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Vĩnh Phúc (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-nap-14-lan1-so-vinh-phuc-2025.json",
+      "sizeKB": 30.9
+    },
+    {
+      "id": "de-nap-15-lan1-so-ha-tinh-2025",
+      "title": "Đề 15: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Hà Tĩnh (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-nap-15-lan1-so-ha-tinh-2025.json",
+      "sizeKB": 32.6
+    },
+    {
+      "id": "de-nap-16-lan1-so-bac-lieu-2025",
+      "title": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Bạc Liêu (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 26,
+        "Vận dụng": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen"
+      ],
+      "path": "data/de-nap-16-lan1-so-bac-lieu-2025.json",
+      "sizeKB": 31.9
+    },
+    {
+      "id": "de-nap-17-lan1-so-lang-son-2025",
+      "title": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Lạng Sơn (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-nap-17-lan1-so-lang-son-2025.json",
+      "sizeKB": 31.5
+    },
+    {
+      "id": "de-nap-18-lan1-chuyen-phan-boi-chau-na-2025",
+      "title": "Đề 18: Đề thi thử Lần 1 – THPT Chuyên Phan Bội Châu, Nghệ An (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-nap-18-lan1-chuyen-phan-boi-chau-na-2025.json",
+      "sizeKB": 31.9
+    },
+    {
+      "id": "de-nap-19-lan1-chuyen-le-quy-don-vt-2025",
+      "title": "Đề 19: Đề thi thử Lần 1 – THPT Chuyên Lê Quý Đôn, Vũng Tàu (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen"
+      ],
+      "path": "data/de-nap-19-lan1-chuyen-le-quy-don-vt-2025.json",
+      "sizeKB": 30.0
+    },
+    {
+      "id": "de-nap-20-lan1-chuyen-vi-thanh-hg-2025",
+      "title": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-nap-20-lan1-chuyen-vi-thanh-hg-2025.json",
+      "sizeKB": 28.8
+    },
+    {
+      "id": "de-nap-21-lan1-so-quang-binh-2025",
+      "title": "Đề 21: Đề thi thử Lần 1 – Sở GD&ĐT Quảng Bình (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-21-lan1-so-quang-binh-2025.json",
+      "sizeKB": 31.2
+    },
+    {
+      "id": "de-nap-22-lan1-thanh-chuong-1-na-2025",
+      "title": "Đề 22: Đề thi thử Lần 1 – THPT Thanh Chương 1, Nghệ An (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-22-lan1-thanh-chuong-1-na-2025.json",
+      "sizeKB": 31.5
+    },
+    {
+      "id": "de-nap-23-so-ha-noi-2025",
+      "title": "Đề 23: Đề thi thử – Sở GD&ĐT Hà Nội (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-23-so-ha-noi-2025.json",
+      "sizeKB": 29.5
+    },
+    {
+      "id": "de-nap-24-chuyen-le-hong-phong-nd-2025",
+      "title": "Đề 24: Đề thi thử – THPT Chuyên Lê Hồng Phong, Nam Định (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 8
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-24-chuyen-le-hong-phong-nd-2025.json",
+      "sizeKB": 32.9
+    },
+    {
+      "id": "de-nap-25-lan1-chuyen-ha-long-qn-2025",
+      "title": "Đề 25: Đề thi thử Lần 1 – THPT Chuyên Hạ Long, Quảng Ninh (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-25-lan1-chuyen-ha-long-qn-2025.json",
+      "sizeKB": 28.5
+    }
+  ],
+  "updatedAt": "2026-12-24",
+  "totalBanks": 143
+}

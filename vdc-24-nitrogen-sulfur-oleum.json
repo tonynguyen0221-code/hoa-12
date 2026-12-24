@@ -1,0 +1,998 @@
+[
+  {
+    "id": "vdc24_q1",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 3)",
+    "stem": "<p>Điều chế NH<sub>3</sub> từ hỗn hợp gồm N<sub>2</sub> và H<sub>2</sub> (tỉ lệ mol tương ứng là 1: 3). Tỉ khối của hỗn hợp trước so với hỗn hợp sau phản ứng là 0,6. Hiệu suất phản ứng là</p>",
+    "options": [
+      "75%.",
+      "60%.",
+      "70%.",
+      "80%."
+    ],
+    "answer": "D",
+    "traps": [
+      "Nhầm d<sub>trước/sau</sub> = n<sub>trước</sub>/n<sub>sau</sub> thay vì n<sub>sau</sub>/n<sub>trước</sub>."
+    ],
+    "hints": [
+      "Chọn 1 mol N<sub>2</sub> và 3 mol H<sub>2</sub> (n<sub>T</sub> = 4 mol). Theo BTKL: n<sub>S</sub>/n<sub>T</sub> = M̄<sub>T</sub>/M̄<sub>S</sub> = 0,6.",
+      "n<sub>N<sub>2</sub> pư</sub> = (n<sub>T</sub> − n<sub>S</sub>)/2."
+    ],
+    "solution": "<p>Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 3 mol ⇒ n<sub>T</sub> = 4 mol.<br>Do tỉ lệ đúng hệ số (1: 3) nên hiệu suất tính theo N<sub>2</sub> hay H<sub>2</sub> đều như nhau.<br>Theo BTKL: n<sub>S</sub>/n<sub>T</sub> = M̄<sub>T</sub>/M̄<sub>S</sub> = 0,6 ⇒ n<sub>S</sub> = 4 × 0,6 = 2,4 mol.<br>n<sub>khí giảm</sub> = 4 − 2,4 = 1,6 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 1,6 / 2 = 0,8 mol.<br>H% = (0,8 / 1) × 100% = <strong>80%</strong> → Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q2",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 4)",
+    "stem": "<p>Hỗn hợp khí X gồm N<sub>2</sub> và H<sub>2</sub> có tỉ khối so với He bằng 1,8. Đun nóng X một thời gian trong bình kín (có bột Fe làm xúc tác), thu được hỗn hợp khí Y có tỉ khối so với He bằng 2. Hiệu suất của phản ứng tổng hợp NH<sub>3</sub> là</p>",
+    "options": [
+      "25%.",
+      "50%.",
+      "36%.",
+      "40%."
+    ],
+    "answer": "A",
+    "traps": [
+      "Tính hiệu suất theo H<sub>2</sub> (chất dư) thay vì theo N<sub>2</sub> (chất hết)."
+    ],
+    "hints": [
+      "M̄<sub>X</sub> = 1,8 × 4 = 7,2 → quy tắc đường chéo tìm tỉ lệ n(N<sub>2</sub>): n(H<sub>2</sub>) = 1: 4.",
+      "Hiệu suất tính theo N<sub>2</sub> vì 1/1 < 4/3."
+    ],
+    "solution": "<p>M̄<sub>X</sub> = 1,8 × 4 = 7,2; M̄<sub>Y</sub> = 2 × 4 = 8.<br>Quy tắc đường chéo: n<sub>N<sub>2</sub></sub> / n<sub>H<sub>2</sub></sub> = (7,2 − 2) / (28 − 7,2) = 5,2 / 20,8 = 1/4.<br>Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 4 mol (n<sub>X</sub> = 5 mol). Vì 1/1 < 4/3 nên hiệu suất tính theo N<sub>2</sub>.<br>n<sub>Y</sub> = 5 × (7,2 / 8) = 4,5 mol ⇒ n<sub>giảm</sub> = 0,5 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,25 mol.<br>H% = (0,25 / 1) × 100% = <strong>25%</strong> → Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q3",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 5)",
+    "stem": "<p>Hỗn hợp X gồm N<sub>2</sub> và H<sub>2</sub> có tỉ khối đối với H<sub>2</sub> bằng 3,6. Nung nóng X trong bình kín ở nhiệt độ khoảng 450 °C có bột Fe xúc tác, thu được hỗn hợp khí Y có số mol giảm 8% so với ban đầu. Hiệu suất của phản ứng tổng hợp NH<sub>3</sub> là</p>",
+    "options": [
+      "25%.",
+      "23%.",
+      "16%.",
+      "20%."
+    ],
+    "answer": "D",
+    "traps": [
+      "Lấy luôn 8% × 2 = 16% mà quên tỉ lệ mol ban đầu N<sub>2</sub>: H<sub>2</sub> = 1: 4 (tổng 5 mol)."
+    ],
+    "hints": [
+      "M̄<sub>X</sub> = 7,2 ⇒ chọn 1 mol N<sub>2</sub> và 4 mol H<sub>2</sub> (tổng 5 mol).",
+      "n<sub>giảm</sub> = 5 × 8% = 0,4 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,2 mol."
+    ],
+    "solution": "<p>M̄<sub>X</sub> = 3,6 × 2 = 7,2 ⇒ n<sub>N<sub>2</sub></sub>: n<sub>H<sub>2</sub></sub> = 1: 4. Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 4 mol (n<sub>X</sub> = 5 mol).<br>Số mol khí giảm: n<sub>giảm</sub> = 5 × 8% = 0,4 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,4 / 2 = 0,2 mol.<br>Vì 1/1 < 4/3 nên tính theo N<sub>2</sub>: H% = (0,2 / 1) × 100% = <strong>20%</strong> → Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q4",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 6)",
+    "stem": "<p>Cho 14,874 lít N<sub>2</sub> (đkc) tác dụng với lượng dư khí H<sub>2</sub>. Biết hiệu suất của phản ứng là 30%, khối lượng NH<sub>3</sub> tạo thành là</p>",
+    "options": [
+      "5,58 gam.",
+      "6,12 gam.",
+      "7,8 gam.",
+      "8,2 gam."
+    ],
+    "answer": "B",
+    "traps": [
+      "Quên nhân hệ số 2 khi chuyển từ n(N<sub>2</sub>) sang n(NH<sub>3</sub>)."
+    ],
+    "hints": [
+      "n(N<sub>2</sub>) = 14,874 / 24,79 = 0,6 mol.",
+      "m(NH<sub>3</sub>) = 2 × n(N<sub>2</sub>) × 30% × 17."
+    ],
+    "solution": "<p>n<sub>N<sub>2</sub></sub> = 14,874 / 24,79 = 0,6 mol.<br>N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub> ⇒ n<sub>NH<sub>3</sub></sub> = 2 × 0,6 × 30% = 0,36 mol.<br>m<sub>NH<sub>3</sub></sub> = 0,36 × 17 = <strong>6,12 gam</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q5",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 7)",
+    "stem": "<p>Để điều chế ra 2 lít NH<sub>3</sub> từ N<sub>2</sub> và H<sub>2</sub> với hiệu suất 25% thì cần thể tích N<sub>2</sub> ở cùng điều kiện là</p>",
+    "options": [
+      "8 lít.",
+      "4 lít.",
+      "2 lít.",
+      "1 lít."
+    ],
+    "answer": "B",
+    "traps": [
+      "Quên chia 2 theo hệ số phương trình N<sub>2</sub> → 2NH<sub>3</sub> (ra nhầm 8 lít)."
+    ],
+    "hints": [
+      "V(N<sub>2</sub> lý thuyết) = V(NH<sub>3</sub>) / 2 = 1 lít.",
+      "Tính chất tham gia (bên trái mũi tên) thì chia cho H%."
+    ],
+    "solution": "<p>Theo PTHH N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>: để tạo 2 lít NH<sub>3</sub> cần lý thuyết 1 lít N<sub>2</sub>.<br>Vì H = 25% nên V<sub>N<sub>2</sub> cần dùng</sub> = 1 / 0,25 = <strong>4 lít</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q6",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 8)",
+    "stem": "<p>Cho hỗn hợp khí X gồm N<sub>2</sub>, H<sub>2</sub>, NH<sub>3</sub> có tỉ khối so với khí hydrogen là 8. Dẫn hỗn hợp khí X đi qua dung dịch H<sub>2</sub>SO<sub>4</sub> đặc, dư thì thể tích khí còn lại một nửa. Thành phần % theo thể tích mỗi khí trong hỗn hợp X lần lượt là</p>",
+    "options": [
+      "25% N<sub>2</sub>, 25% H<sub>2</sub> và 50% NH<sub>3</sub>.",
+      "25% N<sub>2</sub>, 50% H<sub>2</sub> và 25% NH<sub>3</sub>.",
+      "50% N<sub>2</sub>, 25% H<sub>2</sub> và 25% NH<sub>3</sub>.",
+      "20% N<sub>2</sub>, 30% H<sub>2</sub> và 50% NH<sub>3</sub>."
+    ],
+    "answer": "A",
+    "traps": [
+      "Nhầm H<sub>2</sub>SO<sub>4</sub> đặc chỉ hút nước mà quên NH<sub>3</sub> bị H<sub>2</sub>SO<sub>4</sub> hấp thụ hoàn toàn."
+    ],
+    "hints": [
+      "H<sub>2</sub>SO<sub>4</sub> hấp thụ hết NH<sub>3</sub> ⇒ %V(NH<sub>3</sub>) = 50%.",
+      "Chọn 1 mol X: 0,5 mol NH<sub>3</sub>, a mol N<sub>2</sub>, (0,5 − a) mol H<sub>2</sub> có tổng khối lượng = 16 g."
+    ],
+    "solution": "<p>Chọn n<sub>X</sub> = 1 mol ⇒ m<sub>X</sub> = 8 × 2 = 16 g.<br>Qua H<sub>2</sub>SO<sub>4</sub> đặc dư, NH<sub>3</sub> bị hấp thụ hoàn toàn nên n<sub>NH<sub>3</sub></sub> = 0,5 mol (50%).<br>Đặt n<sub>N<sub>2</sub></sub> = a mol ⇒ n<sub>H<sub>2</sub></sub> = 0,5 − a mol.<br>Ta có: 0,5·17 + 28a + 2(0,5 − a) = 16 ⇒ 26a = 6,5 ⇒ a = 0,25 mol (25% N<sub>2</sub>, 25% H<sub>2</sub>) → Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q7",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 10)",
+    "stem": "<p>Cho 9,916 lít N<sub>2</sub> (đkc) tác dụng với 22,311 lít H<sub>2</sub> (đkc), thu được 3,4 gam NH<sub>3</sub>. Hiệu suất của phản ứng là</p>",
+    "options": [
+      "20%.",
+      "34%.",
+      "33,3%.",
+      "50%."
+    ],
+    "answer": "C",
+    "traps": [
+      "Tính hiệu suất theo N<sub>2</sub> (0,1/0,4 = 25%) mà quên kiểm tra H<sub>2</sub> mới là chất hết."
+    ],
+    "hints": [
+      "n(N<sub>2</sub>) = 0,4 mol; n(H<sub>2</sub>) = 0,9 mol ⇒ so sánh 0,4/1 > 0,9/3 nên H<sub>2</sub> thiếu.",
+      "n(NH<sub>3</sub>) = 0,2 mol ⇒ n(H<sub>2</sub> pư) = 0,3 mol."
+    ],
+    "solution": "<p>n<sub>N<sub>2</sub></sub> = 9,916 / 24,79 = 0,4 mol; n<sub>H<sub>2</sub></sub> = 22,311 / 24,79 = 0,9 mol; n<sub>NH<sub>3</sub></sub> = 3,4 / 17 = 0,2 mol.<br>So sánh tỉ lệ: 0,4/1 > 0,9/3 ⇒ hiệu suất tính theo H<sub>2</sub>.<br>n<sub>H<sub>2</sub> pư</sub> = 1,5 × 0,2 = 0,3 mol ⇒ H% = (0,3 / 0,9) × 100% = <strong>33,3%</strong> → Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q8",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 11)",
+    "stem": "<p>Thực hiện phản ứng giữa 8 mol H<sub>2</sub> và 6 mol N<sub>2</sub> (t°, xt). Hỗn hợp sau phản ứng được dẫn qua dung dịch H<sub>2</sub>SO<sub>4</sub> loãng dư (hấp thụ NH<sub>3</sub>), thấy còn lại 12 mol khí. Hiệu suất phản ứng tổng hợp NH<sub>3</sub> là</p>",
+    "options": [
+      "17%.",
+      "18,75%.",
+      "19%.",
+      "19,75%."
+    ],
+    "answer": "B",
+    "traps": [
+      "Nhầm số mol khí giảm đi (14 − 12 = 2 mol) bằng 2x thay vì 4x (vì cả NH<sub>3</sub> cũng bị H<sub>2</sub>SO<sub>4</sub> hấp thụ)."
+    ],
+    "hints": [
+      "12 mol khí còn lại chỉ gồm N<sub>2</sub> dư và H<sub>2</sub> dư: (6 − x) + (8 − 3x) = 12.",
+      "Giải ra x = 0,5 mol N<sub>2</sub> pư ⇒ tính H% theo H<sub>2</sub> (chất thiếu)."
+    ],
+    "solution": "<p>Đặt n<sub>N<sub>2</sub> pư</sub> = x mol ⇒ n<sub>H<sub>2</sub> pư</sub> = 3x mol.<br>Sau khi qua H<sub>2</sub>SO<sub>4</sub> loãng dư, NH<sub>3</sub> bị giữ lại, chỉ còn N<sub>2</sub> dư và H<sub>2</sub> dư:<br>(6 − x) + (8 − 3x) = 12 ⇒ 4x = 2 ⇒ x = 0,5 mol ⇒ n<sub>H<sub>2</sub> pư</sub> = 1,5 mol.<br>Vì 8/3 < 6/1 nên hiệu suất tính theo H<sub>2</sub>: H% = (1,5 / 8) × 100% = <strong>18,75%</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q9",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 12)",
+    "stem": "<p>Cho 30 lít khí nitrogen tác dụng với 30 lít H<sub>2</sub> trong điều kiện thích hợp và tạo ra một thể tích NH<sub>3</sub> là (các thể tích đo ở cùng điều kiện và hiệu suất phản ứng đạt 30%)</p>",
+    "options": [
+      "6 lít.",
+      "18 lít.",
+      "20 lít.",
+      "60 lít."
+    ],
+    "answer": "A",
+    "traps": [
+      "Tính theo N<sub>2</sub> (30 × 2 × 30% = 18 lít) mà quên H<sub>2</sub> mới là chất hết."
+    ],
+    "hints": [
+      "So sánh 30/1 > 30/3 ⇒ tính theo H<sub>2</sub>.",
+      "V(NH<sub>3</sub>) = V(H<sub>2</sub>) × (2/3) × 30%."
+    ],
+    "solution": "<p>Vì 30/1 > 30/3 nên tính sản phẩm theo H<sub>2</sub>.<br>V<sub>NH<sub>3</sub></sub> = 30 × (2/3) × 30% = <strong>6 lít</strong> → Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q10",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 13)",
+    "stem": "<p>Dùng 11,1555 lít khí hydrogen (đkc) với hiệu suất chuyển hóa thành ammonia là 33,33% thì có thể thu được khối lượng NH<sub>3</sub> là</p>",
+    "options": [
+      "17 gam NH<sub>3</sub>.",
+      "8,5 gam NH<sub>3</sub>.",
+      "5,1 gam NH<sub>3</sub>.",
+      "1,7 gam NH<sub>3</sub>."
+    ],
+    "answer": "D",
+    "traps": [
+      "Quên nhân hệ số tỉ lệ 2/3 giữa NH<sub>3</sub> và H<sub>2</sub>."
+    ],
+    "hints": [
+      "n(H<sub>2</sub>) = 11,1555 / 24,79 = 0,45 mol.",
+      "n(NH<sub>3</sub>) = 0,45 × (2/3) × (1/3) = 0,1 mol."
+    ],
+    "solution": "<p>n<sub>H<sub>2</sub></sub> = 11,1555 / 24,79 = 0,45 mol.<br>n<sub>NH<sub>3</sub></sub> = 0,45 × (2/3) × 33,33% ≈ 0,1 mol ⇒ m<sub>NH<sub>3</sub></sub> = 0,1 × 17 = <strong>1,7 gam</strong> → Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q11",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 14)",
+    "stem": "<p>Cần lấy bao nhiêu lít N<sub>2</sub> và H<sub>2</sub> (đkc) để thu được 51 gam NH<sub>3</sub> (hiệu suất phản ứng là 25%)?</p>",
+    "options": [
+      "V<sub>N<sub>2</sub></sub> = 148,74 lít; V<sub>H<sub>2</sub></sub> = 446,22 lít.",
+      "V<sub>N<sub>2</sub></sub> = 149,8 lít; V<sub>H<sub>2</sub></sub> = 446,22 lít.",
+      "V<sub>N<sub>2</sub></sub> = 148,74 lít; V<sub>H<sub>2</sub></sub> = 448,4 lít.",
+      "V<sub>N<sub>2</sub></sub> = 164,4 lít; V<sub>H<sub>2</sub></sub> = 413,6 lít."
+    ],
+    "answer": "A",
+    "traps": [
+      "Dùng nhầm 22,4 thay vì 24,79 lít/mol ở đkc."
+    ],
+    "hints": [
+      "n(NH<sub>3</sub>) = 51/17 = 3 mol ⇒ n(N<sub>2</sub> cần) = 1,5 / 0,25 = 6 mol.",
+      "V(H<sub>2</sub>) = 3 × V(N<sub>2</sub>)."
+    ],
+    "solution": "<p>n<sub>NH<sub>3</sub></sub> = 51 / 17 = 3 mol.<br>Với H = 25%: n<sub>N<sub>2</sub></sub> = (3/2) / 0,25 = 6 mol ⇒ V<sub>N<sub>2</sub></sub> = 6 × 24,79 = <strong>148,74 lít</strong>.<br>V<sub>H<sub>2</sub></sub> = 3 × 148,74 = <strong>446,22 lít</strong> → Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q12",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 15)",
+    "stem": "<p>Hỗn hợp X gồm N<sub>2</sub> và H<sub>2</sub> có tỉ lệ mol tương ứng là 1 : 4. Nung nóng X trong bình kín ở nhiệt độ khoảng 450 °C có bột Fe xúc tác, thu được hỗn hợp khí Y có tỉ khối so với H<sub>2</sub> bằng 4. Hiệu suất của phản ứng tổng hợp NH<sub>3</sub> là</p>",
+    "options": [
+      "20%.",
+      "25%.",
+      "30%.",
+      "10%."
+    ],
+    "answer": "B",
+    "traps": [
+      "Tính hiệu suất theo tổng số mol khí thay vì theo N<sub>2</sub>."
+    ],
+    "hints": [
+      "Chọn 1 mol N<sub>2</sub>, 4 mol H<sub>2</sub> ⇒ M̄<sub>X</sub> = (28 + 8)/5 = 7,2.",
+      "n<sub>Y</sub> = 5 × 7,2 / 8 = 4,5 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,25 mol."
+    ],
+    "solution": "<p>Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 4 mol ⇒ n<sub>X</sub> = 5 mol; M̄<sub>X</sub> = (28 + 8)/5 = 7,2.<br>M̄<sub>Y</sub> = 4 × 2 = 8 ⇒ n<sub>Y</sub> = 5 × 7,2 / 8 = 4,5 mol.<br>n<sub>N<sub>2</sub> pư</sub> = (5 − 4,5)/2 = 0,25 mol ⇒ H% = (0,25 / 1) × 100% = <strong>25%</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q13",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 17)",
+    "stem": "<p>Hỗn hợp X gồm N<sub>2</sub> và H<sub>2</sub> có M̄<sub>X</sub> = 12,4. Dẫn X đi qua bình đựng bột Fe rồi nung nóng (hiệu suất tổng hợp NH<sub>3</sub> đạt 40%), thu được hỗn hợp Y. M̄<sub>Y</sub> có giá trị là</p>",
+    "options": [
+      "15,12.",
+      "18,23.",
+      "14,76.",
+      "13,48."
+    ],
+    "answer": "C",
+    "traps": [
+      "Tính hiệu suất 40% theo N<sub>2</sub> thay vì theo H<sub>2</sub> (vì N<sub>2</sub>: H<sub>2</sub> = 2: 3 nên H<sub>2</sub> thiếu)."
+    ],
+    "hints": [
+      "Đường chéo: n(N<sub>2</sub>): n(H<sub>2</sub>) = (12,4 − 2): (28 − 12,4) = 2: 3.",
+      "n(H<sub>2</sub> pư) = 3 × 0,4 = 1,2 mol ⇒ n<sub>giảm</sub> = 0,8 mol ⇒ n<sub>Y</sub> = 4,2 mol."
+    ],
+    "solution": "<p>Quy tắc đường chéo: n<sub>N<sub>2</sub></sub> / n<sub>H<sub>2</sub></sub> = (12,4 − 2)/(28 − 12,4) = 10,4 / 15,6 = 2/3.<br>Chọn 2 mol N<sub>2</sub> và 3 mol H<sub>2</sub> (n<sub>X</sub> = 5 mol). Vì 3/3 < 2/1 nên H = 40% tính theo H<sub>2</sub>.<br>n<sub>H<sub>2</sub> pư</sub> = 3 × 0,4 = 1,2 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,4 mol ⇒ n<sub>giảm</sub> = 0,8 mol.<br>n<sub>Y</sub> = 5 − 0,8 = 4,2 mol ⇒ M̄<sub>Y</sub> = (5 × 12,4) / 4,2 ≈ <strong>14,76</strong> → Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q14",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 18)",
+    "stem": "<p>Cho 9,916 lít N<sub>2</sub> (đkc) tác dụng với lượng dư khí H<sub>2</sub>. Biết hiệu suất của phản ứng là 25%, khối lượng NH<sub>3</sub> tạo thành là bao nhiêu gam?</p>",
+    "answer": "3,4",
+    "tolerance": 0.05,
+    "unit": "gam",
+    "traps": [
+      "Quên nhân hệ số 2 tạo thành 2NH<sub>3</sub>."
+    ],
+    "hints": [
+      "n(N<sub>2</sub>) = 9,916 / 24,79 = 0,4 mol.",
+      "n(NH<sub>3</sub>) = 0,4 × 2 × 25% = 0,2 mol."
+    ],
+    "solution": "<p>n<sub>N<sub>2</sub></sub> = 9,916 / 24,79 = 0,4 mol.<br>n<sub>NH<sub>3</sub></sub> = 2 × 0,4 × 0,25 = 0,2 mol ⇒ m<sub>NH<sub>3</sub></sub> = 0,2 × 17 = <strong>3,4 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q15",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 19)",
+    "stem": "<p>Để điều chế ra 4 lít NH<sub>3</sub> từ N<sub>2</sub> và H<sub>2</sub> với hiệu suất 25% thì cần thể tích N<sub>2</sub> ở cùng điều kiện là bao nhiêu lít?</p>",
+    "answer": "8",
+    "tolerance": 0.05,
+    "unit": "lít",
+    "traps": [
+      "Nhân 0,25 thay vì chia 0,25."
+    ],
+    "hints": [
+      "V(N<sub>2</sub> lý thuyết) = 4 / 2 = 2 lít.",
+      "V(N<sub>2</sub> cần) = 2 / 0,25."
+    ],
+    "solution": "<p>N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub> ⇒ V<sub>N<sub>2</sub> lý thuyết</sub> = 4 / 2 = 2 lít.<br>Với H = 25%: V<sub>N<sub>2</sub> cần</sub> = 2 / 0,25 = <strong>8 lít</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q16",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 20)",
+    "stem": "<p>Cho 11,2 gam N<sub>2</sub> tác dụng 3 gam H<sub>2</sub>, thu được 42,143 lít hỗn hợp khí (đkc). Hiệu suất của phản ứng là bao nhiêu phần trăm?</p>",
+    "answer": "25",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Tính H% theo H<sub>2</sub> (0,3/1,5 = 20%) thay vì theo N<sub>2</sub> (chất thiếu)."
+    ],
+    "hints": [
+      "n(N<sub>2</sub>) = 0,4 mol; n(H<sub>2</sub>) = 1,5 mol ⇒ n<sub>T</sub> = 1,9 mol.",
+      "n<sub>S</sub> = 42,143 / 24,79 = 1,7 mol ⇒ n<sub>giảm</sub> = 0,2 mol ⇒ n(N<sub>2</sub> pư) = 0,1 mol."
+    ],
+    "solution": "<p>n<sub>N<sub>2</sub></sub> = 11,2/28 = 0,4 mol; n<sub>H<sub>2</sub></sub> = 3/2 = 1,5 mol (vì 0,4/1 < 1,5/3 nên tính theo N<sub>2</sub>).<br>n<sub>T</sub> = 1,9 mol; n<sub>S</sub> = 42,143 / 24,79 = 1,7 mol ⇒ n<sub>giảm</sub> = 0,2 mol.<br>n<sub>N<sub>2</sub> pư</sub> = 0,2 / 2 = 0,1 mol ⇒ H% = (0,1 / 0,4) × 100% = <strong>25%</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q17",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 21)",
+    "stem": "<p>Hỗn hợp X gồm N<sub>2</sub> và H<sub>2</sub> có tỉ lệ mol tương ứng là 1 : 3. Nung nóng X trong bình kín (450 °C, xúc tác Fe) một thời gian, thu được hỗn hợp khí có số mol giảm 5% so với ban đầu. Hiệu suất của phản ứng tổng hợp NH<sub>3</sub> là bao nhiêu phần trăm?</p>",
+    "answer": "10",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Lấy luôn 5% làm hiệu suất."
+    ],
+    "hints": [
+      "Chọn 1 mol N<sub>2</sub> và 3 mol H<sub>2</sub> (tổng 4 mol).",
+      "n<sub>giảm</sub> = 4 × 5% = 0,2 mol ⇒ n(N<sub>2</sub> pư) = 0,1 mol."
+    ],
+    "solution": "<p>Chọn n<sub>N<sub>2</sub></sub> = 1 mol, n<sub>H<sub>2</sub></sub> = 3 mol (n<sub>X</sub> = 4 mol).<br>n<sub>giảm</sub> = 4 × 5% = 0,2 mol ⇒ n<sub>N<sub>2</sub> pư</sub> = 0,2 / 2 = 0,1 mol.<br>H% = (0,1 / 1) × 100% = <strong>10%</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q18",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 1 – Câu 22)",
+    "stem": "<p>Một hỗn hợp khí gồm N<sub>2</sub> và H<sub>2</sub> có tỉ khối so với hydrogen là 4,9. Cho hỗn hợp đi qua chất xúc tác nung nóng được hỗn hợp mới có tỉ khối so với hydrogen là 6,125. Hiệu suất tổng hợp NH<sub>3</sub> là bao nhiêu? <em>(Kết quả làm tròn đến hàng phần mười)</em></p>",
+    "answer": "42,9",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Tính hiệu suất theo N<sub>2</sub> (1/3 = 33,3%) thay vì theo H<sub>2</sub> (vì N<sub>2</sub>: H<sub>2</sub> = 3: 7 nên H<sub>2</sub> thiếu)."
+    ],
+    "hints": [
+      "M̄<sub>T</sub> = 9,8 ⇒ đường chéo cho n(N<sub>2</sub>): n(H<sub>2</sub>) = 3: 7.",
+      "M̄<sub>S</sub> = 12,25 ⇒ n<sub>S</sub>/n<sub>T</sub> = 9,8/12,25 = 0,8 ⇒ n<sub>giảm</sub> = 2 mol (nếu chọn 10 mol T)."
+    ],
+    "solution": "<p>M̄<sub>T</sub> = 4,9 × 2 = 9,8; M̄<sub>S</sub> = 6,125 × 2 = 12,25.<br>Đường chéo: n<sub>N<sub>2</sub></sub> / n<sub>H<sub>2</sub></sub> = (9,8 − 2)/(28 − 9,8) = 7,8/18,2 = 3/7.<br>Chọn 3 mol N<sub>2</sub> và 7 mol H<sub>2</sub> (n<sub>T</sub> = 10 mol). Vì 7/3 < 3/1 nên H% tính theo H<sub>2</sub>.<br>n<sub>S</sub> = 10 × (9,8 / 12,25) = 8 mol ⇒ n<sub>giảm</sub> = 2 mol ⇒ n<sub>H<sub>2</sub> pư</sub> = (3/2) × 2 = 3 mol.<br>H% = (3 / 7) × 100% ≈ <strong>42,9%</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q19",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Hiệu suất tổng hợp NH₃, SO₃ (Phần B – Câu 16)",
+    "stem": "<p>Urea là loại phân đạm tốt nhất hiện nay. Một nhà máy sản xuất urea với nguyên liệu ban đầu là N<sub>2</sub>, H<sub>2</sub> và CO<sub>2</sub> trải qua hai giai đoạn như sau:</p><ul><li>Giai đoạn tổng hợp NH<sub>3</sub> từ N<sub>2</sub> và H<sub>2</sub> (hiệu suất 40%): N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub></li><li>Giai đoạn điều chế urea từ NH<sub>3</sub> và CO<sub>2</sub> (hiệu suất 45%): 2NH<sub>3</sub> + CO<sub>2</sub> → (NH<sub>2</sub>)<sub>2</sub>CO + H<sub>2</sub>O</li></ul><p>Để sản xuất 1,05 tấn phân urea có độ dinh dưỡng là 46%, cần dùng tối thiểu V m³ (đkc) khí nguyên liệu (N<sub>2</sub>, H<sub>2</sub> và CO<sub>2</sub>). Giá trị gần nhất của V là</p>",
+    "options": [
+      "8586.",
+      "10⁴⁵³.",
+      "9445.",
+      "12063."
+    ],
+    "answer": "B",
+    "traps": [
+      "Chia nhầm hiệu suất 40% cho cả CO<sub>2</sub> (CO<sub>2</sub> chỉ tham gia giai đoạn 2 có H = 45%).",
+      "Lấy 1,05 tấn chia 60 mà quên độ dinh dưỡng 46% là %N."
+    ],
+    "hints": [
+      "n<sub>urea</sub> = m<sub>N</sub> / 28 = (1,05·10<sup>6</sup> × 46%) / 28 = 17 250 mol.",
+      "n<sub>CO<sub>2</sub></sub> = n<sub>urea</sub> / 0,45; còn n<sub>N<sub>2</sub></sub> = n<sub>urea</sub> / (0,45 × 0,40) và n<sub>H<sub>2</sub></sub> = 3·n<sub>N<sub>2</sub></sub>."
+    ],
+    "solution": "<p><strong>Bước 1:</strong> Khối lượng N trong 1,05 tấn phân urea 46% N:<br>m<sub>N</sub> = 1,05 × 10<sup>6</sup> × 46% = 483 000 g ⇒ n<sub>(NH<sub>2</sub>)<sub>2</sub>CO</sub> = 483 000 / 28 = 17 250 mol.</p><p><strong>Bước 2:</strong> Tính số mol từng khí nguyên liệu:<br>n<sub>CO<sub>2</sub></sub> = 17 250 / 0,45 = 38 333,33 mol.<br>n<sub>NH<sub>3</sub> cần</sub> = 2 × 17 250 / 0,45 = 76 666,67 mol.<br>n<sub>N<sub>2</sub></sub> = (76 666,67 / 2) / 0,40 = 95 833,33 mol; n<sub>H<sub>2</sub></sub> = 3·n<sub>N<sub>2</sub></sub> = 287 500 mol.</p><p><strong>Bước 3:</strong> Tổng số mol khí = 38 333,33 + 95 833,33 + 287 500 = 421 666,67 mol.<br>V = 421 666,67 × 24,79 / 1000 ≈ <strong>10 453,1 m³</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q20",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 2 – Câu 6)",
+    "stem": "<p>Một nhà máy luyện kim, ở giai đoạn đầu của quá trình sản xuất Zn từ quặng blende thu được sản phẩm phụ là SO<sub>2</sub> theo sơ đồ phản ứng: ZnS + O<sub>2</sub> → ZnO + SO<sub>2</sub>. Đốt cháy 1 tấn quặng blende (chứa 77,6% khối lượng ZnS) bằng không khí, thu được tối đa V m³ khí SO<sub>2</sub> (đkc). Giá trị của V là</p>",
+    "options": [
+      "99,2.",
+      "198,3.",
+      "297,5.",
+      "396,6."
+    ],
+    "answer": "B",
+    "traps": [
+      "Nhầm M(ZnS) = 65 + 32 = 97 g/mol."
+    ],
+    "hints": [
+      "n(SO<sub>2</sub>) = n(ZnS) = 776 000 / 97 = 8 000 mol.",
+      "V = 8 000 × 24,79 / 1000 (m³)."
+    ],
+    "solution": "<p>m<sub>ZnS</sub> = 10<sup>6</sup> × 77,6% = 776 000 g ⇒ n<sub>ZnS</sub> = 776 000 / 97 = 8 000 mol.<br>Bảo toàn S: n<sub>SO<sub>2</sub></sub> = 8 000 mol ⇒ V = 8 000 × 24,79 / 1000 = <strong>198,32 m³</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q21",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 2 – Câu 7)",
+    "stem": "<p>Sulfur và quặng pyrite sắt là các nguyên liệu chính trong công nghiệp sản xuất sulfuric acid. Tại một nhà máy, cứ đốt cháy 1 tấn quặng pyrite sắt (chứa 84% khối lượng FeS<sub>2</sub>) bằng không khí, thu được tối đa V m³ khí SO<sub>2</sub> (đkc). Giá trị của V là</p>",
+    "options": [
+      "173,5.",
+      "347,0.",
+      "86,8.",
+      "477,2."
+    ],
+    "answer": "B",
+    "traps": [
+      "Quên nhân 2 vì 1 mol FeS<sub>2</sub> tạo 2 mol SO<sub>2</sub> (sẽ chọn nhầm A)."
+    ],
+    "hints": [
+      "n(FeS<sub>2</sub>) = 840 000 / 120 = 7 000 mol.",
+      "n(SO<sub>2</sub>) = 2 × n(FeS<sub>2</sub>) = 14 000 mol."
+    ],
+    "solution": "<p>n<sub>FeS<sub>2</sub></sub> = (10<sup>6</sup> × 84%) / 120 = 7 000 mol.<br>Bảo toàn S: n<sub>SO<sub>2</sub></sub> = 2 × 7 000 = 14 000 mol.<br>V = 14 000 × 24,79 / 1000 = <strong>347,06 m³</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q22",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 2 – Câu 8)",
+    "stem": "<p>Phản ứng chuyển hóa hydrogen sulfide trong khí thiên nhiên thành sulfur được thực hiện theo sơ đồ phản ứng: H<sub>2</sub>S + SO<sub>2</sub> → S + H<sub>2</sub>O. Khối lượng sulfur tối đa tạo ra khi chuyển hóa 1 000 m³ khí thiên nhiên (đkc, chứa 5 mg H<sub>2</sub>S/m³) là</p>",
+    "options": [
+      "10,0 g.",
+      "5,0 g.",
+      "7,06 g.",
+      "100,0 g."
+    ],
+    "answer": "C",
+    "traps": [
+      "Quên cân bằng phương trình 2H<sub>2</sub>S + SO<sub>2</sub> → 3S + 2H<sub>2</sub>O (chỉ lấy n<sub>S</sub> = n<sub>H<sub>2</sub>S</sub> sẽ ra 4,71 g)."
+    ],
+    "hints": [
+      "2H<sub>2</sub>S + SO<sub>2</sub> → 3S + 2H<sub>2</sub>O ⇒ n(S) = 1,5 × n(H<sub>2</sub>S).",
+      "Tổng m(H<sub>2</sub>S) = 1000 × 5 mg = 5 g."
+    ],
+    "solution": "<p>m<sub>H<sub>2</sub>S</sub> = 1 000 × 5 mg = 5 000 mg = 5 g ⇒ n<sub>H<sub>2</sub>S</sub> = 5 / 34 mol.<br>PTHH: 2H<sub>2</sub>S + SO<sub>2</sub> → 3S + 2H<sub>2</sub>O ⇒ n<sub>S</sub> = (3/2) × (5/34) mol.<br>m<sub>S</sub> = (3/2) × (5/34) × 32 ≈ <strong>7,06 g</strong> → Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q23",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 2 – Câu 9)",
+    "stem": "<p>Trong sản xuất phân bón, superphosphate kép chứa thành phần dinh dưỡng là Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub>, được sản xuất từ quặng phosphorite theo hai giai đoạn sau:</p><p>Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> + 3H<sub>2</sub>SO<sub>4</sub> → 2H<sub>3</sub>PO<sub>4</sub> + 3CaSO<sub>4</sub></p><p>Ca<sub>3</sub>(PO<sub>4</sub>)<sub>2</sub> + 4H<sub>3</sub>PO<sub>4</sub> → 3Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub></p><p>Để sản xuất được 1 tấn Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> với hiệu suất của cả quá trình là 80% thì cần bao nhiêu tấn dung dịch H<sub>2</sub>SO<sub>4</sub> 70%? <em>(Kết quả làm tròn đến hàng phần mười)</em></p>",
+    "answer": "1,5",
+    "tolerance": 0.05,
+    "unit": "tấn",
+    "traps": [
+      "Nhầm tỉ lệ 3 H<sub>2</sub>SO<sub>4</sub>: 3 Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> thay vì 6 H<sub>2</sub>SO<sub>4</sub>: 3 Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> (tức 2: 1)."
+    ],
+    "hints": [
+      "Nhân PT(1) với 2 rồi cộng PT(2) ⇒ 6H<sub>2</sub>SO<sub>4</sub> → 3Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub>, tức tỉ lệ 2: 1.",
+      "m<sub>dd</sub> = m<sub>ct</sub> / (0,8 × 0,7)."
+    ],
+    "solution": "<p>Cộng 2×PT(1) + PT(2): 6H<sub>2</sub>SO<sub>4</sub> → 3Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub> ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 2·n<sub>Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub></sub>.<br>M<sub>Ca(H<sub>2</sub>PO<sub>4</sub>)<sub>2</sub></sub> = 234 g/mol.<br>Khối lượng H<sub>2</sub>SO<sub>4</sub> lý thuyết = (1 / 234) × 2 × 98 = 0,8376 tấn.<br>Với H = 80% và C% = 70%: m<sub>dd H<sub>2</sub>SO<sub>4</sub></sub> = 0,8376 / (0,8 × 0,7) ≈ <strong>1,5 tấn</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q24",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 2 – Câu 10)",
+    "stem": "<p>Trong công nghiệp, người ta sản xuất nitric acid (HNO<sub>3</sub>) từ ammonia theo sơ đồ chuyển hóa: NH<sub>3</sub> → NO → NO<sub>2</sub> → HNO<sub>3</sub>. Tính số kg dung dịch HNO<sub>3</sub> 60% điều chế được từ 340 kg ammonia, biết rằng hiệu suất của toàn bộ quá trình là 90%.</p>",
+    "answer": "1890",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Quên chia cho 0,6 để ra khối lượng dung dịch 60%."
+    ],
+    "hints": [
+      "n(NH<sub>3</sub>) = 340 / 17 = 20 kmol ⇒ n(HNO<sub>3</sub>) = 20 × 0,9 = 18 kmol.",
+      "m<sub>dd</sub> = (18 × 63) / 0,6."
+    ],
+    "solution": "<p>Bảo toàn N: NH<sub>3</sub> → HNO<sub>3</sub>.<br>n<sub>NH<sub>3</sub></sub> = 340 / 17 = 20 kmol ⇒ n<sub>HNO<sub>3</sub></sub> = 20 × 90% = 18 kmol.<br>m<sub>HNO<sub>3</sub></sub> = 18 × 63 = 1134 kg ⇒ m<sub>dd 60%</sub> = 1134 / 0,6 = <strong>1890 kg</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q25",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 2 – Câu 11)",
+    "stem": "Năm 1872 Robert Angus Smith - nhà hoá học người Scotland đã trình bày chi tiết về hiện tượng mưa acid. Đến cuối những năm 1960, mưa acid đã thực sự ảnh hưởng đến môi trường các vùng rộng lớn ở Tây Âu và Đông Bắc Mỹ. Ngày nay, mưa acid trở thành một trong các thảm họa môi trường toàn cầu. Cho các phát biểu sau\n(1) Khi nước mưa có pH nhỏ hơn 4,5 thì gọi là hiện tượng mưa acid.\n(2) Tác nhân chính gây mưa acid là SO₂ và CH₄.\n(3) Mưa acid gây tác động xấu đối với môi trường, con người và sinh vật, ăn mòn các công trình xây dựng, kiến trúc bằng đá và kim loại…\n(4) Tại một làng nghề thủ công mĩ nghệ, sulfur dioxide được dùng là chất chống mốc cho các sản phẩm mây tre đan. Trong một ngày, một làng nghề đốt cháy hoàn toàn 30 kg sulfur để tạo thành sulfur dioxide. Giả thiết có 25% lượng khí SO₂ trên bay vào khí quyển và chuyển hóa hết thành H₂SO₄ trong nước mưa theo sơ đồ sau: SO₂ —(+O₂, xt)→ SO₃ —(+H₂O)→ H₂SO₄ Nếu nồng độ H₂SO₄ trong nước mưa là 1,25·10⁻⁵ M thì thể tích nước mưa bị nhiễm acid là 18750 m³ (kết quả chỉ làm tròn đến phần nguyên ở phép tính cuối cùng).\nLiệt kê các phát biểu đúng theo thứ tự tăng dần.",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [
+      "Đổi nhầm đơn vị từ lít sang nghìn m³ (1 nghìn m³ = 10<sup>6</sup> lít)."
+    ],
+    "hints": [
+      "n(S) = 20 000 / 32 = 625 mol ⇒ n(H<sub>2</sub>SO<sub>4</sub>) = 625 × 20% = 125 mol.",
+      "V (lít) = 125 / (1,25·10<sup>−5</sup>) = 10<sup>7</sup> lít = 10 nghìn m³."
+    ],
+    "solution": "<p>(1) <b>Sai</b>: nước mưa có pH nhỏ hơn 5,6 đã được gọi là mưa acid.</p><p>(2) <b>Sai</b>: tác nhân chính gây mưa acid là SO₂ và NOₓ (không phải CH₄).</p><p>(3) <b>Đúng</b>.</p><p>(4) <b>Đúng</b>: n(S) = 30 000 / 32 = 937,5 mol ⇒ n(H₂SO₄) = 937,5 × 25% = 234,375 mol ⇒ V = 234,375 / (1,25 × 10⁻⁵) = 18 750 000 L = 18 750 m³.</p><p>⇒ Các phát biểu đúng: <b>34</b>.</p>"
+  },
+  {
+    "id": "vdc24_q26",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 2 – Câu 12)",
+    "stem": "Khi đốt cháy các hợp chất hữu cơ có chứa sulfur thì thu được sản phẩm cháy có chứa khí sulfur dioxide. Lượng khí SO₂ này có thể được xác định bằng phản ứng với hydrogen peroxide: H₂O₂ + SO₂ → H₂SO₄. Sau đó, H₂SO₄ được chuẩn độ với dung dịch NaOH: H₂SO₄ + 2NaOH → Na₂SO₄ + H₂O. Nếu đốt cháy hoàn toàn 1,302 gam mẫu than, sau đó dẫn sản phẩm cháy qua dung dịch hydrogen peroxide. Kết thúc phản ứng, lấy dung dịch thu được đem chuẩn độ, kết quả thấy vừa hết 28,44 mL dung dịch NaOH 0,1M. Tính % khối lượng sulfur có trong mẫu than. Kết quả làm tròn đến hàng phần mười.",
+    "answer": "3,5",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Quên chia 2 khi tính n(H<sub>2</sub>SO<sub>4</sub>) = ½ n(NaOH)."
+    ],
+    "hints": [
+      "n(S) = n(H<sub>2</sub>SO<sub>4</sub>) = ½ n(NaOH) = 0,5 × 0,02844 × 0,1 = 1,422·10<sup>−3</sup> mol.",
+      "%m<sub>S</sub> = (1,422·10<sup>−3</sup> × 32 / 1,302) × 100%."
+    ],
+    "solution": "<p>n<sub>NaOH</sub> = 0,02844 × 0,1 = 2,844 × 10<sup>−3</sup> mol.<br>n<sub>S</sub> = n<sub>SO<sub>2</sub></sub> = n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = ½ n<sub>NaOH</sub> = 1,422 × 10<sup>−3</sup> mol.<br>%m<sub>S</sub> = (1,422 × 10<sup>−3</sup> × 32 / 1,302) × 100% ≈ <strong>3,5%</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q27",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 3 – Câu 3)",
+    "stem": "<p>Dung dịch X chứa các ion: Fe<sup>3+</sup>, SO<sub>4</sub><sup>2−</sup>, NH<sub>4</sub><sup>+</sup>, Cl<sup>−</sup>. Chia dung dịch X thành hai phần bằng nhau:</p><ul><li>Phần một tác dụng với lượng dư dung dịch NaOH, đun nóng thu được 0,672 lít khí (đktc) và 1,07 gam kết tủa.</li><li>Phần hai tác dụng với lượng dư dung dịch BaCl<sub>2</sub>, thu được 4,66 gam kết tủa.</li></ul><p>Tổng khối lượng các muối khan thu được khi cô cạn dung dịch X là</p>",
+    "options": [
+      "3,73 gam.",
+      "7,04 gam.",
+      "7,46 gam.",
+      "3,52 gam."
+    ],
+    "answer": "C",
+    "traps": [
+      "Quên nhân đôi (2 phần) nên chọn nhầm A (3,73 gam)."
+    ],
+    "hints": [
+      "Trong ½ dung dịch X: n(NH<sub>4</sub><sup>+</sup>) = 0,03; n(Fe<sup>3+</sup>) = 0,01; n(SO<sub>4</sub><sup>2−</sup>) = 0,02 mol.",
+      "Dùng bảo toàn điện tích tìm n(Cl<sup>−</sup>) = 0,02 mol, tính m<sub>1 phần</sub> rồi nhân 2."
+    ],
+    "solution": "<p>Xét 1 phần dung dịch X:<br>n<sub>NH<sub>4</sub><sup>+</sup></sub> = 0,672/22,4 = 0,03 mol; n<sub>Fe<sup>3+</sup></sub> = 1,07/107 = 0,01 mol; n<sub>SO<sub>4</sub><sup>2−</sup></sub> = 4,66/233 = 0,02 mol.<br>Bảo toàn điện tích: 3·0,01 + 0,03 = 2·0,02 + n<sub>Cl<sup>−</sup></sub> ⇒ n<sub>Cl<sup>−</sup></sub> = 0,02 mol.<br>m<sub>muối (1 phần)</sub> = 0,01·56 + 0,03·18 + 0,02·96 + 0,02·35,5 = 3,73 g.<br>Cô cạn cả dung dịch X thu được: 2 × 3,73 = <strong>7,46 gam</strong> → Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q28",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 3 – Câu 4)",
+    "stem": "<p>Có 100 mL dung dịch X gồm: NH<sub>4</sub><sup>+</sup>, K<sup>+</sup>, CO<sub>3</sub><sup>2−</sup>, SO<sub>4</sub><sup>2−</sup>. Chia dung dịch X làm 2 phần bằng nhau. Phần 1 cho tác dụng với dung dịch Ba(OH)<sub>2</sub> dư, thu được 7,437 lít (đkc) khí NH<sub>3</sub> và 43 gam kết tủa. Phần 2 tác dụng với lượng dư dung dịch HCl, thu được 2,24 lít (đktc) khí CO<sub>2</sub>. Cô cạn dung dịch X thu được m gam muối khan. Giá trị của m là</p>",
+    "options": [
+      "24,9.",
+      "44,4.",
+      "49,8.",
+      "34,2."
+    ],
+    "answer": "C",
+    "traps": [
+      "Quên nhân 2 cho cả dung dịch X nên chọn nhầm A (24,9 g).",
+      "Quên kết tủa 43 g gồm cả BaCO<sub>3</sub> và BaSO<sub>4</sub>."
+    ],
+    "hints": [
+      "Trong 1 phần: n(NH<sub>4</sub><sup>+</sup>) = 0,3 mol; n(CO<sub>3</sub><sup>2−</sup>) = 0,1 mol ⇒ m(BaCO<sub>3</sub>) = 19,7 g.",
+      "m(BaSO<sub>4</sub>) = 43 − 19,7 = 23,3 g ⇒ n(SO<sub>4</sub><sup>2−</sup>) = 0,1 mol ⇒ BTĐT tìm n(K<sup>+</sup>)."
+    ],
+    "solution": "<p>Xét 1 phần dung dịch X:<br>n<sub>NH<sub>4</sub><sup>+</sup></sub> = 7,437 / 24,79 = 0,3 mol; n<sub>CO<sub>3</sub><sup>2−</sup></sub> = 2,24 / 22,4 = 0,1 mol.<br>m<sub>BaCO<sub>3</sub></sub> = 0,1 × 197 = 19,7 g ⇒ m<sub>BaSO<sub>4</sub></sub> = 43 − 19,7 = 23,3 g ⇒ n<sub>SO<sub>4</sub><sup>2−</sup></sub> = 0,1 mol.<br>Bảo toàn điện tích: 0,3 + n<sub>K<sup>+</sup></sub> = 2·0,1 + 2·0,1 ⇒ n<sub>K<sup>+</sup></sub> = 0,1 mol.<br>m<sub>1 phần</sub> = 0,3·18 + 0,1·39 + 0,1·60 + 0,1·96 = 24,9 g ⇒ m<sub>X</sub> = 2 × 24,9 = <strong>49,8 gam</strong> → Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q29",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học & pH",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 3 – Câu 5)",
+    "stem": "<p>Dung dịch E chứa các ion Mg<sup>2+</sup>, SO<sub>4</sub><sup>2−</sup>, NH<sub>4</sub><sup>+</sup>, Cl<sup>−</sup>. Chia dung dịch E ra hai phần bằng nhau: Cho phần một tác dụng với dung dịch NaOH dư, đun nóng, được 0,58 gam kết tủa và 0,7437 lít khí (đkc). Phần hai tác dụng với dung dịch BaCl<sub>2</sub> dư, được 4,66 gam kết tủa. Tổng khối lượng các chất tan trong dung dịch E bằng</p>",
+    "options": [
+      "6,11 gam.",
+      "3,055 gam.",
+      "5,35 gam.",
+      "9,165 gam."
+    ],
+    "answer": "A",
+    "traps": [
+      "Quên nhân đôi cho cả dung dịch E nên chọn nhầm B (3,055 gam)."
+    ],
+    "hints": [
+      "Trong 1 phần: n(Mg<sup>2+</sup>) = 0,01; n(NH<sub>4</sub><sup>+</sup>) = 0,03; n(SO<sub>4</sub><sup>2−</sup>) = 0,02 mol.",
+      "BTĐT ⇒ n(Cl<sup>−</sup>) = 0,01 mol ⇒ m<sub>1 phần</sub> = 3,055 g."
+    ],
+    "solution": "<p>Xét 1 phần dung dịch E:<br>n<sub>Mg<sup>2+</sup></sub> = 0,58/58 = 0,01 mol; n<sub>NH<sub>4</sub><sup>+</sup></sub> = 0,7437/24,79 = 0,03 mol; n<sub>SO<sub>4</sub><sup>2−</sup></sub> = 4,66/233 = 0,02 mol.<br>Bảo toàn điện tích: 2·0,01 + 0,03 = 2·0,02 + n<sub>Cl<sup>−</sup></sub> ⇒ n<sub>Cl<sup>−</sup></sub> = 0,01 mol.<br>m<sub>1 phần</sub> = 0,01·24 + 0,03·18 + 0,02·96 + 0,01·35,5 = 3,055 g.<br>Tổng khối lượng chất tan trong E = 2 × 3,055 = <strong>6,11 gam</strong> → Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q30",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 1)",
+    "stem": "<p>Hòa tan hết 1,69 gam oleum có công thức H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub> vào nước dư. Trung hòa dung dịch thu được cần V mL dung dịch KOH 1 M. Giá trị của V là</p>",
+    "options": [
+      "10.",
+      "40.",
+      "30.",
+      "20."
+    ],
+    "answer": "B",
+    "traps": [
+      "Quên hệ số 2 khi trung hòa H<sub>2</sub>SO<sub>4</sub> bằng KOH (ra nhầm 20 mL)."
+    ],
+    "hints": [
+      "M(H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>) = 98 + 3×80 = 338 g/mol.",
+      "1 mol oleum tạo 4 mol H<sub>2</sub>SO<sub>4</sub> cần 8 mol KOH."
+    ],
+    "solution": "<p>n<sub>oleum</sub> = 1,69 / 338 = 0,005 mol.<br>H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub> + 3H<sub>2</sub>O → 4H<sub>2</sub>SO<sub>4</sub> ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,02 mol.<br>n<sub>KOH</sub> = 2·n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,04 mol ⇒ V = <strong>40 mL</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q31",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 2)",
+    "stem": "<p>Hòa tan m gam SO<sub>3</sub> vào 180 gam dung dịch H<sub>2</sub>SO<sub>4</sub> 20% thu được dung dịch H<sub>2</sub>SO<sub>4</sub> 32,5%. Giá trị m là</p>",
+    "options": [
+      "33,3.",
+      "25,0.",
+      "12,5.",
+      "32,0."
+    ],
+    "answer": "B",
+    "traps": [
+      "Nhầm m gam SO<sub>3</sub> tạo ra m gam H<sub>2</sub>SO<sub>4</sub> (quên nhân 98/80)."
+    ],
+    "hints": [
+      "m(H<sub>2</sub>SO<sub>4</sub> tạo thêm) = (98/80)·m = 1,225m.",
+      "Lập phương trình C%: (36 + 1,225m) / (180 + m) = 0,325."
+    ],
+    "solution": "<p>m<sub>H<sub>2</sub>SO<sub>4</sub> ban đầu</sub> = 180 × 20% = 36 g.<br>SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub> ⇒ m<sub>H<sub>2</sub>SO<sub>4</sub> thêm</sub> = (98/80)m = 1,225m.<br>C% = (36 + 1,225m) / (180 + m) = 0,325 ⇒ 0,9m = 22,5 ⇒ m = <strong>25,0 g</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q32",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 3)",
+    "stem": "<p>Sau khi hòa tan 8,36 gam oleum X vào nước được dung dịch Y, để trung hòa dung dịch Y cần 200 mL dung dịch NaOH 1 M. Công thức của X là</p>",
+    "options": [
+      "H<sub>2</sub>SO<sub>4</sub>·10SO<sub>3</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>·4SO<sub>3</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>·5SO<sub>3</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>·2SO<sub>3</sub>."
+    ],
+    "answer": "B",
+    "traps": [
+      "Đặt n(H<sub>2</sub>SO<sub>4</sub>) = n(NaOH) = 0,2 mol thay vì 0,1 mol."
+    ],
+    "hints": [
+      "n(H<sub>2</sub>SO<sub>4</sub>) = ½ n(NaOH) = 0,1 mol ⇒ n(oleum) = 0,1 / (n + 1).",
+      "(98 + 80n) × 0,1 / (n + 1) = 8,36."
+    ],
+    "solution": "<p>n<sub>NaOH</sub> = 0,2 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,1 mol.<br>Đặt công thức oleum là H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> ⇒ n<sub>oleum</sub> = 0,1 / (n + 1).<br>Ta có: (98 + 80n) × 0,1 / (n + 1) = 8,36 ⇒ 9,8 + 8n = 8,36n + 8,36 ⇒ n = 4.<br>Công thức X là <strong>H<sub>2</sub>SO<sub>4</sub>·4SO<sub>3</sub></strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q33",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 4)",
+    "stem": "<p>Cho 0,015 mol một loại hợp chất oleum vào nước thu được 200 mL dung dịch X. Để trung hòa 100 mL dung dịch X cần dùng 200 mL dung dịch NaOH 0,15 M. Phần trăm về khối lượng của nguyên tố sulfur trong oleum trên là</p>",
+    "options": [
+      "32,65%.",
+      "35,95%.",
+      "37,86%.",
+      "23,97%."
+    ],
+    "answer": "B",
+    "traps": [
+      "Quên nhân đôi lượng NaOH (vì chỉ trung hòa 100 mL trên tổng 200 mL dung dịch X)."
+    ],
+    "hints": [
+      "n(NaOH cho 200 mL X) = 2 × 0,2 × 0,15 = 0,06 mol ⇒ n(H<sub>2</sub>SO<sub>4</sub>) = 0,03 mol.",
+      "n + 1 = 0,03 / 0,015 = 2 ⇒ n = 1 (H<sub>2</sub>SO<sub>4</sub>·SO<sub>3</sub>)."
+    ],
+    "solution": "<p>Trong 200 mL dung dịch X: n<sub>NaOH</sub> = 2 × (0,2 × 0,15) = 0,06 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,03 mol.<br>Số nguyên tử S trong 1 phân tử oleum: n + 1 = 0,03 / 0,015 = 2 ⇒ n = 1 (H<sub>2</sub>SO<sub>4</sub>·SO<sub>3</sub>, M = 178).<br>%m<sub>S</sub> = (2 × 32 / 178) × 100% ≈ <strong>35,95%</strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q34",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 5)",
+    "stem": "<p>Sau khi đem hòa tan 41,8 gam oleum vào nước cần dùng 500 mL dung dịch NaOH 2 M để trung hòa hết dung dịch tạo thành. Công thức oleum là</p>",
+    "options": [
+      "H<sub>2</sub>SO<sub>4</sub>·SO<sub>3</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>·4SO<sub>3</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>·2SO<sub>3</sub>."
+    ],
+    "answer": "B",
+    "traps": [
+      "Quên chia 2 khi tính số mol H<sub>2</sub>SO<sub>4</sub> từ số mol NaOH."
+    ],
+    "hints": [
+      "n(H<sub>2</sub>SO<sub>4</sub>) = ½ × 0,5 × 2 = 0,5 mol.",
+      "(98 + 80n) × 0,5 / (n + 1) = 41,8."
+    ],
+    "solution": "<p>n<sub>NaOH</sub> = 1 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,5 mol.<br>Ta có: (98 + 80n) × 0,5 / (n + 1) = 41,8 ⇒ 49 + 40n = 41,8n + 41,8 ⇒ n = 4.<br>Công thức oleum là <strong>H<sub>2</sub>SO<sub>4</sub>·4SO<sub>3</sub></strong> → Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q35",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 6)",
+    "stem": "<p>Cho 0,1 mol một loại hợp chất oleum vào nước thu được 2,0 lít dung dịch X. Để trung hòa 1 lít dung dịch X cần dùng 400 mL dung dịch KOH 1 M. Phần trăm về khối lượng của nguyên tố sulfur trong oleum trên là</p>",
+    "options": [
+      "35,96%.",
+      "37,21%.",
+      "37,87%.",
+      "38,28%."
+    ],
+    "answer": "C",
+    "traps": [
+      "Quên nhân đôi cho 2,0 lít dung dịch X."
+    ],
+    "hints": [
+      "Trong 2 lít X: n(KOH) = 0,8 mol ⇒ n(H<sub>2</sub>SO<sub>4</sub>) = 0,4 mol.",
+      "n + 1 = 0,4 / 0,1 = 4 ⇒ H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub> (M = 338)."
+    ],
+    "solution": "<p>Trong 2,0 lít dung dịch X: n<sub>KOH</sub> = 2 × 0,4 = 0,8 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,4 mol.<br>n + 1 = 0,4 / 0,1 = 4 ⇒ n = 3 (H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>, M = 338).<br>%m<sub>S</sub> = (4 × 32 / 338) × 100% ≈ <strong>37,87%</strong> → Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q36",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 7)",
+    "stem": "<p>Để trung hòa hoàn toàn 67,6 gam oleum cần 160 mL dung dịch NaOH 32% (D = 1,25 g/mL). Thành phần phần trăm khối lượng của SO<sub>3</sub> trong oleum là</p>",
+    "options": [
+      "44,94%.",
+      "62,02%.",
+      "71,01%.",
+      "76,56%."
+    ],
+    "answer": "C",
+    "traps": [
+      "Quên nhân D = 1,25 g/mL khi tính khối lượng dung dịch NaOH."
+    ],
+    "hints": [
+      "m<sub>dd NaOH</sub> = 160 × 1,25 = 200 g ⇒ n(NaOH) = 1,6 mol ⇒ n(H<sub>2</sub>SO<sub>4</sub>) = 0,8 mol.",
+      "Giải ra n = 3 (H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>) ⇒ %SO<sub>3</sub> = 240 / 338."
+    ],
+    "solution": "<p>m<sub>dd NaOH</sub> = 160 × 1,25 = 200 g ⇒ m<sub>NaOH</sub> = 64 g ⇒ n<sub>NaOH</sub> = 1,6 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,8 mol.<br>Ta có: (98 + 80n) × 0,8 / (n + 1) = 67,6 ⇒ 78,4 + 64n = 67,6n + 67,6 ⇒ n = 3 (H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub>).<br>%m<sub>SO<sub>3</sub></sub> = (3 × 80 / 338) × 100% ≈ <strong>71,01%</strong> → Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q37",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 8)",
+    "stem": "<p>Oxi hóa hoàn toàn 12,395 lít SO<sub>2</sub> (đkc) bằng không khí (dư) ở nhiệt độ cao, có chất xúc tác. Hòa tan toàn bộ sản phẩm vào 210 gam dung dịch H<sub>2</sub>SO<sub>4</sub> 10% thu được dung dịch X. Các phản ứng xảy ra hoàn toàn. Nồng độ phần trăm khối lượng của dung dịch X là</p>",
+    "options": [
+      "16%.",
+      "24%.",
+      "28%.",
+      "32%."
+    ],
+    "answer": "C",
+    "traps": [
+      "Cộng nhầm m(H<sub>2</sub>SO<sub>4</sub>) = 49 g vào mẫu số m<sub>dd</sub> thay vì cộng m(SO<sub>3</sub>) = 40 g."
+    ],
+    "hints": [
+      "n(SO<sub>3</sub>) = n(SO<sub>2</sub>) = 0,5 mol ⇒ m(SO<sub>3</sub>) = 40 g, tạo thêm 49 g H<sub>2</sub>SO<sub>4</sub>.",
+      "C% = (21 + 49) / (210 + 40)."
+    ],
+    "solution": "<p>n<sub>SO<sub>2</sub></sub> = 12,395 / 24,79 = 0,5 mol ⇒ n<sub>SO<sub>3</sub></sub> = 0,5 mol (m<sub>SO<sub>3</sub></sub> = 40 g).<br>SO<sub>3</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>4</sub> (0,5 mol = 49 g).<br>m<sub>H<sub>2</sub>SO<sub>4</sub> tổng</sub> = 210 × 10% + 49 = 70 g; m<sub>dd X</sub> = 210 + 40 = 250 g.<br>C% = (70 / 250) × 100% = <strong>28%</strong> → Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q38",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 9)",
+    "stem": "<p>Hòa tan hết 5,07 gam oleum có công thức H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub> vào nước dư. Trung hòa dung dịch thu được cần V mL dung dịch NaOH 1 M. Giá trị của V là bao nhiêu?</p>",
+    "answer": "120",
+    "tolerance": 0.5,
+    "unit": "mL",
+    "traps": [
+      "Quên nhân 2 cho 2H<sup>+</sup> của H<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "hints": [
+      "n(oleum) = 5,07 / 338 = 0,015 mol.",
+      "n(NaOH) = 0,015 × 4 × 2 = 0,12 mol."
+    ],
+    "solution": "<p>n<sub>oleum</sub> = 5,07 / 338 = 0,015 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 4 × 0,015 = 0,06 mol.<br>n<sub>NaOH</sub> = 2 × 0,06 = 0,12 mol ⇒ V = <strong>120 mL</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q39",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 10)",
+    "stem": "<p>Hòa tan m gam SO<sub>3</sub> vào 180 gam dung dịch H<sub>2</sub>SO<sub>4</sub> 40% thu được dung dịch H<sub>2</sub>SO<sub>4</sub> 60%. Giá trị m là bao nhiêu?</p>",
+    "answer": "57,6",
+    "tolerance": 0.1,
+    "unit": "gam",
+    "traps": [
+      "Quên đổi m gam SO<sub>3</sub> thành (98/80)m gam H<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "hints": [
+      "(72 + 1,225m) / (180 + m) = 0,6.",
+      "0,625m = 36 ⇒ m = 57,6 g."
+    ],
+    "solution": "<p>m<sub>H<sub>2</sub>SO<sub>4</sub> ban đầu</sub> = 180 × 40% = 72 g; lượng H<sub>2</sub>SO<sub>4</sub> tạo thêm = 1,225m.<br>C% = (72 + 1,225m)/(180 + m) = 0,6 ⇒ 0,625m = 36 ⇒ m = <strong>57,6 gam</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q40",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 11)",
+    "stem": "<p>Sau khi hòa tan 9,96 gam oleum X (H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>) vào nước được dung dịch Y, để trung hòa dung dịch Y cần 240 mL dung dịch NaOH 1 M. Giá trị của n bằng bao nhiêu?</p>",
+    "answer": "5",
+    "tolerance": 0.05,
+    "unit": "",
+    "traps": [
+      "Nhầm n + 1 thành n."
+    ],
+    "hints": [
+      "n(H<sub>2</sub>SO<sub>4</sub>) = 0,12 mol.",
+      "(98 + 80n) × 0,12 / (n + 1) = 9,96."
+    ],
+    "solution": "<p>n<sub>NaOH</sub> = 0,24 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,12 mol.<br>(98 + 80n) × 0,12 / (n + 1) = 9,96 ⇒ 11,76 + 9,6n = 9,96n + 9,96 ⇒ 0,36n = 1,8 ⇒ n = <strong>5</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q41",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 12)",
+    "stem": "<p>Cho 0,03 mol một loại hợp chất oleum (H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>) vào nước thu được 200 mL dung dịch X. Để trung hòa 100 mL dung dịch X cần dùng 300 mL dung dịch NaOH 0,3 M. Giá trị của n bằng bao nhiêu?</p>",
+    "answer": "2",
+    "tolerance": 0.05,
+    "unit": "",
+    "traps": [
+      "Quên nhân đôi cho 200 mL dung dịch X."
+    ],
+    "hints": [
+      "n(NaOH cho 200 mL X) = 2 × 0,09 = 0,18 mol ⇒ n(H<sub>2</sub>SO<sub>4</sub>) = 0,09 mol.",
+      "n + 1 = 0,09 / 0,03 = 3 ⇒ n = 2."
+    ],
+    "solution": "<p>Trong 200 mL X: n<sub>NaOH</sub> = 2 × 0,3 × 0,3 = 0,18 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,09 mol.<br>n + 1 = 0,09 / 0,03 = 3 ⇒ n = <strong>2</strong>.</p>"
+  },
+  {
+    "id": "vdc24_q42",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Một số dạng toán N–S (Dạng 4 – Câu 13)",
+    "stem": "<p>Oxi hóa hoàn toàn 24,79 lít SO<sub>2</sub> (đkc) bằng không khí (dư) ở nhiệt độ cao, có chất xúc tác. Hòa tan toàn bộ sản phẩm vào 420 gam dung dịch H<sub>2</sub>SO<sub>4</sub> 10% thu được dung dịch X. Các phản ứng xảy ra hoàn toàn. Nồng độ phần trăm khối lượng của dung dịch X là bao nhiêu?</p>",
+    "answer": "28",
+    "tolerance": 0.1,
+    "unit": "%",
+    "traps": [
+      "Cộng nhầm 98 g vào khối lượng dung dịch thay vì 80 g SO<sub>3</sub>."
+    ],
+    "hints": [
+      "n(SO<sub>3</sub>) = 1 mol (80 g) tạo thêm 98 g H<sub>2</sub>SO<sub>4</sub>.",
+      "C% = (42 + 98) / (420 + 80)."
+    ],
+    "solution": "<p>n<sub>SO<sub>2</sub></sub> = 24,79 / 24,79 = 1 mol ⇒ n<sub>SO<sub>3</sub></sub> = 1 mol (80 g), tạo 98 g H<sub>2</sub>SO<sub>4</sub>.<br>m<sub>H<sub>2</sub>SO<sub>4</sub> tổng</sub> = 42 + 98 = 140 g; m<sub>dd X</sub> = 420 + 80 = 500 g.<br>C% = (140 / 500) × 100% = <strong>28%</strong>.</p>"
+  }
+]

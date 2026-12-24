@@ -1,0 +1,1504 @@
+[
+  {
+    "id": "pin1_q1",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong nước, thế điện cực chuẩn của kim loại M<sup>n+</sup>/M càng lớn thì dạng khử có tính khử ...(1)... và dạng oxi hoá có tính oxi hoá ...(2)... Cụm từ cần điền vào (1) và (2) lần lượt là</p>",
+    "options": [
+      "A. càng mạnh và càng yếu.",
+      "B. càng mạnh và càng mạnh.",
+      "C. càng yếu và càng yếu.",
+      "D. càng yếu và càng mạnh."
+    ],
+    "answer": "D",
+    "hints": [
+      "E° càng lớn ⇒ dạng oxi hóa càng mạnh, dạng khử càng yếu."
+    ],
+    "solution": "Thế điện cực chuẩn E° càng lớn thì tính khử của M <b>càng yếu</b> và tính oxi hóa của M<sup>n+</sup> <b>càng mạnh</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q2",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Li<sup>+</sup>/Li (–3,040); Mg<sup>2+</sup>/Mg (–2,356); Zn<sup>2+</sup>/Zn (–0,762); Ag<sup>+</sup>/Ag (+0,799). Trong số các kim loại trên, kim loại có tính khử mạnh nhất là</p>",
+    "options": [
+      "A. Mg.",
+      "B. Zn.",
+      "C. Ag.",
+      "D. Li."
+    ],
+    "answer": "D",
+    "hints": [
+      "Kim loại có E° nhỏ nhất có tính khử mạnh nhất."
+    ],
+    "solution": "E°(Li<sup>+</sup>/Li) = –3,040 V nhỏ nhất nên <b>Li</b> có tính khử mạnh nhất → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q3",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Fe<sup>2+</sup>/Fe (–0,44); Co<sup>2+</sup>/Co (–0,28); Mn<sup>2+</sup>/Mn (–1,18); Zn<sup>2+</sup>/Zn (–0,76). Ở điều kiện chuẩn, ion có tính oxi hoá mạnh nhất là</p>",
+    "options": [
+      "A. Fe<sup>2+</sup>.",
+      "B. Zn<sup>2+</sup>.",
+      "C. Mn<sup>2+</sup>.",
+      "D. Co<sup>2+</sup>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ion có E° lớn nhất có tính oxi hóa mạnh nhất."
+    ],
+    "solution": "E°(Co<sup>2+</sup>/Co) = –0,28 V lớn nhất nên <b>Co<sup>2+</sup></b> có tính oxi hóa mạnh nhất → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q4",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Thế điện cực chuẩn của một số kim loại được cho trong bảng sau:\n| Cặp oxi hóa – khử | Na⁺/Na | Al³⁺/Al | Fe²⁺/Fe | Ni²⁺/Ni | Cu²⁺/Cu | Ag⁺/Ag |\n| E° (V) | -2,713 | -1,676 | -0,440 | -0,257 | +0,340 | +0,799 |\n Cho các kim loại sau: Na, Al, Fe, Ni, Ag; số kim loại khử được ion Cu²⁺ trong dung dịch là",
+    "options": [
+      "A. Cu.",
+      "B. Fe.",
+      "C. Ag.",
+      "D. Al."
+    ],
+    "answer": "D",
+    "hints": [
+      "Chọn cặp có E° nhỏ nhất."
+    ],
+    "solution": "E°(Al<sup>3+</sup>/Al) = –1,676 V nhỏ nhất nên <b>Al</b> có tính khử mạnh nhất → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q5",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Mg<sup>2+</sup>/Mg (–2,356); Al<sup>3+</sup>/Al (–1,676); Zn<sup>2+</sup>/Zn (–0,763); Fe<sup>2+</sup>/Fe (–0,440); Cu<sup>2+</sup>/Cu (+0,340); Fe<sup>3+</sup>/Fe<sup>2+</sup> (+0,771). Kim loại nào sau đây khi lấy dư <b>chỉ</b> khử được Fe<sup>3+</sup> trong dung dịch Fe(NO<sub>3</sub>)<sub>3</sub> thành Fe<sup>2+</sup>?</p>",
+    "options": [
+      "A. Mg.",
+      "B. Cu.",
+      "C. Zn.",
+      "D. Al."
+    ],
+    "answer": "B",
+    "hints": [
+      "Kim loại cần có E° nằm giữa E°(Fe²⁺/Fe) và E°(Fe³⁺/Fe²⁺)."
+    ],
+    "solution": "<b>Cu</b> (+0,340 V) đứng giữa Fe<sup>2+</sup>/Fe (–0,440 V) và Fe<sup>3+</sup>/Fe<sup>2+</sup> (+0,771 V) nên chỉ khử Fe<sup>3+</sup> về Fe<sup>2+</sup>, không khử được Fe<sup>2+</sup> về Fe → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q6",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của một số cặp oxi hoá - khử như sau:\nCặp oxi hoá – khử Cu²⁺/Cu Zn²⁺/Zn Fe²⁺/Fe Ni²⁺/Ni 2H⁺/H₂ Thế điện cực chuẩn (V) 0,340 −0,763 −0,440 −0,257 0 Ở điều kiện chuẩn, số kim loại trong dãy Zn,Ni,Fe,Cu phản ứng được với dung dịch HCl là",
+    "options": [
+      "A. Fe.",
+      "B. Sn.",
+      "C. Ni.",
+      "D. Zn."
+    ],
+    "answer": "B",
+    "hints": [
+      "Kim loại có tính khử yếu nhất ứng với E° lớn nhất."
+    ],
+    "solution": "E°(Sn<sup>2+</sup>/Sn) = –0,138 V lớn nhất nên <b>Sn</b> có tính khử yếu nhất → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q7",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thứ tự sắp xếp một số cặp oxi hoá – khử trong dãy điện hoá: Mg<sup>2+</sup>/Mg; Zn<sup>2+</sup>/Zn; Pb<sup>2+</sup>/Pb; Hg<sup>2+</sup>/Hg. Ion kim loại có tính oxi hoá yếu nhất trong dãy là</p>",
+    "options": [
+      "A. Hg<sup>2+</sup>.",
+      "B. Mg<sup>2+</sup>.",
+      "C. Pb<sup>2+</sup>.",
+      "D. Zn<sup>2+</sup>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Chiều từ trái sang phải trong dãy điện hóa: tính oxi hóa của ion tăng dần."
+    ],
+    "solution": "<b>Mg<sup>2+</sup></b> đứng đầu dãy nên có tính oxi hóa yếu nhất → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q8",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho các cặp oxi hoá − khử của các kim loại và thế điện cực chuẩn tương ứng:\n\n| Cặp oxi hóa khử | Zn²⁺/Zn | K⁺/K | Hg²⁺/Hg | Mg²⁺/Mg |\n| Thế điện cực chuẩn (V) | -0,762 | -2,924 | +0,853 | -2,356 |\nDãy sắp xếp các kim loại theo chiều tăng dần tính khử là",
+    "options": [
+      "A. Al<sup>3+</sup>/Al.",
+      "B. Fe<sup>2+</sup>/Fe.",
+      "C. K<sup>+</sup>/K.",
+      "D. Mg<sup>2+</sup>/Mg."
+    ],
+    "answer": "C",
+    "hints": [
+      "Tính khử càng mạnh thì E° càng nhỏ."
+    ],
+    "solution": "K có tính khử mạnh nhất nên <b>K<sup>+</sup>/K</b> có E° nhỏ nhất → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q9",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thứ tự sắp xếp các cặp oxi hoá – khử trong dãy điện hoá: Ca<sup>2+</sup>/Ca, H<sub>2</sub>O/H<sub>2</sub>, 2H<sup>+</sup>/H<sub>2</sub>, Ag<sup>+</sup>/Ag. Cặp oxi hoá – khử có giá trị thế điện cực chuẩn lớn nhất trong dãy là</p>",
+    "options": [
+      "A. Ca<sup>2+</sup>/Ca.",
+      "B. 2H<sup>+</sup>/H<sub>2</sub>.",
+      "C. H<sub>2</sub>O/H<sub>2</sub>.",
+      "D. Ag<sup>+</sup>/Ag."
+    ],
+    "answer": "D",
+    "hints": [
+      "Từ trái sang phải trong dãy điện hóa, E° tăng dần."
+    ],
+    "solution": "<b>Ag<sup>+</sup>/Ag</b> đứng cuối dãy nên có E° lớn nhất (+0,799 V) → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q11",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong số các ion: Ag<sup>+</sup>, Al<sup>3+</sup>, Fe<sup>2+</sup>, Cu<sup>2+</sup>, ion nào có tính oxi hoá mạnh nhất ở điều kiện chuẩn?</p>",
+    "options": [
+      "A. Ag<sup>+</sup>.",
+      "B. Fe<sup>2+</sup>.",
+      "C. Cu<sup>2+</sup>.",
+      "D. Al<sup>3+</sup>."
+    ],
+    "answer": "A",
+    "hints": [
+      "Ag⁺ đứng sau cùng trong dãy điện hóa của 4 cặp trên."
+    ],
+    "solution": "<b>Ag<sup>+</sup></b> (E° = +0,799 V) có tính oxi hóa mạnh nhất → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q12",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Fe<sup>2+</sup>/Fe (–0,44); Ag<sup>+</sup>/Ag (+0,799); Na<sup>+</sup>/Na (–2,713); Cu<sup>2+</sup>/Cu (+0,340); Mg<sup>2+</sup>/Mg (–2,353). Ở điều kiện chuẩn, ion kim loại có tính oxi hóa yếu nhất là</p>",
+    "options": [
+      "A. Mg<sup>2+</sup>.",
+      "B. Ag<sup>+</sup>.",
+      "C. Na<sup>+</sup>.",
+      "D. Fe<sup>2+</sup>."
+    ],
+    "answer": "C",
+    "hints": [
+      "Ion có tính oxi hóa yếu nhất ứng với E° nhỏ nhất."
+    ],
+    "solution": "E°(Na<sup>+</sup>/Na) = –2,713 V nhỏ nhất nên <b>Na<sup>+</sup></b> có tính oxi hóa yếu nhất → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q15",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong số các kim loại gồm Fe, Ag, Pb và Mg, ở điều kiện chuẩn kim loại nào có tính khử yếu hơn Zn nhưng mạnh hơn Cu?</p>",
+    "options": [
+      "A. Pb, Mg.",
+      "B. Ag, Fe.",
+      "C. Fe, Pb.",
+      "D. Ag, Mg."
+    ],
+    "answer": "C",
+    "hints": [
+      "Dãy hoạt động: Mg > Zn > Fe > Pb > Cu > Ag."
+    ],
+    "solution": "Kim loại đứng giữa Zn và Cu là <b>Fe và Pb</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q16",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Thế điện cực chuẩn E°(M<sup>3+</sup>/M<sup>2+</sup>) của các kim loại Cr, Mn, Fe và Co lần lượt là –0,408 V; +1,57 V; +0,771 V và +1,97 V. Ion M<sup>2+</sup> của kim loại nào dễ bị oxi hóa lên trạng thái +3 nhất?</p>",
+    "options": [
+      "A. Mn.",
+      "B. Fe.",
+      "C. Cr.",
+      "D. Co."
+    ],
+    "answer": "C",
+    "hints": [
+      "M²⁺ dễ bị oxi hóa lên M³⁺ nhất khi tính khử của M²⁺ mạnh nhất ⇔ E°(M³⁺/M²⁺) nhỏ nhất."
+    ],
+    "solution": "E°(Cr<sup>3+</sup>/Cr<sup>2+</sup>) = –0,408 V nhỏ nhất nên Cr<sup>2+</sup> có tính khử mạnh nhất, dễ chuyển từ +2 lên +3 nhất → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q17",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Cu<sup>2+</sup>/Cu (+0,340); Zn<sup>2+</sup>/Zn (–0,763); Fe<sup>2+</sup>/Fe (–0,440); Ni<sup>2+</sup>/Ni (–0,257); 2H<sup>+</sup>/H<sub>2</sub> (0). Ở điều kiện chuẩn, số kim loại trong dãy Zn, Ni, Fe, Cu phản ứng được với dung dịch HCl là</p>",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 4.",
+      "D. 3."
+    ],
+    "answer": "D",
+    "hints": [
+      "Kim loại có E° < 0 V phản ứng được với H⁺."
+    ],
+    "solution": "Có <b>3</b> kim loại phản ứng với HCl là <b>Zn, Fe, Ni</b> (đều có E° < 0) → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q18",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Một pin Galvani Mg–Cu có sức điện động chuẩn bằng 2,696 V. Biết E°(Cu<sup>2+</sup>/Cu) = +0,340 V. Giá trị E°(Mg<sup>2+</sup>/Mg) là</p>",
+    "options": [
+      "A. 2,300 V.",
+      "B. –2,356 V.",
+      "C. 3,260 V.",
+      "D. –3,260 V."
+    ],
+    "answer": "B",
+    "hints": [
+      "E°_pin = E°_cathode – E°_anode."
+    ],
+    "solution": "E°(Mg<sup>2+</sup>/Mg) = 0,340 – 2,696 = <b>–2,356 V</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q19",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Thiết lập pin điện hóa ở điều kiện chuẩn gồm hai điện cực tạo bởi các cặp Ni<sup>2+</sup>/Ni (E° = –0,257 V) và Cd<sup>2+</sup>/Cd (E° = –0,403 V). Sức điện động chuẩn của pin điện hoá trên là:</p>",
+    "options": [
+      "A. 0,000 V.",
+      "B. +0,146 V.",
+      "C. –0,146 V.",
+      "D. +0,660 V."
+    ],
+    "answer": "B",
+    "hints": [
+      "Sức điện động chuẩn luôn dương: E°_lớn – E°_nhỏ."
+    ],
+    "solution": "E°<sub>pin</sub> = –0,257 – (–0,403) = <b>+0,146 V</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q20",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Một pin Galvani Zn–Ag có sức điện động chuẩn bằng 1,562 V. Biết rằng E°(Zn<sup>2+</sup>/Zn) = –0,763 V. Giá trị E°(Ag<sup>+</sup>/Ag) là</p>",
+    "options": [
+      "A. –0,799 V.",
+      "B. –2,325 V.",
+      "C. 2,325 V.",
+      "D. 0,799 V."
+    ],
+    "answer": "D",
+    "hints": [
+      "E°(Ag⁺/Ag) = E°_pin + E°(Zn²⁺/Zn)."
+    ],
+    "solution": "E°(Ag<sup>+</sup>/Ag) = 1,562 + (–0,763) = <b>+0,799 V</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q21",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Fe<sup>2+</sup>/Fe (–0,44); Cu<sup>2+</sup>/Cu (+0,34); Zn<sup>2+</sup>/Zn (–0,76); Ag<sup>+</sup>/Ag (+0,80); Pb<sup>2+</sup>/Pb (–0,13); Al<sup>3+</sup>/Al (–1,68). Sức điện động chuẩn (V) lớn nhất của pin Galvani thiết lập từ hai cặp trong số các cặp trên là</p>",
+    "options": [
+      "A. 1,56.",
+      "B. 2,48.",
+      "C. 2,60.",
+      "D. 1,24."
+    ],
+    "answer": "B",
+    "hints": [
+      "E°_max = E°_lớn nhất – E°_nhỏ nhất."
+    ],
+    "solution": "E°<sub>max</sub> = E°(Ag<sup>+</sup>/Ag) – E°(Al<sup>3+</sup>/Al) = 0,80 – (–1,68) = <b>2,48 V</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q22",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa - khử như sau:\nCặp oxi hóa - khử Al³⁺/Al Zn²⁺/Zn Fe²⁺/Fe Cu²⁺/Cu Ag⁺/Ag E°(V) -1,676 -0,763 -0,440 0,340 0,799 Sức điện động chuẩn của một pin Galvani được thiết lập từ hai cặp oxi hóa - khử trong số các cặp trên có giá trị 2,475V. Hai cặp oxi hóa - khử hình thành pin lần lượt là",
+    "options": [
+      "A. Fe–Cu.",
+      "B. Fe–Ag.",
+      "C. Al–Zn.",
+      "D. Al–Ag."
+    ],
+    "answer": "D",
+    "hints": [
+      "0,799 – (–1,676) = 2,475 V."
+    ],
+    "solution": "E°(Ag<sup>+</sup>/Ag) – E°(Al<sup>3+</sup>/Al) = 0,799 – (–1,676) = 2,475 V ⇒ pin <b>Al–Ag</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q23",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hoá – khử như sau:\nCặp oxi hoá – khử Al³⁺/Al Zn²⁺/Zn Fe²⁺/Fe Cu²⁺/Cu Ag⁺/Ag E°(V) –1,676 –0,763 –0,440 +0,340 +0,799 Pin Galvani X được thiết lập từ hai trong số các cặp oxi hoá – khử trên có sức điện động chuẩn là 2,475 V. Pin Galvani X là pin",
+    "options": [
+      "A. 1,783 V.",
+      "B. 1,560 V.",
+      "C. 1,239 V.",
+      "D. 1,562 V."
+    ],
+    "answer": "D",
+    "hints": [
+      "Lấy cặp Ag⁺/Ag và Zn²⁺/Zn."
+    ],
+    "solution": "E°<sub>max</sub> = 0,799 – (–0,763) = <b>1,562 V</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q24",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử như sau:\n\n| Cặp oxi hóa – khử | Fe²⁺/Fe | Cu²⁺/Cu | Zn²⁺/Zn | Ag⁺/Ag | Pb²⁺/Pb | Al³⁺/Al |\n|---|---|---|---|---|---|---|\n| Thế điện cực chuẩn (V) | −0,44 | +0,34 | −0,76 | +0,80 | −0,13 | −1,68 |\n\nSức điện động chuẩn (V) lớn nhất của pin Galvani thiết lập từ hai cặp oxi hóa – khử trong số các cặp trên là",
+    "options": [
+      "A. 0,63 V.",
+      "B. 0,89 V.",
+      "C. –0,89 V.",
+      "D. –0,63 V."
+    ],
+    "answer": "A",
+    "hints": [
+      "–0,13 – (–0,76)."
+    ],
+    "solution": "E°<sub>pin</sub> = –0,13 – (–0,76) = <b>0,63 V</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q25",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa - khử như sau:\nCặp oxi hóa - khử Al³⁺/Al Zn²⁺/Zn Fe²⁺/Fe Cu²⁺/Cu Ag⁺/Ag E°(V) -1,676 -0,763 -0,440 0,340 0,799 Sức điện động chuẩn của một pin Galvani được thiết lập từ hai cặp oxi hóa - khử trong số các cặp trên có giá trị 2,475V. Hai cặp oxi hóa - khử hình thành pin lần lượt là",
+    "options": [
+      "A. Fe<sup>2+</sup>/Fe và Cu<sup>2+</sup>/Cu.",
+      "B. Zn<sup>2+</sup>/Zn và Al<sup>3+</sup>/Al.",
+      "C. Al<sup>3+</sup>/Al và Ag<sup>+</sup>/Ag.",
+      "D. Al<sup>3+</sup>/Al và Cu<sup>2+</sup>/Cu."
+    ],
+    "answer": "C",
+    "hints": [
+      "0,799 – (–1,676) = 2,475 V."
+    ],
+    "solution": "Hai cặp là <b>Al<sup>3+</sup>/Al và Ag<sup>+</sup>/Ag</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q26",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho sức điện động chuẩn của các pin điện hóa: Cu–X (0,46 V); Y–Cu (1,10 V); Z–Cu (1,47 V) (quy ước cực âm viết trước, cực dương viết sau). Dãy các kim loại xếp theo chiều <b>tăng dần</b> tính khử từ trái sang phải là</p>",
+    "options": [
+      "A. X, Cu, Z, Y.",
+      "B. Y, Z, Cu, X.",
+      "C. Z, Y, Cu, X.",
+      "D. X, Cu, Y, Z."
+    ],
+    "answer": "D",
+    "hints": [
+      "Pin A–B có E°_B > E°_A ⇒ tính khử A > B."
+    ],
+    "solution": "Thế điện cực chuẩn giảm dần (tính khử tăng dần): E°<sub>X</sub> = E°<sub>Cu</sub> + 0,46 > E°<sub>Cu</sub> > E°<sub>Y</sub> = E°<sub>Cu</sub> – 1,10 > E°<sub>Z</sub> = E°<sub>Cu</sub> – 1,47 ⇒ tính khử tăng dần: <b>X, Cu, Y, Z</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q27",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Các kim loại X, Y, Z, T được đánh số thứ tự lần lượt từ 1 đến 4. Cho các pin điện hoá và sức điện động chuẩn tương ứng:\nPin điện hóa X - Y T - X Z - X Sức điện động chuẩn (V) 0,32 0,46 1,24 Sắp xếp các kim loại theo chiều giảm dần tính khử là",
+    "options": [
+      "A. T > X > Z > Y.",
+      "B. Y > Z > T > X.",
+      "C. Z > T > X > Y.",
+      "D. Z > X > Y > T."
+    ],
+    "answer": "C",
+    "hints": [
+      "Tính E° theo mốc E°_X: E°_Z = E°_X – 1,24; E°_T = E°_X – 0,46; E°_Y = E°_X + 0,32."
+    ],
+    "solution": "E° tăng dần: Z < T < X < Y ⇒ tính khử giảm dần: <b>Z > T > X > Y</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q28",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho các pin điện hoá và sức điện động chuẩn tương ứng: Cu–X (0,459 V); Y–Cu (2,016 V); Z–Cu (2,696 V). Dãy các kim loại xếp theo chiều <b>giảm dần</b> tính khử từ trái sang phải là</p>",
+    "options": [
+      "A. Z, Y, Cu, X.",
+      "B. X, Cu, Y, Z.",
+      "C. X, Cu, Z, Y.",
+      "D. Y, Z, Cu, X."
+    ],
+    "answer": "A",
+    "hints": [
+      "Z cách Cu xa nhất về phía âm nên Z có tính khử mạnh nhất."
+    ],
+    "solution": "E° tăng dần: Z < Y < Cu < X ⇒ tính khử giảm dần: <b>Z, Y, Cu, X</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q29",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho các pin điện hoá và sức điện động chuẩn tạo bởi các kim loại X, Y, Z, T: X–Y (0,459 V); T–X (0,78 V); Z–X (2,016 V). Thứ tự các kim loại theo chiều <b>tăng dần</b> tính khử từ trái sang phải là</p>",
+    "options": [
+      "A. Y, X, T, Z.",
+      "B. X, Y, Z, T.",
+      "C. X, T, Z, Y.",
+      "D. Z, X, Y, T."
+    ],
+    "answer": "A",
+    "hints": [
+      "E° giảm dần: Y > X > T > Z."
+    ],
+    "solution": "Tính khử tăng dần (ngược chiều E°): <b>Y, X, T, Z</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q30",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Sơ đồ pin Galvani tổng quát được kí hiệu như sau:\n(anode) X | Xx+ || Yy+| Y (cathode) hay đơn giản là pin Galvani X – Y. Cho biết sức điện động chuẩn của các pin sau:\nPin điện hóa X – Y M – Y M – Z Sức điện động chuẩn (V) 0,20 0,60 0,30 Sự sắp xếp nào sau đây đúng với tính khử của các kim loại?",
+    "options": [
+      "A. Y < X < Z < M.",
+      "B. X < Y < M < Z.",
+      "C. M < Z < Y < X.",
+      "D. X < Y < Z < M."
+    ],
+    "answer": "A",
+    "hints": [
+      "Chọn mốc E°_M = 0 ⇒ E°_Z = 0,30; E°_Y = 0,60; E°_X = 0,60 – 0,20 = 0,40."
+    ],
+    "solution": "Đặt E°<sub>M</sub> = 0 ⇒ E°<sub>Z</sub> = 0,30; E°<sub>X</sub> = 0,40; E°<sub>Y</sub> = 0,60. Do đó E°<sub>M</sub> < E°<sub>Z</sub> < E°<sub>X</sub> < E°<sub>Y</sub> ⇒ tính khử: <b>Y < X < Z < M</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q31",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Sức điện động chuẩn của pin điện hoá gồm hai điện cực M<sup>2+</sup>/M và Ag<sup>+</sup>/Ag bằng 0,936 V. Biết E° (V): Fe<sup>2+</sup>/Fe (–0,44); Ni<sup>2+</sup>/Ni (–0,257); Sn<sup>2+</sup>/Sn (–0,137); Cu<sup>2+</sup>/Cu (+0,34); Ag<sup>+</sup>/Ag (+0,799). Kim loại M là</p>",
+    "options": [
+      "A. Cu.",
+      "B. Fe.",
+      "C. Ni.",
+      "D. Sn."
+    ],
+    "answer": "D",
+    "hints": [
+      "E°(M²⁺/M) = 0,799 – 0,936 = –0,137 V."
+    ],
+    "solution": "E°(M<sup>2+</sup>/M) = 0,799 – 0,936 = –0,137 V ⇒ M là <b>Sn</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q32",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử như sau:\n\n| Cặp oxi hóa – khử | Fe²⁺/Fe | Cu²⁺/Cu | Zn²⁺/Zn | Ag⁺/Ag | Pb²⁺/Pb | Al³⁺/Al |\n|---|---|---|---|---|---|---|\n| Thế điện cực chuẩn (V) | −0,44 | +0,34 | −0,76 | +0,80 | −0,13 | −1,68 |\n\nSức điện động chuẩn (V) lớn nhất của pin Galvani thiết lập từ hai cặp oxi hóa – khử trong số các cặp trên là",
+    "options": [
+      "A. 0,42 V.",
+      "B. 1,10 V.",
+      "C. 0,76 V.",
+      "D. 0,34 V."
+    ],
+    "answer": "B",
+    "hints": [
+      "0,34 – (–0,76) = 1,10 V."
+    ],
+    "solution": "E°<sub>pin</sub> = 0,34 – (–0,76) = <b>1,10 V</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q33",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Fe<sup>2+</sup>/Fe (–0,440); Ni<sup>2+</sup>/Ni (–0,257); Sn<sup>2+</sup>/Sn (–0,137); Cu<sup>2+</sup>/Cu (+0,340); Ag<sup>+</sup>/Ag (+0,799). Pin Galvani có sức điện động chuẩn lớn nhất là</p>",
+    "options": [
+      "A. pin Fe–Cu.",
+      "B. pin Fe–Ag.",
+      "C. pin Cu–Ag.",
+      "D. pin Fe–Ni."
+    ],
+    "answer": "B",
+    "hints": [
+      "Ghép cặp có E° nhỏ nhất (Fe) và lớn nhất (Ag)."
+    ],
+    "solution": "Pin <b>Fe–Ag</b> có E°<sub>pin</sub> = 0,799 – (–0,440) = 1,239 V lớn nhất → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q34",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Mg<sup>2+</sup>/Mg (–2,36); Zn<sup>2+</sup>/Zn (–0,763); Fe<sup>2+</sup>/Fe (–0,440); Cu<sup>2+</sup>/Cu (+0,34); Ag<sup>+</sup>/Ag (+0,799). Sức điện động chuẩn <b>nhỏ nhất</b> của pin Galvani thiết lập từ hai cặp trên là</p>",
+    "options": [
+      "A. 0,459 V.",
+      "B. 0,780 V.",
+      "C. 0,323 V.",
+      "D. 1,597 V."
+    ],
+    "answer": "C",
+    "hints": [
+      "Tìm hiệu nhỏ nhất giữa hai cặp liền kề: Zn–Fe."
+    ],
+    "solution": "Hiệu nhỏ nhất thuộc về pin Zn–Fe: –0,440 – (–0,763) = <b>0,323 V</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q35",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Cu<sup>2+</sup>/Cu (+0,34); Zn<sup>2+</sup>/Zn (–0,762); Fe<sup>2+</sup>/Fe (–0,44); Ag<sup>+</sup>/Ag (+0,799). Trong 4 đáp án dưới đây, pin có sức điện động chuẩn lớn nhất là</p>",
+    "options": [
+      "A. Pin Cu–Ag.",
+      "B. Pin Fe–Ag.",
+      "C. Pin Zn–Cu.",
+      "D. Pin Fe–Cu."
+    ],
+    "answer": "B",
+    "hints": [
+      "Tính E° từng pin: Cu–Ag (0,459), Fe–Ag (1,239), Zn–Cu (1,102), Fe–Cu (0,78)."
+    ],
+    "solution": "<b>Pin Fe–Ag</b> có E° = 0,799 – (–0,44) = 1,239 V lớn nhất trong 4 lựa chọn → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q37",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Mg<sup>2+</sup>/Mg (–2,36); Zn<sup>2+</sup>/Zn (–0,763); Fe<sup>2+</sup>/Fe (–0,440); Cu<sup>2+</sup>/Cu (+0,34); Fe<sup>3+</sup>/Fe<sup>2+</sup> (+0,771); Ag<sup>+</sup>/Ag (+0,799). Trong số các kim loại Fe, Cu, Mg, Zn, Ag, có bao nhiêu kim loại tác dụng với dung dịch Fe(NO<sub>3</sub>)<sub>3</sub> ở điều kiện chuẩn?</p>",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 3.",
+      "D. 5."
+    ],
+    "answer": "B",
+    "hints": [
+      "Mọi kim loại có E° < +0,771 V đều phản ứng với Fe³⁺."
+    ],
+    "solution": "Có <b>4</b> kim loại tác dụng với dung dịch Fe(NO<sub>3</sub>)<sub>3</sub>: <b>Mg, Zn, Fe, Cu</b> → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q38",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho các cặp oxi hóa – khử của các kim loại và thế điện cực chuẩn tương ứng:\n\n| Cặp oxi hóa – khử | Li⁺/Li | Mg²⁺/Mg | Zn²⁺/Zn | Ag⁺/Ag |\n|---|---|---|---|---|\n| Thế điện cực chuẩn (V) | −3,040 | −2,356 | −0,762 | +0,799 |\n\nTrong số các kim loại trên, kim loại có tính khử mạnh nhất là",
+    "options": [
+      "A. Tính khử của Mg lớn hơn tính khử của Li.",
+      "B. Sức điện động chuẩn của pin Galvani Zn–Ag có giá trị 1,1 V.",
+      "C. Trong dung dịch, Mg oxi hóa được ion Zn<sup>2+</sup> thành Zn.",
+      "D. Trong dung dịch, Ag<sup>+</sup> oxi hóa được Zn thành Zn<sup>2+</sup>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ag⁺ có E° lớn hơn Zn²⁺ nên Ag⁺ oxi hóa được Zn (Zn + 2Ag⁺ → Zn²⁺ + 2Ag)."
+    ],
+    "solution": "<b>D đúng</b>: Ag<sup>+</sup> oxi hóa được Zn thành Zn<sup>2+</sup> (A sai vì Li mạnh hơn Mg; B sai vì E° = 1,561 V; C sai vì Mg <i>khử</i> Zn<sup>2+</sup>) → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q39",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Pin X–Y có suất điện động chuẩn là 1,10 V; pin Y–Z có suất điện động chuẩn là 0,82 V (cực âm viết trước, cực dương viết sau). Pin X–Z có suất điện động chuẩn là bao nhiêu?</p>",
+    "options": [
+      "A. 0,28 V.",
+      "B. 1,38 V.",
+      "C. 1,92 V.",
+      "D. 1,00 V."
+    ],
+    "answer": "C",
+    "hints": [
+      "E°(X–Z) = E°_Z – E°_X = (E°_Z – E°_Y) + (E°_Y – E°_X)."
+    ],
+    "solution": "E°<sub>X–Z</sub> = E°<sub>X–Y</sub> + E°<sub>Y–Z</sub> = 1,10 + 0,82 = <b>1,92 V</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q40",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn: E°(MnO<sub>4</sub><sup>–</sup>/Mn<sup>2+</sup>) = +1,51 V và E°(Fe<sup>3+</sup>/Fe<sup>2+</sup>) = +0,77 V. Phát biểu nào sau đây <b>sai</b>?</p>",
+    "options": [
+      "A. Ion MnO<sub>4</sub><sup>–</sup> có tính oxi hóa mạnh hơn ion Fe<sup>3+</sup>.",
+      "B. Ion Fe<sup>2+</sup> có tính khử mạnh hơn ion Mn<sup>2+</sup>.",
+      "C. Ion MnO<sub>4</sub><sup>–</sup> có thể oxi hóa ion Fe<sup>2+</sup> trong dung dịch thành ion Fe<sup>3+</sup>.",
+      "D. Ion MnO<sub>4</sub><sup>–</sup> có thể khử ion Fe<sup>3+</sup> trong dung dịch thành ion Fe<sup>2+</sup>."
+    ],
+    "answer": "D",
+    "hints": [
+      "MnO₄⁻ là chất oxi hóa mạnh (số oxi hóa cao nhất +7), không thể khử Fe³⁺."
+    ],
+    "solution": "<b>D sai</b>: MnO<sub>4</sub><sup>–</sup> là chất oxi hóa mạnh, oxi hóa Fe<sup>2+</sup> lên Fe<sup>3+</sup> (không khử Fe<sup>3+</sup>) → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q41",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Điện phân dung dịch SnSO<sub>4</sub> với điện cực graphite (trơ). Phát biểu nào sau đây đúng về quá trình xảy ra tại bề mặt điện cực?</p>",
+    "options": [
+      "A. Ở anode xảy ra sự khử: 2H<sub>2</sub>O → O<sub>2</sub> + 4H<sup>+</sup> + 4e.",
+      "B. Ở anode xảy ra sự oxi hóa: Sn → Sn<sup>2+</sup> + 2e.",
+      "C. Ở cathode xảy ra sự oxi hóa: 2H<sub>2</sub>O + 2e → 2OH<sup>–</sup> + H<sub>2</sub>.",
+      "D. Ở cathode xảy ra sự khử: Sn<sup>2+</sup> + 2e → Sn."
+    ],
+    "answer": "D",
+    "hints": [
+      "Cathode xảy ra sự khử cation kim loại (Sn²⁺); anode xảy ra sự oxi hóa (không phải sự khử)."
+    ],
+    "solution": "Tại cathode xảy ra sự khử: <b>Sn<sup>2+</sup> + 2e → Sn</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q42",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong pin điện hóa, vai trò chính của cầu muối là</p>",
+    "options": [
+      "A. trung hòa điện tích trong dung dịch, đóng kín mạch để duy trì dòng điện liên tục.",
+      "B. cung cấp electron cho các điện cực.",
+      "C. là nơi xảy ra phản ứng oxi hóa – khử.",
+      "D. ngăn không cho các ion di chuyển giữa hai nửa pin."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cầu muối dẫn ion để trung hòa điện tích hai dung dịch."
+    ],
+    "solution": "Cầu muối giúp <b>trung hòa điện tích</b> hai dung dịch và khép kín mạch điện → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q43",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong pin Galvani Zn–Cu,</p>",
+    "options": [
+      "A. điện cực cathode là Zn.",
+      "B. điện cực anode là Zn.",
+      "C. điện cực âm là Cu.",
+      "D. điện cực anode là Cu."
+    ],
+    "answer": "B",
+    "hints": [
+      "Zn mạnh hơn Cu nên Zn là cực âm (anode)."
+    ],
+    "solution": "<b>Zn là điện cực anode</b> (cực âm), Cu là cathode (cực dương) → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q44",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Đối với điện cực hydrogen chuẩn, tại ranh giới giữa bề mặt kim loại platinum với dung dịch điện li tồn tại cân bằng nào sau đây?</p>",
+    "options": [
+      "A. H<sup>+</sup> + 1e ⇌ H.",
+      "B. 2H<sub>2</sub>O + 2e ⇌ H<sub>2</sub> + 2OH<sup>–</sup>.",
+      "C. H ⇌ H<sup>+</sup> + 1e.",
+      "D. 2H<sup>+</sup> + 2e ⇌ H<sub>2</sub>."
+    ],
+    "answer": "D",
+    "hints": [
+      "Cặp oxi hóa – khử là 2H⁺/H₂."
+    ],
+    "solution": "Cân bằng tại điện cực hydrogen chuẩn là <b>2H<sup>+</sup> + 2e ⇌ H<sub>2</sub></b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q45",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong quá trình pin điện hoá Zn–Ag hoạt động, ta nhận thấy</p>",
+    "options": [
+      "A. khối lượng của điện cực Zn tăng.",
+      "B. khối lượng của điện cực Ag giảm.",
+      "C. nồng độ của ion Zn<sup>2+</sup> trong dung dịch tăng.",
+      "D. nồng độ của ion Ag<sup>+</sup> trong dung dịch tăng."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phản ứng: Zn + 2Ag⁺ → Zn²⁺ + 2Ag."
+    ],
+    "solution": "Zn bị oxi hóa tan vào dung dịch tạo Zn<sup>2+</sup> nên <b>nồng độ ion Zn<sup>2+</sup> tăng</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q46",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử như sau:\n\n| Cặp oxi hóa – khử | Fe²⁺/Fe | Cu²⁺/Cu | Zn²⁺/Zn | Ag⁺/Ag | Pb²⁺/Pb | Al³⁺/Al |\n|---|---|---|---|---|---|---|\n| Thế điện cực chuẩn (V) | −0,44 | +0,34 | −0,76 | +0,80 | −0,13 | −1,68 |\n\nSức điện động chuẩn (V) lớn nhất của pin Galvani thiết lập từ hai cặp oxi hóa – khử trong số các cặp trên là",
+    "options": [
+      "A. 1,56 V.",
+      "B. 0,04 V.",
+      "C. –1,56 V.",
+      "D. –0,04 V."
+    ],
+    "answer": "A",
+    "hints": [
+      "0,80 – (–0,76) = 1,56 V."
+    ],
+    "solution": "E°<sub>pin</sub> = 0,80 – (–0,76) = <b>1,56 V</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q47",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho một pin điện hoá tạo bởi các cặp Fe<sup>2+</sup>/Fe và Ag<sup>+</sup>/Ag ở điều kiện chuẩn. Quá trình xảy ra ở cực âm khi pin hoạt động là</p>",
+    "options": [
+      "A. Fe → Fe<sup>2+</sup> + 2e.",
+      "B. Ag → Ag<sup>+</sup> + 1e.",
+      "C. Ag<sup>+</sup> + 1e → Ag.",
+      "D. Fe<sup>2+</sup> + 2e → Fe."
+    ],
+    "answer": "A",
+    "hints": [
+      "Ở cực âm (anode) xảy ra sự oxi hóa kim loại mạnh hơn (Fe)."
+    ],
+    "solution": "Quá trình ở cực âm (anode): <b>Fe → Fe<sup>2+</sup> + 2e</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q48",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho phản ứng hóa học: Fe + CuSO<sub>4</sub> → FeSO<sub>4</sub> + Cu. Trong phản ứng trên xảy ra</p>",
+    "options": [
+      "A. sự oxi hóa Fe và sự khử Cu<sup>2+</sup>.",
+      "B. sự khử Fe<sup>2+</sup> và sự khử Cu<sup>2+</sup>.",
+      "C. sự oxi hóa Fe và sự oxi hóa Cu.",
+      "D. sự khử Fe<sup>2+</sup> và sự oxi hóa Cu."
+    ],
+    "answer": "A",
+    "hints": [
+      "Fe nhường e (sự oxi hóa), Cu²⁺ nhận e (sự khử)."
+    ],
+    "solution": "Xảy ra <b>sự oxi hóa Fe và sự khử Cu<sup>2+</sup></b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q49",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Kí hiệu cặp oxi hoá – khử ứng với quá trình khử: Fe<sup>3+</sup> + 1e → Fe<sup>2+</sup> là</p>",
+    "options": [
+      "A. Fe<sup>2+</sup>/Fe.",
+      "B. Fe<sup>3+</sup>/Fe.",
+      "C. Fe<sup>3+</sup>/Fe<sup>2+</sup>.",
+      "D. Fe<sup>2+</sup>/Fe<sup>3+</sup>."
+    ],
+    "answer": "C",
+    "hints": [
+      "Kí hiệu: Dạng oxi hóa / Dạng khử."
+    ],
+    "solution": "Cặp oxi hóa – khử viết dạng oxi hóa trước, dạng khử sau: <b>Fe<sup>3+</sup>/Fe<sup>2+</sup></b> → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q50",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Phản ứng xảy ra trong pin Galvani Zn–Cu là: Zn(s) + Cu<sup>2+</sup>(aq) → Zn<sup>2+</sup>(aq) + Cu(s). Quá trình xảy ra tại anode (cực âm) của pin là</p>",
+    "options": [
+      "A. Zn<sup>2+</sup>(aq) + 2e → Zn(s).",
+      "B. Cu(s) → Cu<sup>2+</sup>(aq) + 2e.",
+      "C. Cu<sup>2+</sup>(aq) + 2e → Cu(s).",
+      "D. Zn(s) → Zn<sup>2+</sup>(aq) + 2e."
+    ],
+    "answer": "D",
+    "hints": [
+      "Anode xảy ra sự oxi hóa Zn."
+    ],
+    "solution": "Tại anode: <b>Zn(s) → Zn<sup>2+</sup>(aq) + 2e</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q51",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong pin điện hoá, quá trình oxi hoá</p>",
+    "options": [
+      "A. chỉ xảy ra ở cực dương.",
+      "B. xảy ra ở cả hai cực.",
+      "C. chỉ xảy ra ở cực âm.",
+      "D. không xảy ra ở cả hai cực."
+    ],
+    "answer": "C",
+    "hints": [
+      "Anode (cực âm trong pin) là nơi xảy ra quá trình oxi hóa."
+    ],
+    "solution": "Trong pin điện hóa, quá trình oxi hóa <b>chỉ xảy ra ở cực âm</b> (anode) → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q52",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho một pin điện hóa tạo bởi các cặp Zn<sup>2+</sup>/Zn và Ag<sup>+</sup>/Ag. Khi pin hoạt động, quá trình xảy ra ở điện cực âm của pin là</p>",
+    "options": [
+      "A. Zn → Zn<sup>2+</sup> + 2e.",
+      "B. Zn<sup>2+</sup> + 2e → Zn.",
+      "C. Ag → Ag<sup>+</sup> + 1e.",
+      "D. Ag<sup>+</sup> + 1e → Ag."
+    ],
+    "answer": "A",
+    "hints": [
+      "Zn là cực âm (anode)."
+    ],
+    "solution": "Ở điện cực âm xảy ra sự oxi hóa Zn: <b>Zn → Zn<sup>2+</sup> + 2e</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q53",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong quá trình hoạt động của pin Galvani Ni–Cu, quá trình xảy ra ở anode là</p>",
+    "options": [
+      "A. Ni → Ni<sup>2+</sup> + 2e.",
+      "B. Ni<sup>2+</sup> + 2e → Ni.",
+      "C. Cu<sup>2+</sup> + 2e → Cu.",
+      "D. Cu → Cu<sup>2+</sup> + 2e."
+    ],
+    "answer": "A",
+    "hints": [
+      "Ni đứng trước Cu nên Ni là anode."
+    ],
+    "solution": "Tại anode xảy ra sự oxi hóa Ni: <b>Ni → Ni<sup>2+</sup> + 2e</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q54",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong thí nghiệm pin điện hóa chuẩn Zn–Cu, để chỉ số của vôn kế (sức điện động của pin) <b>giảm</b>, ta có thể thực hiện cách nào sau đây?</p>",
+    "options": [
+      "A. Thay Zn bằng Mg và thay dung dịch Zn<sup>2+</sup> bằng dung dịch Mg<sup>2+</sup>.",
+      "B. Thay Cu bằng Ag và thay dung dịch Cu<sup>2+</sup> bằng dung dịch Ag<sup>+</sup>.",
+      "C. Thay Zn bằng Fe và thay dung dịch Zn<sup>2+</sup> bằng dung dịch Fe<sup>2+</sup>.",
+      "D. Thay Cu bằng Pt và thay dung dịch Cu<sup>2+</sup> bằng dung dịch Pt<sup>2+</sup>."
+    ],
+    "answer": "C",
+    "hints": [
+      "Để E°_pin giảm, cần thu hẹp khoảng cách thế điện cực giữa hai cặp."
+    ],
+    "solution": "Thay Zn (–0,763 V) bằng Fe (–0,440 V) làm E°<sub>pin</sub> giảm từ 1,103 V xuống 0,780 V (các phương án khác đều làm E° tăng) → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q55",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Một pin Galvani được thiết lập ở điều kiện chuẩn theo sơ đồ sau:\nCho E oCu²⁺/Cu = 0 , 3 4 V ; E oA g + /A g = 0 , 7 9 9 V .\nPhát biểu nào sau đây là đúng?",
+    "options": [
+      "A. Thế điện cực chuẩn của cặp Cu<sup>2+</sup>/Cu có giá trị bằng 1,102 V.",
+      "B. Dòng điện trong pin có chiều từ điện cực Zn sang điện cực Cu.",
+      "C. Tại cathode của pin xảy ra quá trình Cu → Cu<sup>2+</sup> + 2e.",
+      "D. Phản ứng xảy ra trong pin là Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu."
+    ],
+    "answer": "D",
+    "hints": [
+      "Chiều dòng điện quy ước ngược chiều dòng electron (từ Cu sang Zn)."
+    ],
+    "solution": "<b>D đúng</b>: Phản ứng tổng cộng trong pin Zn–Cu là <b>Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu</b> → chọn <b>D</b>.",
+    "image": "images/pin1_q55.webp"
+  },
+  {
+    "id": "pin1_q56",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Tiến hành thí nghiệm như sơ đồ dưới: nhúng thanh Zn vào dung dịch ZnCl<sub>2</sub> 1 M, nối với điện cực hydrogen chuẩn qua vôn kế, điện áp đo được là 0,762 V. Phát biểu nào sau đây <b>không</b> đúng?</p>",
+    "options": [
+      "A. Zn là cực âm (anode) và điện cực hydrogen chuẩn là cực dương (cathode).",
+      "B. Tại cực âm, Zn nhường electron và tại cực dương, ion H<sup>+</sup> nhận electron thành khí H<sub>2</sub>.",
+      "C. Nếu quy ước thế điện cực chuẩn của hydrogen bằng 0 V thì thế điện cực chuẩn của cặp Zn<sup>2+</sup>/Zn là +0,762 V.",
+      "D. Phương trình hóa học của phản ứng xảy ra trong pin là Zn(s) + 2H<sup>+</sup>(aq) → Zn<sup>2+</sup>(aq) + H<sub>2</sub>(g)."
+    ],
+    "answer": "C",
+    "hints": [
+      "Zn là cực âm nên E°(Zn²⁺/Zn) mang dấu ÂM (–0,762 V)."
+    ],
+    "solution": "<b>C không đúng</b> vì Zn là anode nên E°(Zn<sup>2+</sup>/Zn) = 0 – 0,762 = <b>–0,762 V</b> → chọn <b>C</b>.",
+    "image": "images/pin1_q56.webp"
+  },
+  {
+    "id": "pin1_q57",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Một học sinh thiết lập pin điện hóa gồm hai mảnh kẽm (Zn) và đồng (Cu) cắm vào quả chanh rồi nối qua ampe kế thấy kim lệch khỏi vạch 0. Quá trình nào xảy ra tại điện cực đồng?</p>",
+    "options": [
+      "A. Khử H<sup>+</sup> thành khí H<sub>2</sub>.",
+      "B. Khử Cu<sup>2+</sup> thành Cu.",
+      "C. Khử Zn<sup>2+</sup> thành Zn.",
+      "D. Oxi hóa H<sub>2</sub>O thành O<sub>2</sub>."
+    ],
+    "answer": "A",
+    "hints": [
+      "Trong nước chanh có acid (H⁺), không có sẵn ion Cu²⁺!"
+    ],
+    "solution": "Trong quả chanh có chứa dung dịch acid (citric acid) cung cấp ion H<sup>+</sup> (không có Cu<sup>2+</sup>), nên tại cathode Cu xảy ra sự <b>khử H<sup>+</sup> thành khí H<sub>2</sub></b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q58",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Một pin Galvani Cu–Ag được thiết lập ở điều kiện chuẩn như sơ đồ hình bên. Cho E°(Cu<sup>2+</sup>/Cu) = +0,34 V; E°(Ag<sup>+</sup>/Ag) = +0,799 V. Phát biểu nào sau đây là đúng?</p>",
+    "options": [
+      "A. Thanh Cu là nguồn cung cấp electron nên đóng vai trò là cathode.",
+      "B. Phương trình hoá học của phản ứng xảy ra trong pin: 2Ag<sup>+</sup> + Cu → 2Ag + Cu<sup>2+</sup>.",
+      "C. Sức điện động chuẩn của pin là 0,495 V.",
+      "D. Thanh Ag là nơi nhận electron nên đóng vai trò là anode."
+    ],
+    "answer": "B",
+    "hints": [
+      "Kiểm tra lại phép trừ 0,799 – 0,34 = 0,459 V (đáp án C ghi 0,495 V là bẫy đảo số!)."
+    ],
+    "solution": "<b>B đúng</b>: 2Ag<sup>+</sup> + Cu → 2Ag + Cu<sup>2+</sup>. (A, D sai tên điện cực; C sai vì E° = 0,459 V) → chọn <b>B</b>.",
+    "image": "images/pin1_q58.webp"
+  },
+  {
+    "id": "pin1_q59",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho pin điện hoá Zn–H<sub>2</sub> có cấu tạo như hình bên (vôn kế chỉ 0,76 V). Xét các phát biểu:<br>(1) Thế điện cực chuẩn của cặp Zn<sup>2+</sup>/Zn là –0,76 V.<br>(2) Tại điện cực dương xảy ra quá trình khử ion H<sup>+</sup>(aq) thành khí H<sub>2</sub>(g).<br>(3) Phản ứng xảy ra trong pin là Zn(s) + 2H<sup>+</sup>(aq) → Zn<sup>2+</sup>(aq) + H<sub>2</sub>(g).<br>(4) Thanh Zn đóng vai trò là cathode.<br>Số phát biểu đúng là</p>",
+    "options": [
+      "A. 3.",
+      "B. 2.",
+      "C. 1.",
+      "D. 4."
+    ],
+    "answer": "A",
+    "hints": [
+      "Thanh Zn là anode (cực âm), không phải cathode."
+    ],
+    "solution": "Có <b>3</b> phát biểu đúng là (1), (2), (3); phát biểu (4) sai → chọn <b>A</b>.",
+    "image": "images/pin1_q59.webp"
+  },
+  {
+    "id": "pin1_q60",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Một học sinh tiến hành thí nghiệm, sử dụng các thanh zinc (Zn), thanh copper (Cu), dây dẫn, đèn LED và quả chanh để lắp ráp pin chanh như hình vẽ bên:\nCho E oZn²⁺/Zn = -0,76 V ; E oCu²⁺/Cu = 0,34 V. Sau khi tiến hành thí nghiệm, học sinh đã viết báo cáo thực hành, nội dung nào sau đây trong báo cáo không đúng?",
+    "options": [
+      "A. Pin chanh tạo thành có Zn là cực âm, Cu là cực dương.",
+      "B. Ở điện cực dương xảy ra quá trình khử ion Cu<sup>2+</sup>: Cu<sup>2+</sup> + 2e → Cu.",
+      "C. Bóng đèn LED sáng yếu chứng tỏ có dòng điện chạy qua.",
+      "D. Trong quả chanh, chất điện li là dung dịch acid hữu cơ."
+    ],
+    "answer": "B",
+    "hints": [
+      "Trong quả chanh không có ion Cu²⁺, mà xảy ra quá trình khử H⁺ thành H₂."
+    ],
+    "solution": "<b>B không đúng</b> vì trong nước chanh không có ion Cu<sup>2+</sup>; tại cực dương Cu xảy ra quá trình khử H<sup>+</sup> (2H<sup>+</sup> + 2e → H<sub>2</sub>) → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q61",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Pin Galvani Zn–Cu được thiết lập như hình vẽ (vôn kế chỉ 1,102 V, cầu muối chứa Na<sub>2</sub>SO<sub>4</sub>, nồng độ các dung dịch đều 1,00 M, E°<sub>Cu²⁺/Cu</sub> = +0,340 V). Xét các phát biểu:<br>(a) Khối lượng điện cực zinc (Zn) giảm đúng bằng khối lượng điện cực copper (Cu) tăng.<br>(b) Nồng độ ion SO<sub>4</sub><sup>2–</sup> trong dung dịch ZnSO<sub>4</sub> tăng và trong dung dịch CuSO<sub>4</sub> giảm dần.<br>(c) Thế điện cực chuẩn E°(Zn<sup>2+</sup>/Zn) = –0,762 V.<br>(d) Phản ứng chung xảy ra trong pin là Zn(s) + Cu<sup>2+</sup>(aq) → Zn<sup>2+</sup>(aq) + Cu(s).<br>Số phát biểu đúng là</p>",
+    "options": [
+      "A. 3.",
+      "B. 1.",
+      "C. 2.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [
+      "M_Zn = 65 ≠ M_Cu = 64 nên (a) sai; với cầu muối Na₂SO₄, Na⁺ đi vào cốc CuSO₄ nên nồng độ SO₄²⁻ trong CuSO₄ không giảm."
+    ],
+    "solution": "Có <b>2</b> phát biểu đúng là <b>(c) và (d)</b> (E°<sub>Zn²⁺/Zn</sub> = 0,340 – 1,102 = –0,762 V) → chọn <b>C</b>.",
+    "image": "images/pin1_q61.webp"
+  },
+  {
+    "id": "pin1_q63",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Pin điện hóa Zn–C đã được sử dụng từ lâu. Pin Zn–C có giá rẻ phù hợp cho các thiết bị tiêu thụ ít điện năng như điều khiển tivi, đồng hồ treo tường, đèn pin, đồ chơi, … Tuy nhiên, điện trở trong của loại pin này lớn, không phù hợp cho các thiết bị như máy ảnh.\nPhát biểu nào sau đây là đúng?",
+    "options": [
+      "A. Khi pin này hoạt động thì không phát sinh dòng điện.",
+      "B. Khi pin này hoạt động thì dòng electron chuyển từ cực dương sang cực âm.",
+      "C. Khi pin này hoạt động thì Zn đóng vai trò cực âm, C đóng vai trò cực dương.",
+      "D. Khi pin này hoạt động thì ở điện cực âm (anode) xảy ra quá trình khử Zn."
+    ],
+    "answer": "C",
+    "hints": [
+      "Vỏ Zn là cực âm (anode, xảy ra sự oxi hóa); lõi than chì C là cực dương (cathode)."
+    ],
+    "solution": "<b>C đúng</b>: Zn là cực âm, C là cực dương → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q64",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Một pin điện hoá Ni–H<sub>2</sub> được thiết lập ở điều kiện chuẩn như hình vẽ. Cho E°(Ni<sup>2+</sup>/Ni) = –0,257 V. Xét các nhận định:<br>(a) Số chỉ hiển thị trên vôn kế là –0,257 V.<br>(b) Ở anode xảy ra quá trình oxi hoá Ni, ở cathode xảy ra quá trình khử H<sup>+</sup>.<br>(c) Ở cầu muối KCl có sự di chuyển của ion K<sup>+</sup> vào dung dịch HCl và ion Cl<sup>–</sup> vào dung dịch NiSO<sub>4</sub>.<br>(d) Khối lượng thanh Ni giảm dần, khối lượng thanh Pt không đổi.<br>Số nhận định đúng là</p>",
+    "options": [
+      "A. 4.",
+      "B. 1.",
+      "C. 3.",
+      "D. 2."
+    ],
+    "answer": "C",
+    "hints": [
+      "Vôn kế đo sức điện động chuẩn của pin luôn là giá trị dương (+0,257 V)."
+    ],
+    "solution": "Có <b>3</b> nhận định đúng là <b>(b), (c), (d)</b>; (a) sai vì sức điện động pin là +0,257 V → chọn <b>C</b>.",
+    "image": "images/pin1_q64.webp"
+  },
+  {
+    "id": "pin1_q67",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Pin Galvani Zn–Cu có cấu tạo chuẩn gồm thanh Zn nhúng trong dung dịch ZnSO<sub>4</sub>, thanh Cu nhúng trong dung dịch CuSO<sub>4</sub>, nối với nhau qua cầu muối. Phát biểu nào sau đây đúng?</p>",
+    "options": [
+      "A. Có dòng electron chuyển dời từ điện cực Cu sang điện cực Zn.",
+      "B. Cầu muối có vai trò đóng kín mạch điện và duy trì tính trung hoà điện của mỗi dung dịch.",
+      "C. Cực âm (anode) là kim loại Cu được nhúng vào dung dịch muối CuSO<sub>4</sub>.",
+      "D. Cực dương (cathode) là kim loại Zn được nhúng vào dung dịch muối ZnSO<sub>4</sub>."
+    ],
+    "answer": "B",
+    "hints": [
+      "Electron đi từ cực âm Zn sang cực dương Cu."
+    ],
+    "solution": "<b>B đúng</b>: Cầu muối giúp đóng kín mạch và trung hòa điện tích hai dung dịch → chọn <b>B</b>."
+  },
+  {
+    "id": "pin1_q68",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Cho thế điện cực chuẩn (V): Fe<sup>3+</sup>/Fe<sup>2+</sup> (+0,771); Cu<sup>2+</sup>/Cu (+0,34); Zn<sup>2+</sup>/Zn (–0,762). Nhận xét nào sau đây đúng?</p>",
+    "options": [
+      "A. Ở điều kiện chuẩn, tính oxi hóa của ion Cu<sup>2+</sup> lớn hơn Zn<sup>2+</sup> nhưng yếu hơn Fe<sup>3+</sup>.",
+      "B. Trong dung dịch, kim loại Cu khử được ion Zn<sup>2+</sup> và ion Fe<sup>3+</sup>.",
+      "C. Sức điện động chuẩn của pin Zn–Cu có giá trị là 0,42 V.",
+      "D. Trong pin điện Zn–Cu, kim loại Zn đóng vai trò là cực âm (cathode)."
+    ],
+    "answer": "A",
+    "hints": [
+      "So sánh E°: –0,762 < +0,34 < +0,771."
+    ],
+    "solution": "<b>A đúng</b> vì E°(Zn<sup>2+</sup>/Zn) < E°(Cu<sup>2+</sup>/Cu) < E°(Fe<sup>3+</sup>/Fe<sup>2+</sup>) → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q70",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Acquy chì–acid thường được sử dụng trong xe ô tô và xe máy. Nhược điểm chính của loại acquy này là</p>",
+    "options": [
+      "A. chi phí lắp đặt rất cao.",
+      "B. điện áp không ổn định.",
+      "C. nặng, chứa chì và acid độc hại, dễ hư hỏng nếu không bảo dưỡng đúng cách.",
+      "D. sử dụng nhiều kim loại quý hiếm như Pt, Pd."
+    ],
+    "answer": "C",
+    "hints": [
+      "Acquy chì có ưu điểm giá rẻ, dòng phóng lớn nhưng nặng, độc hại và cần bảo dưỡng."
+    ],
+    "solution": "Nhược điểm chính của acquy chì là nặng, chứa Pb/H<sub>2</sub>SO<sub>4</sub> gây ô nhiễm và <b>dễ hư hỏng nếu không sử dụng/bảo dưỡng đúng cách</b> → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q71",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Trong quá trình hoạt động của pin điện hoá Cu–Ag, nồng độ của các ion trong dung dịch biến đổi như thế nào?</p>",
+    "options": [
+      "A. Nồng độ ion Ag<sup>+</sup> tăng dần và nồng độ Cu<sup>2+</sup> tăng dần.",
+      "B. Nồng độ ion Ag<sup>+</sup> giảm dần và nồng độ Cu<sup>2+</sup> giảm dần.",
+      "C. Nồng độ ion Ag<sup>+</sup> tăng dần và nồng độ Cu<sup>2+</sup> giảm dần.",
+      "D. Nồng độ ion Ag<sup>+</sup> giảm dần và nồng độ Cu<sup>2+</sup> tăng dần."
+    ],
+    "answer": "D",
+    "hints": [
+      "Phản ứng: Cu + 2Ag⁺ → Cu²⁺ + 2Ag."
+    ],
+    "solution": "Ag<sup>+</sup> bị khử thành Ag nên <b>[Ag<sup>+</sup>] giảm dần</b>; Cu bị oxi hóa thành Cu<sup>2+</sup> nên <b>[Cu<sup>2+</sup>] tăng dần</b> → chọn <b>D</b>."
+  },
+  {
+    "id": "pin1_q72",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Tiến hành thí nghiệm nhúng thanh nhôm (Al) và thanh đồng (Cu) nối với nhau bằng dây dẫn vào cốc chứa dung dịch H<sub>2</sub>SO<sub>4</sub> loãng như hình vẽ. Phát biểu nào sau đây là <b>sai</b>?</p>",
+    "options": [
+      "A. Tại thanh nhôm (Al) xảy ra quá trình oxi hoá Al thành cation Al<sup>3+</sup> và tan vào dung dịch.",
+      "B. Các electron chuyển từ thanh nhôm sang thanh đồng (Cu) qua dây dẫn.",
+      "C. Tại thanh nhôm và thanh đồng đều có quá trình khử ion H<sup>+</sup> thành khí H<sub>2</sub>.",
+      "D. Nồng độ H<sub>2</sub>SO<sub>4</sub> trong dung dịch không thay đổi trong quá trình thí nghiệm."
+    ],
+    "answer": "D",
+    "hints": [
+      "Ion H⁺ bị khử thành khí H₂ thoát ra nên nồng độ H₂SO₄ giảm dần."
+    ],
+    "solution": "<b>D sai</b> vì phản ứng 2Al + 6H<sup>+</sup> → 2Al<sup>3+</sup> + 3H<sub>2</sub>↑ tiêu thụ H<sup>+</sup> nên nồng độ H<sub>2</sub>SO<sub>4</sub> giảm dần → chọn <b>D</b>.",
+    "image": "images/pin1_q72.webp"
+  },
+  {
+    "id": "pin1_q73",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Một pin Galvani Cu–Ag được thiết lập ở điều kiện chuẩn (vôn kế chỉ 0,459 V). Nhận định nào sau đây đúng?</p>",
+    "options": [
+      "A. Chiều của dòng electron chạy qua dây dẫn là từ cực Cu sang cực Ag.",
+      "B. Điện cực Ag xảy ra quá trình oxi hóa nên là điện cực cathode.",
+      "C. Vai trò của cầu muối là dùng để dẫn electron giữa hai dung dịch.",
+      "D. E°(Ag<sup>+</sup>/Ag) = –0,459 V."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cu là cực âm (nhường e), Ag là cực dương (nhận e)."
+    ],
+    "solution": "<b>A đúng</b>: Dòng electron đi từ anode Cu sang cathode Ag → chọn <b>A</b>.",
+    "image": "images/pin1_q58.webp"
+  },
+  {
+    "id": "pin1_q74",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Pin Mặt Trời (pin quang điện) bao gồm nhiều tế bào quang điện làm biến đổi năng lượng ánh sáng thành năng lượng điện. Pin Mặt Trời mang đến rất nhiều lợi ích, nó được ứng dụng khá rộng rãi trong đời sống hiện nay.\nPhát biểu nào sau đây không đúng của việc sử dụng pin Mặt Trời?",
+    "options": [
+      "A. Sử dụng nguồn năng lượng vô tận là ánh sáng mặt trời.",
+      "B. Tạo ra nguồn năng lượng sạch.",
+      "C. Pin Mặt Trời tạo ra dòng điện nhờ phản ứng oxi hóa hydrogen.",
+      "D. Công suất sản sinh dòng điện phụ thuộc vào cường độ ánh sáng."
+    ],
+    "answer": "C",
+    "hints": [
+      "Phản ứng oxi hóa hydrogen là của pin nhiên liệu hydrogen, không phải pin Mặt Trời."
+    ],
+    "solution": "<b>C không đúng</b> vì đó là nguyên tắc của <i>pin nhiên liệu hydrogen</i>; pin Mặt Trời hoạt động dựa trên hiệu ứng quang điện → chọn <b>C</b>."
+  },
+  {
+    "id": "pin1_q76",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Loại nguồn điện nào sau đây có thể tái sử dụng nhiều lần bằng cách sạc điện?</p>",
+    "options": [
+      "A. Acquy chì.",
+      "B. Pin chanh.",
+      "C. Pin con thỏ (Zn–C).",
+      "D. Pin kiềm dùng một lần."
+    ],
+    "answer": "A",
+    "hints": [
+      "Acquy chì là pin thứ cấp (sạc lại được nhiều lần)."
+    ],
+    "solution": "<b>Acquy chì</b> là pin thứ cấp có thể nạp điện lại nhiều lần → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q77",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Acquy chì khi phóng điện xảy ra các bán phản ứng:<br>• Tại anode (–): Pb(s) + HSO<sub>4</sub><sup>–</sup>(aq) → PbSO<sub>4</sub>(s) + H<sup>+</sup>(aq) + 2e<br>• Tại cathode (+): PbO<sub>2</sub>(s) + HSO<sub>4</sub><sup>–</sup>(aq) + 3H<sup>+</sup>(aq) + 2e → PbSO<sub>4</sub>(s) + 2H<sub>2</sub>O(l)<br>Trong quá trình acquy phóng điện, sự thay đổi nào sau đây đúng?</p>",
+    "options": [
+      "A. Khối lượng các điện cực tăng.",
+      "B. Nồng độ H<sup>+</sup> trong dung dịch tăng.",
+      "C. Nồng độ H<sub>2</sub>SO<sub>4</sub> trong dung dịch tăng.",
+      "D. Sức điện động (E) của acquy tăng."
+    ],
+    "answer": "A",
+    "hints": [
+      "Cả Pb (207) và PbO₂ (239) đều chuyển thành PbSO₄ (303) rắn bám trên điện cực."
+    ],
+    "solution": "Khi phóng điện, Pb và PbO<sub>2</sub> chuyển thành PbSO<sub>4</sub> (M = 303 lớn hơn) bám lên cả hai bản cực nên <b>khối lượng các điện cực tăng</b> (còn H<sub>2</sub>SO<sub>4</sub> bị tiêu thụ nên nồng độ giảm) → chọn <b>A</b>.",
+    "image": "images/pin1_q77.webp"
+  },
+  {
+    "id": "pin1_q78",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Một pin Galvani Zn – Cu có cấu tạo như sau:\nTrong đó, màng bán thấm chỉ cho nước và các anion đi qua. Biết rằng thể tích của các dung dịch đều là 0,50 L và nồng độ chất tan trong dung dịch là 1,00 M. Cho biết E 0 Cu²⁺/Cu = + 0 , 3 4 0 V ; E 0 Zn²⁺/Zn = − 0 , 7 6 3 V Cho các phát biểu sau (a) Sức điện động chuẩn của pin là 1,103V. (b) Nồng độ SO₄²⁻ (aq) trong dung dịch ZnSO₄ tăng và trong dung dịch CuSO₄ giảm dần. (c) Sử dụng một pin Galvani với điện cực Zn – Cu để thắp sáng một bóng đèn nhỏ với cường độ dòng điện chạy qua là I = 0,02A. Nếu điện cực kẽm hao mòn 0,2 mol do pin phóng điện thì thời gian tối đa mà pin thắp sáng được bóng đèn là 268 giờ. (Làm tròn kết quả đến hàng đơn vị). Biết Q = I .t = n . F , trong đó: Q là điện lượng (C), n là số mol electron đi qua dây dẫn, I là cường độ dòng điện (A), t là thời gian (giây), F là hằng số Faraday (96500 C/mol). (d) Khối lượng điện cực zinc (Zn) giảm đúng bằng khối lượng điện cực copper (Cu) tăng.\nSố phát biểu đúng là",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 1.",
+      "D. 2."
+    ],
+    "answer": "D",
+    "hints": [
+      "Chú ý mỗi mol Zn nhường 2 mol electron ⇒ n_e = 0,4 mol!"
+    ],
+    "solution": "• (a) <b>Đúng</b>: 0,340 – (–0,763) = 1,103 V.<br>• (b) <b>Đúng</b>: Màng bán thấm chỉ cho anion đi qua nên SO<sub>4</sub><sup>2–</sup> di chuyển từ ngăn CuSO<sub>4</sub> sang ngăn ZnSO<sub>4</sub>.<br>• (c) <b>Sai</b>: n<sub>e</sub> = 2 × 0,2 = 0,4 mol ⇒ t = (0,4 × 96500) / (0,02 × 3600) ≈ <b>536 giờ</b> ≠ 268 giờ.<br>• (d) <b>Sai</b>: M<sub>Zn</sub> = 65 ≠ M<sub>Cu</sub> = 64.<br>Vậy có <b>2</b> phát biểu đúng → chọn <b>D</b>.",
+    "image": "images/pin1_q78.webp"
+  },
+  {
+    "id": "pin1_q79",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "VDC",
+    "category": "calc",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "Điện lượng (q) của pin điện liên hệ với số mol electron trao đổi giữa hai điện cực (ne) hoặc thời gian (t, giây) pin hoạt động theo biểu thức sau:\nq ( C ) = n e ( m o l ) F = I ( A ) t ( s ) Với F là hằng số Faraday, F = 96485 C mol⁻¹; I là cường độ dòng điện của pin. Người ta lập một pin Galvani gồm:\nNửa pin 1: Thanh Zn có khối lượng 200 gam nhúng vào 1,00 L dung dịch Zn(NO₃)₂ 1M Nửa pin 2: Thanh Cu có khối lượng 100 gam nhúng và 1,00 L dung dịch Cu(NO₃)₂ 1M. Hai thanh kim loại được nối với vật tiêu thụ điện và hai dung dịch nối với nhau bằng cầu muối (chứa KCl nhão). Pin trên sản sinh dòng điện có cường độ ổn định là I = 0,05A. Xác định thời gian (theo giờ) pin đó hoạt động. Biết rằng pin chỉ dừng hoạt động khi một trong các chất tham gia phản ứng hết. (Không làm tròn các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+    "options": [
+      "A. 10⁷².",
+      "B. 1675.",
+      "C. 3299.",
+      "D. 2912."
+    ],
+    "answer": "A",
+    "hints": [
+      "Chất tham gia là Zn (200/65,38 ≈ 3,06 mol) và Cu²⁺ (1,00 mol) ⇒ Cu²⁺ hết trước!"
+    ],
+    "solution": "Phản ứng: Zn + Cu<sup>2+</sup> → Zn<sup>2+</sup> + Cu. Ta có n<sub>Zn</sub> ≈ 3,06 mol > n<sub>Cu²⁺</sub> = 1,00 mol ⇒ Cu<sup>2+</sup> hết trước.<br>n<sub>e</sub> = 2 × 1,00 = 2,00 mol ⇒ t = (2 × 96485) / (0,05 × 3600) ≈ <b>1072 giờ</b> → chọn <b>A</b>."
+  },
+  {
+    "id": "pin1_q80",
+    "grade": "12",
+    "chapter": "Pin điện & Điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "80 Câu Trắc Nghiệm Pin Điện – Điện Phân (Phần 1)",
+    "stem": "<p>Pin Leclanché gồm vỏ kẽm (anode), lõi graphite (cathode) đặt trong bột nhão NH<sub>4</sub>Cl, MnO<sub>2</sub>, ZnCl<sub>2</sub>:<br>• Anode: Zn → Zn<sup>2+</sup> + 2e<br>• Cathode: 2MnO<sub>2</sub> + 2H<sup>+</sup> + 2e → Mn<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>O<br>• Phản ứng phụ: Zn<sup>2+</sup> + 2NH<sub>4</sub>Cl → Zn(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub> + 2H<sup>+</sup><br>Cho các phát biểu:<br>(a) Khi pin phóng điện, xảy ra sự oxi hóa Mn<sup>+4</sup> và sự khử NH<sub>4</sub><sup>+</sup>.<br>(b) Có thể thay thanh graphite bằng thanh Al do Al bền hơn và dẫn điện tốt.<br>(c) Để lâu loại pin này trong không khí ẩm, vỏ kẽm của pin sẽ bị ăn mòn, gây hỏng pin.<br>(d) Phản ứng tổng cộng xảy ra trong pin là Zn + 2MnO<sub>2</sub> + 2NH<sub>4</sub>Cl → Mn + Zn(NH<sub>3</sub>)<sub>2</sub>Cl<sub>2</sub> + H<sub>2</sub>O.<br>Số phát biểu đúng là</p>",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 1.",
+      "D. 2."
+    ],
+    "answer": "C",
+    "hints": [
+      "Mn⁺⁴ bị khử thành Mn⁺³ trong Mn₂O₃ (không phải bị oxi hóa và không tạo Mn kim loại)."
+    ],
+    "solution": "Chỉ có <b>1</b> phát biểu đúng là <b>(c)</b>. (a) sai vì Mn<sup>+4</sup> bị <i>khử</i>; (b) sai vì Al là kim loại hoạt động sẽ bị ăn mòn trong môi trường NH<sub>4</sub>Cl; (d) sai vì sản phẩm là Mn<sub>2</sub>O<sub>3</sub>, không phải Mn → chọn <b>C</b>.",
+    "image": "images/pin1_q80.webp"
+  }
+]

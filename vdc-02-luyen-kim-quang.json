@@ -1,0 +1,295 @@
+[
+  {
+    "id": "vdc02_q1",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Luyện thép từ gang là quá trình làm giảm hàm lượng carbon và một số nguyên tố khác có trong gang. Một nhà máy luyện thép sử dụng loại gang nguyên liệu trong đó carbon chiếm 4,60% về khối lượng, còn lại là sắt (coi hàm lượng các nguyên tố khác không đáng kể). Khi tiến hành luyện thép, một lượng 2,88 tấn khí oxygen được thổi vào 45,0 tấn gang nguyên liệu nóng chảy để oxi hóa carbon thành CO và CO₂. Hỗn hợp khí thu được chỉ gồm CO và CO₂ có số mol bằng nhau. Phần trăm khối lượng carbon trong thép thu được là w%, còn lại là sắt. Coi sắt không bị mất đi trong quá trình luyện thép. Giá trị của w là bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm.)",
+    "answer": "1,45",
+    "tolerance": 0.01,
+    "unit": "%",
+    "traps": [
+      "Quên trừ khối lượng carbon đã bị oxi hóa ra khỏi tổng khối lượng thép thu được"
+    ],
+    "hints": [
+      "2C + 1,5 O<sub>2</sub> → CO + CO<sub>2</sub> ⇒ n<sub>C pư</sub> = (4/3)·n<sub>O₂</sub>.",
+      "m<sub>thép</sub> = m<sub>Fe</sub> + m<sub>C còn lại</sub>."
+    ],
+    "solution": "• n<sub>O₂</sub> = 2,88 / 32 = 0,09 Mmol.<br>• Vì n<sub>CO</sub> = n<sub>CO₂</sub> = a nên bảo toàn O: a + 2a = 2×0,09 ⇒ a = 0,06 Mmol ⇒ n<sub>C pư</sub> = 2a = 0,12 Mmol ⇒ m<sub>C pư</sub> = 0,12 × 12 = 1,44 tấn.<br>• m<sub>C ban đầu</sub> = 45,0 × 4,60% = 2,07 tấn; m<sub>Fe</sub> = 45,0 − 2,07 = 42,93 tấn.<br>• m<sub>C còn lại</sub> = 2,07 − 1,44 = 0,63 tấn.<br>• w = 0,63 / (42,93 + 0,63) × 100% = 1,4463% ≈ <b>1,45%</b>."
+  },
+  {
+    "id": "vdc02_q2",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "<p>Một nhà máy luyện kim sản xuất Zn từ 60 tấn quặng blend (chứa 80% ZnS về khối lượng, còn lại là tạp chất không chứa kẽm) với hiệu suất cả quá trình đạt 97%. Toàn bộ lượng Zn tạo ra được đúc thành k thanh Zn hình hộp chữ nhật kích thước 120 cm × 30 cm × 10 cm. Biết khối lượng riêng của kẽm là 7,14 g/cm<sup>3</sup>. Giá trị của k là bao nhiêu (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "121",
+    "tolerance": 1,
+    "unit": "thanh",
+    "traps": [
+      "Đổi sai đơn vị giữa tấn, kg và gam"
+    ],
+    "hints": [
+      "m<sub>Zn</sub> = 60 × 80% × (65/97) × 97% (tấn).",
+      "m<sub>1 thanh</sub> = 120 × 30 × 10 × 7,14 (g)."
+    ],
+    "solution": "• m<sub>ZnS</sub> = 60 × 80% = 48 tấn.<br>• m<sub>Zn thu được</sub> = 48 × (65 / 97) × 97% = 31,2 tấn = 31 200 kg.<br>• Khối lượng 1 thanh Zn: m<sub>1 thanh</sub> = 120 × 30 × 10 × 7,14 = 257 040 g = 257,04 kg.<br>• Số thanh k = 31 200 / 257,04 = 121,38 ≈ <b>121 thanh</b>."
+  },
+  {
+    "id": "vdc02_q3",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Một nhà máy gang thép sản xuất thép thành phẩm từ 500 tấn quặng hematite đỏ (chứa 80% Fe₂O₃ về khối lượng, còn lại là tạp chất không chứa sắt) với hiệu suất cả quá trình đạt 90% theo sơ đồ:\nQuặng hematite đỏ —(luyện gang)→ Gang trắng—(luyện thép)→ Thép —(gia công)→ Thép thành phẩm Biết thép thành phẩm chứa 98% sắt về khối lượng và có khối lượng riêng là 7,9 tấn/m³. Toàn bộ lượng thép thành phẩm được sản xuất thành k cuộn thép, mỗi cuộn được tạo ra từ một dây thép hình trụ “phi 10” (đường kính 10 mm) dài 500 m. (Cho π = 3,14, Vhình trụ = π.r2.h). Giá trị của k là bao nhiêu? (Kết quả làm tròn đến hàng đơn vị).",
+    "answer": "829",
+    "tolerance": 1,
+    "unit": "cuộn",
+    "traps": [
+      "Dùng đường kính 10 mm thay vì bán kính r = 5 mm = 0,005 m"
+    ],
+    "hints": [
+      "m<sub>Fe</sub> = 500 × 0,8 × (112/160) × 0,9 = 252 tấn ⇒ m<sub>thép</sub> = 252 / 0,98.",
+      "V<sub>1 cuộn</sub> = 3,14 × 0,005<sup>2</sup> × 500 m<sup>3</sup>."
+    ],
+    "solution": "• m<sub>Fe</sub> = 500 × 80% × (112/160) × 90% = 252 tấn.<br>• m<sub>thép</sub> = 252 / 0,98 = 257,1429 tấn ⇒ V<sub>thép</sub> = 257,1429 / 7,9 = 32,5497 m<sup>3</sup>.<br>• Thể tích 1 cuộn dây thép: V<sub>1 cuộn</sub> = 3,14 × (0,005)<sup>2</sup> × 500 = 0,03925 m<sup>3</sup>.<br>• k = 32,5497 / 0,03925 = 829,29 ≈ <b>829 cuộn</b>."
+  },
+  {
+    "id": "vdc02_q4",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Một loại hợp kim nhôm bền, dẫn nhiệt, cơ tính và tính đúc tốt, có thành phần hóa học gồm Al-Si-Mg-Cu (trong đó nhôm chiếm 80,6% về khối lượng). Loại hợp kim này thường được các nhà sản xuất lựa chọn làm vật liệu chế tạo ruột nồi cơm điện. Biết rằng sau khi tráng lên bề mặt trong của hợp kim này một lớp chống dính thì hợp kim nhôm chiếm 99% khối lượng của 1 ruột nồi cơm. Người ta sử dụng toàn bộ lượng nhôm được điều chế từ quặng bauxite (có chứa 40% Al₂O₃ về khối lượng) để sản xuất hợp kim, từ đó tạo ra 5000 ruột nồi cơm điện cùng loại. Biết toàn bộ lượng nhôm sử dụng được điều chế được từ m tấn quặng trên bằng phương pháp điện phân nóng chảy Al₂O₃, mỗi ruột nồi cơm nặng 0,8 kg và hiệu suất của quá trình điều chế nhôm là 75%, hiệu suất cả quá trình dùng Al sản xuất ruột nồi thành phẩm là 90%. Giá trị của m là? (Làm tròn kết quả đến hàng phần chục)",
+    "answer": "22,3",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [
+      "Nhân thay vì chia cho các hiệu suất 75% và 90%"
+    ],
+    "hints": [
+      "m<sub>Al trong 5000 nồi</sub> = 5000 × 0,8 × 0,99 × 0,806 (kg).",
+      "m<sub>quặng</sub> = m<sub>Al</sub> / 0,90 × (102/54) / 0,75 / 0,40."
+    ],
+    "solution": "• Khối lượng Al trong 5 000 ruột nồi: m<sub>Al (SP)</sub> = 5000 × 0,8 × 99% × 80,6% = 3191,76 kg.<br>• Khối lượng Al cần điều chế: m<sub>Al</sub> = 3191,76 / 0,90 = 3546,4 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al₂O₃</sub> = 3546,4 × (102 / 54) / 0,75 = 8931,67 kg.<br>• Khối lượng quặng bauxite: m = 8931,67 / 0,40 = 22 329,2 kg ≈ <b>22,3 tấn</b>."
+  },
+  {
+    "id": "vdc02_q5",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "<p>Từ một loại quặng tách ra được hợp chất vô cơ X chỉ gồm 2 nguyên tố Cu và S (M<sub>X</sub> = 160 amu). Từ 3,2 gam X tạo ra tối đa 2,56 gam Cu. Điều chế copper(II) sulfate pentahydrate theo sơ đồ:<br>X —(+O<sub>2</sub>, t°)→ CuO(s) —(+dd H<sub>2</sub>SO<sub>4</sub> loãng)→ CuSO<sub>4</sub>(aq) → CuSO<sub>4</sub>·5H<sub>2</sub>O(s)</p><p>Từ 2,0 tấn nguyên liệu chứa 96% X về khối lượng (còn lại tạp chất trơ) với hiệu suất cả quá trình 85%, điều chế được m kg CuSO<sub>4</sub>·5H<sub>2</sub>O. Tính m (làm tròn đến hàng đơn vị).</p>",
+    "answer": "5100",
+    "tolerance": 1,
+    "unit": "kg",
+    "traps": [
+      "Quên hệ số 2 khi bảo toàn Cu từ Cu<sub>2</sub>S sang CuSO<sub>4</sub>·5H<sub>2</sub>O"
+    ],
+    "hints": [
+      "n<sub>X</sub> = 0,02 mol, n<sub>Cu</sub> = 0,04 mol ⇒ X là Cu<sub>2</sub>S.",
+      "1 mol Cu<sub>2</sub>S → 2 mol CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250)."
+    ],
+    "solution": "• n<sub>X</sub> = 3,2 / 160 = 0,02 mol; n<sub>Cu</sub> = 2,56 / 64 = 0,04 mol ⇒ có 2 nguyên tử Cu trong X ⇒ X là Cu<sub>2</sub>S.<br>• n<sub>Cu₂S</sub> = (2000 × 96%) / 160 = 12 kmol.<br>• Bảo toàn Cu: n<sub>CuSO₄·5H2O</sub> = 2 × 12 × 85% = 20,4 kmol.<br>• m = 20,4 × 250 = <b>5100 kg</b>."
+  },
+  {
+    "id": "vdc02_q6",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Một khoáng vật E (M 690amu) của copper được tạo ra bằng cách cho dung dịch Cu(NO₃)₂ vào dung dịch Na₂CO₃ khuấy liên tục trong nhiều giờ, thu được chất rẳn có màu xanh và khí G không màu thoát ra. Lọc lấy chất rắn, sấy khô thu được sản phẩm E . Khi thực hiện phép phân tích nhiệt với E trong điều kiện không có O₂ đến khối lượng không đổi thu được chất rắn F (màu đen). Hòa tan hoàn toàn 3,76 gam E trong dung dịch HCl lấy dư thu được dung dịch T chỉ chứa một muối và HCl dư, đồng thời thấy tạo ra 0,024 mol khí G duy nhất (M_G / M_kk = 44/29) . Copper(II) sulfate pentahydrate (CuSO₄·5H₂O) có khả năng kháng nấm, chống sâu bệnh cho hoa,...Sản xuất CuSO₄·5H₂O từ khoáng vật E theo sơ đồ:\nE(s) —(t°)→ CuO(s) —(+dd H₂SO₄ loãng, vừa đủ)→ CuSO₄(aq) —(kết tinh)→ CuSO₄·5H₂O(s). Để sản xuất được 10 tấn CuSO₄·5H₂O cần bao nhiêu tấn khoáng vật E (Làm tròn đến hàng đơn vị) ? Biết hiệu suất của cả quá trình là 94%.",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "tấn",
+    "traps": [
+      "Giả định nhầm E là malachite Cu<sub>2</sub>(OH)<sub>2</sub>CO<sub>3</sub> mà không kiểm tra tỉ lệ m<sub>E</sub>/n<sub>CO₂</sub>"
+    ],
+    "hints": [
+      "Khí G là CO<sub>2</sub>. Xét E dạng xCuCO<sub>3</sub>·yCu(OH)<sub>2</sub>: M<sub>E</sub> / x = 3,76 / 0,024 = 470 / 3.",
+      "Thử x = 3 ⇒ M<sub>E</sub> = 470 = 3×124 + 1×98 ⇒ E là 3CuCO<sub>3</sub>·Cu(OH)<sub>2</sub> hay Cu<sub>4</sub>(OH)<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub>."
+    ],
+    "solution": "• Khí G là CO<sub>2</sub> (M = 44 &gt; 29), F là CuO. Đặt E là xCuCO<sub>3</sub>·yCu(OH)<sub>2</sub> (M<sub>E</sub> = 124x + 98y &lt; 690).<br>• Tỉ lệ: M<sub>E</sub> / x = 3,76 / 0,024 = 470 / 3 ⇒ với x = 3 thì M<sub>E</sub> = 470 ⇒ y = (470 − 3×124)/98 = 1.<br>• Vậy E là Cu<sub>4</sub>(OH)<sub>2</sub>(CO<sub>3</sub>)<sub>3</sub> (M = 470, chứa 4 Cu).<br>• n<sub>CuSO₄·5H2O</sub> = 10 / 250 = 0,04 Mmol ⇒ n<sub>E lý thuyết</sub> = 0,04 / 4 = 0,01 Mmol.<br>• Với H = 94%: m<sub>E cần dùng</sub> = (0,01 × 470) / 0,94 = <b>5 tấn</b>."
+  },
+  {
+    "id": "vdc02_q7",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Theo Hiệp hội bảo vệ môi trường Mỹ (EPA) sử dụng nhôm tái chế để sản xuất chỉ tiêu tốn năng lượng và xả lượng chất thải chỉ bằng 5% so với việc dùng kim loại nhôm. EPA đã cung cấp một danh sách cụ thể để về mức năng lượng tiết kiệm được thông qua hoạt động tái chế. Ví dụ như tái chế 10 lon bia sẽ tiết kiệm nguồn năng lượng đủ cho 1 chiếc máy tính xách tay hoạt động trong 52 giờ. Một nhà máy phế liệu dùng m tấn phế thải chứa 98% khối lượng Al₂O₃, còn lại tạp chất trơ không chứa Al để luyện nhôm. Cho biết hàm lượng 1kg Al sinh ra tương ứng với 30 lon bia. Hiệu suất quá trình phản ứng là 93%. Với lượng phế liệu trên sẽ tiết kiệm năng lượng cho 1 chiếc máy tính hoạt động trong 78343,2 giờ. Giá trị của m bằng bao nhiêu? (Làm tròn kết quả đến hàng trăm).",
+    "answer": "1,04",
+    "tolerance": 0.01,
+    "unit": "tấn",
+    "traps": [
+      "Quên đổi từ kg sang tấn"
+    ],
+    "hints": [
+      "Số lon bia = 78 343,2 / 52 × 10 = 15 066 lon ⇒ m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.",
+      "m<sub>phế thải</sub> = 502,2 × (102/54) / 0,93 / 0,98 (kg)."
+    ],
+    "solution": "• Số lon bia tương ứng: 78 343,2 / 52 × 10 = 15 066 lon.<br>• Khối lượng Al thu được: m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al₂O₃</sub> = 502,2 × (102/54) / 0,93 = 1020 kg.<br>• Khối lượng phế thải: m = 1020 / 0,98 = 1040,82 kg ≈ <b>1,04 tấn</b>."
+  },
+  {
+    "id": "vdc02_q8",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Một công ty tại Thái Nguyên sản xuất thép (chứa 1% C và 99% Fe) bằng lò luyện thép Martin (phản ứng trong lò: Fe₃O₄ + 2C →(t°) 3Fe + 2CO₂). Nguyên liệu gồm sắt phế liệu (chứa 50% Fe₃O₄; 49% Fe; 1% C theo khối lượng) và gang (chứa 4% C và 96% Fe theo khối lượng). Một mẻ luyện thép vừa đủ dùng 100 tấn gang và m tấn sắt phế liệu. Tính giá trị của m (làm tròn kết quả đến hàng phần mười).",
+    "answer": "60,2",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [
+      "Quên rằng sắt phế liệu cũng chứa 1% C và Fe<sub>3</sub>O<sub>4</sub> sinh thêm Fe vào thép"
+    ],
+    "hints": [
+      "Tính tổng m<sub>Fe</sub> = 96 + 0,49m + (168/232)·0,5m và m<sub>C còn</sub> = 4 + 0,01m − (24/232)·0,5m.",
+      "Đặt m<sub>C còn</sub> / m<sub>Fe</sub> = 1 / 99 rồi giải tìm m."
+    ],
+    "solution": "• Phản ứng: Fe<sub>3</sub>O<sub>4</sub> + 2C → 3Fe + 2CO<sub>2</sub>.<br>• Trong m tấn sắt phế liệu có n<sub>Fe₃O₄</sub> = 0,5m/232 (Mmol) ⇒ m<sub>C pư</sub> = 12m/232 tấn; m<sub>Fe tạo ra</sub> = 84m/232 tấn.<br>• Tổng m<sub>Fe</sub> = 96 + 0,49m + 84m/232; tổng m<sub>C còn</sub> = 4 + 0,01m − 12m/232.<br>• Vì thép chứa 1% C và 99% Fe: 99(4 + 0,01m − 12m/232) = 96 + 0,49m + 84m/232<br>⇔ 300 = 4,98276m ⇒ m = 60,208 ≈ <b>60,2 tấn</b>."
+  },
+  {
+    "id": "vdc02_q9",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "<p>Một công ty sản xuất thép (1% C) bằng lò Martin (Fe<sub>3</sub>O<sub>4</sub> + 2C → 3Fe + 2CO<sub>2</sub>) từ sắt phế liệu (50% Fe<sub>3</sub>O<sub>4</sub>, 49% Fe, 1% C) và gang (4% C). Giá thành và chi phí cho theo bảng:</p><table><tr><th>Hạng mục</th><th>Sắt phế liệu</th><th>Gang (4% C)</th><th>Thép (1% C)</th><th>Chi phí/1 kg thép</th></tr><tr><td>Giá (VNĐ/kg)</td><td>8 000</td><td>13 000</td><td>16 000</td><td>1 500</td></tr></table><p>Một mẻ luyện thép vừa đủ cần 5 tấn gang và m tấn sắt phế liệu. Số tiền công ty lãi là a triệu đồng. Tính a (làm tròn đến hàng đơn vị).</p>",
+    "answer": "19",
+    "tolerance": 1,
+    "unit": "triệu đồng",
+    "traps": [
+      "Quên trừ chi phí gia công 1 500 VNĐ/kg thép"
+    ],
+    "hints": [
+      "Tỉ lệ với mẻ 100 tấn gang: m = 60,208 × 5 / 100 = 3,01 tấn sắt phế liệu.",
+      "Tính m<sub>thép</sub> = m<sub>Fe</sub> / 0,99 rồi tính Lãi = Doanh thu − (Tiền gang + Tiền phế liệu + Chi phí)."
+    ],
+    "solution": "• Tương tự bài toán lò Martin trên, với 5 tấn gang cần m = 60,208 × 5/100 = 3,0104 tấn sắt phế liệu.<br>• Tổng m<sub>Fe</sub> = 4,8 + 0,49×3,0104 + (84/232)×3,0104 = 7,3651 tấn ⇒ m<sub>thép</sub> = 7,3651 / 0,99 = 7,4395 tấn.<br>• Tiền lãi = 7,4395×(16 − 1,5) − 5×13 − 3,0104×8 = 107,87 − 65 − 24,08 = 18.79 ≈ <b>19 triệu đồng</b>."
+  },
+  {
+    "id": "vdc02_q11",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Quặng sắt là khoáng vật chứa các hợp chất của sắt chủ yếu ở dạng các oxide. Hematite là một loại quặng chứa hàm lượng sắt cao và được dùng để sản xuất gang bằng cách nạp trực tiếp vào lò cao. Từ 100 tấn quặng hematite có thể sản xuất được bao nhiêu tấn gang chứa 96% Fe về khối lượng? Giả thiết quặng hematite chứa 69,9% Fe về khối lượng và có 90% lượng Fe trong quặng chuyển vào gang. (Kết quả làm tròn đền hàng phần mười).",
+    "answer": "65,5",
+    "tolerance": 0.1,
+    "unit": "tấn",
+    "traps": [
+      "Nhân 0,96 thay vì chia 0,96 khi quy đổi từ Fe sang gang"
+    ],
+    "hints": [
+      "m<sub>Fe vào gang</sub> = 100 × 69,9% × 90%.",
+      "m<sub>gang</sub> = m<sub>Fe vào gang</sub> / 96%."
+    ],
+    "solution": "• Khối lượng Fe chuyển vào gang: m<sub>Fe</sub> = 100 × 69,9% × 90% = 62,91 tấn.<br>• Khối lượng gang (96% Fe): m<sub>gang</sub> = 62,91 / 0,96 = 65,531 ≈ <b>65,5 tấn</b>."
+  },
+  {
+    "id": "vdc02_q12",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "<p>Để sản xuất được 1 triệu chiếc chảo gang có hàm lượng sắt là 95% (mỗi chiếc nặng 3,2 kg) thì cần dùng tối thiểu x tấn quặng magnetite chứa 80% Fe<sub>3</sub>O<sub>4</sub>, biết lượng sắt bị hao hụt trong quá trình là 8%. Giá trị của x là bao nhiêu (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "5704",
+    "tolerance": 1,
+    "unit": "tấn",
+    "traps": [
+      "Lấy hiệu suất là 8% thay vì 100% − 8% = 92%"
+    ],
+    "hints": [
+      "m<sub>Fe thành phẩm</sub> = 10<sup>6</sup> × 3,2 × 95% = 3 040 tấn.",
+      "m<sub>quặng</sub> = 3 040 / 0,92 × (232/168) / 0,80."
+    ],
+    "solution": "• Khối lượng Fe trong 1 triệu chảo: m<sub>Fe</sub> = 10<sup>6</sup> × 3,2 × 0,95 = 3,04×10<sup>6</sup> kg = 3 040 tấn.<br>• Hiệu suất quá trình H = 100% − 8% = 92%.<br>• Khối lượng quặng magnetite: x = 3 040 / 0,92 × (232 / 168) / 0,80 = 5703,93 ≈ <b>5704 tấn</b>."
+  },
+  {
+    "id": "vdc02_q13",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "<p>Một nhà máy sản xuất thép thành phẩm từ m tấn quặng hematite đỏ (chứa 84% Fe<sub>2</sub>O<sub>3</sub>, hiệu suất 90%). Toàn bộ thép thành phẩm (chứa 98% Fe, D = 7,9 tấn/m<sup>3</sup>) được cán thành 1 434 cây thép hình trụ “phi 20” (đường kính 20 mm) dài 11,7 m (lấy π = 3,14). Giá trị của m là bao nhiêu (làm tròn đến hàng đơn vị)?</p>",
+    "answer": "77",
+    "tolerance": 1,
+    "unit": "tấn",
+    "traps": [
+      "Nhầm bán kính r = 10 mm = 0,01 m với đường kính 20 mm"
+    ],
+    "hints": [
+      "V<sub>thép</sub> = 1434 × 3,14 × 0,01<sup>2</sup> × 11,7 m<sup>3</sup>.",
+      "m<sub>quặng</sub> = (V<sub>thép</sub> × 7,9 × 0,98) / 0,90 × (160/112) / 0,84."
+    ],
+    "solution": "• Tổng thể tích thép: V = 1434 × 3,14 × (0,01)<sup>2</sup> × 11,7 = 5,2682 m<sup>3</sup>.<br>• Khối lượng thép: m<sub>thép</sub> = 5,2682 × 7,9 = 41,619 tấn ⇒ m<sub>Fe</sub> = 41,619 × 0,98 = 40,787 tấn.<br>• Khối lượng quặng hematite: m = 40,787 / 0,90 × (160/112) / 0,84 = 77,07 ≈ <b>77 tấn</b>."
+  },
+  {
+    "id": "vdc02_q14",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Một công ty tại Thái Nguyên sản xuất thép (chứa 1% C và 99% Fe) bằng lò luyện thép Martin (phản ứng trong lò: Fe₃O₄ + 2C →(t°) 3Fe + 2CO₂). Nguyên liệu gồm sắt phế liệu (chứa 50% Fe₃O₄; 49% Fe; 1% C theo khối lượng) và gang (chứa 4% C và 96% Fe theo khối lượng). Một mẻ luyện thép vừa đủ cần 5 tấn gang và m tấn sắt phế liệu. Tính giá trị của m (làm tròn kết quả đến hàng đơn vị).",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "tấn",
+    "traps": [
+      "Quên tính phần Fe tạo ra từ sự khử Fe<sub>3</sub>O<sub>4</sub>"
+    ],
+    "hints": [
+      "Lập phương trình m<sub>C còn</sub> / m<sub>Fe tổng</sub> = 1 / 99."
+    ],
+    "solution": "• Tổng m<sub>Fe</sub> = 5×0,96 + 0,49m + (84/232)m = 4,8 + 0,85207m.<br>• Tổng m<sub>C còn</sub> = 5×0,04 + 0,01m − (12/232)m = 0,2 − 0,041724m.<br>• Giải 99(0,2 − 0,041724m) = 4,8 + 0,85207m ⇔ 15 = 4,98276m ⇒ m = 3,01 ≈ <b>3 tấn</b>."
+  },
+  {
+    "id": "vdc02_q15",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "source": "Chuỗi live VDC Số 02",
+    "stem": "Luyện thép từ gang là quá trình làm giảm hàm lượng carbon và một số nguyên tố khác có trong gang. Một nhà máy luyện thép sử dụng loại gang nguyên liệu trong đó carbon chiếm 4,00% về khối lượng, còn lại là sắt (coi hàm lượng các nguyên tố khác không đáng kể). Khi tiến hành luyện thép, một lượng 2,88 tấn khí oxygen được thổi vào 45,0 tấn gang nguyên liệu nóng chảy để oxi hoá carbon thành CO và CO₂. Hỗn hợp khí thu được chỉ gồm CO và CO₂ có số mol bằng nhau. Phần trăm khối lượng carbon trong thép thu được là w%, còn lại là sắt. Coi sắt không bị mất đi trong quá trình luyện thép. Giá trị của w là bao nhiêu? (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng phần trăm).",
+    "answer": "0,83",
+    "tolerance": 0.01,
+    "unit": "%",
+    "traps": [
+      "Chia cho 45,0 tấn ban đầu thay vì khối lượng thép sau khi mất carbon"
+    ],
+    "hints": [
+      "n<sub>C pư</sub> = (4/3)·n<sub>O₂</sub> = 0,12 Mmol ⇒ m<sub>C pư</sub> = 1,44 tấn.",
+      "m<sub>C còn</sub> = 1,80 − 1,44 = 0,36 tấn."
+    ],
+    "solution": "• n<sub>O₂</sub> = 2,88 / 32 = 0,09 Mmol ⇒ n<sub>C pư</sub> = (4/3)×0,09 = 0,12 Mmol ⇒ m<sub>C pư</sub> = 1,44 tấn.<br>• m<sub>C ban đầu</sub> = 45,0 × 4% = 1,80 tấn; m<sub>Fe</sub> = 43,20 tấn.<br>• m<sub>C còn lại</sub> = 1,80 − 1,44 = 0,36 tấn.<br>• w = 0,36 / (43,20 + 0,36) × 100% = 0,8264% ≈ <b>0,83%</b>."
+  }
+]
