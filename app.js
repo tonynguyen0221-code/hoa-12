@@ -551,21 +551,35 @@
 
       let bodyHtml = '';
       if (q.type === 'mcq') {
+        const expectedAns = String(q.answer || '').trim().toUpperCase();
+        const pickedAns = prev && prev.userAns ? String(prev.userAns).trim().toUpperCase() : '';
         bodyHtml = `<div class="${mcqGridClass(q.options)} mt-3.5" data-q-mcq="${q.id}">` +
           q.options.map((op) => {
-            const letter = op.trim()[0];
-            const isSel = prev && prev.userAns === letter;
+            const letter = op.trim()[0].toUpperCase();
+            const isSel = !!prev && pickedAns === letter;
+            const isRight = letter === expectedAns;
             let cls = 'border-slate-200 dark:border-slate-700 hover:border-blue-400 hover:bg-blue-50/40 dark:hover:bg-blue-950/30';
+            let tagHtml = '';
             if (prev) {
-              if (letter === q.answer) cls = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 font-semibold';
-              else if (isSel) cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200';
+              if (isRight && isSel) {
+                cls = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 font-semibold ring-1 ring-emerald-400';
+                tagHtml = '<span class="ml-auto pl-2 shrink-0 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">✓ Bạn chọn</span>';
+              } else if (isRight) {
+                cls = 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 font-semibold';
+                tagHtml = '<span class="ml-auto pl-2 shrink-0 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">✓ Đáp án</span>';
+              } else if (isSel) {
+                cls = 'border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200 font-semibold';
+                tagHtml = '<span class="ml-auto pl-2 shrink-0 text-[11px] font-bold text-rose-600 dark:text-rose-300">✗ Bạn chọn</span>';
+              }
             }
-            return `<button type="button" data-pick-mcq="${q.id}" data-val="${letter}" class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition chem flex items-baseline ${cls}">${formatExamOption(op)}</button>`;
+            return `<button type="button" data-pick-mcq="${q.id}" data-val="${letter}" class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition chem flex items-baseline gap-1 ${cls}"><span class="flex-1 min-w-0 flex items-baseline">${formatExamOption(op)}</span>${tagHtml}</button>`;
           }).join('') + `</div>`;
       } else if (q.type === 'tf') {
         bodyHtml = `<div class="space-y-2 mt-3" data-q-tf="${q.id}">` +
           q.statements.map((st, idx) => {
-            const u = prev && prev.userAns ? prev.userAns[idx] : (tempTf[q.id] && tempTf[q.id][idx] !== undefined ? tempTf[q.id][idx] : null);
+            const u = prev
+              ? (Array.isArray(prev.userAns) ? prev.userAns[idx] : null)
+              : (tempTf[q.id] && tempTf[q.id][idx] !== undefined ? tempTf[q.id][idx] : null);
             const revealed = !!prev;
             return `<div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-slate-50/70 dark:bg-slate-800/40 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
               <div class="text-xs sm:text-sm chem">
@@ -955,26 +969,54 @@
     function canShuffleMcqOptions(q) {
       if (q.type !== 'mcq' || !Array.isArray(q.options) || q.options.length !== 4) return false;
       const joined = q.options.join(' ').toLowerCase();
-      return !/(cả\s*[abcd]|tất cả|a,\s*b|b,\s*c|a\s*và\s*b|b\s*và\s*c|c\s*và\s*d|không có đáp án|đáp án khác|ý trên)/.test(joined);
+      if (/(cả\s*[abcd]|tất cả|a,\s*b|b,\s*c|a\s*và\s*b|b\s*và\s*c|c\s*và\s*d|không có đáp án|đáp án khác|ý trên)/.test(joined)) {
+        return false;
+      }
+      // Không trộn nếu các phương án tham chiếu trực tiếp nhãn A/B/C/D trong hình vẽ
+      const bodies = q.options.map(op => op.replace(/^[A-D][\.\)]\s*/i, '').trim().toLowerCase());
+      if (bodies.every(b => /^(hình|công thức|đồ thị|sơ đồ|phương án|mẫu)?\s*[a-d]\.?$/.test(b))) {
+        return false;
+      }
+      return true;
     }
 
     function prepareExamItem(q, part, doShuffleChoices) {
       if (!doShuffleChoices || !canShuffleMcqOptions(q)) {
-        return { q, part, displayOptions: q.options, displayAnswer: q.answer };
+        return { q, part, displayOptions: q.options, displayAnswer: q.answer, choiceMap: null };
       }
       const origAnsLetter = String(q.answer || 'A').trim().toUpperCase();
       const letters = ['A', 'B', 'C', 'D'];
       const entries = q.options.map((op, i) => ({
-        origLetter: letters[i],
+        origLetter: (op.trim()[0] || letters[i]).toUpperCase(),
         body: op.replace(/^[A-D][\.\)]\s*/i, '').trim()
       }));
       const shuffled = shuffle(entries);
       let newAns = origAnsLetter;
+      const choiceMap = {};
       const displayOptions = shuffled.map((e, i) => {
+        choiceMap[letters[i]] = e.origLetter;
         if (e.origLetter === origAnsLetter) newAns = letters[i];
         return `${letters[i]}. ${e.body}`;
       });
-      return { q, part, displayOptions, displayAnswer: newAns };
+      return { q, part, displayOptions, displayAnswer: newAns, choiceMap };
+    }
+
+    function mapExamChoiceToOriginal(item, ua) {
+      if (!ua || !item || !item.q || item.q.type !== 'mcq') return ua;
+      const key = String(ua).trim().toUpperCase();
+      if (item.choiceMap && item.choiceMap[key]) {
+        return item.choiceMap[key];
+      }
+      // Fallback: đối chiếu nội dung phương án nếu khôi phục từ phiên cũ không có choiceMap
+      if (Array.isArray(item.displayOptions) && Array.isArray(item.q.options)) {
+        const pickedOpt = item.displayOptions.find(op => op.trim().toUpperCase().startsWith(key));
+        if (pickedOpt) {
+          const pickedBody = pickedOpt.replace(/^[A-D][\.\)]\s*/i, '').trim();
+          const origOpt = item.q.options.find(op => op.replace(/^[A-D][\.\)]\s*/i, '').trim() === pickedBody);
+          if (origOpt) return origOpt.trim()[0].toUpperCase();
+        }
+      }
+      return key;
     }
 
     // ===== OFFICIAL MINISTRY OF EDUCATION MATRIX ENGINE (2025 MINH HỌA + 2026 CHÍNH THỨC) =====
@@ -1632,25 +1674,30 @@
 
       ex.items.forEach((item, i) => {
         const { q, part, displayAnswer } = item;
-        const expectedMcq = displayAnswer || q.answer;
+        const expectedMcq = String(displayAnswer || q.answer || '').trim().toUpperCase();
         const ua = ex.answers[i];
         let pts = 0, mx = 0, ok = false;
+        let recordedAns = ua;
         if (q.type === 'mcq') {
           mx = 0.25;
-          if (ua === expectedMcq) { pts = 0.25; ok = true; }
+          const uaNorm = ua ? String(ua).trim().toUpperCase() : '';
+          if (uaNorm && uaNorm === expectedMcq) { pts = 0.25; ok = true; }
+          recordedAns = uaNorm ? mapExamChoiceToOriginal(item, uaNorm) : undefined;
         } else if (q.type === 'tf') {
           mx = 1.0;
           const cnt = q.statements.filter((st, k) => Array.isArray(ua) && ua[k] === st.ans).length;
           pts = tfPts[cnt];
           ok = (cnt === 4);
+          recordedAns = Array.isArray(ua) ? [...ua] : null;
         } else {
           mx = 0.25;
           if (checkShortAnswer(q, ua)) { pts = 0.25; ok = true; }
+          recordedAns = ua !== undefined && ua !== null ? String(ua) : '';
         }
         score += pts; maxScore += mx;
         partScores[part] += pts; partMax[part] += mx;
         partTimes[part].push(ex.times[i]);
-        recordAnswer(q.id, ok, ua);
+        recordAnswer(q.id, ok, recordedAns);
         details.push({ i: i + 1, q, part, pts, mx, ok, t: ex.times[i] });
       });
 
@@ -1729,7 +1776,7 @@
         </div>
 
         <div class="space-y-3">
-          ${details.map(d => renderQuestionCard(d.q)).join('')}
+          ${details.map(d => renderQuestionCard(d.q, { displayNum: d.i })).join('')}
         </div>
       `;
       document.getElementById('btn-retry-exam').addEventListener('click', () => {

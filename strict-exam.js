@@ -162,7 +162,8 @@
           id: it.q.id,
           part: it.part,
           displayOptions: it.displayOptions || null,
-          displayAnswer: it.displayAnswer || null
+          displayAnswer: it.displayAnswer || null,
+          choiceMap: it.choiceMap || null
         })),
         ...(extraFlags || {})
       };
@@ -315,7 +316,8 @@
           q,
           part: it.part,
           displayOptions: it.displayOptions || q.options || null,
-          displayAnswer: it.displayAnswer || q.answer || null
+          displayAnswer: it.displayAnswer || q.answer || null,
+          choiceMap: it.choiceMap || null
         });
       }
       if (!rebuiltItems.length) return false;
