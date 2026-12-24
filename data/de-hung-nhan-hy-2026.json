@@ -156,7 +156,7 @@
     "level": "Cơ bản",
     "category": "theory",
     "source": "THPT Hưng Nhân – Hưng Yên (2025–2026)",
-    "stem": "Pin điện hóa Zn–C đã được sử dụng từ lâu. Pin Zn–C có giá rẻ phù hợp cho các thiết bị tiêu thụ ít điện năng như điều khiển tivi, đồng hồ treo tường, đèn pin, đồ chơi, … Tuy nhiên, điện trở trong của loại pin này lớn, không phù hợp cho các thiết bị như máy ảnh. Phát biểu nào sau đây là đúng?",
+    "stem": "Pin điện hóa Zn–C đã được sử dụng từ lâu. Pin Zn–C có giá rẻ phù hợp cho các thiết bị tiêu thụ ít điện năng như điều khiển tivi, đồng hồ treo tường, đèn pin, đồ chơi, … Tuy nhiên, điện trở trong của loại pin này lớn, không phù hợp cho các thiết bị như máy ảnh.\nPhát biểu nào sau đây là đúng?",
     "options": [
       "A. Khi pin này hoạt động thì không phát sinh dòng điện.",
       "B. Khi pin này hoạt động thì dòng electron chuyển từ cực dương sang cực âm.",
@@ -177,7 +177,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "THPT Hưng Nhân – Hưng Yên (2025–2026)",
-    "stem": "Cationite là một loại nhựa trao đổi cation được sử dụng để loại bỏ ion Ca²⁺, Mg²⁺. Khi nước cứng đi qua cột nhựa, các ion Ca²⁺, Mg²⁺ (kí hiệu chung là M²⁺) sẽ được giữ lại và thay thế bằng các ion H⁺, Na⁺ theo sơ đồ sau: M²⁺ + 2 R-SO3X → (R-SO₃)2M + 2X⁺ (trong đó X+ là H⁺ hoặc Na⁺). Một loại cationite có % khối lượng sulfur là 7,94% được sử dụng để loại bỏ các ion Mg²⁺, Ca²⁺ trong nước cứng. Nếu một cột nhựa trao đổi ion trong thiết bị lọc nước gia đình có chứa 1,00 kg cationite trên thì tổng số mol Mg²⁺, Ca²⁺ tối đa có thể được loại bỏ là (làm tròn đến hàng phần trăm):",
+    "stem": "Cationite là một loại nhựa trao đổi cation được sử dụng để loại bỏ ion Ca²⁺, Mg²⁺. Khi nước cứng đi qua cột nhựa, các ion Ca²⁺, Mg²⁺ (kí hiệu chung là M²⁺) sẽ được giữ lại và thay thế bằng các ion H⁺, Na⁺ theo sơ đồ sau: M²⁺ + 2 R-SO3X → (R-SO₃)2M + 2X⁺ (trong đó X⁺ là H⁺ hoặc Na⁺). Một loại cationite có % khối lượng sulfur là 7,94% được sử dụng để loại bỏ các ion Mg²⁺, Ca²⁺ trong nước cứng. Nếu một cột nhựa trao đổi ion trong thiết bị lọc nước gia đình có chứa 1,00 kg cationite trên thì tổng số mol Mg²⁺, Ca²⁺ tối đa có thể được loại bỏ là (làm tròn đến hàng phần trăm):",
     "options": [
       "A. 1,24 mol.",
       "B. 0,6 mol.",
@@ -186,7 +186,7 @@
     ],
     "answer": "A",
     "hints": [
-      "Tính n(S) trong 1000 g nhựa, sau đó chia 2 vì 1 mol M2+ cần 2 nhóm –SO3X."
+      "Tính n(S) trong 1000 g nhựa, sau đó chia 2 vì 1 mol M²⁺ cần 2 nhóm –SO3X."
     ],
     "solution": "n<sub>S</sub> = 1000 × 7,94% / 32 = 2,48125 mol. Theo sơ đồ, n<sub>M<sup>2+</sup></sub> = n<sub>S</sub> / 2 = <b>1,24 mol</b> → chọn <b>A</b>."
   },
@@ -405,13 +405,13 @@
         "label": "c",
         "text": "Pin Galvani được thiết lập bởi 2 cặp điện cực Y<sup>2+</sup>/Y và T<sup>2+</sup>/T với anode là T và cathode là Y.",
         "ans": false,
-        "trap": "E°(Y2+/Y) < E°(T2+/T) nên Y là anode (cực âm) và T là cathode (cực dương)"
+        "trap": "E°(Y²⁺/Y) < E°(T²⁺/T) nên Y là anode (cực âm) và T là cathode (cực dương)"
       },
       {
         "label": "d",
         "text": "Tính oxi hóa được xếp theo thứ tự: Z<sup>2+</sup> > Y<sup>2+</sup> > T<sup>2+</sup> > X<sup>+</sup>.",
         "ans": false,
-        "trap": "Thứ tự đúng là X+ > T2+ > Y2+ > Z2+"
+        "trap": "Thứ tự đúng là X⁺ > T²⁺ > Y²⁺ > Z2+"
       }
     ],
     "hints": [
