@@ -1,5 +1,5 @@
 {
-  "version": "2.15.0",
+  "version": "2.16.0",
   "title": "Hóa Học 12 Studio",
   "totalQuestions": 4409,
   "totalImages": 830,
@@ -3582,6 +3582,142 @@
       ],
       "path": "data/de-nap-10-hk1-so-bac-giang-tap-huan-2025.json",
       "sizeKB": 24.7
+    },
+    {
+      "id": "de-nap-11-hk1-so-can-tho-2025",
+      "title": "Đề 11: Đề thi Cuối HK1 – Sở GD&ĐT TP Cần Thơ (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 25,
+        "Vận dụng": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-11-hk1-so-can-tho-2025.json",
+      "sizeKB": 27.0
+    },
+    {
+      "id": "de-nap-12-hk1-so-nam-dinh-2025",
+      "title": "Đề 12: Đề thi Cuối HK1 – Sở GD&ĐT Tỉnh Nam Định (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 25,
+        "Vận dụng": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-12-hk1-so-nam-dinh-2025.json",
+      "sizeKB": 30.2
+    },
+    {
+      "id": "de-nap-13-lan1-so-ninh-binh-2025",
+      "title": "Đề 13: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Ninh Bình (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Polymer"
+      ],
+      "path": "data/de-nap-13-lan1-so-ninh-binh-2025.json",
+      "sizeKB": 32.7
+    },
+    {
+      "id": "de-nap-14-lan1-so-vinh-phuc-2025",
+      "title": "Đề 14: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Vĩnh Phúc (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-nap-14-lan1-so-vinh-phuc-2025.json",
+      "sizeKB": 30.9
+    },
+    {
+      "id": "de-nap-15-lan1-so-ha-tinh-2025",
+      "title": "Đề 15: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Hà Tĩnh (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 23,
+        "Vận dụng": 5
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp vô cơ"
+      ],
+      "path": "data/de-nap-15-lan1-so-ha-tinh-2025.json",
+      "sizeKB": 32.6
     }
   ]
 }
