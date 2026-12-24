@@ -1,0 +1,579 @@
+[
+  {
+    "id": "nap06-q01",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Đặt hỗn hợp gồm alanine và lysine ở pH = 6,0 vào trong một điện trường. Nhận xét nào sau đây không đúng?",
+    "options": [
+      "A. Lysine tồn tại chủ yếu dưới dạng anion.",
+      "B. Alanine hầu như không dịch chuyển.",
+      "C. Lysine dịch chuyển về phía cực âm.",
+      "D. Alanine tồn tại chủ yếu dạng ion lưỡng cực."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Ở pH = 6,0 ≈ pI của alanine, alanine tồn tại chủ yếu ở dạng ion lưỡng cực (trung hòa điện) nên hầu như không dịch chuyển. Lysine có pI ≈ 9,74 > 6,0 nên tồn tại chủ yếu dưới dạng cation và dịch chuyển về cực âm. Phát biểu A sai. Chọn A."
+  },
+  {
+    "id": "nap06-q02",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Trong quá trình sản xuất bia bằng phương pháp lên men sinh học, dưới tác dụng của enzyme sẽ xảy ra quá trình chuyển hóa: X → maltose → Y. Các chất X và Y lần lượt là",
+    "options": [
+      "A. cellulose và fructose.",
+      "B. tinh bột và fructose.",
+      "C. tinh bột và glucose.",
+      "D. cellulose và glucose."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Tinh bột bị thủy phân nhờ enzyme amylase tạo thành maltose, sau đó maltose thủy phân tiếp tạo thành glucose. Chọn C."
+  },
+  {
+    "id": "nap06-q03",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Theo tiêu chuẩn Việt Nam TCVN 7624:2007, khi chế tạo gương, độ dày lớp bạc phủ trên bề mặt tấm kính (quy ra tổng lượng bạc trên một đơn vị m² kính) phải đạt tối thiểu 0,7 g m⁻². Một công ty cần sản xuất 8100 m² gương có độ dày lớp bạc phủ ở mức 0,72 g m⁻², với lớp bạc được tạo thành bằng phản ứng giữa glucose và silver nitrate trong điều kiện thích hợp, hiệu suất phản ứng 90%. Khối lượng glucose và khối lượng silver nitrate cần sử dụng để sản xuất 8100 m² gương trên lần lượt là",
+    "options": [
+      "A. 5,40 kg; 9,18 kg.",
+      "B. 5,40 kg; 10,20 kg.",
+      "C. 4,86 kg; 9,18 kg.",
+      "D. 4,86 kg; 10,20 kg."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "m(Ag) = 8100 × 0,72 = 5832 g → n(Ag) = 5832 / 108 = 54 mol.\nPhương trình: C₆H₁₂O₆ → 2Ag.\nVới H = 90%: n(glucose) = (54 / 2) / 0,9 = 30 mol → m(glucose) = 30 × 180 = 5400 g = 5,40 kg.\nn(AgNO₃) = 54 / 0,9 = 60 mol → m(AgNO₃) = 60 × 170 = 10200 g = 10,20 kg. Chọn B."
+  },
+  {
+    "id": "nap06-q04",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Cho các thông tin sau:\nX(s) + YSO₄(aq) → không có phản ứng\nZ(s) + YSO₄(aq) → Y(s) + ZSO₄(aq)\nTrong đó X, Y, Z là các kim loại. Dãy nào sau đây sắp xếp các kim loại theo thứ tự tính khử tăng dần?",
+    "options": [
+      "A. Z, Y, X.",
+      "B. Y, Z, X.",
+      "C. X, Y, Z.",
+      "D. X, Z, Y."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "X không đẩy được Y nên tính khử X < Y; Z đẩy được Y nên tính khử Z > Y. Thứ tự tính khử tăng dần: X, Y, Z. Chọn C."
+  },
+  {
+    "id": "nap06-q05",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Loại polymer nào sau đây có chứa nguyên tố nitrogen?",
+    "options": [
+      "A. Polystyrene.",
+      "B. Poly(vinyl chloride).",
+      "C. Polyisoprene.",
+      "D. Nylon-6,6."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Nylon-6,6 có công thức (–NH–[CH₂]₆–NH–CO–[CH₂]₄–CO–)ₙ, chứa nguyên tố nitrogen. Chọn D."
+  },
+  {
+    "id": "nap06-q06",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Quá trình cộng hợp liên tiếp nhiều phân tử nhỏ giống nhau hoặc tương tự nhau (monomer) tạo thành phân tử lớn (polymer) được gọi là phản ứng",
+    "options": [
+      "A. trùng hợp.",
+      "B. thủy phân.",
+      "C. trùng ngưng.",
+      "D. xà phòng hóa."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Quá trình cộng hợp liên tiếp nhiều phân tử nhỏ (monomer) tạo thành polymer là phản ứng trùng hợp. Chọn A."
+  },
+  {
+    "id": "nap06-q07",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Phát biểu nào sau đây không đúng?",
+    "options": [
+      "A. Saccharose có nhiều trong thân cây mía, củ cải đường và hoa thốt nốt.",
+      "B. Cellulose là nguyên liệu để sản xuất ethanol, chế tạo thuốc súng không khói.",
+      "C. Glucose có công thức phân tử C₆H₁₂O₆, tồn tại chủ yếu ở dạng mạch hở.",
+      "D. Fructose tinh khiết là chất rắn có vị ngọt, tan nhiều trong nước."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Trong dung dịch, glucose tồn tại chủ yếu ở dạng mạch vòng 6 cạnh (α-glucose và β-glucose), chỉ một lượng rất nhỏ ở dạng mạch hở. Phát biểu C sai. Chọn C."
+  },
+  {
+    "id": "nap06-q08",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Chất nào sau đây là thành phần chính của chất giặt rửa tổng hợp?",
+    "options": [
+      "A. (CH₃[CH₂]₁₆COO)₂Ca.",
+      "B. CH₃[CH₂]₁₄COOK.",
+      "C. CH₃[CH₂]₁₆COONa.",
+      "D. CH₃[CH₂]₁₁–C₆H₄–SO₃Na."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Thành phần chính của chất giặt rửa tổng hợp là muối sodium alkylbenzenesulfonate (CH₃[CH₂]₁₁–C₆H₄–SO₃Na) hoặc sodium alkylsulfate. Chọn D."
+  },
+  {
+    "id": "nap06-q09",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Ethylamine không có phản ứng nào sau đây?",
+    "options": [
+      "A. Tác dụng với nitrous acid giải phóng nitrogen.",
+      "B. Tạo phức chất với Cu(OH)₂.",
+      "C. Làm quỳ tím đổi màu xanh.",
+      "D. Tác dụng với nước bromine tạo kết tủa trắng."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Chỉ amine thơm (như aniline) mới phản ứng thế với nước bromine tạo kết tủa trắng; ethylamine là alkylamine nên không có phản ứng này. Chọn D."
+  },
+  {
+    "id": "nap06-q10",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Tên thông thường của hợp chất CH₃–CH(NH₂)–COOH là",
+    "options": [
+      "A. glycine.",
+      "B. alanine.",
+      "C. glutamic acid.",
+      "D. lysine."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "CH₃–CH(NH₂)–COOH có tên thông thường là alanine. Chọn B."
+  },
+  {
+    "id": "nap06-q11",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Cho phản ứng sau xảy ra ở điều kiện chuẩn:\nCu(s) + 2Ag⁺(aq) → Cu²⁺(aq) + 2Ag(s)\nNhận xét nào sau đây đúng?",
+    "options": [
+      "A. Ag⁺ là chất khử.",
+      "B. Ag có tính khử yếu hơn Cu.",
+      "C. Cu²⁺ có tính oxi hóa mạnh hơn Ag⁺.",
+      "D. Cu là chất bị khử."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Cu khử được Ag⁺ thành Ag nên Cu có tính khử mạnh hơn Ag (Ag có tính khử yếu hơn Cu), và Ag⁺ có tính oxi hóa mạnh hơn Cu²⁺. Chọn B."
+  },
+  {
+    "id": "nap06-q12",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "\"Omega-3 và omega-6 có tác dụng .... huyết áp, .... cholesterol trong máu và ngăn chặn sự hình thành các mảng triglyceride bám trên động mạch, giúp .... nguy cơ gây xơ vữa động mạch.\" Từ thích hợp điền vào dấu \"....\" là",
+    "options": [
+      "A. thúc đẩy.",
+      "B. tăng.",
+      "C. ngăn chặn.",
+      "D. giảm."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Acid béo omega-3 và omega-6 giúp giảm huyết áp, giảm cholesterol trong máu và giảm nguy cơ gây xơ vữa động mạch. Chọn D."
+  },
+  {
+    "id": "nap06-q13",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Khi nấu canh cua, thấy các tảng \"gạch cua\" nổi lên. Hiện tượng này là do",
+    "options": [
+      "A. sự đông tụ protein bởi nhiệt độ.",
+      "B. sự đông tụ protein bởi sự thay đổi pH.",
+      "C. sự thủy phân protein bởi nhiệt độ.",
+      "D. tạo thành kết tủa CaCO₃ từ vỏ cua."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Protein trong thịt cua bị đông tụ khi đun nóng tạo thành các mảng gạch cua nổi lên trên. Chọn A."
+  },
+  {
+    "id": "nap06-q14",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Tinh bột là hợp chất thuộc loại",
+    "options": [
+      "A. polysaccharide.",
+      "B. monosaccharide.",
+      "C. triglyceride.",
+      "D. disaccharide."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Tinh bột (C₆H₁₀O₅)ₙ là polysaccharide. Chọn A."
+  },
+  {
+    "id": "nap06-q15",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Cho E°(Zn²⁺/Zn) = −0,763 V; E°(Cu²⁺/Cu) = 0,340 V.\nNhận xét nào sau đây không đúng?",
+    "options": [
+      "A. Cu²⁺ có tính oxi hóa mạnh hơn Zn²⁺.",
+      "B. Zn có tính khử mạnh hơn Cu.",
+      "C. Ở điều kiện chuẩn, Zn²⁺ có thể oxi hóa Cu thành Cu²⁺.",
+      "D. Ở điều kiện chuẩn, Zn có thể khử Cu²⁺ tạo thành Cu."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Vì E°(Zn²⁺/Zn) < E°(Cu²⁺/Cu) nên tính khử Zn > Cu và tính oxi hóa Cu²⁺ > Zn²⁺. Do đó Zn²⁺ không thể oxi hóa Cu thành Cu²⁺. Chọn C."
+  },
+  {
+    "id": "nap06-q16",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Tên thay thế của amine CH₃–NH–CH₂–CH₂–CH₂–CH₃ là",
+    "options": [
+      "A. Butylmethylamine.",
+      "B. N-methylbutylamine.",
+      "C. Pentan-2-amine.",
+      "D. N-methylbutan-1-amine."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Mạch chính dài nhất gồm 4 carbon (butan-1-amine), nhóm thế methyl gắn vào nguyên tử N → tên thay thế là N-methylbutan-1-amine. Chọn D."
+  },
+  {
+    "id": "nap06-q17",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Chất nào sau đây không có phản ứng màu biuret?",
+    "options": [
+      "A. Ala-Gly.",
+      "B. Gly-Ala-Val.",
+      "C. Albumin.",
+      "D. Gly-Gly-Gly."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Phản ứng màu biuret xảy ra với các peptide có từ 2 liên kết peptide trở lên (từ tripeptide) và protein. Ala-Gly là dipeptide (chỉ có 1 liên kết peptide) nên không có phản ứng màu biuret. Chọn A."
+  },
+  {
+    "id": "nap06-q18",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "\"Thế điện cực chuẩn của cặp oxi hóa – khử càng nhỏ thì tính khử của dạng khử càng ....(1)...., tính oxi hóa của dạng oxi hóa càng ....(2).... và ngược lại.\"\nCác từ phù hợp điền vào các chỗ trống (1), (2) lần lượt là",
+    "options": [
+      "A. mạnh, yếu.",
+      "B. yếu, mạnh.",
+      "C. yếu, yếu.",
+      "D. mạnh, mạnh."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Thế điện cực chuẩn E° càng nhỏ thì dạng khử có tính khử càng mạnh và dạng oxi hóa có tính oxi hóa càng yếu. Chọn A."
+  },
+  {
+    "id": "nap06-tf1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Hình sau minh họa phương pháp điều chế isoamyl acetate trong phòng thí nghiệm:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nhiệt kế dùng để kiểm soát nhiệt độ trong bình cầu có nhánh.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Hỗn hợp chất lỏng trước phản ứng trong bình cầu có nhánh gồm isoamyl alcohol, acetic acid và dung dịch sulfuric acid loãng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong phễu chiết, lớp chất lỏng nặng hơn có thành phần chính là isoamyl acetate.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Nước làm lạnh cho chảy vào ống sinh hàn ở vị trí (2) và chảy ra ở vị trí (1).",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Đúng vì nhiệt kế dùng để kiểm soát nhiệt độ của phản ứng ester hóa.\nb. Sai vì phản ứng ester hóa dùng dung dịch H₂SO₄ đặc làm xúc tác (không phải loãng).\nc. Sai vì isoamyl acetate nhẹ hơn nước nên nổi ở lớp trên trong phễu chiết.\nd. Sai vì nước làm lạnh phải chảy ngược chiều: đi vào ở vị trí thấp (1) và đi ra ở vị trí cao (2) để ống sinh hàn luôn đầy nước.",
+    "image": "images/nap06_tf1.webp"
+  },
+  {
+    "id": "nap06-tf2",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Poly(ethylene terephthalate) là một polyester có tên viết tắt là PET hay PETE, được ứng dụng rộng rãi làm hộp đựng, chai nhựa, sợi polyester,... PET được điều chế từ terephthalic acid và ethylene glycol.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "PET được điều chế bằng phản ứng trùng hợp.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Kí hiệu nhận dạng cho thấy PET thuộc loại nhựa nhiệt dẻo và có thể tái chế.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Trong phân tử PET, nguyên tố oxygen chiếm 28,07% về khối lượng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Hộp đựng, chai nhựa làm từ PET bền trong môi trường kiềm, bền ở nhiệt độ cao.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Sai vì PET được điều chế bằng phản ứng trùng ngưng giữa terephthalic acid và ethylene glycol.\nb. Đúng vì kí hiệu tam giác tái chế số 1 cho biết PET là nhựa nhiệt dẻo có thể tái chế.\nc. Sai vì mắt xích PET là (–CO–C₆H₄–CO–O–CH₂–CH₂–O–) có CTPT C₁₀H₈O₄ (M = 192) → %O = (4 × 16) / 192 × 100% = 33,33%.\nd. Sai vì PET chứa nhóm chức ester nên kém bền trong môi trường kiềm và không bền ở nhiệt độ cao.",
+    "image": "images/nap06_tf2.webp"
+  },
+  {
+    "id": "nap06-tf3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Thực hiện thí nghiệm phản ứng của glucose với copper(II) hydroxide như sau:\n– Bước 1: Chuẩn bị hai ống nghiệm đánh số (1) và (2); thêm vào mỗi ống nghiệm khoảng 0,5 mL dung dịch CuSO₄ 5% và 1 mL dung dịch NaOH 10%, lắc nhẹ.\n– Bước 2: Cho 3 mL dung dịch glucose 2% vào mỗi ống nghiệm, lắc nhẹ.\n– Bước 3: Đun nhẹ ống nghiệm (2) đến khi hóa chất trong ống nghiệm (2) đổi màu hoàn toàn.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở bước 1, xuất hiện kết tủa màu xanh của Cu(OH)₂.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Ở bước 2, xuất hiện kết tủa màu xanh lam đặc trưng.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Ở bước 3, xuất hiện kết tủa màu đỏ gạch của Cu₂O.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Fructose cũng phản ứng với copper(II) hydroxide tương tự như glucose.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Đúng: CuSO₄ + 2NaOH → Cu(OH)₂↓ (màu xanh) + Na₂SO₄.\nb. Sai vì ở bước 2, Cu(OH)₂ tan tạo dung dịch phức chất màu xanh lam đặc trưng (không phải kết tủa).\nc. Đúng vì khi đun nóng, nhóm –CHO của glucose khử Cu(OH)₂ tạo kết tủa đỏ gạch Cu₂O.\nd. Đúng vì fructose có nhiều nhóm –OH kề nhau (hòa tan Cu(OH)₂ tạo dung dịch xanh lam) và trong môi trường kiềm chuyển hóa một phần thành glucose nên cũng tạo kết tủa đỏ gạch Cu₂O khi đun nóng."
+  },
+  {
+    "id": "nap06-tf4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Vị tanh của cá, đặc biệt là cá mè, là do các amine gây ra, trong đó có amine X. Phân tích nguyên tố đối với X thu được kết quả: %C = 61,02%; %H = 15,25%; %N = 23,73% (về khối lượng). Từ phổ khối lượng, xác định được phân tử khối của X bằng 59. Bằng các phương pháp khác, thấy phân tử X có cấu trúc đối xứng cao.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi cho dung dịch nitrous acid vào dung dịch X thấy có khí nitrogen thoát ra.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Công thức phân tử của X là C₃H₉N.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Công thức cấu tạo của X là (CH₃)₃N.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tên của X là propylamine.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "solution": "Số nguyên tử trong X: C = 59 × 61,02% / 12 = 3; H = 59 × 15,25% / 1 = 9; N = 59 × 23,73% / 14 = 1 → CTPT là C₃H₉N. Vì X có cấu trúc đối xứng cao nên X là (CH₃)₃N (trimethylamine).\na. Sai vì X là amine bậc III, không phản ứng với HNO₂ giải phóng N₂.\nb. Đúng.\nc. Đúng.\nd. Sai vì tên của X là trimethylamine (không phải propylamine)."
+  },
+  {
+    "id": "nap06-sa1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng cao",
+    "category": "calc",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Một loại mỡ động vật có chứa 30% tristearin, 40% tripalmitin và 30% triolein (về khối lượng). Xà phòng hóa 2 tấn mỡ trên bằng dung dịch NaOH với hiệu suất 85%, lượng muối thu được dùng để sản xuất xà phòng; biết loại xà phòng này có 72% khối lượng là muối của acid béo. Khối lượng xà phòng thu được là bao nhiêu tấn? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "2,44",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Trong 2 tấn mỡ: m(tristearin, M = 890) = 0,6 tấn; m(tripalmitin, M = 806) = 0,8 tấn; m(triolein, M = 884) = 0,6 tấn.\nn(chất béo) = 0,6/890 + 0,8/806 + 0,6/884 = 2,345 × 10⁻³ Mmol = n(glycerol).\nn(NaOH) = 3 × n(chất béo) = 7,036 × 10⁻³ Mmol.\nBTKL (lý thuyết): m(muối) = 2 + 40 × 7,036 × 10⁻³ − 92 × 2,345 × 10⁻³ = 2,06567 tấn.\nVới H = 85%: m(muối thực tế) = 2,06567 × 0,85 = 1,7558 tấn.\nKhối lượng xà phòng = 1,7558 / 0,72 ≈ 2,44 tấn."
+  },
+  {
+    "id": "nap06-sa2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng cao",
+    "category": "calc",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Ethanol có thể được sản xuất từ cellulose (hiệu suất cả quá trình là 60%). Loại ethanol này được dùng để sản xuất xăng E5 (xăng chứa 5% ethanol về thể tích). Khối lượng riêng của ethanol là 0,8 g mL⁻¹. Lượng ethanol thu được từ 1,1 tấn mùn cưa (chứa 50% cellulose, phần còn lại là chất trơ) có thể dùng để pha chế bao nhiêu lít xăng E5? (Làm tròn kết quả thành số nguyên).",
+    "answer": "4685",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "m(cellulose) = 1,1 × 0,5 = 0,55 tấn = 550 kg.\nSơ đồ: (C₆H₁₀O₅)ₙ → nC₆H₁₂O₆ → 2nC₂H₅OH (162n g → 92n g).\nm(ethanol thực tế) = 550 × (92 / 162) × 0,60 = 187,4074 kg.\nV(ethanol) = 187,4074 / 0,8 = 234,259 L.\nV(xăng E5) = 234,259 / 0,05 = 4685,185 L ≈ 4685 L."
+  },
+  {
+    "id": "nap06-sa3",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Kết quả phân tích nguyên tố của amine X có phần trăm khối lượng các nguyên tố C, H, N lần lượt là 65,75%; 15,07%; 19,18%. Từ phổ khối lượng (MS) xác định được phân tử khối của X bằng 73. Có bao nhiêu đồng phân cấu tạo amine bậc hai ứng với công thức phân tử của X?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "C = 73 × 65,75% / 12 = 4; H = 73 × 15,07% / 1 = 11; N = 73 × 19,18% / 14 = 1 → CTPT là C₄H₁₁N.\nCác đồng phân amine bậc hai:\n1. CH₃–NH–CH₂–CH₂–CH₃\n2. CH₃–NH–CH(CH₃)₂\n3. CH₃CH₂–NH–CH₂CH₃\nCó 3 đồng phân amine bậc hai."
+  },
+  {
+    "id": "nap06-sa4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Bradykinin là một peptide được sản sinh từ huyết thanh trong máu, là chất làm giãn mạch máu và gây co cơ trơn, chất trung gian gây ra tình trạng viêm. Bradykinin có công thức như sau:\nCó bao nhiêu amino acid khác nhau tạo nên bradykinin?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Từ công thức cấu tạo của bradykinin (9 mắt xích: Arg-Pro-Pro-Gly-Phe-Ser-Pro-Phe-Arg), các loại amino acid cấu tạo nên gồm:\n1. Arginine (Arg) – 2 đơn vị\n2. Proline (Pro) – 3 đơn vị\n3. Glycine (Gly) – 1 đơn vị\n4. Phenylalanine (Phe) – 2 đơn vị\n5. Serine (Ser) – 1 đơn vị\nTổng cộng có 5 amino acid khác nhau.",
+    "image": "images/nap06_sa4.webp"
+  },
+  {
+    "id": "nap06-sa5",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Cho các polymer sau: poly(vinyl chloride); polyacrylonitrile; polyethylene; poly(methyl methacrylate); polybuta-1,3-diene. Có bao nhiêu polymer được dùng làm chất dẻo?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Các polymer dùng làm chất dẻo gồm: poly(vinyl chloride) (PVC), polyethylene (PE) và poly(methyl methacrylate) (PMMA). Polyacrylonitrile dùng làm tơ, polybuta-1,3-diene là cao su. Có 3 polymer thỏa mãn."
+  },
+  {
+    "id": "nap06-sa6",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 06: Đề thi cuối HK1 – Sở GD&ĐT Tỉnh Hà Nam (2024–2025)",
+    "stem": "Cho giá trị thế điện cực chuẩn của một số cặp oxi hóa – khử:\n| Cặp oxi hóa – khử | Mg²⁺/Mg | Cu²⁺/Cu | Fe²⁺/Fe | Ag⁺/Ag | Ni²⁺/Ni |\n|---|---|---|---|---|---|\n| E°(oxh/kh) (V) | −2,356 | 0,340 | −0,440 | 0,799 | −0,257 |\nTrong số các kim loại trên, có bao nhiêu kim loại tác dụng được với dung dịch HCl ở điều kiện chuẩn sinh ra khí H₂?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Kim loại tác dụng được với dung dịch HCl ở điều kiện chuẩn sinh ra khí H₂ phải có E°(Mⁿ⁺/M) < E°(2H⁺/H₂) = 0 V. Gồm 3 kim loại: Mg (−2,356 V), Fe (−0,440 V) và Ni (−0,257 V)."
+  }
+]

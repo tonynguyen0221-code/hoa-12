@@ -1,0 +1,586 @@
+[
+  {
+    "id": "nap08-q01",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Chọn phát biểu sai khi nói về tính chất hóa học của amine.",
+    "options": [
+      "A. Aniline phản ứng với nước bromine, tạo hợp chất 2,4,6-tribromoaniline, dễ tan trong nước.",
+      "B. Dung dịch methylamine làm quỳ tím đổi màu xanh, còn dung dịch aniline không làm đổi màu quỳ tím.",
+      "C. Alkylamine bậc một tác dụng với HNO₂ tạo thành alcohol và khí N₂ ở nhiệt độ thường.",
+      "D. Aniline tạo thành muối diazonium với HNO₂ ở 0–5°C, dùng trong phẩm nhuộm azo."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "2,4,6-tribromoaniline là chất kết tủa trắng, hầu như không tan trong nước (không phải dễ tan). Phát biểu A sai. Chọn A."
+  },
+  {
+    "id": "nap08-q02",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Aminoethanoic acid (glycine) là một amino acid đơn giản nhất. Trong phân tử aminoethanoic acid, số nhóm chức carboxyl (–COOH) là",
+    "options": [
+      "A. 3.",
+      "B. 2.",
+      "C. 1.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Glycine (H₂N–CH₂–COOH) có 1 nhóm carboxyl (–COOH). Chọn C."
+  },
+  {
+    "id": "nap08-q03",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Một công ty sản xuất nylon-6,6 từ adipic acid và hexamethylenediamine theo phương trình phản ứng:\nnHOOC–[CH₂]₄–COOH + nH₂N–[CH₂]₆–NH₂ —(t°, p, xt)→ (–OC–[CH₂]₄–CO–HN–[CH₂]₆–NH–)ₙ + 2nH₂O\nTrong một lô hàng nhập nguyên liệu:\n– Adipic acid: Nhập kho 1460 kg, nhưng 10% khối lượng bị hư hỏng trong quá trình bảo quản.\n– Hexamethylenediamine: Nhập kho 713 kg (khối lượng đảm bảo không có hỏng hóc hay thiếu hụt).\nKhối lượng nylon-6,6 tối đa có thể thu được trong điều kiện thực tế là bao nhiêu kg, biết rằng hiệu suất phản ứng của quá trình sản xuất đạt 92%? (Kết quả bài toán làm tròn đến số nguyên).",
+    "options": [
+      "A. 1385 kg",
+      "B. 1278 kg",
+      "C. 1229 kg",
+      "D. 1872 kg"
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "m(adipic acid dùng được) = 1460 × 90% = 1314 kg → n(adipic acid) = 1314 / 146 = 9 kmol.\nn(hexamethylenediamine) = 713 / 116 = 6,14655 kmol < 9 kmol → tính theo hexamethylenediamine.\nM(mắt xích nylon-6,6) = 226 g/mol.\nm(nylon-6,6) = 6,14655 × 226 × 92% ≈ 1278 kg. Chọn B."
+  },
+  {
+    "id": "nap08-q04",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Ethyl propionate là một ester góp phần tạo nên hương thơm đặc trưng trong nhiều loại trái cây và đồ uống có cồn. Công thức cấu tạo của ethyl propionate là",
+    "options": [
+      "A. H–COO–C₂H₅.",
+      "B. C₂H₅–COO–CH₃.",
+      "C. C₂H₅–COO–C₂H₅.",
+      "D. CH₃–COO–CH₃."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Ethyl propionate có gốc acid C₂H₅COO– và gốc alcohol –C₂H₅ → C₂H₅–COO–C₂H₅. Chọn C."
+  },
+  {
+    "id": "nap08-q05",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Saccharose là một loại disaccharide, có cấu trúc được hình thành từ hai monosaccharide liên kết với nhau qua liên kết α-1,2-glycoside như hình bên. Một phân tử saccharose có thành phần cấu tạo từ",
+    "options": [
+      "A. một đơn vị β-glucose và một đơn vị α-fructose.",
+      "B. một đơn vị β-glucose và một đơn vị β-fructose.",
+      "C. hai đơn vị α-glucose.",
+      "D. một đơn vị α-glucose và một đơn vị β-fructose."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Phân tử saccharose được cấu tạo từ 1 đơn vị α-glucose và 1 đơn vị β-fructose liên kết với nhau qua liên kết α-1,2-glycoside. Chọn D.",
+    "image": "images/nap08_q05.webp"
+  },
+  {
+    "id": "nap08-q06",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Khi đun nóng một hợp chất X có công thức phân tử C₃H₆O₂ với dung dịch NaOH dư, phản ứng thu được muối Y có công thức là C₂H₃O₂Na. Công thức cấu tạo của X là",
+    "options": [
+      "A. CH₃–COO–C₂H₅.",
+      "B. CH₃–COO–CH₃.",
+      "C. H–COO–C₂H₅.",
+      "D. C₂H₅–COOH."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Muối Y là CH₃COONa (C₂H₃O₂Na) nên X có gốc CH₃COO–; kết hợp CTPT C₃H₆O₂ → X là CH₃–COO–CH₃. Chọn B."
+  },
+  {
+    "id": "nap08-q07",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Một sản phẩm bổ sung collagen dạng viên chứa tổng cộng 390 viên trong một hộp. Mỗi viên cung cấp 1 g collagen, trong đó collagen bao gồm 33% glycine, 5% glutamic acid và các amino acid khác. Một người trưởng thành sử dụng sản phẩm này với liều lượng 2 viên mỗi ngày để bổ sung collagen theo khuyến nghị. Sau khi sử dụng hết toàn bộ hộp thuốc, tổng lượng glutamic acid mà người đó đã hấp thụ qua thực phẩm bổ sung là x gam. Giá trị của x là",
+    "options": [
+      "A. 15,6.",
+      "B. 19,5.",
+      "C. 22,5.",
+      "D. 33,0."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Tổng khối lượng collagen trong cả hộp = 390 × 1 = 390 g → khối lượng glutamic acid: x = 390 × 5% = 19,5 g. Chọn B.",
+    "image": "images/nap08_q07.webp"
+  },
+  {
+    "id": "nap08-q08",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Poly(methyl methacrylate) (PMMA) là một nhựa nhiệt dẻo trong suốt thường được sử dụng rộng rãi trong công nghiệp, quang học, sản xuất thủy tinh hữu cơ. Monomer được sử dụng để điều chế poly(methyl methacrylate) bằng phản ứng trùng hợp là",
+    "options": [
+      "A. CH₃–COO–CH=CH₂.",
+      "B. CH₂=C(CH₃)–COO–CH₃.",
+      "C. C₆H₅–CH=CH₂.",
+      "D. CH₂=CH–COO–CH₃."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "PMMA được điều chế bằng phản ứng trùng hợp methyl methacrylate có công thức CH₂=C(CH₃)–COO–CH₃. Chọn B."
+  },
+  {
+    "id": "nap08-q09",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Chất nào sau đây không phản ứng với NaOH trong dung dịch?",
+    "options": [
+      "A. Methyl formate.",
+      "B. Glycine.",
+      "C. Gly-Ala.",
+      "D. Methylamine."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Methylamine (CH₃NH₂) có tính base nên không phản ứng với dung dịch NaOH. Chọn D."
+  },
+  {
+    "id": "nap08-q10",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Hợp chất amine X có công thức phân tử là CH₃–CH₂–NH₂. Tên gọi của X theo danh pháp gốc – chức là",
+    "options": [
+      "A. ethylamine.",
+      "B. methylamine.",
+      "C. aniline.",
+      "D. dimethylamine."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "CH₃–CH₂–NH₂ có tên gọi theo danh pháp gốc – chức là ethylamine. Chọn A."
+  },
+  {
+    "id": "nap08-q11",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Aniline là một hợp chất hữu cơ có tính base yếu và ít tan trong nước. Trong phòng thí nghiệm để làm sạch ống nghiệm đựng aniline đạt hiệu quả tốt nhất, người ta sẽ lựa chọn rửa ống nghiệm bằng cách sau:",
+    "options": [
+      "A. rửa bằng dung dịch NaOH, sau đó rửa lại bằng nước.",
+      "B. rửa bằng nước lạnh.",
+      "C. rửa bằng dung dịch HCl, sau đó rửa lại bằng nước.",
+      "D. rửa bằng xà phòng."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Aniline ít tan trong nước nhưng phản ứng với dung dịch HCl tạo muối phenylammonium chloride (C₆H₅NH₃Cl) tan tốt trong nước, sau đó rửa lại bằng nước sạch. Chọn C.",
+    "image": "images/nap08_q11.webp"
+  },
+  {
+    "id": "nap08-q12",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Cao su là một loại polymer được ứng dụng rộng rãi trong đời sống và công nghiệp. Cao su X được sản xuất từ sản phẩm đồng trùng hợp giữa CH₂=CH–CH=CH₂ và acrylonitrile có cấu trúc như hình vẽ sau:\nLoại cao su X này có khả năng chịu dầu tốt và thường được sử dụng để làm gioăng, ống dẫn. Tên gọi thông thường của loại cao su X này là",
+    "options": [
+      "A. cao su Buna-N.",
+      "B. cao su chloroprene.",
+      "C. cao su Buna-S.",
+      "D. cao su Buna."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Sản phẩm đồng trùng hợp buta-1,3-diene và acrylonitrile là cao su Buna-N, có tính chống dầu rất tốt. Chọn A.",
+    "image": "images/nap08_q12.webp"
+  },
+  {
+    "id": "nap08-q13",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Dipeptide Gly-Ala được tạo thành từ glycine (Gly) và alanine (Ala). Số nguyên tử carbon có trong phân tử dipeptide Gly-Ala là:",
+    "options": [
+      "A. 4.",
+      "B. 7.",
+      "C. 5.",
+      "D. 6."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Glycine có 2 C, alanine có 3 C → dipeptide Gly-Ala có 2 + 3 = 5 nguyên tử carbon. Chọn C."
+  },
+  {
+    "id": "nap08-q14",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Peptide là các hợp chất hữu cơ được hình thành từ các đơn vị α-amino acid liên kết với nhau qua liên kết peptide (–CO–NH–). Chất thuộc loại dipeptide là",
+    "options": [
+      "A. H₂N–CH₂–CO–NH–CH(CH₃)–CH₂–COOH.",
+      "B. H₂N–CH₂–CH₂–CO–NH–CH₂–COOH.",
+      "C. H₂N–CH₂–CH₂–CO–NH–CH₂–CO–NH–CH₂–COOH.",
+      "D. H₂N–CH(CH₃)–CO–NH–CH₂–COOH."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Dipeptide phải tạo từ 2 đơn vị α-amino acid. H₂N–CH(CH₃)–CO–NH–CH₂–COOH là Ala-Gly, tạo từ 2 α-amino acid. Chọn D."
+  },
+  {
+    "id": "nap08-q15",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Polymer có vai trò quan trọng trong tự nhiên và nhân tạo, với nhiều ứng dụng khác nhau trong đời sống. Polymer X có nguồn gốc thiên nhiên, là thành phần chính cấu tạo nên vách tế bào thực vật. Tên gọi của polymer X là",
+    "options": [
+      "A. Cellulose.",
+      "B. Polyethylene.",
+      "C. Polyacrylonitrile.",
+      "D. Poly(vinyl chloride)."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Cellulose là polymer thiên nhiên, thành phần chính cấu tạo nên màng (vách) tế bào thực vật. Chọn A."
+  },
+  {
+    "id": "nap08-q16",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Tơ nitron (hay olon) được tổng hợp từ phản ứng trùng hợp acrylonitrile. Tơ này có tính bền, chống thấm nước và được sử dụng trong các sản phẩm như vải, thảm và sợi tổng hợp. Monomer tham gia vào phản ứng trùng hợp để tạo thành tơ nitron là",
+    "options": [
+      "A. Cl–CH=CH₂.",
+      "B. CH₃–CH=CH₂.",
+      "C. CH₂=CH₂.",
+      "D. CH₂=CH–CN."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Acrylonitrile có công thức CH₂=CH–CN. Chọn D."
+  },
+  {
+    "id": "nap08-q17",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Glucose là một monosaccharide quan trọng với nhiều tính chất hóa học đặc trưng và ứng dụng thực tiễn trong đời sống. Phát biểu đúng khi nói về tính chất của phân tử glucose là",
+    "options": [
+      "A. α-glucose có thể tạo methyl α-glucoside khi phản ứng với methanol (HCl khan).",
+      "B. Glucose và fructose hòa tan Cu(OH)₂ trong môi trường kiềm, tạo dung dịch màu tím.",
+      "C. Dưới tác dụng của các enzyme từ các vi sinh vật khác nhau, glucose bị thủy phân tạo thành ethanol và lactic acid.",
+      "D. Nhóm –CHO của glucose bị khử bởi thuốc thử Tollens và bởi nước bromine."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Nhóm –OH hemiacetal của α-glucose phản ứng với CH₃OH (xúc tác HCl khan) tạo methyl α-glucoside. (B sai vì màu xanh lam; C sai vì glucose không bị thủy phân mà lên men; D sai vì nhóm –CHO bị oxi hóa). Chọn A."
+  },
+  {
+    "id": "nap08-q18",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Dưới đáy chai hoặc các vật dụng bằng nhựa thường có các kí hiệu các con số đại diện cho loại nhựa được sử dụng như hình sau:\nSố 6 là kí hiệu của nhựa polystyrene (PS). Loại nhựa này đang được sử dụng để sản xuất đồ nhựa như cốc, chén dùng cho một lần hoặc hộp đựng thức ăn nguội mang về. Ở nhiệt độ cao, nhựa PS bị phân hủy sinh ra các chất có hại cho sức khỏe. Phát biểu sai khi nói về nhựa PS là",
+    "options": [
+      "A. Nhựa PS được tổng hợp bằng phương pháp trùng hợp các monomer là styrene.",
+      "B. Nhựa PS bị nhiệt phân thu được styrene và thuộc loại polymer bán tổng hợp.",
+      "C. Nhựa PS được sử dụng để đựng bao gói thực phẩm hoặc đồ ăn ở nhiệt độ thường.",
+      "D. Nhựa PS được khuyến cáo không nên sử dụng trong các lò vi sóng để quay nóng thức ăn."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Nhựa PS (polystyrene) là polymer tổng hợp (không phải bán tổng hợp). Phát biểu B sai. Chọn B.",
+    "image": "images/nap08_q18.webp"
+  },
+  {
+    "id": "nap08-tf1",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Vải cotton là chất liệu vải được dùng phổ biến trong công nghiệp dệt may. Sợi cotton là một loại sợi an toàn cho da, được lấy từ cây bông (Gossypium), vải cotton có nhiều ưu điểm như mềm mại, thoáng khí, hấp thụ mồ hôi tốt, dễ nhuộm màu.\nTừ quả bông, vải cotton được chế biến theo sơ đồ sau:\nQuả bông → Xơ bông → Xơ bông tinh chế → Sợi bông → Vải cotton.\nXác định nhận định đúng/sai trong các nhận định sau:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Vải 100% cotton được làm từ sợi bông tự nhiên, không pha trộn với sợi tổng hợp.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Thành phần chính của xơ bông là cellulose, một loại polysaccharide có công thức tổng quát là (C₆H₁₂O₅)ₙ.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Vải 80% cotton được chế tạo bằng cách pha trộn 80% sợi bông và 20% cellulose.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Trong xơ bông tự nhiên, cellulose chiếm khoảng 20% khối lượng sợi bông.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Đúng: vải 100% cotton làm hoàn toàn từ sợi bông tự nhiên.\nb. Sai vì công thức tổng quát của cellulose là (C₆H₁₀O₅)ₙ, không phải (C₆H₁₂O₅)ₙ.\nc. Sai vì vải 80% cotton (như trên nhãn) pha trộn 80% sợi bông và 20% sợi tổng hợp (polyester), không phải 20% cellulose.\nd. Sai vì trong xơ bông tự nhiên, cellulose chiếm khoảng 95–98% khối lượng.",
+    "image": "images/nap08_tf1.webp"
+  },
+  {
+    "id": "nap08-tf2",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Peptide X có công thức cấu tạo như hình vẽ:\nXác định nhận định đúng/sai của các phát biểu sau về peptide X:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tên viết tắt của peptide X là Val-Gly-Ala.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "X là tripeptide mạch hở, có 2 liên kết peptide.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Peptide X khi bị thủy phân không hoàn toàn có thể tạo thành dipeptide là Ala-Val.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Valine là amino acid đầu C, tức amino acid có nhóm –COOH tự do.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "solution": "Đọc từ đầu N (nhóm –NH₂ tự do) sang đầu C (nhóm –COOH tự do), X là Ala-Gly-Val.\na. Sai vì tên viết tắt là Ala-Gly-Val.\nb. Đúng vì X gồm 3 đơn vị α-amino acid nối với nhau bằng 2 liên kết peptide.\nc. Sai vì thủy phân không hoàn toàn Ala-Gly-Val chỉ tạo dipeptide Ala-Gly hoặc Gly-Val (không tạo Ala-Val).\nd. Đúng vì Valine nằm ở đầu C còn nhóm –COOH tự do.",
+    "image": "images/nap08_tf2.webp"
+  },
+  {
+    "id": "nap08-tf3",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Polymer là vật liệu quan trọng và được ứng dụng rộng rãi trong nhiều lĩnh vực nhờ những tính chất ưu việt của chúng. Các polymer được sản xuất chủ yếu thông qua phản ứng trùng hợp hoặc trùng ngưng; một số khác được xử lý hóa học từ polymer tự nhiên. Xác định nhận định đúng/sai trong các nhận định sau:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Polyethylene (PE) là một loại chất dẻo, được sản xuất từ phản ứng trùng hợp monomer ethylene (CH₂=CH₂).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Poly(vinyl chloride) là một loại chất dẻo, được tổng hợp bằng phản ứng trùng hợp monomer vinyl chloride.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Nylon-6,6 là một loại tơ tổng hợp, được điều chế bằng phản ứng trùng hợp giữa H₂N[CH₂]₆NH₂ và HOOC[CH₂]₄COOH.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Cao su X thu được bằng phản ứng trùng hợp buta-1,3-diene có mặt của sodium có cấu trúc tương tự cao su thiên nhiên.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Đúng: PE là chất dẻo điều chế bằng phản ứng trùng hợp ethylene.\nb. Đúng: PVC là chất dẻo điều chế bằng phản ứng trùng hợp vinyl chloride.\nc. Sai vì nylon-6,6 được điều chế bằng phản ứng trùng ngưng (không phải trùng hợp).\nd. Sai vì trùng hợp buta-1,3-diene có mặt Na thu được cao su Buna (polybutadiene), có cấu trúc khác cao su thiên nhiên (polyisoprene)."
+  },
+  {
+    "id": "nap08-tf4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Các amino acid có khả năng di chuyển khác nhau trong điện trường tùy thuộc vào pH của môi trường (tính chất điện di). Thí nghiệm phân tích tính chất điện di của glycine trong các dung dịch có pH khác nhau (pH = 2, 6 và 10) bằng cách đặt trong điện trường (thiết bị điện di). Kết quả ghi nhận được như sau:\n– Ở pH = 2, glycine di chuyển về cực âm.\n– Ở pH = 6, glycine đứng yên.\n– Ở pH = 10, glycine di chuyển về cực dương.\nCách giải thích và đánh giá kết quả dựa trên lý thuyết về tính chất điện di của amino acid nào sau đây đúng/sai:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở pH = 2, glycine tồn tại chủ yếu ở dạng ion âm (NH₂–CH₂–COO⁻).",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Ở pH = 6, glycine tồn tại chủ yếu ở dạng ion lưỡng cực (NH₃⁺–CH₂–COO⁻).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Ở pH = 10, glycine tồn tại chủ yếu dưới dạng ion dương (NH₃⁺–CH₂–COOH).",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tiến hành thí nghiệm tương tự với glutamic acid (Glu), ở giá trị pH = 2, Glu nhận proton H⁺ và di chuyển về cực âm (−).",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Sai vì ở pH = 2 < pI, glycine nhận H⁺ tồn tại chủ yếu ở dạng cation (⁺H₃N–CH₂–COOH).\nb. Đúng vì ở pH = 6 ≈ pI, glycine tồn tại chủ yếu ở dạng ion lưỡng cực (⁺H₃N–CH₂–COO⁻).\nc. Sai vì ở pH = 10 > pI, glycine tồn tại chủ yếu ở dạng anion (H₂N–CH₂–COO⁻).\nd. Đúng vì ở pH = 2 < pI(Glu) ≈ 3,2, glutamic acid nhận H⁺ tạo dạng cation và di chuyển về cực âm.",
+    "image": "images/nap08_tf4.webp"
+  },
+  {
+    "id": "nap08-sa1",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Vận dụng cao",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Biết X là hợp chất hữu cơ mạch hở, có công thức phân tử là C₉H₁₆O₄. Cho X thực hiện sự chuyển hóa theo sơ đồ phản ứng sau:\nX —(+NaOH đặc)→ Y —(+H₂SO₄)→ Z —(+H₂N–[CH₂]₆–NH₂, trùng ngưng)→ Tơ nylon-6,6\nSố công thức cấu tạo của X thỏa mãn sơ đồ phản ứng trên là?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Tơ nylon-6,6 tạo từ H₂N–[CH₂]₆–NH₂ và Z → Z là adipic acid HOOC–(CH₂)₄–COOH, Y là NaOOC–(CH₂)₄–COONa.\nX (C₉H₁₆O₄) còn 3 nguyên tử C gắn vào 2 nhóm chức của adipic acid nên có 3 công thức cấu tạo thỏa mãn:\n1. HOOC–(CH₂)₄–COOCH₂CH₂CH₃\n2. HOOC–(CH₂)₄–COOCH(CH₃)₂\n3. CH₃OOC–(CH₂)₄–COOC₂H₅\nVậy có 3 công thức cấu tạo."
+  },
+  {
+    "id": "nap08-sa2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Cellulose là polymer thiên nhiên, có công thức phân tử là (C₆H₁₀O₅)ₙ. Phân tử cellulose cấu tạo từ nhiều đơn vị β-glucose qua liên kết β-1,4-glycoside và hình thành chuỗi không nhánh. Trong mỗi đơn vị β-glucose cấu tạo thành cellulose sẽ có x nhóm hydroxy. Giá trị của x là",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Mỗi mắt xích glucose trong cellulose có công thức C₆H₇O₂(OH)₃ nên chứa x = 3 nhóm hydroxy (–OH)."
+  },
+  {
+    "id": "nap08-sa3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Benzyl acetate là ester có mùi thơm của hoa nhài, được tạo ra từ sự chưng cất benzyl alcohol và acetic acid. Công thức cấu tạo của benzyl acetate như hình vẽ bên. Số nguyên tử carbon có trong phân tử benzyl acetate là?",
+    "answer": "9",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Benzyl acetate có công thức CH₃COOCH₂C₆H₅ (CTPT C₉H₁₀O₂), chứa 9 nguyên tử carbon.",
+    "image": "images/nap08_sa3.webp"
+  },
+  {
+    "id": "nap08-sa4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Một công ty dược phẩm đang phát triển sản phẩm mới chứa Glycine, một amino acid quan trọng trong việc sản xuất thuốc bổ sung dinh dưỡng. Quy trình sản xuất glycine đạt hiệu suất 70% và diễn ra theo sơ đồ phản ứng sau:\nCông ty sử dụng 384 kg nguyên liệu thô, có chứa 2,5% tạp chất trơ và còn lại là monochloroacetic acid (C₂H₃ClO₂) làm nguyên liệu đầu vào. Ammonia được cung cấp dư để đảm bảo phản ứng hoàn toàn. Khối lượng glycine (kg) tối đa thu được trong quy trình sản xuất là",
+    "answer": "208",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "m(ClCH₂COOH) = 384 × (100% − 2,5%) = 374,4 kg.\nPhương trình: ClCH₂COOH + 2NH₃ → H₂NCH₂COOH + NH₄Cl.\nn(ClCH₂COOH) = 374,4 / 94,5 = 3,9619 kmol.\nm(glycine thực tế) = 3,9619 × 75 × 70% ≈ 208 kg.",
+    "image": "images/nap08_sa4.webp"
+  },
+  {
+    "id": "nap08-sa5",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Số đồng phân amine bậc một ứng với công thức phân tử C₃H₉N là",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "C₃H₉N có 2 đồng phân amine bậc một: CH₃CH₂CH₂NH₂ (propylamine) và (CH₃)₂CHNH₂ (isopropylamine)."
+  },
+  {
+    "id": "nap08-sa6",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 08: Đề thi cuối HK1 – THPT Phan Đình Phùng – Hà Nội (2024–2025)",
+    "stem": "Tơ là một vật liệu đa dạng và được chia thành ba nhóm chính: tơ tự nhiên, tơ bán tổng hợp và tơ tổng hợp. Xét các loại tơ sau: tơ tằm, tơ nitron (hay tơ olon), tơ visco, tơ capron, tơ cellulose acetate. Trong các loại tơ trên, số loại là tơ tổng hợp được sản xuất hoàn toàn từ các hợp chất hóa học là",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "– Tơ tự nhiên: tơ tằm.\n– Tơ bán tổng hợp: tơ visco, tơ cellulose acetate.\n– Tơ tổng hợp: tơ nitron, tơ capron.\nCó 2 loại tơ tổng hợp."
+  }
+]

@@ -1,8 +1,8 @@
 {
-  "version": "2.14.0",
+  "version": "2.15.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 4269,
-  "totalImages": 805,
+  "totalQuestions": 4409,
+  "totalImages": 830,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -3444,6 +3444,144 @@
       ],
       "path": "data/de-nap-05-hk1-so-bac-giang-2025.json",
       "sizeKB": 24.4
+    },
+    {
+      "id": "de-nap-06-hk1-so-ha-nam-2025",
+      "title": "Đề 06: Sở GD&ĐT Tỉnh Hà Nam (HK1 2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 8,
+        "Cơ bản": 18,
+        "Vận dụng cao": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-06-hk1-so-ha-nam-2025.json",
+      "sizeKB": 27.9
+    },
+    {
+      "id": "de-nap-07-hk1-nguyen-thuong-hien-tphcm-2025",
+      "title": "Đề 07: THPT Nguyễn Thượng Hiền – TP.HCM (HK1 2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 17,
+        "Vận dụng": 10,
+        "Vận dụng cao": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-07-hk1-nguyen-thuong-hien-tphcm-2025.json",
+      "sizeKB": 28.1
+    },
+    {
+      "id": "de-nap-08-hk1-phan-dinh-phung-hn-2025",
+      "title": "Đề 08: THPT Phan Đình Phùng – Hà Nội (HK1 2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 5,
+        "Vận dụng cao": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Polymer"
+      ],
+      "path": "data/de-nap-08-hk1-phan-dinh-phung-hn-2025.json",
+      "sizeKB": 30.6
+    },
+    {
+      "id": "de-nap-09-hk1-chuyen-hung-vuong-pt-2025",
+      "title": "Đề 09: THPT Chuyên Hùng Vương – Phú Thọ (HK1 2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 16,
+        "Vận dụng": 11,
+        "Vận dụng cao": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-09-hk1-chuyen-hung-vuong-pt-2025.json",
+      "sizeKB": 30.4
+    },
+    {
+      "id": "de-nap-10-hk1-so-bac-giang-tap-huan-2025",
+      "title": "Đề 10: Sở GD&ĐT Tỉnh Bắc Giang – Đề tập huấn (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-10-hk1-so-bac-giang-tap-huan-2025.json",
+      "sizeKB": 24.7
     }
   ]
 }
