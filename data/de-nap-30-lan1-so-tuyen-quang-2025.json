@@ -1,0 +1,567 @@
+[
+  {
+    "id": "nap30-q01",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Chất X có công thức cấu tạo là CH₃CH₂COOCH₃. Tên gọi của X là",
+    "options": [
+      "A. methyl ethanoate.",
+      "B. propyl ethanoate.",
+      "C. ethyl ethanoate.",
+      "D. methyl propanoate."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "CH₃CH₂COOCH₃ có gốc alcohol là methyl (–CH₃) và gốc acid là propanoate (CH₃CH₂COO–) → methyl propanoate."
+  },
+  {
+    "id": "nap30-q02",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Khi đun nóng ester của acetic acid trong dung dịch NaOH xảy ra phản ứng hóa học sau:\nCH₃COOR + NaOH →(t°) CH₃COONa + ROH (*)\nCơ chế của phản ứng xảy ra như sau:\nNhận định nào sau đây không đúng?",
+    "options": [
+      "A. Giai đoạn (3) là phản ứng acid-base theo Brønsted – Lowry.",
+      "B. Giai đoạn (2) có sự thay thế nhóm OH bằng nhóm OR.",
+      "C. Giai đoạn (1) có sự phá vỡ liên kết π hình thành liên kết σ.",
+      "D. Phản ứng (*) là phản ứng thủy phân ester trong môi trường kiềm."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Ở giai đoạn (2) xảy ra sự tách nhóm –OR⁻ và tái tạo liên kết đôi C=O (tổng thể phản ứng thay thế –OR bằng –OH, không phải thay thế –OH bằng –OR). Vậy B không đúng.",
+    "image": "images/nap30_q02.webp"
+  },
+  {
+    "id": "nap30-q03",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Chất nào dưới đây là một disaccharide?",
+    "options": [
+      "A. Saccharose.",
+      "B. Fructose.",
+      "C. Cellulose.",
+      "D. Glucose."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Saccharose (C₁₂H₂₂O₁₁) là disaccharide; glucose và fructose là monosaccharide; cellulose là polysaccharide."
+  },
+  {
+    "id": "nap30-q04",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "\"...(1)... là vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau, tạo nên vật liệu mới có tính chất vượt trội so với các vật liệu thành phần. Trong đó vật liệu ...(2)... có vai trò đảm bảo cho các thành phần cốt của composite liên kết với nhau nhằm tạo ra tính nguyên khối và thống nhất\". Nội dung phù hợp trong các ô trống (1), (2) lần lượt là",
+    "options": [
+      "A. Chất dẻo, cốt.",
+      "B. Chất dẻo, nền.",
+      "C. Vật liệu composite, nền.",
+      "D. Vật liệu composite, cốt."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Vật liệu composite gồm vật liệu nền (đảm bảo liên kết thành phần cốt tạo tính nguyên khối, thống nhất) và vật liệu cốt (tăng cường cơ tính)."
+  },
+  {
+    "id": "nap30-q05",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Cho cấu tạo của một đoạn mạch trong phân tử polymer X:\nTên gọi của polymer X là",
+    "options": [
+      "A. poly(methyl methacrylate).",
+      "B. polyethylene.",
+      "C. poly(vinyl chloride).",
+      "D. polypropylene."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Đoạn mạch lặp lại mắt xích –CH₂–CH(CH₃)– → polypropylene (PP).",
+    "image": "images/nap30_q05.webp"
+  },
+  {
+    "id": "nap30-q06",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Phản ứng xảy ra trong pin Galvani Zn-Cu là: Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s).\nQuá trình xảy ra tại anode (hay cực âm) của pin là",
+    "options": [
+      "A. Zn²⁺(aq) + 2e → Zn.",
+      "B. Cu(s) → Cu²⁺(aq) + 2e.",
+      "C. Cu²⁺(aq) + 2e → Cu(s).",
+      "D. Zn(s) → Zn²⁺(aq) + 2e."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Tại anode (cực âm) của pin Galvani luôn xảy ra quá trình oxi hóa kim loại mạnh hơn: Zn(s) → Zn²⁺(aq) + 2e."
+  },
+  {
+    "id": "nap30-q07",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Amine nào dưới đây là amine bậc 2?",
+    "options": [
+      "A. (C₂H₅)₂NCH₃.",
+      "B. C₆H₅NH₂.",
+      "C. (CH₃)₃N.",
+      "D. CH₃NHCH₂CH₃."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "CH₃NHCH₂CH₃ có 2 nguyên tử H của NH₃ bị thay thế bởi 2 gốc hydrocarbon → amine bậc 2."
+  },
+  {
+    "id": "nap30-q08",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Maltose được cấu tạo từ",
+    "options": [
+      "A. một đơn vị glucose và một đơn vị fructose qua liên kết α-1,2-glycoside.",
+      "B. một đơn vị glucose và một đơn vị galactose qua liên kết α-1,4-glycoside.",
+      "C. hai đơn vị glucose qua liên kết α-1,4-glycoside.",
+      "D. hai đơn vị fructose qua liên kết β-1,4-glycoside."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Phân tử maltose được cấu tạo từ hai đơn vị glucose liên kết với nhau qua liên kết α-1,4-glycoside."
+  },
+  {
+    "id": "nap30-q09",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Chất X có công thức phân tử C₃H₆O₂ là ester của acetic acid (CH₃COOH). Công thức cấu tạo của X là",
+    "options": [
+      "A. CH₃COOCH₃.",
+      "B. HOC₂H₄CHO.",
+      "C. HCOOC₂H₅.",
+      "D. C₂H₅COOH."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Ester của acetic acid có dạng CH₃COOR; với CTPT C₃H₆O₂ thì R là –CH₃ → CH₃COOCH₃."
+  },
+  {
+    "id": "nap30-q10",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Phát biểu nào không đúng về chất béo?",
+    "options": [
+      "A. Chất béo là triester của acid béo với ethylene glycol.",
+      "B. Trong công nghiệp, chất béo được sử dụng làm nguyên liệu sản xuất xà phòng và glycerol.",
+      "C. Chất béo không tan trong nước và nhẹ hơn nước.",
+      "D. Hydrogen hóa chất béo lỏng (khi có mặt xúc tác, ở điều kiện thích hợp) thu được chất béo rắn."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Chất béo là triester của acid béo với glycerol (C₃H₅(OH)₃), không phải ethylene glycol."
+  },
+  {
+    "id": "nap30-q11",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Xà phòng là muối sodium hoặc potassium của",
+    "options": [
+      "A. acetic acid.",
+      "B. phenol.",
+      "C. acid béo.",
+      "D. acid vô cơ."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Xà phòng là hỗn hợp muối sodium hoặc potassium của các acid béo (như palmitic acid, stearic acid, oleic acid,...)."
+  },
+  {
+    "id": "nap30-q12",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Chất nào dưới đây không phản ứng với dung dịch NaOH trong điều kiện thích hợp?",
+    "options": [
+      "A. Acetic acid.",
+      "B. Phenol.",
+      "C. Methanol.",
+      "D. Methyl acetate."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Methanol (CH₃OH) là alcohol không phản ứng với dung dịch NaOH; acetic acid, phenol và methyl acetate đều phản ứng."
+  },
+  {
+    "id": "nap30-q13",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Kí hiệu nào dưới đây biểu diễn không đúng với cặp oxi hóa – khử?",
+    "options": [
+      "A. Na⁺/Na.",
+      "B. Fe³⁺/Fe²⁺.",
+      "C. 2H⁺/H₂.",
+      "D. Fe²⁺/Fe³⁺."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Cặp oxi hóa – khử viết dạng oxi hóa trước, dạng khử sau (Ox/Kh) → phải viết Fe³⁺/Fe²⁺, nên D viết sai."
+  },
+  {
+    "id": "nap30-q14",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Hình ảnh nào dưới đây đại diện cho loại pin điện có thể tái sử dụng nhiều lần bằng cách sạc điện?",
+    "options": [
+      "A. Acquy chì.",
+      "B. Pin chanh.",
+      "C. Pin con thỏ.",
+      "D. Pin mặt trời."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Acquy chì là pin thứ cấp có thể tái sử dụng nhiều lần bằng cách sạc điện.",
+    "image": "images/nap30_q14.webp"
+  },
+  {
+    "id": "nap30-q15",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Số nguyên tử carbon trong phân tử valine là",
+    "options": [
+      "A. 5.",
+      "B. 3.",
+      "C. 2.",
+      "D. 6."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Valine có công thức CH₃–CH(CH₃)–CH(NH₂)–COOH (C₅H₁₁NO₂) → có 5 nguyên tử carbon."
+  },
+  {
+    "id": "nap30-q16",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Curcumin được tách ra từ củ nghệ bằng phương pháp chiết và kết tinh là curcumin thô. Trong curcumin thô có chứa ba loại curcuminoid là curcumin (CUR), demethoxycurcumin (DMC) và bisdemethoxycurcumin (BDMC). Từ curcumin thô có thể tách riêng 3 loại trên bằng phương pháp sắc kí cột với pha tĩnh là silica gel và pha động là hỗn hợp của chloroform và methanol. Sơ đồ tách và độ tinh khiết của ba loại curcuminoid tách ra từ một mẫu được cho dưới đây:\nCho các phát biểu sau:\n(1) Thứ tự giảm dần độ hấp phụ bởi pha tĩnh là CUR, DMC, BDMC.\n(2) CUR tan kém trong hỗn hợp chloroform và methanol hơn DMC.\n(3) Có thể thay hỗn hợp chloroform và methanol bởi hỗn hợp benzene và nước.\n(4) Trong mẫu curcumin thô trên, các curcuminoid chiếm 79,1% khối lượng.\nSố phát biểu đúng là",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 3.",
+      "D. 1."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "(1) Sai: CUR ra khỏi cột trước nhất → bị pha tĩnh hấp phụ kém nhất; thứ tự giảm dần độ hấp phụ là BDMC, DMC, CUR.\n(2) Sai: CUR bị rửa giải nhanh hơn DMC nên tương tác với pha động (chloroform/methanol) tốt hơn DMC.\n(3) Sai: benzene và nước không trộn lẫn vào nhau nên không dùng làm pha động đồng thể.\n(4) Đúng: tổng khối lượng 3 phân đoạn curcuminoid tách ra là (4,6 + 3,2 + 0,9) / 11,0 × 100% = 79,09% ≈ 79,1%.\nVậy chỉ có 1 phát biểu đúng.",
+    "image": "images/nap30_q16.webp"
+  },
+  {
+    "id": "nap30-q17",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Phân đạm là tên gọi chung của các loại phân bón vô cơ cung cấp nitrogen cho cây trồng, thúc đẩy quá trình tăng trưởng của cây, làm tăng năng suất cây trồng. Chất nào sau đây dùng làm phân đạm?",
+    "options": [
+      "A. (NH₂)₂CO.",
+      "B. Ca(H₂PO₄)₂.",
+      "C. NaCl.",
+      "D. K₂CO₃."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Urea (NH₂)₂CO cung cấp nguyên tố dinh dưỡng N cho cây trồng nên là phân đạm."
+  },
+  {
+    "id": "nap30-q18",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Nổ bụi là vụ nổ gây ra bởi quá trình bốc cháy nhanh của các hạt bụi mịn phân tán trong không khí bên trong một không gian hạn chế, tạo ra sóng nổ. Nổ bụi xảy ra khi có đủ năm yếu tố: nguồn oxygen, nguồn nhiệt, nhiên liệu (bụi có thể cháy được), nồng độ bụi mịn đủ lớn và không gian đủ kín. Năm 2007, một vụ nổ bụi xảy ra khi các công nhân hàn bảo trì bể chứa bột mì tại phân xưởng sản xuất bột mì ở tỉnh Bình Dương khiến 5 công nhân bị bỏng nặng.\nCho các phát biểu sau:\n(a) Nổ bụi là một vụ nổ vật lí.\n(b) Vụ nổ bụi xảy ra khi có đủ các yếu tố nguồn oxygen, nguồn nhiệt, không gian đủ kín.\n(c) Nhiên liệu trong vụ nổ bụi tại phân xưởng bột mì ở Bình Dương là bụi bột mì.\n(d) Bụi càng mịn khả năng gây nổ càng cao do phát tán nhanh và dễ lơ lửng trong không khí.\nCác phát biểu đúng là",
+    "options": [
+      "A. (a), (c), (d).",
+      "B. (c), (d).",
+      "C. (b), (d).",
+      "D. (a), (b), (c), (d)."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "(a) Sai vì nổ bụi là nổ hóa học (phản ứng cháy nhanh).\n(b) Sai vì còn thiếu nhiên liệu cháy được và nồng độ bụi mịn đủ lớn.\n(c) Đúng.\n(d) Đúng."
+  },
+  {
+    "id": "nap30-tf1",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Chlorine và sodium hydroxide là hóa chất được sử dụng để sản xuất nhiều chất trung gian trong các ngành công nghiệp hóa học (polymer, bột giấy, giấy), dược phẩm, thuốc bảo vệ thực vật, sản xuất xà phòng, luyện kim,... Công nghệ sử dụng phổ biến để điều chế Cl₂ và NaOH là điện phân dung dịch NaCl có màng ngăn. Mô hình thiết bị điện phân được thể hiện trong hình sau:\nDung dịch NaCl được đưa vào từ anode và được duy trì ở mức cao hơn bên cathode giúp chất lỏng chảy từ trái sang phải, ngăn không cho dung dịch NaOH chảy sang ngăn anode.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khí X là chlorine và khí Y là hydrogen.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Để thu được dung dịch NaOH tinh khiết hơn (nồng độ 50%) có thể tăng nồng độ dung dịch NaCl ban đầu.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Ở cathode, nước bị khử thay vì Na⁺ do thế điện cực chuẩn của cặp 2H⁺/H₂ cao hơn Na⁺/Na.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Phương trình hóa học của phản ứng điện phân: 2NaCl(aq) + 2H₂O(aq) → Cl₂(g) + H₂(g) + 2NaOH(aq).",
+        "ans": true
+      }
+    ],
+    "solution": "a. Đúng: anode (cực dương) tạo Cl₂ (khí X); cathode (cực âm) tạo H₂ (khí Y).\nb. Sai: tăng nồng độ NaCl ban đầu không làm tăng độ tinh khiết NaOH lên 50% mà phải cô đặc tách tinh thể NaCl hoặc dùng công nghệ màng trao đổi ion.\nc. Sai: trong dung dịch NaCl trung tính/kiềm, ở cathode xét thế khử của cặp 2H₂O/H₂, 2OH⁻ (E° = -0,828 V) cao hơn cặp Na⁺/Na (E° = -2,713 V), không dùng cặp 2H⁺/H₂.\nd. Đúng.",
+    "image": "images/nap30_tf1.webp"
+  },
+  {
+    "id": "nap30-tf2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Cho sơ đồ phản ứng sau:\n(1) X + H₂O →(H⁺, t°) Y\n(2) Y + [Ag(NH₃)₂]OH →(t°) Z + Ag + NH₃ + H₂O\n(3) Z + HCl → T + NH₄Cl\nX là carbohydrate được tạo thành từ quá trình quang hợp của cây xanh.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khối lượng phân tử của chất T bằng 213.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Để chế tạo gương soi, ruột phích, người ta phủ lên thủy tinh một lớp bạc mỏng thường được tạo từ phản ứng (2).",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Chất Z là muối ammonium của gluconic acid.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "X có thể là tinh bột.",
+        "ans": true
+      }
+    ],
+    "solution": "X là tinh bột hoặc cellulose → Y là glucose (C₆H₁₂O₆) → Z là ammonium gluconate (C₅H₁₁O₅COONH₄, M = 213) → T là gluconic acid (C₅H₁₁O₅COOH, M = 196).\na. Sai vì M(T) = 196 (213 là khối lượng phân tử của Z).\nb. Đúng.\nc. Đúng.\nd. Đúng."
+  },
+  {
+    "id": "nap30-tf3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Điều chế ethyl acetate trong phòng thí nghiệm được tiến hành như sau:\nBước 1: Cho khoảng 5 mL ethanol và 5 mL acetic acid tuyệt đối vào ống nghiệm, lắc đều hỗn hợp.\nBước 2: Thêm khoảng 2 mL dung dịch H₂SO₄ đặc, lắc nhẹ để các chất trộn đều với nhau.\nBước 3: Đặt ống nghiệm vào cốc nước nóng (khoảng 60 °C – 70 °C) trong khoảng 5 phút, thỉnh thoảng lắc đều hỗn hợp. Sau đó lấy ống nghiệm ra khỏi cốc nước nóng, để nguội hỗn hợp rồi rót sang ống nghiệm khác chứa 10 mL dung dịch muối ăn bão hòa thì thấy chất lỏng trong ống nghiệm tách thành hai lớp, lớp trên có mùi thơm đặc trưng. Phản ứng xảy ra trong thí nghiệm theo phương trình hóa học sau:\nCH₃COOH(l) + C₂H₅OH(l) ⇌(H⁺) CH₃COOC₂H₅(l) + H₂O(l)    Kc = 4\nCho phổ IR của hai hợp chất hữu cơ tham gia phản ứng trên như hình dưới đây:\nCho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau:\n\n| Liên kết | O–H (alcohol) | O–H (carboxylic acid) | C=O (ester, carboxylic acid) | C–O (ester) |\n| --- | --- | --- | --- | --- |\n| Số sóng (cm⁻¹) | 3650 – 3200 | 3300 – 2500 | 1780 – 1650 | 1300 – 1000 |",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phổ IR trong hình 1 là của C₂H₅OH, hình 2 là của CH₃COOH.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Sulfuric acid đặc vừa là chất xúc tác, vừa có tác dụng hút nước, làm tăng hiệu suất tạo ester.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Ban đầu, nếu cho 0,625 mol acetic acid tác dụng với 1 mol ethanol thì khi đạt đến trạng thái cân bằng, hiệu suất phản ứng ester hóa là 75%.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Dung dịch NaCl bão hòa giúp ester tạo thành tách lớp nổi lên trên tốt hơn.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Sai vì Hình 1 có peak nhọn mạnh của liên kết C=O (~1710 cm⁻¹) và dải rộng O–H acid (3300–2500 cm⁻¹) nên là phổ của CH₃COOH; Hình 2 không có peak C=O và có dải O–H alcohol (~3350 cm⁻¹) nên là phổ của C₂H₅OH.\nb. Đúng.\nc. Sai vì đặt số mol phản ứng là x: Kc = x² / [(0,625 - x)(1 - x)] = 4 → x = 0,5 mol → H = (0,5 / 0,625) × 100% = 80%.\nd. Đúng.",
+    "image": "images/nap30_tf3.webp"
+  },
+  {
+    "id": "nap30-tf4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Sự kết hợp giữa aspartic acid và phenylalanine tạo thành peptide, peptide này có thể được chuyển đổi thành methyl ester gọi là aspartame. Công thức của aspartic acid, phenylalanine và aspartame được cho dưới đây:\nAspartame có vị ngọt nên được sử dụng trong thực phẩm không đường dành cho người bị tiểu đường. Ở nhiệt độ cao aspartame bị phân hủy tạo các amino acid tự do không có vị ngọt.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tên thay thế của aspartic acid là 2-aminobutane-1,4-dioic acid.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Tại pH = 11, khi đặt vào một điện trường, aspartic acid di chuyển về phía cực âm.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Có thể sử dụng chất tạo ngọt aspartame để thay thế đường saccharose trong làm các loại bánh nướng.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Số nguyên tử hydrogen trong phân tử aspartame là 19.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Đúng.\nb. Sai vì ở môi trường kiềm mạnh (pH = 11 > pI), aspartic acid tồn tại ở dạng anion nên di chuyển về phía cực dương.\nc. Sai vì bánh nướng cần nhiệt độ cao làm aspartame bị phân hủy mất vị ngọt.\nd. Sai vì công thức phân tử của aspartame là C₁₄H₁₈N₂O₅ → có 18 nguyên tử H.",
+    "image": "images/nap30_tf4.webp"
+  },
+  {
+    "id": "nap30-sa1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Để sản xuất m kg xà phòng (có chứa 75% muối sodium của acid béo, còn lại là chất độn), người ta xà phòng hóa hoàn toàn 1 tấn chất béo trung tính bằng dung dịch chứa 150 kg NaOH vừa đủ. Xác định giá trị m.",
+    "answer": "1380",
+    "tolerance": 0,
+    "unit": "kg",
+    "solution": "n(NaOH) = 150 / 40 = 3,75 kmol → n(glycerol) = 3,75 / 3 = 1,25 kmol.\nBảo toàn khối lượng: 1000 + 150 = m(muối) + 1,25 × 92 → m(muối) = 1035 kg.\n→ m(xà phòng) = 1035 / 75% = 1380 kg."
+  },
+  {
+    "id": "nap30-sa2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Cho các thí nghiệm sau:\n(1) Glucose phản ứng thuốc thử Tollens.\n(2) Glucose phản ứng với nước bromine.\n(3) Glucose phản ứng với copper(II) hydroxide và NaOH đun nóng.\n(4) Saccharose phản ứng với copper(II) hydroxide trong môi trường kiềm ở điều kiện thường.\n(5) Cellulose phản ứng với HNO₃ đặc có mặt H₂SO₄ đặc, đun nóng.\nCó bao nhiêu thí nghiệm xảy ra phản ứng oxi hóa – khử?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Các thí nghiệm xảy ra phản ứng oxi hóa – khử là (1) khử Ag⁺ → Ag, (2) khử Br₂ → Br⁻, (3) khử Cu²⁺ → Cu₂O (3 thí nghiệm). Thí nghiệm (4) là phản ứng tạo phức và (5) là phản ứng ester hóa, không phải oxi hóa – khử."
+  },
+  {
+    "id": "nap30-sa3",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Các kim loại X, Y, Z, T được đánh số thứ tự lần lượt từ 1 đến 4. Cho các pin điện hóa và sức điện động chuẩn tương ứng:\n\n| Pin điện hóa | X – Y | T – X | Z – X |\n| --- | --- | --- | --- |\n| Sức điện động chuẩn (V) | 0,32 | 0,46 | 1,24 |\n\nSắp xếp các kim loại theo chiều giảm dần tính khử từ trái sang phải thành một bộ 4 số (Ví dụ 1324, 4321...).",
+    "answer": "3412",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Trong pin A – B, A là anode (tính khử mạnh hơn, E° nhỏ hơn) và B là cathode:\n- E°(Y) - E°(X) = 0,32 V → tính khử X > Y.\n- E°(X) - E°(T) = 0,46 V → tính khử T > X.\n- E°(X) - E°(Z) = 1,24 V → tính khử Z > X; đồng thời E°(T) - E°(Z) = 1,24 - 0,46 = 0,78 V → tính khử Z > T.\nVậy thứ tự giảm dần tính khử là Z > T > X > Y → bộ số 3412."
+  },
+  {
+    "id": "nap30-sa4",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Formaldehyde là một hóa chất quan trọng, có thể điều chế bằng phương pháp dehydrogen hóa methanol:\nCH₃OH(g) →(700 °C, xt) HCH=O(g) + H₂(g)    ΔrH°₂₉₈ = 84,2 kJ    (1)\nKhông khí được dẫn vào hệ và sau phản ứng (1) xảy ra phản ứng sau:\nH₂(g) + 1/2 O₂(g) → H₂O(g)    ΔrH°₂₉₈ = -241,8 kJ    (2)\nTính tỉ lệ mol (methanol : không khí) đưa vào để nhiệt độ hệ phản ứng được duy trì ở 700 °C. Giả sử oxygen chiếm 20% thể tích không khí. (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "1,15",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Xét 1 mol CH₃OH tham gia phản ứng (1) cần thu 84,2 kJ.\nĐặt số mol không khí là x → n(O₂) = 0,2x mol.\nNhiệt tỏa ra từ phản ứng (2): Q = (0,2x / 0,5) × 241,8 = 96,72x kJ.\nĐể duy trì nhiệt độ ổn định: 96,72x = 84,2 → x = 0,87055 mol.\n→ Tỉ lệ n(CH₃OH) : n(không khí) = 1 / 0,87055 ≈ 1,15."
+  },
+  {
+    "id": "nap30-sa5",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Nhiều enzyme tham gia có chọn lọc với các liên kết peptide nhất định. Chẳng hạn trypsin là một enzyme tiêu hóa xúc tác quá trình thủy phân liên kết peptide ở phía carboxyl của các amino acid arginine (Arg) và lysine (Lys). Thủy phân peptide sau:\nAla–Phe–Lys–Val–Met–Tyr–Gly–Arg–Ser–Trp–Leu–His\nbằng enzyme trypsin thu được tối đa bao nhiêu peptide có mạch ngắn hơn?",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Trypsin cắt chọn lọc tại 2 vị trí (sau Lys và sau Arg), chia mạch thành 3 đoạn: A = Ala–Phe–Lys, B = Val–Met–Tyr–Gly–Arg, C = Ser–Trp–Leu–His.\nKhi thủy phân (gồm cả cắt từng vị trí và cắt cả hai vị trí), các peptide mạch ngắn hơn thu được tối đa là 5 peptide: A, B, C, A–B (Ala–Phe–Lys–Val–Met–Tyr–Gly–Arg) và B–C (Val–Met–Tyr–Gly–Arg–Ser–Trp–Leu–His)."
+  },
+  {
+    "id": "nap30-sa6",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 30 – Sở GD&ĐT Tuyên Quang Lần 1 (2024–2025)",
+    "stem": "Cho dãy các chất: phenyl acetate, allyl acetate, methyl acetate, ethyl formate, tripalmitin. Số chất trong dãy khi thủy phân trong dung dịch NaOH (dư), đun nóng sinh ra alcohol là bao nhiêu?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Có 4 chất sinh ra alcohol: allyl acetate (CH₂=CH–CH₂OH), methyl acetate (CH₃OH), ethyl formate (C₂H₅OH) và tripalmitin (glycerol C₃H₅(OH)₃). Riêng phenyl acetate là ester của phenol nên tạo 2 muối và nước, không sinh ra alcohol."
+  }
+]

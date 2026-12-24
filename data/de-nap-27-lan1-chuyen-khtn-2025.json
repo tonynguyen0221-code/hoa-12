@@ -1,0 +1,572 @@
+[
+  {
+    "id": "nap27-q01",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Cho biết: E°(Al³⁺/Al) = -1,676 V; E°(Fe²⁺/Fe) = -0,440 V; E°(Cu²⁺/Cu) = +0,340 V. Sự sắp xếp nào đúng với tính oxi hóa của các cation Al³⁺, Fe²⁺ và Cu²⁺?",
+    "options": [
+      "A. Cu²⁺ > Fe²⁺ > Al³⁺.",
+      "B. Fe²⁺ > Cu²⁺ > Al³⁺.",
+      "C. Cu²⁺ > Al³⁺ > Fe²⁺.",
+      "D. Al³⁺ > Fe²⁺ > Cu²⁺."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Thế điện cực chuẩn càng lớn thì tính oxi hóa của dạng oxi hóa càng mạnh: +0,340 > -0,440 > -1,676 → Cu²⁺ > Fe²⁺ > Al³⁺."
+  },
+  {
+    "id": "nap27-q02",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Năng lượng hóa học của một số phản ứng được ghi ở các sơ đồ dưới đây:\nSố phản ứng tỏa nhiệt là",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 1.",
+      "D. 3."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Phản ứng tỏa nhiệt có năng lượng sản phẩm thấp hơn chất đầu. Trên 4 đồ thị có 3 phản ứng tỏa nhiệt (CH₄ + O₂, Na + H₂O, Al + Fe₂O₃) và 1 phản ứng thu nhiệt (C + H₂O).",
+    "image": "images/nap27_q02.webp"
+  },
+  {
+    "id": "nap27-q03",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Khi cho khí chlorine vào dung dịch KI dư thì thu được dung dịch X. Nhỏ vài giọt hồ tinh bột vào dung dịch X thì dung dịch chuyển màu gì?",
+    "options": [
+      "A. Vàng lục.",
+      "B. Xanh tím.",
+      "C. Tím đen.",
+      "D. Đỏ nâu."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Cl₂ + 2KI → 2KCl + I₂. Iodine sinh ra tác dụng với hồ tinh bột tạo phức màu xanh tím."
+  },
+  {
+    "id": "nap27-q04",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Cho sơ đồ phản ứng sau: 2-Chlorobutane →(+NaOH/ROH) X →(+H₂O/H₃PO₄, t°) Y.\nTrong đó: X là sản phẩm chính của phản ứng (1). Chất Y là",
+    "options": [
+      "A. CH₃CH₂CH₂CH₂OH.",
+      "B. (CH₃)₃C–OH và (CH₃)₂CH–CH₂OH.",
+      "C. CH₃–CH₂CH(OH)–CH₃ và CH₃CH₂CH₂CH₂OH.",
+      "D. CH₃–CH₂–CH(OH)–CH₃."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Tách HCl từ 2-chlorobutane theo quy tắc Zaitsev cho sản phẩm chính X là but-2-ene (CH₃–CH=CH–CH₃). Cộng nước vào alkene đối xứng but-2-ene chỉ thu được 1 alcohol duy nhất là butan-2-ol: CH₃–CH₂–CH(OH)–CH₃."
+  },
+  {
+    "id": "nap27-q05",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Cho các polymer sau: Polymer được điều chế bằng phản ứng trùng hợp methyl acrylate là",
+    "options": [
+      "A. (I).",
+      "B. (II).",
+      "C. (III).",
+      "D. (IV)."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Methyl acrylate có công thức CH₂=CH–COOCH₃, khi trùng hợp tạo mạch –[CH₂–CH(COOCH₃)]ₙ– tương ứng công thức (I).",
+    "image": "images/nap27_q05.webp"
+  },
+  {
+    "id": "nap27-q06",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Chất nào sau đây là thành phần chính của chất giặt rửa tổng hợp?",
+    "options": [
+      "A. CH₃[CH₂]₁₆–COONa.",
+      "B. CH₃[CH₂]₁₁–C₆H₄–SO₃Na.",
+      "C. CH₃[CH₂]₁₄–COOK.",
+      "D. (CH₃[CH₂]₁₆–COO)₂Ca."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Muối sodium alkylbenzenesulfonate (CH₃[CH₂]₁₁–C₆H₄–SO₃Na) là thành phần chính của chất giặt rửa tổng hợp."
+  },
+  {
+    "id": "nap27-q07",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Dạng mạch vòng của glucose có cấu tạo như hình dưới.\nNhóm –OH hemiacetal ở vị trí của carbon nào?",
+    "options": [
+      "A. số 4.",
+      "B. số 6.",
+      "C. số 1.",
+      "D. số 2."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Nhóm –OH hemiacetal nằm ở nguyên tử carbon số 1 (C1, gắn với cả nguyên tử O của vòng và nhóm –OH).",
+    "image": "images/nap27_q07.webp"
+  },
+  {
+    "id": "nap27-q08",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Chất nào sau đây có thể điều chế trực tiếp được bằng phản ứng oxi hóa ethylene?",
+    "options": [
+      "A. CH₃–CHO.",
+      "B. polyethylene.",
+      "C. CH₃–CH₃.",
+      "D. CH₃–CH₂–OH."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Oxi hóa ethylene bằng O₂ (xúc tác PdCl₂/CuCl₂) tạo trực tiếp acetaldehyde: 2CH₂=CH₂ + O₂ → 2CH₃–CHO."
+  },
+  {
+    "id": "nap27-q09",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Trên thực tế, khí thải chứa SO₂ được dẫn vào dung dịch Ca(OH)₂, sản phẩm cuối cùng thu được là CaSO₄·2H₂O (thạch cao). Hãy cho biết ngoài khí SO₂, còn có khí nào sau đây tham gia phản ứng?",
+    "options": [
+      "A. H₂.",
+      "B. H₂S.",
+      "C. HCl.",
+      "D. O₂."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "SO₂ tác dụng với Ca(OH)₂ tạo CaSO₃, sau đó O₂ trong không khí oxi hóa CaSO₃ thành CaSO₄·2H₂O."
+  },
+  {
+    "id": "nap27-q10",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Mô hình mô tả quá trình tạo liên kết hóa học sau đây phù hợp với xu hướng tạo liên kết hóa học của nguyên tử nào?",
+    "options": [
+      "A. Oxygen (₈O).",
+      "B. Nitrogen (₇N).",
+      "C. Phosphorus (₁₅P).",
+      "D. Aluminium (₁₃Al)."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Nguyên tử ban đầu có 3 lớp electron với cấu hình 2, 8, 5 (Z = 15 → Phosphorus) nhận thêm 3 electron thành ion có cấu hình bền vững 2, 8, 8.",
+    "image": "images/nap27_q10.webp"
+  },
+  {
+    "id": "nap27-q11",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Một acid béo có công thức cấu tạo là:\nAcid béo này thuộc loại omega nào sau đây?",
+    "options": [
+      "A. Omega-6.",
+      "B. Omega-3.",
+      "C. Omega-9.",
+      "D. Omega-5."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Đánh số từ đầu nhóm –CH₃ (đầu omega), liên kết đôi C=C đầu tiên xuất hiện ở vị trí carbon số 3 → acid béo omega-3.",
+    "image": "images/nap27_q11.webp"
+  },
+  {
+    "id": "nap27-q12",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Acetic acid trong giấm ăn có thể được sử dụng để loại bỏ CaCO₃ bám vào vật dụng. Sử dụng 200 mL dung dịch giấm ăn (D = 1,05 g/mL) chứa CH₃COOH 5% có thể làm sạch tối đa bao nhiêu CaCO₃ bám vào vật dụng?",
+    "options": [
+      "A. 8,75 gam.",
+      "B. 9,25 gam.",
+      "C. 12,00 gam.",
+      "D. 6,75 gam."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "m(dung dịch) = 200 × 1,05 = 210 g → m(CH₃COOH) = 210 × 5% = 10,5 g → n(CH₃COOH) = 0,175 mol.\n2CH₃COOH + CaCO₃ → (CH₃COO)₂Ca + CO₂ + H₂O.\n→ n(CaCO₃) = 0,175 / 2 = 0,0875 mol → m(CaCO₃) = 0,0875 × 100 = 8,75 g."
+  },
+  {
+    "id": "nap27-q13",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Cho biết sức điện động chuẩn của các pin sau:\n\n| Pin điện hóa | X – Y | M – Y | M – Z |\n| --- | --- | --- | --- |\n| Sức điện động chuẩn (V) | 0,20 | 0,60 | 0,30 |\n\nSự sắp xếp nào đúng với tính khử của các kim loại X, Y, Z, M?",
+    "options": [
+      "A. M < Z < Y < X.",
+      "B. Y < X < Z < M.",
+      "C. X < Y < M < Z.",
+      "D. X < Y < Z < M."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Từ E°(Y) - E°(X) = 0,20; E°(Y) - E°(M) = 0,60; E°(Z) - E°(M) = 0,30 suy ra E°(M) < E°(Z) < E°(X) < E°(Y).\nThế điện cực càng nhỏ tính khử càng mạnh → tính khử tăng dần: Y < X < Z < M."
+  },
+  {
+    "id": "nap27-q14",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Cho 9,48 gam phèn chua (K₂SO₄·Al₂(SO₄)₃·24H₂O) vào nước thu được 500 mL dung dịch. Nồng độ ion K⁺ có trong phèn chua là",
+    "options": [
+      "A. 0,02.",
+      "B. 0,01.",
+      "C. 0,04.",
+      "D. 0,05."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "M(K₂SO₄·Al₂(SO₄)₃·24H₂O) = 948 g/mol → n(phèn chua) = 9,48 / 948 = 0,01 mol.\nMỗi phân tử phèn chua có 2 ion K⁺ → n(K⁺) = 0,02 mol.\nNồng độ [K⁺] = 0,02 / 0,5 = 0,04 M.\n(Lưu ý: Sách in nhầm đáp án A = 0,02 M do quên nhân 2 số ion K⁺.)"
+  },
+  {
+    "id": "nap27-q15",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Một amino acid có công thức cấu tạo CH₃–CH(NH₂)–COOH có tên thay thế là",
+    "options": [
+      "A. α-amino propionic.",
+      "B. 2-aminopropanoic acid.",
+      "C. 2-amino propionic.",
+      "D. alanine."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Đánh số mạch chính từ nhóm –COOH (C1), nhóm –NH₂ ở C2, mạch chính 3C → 2-aminopropanoic acid (đề gốc viết 2-amino propanoic)."
+  },
+  {
+    "id": "nap27-q16",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Glutamic acid có các dạng tồn tại và giá trị pH mà dạng tồn tại đó là chủ yếu (≈ 100%) sau:\nGiá trị pH của dung dịch bằng bao nhiêu thì glutamic acid không bị điện di?",
+    "options": [
+      "A. 11,5.",
+      "B. 3,22.",
+      "C. 1,50.",
+      "D. 6,96."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Tại pH = 3,22 (điểm đẳng điện pI), glutamic acid tồn tại chủ yếu ở dạng ion lưỡng cực trung hòa điện tích (tổng điện tích bằng 0) nên không di chuyển trong điện trường.",
+    "image": "images/nap27_q16.webp"
+  },
+  {
+    "id": "nap27-q17",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Ở 3000 °C, phản ứng: N₂(g) + O₂(g) ⇌ 2NO(g) có ΔrH° = 186,2 kJ. Tác động nào sau đây làm cân bằng trên chuyển dịch về phía thuận?",
+    "options": [
+      "A. tăng nhiệt độ hệ phản ứng.",
+      "B. tăng áp suất chung của hệ phản ứng.",
+      "C. giảm áp suất chung của hệ phản ứng.",
+      "D. giảm nhiệt độ của hệ phản ứng."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Phản ứng thuận thu nhiệt (ΔrH° > 0) và có tổng số mol khí hai vế bằng nhau (2 = 2). Do đó tăng nhiệt độ làm cân bằng chuyển dịch theo chiều thuận; thay đổi áp suất không làm chuyển dịch cân bằng."
+  },
+  {
+    "id": "nap27-q18",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Một phương pháp xử lí nước thải chứa các cation kim loại nặng bằng cách điện phân dung dịch nước thải (pH ≤ 5, mật độ dòng điện khoảng 10 mA/cm²) để tạo ra các chất kết tủa tại khu vực điện cực. Hãy cho biết quá trình kết tủa này xảy ra ở khu vực điện cực nào trong điện phân?",
+    "options": [
+      "A. tại cathode.",
+      "B. tại bề mặt dung dịch.",
+      "C. cả anode và cathode.",
+      "D. tại anode."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Các cation kim loại nặng Mⁿ⁺ di chuyển về cực âm (cathode) và bị khử thành kim loại bám trên cathode (hoặc kết tủa hydroxide do sự khử H⁺/H₂O làm tăng pH cục bộ quanh cathode)."
+  },
+  {
+    "id": "nap27-tf1",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Salbutamol là hợp chất hữu cơ có hoạt tính sinh học cao (dùng trong y học và bị WADA quy định ngưỡng doping là vượt quá 20 μg/kg thể trọng trong 24 giờ). Công thức cấu tạo của salbutamol như hình dưới:\nTrong phân tử salbutamol có 2 nhóm –OH alcohol (gắn vào C no), 1 nhóm –OH phenol (gắn vào vòng benzene) và 1 nhóm amine bậc 2 (–NH–). Nhóm –OH phenol phản ứng được với cả Na và NaOH, còn –OH alcohol chỉ phản ứng với Na và có thể bị thế bởi Br khi tác dụng với HBr; nhóm amine bậc 2 tạo muối ammonium với HBr.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Salbutamol tác dụng với NaOH theo tỉ lệ mol 1 : 3.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Một vận động viên thể thao có cân nặng 80 kg thì trong vòng 24 giờ chỉ được sử dụng liều tối đa là 1600 μg salbutamol.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Khi cho salbutamol tác dụng với HBr dư thu được hợp chất có công thức phân tử là C₁₃H₂₂NO₃Br.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Salbutamol tác dụng với Na theo tỉ lệ mol 1 : 3.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Sai vì salbutamol chỉ có 1 nhóm –OH phenol phản ứng với NaOH → tỉ lệ mol 1 : 1.\nb. Đúng vì m(tối đa) = 80 × 20 = 1600 μg.\nc. Sai vì salbutamol (C₁₃H₂₁NO₃) phản ứng với HBr dư theo tỉ lệ 1 : 3 (1 HBr cộng vào nhóm –NH– và 2 HBr thế 2 nhóm –OH alcohol thành –Br) tạo sản phẩm C₁₃H₂₀NOBr₃.\nd. Đúng vì có tổng cộng 3 nhóm –OH đều tác dụng với Na theo tỉ lệ 1 : 3.",
+    "image": "images/nap27_tf1.webp"
+  },
+  {
+    "id": "nap27-tf2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Cho bảng nhiệt độ sôi (°C) ở áp suất 1 atm:\n\n| Công thức chất | C₂H₅OH | CH₃COOH | H₂O | CH₃COOC₂H₅ | H₂SO₄ |\n| --- | --- | --- | --- | --- | --- |\n| Nhiệt độ sôi (°C) | 78,3 | 118 | 100 | 77 | 337 |\n\nĐiều chế ethyl acetate bằng cách đun nóng hỗn hợp acetic acid, ethanol và H₂SO₄ 98% trong bình cầu có nhánh, đặt bếp điện ở 80 °C theo mô hình dưới đây:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Để tăng hiệu suất chiết ethyl acetate từ bình hứng, thêm muối ăn (NaCl) hoặc thêm dung dịch muối ăn bão hòa vào.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Phản ứng điều chế ethyl acetate từ các nguyên liệu trên được gọi là phản ứng ester hóa.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Vai trò H₂SO₄ là xúc tác và hút nước để chuyển dịch cân bằng trong phản ứng ester hóa.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Trong quá trình phản ứng, phần hơi tách ra từ bình cầu có nhánh sang bình hứng là ethyl acetate và nước.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Đúng vì dung dịch NaCl bão hòa làm tăng tỉ khối lớp nước và giảm độ tan của ester, giúp tách lớp tốt hơn.\nb. Đúng.\nc. Đúng.\nd. Sai vì ở 80 °C, ethanol (ts = 78,3 °C) và ethyl acetate (ts = 77 °C) đều hóa hơi mạnh (kèm một phần hơi nước/acid), không chỉ riêng ethyl acetate và nước.",
+    "image": "images/nap27_tf2.webp"
+  },
+  {
+    "id": "nap27-tf3",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Peptide X có công thức cấu tạo như sau:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Dung dịch X làm quỳ tím chuyển sang màu xanh.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Thủy phân X có thể thu được tối đa 5 dipeptide.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Thủy phân hoàn toàn X trong dung dịch NaOH dư đun nóng, thu được tối đa 4 muối.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "X là hexapeptide.",
+        "ans": true
+      }
+    ],
+    "solution": "Từ công thức cấu tạo, X là hexapeptide Lys–Ala–Gly–Ala–Gly–Glu.\na. Sai vì phân tử có số nhóm –NH₂ tự do (2) bằng số nhóm –COOH tự do (2) nên môi trường gần trung tính, không làm đổi màu quỳ tím.\nb. Sai vì các dipeptide thu được gồm 4 loại khác nhau: Lys–Ala, Ala–Gly, Gly–Ala, Gly–Glu.\nc. Đúng vì gồm 4 gốc amino acid khác nhau (Lys, Ala, Gly, Glu) tạo 4 muối sodium.\nd. Đúng vì có 6 gốc α-amino acid (5 liên kết peptide).",
+    "image": "images/nap27_tf3.webp"
+  },
+  {
+    "id": "nap27-tf4",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Có hai miếng sắt hình hộp chữ nhật kích thước giống hệt nhau: miếng (A) đặc và miếng (B) xốp có nhiều lỗ nhỏ li ti bên trong và trên bề mặt. Thả hai miếng sắt vào hai cốc đựng dung dịch HCl cùng thể tích và nồng độ, theo dõi thể tích khí H₂ thoát ra theo thời gian thu được hai đường cong (1) và (2) như đồ thị dưới đây.\nTừ phút thứ 4 trở đi, ở cốc chứa miếng sắt (A), số mol khí H₂ hầu như không đổi và bằng 3,125 × 10⁻³ mol. Giả thiết: nguyên tử Fe chiếm 74% thể tích miếng sắt; khối lượng riêng D(Fe) = 7,874 g/cm³; diện tích bề mặt miếng sắt (A) bằng 0,4 cm²; coi nguyên tử Fe là hình cầu bán kính R với V(cầu) = (4/3)πR³, π = 3,14 và NA = 6,02 × 10²³.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Bề dày của miếng sắt (A) bằng 0,055 cm.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Đường cong số (1) mô tả tốc độ thoát khí từ miếng sắt (A).",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Đường cong số (2) mô tả tốc độ thoát khí từ miếng sắt (B).",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Bán kính nguyên tử sắt bằng 1,28 Å.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Đúng: n(Fe) = n(H₂) = 3,125 × 10⁻³ mol → m(Fe) = 0,175 g → V(A) = 0,175 / 7,874 = 0,022225 cm³ → bề dày h = V / S = 0,022225 / 0,4 ≈ 0,0556 cm (≈ 0,055 cm).\nb, c. Đúng: miếng (B) xốp nên diện tích tiếp xúc ban đầu lớn hơn (tốc độ thoát khí ban đầu nhanh hơn) nhưng khối lượng sắt ít hơn nên tổng thể tích H₂ ít hơn → đường (2) là (B), đường (1) là (A).\nd. Đúng: V(1 nguyên tử Fe) = (0,74 × 56) / (7,874 × 6,02 × 10²³) = 8,74 × 10⁻²⁴ cm³ → R = ∛(3V / 4π) = 1,28 × 10⁻⁸ cm = 1,28 Å.",
+    "image": "images/nap27_tf4.webp"
+  },
+  {
+    "id": "nap27-sa1",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Ethanol được sản xuất từ cellulose để pha xăng E5 (chứa 5% ethanol về thể tích). Từ 1 tấn mùn cưa (chứa 50% cellulose, còn lại là chất trơ) có thể pha chế được bao nhiêu lít xăng E5? Biết hiệu suất quá trình sản xuất ethanol từ cellulose là 60% và khối lượng riêng của ethanol là 0,8 g/mL. (Làm tròn kết quả đến hàng đơn vị).",
+    "answer": "4259",
+    "tolerance": 0,
+    "unit": "lít",
+    "solution": "m(cellulose) = 500 kg → n(mắt xích C₆H₁₀O₅) = 500 / 162 kmol.\n(C₆H₁₀O₅)ₙ → 2n C₂H₅OH (H = 60%).\n→ m(C₂H₅OH) = (500 / 162) × 2 × 46 × 0,6 = 170,37 kg.\n→ V(C₂H₅OH) = 170,37 / 0,8 = 212,963 L.\n→ V(xăng E5) = 212,963 / 0,05 = 4259,26 ≈ 4259 L."
+  },
+  {
+    "id": "nap27-sa2",
+    "grade": "12",
+    "chapter": "Đại cương kim loại",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Một loại quặng bauxite gồm 90,0% Al₂O₃·3H₂O và 10,0% kaolin Al₂Si₂O₇·2H₂O được dùng để sản xuất nhôm theo quy trình Bayer. Tính tỉ lệ phần trăm hao hụt của nhôm trong quá trình tinh chế, biết silicon được loại bỏ dưới dạng bùn aluminosilicate (Na₆Al₆Si₅O₂₂·5H₂O). (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "7,55",
+    "tolerance": 0,
+    "unit": "%",
+    "solution": "Xét 100 g quặng: gồm 90 g Al₂O₃·3H₂O (M = 156) và 10 g Al₂Si₂O₇·2H₂O (M = 258).\n- n(Al₂O₃·3H₂O) = 90 / 156 = 0,576923 mol.\n- n(Al₂Si₂O₇·2H₂O) = 10 / 258 = 0,038760 mol.\nTổng n(Al) = 2 × (0,576923 + 0,038760) = 1,231365 mol; n(Si) = 2 × 0,038760 = 0,077519 mol.\nTrong bùn Na₆Al₆Si₅O₂₂·5H₂O, tỉ lệ Al : Si = 6 : 5 → n(Al hao hụt) = (6/5) × 0,077519 = 0,093023 mol.\n→ % Al hao hụt = (0,093023 / 1,231365) × 100% ≈ 7,55%."
+  },
+  {
+    "id": "nap27-sa3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Hydrogen hóa chất béo lỏng để chuyển thành chất béo rắn là quá trình phá vỡ các liên kết C=C thành liên kết C–C. Chất béo E chứa triglyceride X (cấu tạo như hình dưới) và các triglyceride no. Hydrogen hóa hoàn toàn 10 kg E thu được tối đa 10,05 kg chất béo no. Thành phần phần trăm theo khối lượng của X trong E là bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+    "answer": "53,4",
+    "tolerance": 0,
+    "unit": "%",
+    "solution": "Từ công thức cấu tạo, X gồm 1 gốc palmitate (C₁₅H₃₁COO–, no), 1 gốc oleate (C₁₇H₃₃COO–, 1 C=C) và 1 gốc linolenate (C₁₇H₂₉COO–, 3 C=C) → CTPT của X là C₅₅H₉₈O₆ (M = 854 g/mol, chứa 4 liên kết C=C).\nKhối lượng H₂ phản ứng: m(H₂) = 10,05 - 10 = 0,05 kg = 50 g → n(H₂) = 25 mol.\nDo X cộng H₂ theo tỉ lệ 1 : 4 → n(X) = 25 / 4 = 6,25 mol.\n→ m(X) = 6,25 × 854 = 5337,5 g = 5,3375 kg.\n→ %m(X) = (5,3375 / 10) × 100% = 53,375% ≈ 53,4%.",
+    "image": "images/nap27_sa3.webp"
+  },
+  {
+    "id": "nap27-sa4",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Cho sơ đồ chuyển hóa như hình dưới, trong đó X, Y, Z, T, W là các hợp chất hữu cơ khác nhau và T chỉ chứa một loại nhóm chức. Xác định phân tử khối của T.",
+    "answer": "218",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Z lên men giấm tạo Y → Z là ethanol (C₂H₅OH) và Y là acetic acid (CH₃COOH).\nSuy ra X (C₄H₈O₂) là ethyl acetate (CH₃COOC₂H₅).\nY tác dụng với glycerol C₃H₅(OH)₃ (H₂SO₄ đặc, t°) tạo T chỉ chứa một loại nhóm chức (chức ester) → T là triacetin (CH₃COO)₃C₃H₅.\n→ M(T) = 3 × 59 + 41 = 218.\n(Lưu ý: Sách in nhầm dấu phẩy thành 2,18 trong bảng đáp án.)",
+    "image": "images/nap27_sa4.webp"
+  },
+  {
+    "id": "nap27-sa5",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Dùng phương pháp mạ zinc để bảo vệ các tấm thép có tổng diện tích bề mặt là 2 m² (cathode) trong dung dịch chứa phức [Zn(OH)₄]²⁻ với anode bằng zinc nguyên chất. Tiến hành mạ với mật độ dòng điện 200 A/m² và độ dày lớp mạ 6,5 μm. Tính thời gian (theo giờ) để hoàn thành lớp mạ. Cho khối lượng riêng D(Zn) = 7,14 g/cm³, M(Zn) = 65 g/mol và F = 96485 C/mol. (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0,19",
+    "tolerance": 0,
+    "unit": "giờ",
+    "solution": "Thể tích lớp mạ Zn: V = S × h = (2 × 10⁴ cm²) × (6,5 × 10⁻⁴ cm) = 13 cm³.\nKhối lượng Zn cần mạ: m = 13 × 7,14 = 92,82 g → n(Zn) = 92,82 / 65 = 1,428 mol.\nSố mol electron trao đổi: n(e) = 2 × 1,428 = 2,856 mol.\nCường độ dòng điện: I = 200 × 2 = 400 A.\nThời gian mạ: t = (n(e) × F) / I = (2,856 × 96485) / 400 = 688,9 s ≈ 0,19 giờ."
+  },
+  {
+    "id": "nap27-sa6",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
+    "stem": "Để xác định hàm lượng oxygen (O₂) tan trong nước theo phương pháp Winkler, lấy 100,0 mL nước cho tác dụng với MnSO₄ dư và NaOH (không tiếp xúc không khí) để Mn(OH)₂ bị O₂ oxi hóa thành MnO(OH)₂. Thêm acid dư và KI dư để I⁻ bị oxi hóa thành I₂. Lượng I₂ sinh ra phản ứng vừa đủ với 10,5 mL dung dịch Na₂S₂O₃ 0,01 M.\nCác phản ứng (chưa cân bằng):\n(1) Mn²⁺ + OH⁻ → Mn(OH)₂\n(2) Mn(OH)₂ + O₂ → MnO(OH)₂\n(3) MnO(OH)₂ + I⁻ + H⁺ → Mn²⁺ + I₂ + H₂O\n(4) I₂ + Na₂S₂O₃ → Na₂S₄O₆ + NaI\nHàm lượng O₂ tan trong nước (tính theo mg O₂/1 L) là a. Giá trị của a bằng bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+    "answer": "8,4",
+    "tolerance": 0,
+    "unit": "mg/L",
+    "solution": "Cân bằng các phản ứng cho tỉ lệ mol: 1 mol O₂ → 2 mol MnO(OH)₂ → 2 mol I₂ → 4 mol Na₂S₂O₃.\nn(Na₂S₂O₃) = 0,0105 × 0,01 = 1,05 × 10⁻⁴ mol.\n→ n(O₂ trong 100 mL) = 1,05 × 10⁻⁴ / 4 = 2,625 × 10⁻⁵ mol.\n→ Trong 1 L nước có n(O₂) = 2,625 × 10⁻⁴ mol → m(O₂) = 2,625 × 10⁻⁴ × 32 × 1000 = 8,4 mg/L."
+  }
+]

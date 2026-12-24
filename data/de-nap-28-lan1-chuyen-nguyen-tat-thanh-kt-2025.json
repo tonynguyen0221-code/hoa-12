@@ -1,0 +1,568 @@
+[
+  {
+    "id": "nap28-q01",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Chất X là ester có công thức C₈H₁₄O₄. Thực hiện sơ đồ các phản ứng (theo đúng tỉ lệ mol):\nC₈H₁₄O₄ + 2H₂O ⇌(H⁺, t°) X₁ + 2X₂\nnX₁ + nH₂N–[CH₂]₆–NH₂ → nylon-6,6 + 2nH₂O\nPhân tử khối của X₂ là",
+    "options": [
+      "A. 64.",
+      "B. 46.",
+      "C. 32.",
+      "D. 146."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "X₁ trùng ngưng với hexamethylenediamine tạo nylon-6,6 → X₁ là adipic acid HOOC–(CH₂)₄–COOH (C₆H₁₀O₄).\nSuy ra X là CH₃OOC–(CH₂)₄–COOCH₃ và X₂ là CH₃OH → M(X₂) = 32."
+  },
+  {
+    "id": "nap28-q02",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Phát biểu nào sau đây là sai?",
+    "options": [
+      "A. Nhỏ dung dịch aniline vào ống nghiệm đựng nước bromine thấy xuất hiện kết tủa trắng.",
+      "B. Dung dịch các amine thể hiện tính base yếu và không làm đổi màu giấy quỳ tím.",
+      "C. Cho dung dịch methylamine vào ống nghiệm đựng dung dịch iron(III) chloride thấy xuất hiện kết tủa đỏ nâu.",
+      "D. Cho dung dịch methylamine tác dụng với nitrous acid (HNO₂) ở nhiệt độ thường có giải phóng khí N₂."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Các alkylamine tan trong nước (như methylamine, ethylamine,...) làm quỳ tím chuyển sang màu xanh; chỉ các arylamine (như aniline) mới không làm đổi màu quỳ tím."
+  },
+  {
+    "id": "nap28-q03",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cho 4 dung dịch có cùng nồng độ mol:\n\n| Chất | HOOC–C₃H₅(NH₂)COOH | C₂H₅NH₂ | NH₂CH(CH₃)COOH | C₆H₅NH₂ |\n| --- | --- | --- | --- | --- |\n| Kí hiệu | (1) | (2) | (3) | (4) |\n\nDãy sắp xếp theo chiều tăng dần giá trị pH của các dung dịch trên là",
+    "options": [
+      "A. (1), (3), (4), (2).",
+      "B. (1), (2), (3), (4).",
+      "C. (1), (3), (2), (4).",
+      "D. (3), (1), (4), (2)."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "(1) Glutamic acid có pH < 7; (3) Alanine có pH ≈ 7; (4) Aniline có tính base rất yếu (pH > 7 nhẹ); (2) Ethylamine có tính base mạnh hơn aniline → thứ tự pH tăng dần: (1) < (3) < (4) < (2)."
+  },
+  {
+    "id": "nap28-q04",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Từ tinh dầu bạc hà tách được chất X có thành phần khối lượng: 76,92% C; 12,82% H; còn lại là O, và phổ MS cho ion phân tử m/z = 156. Biết X được điều chế bằng cách hydrogen hóa hoàn toàn Y là 2-isopropyl-5-methylphenol. Chất Z là ester của X và acetic acid.\nCho các nhận định sau:\n(a) Công thức phân tử của X là C₁₀H₂₀O.\n(b) Oxi hóa X bằng CuO, đun nóng thu được sản phẩm là một ketone.\n(c) X là một alcohol, Y là phenol.\n(d) Cho 0,1 mol Z tác dụng hoàn toàn với dung dịch NaOH dư thu được 26 gam muối.\nSố nhận định đúng là",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 1.",
+      "D. 2."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "X là menthol (C₁₀H₂₀O, M = 156, alcohol bậc 2); Y là thymol (phenol); Z là CH₃COOC₁₀H₁₉.\n(a) Đúng; (b) Đúng (alcohol bậc 2 bị oxi hóa bởi CuO tạo ketone); (c) Đúng.\n(d) Sai vì 0,1 mol Z tác dụng với NaOH chỉ tạo 0,1 mol CH₃COONa (m = 8,2 g ≠ 26 g).\n→ Có 3 nhận định đúng."
+  },
+  {
+    "id": "nap28-q05",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Ngâm bột củ nghệ với ethanol nóng, lọc bỏ bã, cô bớt dung môi rồi làm lạnh để lọc lấy kết tủa curcumin màu vàng. Quá trình trên đã sử dụng các kĩ thuật tinh chế nào?",
+    "options": [
+      "A. Chiết và chưng cất.",
+      "B. Chiết và kết tinh.",
+      "C. Chiết, chưng cất và kết tinh.",
+      "D. Chưng cất và sắc kí."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Ngâm bột nghệ với ethanol nóng là phương pháp chiết lỏng – rắn; cô bớt dung môi và làm lạnh để tách tinh thể curcumin là phương pháp kết tinh."
+  },
+  {
+    "id": "nap28-q06",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cho peptide có công thức cấu tạo như hình vẽ:\nTên viết tắt của peptide trên là",
+    "options": [
+      "A. Val-Ala-Gly.",
+      "B. Gly-Ala-Val.",
+      "C. Ala-Gly-Ala.",
+      "D. Val-Gly-Ala."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Đọc từ đầu N (–NH₂) đến đầu C (–COOH): gốc thứ nhất là Val (nhánh isopropyl), gốc thứ hai là Gly (–CH₂–), gốc thứ ba là Ala (nhánh –CH₃) → Val-Gly-Ala.",
+    "image": "images/nap28_q06.webp"
+  },
+  {
+    "id": "nap28-q07",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Xét cân bằng: CH₃NH₂ + H₂O ⇌ CH₃NH₃⁺ + OH⁻ có ΔrH°₂₉₈ < 0.\nCho khoảng 10 mL dung dịch CH₃NH₂ 0,1 M thêm 2 giọt phenolphthalein rồi chia vào 3 ống nghiệm: ống (1) để so sánh, ống (2) ngâm vào cốc nước đá, ống (3) ngâm vào cốc nước nóng.\nMàu sắc ở ống nghiệm (1) và sự thay đổi màu sắc ở ống nghiệm (2), (3) lần lượt là",
+    "options": [
+      "A. màu hồng, màu hồng đậm dần, màu hồng nhạt dần.",
+      "B. màu xanh, màu xanh đậm dần, màu xanh nhạt dần.",
+      "C. màu xanh, màu xanh nhạt dần, màu xanh đậm dần.",
+      "D. màu hồng, màu hồng nhạt dần, màu hồng đậm dần."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Dung dịch CH₃NH₂ có tính base nên phenolphthalein hóa hồng ở ống (1). Phản ứng thuận tỏa nhiệt (ΔrH° < 0): ngâm nước đá (giảm T) cân bằng chuyển dịch chiều thuận → [OH⁻] tăng → màu hồng đậm dần ở ống (2); ngâm nước nóng (tăng T) cân bằng chuyển dịch chiều nghịch → màu hồng nhạt dần ở ống (3)."
+  },
+  {
+    "id": "nap28-q08",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Một thí nghiệm điện di ở pH = 6 với hỗn hợp chứa Ala, Lys, Glu được mô tả như 2 hình dưới đây:\nThứ tự của các amino acid ứng với các vệt (1), (2), (3) là",
+    "options": [
+      "A. Glu, Ala, Lys.",
+      "B. Ala, Glu, Lys.",
+      "C. Lys, Glu, Ala.",
+      "D. Lys, Ala, Glu."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Ở pH = 6: Lys (pI ≈ 9,7) tồn tại ở dạng cation di chuyển về cathode (cực âm) → vệt (1); Ala (pI ≈ 6,0) trung hòa điện tích đứng yên → vệt (2); Glu (pI ≈ 3,2) tồn tại ở dạng anion di chuyển về anode (cực dương) → vệt (3). Vậy thứ tự là Lys, Ala, Glu.",
+    "image": "images/nap28_q08.webp"
+  },
+  {
+    "id": "nap28-q09",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cho các công thức cấu tạo sau:\nCác công thức cấu tạo biểu diễn hai dạng α-glucose và β-glucose lần lượt là",
+    "options": [
+      "A. (1) và (3).",
+      "B. (2) và (4).",
+      "C. (3) và (1).",
+      "D. (4) và (2)."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Trong vòng pyranose của D-glucose: nhóm –OH ở C2 hướng xuống, C3 hướng lên, C4 hướng xuống, nhóm –CH₂OH ở C5 hướng lên. Dạng α-glucose có –OH ở C1 hướng xuống → hình (3); dạng β-glucose có –OH ở C1 hướng lên → hình (1).",
+    "image": "images/nap28_q09.webp"
+  },
+  {
+    "id": "nap28-q10",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Vật liệu polymer tổng hợp E có hình sợi dài, mảnh, giữ nhiệt tốt nên thường dùng dệt vải may quần áo ấm hoặc bện sợi \"len\" đan áo rét; E bền nhiệt và bền trong môi trường acid, base. Vật liệu E là",
+    "options": [
+      "A. tơ nitron.",
+      "B. tơ acetate.",
+      "C. tơ nylon-6,6.",
+      "D. bông."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Tơ nitron (olon) là polymer tổng hợp có tính chất dai, bền nhiệt, giữ nhiệt tốt, dùng dệt vải may áo ấm và bện sợi len."
+  },
+  {
+    "id": "nap28-q11",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Phản ứng của polyisoprene với bromine xảy ra theo phương trình hóa học như hình vẽ:\nPhản ứng trên thuộc loại phản ứng",
+    "options": [
+      "A. cắt mạch polymer.",
+      "B. tăng mạch polymer.",
+      "C. trùng hợp polymer.",
+      "D. giữ nguyên mạch polymer."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Phản ứng cộng Br₂ vào liên kết đôi C=C không làm thay đổi độ dài mạch chính polymer → phản ứng giữ nguyên mạch polymer.",
+    "image": "images/nap28_q11.webp"
+  },
+  {
+    "id": "nap28-q12",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cho các phát biểu sau:\n(1) Tơ viscose, tơ acetate đều thuộc loại tơ tổng hợp.\n(2) Polyethylene và poly(vinyl chloride) là sản phẩm của phản ứng trùng hợp.\n(3) Tơ nylon-6,6 được điều chế từ hexamethylenediamine và ε-aminocaproic acid.\n(4) Cao su thiên nhiên không tan trong nước cũng như trong xăng, benzene.\n(5) Tơ nitron (olon) được tổng hợp từ vinyl cyanide (acrylonitrile).\nSố phát biểu đúng là",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 2.",
+      "D. 5."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "(1) Sai (là tơ bán tổng hợp); (2) Đúng; (3) Sai (nylon-6,6 đi từ hexamethylenediamine và adipic acid); (4) Sai (cao su thiên nhiên tan trong xăng, benzene); (5) Đúng.\n→ Có 2 phát biểu đúng."
+  },
+  {
+    "id": "nap28-q13",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cho các phát biểu sau:\n(a) Tinh bột và cellulose là hai chất đồng phân của nhau.\n(b) Fructose và saccharose đều hòa tan được Cu(OH)₂ trong môi trường kiềm ở điều kiện thường.\n(c) Glucose và fructose đều tham gia phản ứng tráng bạc.\n(d) Glucose, saccharose đều có phản ứng thủy phân.\n(e) Maltose và saccharose đều là các hợp chất hữu cơ tạp chức.\nSố phát biểu đúng là",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 3.",
+      "D. 5."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "(a) Sai (khác hệ số mắt xích n nên không là đồng phân); (b) Đúng; (c) Đúng; (d) Sai (glucose không bị thủy phân); (e) Đúng.\n→ Có 3 phát biểu đúng."
+  },
+  {
+    "id": "nap28-q14",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Thủy phân một phần insulin thu được heptapeptide X mạch hở. Khi thủy phân không hoàn toàn X thu được hỗn hợp chứa các peptide: Phe-Phe-Tyr, Pro-Lys-Thr, Tyr-Thr-Pro, Phe-Tyr-Thr. Nếu đánh số thứ tự amino acid đầu N là số 1, thì amino acid ở vị trí số 5 trong X có kí hiệu là",
+    "options": [
+      "A. Pro.",
+      "B. Thr.",
+      "C. Tyr.",
+      "D. Lys."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Ghép các đoạn trùng nhau: Phe-Phe-Tyr + Phe-Tyr-Thr + Tyr-Thr-Pro + Pro-Lys-Thr → mạch X là Phe(1)-Phe(2)-Tyr(3)-Thr(4)-Pro(5)-Lys(6)-Thr(7). Vậy vị trí số 5 là Pro."
+  },
+  {
+    "id": "nap28-q15",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Thực hiện phản ứng đồng trùng hợp gồm ethylene và styrene thu được copolymer X có phần trăm khối lượng carbon bằng 91,0%. Tỉ lệ số mol của styrene : số mol ethylene trong copolymer X gần nhất với giá trị nào sau đây?",
+    "options": [
+      "A. 1,5.",
+      "B. 2,0.",
+      "C. 1,0.",
+      "D. 0,5."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Đặt tỉ lệ mol styrene (C₈H₈, M = 104) : ethylene (C₂H₄, M = 28) là k : 1.\n%C = (96k + 24) / (104k + 28) = 0,91 → 96k + 24 = 94,64k + 25,48 → 1,36k = 1,48 → k ≈ 1,09 (gần nhất với 1,0)."
+  },
+  {
+    "id": "nap28-q16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Chất béo X có công thức phân tử là C₅₇H₁₀₄O₆. Hydrogen hóa hoàn toàn chất béo X (xúc tác Ni, t°) thu được chất béo Y. Công thức phân tử của Y là",
+    "options": [
+      "A. C₅₇H₁₀₆O₆.",
+      "B. C₅₇H₁₀₈O₆.",
+      "C. C₅₇H₁₁₆O₆.",
+      "D. C₅₇H₁₁₀O₆."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Triglyceride no có công thức tổng quát CₙH₂ₙ₋₄O₆ → với n = 57 thì Y là C₅₇H₁₁₀O₆ (tristearin)."
+  },
+  {
+    "id": "nap28-q17",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Một nhà máy có 1 m³ nước mía nồng độ saccharose 7,5% (khối lượng riêng D = 1,1 g/mL). Biết chỉ có 75% lượng đường thu được ở dạng kết tinh (đường kết tinh chứa 2% tạp chất). Khối lượng đường kết tinh thu được khoảng bao nhiêu kg?",
+    "options": [
+      "A. 64,14 kg.",
+      "B. 61,88 kg.",
+      "C. 62,64 kg.",
+      "D. 63,14 kg."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "m(nước mía) = 1000 L × 1,1 kg/L = 1100 kg.\nm(saccharose) = 1100 × 7,5% = 82,5 kg.\nm(saccharose kết tinh) = 82,5 × 75% = 61,875 kg.\nDo chứa 2% tạp chất (98% saccharose) → m(đường kết tinh) = 61,875 / 0,98 ≈ 63,14 kg."
+  },
+  {
+    "id": "nap28-q18",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cho 25,75 gam amino acid X (trong phân tử chứa 1 nhóm –NH₂ và 1 nhóm –COOH) tác dụng với dung dịch KOH dư thu được 35,25 gam muối. Số công thức cấu tạo của X là",
+    "options": [
+      "A. 3.",
+      "B. 2.",
+      "C. 5.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Tăng giảm khối lượng: n(X) = (35,25 - 25,75) / (39 - 1) = 9,5 / 38 = 0,25 mol.\n→ M(X) = 25,75 / 0,25 = 103 g/mol → CTPT là C₄H₉NO₂.\nSố đồng phân cấu tạo của amino acid C₄H₉NO₂ là 5 (3 đồng phân mạch thẳng: vị trí 2, 3, 4 và 2 đồng phân mạch nhánh: 2-amino-2-methylpropanoic acid, 3-amino-2-methylpropanoic acid)."
+  },
+  {
+    "id": "nap28-tf1",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Các amino acid có khả năng di chuyển khác nhau trong điện trường tùy thuộc vào pH môi trường. Cho giá trị pI (điểm đẳng điện) của một số amino acid như bảng:\n\n| Amino acid | Glycine | Alanine | Valine | Lysine |\n| --- | --- | --- | --- | --- |\n| pI | 5,97 | 6,00 | 6,11 | 9,70 |",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở pH = 10, valine và glycine đều di chuyển về điện cực dương của điện trường.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Dạng tồn tại của alanine ở pH = 3 là CH₃CH(NH₃⁺)COO⁻.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "1 mol lysine tác dụng tối đa với x mol HCl và y mol NaOH, giá trị của x + y là 2.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Khi thủy phân 1 mol peptide X thu được 1 mol Gly, 1 mol Ala, 1 mol Val và 1 mol Lys thì phân tử X có chứa 4 liên kết peptide.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Đúng vì pH = 10 > pI của cả Val và Gly → tồn tại dạng anion → di chuyển về cực dương.\nb. Sai vì ở pH = 3 < pI(Ala), alanine tồn tại chủ yếu ở dạng cation CH₃CH(NH₃⁺)COOH.\nc. Sai vì lysine có 2 nhóm –NH₂ và 1 nhóm –COOH → tác dụng tối đa với 2 mol HCl (x = 2) và 1 mol NaOH (y = 1) → x + y = 3.\nd. Sai vì X là tetrapeptide nên chỉ có 3 liên kết peptide."
+  },
+  {
+    "id": "nap28-tf2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Phân tích nguyên tố hợp chất hữu cơ mạch hở E cho kết quả: 40,68% C; 5,08% H; 54,24% O; phổ MS cho phân tử khối của E bằng 118. Từ E thực hiện sơ đồ các phản ứng (đúng tỉ lệ mol):\n(1) E + 2NaOH →(t°) X + Y + Z\n(2) X + HCl → F + NaCl\n(3) Y + HCl → T + NaCl\nBiết X, Y, Z, F, T đều là hợp chất hữu cơ; Z là alcohol đơn chức; M(F) < M(T).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chất X và chất F đều có khả năng tham gia phản ứng tráng bạc.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Chất T là hợp chất đa chức.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Nhiệt độ sôi của Z thấp hơn nhiệt độ sôi của ethanol.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "T tác dụng với Na tối đa theo tỉ lệ 2 : 1.",
+        "ans": false
+      }
+    ],
+    "solution": "Tỉ lệ C : H : O = (40,68/12) : (5,08/1) : (54,24/16) = 2 : 3 : 2 → CTĐGN C₂H₃O₂; kết hợp M = 118 → CTPT là C₄H₆O₄.\nTừ sơ đồ suy ra E là HCOO–CH₂–COOCH₃ → X: HCOONa (F: HCOOH), Y: HO–CH₂–COONa (T: HO–CH₂–COOH), Z: CH₃OH.\na. Đúng vì HCOONa và HCOOH đều có nhóm –CHO.\nb. Sai vì T (HO–CH₂–COOH) là hợp chất tạp chức.\nc. Đúng vì nhiệt độ sôi của CH₃OH (65 °C) thấp hơn C₂H₅OH (78,3 °C).\nd. Sai vì 1 mol T tác dụng tối đa với 2 mol Na (tỉ lệ T : Na = 1 : 2, không phải 2 : 1)."
+  },
+  {
+    "id": "nap28-tf3",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Poly(butylene terephthalate) (PBT) là polymer kị nước được sử dụng rộng rãi nhờ đặc tính cơ học, nhiệt độ ổn định và khả năng chống mài mòn. Công thức cấu tạo của PBT như hình dưới:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "PBT hầu như không tan trong nước, có khả năng chống chịu tốt khi tiếp xúc với nhiệt trong thời gian dài.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Hai monomer dùng để điều chế PBT là p-HOOC–C₆H₄–COOH và HO–[CH₂]₄–OH.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "PBT thuộc loại polyester được điều chế từ phản ứng trùng ngưng các monomer tương ứng.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Khối lượng của một mẫu PBT là 26400 amu sẽ có khoảng 100 mắt xích.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Đúng.\nb. Đúng (terephthalic acid và butane-1,4-diol).\nc. Đúng.\nd. Sai vì khối lượng 1 mắt xích PBT (–O–(CH₂)₄–O–CO–C₆H₄–CO–, C₁₂H₁₂O₄) là 220 amu → số mắt xích = 26400 / 220 = 120 mắt xích.",
+    "image": "images/nap28_tf3.webp"
+  },
+  {
+    "id": "nap28-tf4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Salbutamol là hợp chất bị cấm trộn vào thức ăn chăn nuôi làm chất tạo nạc cho lợn. Công thức cấu tạo của salbutamol như hình dưới:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Công thức phân tử của salbutamol là C₁₃H₂₁NO₃.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Salbutamol là hợp chất hữu cơ đa chức.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Salbutamol có khả năng phản ứng với dung dịch Br₂ ở điều kiện thường.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Cho 0,1 mol salbutamol vào dung dịch chứa 0,2 mol HCl thu được dung dịch X. Cho dung dịch X tác dụng với dung dịch NaOH dư thu được dung dịch Y. Khối lượng muối thu được trong dung dịch Y là 37,8 gam.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Đúng (M = 239 g/mol).\nb. Sai vì phân tử chứa nhiều loại nhóm chức khác nhau (–OH alcohol, –OH phenol, –NH– amine) → hợp chất tạp chức.\nc. Đúng vì có vòng phenol phản ứng thế Br₂ ở điều kiện thường.\nd. Đúng: dung dịch Y chứa 0,2 mol NaCl (11,7 g) và 0,1 mol muối sodium phenolate C₁₃H₂₀NO₃Na (M = 261 → 26,1 g) → tổng khối lượng muối = 11,7 + 26,1 = 37,8 g.",
+    "image": "images/nap28_tf4.webp"
+  },
+  {
+    "id": "nap28-sa1",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cao su lưu hóa là loại cao su có cấu trúc đặc biệt, bền cơ học, chịu ma sát và đàn hồi tốt. Có bao nhiêu phát biểu đúng trong các phát biểu sau?\n(1) Cao su lưu hóa còn có tên gọi là cao su buna-S.\n(2) Bản chất của việc lưu hóa cao su là tạo ra cầu nối disulfide –S–S– giữa các mạch cao su.\n(3) Cao su lưu hóa có cấu trúc mạch phân nhánh.\n(4) Cao su lưu hóa bền hơn và chịu nhiệt tốt hơn cao su chưa lưu hóa.\n(5) Phản ứng tạo cao su lưu hóa thuộc loại phản ứng khâu mạch polymer.",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Các phát biểu đúng là (2), (4), (5) → 3 phát biểu đúng.\n(1) Sai vì cao su buna-S là cao su tổng hợp từ buta-1,3-diene và styrene; (3) Sai vì cao su lưu hóa có cấu trúc mạng không gian."
+  },
+  {
+    "id": "nap28-sa2",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cho dãy gồm các nguyên liệu: (1) ε-aminocaproic acid, (2) ω-aminoenantoic acid, (3) acrylonitrile, (4) caprolactam, (5) hexamethylenediamine và adipic acid. Số nguyên liệu được dùng để tiến hành phản ứng trùng ngưng tạo thành tơ là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Có 3 nguyên liệu tham gia phản ứng trùng ngưng tạo tơ: (1) tạo tơ capron, (2) tạo tơ enang, (5) tạo tơ nylon-6,6. Riêng (3) và (4) tạo tơ bằng phản ứng trùng hợp."
+  },
+  {
+    "id": "nap28-sa3",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Cho sơ đồ chuyển hóa: X (C₁₀H₁₆O₇N₂) →(+NaOH dư) Y →(+HCl dư) Z.\nBiết X là dipeptide của một α-amino acid T có cấu tạo không phân nhánh; mỗi mũi tên ứng với một phương trình hóa học. Tính phần trăm khối lượng của nguyên tố chlorine trong phân tử chất Z. (Làm tròn kết quả đến hàng phần mười).",
+    "answer": "19,3",
+    "tolerance": 0,
+    "unit": "%",
+    "solution": "X là dipeptide tạo bởi 2 gốc T: 2T - H₂O = C₁₀H₁₆O₇N₂ → T là C₅H₉O₄N (glutamic acid, mạch không nhánh).\nY là muối sodium glutamate NaOOC–(CH₂)₂–CH(NH₂)–COONa → Z là muối hydrochloride ClH₃N–CH(COOH)–(CH₂)₂–COOH (C₅H₁₀O₄NCl, M = 183,5 g/mol).\n→ %m(Cl) = (35,5 / 183,5) × 100% ≈ 19,3%."
+  },
+  {
+    "id": "nap28-sa4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "X là hợp chất quan trọng trong công nghiệp phẩm nhuộm và sản xuất polymer. Kết quả phân tích nguyên tố cho: 77,42% C; 7,53% H; còn lại là nitrogen. Phân tử khối của X được xác định trên phổ khối lượng tương ứng với peak có cường độ tương đối mạnh nhất (như hình dưới). Có tổng số bao nhiêu nguyên tử của các nguyên tố trong một phân tử X?",
+    "answer": "14",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Từ phổ MS, peak mạnh nhất có m/z = 93 → M(X) = 93.\n%N = 100 - 77,42 - 7,53 = 15,05%.\nSố nguyên tử: C = (93 × 0,7742) / 12 = 6; H = (93 × 0,0753) / 1 = 7; N = (93 × 0,1505) / 14 = 1.\n→ CTPT của X là C₆H₇N (aniline) → tổng số nguyên tử = 6 + 7 + 1 = 14.",
+    "image": "images/nap28_sa4.webp"
+  },
+  {
+    "id": "nap28-sa5",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Benzocain là chất gây tê cục bộ được tổng hợp từ toluidin (H₂N–C₆H₄–CH₃) qua sơ đồ 2 giai đoạn như hình dưới.\nĐể sản xuất một lô thuốc benzocain gồm 12500 lọ (mỗi lọ chứa 25 gam benzocain) thì cần dùng m kg toluidin. Biết hiệu suất mỗi quá trình là 75%. Giá trị của m là bao nhiêu? (Làm tròn kết quả đến hàng đơn vị).",
+    "answer": "360",
+    "tolerance": 0,
+    "unit": "kg",
+    "solution": "Khối lượng benzocain (H₂N–C₆H₄–COOC₂H₅, M = 165): m(benzocain) = 12500 × 25 g = 312,5 kg.\nHiệu suất chung của cả 2 giai đoạn: H = 75% × 75% = 56,25%.\nM(toluidin, H₂N–C₆H₄–CH₃) = 107.\n→ m(toluidin) = (312,5 / 165) / (0,75 × 0,75) × 107 = 360,27 ≈ 360 kg.\n(Lưu ý: Sách in nhầm đáp số 270 kg do chỉ chia cho hiệu suất 75% một lần thay vì hai giai đoạn.)",
+    "image": "images/nap28_sa5.webp"
+  },
+  {
+    "id": "nap28-sa6",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 28 – THPT Chuyên Nguyễn Tất Thành, Kon Tum Lần 1 (2024–2025)",
+    "stem": "Poly(vinyl chloride) (PVC) được điều chế trong công nghiệp theo sơ đồ:\nCH₄ →(1500 °C, (1)) C₂H₂ →(+HCl, (2)) C₂H₃Cl →(xt, t°, p, (3)) PVC\nTrung bình mỗi ống nước dài 4 m có khối lượng 1 kg. Từ 3,2 tấn methane, với hiệu suất các quá trình (1), (2), (3) lần lượt là 50%, 55%, 60% thì sản xuất được bao nhiêu ống nước PVC dài 4 m? (Làm tròn kết quả đến hàng đơn vị).",
+    "answer": "1031",
+    "tolerance": 0,
+    "unit": "ống",
+    "solution": "Sơ đồ tỉ lệ mol: 2CH₄ → C₂H₂ → C₂H₃Cl → (1/n)PVC.\nn(CH₄) = 3200 / 16 = 200 kmol.\n→ n(mắt xích PVC) = (200 / 2) × 50% × 55% × 60% = 16,5 kmol.\n→ m(PVC) = 16,5 × 62,5 = 1031,25 kg.\nSố ống nước PVC (1 kg/ống) = 1031 ống."
+  }
+]
