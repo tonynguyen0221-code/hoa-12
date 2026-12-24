@@ -168,6 +168,10 @@ def sanitize_text(txt, is_stem=False):
         seg = re.sub(r'(?<=[\s(/·\.])(cm|dm|mm|km|m)2\b', r'\1²', seg)
         seg = re.sub(r'(\d)\s*(cm|dm|mm|km|m)3\b', r'\1 \2³', seg)
         seg = re.sub(r'(\d)\s*(cm|dm|mm|km|m)2\b', r'\1 \2²', seg)
+        # Standard electrode potential Eo / E0 -> E° and generic ASCII ion charges (X+, Y2+, Z2+, T+, M+, Pt2+)
+        seg = re.sub(r'\bE[o0](?=\s*[\(=])', 'E°', seg)
+        seg = re.sub(r'\b([XYZTM]|Pt)(2\+|3\+|\+)(?=[\/\s,.;:)>\]])',
+                     lambda m: m.group(1) + {'2+': '²⁺', '3+': '³⁺', '+': '⁺'}[m.group(2)], seg)
         # Glued superscript ion + Vietnamese word (e.g. Ca²⁺được)
         seg = re.sub(r'([⁺⁻])([a-zàáảãạăắằẳẵặâấầẩẫậđèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵ]{2,})', r'\1 \2', seg)
         # Common OCR broken Vietnamese words
@@ -208,7 +212,7 @@ def audit_repo(repo_dir, target_files=None):
         'asciiChemReal', 'unitExpReal', 'sciNotReal', 'corrupt10_00', 'caretSup',
         'watermark', 'dapanTail', 'badStmtLabel', 'htmlWrappedPipeTable',
         'unbalancedHtml', 'ocrChartNoise', 'spacedWordMT', 'vnBroken',
-        'missingImg', 'invalidJson'
+        'missingImg', 'invalidJson', 'flatTable', 'asciiIonGeneric'
     ]}
     warnings = []  # Needs human review (e.g. mentions "bảng sau" without table/image)
 
@@ -237,6 +241,20 @@ def audit_repo(repo_dir, target_files=None):
             stem = q.get('stem', '')
             if re.search(r'<p[\s>]|<div[\s>]', stem, re.I) and re.search(r'\|\s*[^|]+\s*\|\s*[^|]+\s*\|', stem):
                 rules['htmlWrappedPipeTable'].append((rel, qid, 'stem', stem[:100]))
+
+            # Hard error: flattened table rows without pipe '|' or <table>
+            if '|' not in stem and '<table' not in stem and re.search(
+                r'(?:Cặp oxi h[oó]a\s*[–-]\s*khử.*Thế điện cực|Liên kết\s+O[–-]H.*Số sóng|Liên kết\s+H[–-]H.*Năng lượng liên kết)',
+                stem, re.S
+            ):
+                rules['flatTable'].append((rel, qid, 'stem', stem[:120]))
+
+            # Hard error: generic ASCII ions (X+, Y2+, Z2+, T+, M+, Pt2+) or Eo/E0 outside <sup> tags
+            no_sup_stem = re.sub(r'<sup>.*?</sup>', '', stem, flags=re.I)
+            plain_stem = strip_tags(no_sup_stem)
+            m_ion = re.search(r'\b([XYZTM]|Pt)(2\+|3\+|\+)(?=[\/\s,.;:)>\]])|\bE[o0](?=\s*[\(=])', plain_stem)
+            if m_ion:
+                rules['asciiIonGeneric'].append((rel, qid, 'stem', m_ion.group(0)))
 
             # Quarantine warning: mentions table but has no |, no <table>, no image
             if re.search(r'(?:trong bảng sau|theo bảng sau|bảng dưới đây)', stem, re.I) and '|' not in stem and '<table' not in stem and not img:
