@@ -1,0 +1,563 @@
+[
+  {
+    "id": "nap20-q01",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Nung một mẫu gang có khối lượng 10 gam trong khí O₂ dư thấy sinh ra 0,4958 L CO₂ (đkc). Thành phần phần trăm khối lượng carbon trong mẫu gang là bao nhiêu?",
+    "options": [
+      "A. 1,2.",
+      "B. 4,9.",
+      "C. 2,4.",
+      "D. 8,8."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "n(C) = n(CO₂) = 0,4958 / 24,79 = 0,02 mol.\nm(C) = 0,02 × 12 = 0,24 gam.\n%m(C) = (0,24 / 10) × 100% = 2,4%.\n→ Chọn C."
+  },
+  {
+    "id": "nap20-q02",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Xét phản ứng nhiệt phân NaHCO₃ thành Na₂CO₃ trong quá trình Solvay:\n2NaHCO₃(s) → Na₂CO₃(s) + CO₂(g) + H₂O(g)   ΔrH°₂₉₈ = +135,6 kJ\nNhiệt lượng cần cung cấp (kJ) để nhiệt phân 1 kg NaHCO₃ theo phản ứng trên là",
+    "options": [
+      "A. 1614,3.",
+      "B. 135,6.",
+      "C. 403,6.",
+      "D. 807,1."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "n(NaHCO₃) = 1000 / 84 mol.\nTheo phương trình, nhiệt phân 2 mol NaHCO₃ cần cung cấp 135,6 kJ.\n⇒ Nhiệt lượng cần cung cấp = (1000 / 84) × (135,6 / 2) ≈ 807,1 kJ.\n→ Chọn D."
+  },
+  {
+    "id": "nap20-q03",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Tiến hành thí nghiệm phản ứng màu biuret của lòng trắng trứng (protein) theo các bước sau đây:\nBước 1: Cho vào ống nghiệm 1 giọt dung dịch CuSO₄ 2% + 1 mL dung dịch NaOH 30%.\nBước 2: Lắc nhẹ, gạn lớp dung dịch để giữ kết tủa.\nBước 3: Thêm 4 mL dung dịch lòng trắng trứng vào ống nghiệm, lắc đều.\nCho các nhận định sau:\n(1) Cần lấy dư dung dịch NaOH để đảm bảo môi trường cho phản ứng tạo phức.\n(2) Có thể thay thế dung dịch lòng trắng trứng bằng dung dịch Gly–Ala.\n(3) Sau bước 3, kết tủa bị hòa tan và dung dịch có màu tím đặc trưng.\n(4) Sau bước 1, trong ống nghiệm xuất hiện kết tủa màu xanh.\nSố nhận định đúng là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "(1) Đúng: Phản ứng màu biuret cần môi trường kiềm dư.\n(2) Sai: Gly–Ala là dipeptide (chỉ có 1 liên kết peptide) nên không có phản ứng màu biuret.\n(3) Đúng: Protein hòa tan Cu(OH)₂ tạo phức chất màu tím đặc trưng.\n(4) Đúng: CuSO₄ + 2NaOH → Cu(OH)₂↓ (xanh lam) + Na₂SO₄.\n→ Có 3 nhận định đúng: (1), (3), (4). Chọn C."
+  },
+  {
+    "id": "nap20-q04",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Tên gọi hợp chất C₂H₅NHC₂H₅ là",
+    "options": [
+      "A. ethylmethylamine.",
+      "B. propylamine.",
+      "C. diethylamine.",
+      "D. dimethylamine."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "C₂H₅NHC₂H₅ là amine bậc 2 gồm 2 gốc ethyl liên kết với N → tên gọi là diethylamine.\n(Lưu ý: Sách gốc in nhầm ký hiệu C thành B ở phương án diethylamine; đã chuẩn hóa về phương án C.)\n→ Chọn C."
+  },
+  {
+    "id": "nap20-q05",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Kim loại X được sử dụng trong nhiệt kế, áp kế và một số thiết bị khác. Ở điều kiện thường, X là chất lỏng. Kim loại X là",
+    "options": [
+      "A. Pb.",
+      "B. Cr.",
+      "C. Hg.",
+      "D. W."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Thủy ngân (Hg) là kim loại duy nhất ở trạng thái lỏng ở điều kiện thường, được dùng trong nhiệt kế, áp kế.\n→ Chọn C."
+  },
+  {
+    "id": "nap20-q06",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Polyisoprene tạo nên cao su thiên nhiên có cấu trúc sau:\nMột đoạn mạch polyisoprene có phân tử khối là 544 000 amu chứa bao nhiêu mắt xích?",
+    "image": "images/nap20_q06.webp",
+    "options": [
+      "A. 8000.",
+      "B. 10074.",
+      "C. 4000.",
+      "D. 5440."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Mắt xích isoprene có công thức C₅H₈, phân tử khối M = 68 amu.\nSố mắt xích n = 544 000 / 68 = 8000.\n→ Chọn A."
+  },
+  {
+    "id": "nap20-q07",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Cho các polymer sau: PE, PVC, PPF, cao su buna, tơ olon, tơ nylon-6, tơ nylon-6,6, cao su buna-N. Có bao nhiêu polymer được điều chế từ phản ứng trùng ngưng?",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 4.",
+      "D. 3."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Các polymer điều chế bằng phản ứng trùng ngưng là: PPF (poly(phenol-formaldehyde)), tơ nylon-6 (từ ε-aminocaproic acid), tơ nylon-6,6 (từ hexamethylenediamine và adipic acid).\nCác polymer còn lại (PE, PVC, cao su buna, tơ olon, cao su buna-N) điều chế bằng phản ứng trùng hợp.\n→ Có 3 polymer. Chọn D."
+  },
+  {
+    "id": "nap20-q08",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Loại chất nào sau đây không thuộc loại chất béo?",
+    "options": [
+      "A. Dầu diesel.",
+      "B. Dầu thực vật.",
+      "C. Dầu cá.",
+      "D. Mỡ động vật."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Dầu diesel là hỗn hợp hydrocarbon, không phải chất béo (triglyceride).\n→ Chọn A."
+  },
+  {
+    "id": "nap20-q09",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Cho 4,5 gam một amine đơn chức X tác dụng với lượng dư dung dịch HCl thu được 8,15 gam muối. Số đồng phân của X là",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 1.",
+      "D. 3."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "m(HCl) = 8,15 − 4,5 = 3,65 gam ⇒ n(HCl) = 0,1 mol.\nVì X là amine đơn chức nên n(X) = n(HCl) = 0,1 mol ⇒ M(X) = 4,5 / 0,1 = 45 (C₂H₇N).\nC₂H₇N có 2 đồng phân cấu tạo: CH₃CH₂NH₂ và CH₃NHCH₃.\n→ Chọn B."
+  },
+  {
+    "id": "nap20-q10",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Nhúng thanh sắt vào dung dịch CuSO₄, sau một thời gian lấy thanh sắt ra rửa sạch, sấy khô thấy khối lượng tăng 1,2 gam. Khối lượng Cu (gam) đã bám vào thanh sắt là",
+    "options": [
+      "A. 9,6.",
+      "B. 1,2.",
+      "C. 8,4.",
+      "D. 4,8."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Fe + CuSO₄ → FeSO₄ + Cu.\nGọi n(Fe phản ứng) = n(Cu bám vào) = x mol.\nΔm(tăng) = 64x − 56x = 8x = 1,2 ⇒ x = 0,15 mol.\n⇒ m(Cu) = 0,15 × 64 = 9,6 gam.\n→ Chọn A."
+  },
+  {
+    "id": "nap20-q11",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Cho các polymer sau: Tinh bột, polystyrene, poly(vinyl chloride), nylon-6,6, cellulose, tơ visco. Có bao nhiêu polymer thuộc loại polymer tổng hợp?",
+    "options": [
+      "A. 1.",
+      "B. 3.",
+      "C. 2.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Các polymer tổng hợp là: polystyrene, poly(vinyl chloride), nylon-6,6 (3 polymer).\nTinh bột và cellulose là polymer thiên nhiên; tơ visco là polymer bán tổng hợp (nhân tạo).\n→ Chọn B."
+  },
+  {
+    "id": "nap20-q12",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Vàng (Au) tồn tại trong tự nhiên ở dạng đơn chất. Tuy nhiên, hàm lượng Au trong quặng hoặc trong đất thường rất thấp vì vậy rất khó tách Au bằng phương pháp cơ học. Trong công nghiệp, người ta tách vàng từ quặng theo sơ đồ sau:\nQuặng chứa vàng (Au) —(+O₂ + KCN + H₂O)→ K[Au(CN)₂](aq) —(+Zn dư)→ Au(s)\nPhương pháp điều chế kim loại nào đã được sử dụng trong quá trình sản xuất Au theo sơ đồ trên?",
+    "options": [
+      "A. Nhiệt luyện.",
+      "B. Điện phân.",
+      "C. Chiết.",
+      "D. Thủy luyện."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Quá trình hòa tan Au vào dung dịch KCN tạo phức tan rồi dùng kim loại hoạt động hơn (Zn) đẩy Au ra khỏi dung dịch là phương pháp thủy luyện.\n→ Chọn D."
+  },
+  {
+    "id": "nap20-q13",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Để phân biệt dung dịch glucose và dung dịch fructose, có thể sử dụng hóa chất nào sau đây?",
+    "options": [
+      "A. Kim loại Na.",
+      "B. Dung dịch bromine.",
+      "C. Thuốc thử Tollens, t°.",
+      "D. Cu(OH)₂."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Glucose làm mất màu dung dịch nước bromine, còn fructose không làm mất màu dung dịch nước bromine.\n→ Chọn B."
+  },
+  {
+    "id": "nap20-q14",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Methyl butanoate là một ester có mùi táo. Khi đun nóng hỗn hợp 17,6 gam butanoic acid và 4,8 gam methyl alcohol với xúc tác H₂SO₄ đặc, thu được m gam methyl butanoate. Biết hiệu suất phản ứng đạt 75%. Giá trị của m là",
+    "options": [
+      "A. 10,200.",
+      "B. 15,300.",
+      "C. 20,400.",
+      "D. 11,475."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "n(C₃H₇COOH) = 17,6 / 88 = 0,2 mol; n(CH₃OH) = 4,8 / 32 = 0,15 mol.\nHiệu suất tính theo CH₃OH: m(C₃H₇COOCH₃) = 0,15 × 102 × 75% = 11,475 gam.\n→ Chọn D."
+  },
+  {
+    "id": "nap20-q15",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Chất nào sau đây là thành phần chính của chất giặt rửa tổng hợp?",
+    "options": [
+      "A. C₃H₅(OH)₃.",
+      "B. CH₃[CH₂]₁₆COOK.",
+      "C. CH₃[CH₂]₁₁C₆H₄SO₃Na.",
+      "D. CH₃[CH₂]₁₄COONa."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "CH₃[CH₂]₁₁C₆H₄SO₃Na (sodium dodecylbenzenesulfonate) là thành phần chính của chất giặt rửa tổng hợp. Còn CH₃[CH₂]₁₆COOK và CH₃[CH₂]₁₄COONa là xà phòng.\n→ Chọn C."
+  },
+  {
+    "id": "nap20-q16",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Chất nào sau đây thuộc loại polysaccharide?",
+    "options": [
+      "A. Glucose.",
+      "B. Fructose.",
+      "C. Maltose.",
+      "D. Cellulose."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Cellulose thuộc loại polysaccharide.\n→ Chọn D."
+  },
+  {
+    "id": "nap20-q17",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Có 6 dung dịch riêng biệt: Fe(NO₃)₃, AgNO₃, CuSO₄, ZnCl₂, Na₂SO₄, MgSO₄. Nhúng vào mỗi dung dịch một thanh Fe. Có bao nhiêu trường hợp xảy ra ăn mòn hóa học?",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 1.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Thanh Fe phản ứng được với 3 dung dịch: Fe(NO₃)₃ (tạo Fe²⁺), AgNO₃ (tạo Fe²⁺ và Ag), CuSO₄ (tạo Fe²⁺ và Cu).\nTrong đó Fe(NO₃)₃ chỉ xảy ra ăn mòn hóa học; AgNO₃ và CuSO₄ xảy ra cả ăn mòn hóa học và ăn mòn điện hóa.\nCác dung dịch ZnCl₂, Na₂SO₄, MgSO₄ không phản ứng với Fe.\n→ Có 3 trường hợp xảy ra ăn mòn hóa học. Chọn B."
+  },
+  {
+    "id": "nap20-q18",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Trong các mẫu nước sau đây, nước cứng tạm thời là",
+    "options": [
+      "A. dung dịch CaCl₂.",
+      "B. dung dịch Ca(HCO₃)₂.",
+      "C. dung dịch MgSO₄.",
+      "D. dung dịch Mg(NO₃)₂."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Nước cứng tạm thời chứa các ion Ca²⁺, Mg²⁺ và anion HCO₃⁻ → dung dịch Ca(HCO₃)₂.\n→ Chọn B."
+  },
+  {
+    "id": "nap20-tf1",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Nhiệt độ nóng chảy, nhiệt độ sôi, độ tan trong nước của một số amine được thể hiện trong bảng dưới đây:\n\n| Amine | Nhiệt độ nóng chảy (°C) | Nhiệt độ sôi (°C) | Độ tan trong nước ở 25°C |\n|---|---|---|---|\n| CH₃NH₂ | −95 | −6 | Tan nhiều |\n| CH₃CH₂NH₂ | −81 | 17 | Tan nhiều |\n| C₆H₅NH₂ (aniline) | −6 | 184 | 3,7 |\n| CH₃NHCH₃ | −93 | 7 | Tan nhiều |\n| (CH₃)₃N | −117 | 3 | Tan nhiều |",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở điều kiện thường, aniline là chất lỏng, ít tan trong nước.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Methylamine, ethylamine, dimethylamine và trimethylamine là những chất khí.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Amine có nhiệt độ sôi cao hơn hydrocarbon có cùng số nguyên tử carbon hoặc có phân tử khối tương đương.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Tất cả các amine đều tan nhiều trong nước tương tự ammonia nhờ tạo được liên kết hydrogen với nước.",
+        "ans": false
+      }
+    ],
+    "solution": "a) Đúng: Aniline có nhiệt độ nóng chảy −6°C và nhiệt độ sôi 184°C nên ở điều kiện thường (~25°C) là chất lỏng; độ tan là 3,7 g/100 g nước (ít tan).\nb) Đúng: Cả 4 amine này đều có nhiệt độ sôi thấp hơn 25°C (−6°C, 17°C, 7°C, 3°C) nên đều là chất khí ở điều kiện thường.\nc) Đúng: Amine bậc 1, bậc 2 tạo liên kết hydrogen liên phân tử và phân tử phân cực hơn hydrocarbon tương ứng nên có nhiệt độ sôi cao hơn.\nd) Sai: Aniline (3,7 g/100 g nước) và các amine mạch dài ít tan hoặc không tan trong nước."
+  },
+  {
+    "id": "nap20-tf2",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Xét quá trình hoạt động của pin điện hóa Cu–Ag được thiết lập ở các điều kiện như hình vẽ.\nCó thế điện cực chuẩn của các cặp Cu²⁺/Cu và Ag⁺/Ag lần lượt là +0,340 V và +0,799 V.",
+    "image": "images/nap20_tf2.webp",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Điện cực Cu tăng khối lượng, điện cực Ag giảm khối lượng.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Giá trị sức điện động chuẩn của pin điện hóa trên là 0,459 V.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Ở anode xảy ra quá trình oxi hóa Cu, ở cathode xảy ra quá trình khử Ag⁺.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng hóa học xảy ra trong pin: Cu + 2Ag⁺ → Cu²⁺ + 2Ag.",
+        "ans": true
+      }
+    ],
+    "solution": "a) Sai: Vì E°(Cu²⁺/Cu) < E°(Ag⁺/Ag) nên Cu là anode bị oxi hóa (Cu → Cu²⁺ + 2e, giảm khối lượng), Ag là cathode có Ag⁺ bị khử (Ag⁺ + 1e → Ag bám vào, tăng khối lượng).\nb) Đúng: E°(pin) = E°(Ag⁺/Ag) − E°(Cu²⁺/Cu) = 0,799 − 0,340 = 0,459 V.\nc) Đúng: Anode là Cu (quá trình oxi hóa Cu), cathode là Ag (quá trình khử Ag⁺).\nd) Đúng: Phương trình tổng quát xảy ra trong pin là Cu + 2Ag⁺ → Cu²⁺ + 2Ag."
+  },
+  {
+    "id": "nap20-tf3",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Hòa tan 23,2 gam một mẫu quặng magnetite (chỉ chứa Fe₃O₄ và tạp chất trơ) bằng dung dịch sulfuric acid loãng dư (phản ứng 1). Lọc bỏ chất không tan, thêm nước cất vào dịch lọc, thu được 200 mL dung dịch X. Chuẩn độ 5 mL dung dịch X cần dùng đúng 17,5 mL dung dịch KMnO₄ 0,02 M (phản ứng 2).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phản ứng 2 được gọi là chuẩn độ acid – base.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Cho các chất sau: MgSO₄, NaOH, Cu, NaNO₃, Cl₂, BaCl₂. Số chất có phản ứng hóa học với dung dịch X là 5.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Phần trăm khối lượng Fe₃O₄ trong mẫu quặng magnetite là 70,0.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng 1 có sinh ra khí SO₂.",
+        "ans": false
+      }
+    ],
+    "solution": "a) Sai: Phản ứng 2 giữa Fe²⁺ và MnO₄⁻ trong môi trường H⁺ là chuẩn độ oxi hóa – khử.\nb) Đúng: Dung dịch X chứa Fe²⁺, Fe³⁺, SO₄²⁻ và H⁺ dư → có 5 chất phản ứng với X là: NaOH (trung hòa H⁺, kết tủa Fe²⁺/Fe³⁺), Cu (khử Fe³⁺), NaNO₃ (cùng H⁺ oxi hóa Fe²⁺), Cl₂ (oxi hóa Fe²⁺), BaCl₂ (tạo BaSO₄↓). Chỉ MgSO₄ không phản ứng.\nc) Đúng: n(KMnO₄) = 0,0175 × 0,02 = 0,00035 mol.\n5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.\n⇒ n(Fe²⁺ trong 5 mL X) = 5 × 0,00035 = 0,00175 mol.\n⇒ n(Fe²⁺ trong 200 mL X) = 0,00175 × (200 / 5) = 0,07 mol.\nFe₃O₄ + 4H₂SO₄ → FeSO₄ + Fe₂(SO₄)₃ + 4H₂O ⇒ n(Fe₃O₄) = n(Fe²⁺) = 0,07 mol.\n⇒ m(Fe₃O₄) = 0,07 × 232 = 16,24 gam ⇒ %m(Fe₃O₄) = (16,24 / 23,2) × 100% = 70,0%.\nd) Sai: H₂SO₄ loãng chỉ đóng vai trò acid, không có tính oxi hóa mạnh nên không sinh khí SO₂."
+  },
+  {
+    "id": "nap20-tf4",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Thực hiện thí nghiệm theo các bước:\nBước 1: Cho vào ống nghiệm (1) một nhúm bông vải nhỏ và khoảng 2 mL dung dịch H₂SO₄ 70%. Khuấy đều rồi đặt ống nghiệm vào cốc nước nóng, thỉnh thoảng dùng đũa thủy tinh khuấy nhẹ, cho đến khi thu được dung dịch đồng nhất.\nBước 2: Để nguội, lấy 1 mL dung dịch trong ống (1) cho vào ống nghiệm (2). Cho từ từ dung dịch NaOH vào ống nghiệm (2) đến khi môi trường có tính kiềm.\nBước 3: Cho tiếp 5 giọt dung dịch CuSO₄ 5%. Lắc đều.\nBước 4: Đun nhẹ dung dịch trong ống nghiệm.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nếu thay dung dịch H₂SO₄ 70% ở bước 1 bằng dung dịch gồm H₂SO₄ đặc và HNO₃ 70% thì hiện tượng ở các bước thí nghiệm không đổi.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Xuất hiện kết tủa xanh Cu(OH)₂ sau bước 3.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Ở bước 4, xảy ra phản ứng oxi hóa khử, thu được kết tủa đỏ gạch Cu₂O.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Mục đích thêm dung dịch NaOH để trung hòa hết acid dư và tạo môi trường kiềm.",
+        "ans": true
+      }
+    ],
+    "solution": "a) Sai: Hỗn hợp H₂SO₄ đặc và HNO₃ là tác nhân nitrate hóa cellulose tạo cellulose nitrate, không thủy phân tạo glucose.\nb) Đúng: Khi nhỏ CuSO₄ vào môi trường kiềm dư, ion Cu²⁺ phản ứng với OH⁻ tạo kết tủa xanh lam Cu(OH)₂ (sau đó lắc đều bị glucose hòa tan tạo phức màu xanh lam).\nc) Đúng: Khi đun nóng ở bước 4, glucose khử Cu²⁺ thành kết tủa đỏ gạch Cu₂O.\nd) Đúng: NaOH dùng để trung hòa lượng H₂SO₄ dư và tạo môi trường kiềm cho phản ứng tiếp theo."
+  },
+  {
+    "id": "nap20-sa1",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Bradykinin là một peptide được sản sinh từ huyết thanh trong máu, là chất làm giãn mạch mạnh và gây co cơ trơn, chất trung gian gây ra tình trạng viêm.\nXác định giá trị a,b. Biết trong bradykinin có a đơn vị amino acid và b liên kết peptide.",
+    "image": "images/nap20_sa1.webp",
+    "answer": "9,8",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Đếm các mắt xích α-amino acid (ứng với nguyên tử Cα nằm giữa nhóm −NH− và −CO− trong mạch chính) của bradykinin (Arg–Pro–Pro–Gly–Phe–Ser–Pro–Phe–Arg):\n- Số đơn vị amino acid: a = 9.\n- Số liên kết peptide: b = a − 1 = 9 − 1 = 8.\n→ Đáp số: 9,8."
+  },
+  {
+    "id": "nap20-sa2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Độ tan trong nước của glucose ở 25°C là 91 và ở 50°C là 244. Khối lượng glucose kết tinh thu được khi làm lạnh 172 g dung dịch glucose bão hòa ở 50°C xuống 25°C là bao nhiêu? Giả thiết khi làm lạnh, sự bay hơi nước xảy ra không đáng kể.",
+    "answer": "76,5",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Ở 50°C, 344 g dung dịch bão hòa gồm 244 g glucose và 100 g H₂O.\n⇒ Trong 172 g dung dịch bão hòa ở 50°C có 122 g glucose và 50 g H₂O.\nỞ 25°C, 50 g H₂O hòa tan tối đa: 50 × 91 / 100 = 45,5 g glucose.\n⇒ m(glucose kết tinh) = 122 − 45,5 = 76,5 g.\n→ Đáp số: 76,5."
+  },
+  {
+    "id": "nap20-sa3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Để sản xuất m tấn xà phòng (có chứa 75% muối sodium của acid béo, còn lại là chất độn), người ta xà phòng hóa hoàn toàn 1 tấn chất béo trung tính bằng dung dịch chứa 150 kg NaOH vừa đủ. Xác định giá trị m.",
+    "answer": "1,38",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "n(NaOH) = 150 / 40 = 3,75 kmol ⇒ n(glycerol) = 1,25 kmol ⇒ m(glycerol) = 1,25 × 92 = 115 kg.\nBảo toàn khối lượng: 1000 + 150 = m(muối) + 115 ⇒ m(muối) = 1035 kg.\n⇒ m(xà phòng) = 1035 / 0,75 = 1380 kg = 1,38 tấn.\n→ Đáp số: 1,38."
+  },
+  {
+    "id": "nap20-sa4",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Phức chất [CoCl₆]³⁻ thường tan tốt trong nước. Điện tích của nguyên tử trung tâm trong phức chất là +a. Giá trị của a là bao nhiêu?",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Gọi điện tích của nguyên tử trung tâm Co là +a. Mỗi phối tử Cl⁻ có điện tích −1.\nTa có: (+a) + 6 × (−1) = −3 ⇒ a = 3.\n→ Đáp số: 3."
+  },
+  {
+    "id": "nap20-sa5",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Xét quá trình sản xuất nhôm được thực hiện theo phương pháp điện phân Al₂O₃ nóng chảy với điện cực than chì (C). Ở cathode thu được kim loại nhôm, ở anode thu được hỗn hợp khí CO và CO₂ theo tỉ lệ thể tích 1:1. Tính khối lượng điện cực than chì (kg) bị tiêu hao do phản ứng oxi hóa để sản xuất được 1 tấn kim loại nhôm bằng phương pháp này? (Làm tròn kết quả đến hàng đơn vị)",
+    "answer": "444",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "n(Al) = 1000 / 27 kmol.\nTại cathode: Al³⁺ + 3e → Al ⇒ n(e trao đổi) = 3 × (1000 / 27) = 1000 / 9 kmol.\nTại anode: đặt n(CO) = n(CO₂) = x kmol.\nC → C⁺² (trong CO) + 2e; C → C⁺⁴ (trong CO₂) + 4e.\nBảo toàn electron: 2x + 4x = 6x = 1000 / 9 ⇒ x = 500 / 27 kmol.\nTổng số mol C bị tiêu hao: n(C) = x + x = 2x = 1000 / 27 kmol.\n⇒ m(C) = (1000 / 27) × 12 ≈ 444,4 kg ≈ 444 kg.\n→ Đáp số: 444."
+  },
+  {
+    "id": "nap20-sa6",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 20: Đề thi thử Lần 1 – THPT Chuyên Vị Thanh, Hậu Giang (2024–2025)",
+    "stem": "Cu có số hiệu nguyên tử là 29. Nguyên tử Cu có bao nhiêu electron thuộc phân lớp d?",
+    "answer": "10",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Cấu hình electron của nguyên tử Cu (Z = 29): 1s²2s²2p⁶3s²3p⁶3d¹⁰4s¹.\nVậy nguyên tử Cu có 10 electron thuộc phân lớp 3d.\n→ Đáp số: 10."
+  }
+]

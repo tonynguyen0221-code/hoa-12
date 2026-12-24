@@ -1,0 +1,564 @@
+[
+  {
+    "id": "nap16-q01",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Tiến hành thí nghiệm sau với glucose, các bước tiến hành thí nghiệm được ghi ở cột \"chữ\" và hiện tượng thu được được ghi ở cột \"số\":\n| Bước tiến hành | Hiện tượng |\n| --- | --- |\n| (a) Cho vào ống nghiệm 5 giọt dung dịch CuSO₄ 5%, sau đó thêm 1 mL dung dịch NaOH 10%. | (1) Xuất hiện kết tủa màu đỏ gạch. |\n| (b) Tiếp tục cho vào ống nghiệm sau bước (a) 1 mL dung dịch glucose 10%, lắc nhẹ ống nghiệm. | (2) Xuất hiện kết tủa màu xanh lam. |\n| (c) Đun hỗn hợp thu được sau bước (b) trên đèn cồn. | (3) Kết tủa tan hoàn toàn thành dung dịch màu xanh lam thẫm. |\nSự kết hợp đúng giữa bước tiến hành thí nghiệm và hiện tượng quan sát được là",
+    "options": [
+      "A. (a) – (2); (b) – (1); (c) – (3).",
+      "B. (a) – (1); (b) – (2); (c) – (3).",
+      "C. (a) – (3); (b) – (1); (c) – (2).",
+      "D. (a) – (2); (b) – (3); (c) – (1)."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "(a) CuSO₄ + NaOH → kết tủa Cu(OH)₂ màu xanh lam (2).\n(b) Glucose hòa tan Cu(OH)₂ tạo dung dịch phức đồng màu xanh lam thẫm (3).\n(c) Đun nóng tạo kết tủa Cu₂O màu đỏ gạch (1).\nVậy ghép đúng là (a) – (2); (b) – (3); (c) – (1). Chọn D."
+  },
+  {
+    "id": "nap16-q02",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Trong quá trình sản xuất bia bằng phương pháp lên men sinh học, dưới tác dụng của enzyme sẽ xảy ra quá trình chuyển hóa: X → maltose → Y. Hợp chất X, Y tương ứng là",
+    "options": [
+      "A. tinh bột và glucose.",
+      "B. cellulose và glucose.",
+      "C. tinh bột và fructose.",
+      "D. cellulose và fructose."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Tinh bột (X) bị thủy phân nhờ enzyme thành maltose, sau đó maltose thủy phân tiếp tạo glucose (Y). Chọn A."
+  },
+  {
+    "id": "nap16-q03",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Một người đến bệnh viện xét nghiệm máu để kiểm tra mình có bị bệnh tiểu đường không, sau khi xét nghiệm, kết quả được bệnh viện trả lời như bảng bên dưới.\n1. Xét nghiệm hóa sinh máu\n| STT | Xét nghiệm | Giá trị tham chiếu | Kết quả | Đơn vị | Máy/QTKT |\n| --- | --- | --- | --- | --- | --- |\n| 1 | Định lượng Glucose | 3,9 – 6,4 | 7,39 | mmol/L | 01/XN-QTXNHS.01 |\n| 2 | Định lượng Fructosamine | 205 – 285 | 280 | μmol/L | AU5800/QTKT.25 |\nNgười bệnh có lượng đường trong máu vượt ngưỡng tối đa cho phép (theo giá trị tham chiếu) là bao nhiêu phần trăm?",
+    "options": [
+      "A. 13,40%.",
+      "B. 89,49%.",
+      "C. 15,47%.",
+      "D. 1,15%."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Ngưỡng tối đa cho phép của Glucose là 6,4 mmol/L; kết quả của người bệnh là 7,39 mmol/L.\nPhần trăm vượt ngưỡng = (7,39 − 6,4) / 6,4 × 100% ≈ 15,47%. Chọn C."
+  },
+  {
+    "id": "nap16-q04",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Một nhóm học sinh đã thực hiện bốn thí nghiệm và ghi lại kết quả trong bài tường trình nộp cho giáo viên như sau:\n– Thí nghiệm 1: Nhỏ 2 mL dung dịch lòng trắng trứng vào ống nghiệm đựng 1 mL dung dịch CuSO₄ sau một thời gian thu được dung dịch có màu tím.\n– Thí nghiệm 2: Nhỏ từ từ đến dư dung dịch methylamine vào ống nghiệm đựng dung dịch CuSO₄ thấy xuất hiện kết tủa sau đó kết tủa tan hoàn toàn tạo thành dung dịch màu xanh thẫm.\n– Thí nghiệm 3: Nhỏ nước bromine vào ống nghiệm chứa dung dịch aniline, thấy có kết tủa màu trắng xuất hiện.\n– Thí nghiệm 4: Nhỏ 1 giọt dung dịch methylamine lên mẫu giấy quỳ tím thì giấy quỳ chuyển sang màu xanh.\nNhóm học sinh đã thực hiện không đúng nhưng ghi khống kết quả ở thí nghiệm nào?",
+    "options": [
+      "A. Thí nghiệm 1.",
+      "B. Thí nghiệm 2.",
+      "C. Thí nghiệm 3.",
+      "D. Thí nghiệm 4."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Ở thí nghiệm 1, để có phản ứng màu biuret (tạo dung dịch màu tím) phải cho lòng trắng trứng tác dụng với Cu(OH)₂ trong môi trường kiềm (CuSO₄ + NaOH dư), không thể chỉ dùng dung dịch CuSO₄. Chọn A."
+  },
+  {
+    "id": "nap16-q05",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Dung dịch chất nào sau đây làm quỳ tím chuyển sang màu xanh, đồng thời có thể phản ứng được với cả dung dịch HCl và dung dịch NaOH?",
+    "options": [
+      "A. Glycine.",
+      "B. Valine.",
+      "C. Lysine.",
+      "D. Aniline."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Lysine có 2 nhóm –NH₂ và 1 nhóm –COOH nên vừa có tính lưỡng tính (tác dụng với HCl và NaOH), vừa làm quỳ tím chuyển sang màu xanh. Chọn C."
+  },
+  {
+    "id": "nap16-q06",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Chất nào sau đây không có khả năng phản ứng với thuốc thử Tollens tạo kết tủa bạc (hiện tượng tráng gương)?",
+    "options": [
+      "A. Glucose.",
+      "B. Saccharose.",
+      "C. Fructose.",
+      "D. Maltose."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Saccharose không có nhóm –OH hemiacetal tự do nên không mở vòng được và không có phản ứng tráng gương với thuốc thử Tollens. Chọn B."
+  },
+  {
+    "id": "nap16-q07",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Chất béo dạng rắn dễ dàng lưu trữ và vận chuyển hơn so với chất béo dạng lỏng, được sử dụng nhiều để sản xuất xà phòng và bơ nhân tạo. Phản ứng nào sau đây có thể chuyển hóa chất béo lỏng thành chất béo rắn?",
+    "options": [
+      "A. Thủy phân trong môi trường acid.",
+      "B. Hydrogen hóa với xúc tác thích hợp.",
+      "C. Thủy phân trong môi trường kiềm.",
+      "D. Đông lạnh để hóa rắn chất béo lỏng."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Hydrogen hóa (cộng H₂ vào liên kết đôi C=C với xúc tác Ni, t°) chuyển chất béo lỏng (không no) thành chất béo rắn (no). Chọn B."
+  },
+  {
+    "id": "nap16-q08",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Đun nóng hỗn hợp gồm tristearin với dung dịch NaOH dư để thực hiện phản ứng xà phòng hóa. Kết luận nào sau đây không đúng?",
+    "options": [
+      "A. Thí nghiệm trên cần đun sôi nhẹ liên tục và thêm nước để tránh hỗn hợp bị khô.",
+      "B. Có thể thay tristearin bằng mỡ lợn hoặc dầu dừa cũng thu được xà phòng.",
+      "C. Sản phẩm của phản ứng trên là CH₃COONa và C₃H₅(OH)₃.",
+      "D. Chất có tác dụng giặt rửa trong phản ứng trên là sodium stearate."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Xà phòng hóa tristearin (C₁₇H₃₅COO)₃C₃H₅ bằng NaOH thu được C₁₇H₃₅COONa (sodium stearate) và C₃H₅(OH)₃, không phải CH₃COONa. Chọn C."
+  },
+  {
+    "id": "nap16-q09",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Cho một ít tinh bột vào ống nghiệm, thêm 4 mL nước cất rồi đun nhẹ trên đèn cồn đến khi thu được dung dịch trong suốt. Để nguội rồi thêm 1 giọt dung dịch iodine, màu của dung dịch chuyển thành",
+    "options": [
+      "A. xanh tím.",
+      "B. đỏ gạch.",
+      "C. vàng.",
+      "D. xanh lam."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Hồ tinh bột tác dụng với dung dịch iodine ở nhiệt độ thường tạo hợp chất có màu xanh tím đặc trưng. Chọn A."
+  },
+  {
+    "id": "nap16-q10",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Bột ngọt hay mì chính có thành phần chính là muối monosodium glutamate, được tạo ra bằng quá trình lên men phức tạp, sau đó cho thêm NaOH vào dung dịch glutamic acid (C₅H₉NO₄) ở pH thích hợp. Phân tử khối của monosodium glutamate là",
+    "options": [
+      "A. 170.",
+      "B. 191.",
+      "C. 169.",
+      "D. 192."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Monosodium glutamate có CTPT C₅H₈NO₄Na → M = 147 − 1 + 23 = 169. Chọn C."
+  },
+  {
+    "id": "nap16-q11",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "image": "images/nap16_q11.webp",
+    "stem": "Công thức cấu tạo nào sau đây đúng với glucose dạng mạch hở?",
+    "options": [
+      "A. Hình A.",
+      "B. Hình B.",
+      "C. Hình C.",
+      "D. Hình D."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Trong công thức chiếu Fischer của D-glucose dạng mạch hở, vị trí nhóm –OH tại các nguyên tử carbon C2, C3, C4, C5 lần lượt nằm ở bên: phải – trái – phải – phải, tương ứng với Hình C. Chọn C."
+  },
+  {
+    "id": "nap16-q12",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Công thức cấu tạo của glycine là",
+    "options": [
+      "A. H₂N–CH₂–COOH.",
+      "B. H₂N–[CH₂]₄–CH(NH₂)COOH.",
+      "C. H₂N–CH(CH₃)–COOH.",
+      "D. NH₂–COOH."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Glycine là amino acid đơn giản nhất: H₂N–CH₂–COOH. Chọn A."
+  },
+  {
+    "id": "nap16-q13",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Chất nào sau đây là ester?",
+    "options": [
+      "A. CH₃COOH.",
+      "B. CH₃COONH₄.",
+      "C. HCOOC₂H₅.",
+      "D. HOCH₂CHO."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "HCOOC₂H₅ (ethyl formate) là ester. Chọn C."
+  },
+  {
+    "id": "nap16-q14",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Peptide nào sau đây có khả năng hòa tan Cu(OH)₂ trong môi trường kiềm tạo phức chất màu tím?",
+    "options": [
+      "A. Gly – Ala.",
+      "B. Gly – Gly.",
+      "C. Gly – Gly – Gly.",
+      "D. Ala – Val."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Peptide từ tripeptide trở lên (có từ 2 liên kết peptide trở lên) mới có phản ứng màu biuret với Cu(OH)₂ trong môi trường kiềm tạo phức chất màu tím → Gly–Gly–Gly. Chọn C."
+  },
+  {
+    "id": "nap16-q15",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Với công thức phân tử C₄H₈O₂, có bao nhiêu đồng phân cấu tạo chỉ phản ứng với dung dịch NaOH mà không phản ứng với kim loại Na?",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 5.",
+      "D. 4."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Chỉ phản ứng với NaOH mà không phản ứng với Na → là ester đơn chức C₄H₈O₂. Có 4 đồng phân cấu tạo: HCOOCH₂CH₂CH₃, HCOOCH(CH₃)₂, CH₃COOC₂H₅, C₂H₅COOCH₃. Chọn D."
+  },
+  {
+    "id": "nap16-q16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Phát biểu nào sau đây về tính chất vật lý và ứng dụng của ester – chất béo là đúng?",
+    "options": [
+      "A. Xà phòng sản xuất từ chất béo và chất giặt rửa tổng hợp từ dầu mỏ có nguồn gốc khác nhau nhưng thành phần hóa học giống nhau, đều là các muối của acid béo.",
+      "B. Một số ester có phân tử khối nhỏ có thể tan một phần trong nước nhưng chất béo hầu như không tan trong nước.",
+      "C. Dầu thực vật thường chứa chất béo với các gốc acid béo không no, tốt cho sức khỏe và dễ bảo quản hơn mỡ động vật.",
+      "D. Dầu thực vật đã qua sử dụng thường bị oxi hóa một phần bởi oxygen không khí, nhờ đó khi vào cơ thể sẽ dễ bị oxi hóa hơn, tốt hơn cho sức khỏe."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Một số ester có phân tử khối nhỏ (như methyl formate, ethyl acetate) tan một phần trong nước, còn chất béo có gốc hydrocarbon lớn nên hầu như không tan trong nước (B đúng). Chất giặt rửa tổng hợp không phải muối của acid béo (A sai); dầu thực vật khó bảo quản hơn mỡ động vật vì dễ bị oxi hóa ở nối đôi C=C (C sai); dầu đã qua sử dụng bị oxi hóa tạo chất có hại cho sức khỏe (D sai). Chọn B."
+  },
+  {
+    "id": "nap16-q17",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Glucose và fructose đều là những chất rắn, kết tinh dạng tinh thể không màu, có vị ngọt, tan nhiều trong nước và tạo thành dung dịch không màu. Có thể dùng dung dịch nào sau đây để phân biệt dung dịch glucose và fructose?",
+    "options": [
+      "A. Dung dịch NaOH.",
+      "B. Dung dịch bromine.",
+      "C. Dung dịch CuSO₄ và dung dịch NaOH.",
+      "D. Thuốc thử Tollens."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Glucose làm mất màu dung dịch nước bromine, còn fructose không làm mất màu nước bromine. Chọn B."
+  },
+  {
+    "id": "nap16-q18",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Kết quả phân tích nguyên tố và phổ khối của peptide X cho biết X là một dipeptide, có phân tử khối bằng 146. Thủy phân hoàn toàn X được hai amino acid Y và Z đều không dịch chuyển trong điện trường ở pH = 6. Có bao nhiêu đồng phân cấu tạo thỏa mãn tính chất và kết quả phân tích trên của X?",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Y, Z không dịch chuyển ở pH = 6 → là các α-amino acid trung tính (1 nhóm –NH₂, 1 nhóm –COOH). M(Y) + M(Z) = 146 + 18 = 164 → chỉ có cặp Gly (75) và Ala (89) thỏa mãn (75 + 89 = 164). Hai đồng phân cấu tạo dipeptide là Gly–Ala và Ala–Gly. Chọn B."
+  },
+  {
+    "id": "nap16-tf1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Đun cách thủy (nhiệt độ khoảng 70 °C) hỗn hợp ethyl alcohol, acetic acid và sulfuric acid đậm đặc trong điều kiện thích hợp để tổng hợp ester theo phản ứng:\nCH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O\nSau một thời gian phản ứng thu được hỗn hợp X. Cho thông tin một số tính chất vật lí của các chất trong bảng sau:\n| Chất | Nhiệt độ sôi (°C) | Khối lượng riêng (g/mL) | Độ tan (g/100 g nước) |\n| --- | --- | --- | --- |\n| C₂H₅OH | 78 | 0,79 | Vô hạn |\n| CH₃COOH | 118 | 1,05 | Vô hạn |\n| CH₃COOC₂H₅ | 77,1 | 0,90 | 8,3 |\n| H₂O | 100 | 1,00 | — |\n| H₂SO₄ | 337 | 1,84 | Vô hạn |\nCho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau:\n| Liên kết | O–H (alcohol) | O–H (carboxylic acid) | C=O (ester, carboxylic acid) |\n| --- | --- | --- | --- |\n| Số sóng (cm⁻¹) | 3650 – 3200 | 3300 – 2500 | 1780 – 1650 |",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Hỗn hợp X tách thành 2 lớp, ethyl acetate nổi phía trên và có thể tách khỏi X bằng phương pháp chiết.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Có thể đun sôi hỗn hợp trong thời gian dài để phản ứng xảy ra hoàn toàn.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Phân tử H₂O của sản phẩm được tạo thành từ nhóm –OH của ethyl alcohol và nguyên tử H trong nhóm COOH của acetic acid.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Có thể nhận biết sự tạo thành của ester trong sản phẩm bằng phổ hồng ngoại (IR) vì chỉ có số sóng hấp thụ ở 1780 – 1650 cm⁻¹ mà không có số sóng hấp thụ nào trong khoảng 3650 – 3200 cm⁻¹ hoặc 3300 – 2500 cm⁻¹.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Đúng. Ethyl acetate ít tan trong nước và có khối lượng riêng nhỏ hơn nước nên nổi lên trên, tách được bằng phương pháp chiết.\nb. Sai. Phản ứng ester hóa là phản ứng thuận nghịch nên không xảy ra hoàn toàn; hơn nữa đun sôi mạnh làm bay hơi ethanol và ester.\nc. Sai. Phân tử H₂O tạo thành từ nhóm –OH của acetic acid và nguyên tử H trong nhóm –OH của ethyl alcohol.\nd. Đúng. Ester tinh khiết tách ra chỉ có peak hấp thụ đặc trưng của nhóm C=O ở vùng 1780 – 1650 cm⁻¹, không còn peak O–H của alcohol (3650 – 3200 cm⁻¹) hay acid (3300 – 2500 cm⁻¹)."
+  },
+  {
+    "id": "nap16-tf2",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "image": "images/nap16_tf2.webp",
+    "stem": "Bradykinin là một peptide tham gia vào quá trình điều hòa huyết áp, gồm một chuỗi 9 đơn vị amino acid hợp thành theo trình tự sau: Arg – Pro – Pro – Gly – Phe – Ser – Pro – Phe – Arg. Cấu trúc hóa học của bradykinin được cho trong hình trên.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Bradykinin có khả năng phản ứng màu biuret với Cu(OH)₂ trong môi trường kiềm.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Thủy phân hoàn toàn bradykinin với xúc tác phù hợp thu được hỗn hợp chứa 9 loại amino acid khác nhau.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Các phân tử Glycine (Gly), Phenylalanine (Phe) là α-amino acid, các phân tử còn lại không phải là α-amino acid.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Thủy phân không hoàn toàn bradykinin thu được tối đa 6 tripeptide có chứa Pro.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Đúng. Bradykinin là nonapeptide (8 liên kết peptide) nên có phản ứng màu biuret.\nb. Sai. Thủy phân hoàn toàn bradykinin chỉ thu được 5 loại amino acid khác nhau: Arg, Pro, Gly, Phe, Ser.\nc. Sai. Tất cả 5 loại amino acid cấu tạo nên bradykinin đều là α-amino acid.\nd. Đúng. Các tripeptide có chứa Pro thu được tối đa là 6 chất: Arg–Pro–Pro, Pro–Pro–Gly, Pro–Gly–Phe, Phe–Ser–Pro, Ser–Pro–Phe, Pro–Phe–Arg."
+  },
+  {
+    "id": "nap16-tf3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "image": "images/nap16_tf3.webp",
+    "stem": "Amylase là một loại enzyme tiêu hóa chủ yếu được tiết ra bởi tuyến tụy và tuyến nước bọt có tác dụng xúc tác cho phản ứng thủy phân tinh bột thành đường. Giống như các enzyme khác, hoạt tính xúc tác của amylase phụ thuộc nhiều vào các yếu tố như pH, nhiệt độ,...\nĐể khảo sát sự phụ thuộc của hoạt tính xúc tác của enzyme amylase vào pH, người ta thực hiện 5 thí nghiệm ở nhiệt độ không đổi trong các môi trường pH khác nhau như sau:\n– Bước 1: Chuẩn bị 5 ống nghiệm chứa sẵn 5,0 mL các dung dịch đệm (có vai trò giữ ổn định pH) có pH tương ứng 5, 6, 7, 8, 9. Sau đó thêm 2,0 mL dung dịch chứa enzyme amylase vào mỗi ống nghiệm.\n– Bước 2: Thêm vào mỗi ống nghiệm 2,0 mL dung dịch hồ tinh bột cùng nồng độ, lắc đều.\n– Bước 3: Sau mỗi 20 giây, lấy 1 – 2 giọt dung dịch trong mỗi ống nghiệm cho vào đĩa sứ chứa sẵn dung dịch iodine. Quan sát màu của dung dịch iodine để xác định thời gian tinh bột đã thủy phân hoàn toàn.\nKết quả thí nghiệm được ghi nhận trong đồ thị trên.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Hầu hết enzyme có vai trò xúc tác sinh học cho các phản ứng sinh hóa trong cơ thể là các protein.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Enzyme amylase cũng có hoạt tính xúc tác đối với phản ứng thủy phân protein tương tự như thủy phân tinh bột.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Sản phẩm thủy phân hoàn toàn của tinh bột là hỗn hợp glucose và fructose.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Trong khoảng pH được tiến hành, hoạt tính xúc tác của enzyme amylase cao nhất tại pH = 9.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Đúng.\nb. Sai. Enzyme có tính chọn lọc rất cao: amylase chỉ xúc tác thủy phân tinh bột, không xúc tác thủy phân protein.\nc. Sai. Thủy phân hoàn toàn tinh bột chỉ thu được glucose.\nd. Sai. Theo đồ thị, thời gian thủy phân hoàn toàn ngắn nhất là tại pH = 7 (60 giây), nên hoạt tính xúc tác của enzyme amylase cao nhất tại pH = 7."
+  },
+  {
+    "id": "nap16-tf4",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "image": "images/nap16_tf4.webp",
+    "stem": "Cho phân tử disaccharide X như trong hình trên.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nhóm –OH số (1) được gọi là nhóm –OH hemiketal.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Cho dung dịch X vào hỗn hợp Cu(OH)₂ trong NaOH dư sẽ thu được dung dịch màu xanh lam.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Thủy phân hoàn toàn X chỉ thu được glucose.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Đun nóng dung dịch X với thuốc thử Tollens thấy có hiện tượng phản ứng tráng gương, chứng tỏ trong dung dịch, các phân tử X chủ yếu tồn tại dạng mạch hở.",
+        "ans": false
+      }
+    ],
+    "solution": "X là maltose.\na. Sai. Nhóm –OH số (1) gắn trên C1 của gốc glucose là nhóm –OH hemiacetal, không phải nhóm –OH hemiketal.\nb. Đúng. X có nhiều nhóm –OH liền kề nên hòa tan Cu(OH)₂ tạo dung dịch màu xanh lam.\nc. Đúng. Maltose tạo bởi hai đơn vị glucose nên thủy phân hoàn toàn chỉ thu được glucose.\nd. Sai. Trong dung dịch, maltose tồn tại chủ yếu ở dạng mạch vòng (chỉ một phần nhỏ mở vòng thành dạng aldehyde để tham gia phản ứng tráng gương)."
+  },
+  {
+    "id": "nap16-sa1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Cho các ester sau: CH₃COOCH=CH₂; CH₂=CHCOOCH₃; C₆H₅COOCH₃; CH₃COOC₆H₅. Có bao nhiêu chất khi thủy phân hoàn toàn trong dung dịch NaOH thu được sản phẩm chính là muối và alcohol?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "– CH₃COOCH=CH₂ + NaOH → CH₃COONa + CH₃CHO (aldehyde).\n– CH₂=CHCOOCH₃ + NaOH → CH₂=CHCOONa + CH₃OH (muối + alcohol).\n– C₆H₅COOCH₃ + NaOH → C₆H₅COONa + CH₃OH (muối + alcohol).\n– CH₃COOC₆H₅ + 2NaOH → CH₃COONa + C₆H₅ONa + H₂O (2 muối).\nVậy có 2 chất."
+  },
+  {
+    "id": "nap16-sa2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Cần bao nhiêu mol H₂ (với xúc tác thích hợp) để khử hoàn toàn 1 mol chất béo có công thức C₅₅H₉₈O₆ thành chất béo no?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "mol",
+    "solution": "Độ bất bão hòa k = (2×55 + 2 − 98) / 2 = 7.\nTrong đó có 3 liên kết π trong 3 nhóm –COO–, còn lại 7 − 3 = 4 liên kết π(C=C) ở gốc hydrocarbon → cần 4 mol H₂."
+  },
+  {
+    "id": "nap16-sa3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Saccharose là một disaccharide phổ biến trong tự nhiên. Phân tử saccharose được tạo thành từ sự liên kết của một đơn vị α-glucose và một đơn vị β-fructose qua liên kết α-1,2-glycoside. Mỗi phân tử saccharose có chứa bao nhiêu nhóm –OH?",
+    "answer": "8",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Mỗi phân tử saccharose gồm 1 đơn vị α-glucose (còn 4 nhóm –OH) và 1 đơn vị β-fructose (còn 4 nhóm –OH) → tổng cộng có 8 nhóm –OH."
+  },
+  {
+    "id": "nap16-sa4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Ở 25 °C, độ tan của glycine trong nước là 24,99 g/100 mL nước. Nồng độ phần trăm của dung dịch glycine bão hòa ở 25 °C là bao nhiêu? (Kết quả làm tròn đến hàng đơn vị và không ghi %, ví dụ: 42,05% chỉ ghi 42)",
+    "answer": "20",
+    "tolerance": 0,
+    "unit": "%",
+    "solution": "C% = [24,99 / (100 + 24,99)] × 100% ≈ 20%."
+  },
+  {
+    "id": "nap16-sa5",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Cellulose trinitrate cháy nhanh, không khói, được sử dụng để làm thuốc súng. Trong phòng thí nghiệm cellulose trinitrate được điều chế bằng cách đun nóng hỗn hợp cellulose với HNO₃ đậm đặc và H₂SO₄ đậm đặc. Phân tử khối của một mắt xích cellulose trinitrate bằng bao nhiêu?",
+    "answer": "297",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Một mắt xích cellulose trinitrate có công thức C₆H₇O₂(ONO₂)₃ → M = 162 − 3×17 + 3×62 = 297."
+  },
+  {
+    "id": "nap16-sa6",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 16: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Bạc Liêu (2024–2025)",
+    "stem": "Đối với các amine đồng phân có mạch C ngắn, amine bậc 1 có liên kết hydrogen bền hơn nên nhiệt độ sôi cao hơn bậc 2. Mặt khác, amine bậc 3 có nhiệt độ sôi thấp hơn cả vì không tạo được liên kết hydrogen liên phân tử. Ngoài ra, với các amine cùng bậc, amine có phân tử khối lớn hơn sẽ có nhiệt độ sôi cao hơn. Sắp xếp các amine dưới đây theo chiều nhiệt độ sôi tăng dần bằng cách sắp xếp trật tự các amine theo trình tự thành một dãy số (ví dụ: 1234, 4321,...):\n(1) CH₃CH₂CH₂NH₂; (2) CH₃CH₂CH₂CH₂NH₂; (3) CH₃CH₂NHCH₃; (4) (CH₃)₂NCH₃.",
+    "answer": "4312",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "(4) (CH₃)₂NCH₃ là amine bậc 3 nên nhiệt độ sôi thấp nhất.\n(3) CH₃CH₂NHCH₃ (bậc 2) và (1) CH₃CH₂CH₂NH₂ (bậc 1) là đồng phân C₃H₉N → (3) < (1).\n(2) CH₃CH₂CH₂CH₂NH₂ (bậc 1, M lớn hơn (1)) → (1) < (2).\nThứ tự nhiệt độ sôi tăng dần: (4) < (3) < (1) < (2) → 4312."
+  }
+]

@@ -1,0 +1,565 @@
+[
+  {
+    "id": "nap17-q01",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "image": "images/nap17_q01.webp",
+    "stem": "Catechin là một chất kháng oxi hóa mạnh, ức chế hoạt động của các gốc tự do nên có khả năng phòng chống bệnh ung thư, nhồi máu cơ tim. Trong lá chè tươi, catechin chiếm khoảng 25% đến 35% tổng trọng lượng khô. Ngoài ra, catechin còn có trong táo, lê, nho,... Công thức cấu tạo của catechin cho như hình trên.\nPhát biểu nào sau đây không đúng?",
+    "options": [
+      "A. Catechin phản ứng được với dung dịch NaOH.",
+      "B. Phân tử catechin có 4 nhóm –OH phenol.",
+      "C. Catechin có phân tử khối là 292.",
+      "D. Công thức phân tử của catechin là C₁₅H₁₄O₆."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Catechin có CTPT C₁₅H₁₄O₆ → phân tử khối M = 15×12 + 14 + 6×16 = 290 (không phải 292). Phân tử có 4 nhóm –OH gắn trực tiếp vào vòng benzene (phenol) nên phản ứng được với NaOH. Chọn C."
+  },
+  {
+    "id": "nap17-q02",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Tên thay thế của glycine là",
+    "options": [
+      "A. aminoethanoic acid.",
+      "B. 2-aminoacetic acid.",
+      "C. α-aminopropionic acid.",
+      "D. α-aminoacetic acid."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Glycine (H₂N–CH₂–COOH) có tên thay thế là aminoethanoic acid (hoặc 2-aminoethanoic acid). Chọn A."
+  },
+  {
+    "id": "nap17-q03",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Ở trạng thái cơ bản, nguyên tử của nguyên tố nào sau đây có 3 electron ở lớp ngoài cùng?",
+    "options": [
+      "A. Fe (Z = 26).",
+      "B. Al (Z = 13).",
+      "C. Ca (Z = 20).",
+      "D. Na (Z = 11)."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Al (Z = 13) có cấu hình electron 1s²2s²2p⁶3s²3p¹, có 3 electron lớp ngoài cùng. Chọn B."
+  },
+  {
+    "id": "nap17-q04",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Có một số nhận xét về carbohydrate như sau:\n(a) Saccharose, tinh bột và cellulose đều có thể bị thủy phân.\n(b) Glucose, fructose, saccharose đều tác dụng được với Cu(OH)₂ và có khả năng tham gia phản ứng tráng bạc.\n(c) Tinh bột và cellulose là đồng phân cấu tạo của nhau.\n(d) Phân tử cellulose được cấu tạo bởi nhiều đơn vị α-glucose.\nTrong các nhận xét trên, số nhận xét đúng là",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Chỉ có nhận xét (a) đúng. (b) sai vì saccharose không tráng bạc; (c) sai vì tinh bột và cellulose có hệ số n khác nhau nên không là đồng phân; (d) sai vì cellulose tạo từ β-glucose. Chọn B."
+  },
+  {
+    "id": "nap17-q05",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Cho 5,6 gam CO và 5,4 gam H₂O vào một bình kín dung tích không đổi 10 L. Nung nóng bình một thời gian ở 830 °C để hệ đạt đến trạng thái cân bằng. Phản ứng xảy ra như sau:\nCO(g) + H₂O(g) ⇌ CO₂(g) + H₂(g)\nBiết hằng số cân bằng của phản ứng trong điều kiện trên là Kc = 1. Nồng độ của CO (M) ở trạng thái cân bằng là",
+    "options": [
+      "A. 0,12.",
+      "B. 0,08.",
+      "C. 0,012.",
+      "D. 0,008."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "C(CO) ban đầu = (5,6/28)/10 = 0,02 M; C(H₂O) ban đầu = (5,4/18)/10 = 0,03 M.\nĐặt nồng độ CO phản ứng là x (M): Kc = x² / [(0,02 − x)(0,03 − x)] = 1 → x² = 0,0006 − 0,05x + x² → x = 0,012 M.\n[CO] cân bằng = 0,02 − 0,012 = 0,008 M. Chọn D."
+  },
+  {
+    "id": "nap17-q06",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Thủy phân saccharose, thu được hai monosaccharide X và Y. Chất X có nhiều trong quả nho chín nên còn được gọi là đường nho. Phát biểu nào sau đây đúng?",
+    "options": [
+      "A. X không có phản ứng tráng bạc.",
+      "B. Y không tan trong nước.",
+      "C. Y có phân tử khối bằng 342 amu.",
+      "D. X có tính chất của alcohol đa chức."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "X là glucose, Y là fructose. Glucose có 5 nhóm –OH liền kề nên có tính chất của alcohol đa chức (hòa tan Cu(OH)₂ tạo dung dịch xanh lam). Chọn D."
+  },
+  {
+    "id": "nap17-q07",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Nitrogen trifluoride (NF₃) là nguyên liệu được sử dụng trong việc sản xuất pin mặt trời. Phương trình hình thành nitrogen trifluoride được biểu diễn như sau: N₂(g) + 3F₂(g) → 2NF₃(g).\nBiết năng lượng liên kết (Eb) ở 25 °C, 1 bar của một số loại liên kết được cho trong bảng sau:\n| Loại liên kết | N≡N | F–F | N–F |\n| --- | --- | --- | --- |\n| Năng lượng liên kết Eb (kJ/mol) | 946 | 159 | 272 |\nBiến thiên enthalpy chuẩn của phản ứng (kJ) tính theo năng lượng liên kết ở điều kiện trên có giá trị là",
+    "options": [
+      "A. −209.",
+      "B. 833.",
+      "C. 993.",
+      "D. 879."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "ΔrH°₂₉₈ = Eb(N≡N) + 3×Eb(F–F) − 2×3×Eb(N–F) = 946 + 3×159 − 6×272 = 1423 − 1632 = −209 kJ. Chọn A."
+  },
+  {
+    "id": "nap17-q08",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Phát biểu nào sau đây đúng?",
+    "options": [
+      "A. Tơ visco là tơ tổng hợp.",
+      "B. Tơ nylon-6,6 được điều chế bằng phản ứng trùng hợp.",
+      "C. Tơ nitron thuộc loại tơ polyamide.",
+      "D. Trùng hợp buta-1,3-diene với acrylonitrile có xúc tác Na được cao su buna-N."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Đồng trùng hợp buta-1,3-diene với acrylonitrile (xúc tác Na) thu được cao su buna-N (D đúng). Tơ visco là tơ bán tổng hợp (A sai); tơ nylon-6,6 điều chế bằng trùng ngưng (B sai); tơ nitron là tơ vinylic/polyacrylonitrile (C sai). Chọn D."
+  },
+  {
+    "id": "nap17-q09",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "X là một trong những thức ăn chính của con người, là nguyên liệu để sản xuất glucose và ethyl alcohol trong công nghiệp. X có nhiều trong gạo, ngô, khoai, sắn. Chất X là",
+    "options": [
+      "A. Glucose.",
+      "B. Tinh bột.",
+      "C. Saccharose.",
+      "D. Cellulose."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Tinh bột có nhiều trong gạo, ngô, khoai, sắn và là nguyên liệu sản xuất glucose, ethanol trong công nghiệp. Chọn B."
+  },
+  {
+    "id": "nap17-q10",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Tristearin là chất béo no, ở trạng thái rắn. Công thức hóa học của tristearin là",
+    "options": [
+      "A. (C₁₇H₃₁COO)₃C₃H₅.",
+      "B. (C₁₅H₃₁COO)₃C₃H₅.",
+      "C. (C₁₇H₃₃COO)₃C₃H₅.",
+      "D. (C₁₇H₃₅COO)₃C₃H₅."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Tristearin là triester của glycerol và stearic acid (C₁₇H₃₅COOH): (C₁₇H₃₅COO)₃C₃H₅. Chọn D."
+  },
+  {
+    "id": "nap17-q11",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Tại nhiều làng nghề thủ công mĩ nghệ, sulfur dioxide được dùng làm chất chống mốc cho các sản phẩm mây tre đan. Trong một ngày, một làng nghề đốt cháy 28 kg sulfur để tạo thành sulfur dioxide. Giả thiết có 20% lượng khí SO₂ trên bay vào khí quyển và chuyển hóa hết thành H₂SO₄ trong nước mưa theo sơ đồ:\nSO₂ —(+O₂, xt)→ SO₃ —(+H₂O)→ H₂SO₄\nNếu nồng độ H₂SO₄ trong nước mưa là 1,25 × 10⁻⁵ M thì thể tích (m³) nước mưa bị nhiễm acid có giá trị là",
+    "options": [
+      "A. 28000.",
+      "B. 12000.",
+      "C. 70000.",
+      "D. 14000."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "n(S) = 28 000 / 32 = 875 mol.\nn(H₂SO₄) = n(SO₂ bay vào khí quyển) = 875 × 20% = 175 mol.\nV(nước mưa) = 175 / (1,25 × 10⁻⁵) = 14 000 000 L = 14 000 m³. Chọn D."
+  },
+  {
+    "id": "nap17-q12",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "image": "images/nap17_q12.webp",
+    "stem": "Hình trên là ký hiệu của 6 polymer nhiệt dẻo phổ biến có thể tái chế.\nCác ký hiệu này thường được in trên bao bì, vỏ hộp, đồ dùng,... để giúp nhận biết vật liệu polymer cũng như thuận lợi cho việc thu gom, tái chế. Polymer có ký hiệu số 3 được điều chế bằng phản ứng trùng hợp monomer là",
+    "options": [
+      "A. CH₂=CH₂.",
+      "B. CH₂=CH–Cl.",
+      "C. CH₂=CH–CH₃.",
+      "D. CH₂=CH–C₆H₅."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Polymer có ký hiệu số 3 là PVC – poly(vinyl chloride), được điều chế bằng phản ứng trùng hợp vinyl chloride (CH₂=CH–Cl). Chọn B."
+  },
+  {
+    "id": "nap17-q13",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Chất nào sau đây chứa liên kết ion trong phân tử?",
+    "options": [
+      "A. Cl₂.",
+      "B. H₂O.",
+      "C. HCl.",
+      "D. NaCl."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "NaCl là hợp chất ion tạo bởi lực hút tĩnh điện giữa cation Na⁺ và anion Cl⁻. Chọn D."
+  },
+  {
+    "id": "nap17-q14",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "image": "images/nap17_q14.webp",
+    "stem": "Ethylene là một hydrocarbon không no, có thể tham gia phản ứng với nhiều chất. Phản ứng hóa học của ethylene với dung dịch Br₂ được cho bởi phương trình:\nCH₂=CH₂ + Br₂ → CH₂Br–CH₂Br\nCơ chế của phản ứng trên xảy ra như hình trên.\nCho các phát biểu sau:\n(a) Phản ứng trên thuộc loại phản ứng thế.\n(b) Giai đoạn 1, liên kết đôi phản ứng với tác nhân Br(δ+) tạo thành phần tử mang điện dương.\n(c) Giai đoạn 2, phần tử mang điện dương kết hợp với anion Br⁻ tạo thành sản phẩm.\n(d) Hiện tượng của phản ứng là dung dịch bromine bị mất màu.\nSố phát biểu không đúng là",
+    "options": [
+      "A. 2.",
+      "B. 4.",
+      "C. 1.",
+      "D. 3."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Phát biểu (a) sai vì đây là phản ứng cộng (cộng electrophile), không phải phản ứng thế. Các phát biểu (b), (c), (d) đều đúng. Vậy có 1 phát biểu không đúng. Chọn C."
+  },
+  {
+    "id": "nap17-q15",
+    "grade": "12",
+    "chapter": "Tổng hợp vô cơ",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Kim loại nào sau đây có nhiệt độ nóng chảy thấp nhất?",
+    "options": [
+      "A. Hg.",
+      "B. Na.",
+      "C. Fe.",
+      "D. Al."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Thủy ngân (Hg) có nhiệt độ nóng chảy thấp nhất trong tất cả các kim loại (−38,83 °C, ở thể lỏng ở điều kiện thường). Chọn A."
+  },
+  {
+    "id": "nap17-q16",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Một pin điện hóa tạo bởi hai cặp oxi hóa – khử ở điều kiện chuẩn: Fe²⁺/Fe và Sn²⁺/Sn với thế điện cực chuẩn tương ứng là −0,44 V và −0,137 V.\nCho các phát biểu về pin điện hóa trên như sau:\n(a) Anode của pin là Fe.\n(b) Cathode của pin là Fe²⁺.\n(c) Quá trình xảy ra ở anode khi pin hoạt động là: Fe → Fe²⁺ + 2e.\n(d) Quá trình xảy ra ở cathode khi pin hoạt động là: Sn²⁺ + 2e → Sn.\n(e) Sức điện động chuẩn của pin là 0,303 V.\nSố phát biểu đúng là",
+    "options": [
+      "A. 3.",
+      "B. 2.",
+      "C. 1.",
+      "D. 4."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "E°(Fe²⁺/Fe) = −0,44 V < E°(Sn²⁺/Sn) = −0,137 V → Fe là anode, Sn là cathode.\n(a), (c), (d), (e) đúng (E°(pin) = −0,137 − (−0,44) = 0,303 V). (b) sai vì cathode là Sn. Vậy có 4 phát biểu đúng. Chọn D."
+  },
+  {
+    "id": "nap17-q17",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Insulin là hormone có tác dụng điều tiết lượng đường trong máu. Thủy phân một phần insulin thu được heptapeptide X mạch hở. Khi thủy phân không hoàn toàn X, thu được hỗn hợp chứa các peptide: Phe–Phe–Tyr, Pro–Lys–Thr, Tyr–Thr–Pro, Phe–Tyr–Thr. Nếu đánh số thứ tự amino acid đầu N là số 1, thì amino acid ở vị trí số 7 trong X có kí hiệu là",
+    "options": [
+      "A. Pro.",
+      "B. Lys.",
+      "C. Thr.",
+      "D. Tyr."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Ghép nối các đoạn peptide trùng lặp: Phe–Phe–Tyr + Phe–Tyr–Thr + Tyr–Thr–Pro + Pro–Lys–Thr → X là Phe–Phe–Tyr–Thr–Pro–Lys–Thr.\nĐánh số từ đầu N là 1 thì vị trí số 7 (đầu C) là Thr. Chọn C."
+  },
+  {
+    "id": "nap17-q18",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Khi đun nóng chất X có công thức phân tử C₄H₈O₂ với dung dịch NaOH thu được CH₃COONa. Công thức cấu tạo của X là",
+    "options": [
+      "A. C₂H₅COOCH₃.",
+      "B. CH₃COOC₂H₅.",
+      "C. CH₃COOCH₃.",
+      "D. CH₃COOC₃H₇."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "X (C₄H₈O₂) thủy phân trong NaOH thu được CH₃COONa nên X là CH₃COOC₂H₅. Chọn B."
+  },
+  {
+    "id": "nap17-tf1",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Tiến hành thí nghiệm sau: Cho vào ống nghiệm 1 mL dung dịch aniline. Thêm tiếp từ từ 0,5 – 1 mL nước bromine, vừa thêm vừa lắc.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Do ảnh hưởng của nhóm –NH₂ trong phân tử aniline làm tăng mật độ electron trong vòng benzene, đặc biệt ở các vị trí ortho và para nên phản ứng thế nguyên tử hydrogen trong vòng benzene của aniline dễ dàng hơn so với benzene.",
+        "ans": true
+      },
+      {
+        "label": "b",
+        "text": "Trong ống nghiệm xuất hiện kết tủa màu vàng có tên 2,4,6-tribromoaniline có phân tử khối bằng 330 amu.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Trong thí nghiệm trên, hiện tượng thu được tương tự nếu thay dung dịch aniline bằng dung dịch methylamine.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Thí nghiệm có thể dùng để phân biệt hai chất lỏng toluene và aniline.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Đúng.\nb. Sai. Kết tủa 2,4,6-tribromoaniline có màu trắng, không phải màu vàng.\nc. Sai. Methylamine không phản ứng với nước bromine nên không có kết tủa.\nd. Đúng. Aniline phản ứng với nước bromine tạo kết tủa trắng, còn toluene không phản ứng ở điều kiện thường."
+  },
+  {
+    "id": "nap17-tf2",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Nhúng thanh Cu tinh khiết có khối lượng là m₁ (gam) vào dung dịch iron(III) chloride, sau một thời gian, lấy thanh Cu ra cân lại thấy khối lượng là m₂ (gam). Cho các phát biểu sau:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phương trình phản ứng xảy ra là: 3Cu(s) + 2Fe³⁺(aq) → 2Fe(s) + 3Cu²⁺(aq).",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Giá trị của m₁ lớn hơn m₂.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Dung dịch thu được sau thí nghiệm chứa ion Fe²⁺.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Trên bề mặt thanh Cu có một lớp kim loại Fe bám vào.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Sai. Phản ứng đúng là: Cu(s) + 2Fe³⁺(aq) → Cu²⁺(aq) + 2Fe²⁺(aq).\nb. Đúng. Cu tan một phần thành Cu²⁺ nên khối lượng thanh Cu giảm (m₁ > m₂).\nc. Đúng. Fe³⁺ bị khử thành Fe²⁺ trong dung dịch.\nd. Sai. Không tạo ra kim loại Fe nên không có lớp Fe bám vào thanh Cu."
+  },
+  {
+    "id": "nap17-tf3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "image": "images/nap17_tf3.webp",
+    "stem": "Isoamyl acetate được dùng để tạo mùi chuối trong thực phẩm. Chất này cũng được dùng làm dung môi vecni và sơn mài cũng như dùng làm chất dẫn dụ các đàn ong mật đến một địa điểm nhỏ. Trong phòng thí nghiệm, isoamyl acetate được điều chế từ acetic acid và isoamyl alcohol với xúc tác H₂SO₄ đặc, ở nhiệt độ khoảng 145 °C theo mô hình thí nghiệm trên.\nSau thí nghiệm, tiến hành phân tách sản phẩm. Ghi phổ hồng ngoại của acetic acid, isoamyl alcohol và isoamyl acetate. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau:\n| Liên kết | O–H (alcohol) | O–H (carboxylic acid) | C=O (ester, carboxylic acid) |\n| --- | --- | --- | --- |\n| Số sóng (cm⁻¹) | 3650 – 3200 | 3300 – 2500 | 1780 – 1650 |\nBiết nhiệt độ sôi của các chất acetic acid, isoamyl alcohol và isoamyl acetate lần lượt là 117,9 °C; 131,1 °C và 142 °C.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Vai trò của ống sinh hàn để ngưng tụ chất lỏng, nước vào ở (2) và nước ra ở (1).",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Chất lỏng trong bình hứng có isoamyl acetate.",
+        "ans": true
+      },
+      {
+        "label": "c",
+        "text": "Dựa vào phổ hồng ngoại, không thể phân biệt được acetic acid, isoamyl alcohol và isoamyl acetate.",
+        "ans": false
+      },
+      {
+        "label": "d",
+        "text": "Không thể dùng phương pháp chưng cất phân đoạn để tách các chất lỏng trong hỗn hợp sau phản ứng.",
+        "ans": false
+      }
+    ],
+    "solution": "a. Sai. Trong ống sinh hàn, nước làm lạnh phải đi vào ở đầu thấp (1) và đi ra ở đầu cao (2) để làm lạnh ngược chiều hiệu quả.\nb. Đúng.\nc. Sai. Dựa vào phổ IR phân biệt được cả 3 chất: acetic acid có peak O–H (3300 – 2500 cm⁻¹) và C=O (1780 – 1650 cm⁻¹); isoamyl alcohol chỉ có peak O–H (3650 – 3200 cm⁻¹); isoamyl acetate chỉ có peak C=O (1780 – 1650 cm⁻¹).\nd. Sai. Nhiệt độ sôi của 3 chất chênh lệch đáng kể (117,9 °C; 131,1 °C; 142 °C) nên có thể tách bằng phương pháp chưng cất phân đoạn."
+  },
+  {
+    "id": "nap17-tf4",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Điện phân (với điện cực trơ) dung dịch copper(II) sulfate, nhóm học sinh đã tiến hành như sau: Nhúng hai điện cực vào cốc đựng khoảng 60 mL dung dịch CuSO₄ 0,5M rồi nối hai điện cực với nguồn điện để tiến hành điện phân (chú ý không để hai điện cực đã nối nguồn điện chạm vào nhau). Thời gian điện phân là 5 phút với cường độ dòng điện 10 A. Quan sát hiện tượng khi thí nghiệm xảy ra, một học sinh phát biểu như sau:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Có khí không màu (O₂) thoát ra ở cathode.",
+        "ans": false
+      },
+      {
+        "label": "b",
+        "text": "Khi quá trình điện phân bắt đầu xảy ra, có khí thoát ra ở cả hai điện cực.",
+        "ans": false
+      },
+      {
+        "label": "c",
+        "text": "Màu xanh lam của dung dịch CuSO₄ nhạt dần.",
+        "ans": true
+      },
+      {
+        "label": "d",
+        "text": "Kim loại màu đỏ được sinh ra bám vào cathode.",
+        "ans": true
+      }
+    ],
+    "solution": "a. Sai. Khí O₂ thoát ra ở anode (2H₂O → 4H⁺ + O₂ + 4e), không phải ở cathode.\nb. Sai. Ban đầu ở cathode chỉ có Cu²⁺ + 2e → Cu (chưa có khí thoát ra); chỉ có khí O₂ thoát ra ở anode.\nc. Đúng. Ion Cu²⁺ bị khử dần làm nồng độ Cu²⁺ giảm nên màu xanh lam nhạt dần.\nd. Đúng. Kim loại Cu màu đỏ bám vào cathode."
+  },
+  {
+    "id": "nap17-sa1",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Cho các cặp oxi hóa – khử và giá trị thế điện cực chuẩn tương ứng:\n| Cặp oxi hóa – khử | Cu²⁺/Cu | Fe³⁺/Fe²⁺ | Ag⁺/Ag |\n| --- | --- | --- | --- |\n| Thế điện cực chuẩn (V) | +0,34 | +0,771 | +0,799 |\nCho các phát biểu sau: Ở điều kiện chuẩn:\n(1) Ion Fe³⁺ có tính oxi hóa yếu hơn ion Ag⁺.\n(2) Dãy sắp xếp theo chiều tăng dần tính khử từ trái sang phải là Ag, Cu, Fe²⁺.\n(3) Ion Fe²⁺ khử được ion Ag⁺ thành Ag kim loại.\n(4) Ion Fe³⁺ và ion Ag⁺ đều oxi hóa được Cu thành ion Cu²⁺.\nViết số thứ tự của các phát biểu đúng theo thứ tự tăng dần từ trái sang phải (ví dụ: 12 hoặc 123 hoặc 23...).",
+    "answer": "134",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "– (1) Đúng vì E°(Fe³⁺/Fe²⁺) = +0,771 V < E°(Ag⁺/Ag) = +0,799 V.\n– (2) Sai vì chiều tăng dần tính khử là Ag < Fe²⁺ < Cu.\n– (3) Đúng: Fe²⁺ + Ag⁺ → Fe³⁺ + Ag.\n– (4) Đúng vì E°(Cu²⁺/Cu) nhỏ hơn cả hai cặp kia.\nVậy các phát biểu đúng là (1), (3), (4) → 134."
+  },
+  {
+    "id": "nap17-sa2",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Cocaine được tách từ lá cây \"côca\" lần đầu tiên năm 1860. Cocaine là một chất gây nghiện, được xếp vào loại ma túy mạnh. Khi phân tích định lượng cocaine, có %C = 67,33%; %H = 6,93%; %O = 21,12%; còn lại là nitrogen. Khối lượng phân tử của cocaine nhỏ hơn 400 amu. Tổng số nguyên tử hydrogen trong một phân tử cocaine là bao nhiêu?",
+    "answer": "21",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "%N = 100% − 67,33% − 6,93% − 21,12% = 4,62%.\nTỉ lệ C : H : O : N = (67,33/12) : (6,93/1) : (21,12/16) : (4,62/14) = 5,61 : 6,93 : 1,32 : 0,33 = 17 : 21 : 4 : 1.\nCTPT: (C₁₇H₂₁O₄N)ₙ với 303n < 400 → n = 1 → C₁₇H₂₁O₄N. Số nguyên tử H là 21."
+  },
+  {
+    "id": "nap17-sa3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Cellulose trinitrate là chất dễ cháy và nổ mạnh, được điều chế từ cellulose và nitric acid. Muốn điều chế 29,7 kg cellulose trinitrate (hiệu suất 80%) thì thể tích (lít) dung dịch nitric acid 96% (d = 1,52 g/mL) cần dùng là bao nhiêu? (kết quả cuối cùng làm tròn đến hàng phần mười).",
+    "answer": "16.2",
+    "tolerance": 0.1,
+    "unit": "L",
+    "solution": "C₆H₁₀O₅ + 3HNO₃ → C₆H₇O₂(ONO₂)₃ + 3H₂O.\nn(cellulose trinitrate) = 29,7 / 297 = 0,1 kmol.\nn(HNO₃ cần dùng) = (0,1 × 3) / 80% = 0,375 kmol → m(HNO₃) = 0,375 × 63 = 23,625 kg.\nV(dd HNO₃ 96%) = (23,625 / 0,96) / 1,52 ≈ 16,2 L."
+  },
+  {
+    "id": "nap17-sa4",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Muốn mạ đồng một tấm sắt có tổng diện tích bề mặt là x cm² với bề dày lớp mạ là 0,18 mm, người ta dùng tấm sắt đó làm cathode của một bình điện phân chứa dung dịch CuSO₄ và anode là một thanh đồng nguyên chất, rồi cho dòng điện có cường độ I = 10 A chạy qua trong thời gian 3 giờ 13 phút. Cho biết đồng có khối lượng riêng D = 8,9 g/cm³; điện lượng Q (coulomb) được xác định theo công thức: Q = n.F = I.t, trong đó n là số mol electron đi qua dây dẫn, I là cường độ dòng điện (ampe), t là thời gian (giây), hằng số Faraday F = 96500 C/mol. Giả thiết Cu được sinh ra bám đồng đều trên bề mặt tấm sắt với bề dày lớp Cu như nhau ở mọi vị trí. Tính giá trị của x (kết quả cuối cùng làm tròn đến hàng đơn vị).",
+    "answer": "240",
+    "tolerance": 1,
+    "unit": "cm²",
+    "solution": "t = 3×3600 + 13×60 = 11 580 s; h = 0,18 mm = 0,018 cm.\nn(e) = (10 × 11 580) / 96 500 = 1,2 mol → n(Cu) = 0,6 mol → m(Cu) = 0,6 × 64 = 38,4 g.\nV(Cu) = x × 0,018 = m(Cu) / D = 38,4 / 8,9 → x = 38,4 / (8,9 × 0,018) ≈ 239,7 ≈ 240 cm²."
+  },
+  {
+    "id": "nap17-sa5",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "stem": "Trong công nghiệp, kim loại nhôm được sản xuất từ quặng bauxite Al₂O₃.2H₂O bằng phương pháp điện phân nóng chảy với điện cực than chì và có mặt cryolite. Giả sử ở cathode thu được kim loại nhôm, ở anode chỉ thu được hỗn hợp khí CO và CO₂ theo tỉ lệ thể tích 1:1. Nếu thu được 198,32 m³ (ở đkc) hỗn hợp khí ở anode thì khối lượng (kg) quặng bauxite đã sử dụng là bao nhiêu biết hiệu suất cả quá trình điện phân là 80%?",
+    "answer": "690",
+    "tolerance": 0,
+    "unit": "kg",
+    "solution": "n(khí anode) = 198 320 / 24,79 = 8000 mol → n(CO) = 4000 mol, n(CO₂) = 4000 mol.\nBảo toàn nguyên tố O: n(O trong Al₂O₃ phản ứng) = 4000×1 + 4000×2 = 12 000 mol.\nn(Al₂O₃ phản ứng) = 12 000 / 3 = 4000 mol = 4 kmol.\nHiệu suất 80% → n(Al₂O₃.2H₂O cần dùng) = 4 / 80% = 5 kmol.\nm(quặng bauxite) = 5 × (102 + 36) = 690 kg."
+  },
+  {
+    "id": "nap17-sa6",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 17: Đề thi thử Lần 1 – Sở GD&ĐT Tỉnh Lạng Sơn (2024–2025)",
+    "image": "images/nap17_sa6.webp",
+    "stem": "Cho sơ đồ phản ứng trên (M, X, Y, T, W là các hợp chất hữu cơ khác nhau, T chỉ chứa một loại nhóm chức).\nPhân tử khối của W là bao nhiêu?",
+    "answer": "74",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "M (C₄H₈O₂) thủy phân tạo X và Y; X lên men giấm tạo Y → X là C₂H₅OH, Y là CH₃COOH, M là CH₃COOC₂H₅.\nX (C₂H₅OH) + HCOOH —(H₂SO₄ đặc, t°)→ W là HCOOC₂H₅ (ethyl formate).\nM(W) = 74."
+  }
+]
