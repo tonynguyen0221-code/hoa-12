@@ -1,8 +1,8 @@
 {
-  "version": "2.13.13",
+  "version": "2.14.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 4129,
-  "totalImages": 758,
+  "totalQuestions": 4269,
+  "totalImages": 805,
   "banks": [
     {
       "id": "chuyen-de-nhiet-hydrocarbon",
@@ -3282,6 +3282,168 @@
       ],
       "path": "data/de-thi-thu-le-quy-don-nb-2026.json",
       "sizeKB": 35.8
+    },
+    {
+      "id": "de-nap-01-tham-khao-2025",
+      "title": "Đề 01: Đề thi Tham khảo THPT 2025 (Bộ GD&ĐT)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 9,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Chuẩn độ oxi hóa – khử",
+        "Cháy nổ & An toàn hóa học",
+        "Cơ chế phản ứng hữu cơ",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Nguyên tố nhóm IA và IIA",
+        "Nhiệt hóa học",
+        "Phân bón hóa học",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Đại cương Hóa học hữu cơ",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-01-tham-khao-2025.json",
+      "sizeKB": 31.8
+    },
+    {
+      "id": "de-nap-02-tot-nghiep-2025",
+      "title": "Đề 02: Đề thi Tốt nghiệp THPT 2025",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 10
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Alcohol",
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Carboxylic acid",
+        "Chuẩn độ oxi hóa – khử",
+        "Cân bằng hóa học",
+        "Cơ chế phản ứng hữu cơ",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl",
+        "Kim loại chuyển tiếp - Phức chất",
+        "Nguyên tố nhóm IA và IIA",
+        "Nhiệt hóa học",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Sulfur & Hợp chất",
+        "Ăn mòn kim loại",
+        "Đại cương kim loại"
+      ],
+      "path": "data/de-nap-02-tot-nghiep-2025.json",
+      "sizeKB": 29.6
+    },
+    {
+      "id": "de-nap-03-hk1-so-dak-nong-2025",
+      "title": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 21,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-03-hk1-so-dak-nong-2025.json",
+      "sizeKB": 25.3
+    },
+    {
+      "id": "de-nap-04-hk1-so-bac-ninh-2025",
+      "title": "Đề 04: Đề thi Cuối HK1 – Sở GD&ĐT Bắc Ninh (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 27,
+        "Vận dụng": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp hữu cơ",
+        "Đại cương Hóa học hữu cơ"
+      ],
+      "path": "data/de-nap-04-hk1-so-bac-ninh-2025.json",
+      "sizeKB": 23.7
+    },
+    {
+      "id": "de-nap-05-hk1-so-bac-giang-2025",
+      "title": "Đề 05: Đề thi Cuối HK1 – Sở GD&ĐT Bắc Giang (2024–2025)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 25,
+        "Vận dụng": 3
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Amine - Amino acid - Peptide",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Pin điện và điện phân",
+        "Polymer"
+      ],
+      "path": "data/de-nap-05-hk1-so-bac-giang-2025.json",
+      "sizeKB": 24.4
     }
   ]
 }

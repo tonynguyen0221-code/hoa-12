@@ -1,0 +1,581 @@
+[
+  {
+    "id": "nap03-q01",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Trong các phản ứng giữa các cặp chất dưới đây ở điều kiện thích hợp, phản ứng nào làm giảm mạch polymer?",
+    "options": [
+      "A. Poly(vinyl chloride) + Cl₂.",
+      "B. Cao su thiên nhiên + HCl.",
+      "C. Tinh bột + H₂O (t°, H⁺).",
+      "D. Poly(vinyl acetate) + NaOH (t°)."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Phản ứng thủy phân tinh bột cắt đứt liên kết glycoside làm giảm mạch polymer. Các phản ứng A, B, D giữ nguyên mạch polymer. Chọn C."
+  },
+  {
+    "id": "nap03-q02",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Nhựa Z là vật liệu có giá thành thấp, khá cứng vững, không mềm dẻo như PE. Đặc biệt khả năng bị xé rách dễ dàng khi có một vết cắt hoặc một vết thủng nhỏ. Bên cạnh đó là khả năng chịu được nhiệt độ cao lên tới 100 °C. Z thuộc loại polymer nhiệt dẻo có kí hiệu là PP. Vậy Z có tên gọi là",
+    "options": [
+      "A. Poly(methyl methacrylate).",
+      "B. Polystyrene.",
+      "C. Cellulose.",
+      "D. Polypropylene."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "PP là viết tắt của Polypropylene. Chọn D.",
+    "image": "images/nap03_q02.webp"
+  },
+  {
+    "id": "nap03-q03",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Suất điện động của pin là giá trị hiệu điện thế tạo thành khi pin hoạt động. Cho thế điện cực chuẩn của các cặp oxi hóa – khử sau: E°(Zn²⁺/Zn) = –0,76 V; E°(Pb²⁺/Pb) = –0,13 V. Suất điện động của pin điện hóa Zn–Pb là",
+    "options": [
+      "A. 0,63 V.",
+      "B. 0,89 V.",
+      "C. –0,89 V.",
+      "D. –0,63 V."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "E°pin = E°(Pb²⁺/Pb) – E°(Zn²⁺/Zn) = –0,13 – (–0,76) = 0,63 V. Chọn A."
+  },
+  {
+    "id": "nap03-q04",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Chất nào sau đây thuộc loại disaccharide?",
+    "options": [
+      "A. Cellulose.",
+      "B. Fructose.",
+      "C. Tinh bột.",
+      "D. Saccharose."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Saccharose là disaccharide. Chọn D."
+  },
+  {
+    "id": "nap03-q05",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Phát biểu nào dưới đây không đúng về bản chất quá trình hóa học ở điện cực trong quá trình điện phân?",
+    "options": [
+      "A. Anion nhường electron ở anode.",
+      "B. Cation nhận electron ở cathode.",
+      "C. Sự oxi hóa xảy ra ở cathode.",
+      "D. Sự oxi hóa xảy ra ở anode."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Trong điện phân, sự khử xảy ra ở cathode và sự oxi hóa xảy ra ở anode. Chọn C."
+  },
+  {
+    "id": "nap03-q06",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Cho các cặp oxi hóa – khử của các kim loại và thế điện cực chuẩn tương ứng:\n| Cặp oxi hóa – khử | Li⁺/Li | Mg²⁺/Mg | Zn²⁺/Zn | Ag⁺/Ag |\n| --- | --- | --- | --- | --- |\n| Thế điện cực chuẩn (V) | –3,040 | –2,356 | –0,762 | +0,799 |\nTrong số các kim loại trên, kim loại có tính khử mạnh nhất là",
+    "options": [
+      "A. Mg.",
+      "B. Zn.",
+      "C. Ag.",
+      "D. Li."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Thế điện cực chuẩn càng nhỏ thì tính khử của kim loại càng mạnh → Li (–3,040 V) mạnh nhất. Chọn D."
+  },
+  {
+    "id": "nap03-q07",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Đun nóng chất H₂N–CH₂–CONH–CH(CH₃)–CONH–CH₂–COOH trong dung dịch HCl (dư), sau khi các phản ứng kết thúc thu được sản phẩm là:",
+    "options": [
+      "A. H₂N–CH₂–COOH; H₂N–CH₂–CH₂–COOH.",
+      "B. Cl⁻H₃N⁺–CH₂–COOH; Cl⁻H₃N⁺–CH(CH₃)–COOH.",
+      "C. Cl⁻H₃N⁺–CH₂–COOH; Cl⁻H₃N⁺–CH₂–CH₂–COOH.",
+      "D. H₂N–CH₂–COOH; H₂N–CH(CH₃)–COOH."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Thủy phân Gly–Ala–Gly trong HCl dư thu được muối của glycine và alanine: Cl⁻H₃N⁺–CH₂–COOH và Cl⁻H₃N⁺–CH(CH₃)–COOH. Chọn B."
+  },
+  {
+    "id": "nap03-q08",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Chất có phản ứng màu biuret là",
+    "options": [
+      "A. tinh bột.",
+      "B. saccharose.",
+      "C. chất béo.",
+      "D. protein."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Protein (có nhiều liên kết peptide) cho phản ứng màu biuret (màu tím) với Cu(OH)₂/OH⁻. Chọn D."
+  },
+  {
+    "id": "nap03-q09",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?",
+    "options": [
+      "A. Poly(hexamethylene adipamide).",
+      "B. Polybuta-1,3-diene.",
+      "C. Polyethylene.",
+      "D. Poly(vinyl chloride)."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Poly(hexamethylene adipamide) (nylon-6,6) điều chế bằng phản ứng trùng ngưng. Chọn A."
+  },
+  {
+    "id": "nap03-q10",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "X là một polymer thông dụng, dùng làm chất dẻo (chất dẻo chứa X chiếm gần 1/3 tổng lượng chất dẻo được sản xuất hằng năm). Trong đời sống, X được dùng làm màng bọc thực phẩm, túi nylon, bao gói, chai lọ đựng hóa mỹ phẩm,... Polymer X có công thức là (–CH₂–CH₂–)ₙ. X được điều chế từ monomer nào sau đây?",
+    "options": [
+      "A. Ethylene.",
+      "B. Propylene.",
+      "C. Styrene.",
+      "D. Vinyl chloride."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Polyethylene (PE) được điều chế bằng phản ứng trùng hợp ethylene (CH₂=CH₂). Chọn A."
+  },
+  {
+    "id": "nap03-q11",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Ester X có công thức phân tử C₄H₆O₂. Đun nóng X với dung dịch NaOH thu được acetic aldehyde. Công thức cấu tạo của X là",
+    "options": [
+      "A. HCOOCH=CH–CH₃.",
+      "B. CH₃COOCH=CH₂.",
+      "C. HCOOC(CH₃)=CH₂.",
+      "D. CH₂=CHCOOCH₃."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Để tạo CH₃CHO (acetic aldehyde), X phải có gốc vinyl (–CH=CH₂): CH₃COOCH=CH₂ + NaOH —(t°)→ CH₃COONa + CH₃CHO. Chọn B."
+  },
+  {
+    "id": "nap03-q12",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Chất X được sinh ra trong quá trình quang hợp của cây xanh. Ở nhiệt độ thường, X tạo với dung dịch iodine hợp chất có màu xanh tím. Chất X là",
+    "options": [
+      "A. saccharose.",
+      "B. cellulose.",
+      "C. glycogen.",
+      "D. tinh bột."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Tinh bột tạo hợp chất màu xanh tím với dung dịch iodine ở nhiệt độ thường. Chọn D."
+  },
+  {
+    "id": "nap03-q13",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Khi pin Galvani Zn–Cu hoạt động thì",
+    "options": [
+      "A. Zn đóng vai trò cực âm, Cu đóng vai trò cực dương.",
+      "B. ở điện cực âm, anode xảy ra quá trình khử Zn.",
+      "C. ở điện cực dương, cathode xảy ra quá trình oxi hóa Cu.",
+      "D. dòng điện chạy từ Cu sang Zn."
+    ],
+    "answer": "A",
+    "hints": [],
+    "solution": "Trong pin Zn–Cu: Zn có E° nhỏ hơn nên là cực âm (anode, bị oxi hóa), Cu là cực dương (cathode). Chọn A."
+  },
+  {
+    "id": "nap03-q14",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Chất nào sau đây là amine bậc một?",
+    "options": [
+      "A. CH₃NHC₂H₅.",
+      "B. (C₂H₅)₃N.",
+      "C. C₆H₅NH₂.",
+      "D. (CH₃)₂NH."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "C₆H₅NH₂ (aniline) có nhóm –NH₂ nên là amine bậc một. Chọn C."
+  },
+  {
+    "id": "nap03-q15",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Chất béo là triester của acid béo với",
+    "options": [
+      "A. ethyl alcohol.",
+      "B. glycerol.",
+      "C. methyl alcohol.",
+      "D. ethylene glycol."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Chất béo là triester của glycerol với các acid béo. Chọn B."
+  },
+  {
+    "id": "nap03-q16",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Trồng dâu, nuôi tằm là một nghề vất vả đã được dân gian đúc kết trong câu: \"Nuôi lợn ăn cơm nằm, nuôi tằm ăn cơm đứng\". Con tằm sau khi nhả tơ tạo thành kén tằm được sử dụng để dệt thành những tấm tơ lụa đẹp, mềm mại và có giá trị kinh tế cao. Tơ tằm thuộc loại tơ nào dưới đây?",
+    "options": [
+      "A. Tơ tổng hợp.",
+      "B. Tơ hóa học.",
+      "C. Tơ thiên nhiên.",
+      "D. Tơ bán tổng hợp (tơ nhân tạo)."
+    ],
+    "answer": "C",
+    "hints": [],
+    "solution": "Tơ tằm có sẵn trong tự nhiên nên thuộc loại tơ thiên nhiên. Chọn C."
+  },
+  {
+    "id": "nap03-q17",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Phát biểu nào sau đây là đúng khi so sánh thế điện cực chuẩn của các kim loại?",
+    "options": [
+      "A. Kim loại có thế điện cực chuẩn lớn hơn có tính khử mạnh hơn.",
+      "B. Kim loại có thế điện cực chuẩn nhỏ hơn có tính khử mạnh hơn.",
+      "C. Kim loại có thế điện cực chuẩn nhỏ hơn có tính oxi hóa mạnh hơn.",
+      "D. Kim loại có thế điện cực chuẩn lớn hơn có tính oxi hóa yếu hơn."
+    ],
+    "answer": "B",
+    "hints": [],
+    "solution": "Cặp oxi hóa – khử có thế điện cực chuẩn càng nhỏ thì dạng khử (kim loại) có tính khử càng mạnh. Chọn B."
+  },
+  {
+    "id": "nap03-q18",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Trong công nghiệp, việc tinh chế đồng từ đồng thô được thực hiện bằng phương pháp điện phân dung dịch với anode làm bằng",
+    "options": [
+      "A. graphite.",
+      "B. platinum.",
+      "C. thép.",
+      "D. đồng thô."
+    ],
+    "answer": "D",
+    "hints": [],
+    "solution": "Tinh luyện đồng bằng phương pháp điện phân dùng anode bằng đồng thô và cathode bằng đồng tinh khiết. Chọn D."
+  },
+  {
+    "id": "nap03-tf1",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Pin điện hóa là một thiết bị dùng để lưu trữ, cung cấp điện năng sử dụng trong các thiết bị điện tử như đồng hồ, máy tính, đèn pin, điều khiển, máy trợ thính...\nThiết lập một pin như hình vẽ. Hai dung dịch nối với nhau bằng cầu muối NH₄NO₃.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Điện cực Ag đóng vai trò là cực dương.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Các electron chuyển từ điện cực Cu sang điện cực Ag qua dây dẫn.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Cầu muối có tác dụng trung hòa điện tích dung dịch trong pin.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Màu của dung dịch CuSO₄ nhạt dần.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "solution": "Vì E°(Ag⁺/Ag) = +0,80 V > E°(Cu²⁺/Cu) = +0,34 V:\na. Đúng: Ag là cực dương (cathode), Cu là cực âm (anode).\nb. Đúng: Electron di chuyển từ cực âm (Cu) sang cực dương (Ag) qua dây dẫn.\nc. Đúng: Cầu muối khép kín mạch và trung hòa điện tích hai dung dịch.\nd. Sai: Tại cực âm Cu → Cu²⁺ + 2e làm nồng độ Cu²⁺ tăng nên màu xanh của dung dịch CuSO₄ đậm dần.",
+    "image": "images/nap03_tf1.webp"
+  },
+  {
+    "id": "nap03-tf2",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Valine là một amino acid, valine tham gia vào nhiều chức năng của cơ thể, thúc đẩy quá trình phát triển cơ và phục hồi mô. Thiếu valine sẽ ảnh hưởng đến sự phát triển của cơ thể, gây trở ngại về thần kinh, thiếu máu. Công thức cấu tạo của valine như hình dưới:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Valine là hợp chất hữu cơ đa chức.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Khi cho valine tác dụng với acid HCl thu được muối có công thức phân tử là C₅H₁₂NO₂Cl.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Công thức phân tử của valine là C₅H₁₀NO₂.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Ở điều kiện thường, valine là chất rắn màu trắng, không tan trong nước, có vị ngọt.",
+        "ans": false,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Sai vì valine là hợp chất hữu cơ tạp chức (chứa cả nhóm –NH₂ và –COOH).\nb. Đúng: C₅H₁₁NO₂ + HCl → C₅H₁₂NO₂Cl.\nc. Sai vì CTPT của valine là C₅H₁₁NO₂.\nd. Sai vì valine tồn tại dạng ion lưỡng cực nên tan tốt trong nước.",
+    "image": "images/nap03_tf2.webp"
+  },
+  {
+    "id": "nap03-tf3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Cho các phát biểu sau về chất béo, amine và polymer:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Omega-3 là một loại acid béo mang lại nhiều lợi ích cho sức khỏe con người như ngăn ngừa sự lão hóa ở não bộ, phát triển thị lực,... Có ba loại acid béo omega-3 chính là DHA, EPA và ALA. Có thể bổ sung omega-3 cho cơ thể bằng cách sử dụng dầu cá. Một loại dầu cá có hàm lượng 1000 mg/viên; mỗi viên chứa 300 mg Omega-3 (180 mg EPA, 120 mg DHA). Trong 1000 lọ dầu cá (loại 60 viên/lọ) chứa 10,8 kg EPA.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Mùi tanh của cá là mùi của hỗn hợp các amine, chủ yếu là do trimethylamine gây ra. Để khử mùi tanh của cá trước khi nấu nên rửa cá bằng dung dịch NaCl (nước muối).",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Xà phòng là hỗn hợp muối sodium hoặc potassium của acid béo và các chất phụ gia.",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tơ là những polymer có dạng hình sợi dài và mảnh có độ bền nhất định.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Đúng: Tổng số viên = 1000 × 60 = 60 000 viên → m(EPA) = 60 000 × 180 mg = 10 800 000 mg = 10,8 kg.\nb. Sai vì để khử mùi tanh amine cần dùng chất có tính acid (giấm, chanh), không phải NaCl.\nc. Đúng.\nd. Đúng.",
+    "image": "images/nap03_tf3.webp"
+  },
+  {
+    "id": "nap03-tf4",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Cho các phát biểu sau về vật liệu polymer:",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Tơ nylon-6,6 rất bền trong môi trường kiềm.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "b",
+        "text": "Trùng hợp acrylonitrile thu được tơ olon (tơ nitron).",
+        "ans": true,
+        "trap": ""
+      },
+      {
+        "label": "c",
+        "text": "Polyethylene được điều chế bằng phản ứng trùng hợp acetylene.",
+        "ans": false,
+        "trap": ""
+      },
+      {
+        "label": "d",
+        "text": "Tơ visco, tơ acetate thuộc loại tơ bán tổng hợp.",
+        "ans": true,
+        "trap": ""
+      }
+    ],
+    "solution": "a. Sai vì tơ nylon-6,6 có liên kết amide –CO–NH– kém bền trong môi trường kiềm và acid.\nb. Đúng.\nc. Sai vì polyethylene được điều chế bằng phản ứng trùng hợp ethylene (CH₂=CH₂).\nd. Đúng."
+  },
+  {
+    "id": "nap03-sa1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Cho các chất sau: CH₃[CH₂]₁₀CH₂OSO₃Na; CH₃[CH₂]₁₄COONa; CH₃[CH₂]₁₁C₆H₄SO₃Na; CH₃CH₂COONa; CH₃[CH₂]₁₆COOK. Có bao nhiêu chất có thể là thành phần chính của xà phòng?",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Thành phần chính của xà phòng là muối Na/K của acid béo: CH₃[CH₂]₁₄COONa và CH₃[CH₂]₁₆COOK → có 2 chất."
+  },
+  {
+    "id": "nap03-sa2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Thủy phân hoàn toàn x mol saccharose thu được dung dịch X. Cho X tác dụng hoàn toàn với thuốc thử Tollens (dung dịch AgNO₃/NH₃) dư thu được 4,32 gam Ag. Tính giá trị của x.",
+    "answer": "0,01",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "1 saccharose → 1 glucose + 1 fructose → 4Ag.\nn(Ag) = 4,32 / 108 = 0,04 mol → x = 0,04 / 4 = 0,01 mol."
+  },
+  {
+    "id": "nap03-sa3",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Chất Salbutamol là chất cực kì nguy hiểm cho sức khỏe, nhiều hộ chăn nuôi nhỏ lẻ cố tình trộn các chất tăng trọng có chứa salbutamol vào thức ăn cho lợn trước thời kì bán thúc. Lợn ăn thức ăn này thịt đỏ tươi hơn, nạc nhiều, tăng trọng nhanh. Tồn dư salbutamol trong thịt gây độc hại cho người sử dụng. Salbutamol có công thức cấu tạo như hình bên.\nCho 0,1 mol salbutamol phản ứng với 0,15 mol HCl thu được dung dịch X. Dung dịch X sau phản ứng cho tác dụng với dung dịch NaOH dư thu được dung dịch Y. Khối lượng muối thu được trong dung dịch Y là m gam. Giá trị của m là bao nhiêu? (Kết quả làm tròn đến hàng phần mười.)",
+    "answer": "34,9",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Salbutamol có CTPT C₁₃H₂₁NO₃ (M = 239), chứa 1 nhóm –OH phenol, 2 nhóm –OH alcohol và 1 nhóm amine bậc II.\nKhi tác dụng với NaOH dư, muối tạo thành gồm: C₁₃H₂₀NO₃Na (0,1 mol, M = 261) và NaCl (0,15 mol, M = 58,5).\nm(muối) = 0,1 × 261 + 0,15 × 58,5 = 26,1 + 8,775 = 34,875 g ≈ 34,9 g.",
+    "image": "images/nap03_sa3.webp"
+  },
+  {
+    "id": "nap03-sa4",
+    "grade": "12",
+    "chapter": "Amine - Amino acid - Peptide",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Số đồng phân arylamine (amine thơm) với công thức phân tử C₇H₉N là bao nhiêu?",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "Arylamine có nguyên tử N liên kết trực tiếp với vòng benzene: o-, m-, p-CH₃–C₆H₄–NH₂ (3 chất) và C₆H₅–NH–CH₃ (1 chất) → tổng 4 đồng phân."
+  },
+  {
+    "id": "nap03-sa5",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Hiện nay PVC được điều chế theo sơ đồ sau:\nC₂H₄ → CH₂Cl–CH₂Cl → C₂H₃Cl → PVC\nNếu hiệu suất toàn bộ quá trình đạt 75% thì khối lượng (kg) C₂H₄ cần dùng để sản xuất 5000 kg PVC là bao nhiêu? (Kết quả làm tròn đến hàng đơn vị.)",
+    "answer": "2987",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "m(C₂H₄) = (5000 × 28 / 62,5) / 75% = 2986,67 kg ≈ 2987 kg."
+  },
+  {
+    "id": "nap03-sa6",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "source": "Đề 03: Đề thi Cuối HK1 – Sở GD&ĐT Đắk Nông (2024–2025)",
+    "stem": "Điện phân 2 lít dung dịch NaCl 0,5 M với điện cực trơ, màng ngăn xốp bằng dòng điện có cường độ không đổi 0,1 A. Sau 1930 giây thì dừng điện phân, thu được dung dịch X (giả thiết thể tích dung dịch không đổi). Dung dịch X có pH bằng bao nhiêu? (Cho hằng số Faraday F = 96500 C/mol.)",
+    "answer": "11",
+    "tolerance": 0,
+    "unit": "",
+    "solution": "nₑ = I·t / F = (0,1 × 1930) / 96500 = 0,002 mol.\nTại cathode: 2H₂O + 2e → H₂ + 2OH⁻ → n(OH⁻) = nₑ = 0,002 mol.\n[OH⁻] = 0,002 / 2 = 0,001 M = 10⁻³ M → pOH = 3 → pH = 11."
+  }
+]
