@@ -1,0 +1,485 @@
+[
+  {
+    "id": "hcbs_q01",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Biết khối lượng riêng của ethyl acetate là 0,9 g/mL; độ tan của ethyl acetate trong nước ở 20 °C là 8,3 g/100 mL nước. Cho 10 mL ethyl acetate vào cốc chứa 10 mL nước, khuấy đều rồi để yên tách lớp. Phần chất lỏng phía trên có thể tích là bao nhiêu mL? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "9,1",
+    "tolerance": 0,
+    "unit": "mL",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>10 mL nước hòa tan tối đa 0,83 g ethyl acetate, tương ứng thể tích 0,83 / 0,9 = 0,922 mL.<br>Thể tích lớp ethyl acetate nổi phía trên = 10 − 0,922 = 9,078 ≈ <b>9,1</b> mL.</p>"
+  },
+  {
+    "id": "hcbs_q02",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Chỉ số xà phòng hóa là số mg KOH cần để xà phòng hóa hoàn toàn 1 g chất béo. Biết xà phòng hóa hoàn toàn 1,5 g một chất béo cần 50 mL dung dịch KOH 0,1 M. Chỉ số xà phòng hóa của chất béo này bằng bao nhiêu? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "186,7",
+    "tolerance": 0.5,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>m<sub>KOH</sub> = 0,05 × 0,1 × 56 × 1000 = 280 mg.<br>Chỉ số xà phòng hóa = 280 / 1,5 = 186,67 ≈ <b>186,7</b>.</p>"
+  },
+  {
+    "id": "hcbs_q03",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các amine có công thức cấu tạo như hình dưới đây. Trong số các amine trên, có bao nhiêu amine bậc một?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Các amine bậc một chứa nhóm –NH<sub>2</sub>: (1), (2), (3), (4); chất (5) là amine bậc hai, chất (6) là amine bậc ba ⇒ <b>4</b> amine bậc một.</p>",
+    "image": "images/sa-huu-co/hcbs_q05_58.webp"
+  },
+  {
+    "id": "hcbs_q04",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các chất sau: (1) CH<sub>3</sub>CH<sub>2</sub>NH<sub>2</sub>; (2) CH<sub>3</sub>NHCH<sub>3</sub>; (3) CH<sub>3</sub>CONH<sub>2</sub>; (4) NH<sub>2</sub>CONH<sub>2</sub>; (5) H<sub>2</sub>NCH<sub>2</sub>COOH; (6) C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>; (7) C<sub>6</sub>H<sub>5</sub>NH<sub>3</sub>Cl; (8) C<sub>6</sub>H<sub>5</sub>NHCH<sub>3</sub>; (9) CH<sub>2</sub>=CHNH<sub>2</sub>. Có bao nhiêu chất là amine?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Các amine gồm: (1), (2), (6), (8), (9) ⇒ <b>5</b> chất ((3), (4) là amide; (5) là amino acid; (7) là muối ammonium).</p>"
+  },
+  {
+    "id": "hcbs_q05",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Amodiaquine thường được sử dụng để điều trị bệnh sốt rét, có công thức cấu tạo như hình bên. Số nguyên tử hydrogen trong một phân tử amodiaquine là bao nhiêu?</p>",
+    "answer": "22",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Amodiaquine có công thức phân tử C<sub>20</sub>H<sub>22</sub>ClN<sub>3</sub>O ⇒ có <b>22</b> nguyên tử H.</p>",
+    "image": "images/sa-huu-co/hcbs_q06_08.webp"
+  },
+  {
+    "id": "hcbs_q06",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cấu trúc phân tử của saccharose được biểu diễn như hình bên. Số nhóm –OH là alcohol bậc một trong phân tử saccharose là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Saccharose có <b>3</b> nhóm –OH alcohol bậc một (nhóm –CH<sub>2</sub>OH tại C6 của gốc α-glucose và tại C1, C6 của gốc β-fructose).</p>",
+    "image": "images/sa-huu-co/hcbs_q06_36.webp"
+  },
+  {
+    "id": "hcbs_q07",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Có bao nhiêu hợp chất hữu cơ đơn chức khác nhau có công thức phân tử C<sub>3</sub>H<sub>6</sub>O<sub>2</sub>?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Gồm 1 carboxylic acid (CH<sub>3</sub>CH<sub>2</sub>COOH) và 2 ester (HCOOC<sub>2</sub>H<sub>5</sub>, CH<sub>3</sub>COOCH<sub>3</sub>) ⇒ <b>3</b> chất.</p>"
+  },
+  {
+    "id": "hcbs_q08",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Cho 4,5 gam ethylamine (C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub>) tác dụng vừa đủ với dung dịch HCl. Khối lượng muối thu được là bao nhiêu gam?</p>",
+    "answer": "8,15",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>C2H5NH2</sub> = 4,5/45 = 0,1 mol ⇒ m<sub>C2H5NH3Cl</sub> = 0,1 × (45 + 36,5) = <b>8,15</b> g.</p>"
+  },
+  {
+    "id": "hcbs_q09",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Thủy phân hoàn toàn 1 mol peptide mạch hở X thu được 3 mol Gly, 1 mol Ala và 1 mol Val. Thủy phân không hoàn toàn X thu được hỗn hợp sản phẩm có chứa Ala–Gly, Gly–Ala và Gly–Gly–Val. Số công thức cấu tạo phù hợp của X là bao nhiêu?</p>",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Để chứa đồng thời Gly–Gly–Val, Ala–Gly và Gly–Ala với 3 Gly, 1 Ala, 1 Val chỉ có duy nhất <b>1</b> công thức cấu tạo thỏa mãn: <b>Gly–Ala–Gly–Gly–Val</b>.</p>"
+  },
+  {
+    "id": "hcbs_q10",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Số liên kết peptide trong phân tử Ala–Gly–Ala–Gly là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Tetrapeptide gồm 4 gốc α-amino acid ⇒ có 4 − 1 = <b>3</b> liên kết peptide.</p>"
+  },
+  {
+    "id": "hcbs_q11",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Phản ứng quang hợp: 6CO<sub>2</sub> + 6H<sub>2</sub>O + 675 kcal → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + 6O<sub>2</sub>. Giả sử mỗi phút mỗi cm<sup>2</sup> lá xanh hấp thụ 0,60 cal năng lượng mặt trời và chỉ 20% dùng cho tổng hợp glucose. Một cây có 20 lá xanh, diện tích trung bình mỗi lá 12 cm<sup>2</sup>. Thời gian cần thiết để cây tổng hợp được 0,36 gam glucose là bao nhiêu phút? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "46,9",
+    "tolerance": 0.1,
+    "unit": "phút",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>glucose</sub> = 0,36/180 = 0,002 mol ⇒ năng lượng cần = 0,002 × 675 000 = 1350 cal.<br>Năng lượng hữu ích mỗi phút = 20 × 12 × 0,60 × 0,20 = 28,8 cal/phút.<br>Thời gian = 1350 / 28,8 = 46,875 ≈ <b>46,9</b> phút.</p>"
+  },
+  {
+    "id": "hcbs_q12",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Thủy phân một phần insulin thu được heptapeptide X. Thủy phân không hoàn toàn X thu được các đoạn: Ser–His–Leu; Val–Glu–Ala; His–Leu–Val; Gly–Ser–His. Nếu đánh số amino acid đầu N trong X là số 1 thì amino acid Val ở vị trí số mấy?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Ghép các đoạn mạch: Gly(1)–Ser(2)–His(3)–Leu(4)–<b>Val(5)</b>–Glu(6)–Ala(7) ⇒ Val ở vị trí số <b>5</b>.</p>"
+  },
+  {
+    "id": "hcbs_q13",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "VDC",
+    "category": "math",
+    "stem": "<p>Cocaine (C<sub>17</sub>H<sub>21</sub>NO<sub>4</sub>, M = 303) có công thức cấu tạo như hình bên. Cho 1 mol cocaine phản ứng hoàn toàn với dung dịch NaOH dư, tổng khối lượng muối có trong dung dịch sau phản ứng là <i>m</i> gam. Giá trị của <i>m</i> là bao nhiêu?</p>",
+    "answer": "351",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Cocaine có 2 nhóm chức ester (–COOCH<sub>3</sub> và –OOC–C<sub>6</sub>H<sub>5</sub>) nên phản ứng với 2 mol NaOH tạo 2 muối (muối sodium của ecgonine + C<sub>6</sub>H<sub>5</sub>COONa) và 1 mol CH<sub>3</sub>OH.<br>Bảo toàn khối lượng: m<sub>muối</sub> = 303 + 2×40 − 32 = <b>351</b> g.</p>",
+    "image": "images/sa-huu-co/hcbs_q07_66.webp"
+  },
+  {
+    "id": "hcbs_q14",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Thực hiện phản ứng đồng trùng hợp hai hydrocarbon X và Y thu được polymer T có đoạn mạch như hình bên. Tổng số nguyên tử hydrogen có trong một phân tử X và một phân tử Y là bao nhiêu?</p>",
+    "answer": "14",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Polymer T là cao su buna-S, đồng trùng hợp từ buta-1,3-diene (C<sub>4</sub>H<sub>6</sub>) và styrene (C<sub>8</sub>H<sub>8</sub>) ⇒ tổng số nguyên tử H = 6 + 8 = <b>14</b>.</p>",
+    "image": "images/sa-huu-co/hcbs_q07_68.webp"
+  },
+  {
+    "id": "hcbs_q15",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Thủy phân hoàn toàn 1 mol peptide mạch hở X chỉ thu được 3 mol Gly và 1 mol Ala. Có bao nhiêu liên kết peptide trong phân tử X?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>X là tetrapeptide (4 gốc α-amino acid) ⇒ có 4 − 1 = <b>3</b> liên kết peptide.</p>"
+  },
+  {
+    "id": "hcbs_q16",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Có bao nhiêu amino acid (đồng phân cấu tạo) có cùng công thức phân tử C<sub>4</sub>H<sub>9</sub>O<sub>2</sub>N?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Gồm:<br>• Mạch 4C thẳng (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOH): 3 vị trí gắn –NH<sub>2</sub> (α, β, γ).<br>• Mạch 3C có nhánh ((CH<sub>3</sub>)<sub>2</sub>CHCOOH): 2 vị trí gắn –NH<sub>2</sub>.<br>Tổng cộng 3 + 2 = <b>5</b> đồng phân cấu tạo amino acid.</p>"
+  },
+  {
+    "id": "hcbs_q17",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Thủy phân một phần insulin thu được heptapeptide mạch hở X. Thủy phân không hoàn toàn X thu được các đoạn: Glu–Gln–Cys, Gly–Ile–Val, Gln–Cys–Cys, Val–Glu–Gln. Nếu đánh số amino acid đầu N là số 1 thì valine ở vị trí số mấy trong X?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Ghép các đoạn mạch: Gly(1)–Ile(2)–<b>Val(3)</b>–Glu(4)–Gln(5)–Cys(6)–Cys(7) ⇒ valine ở vị trí số <b>3</b>.</p>"
+  },
+  {
+    "id": "hcbs_q18",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các chất có công thức cấu tạo (1), (2), (3), (4) như hình bên. Chất thuộc loại α-amino acid là chất số mấy?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Chất <b>(2)</b> là CH<sub>3</sub>CH(NH<sub>2</sub>)COOH (alanine), có nhóm –NH<sub>2</sub> gắn ở carbon α (liền kề –COOH) ⇒ <b>2</b>.</p>",
+    "image": "images/sa-huu-co/hcbs_q08_48.webp"
+  },
+  {
+    "id": "hcbs_q19",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Thủy phân không hoàn toàn một tetrapeptide mạch hở X thu được dipeptide Ala–Gly, Gly–Ala và tripeptide Gly–Ala–Val. Phân tử khối của X bằng bao nhiêu amu?</p>",
+    "answer": "316",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>X phải có trình tự <b>Ala–Gly–Ala–Val</b>.<br>M<sub>X</sub> = 89 + 75 + 89 + 117 − 3×18 = <b>316</b> amu.</p>"
+  },
+  {
+    "id": "hcbs_q20",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "sa",
+    "level": "VDC",
+    "category": "theory",
+    "stem": "<p>Cho sơ đồ phản ứng (đúng tỉ lệ mol) như hình bên, biết hợp chất hữu cơ X có công thức phân tử C<sub>9</sub>H<sub>16</sub>O<sub>4</sub>. Số công thức cấu tạo của X thỏa mãn sơ đồ trên là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Z điều chế tơ nylon-6,6 ⇒ Z là adipic acid HOOC[CH<sub>2</sub>]<sub>4</sub>COOH (6C).<br>X (C<sub>9</sub>H<sub>16</sub>O<sub>4</sub>) phản ứng với 2NaOH tạo muối NaOOC[CH<sub>2</sub>]<sub>4</sub>COONa có 3C còn lại gắn vào 2 nhóm carboxyl:<br>• 1 ester của alcohol 3C + 1 nhóm –COOH: HOOC[CH<sub>2</sub>]<sub>4</sub>COOCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> và HOOC[CH<sub>2</sub>]<sub>4</sub>COOCH(CH<sub>3</sub>)<sub>2</sub> (2 CTCT).<br>• Diester (1C + 2C): CH<sub>3</sub>OOC[CH<sub>2</sub>]<sub>4</sub>COOC<sub>2</sub>H<sub>5</sub> (1 CTCT).<br>Tổng cộng có <b>3</b> công thức cấu tạo thỏa mãn.</p>",
+    "image": "images/sa-huu-co/hcbs_q08_56.webp"
+  },
+  {
+    "id": "hcbs_q21",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Thủy phân không hoàn toàn peptide Gly–Phe–Tyr–Gly–Lys–Gly–Phe–Tyr có thể thu được tối đa bao nhiêu tripeptide khác nhau có chứa đúng một gốc Gly?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Các tripeptide chứa đúng 1 gốc Gly gồm: Gly–Phe–Tyr, Phe–Tyr–Gly, Tyr–Gly–Lys và Lys–Gly–Phe (Gly–Lys–Gly có 2 gốc Gly; Gly–Phe–Tyr ở cuối bị trùng) ⇒ <b>4</b> tripeptide khác nhau.</p>"
+  },
+  {
+    "id": "hcbs_q22",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các polymer: tinh bột, tơ tằm, capron, polyethylene, cao su buna, polypropylene, nylon-6,6, cellulose. Trong số các polymer trên, có bao nhiêu polymer tổng hợp?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Các polymer tổng hợp gồm: capron, polyethylene, cao su buna, polypropylene và nylon-6,6 ⇒ <b>5</b> polymer (tinh bột, tơ tằm, cellulose là polymer thiên nhiên).</p>"
+  },
+  {
+    "id": "hcbs_q23",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Thủy phân không hoàn toàn peptide mạch hở Y thu được hỗn hợp chứa các dipeptide Gly–Gly và Ala–Ala. Biết 1 mol Y tác dụng tối đa với 4 mol NaOH thu được muối và nước. Có bao nhiêu công thức cấu tạo phù hợp của Y?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Y tác dụng với NaOH theo tỉ lệ 1 : 4 ⇒ Y là tetrapeptide (chứa 2 Gly và 2 Ala) và chứa cả hai đoạn Gly–Gly, Ala–Ala ⇒ có <b>2</b> công thức cấu tạo: Gly–Gly–Ala–Ala và Ala–Ala–Gly–Gly.</p>"
+  },
+  {
+    "id": "hcbs_q24",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Phân tử glucose ở dạng mạch hở có bao nhiêu nhóm hydroxy (–OH)?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Glucose mạch hở là HOCH<sub>2</sub>[CHOH]<sub>4</sub>CHO ⇒ có <b>5</b> nhóm –OH.</p>"
+  },
+  {
+    "id": "hcbs_q25",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Bột ngọt (monosodium glutamate, M = 169) được sản xuất bằng cách trung hòa tinh thể glutamic acid (chứa 80% acid nguyên chất, M = 147) bằng NaOH, hiệu suất cả quá trình tính theo glutamic acid là 90%. Để thu được 1 tấn bột ngọt độ tinh khiết 99,5% cần <i>m</i> tấn tinh thể glutamic acid. Giá trị của <i>m</i> (làm tròn đến hàng phần mười) là bao nhiêu tấn?</p>",
+    "answer": "1,2",
+    "tolerance": 0,
+    "unit": "tấn",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>m<sub>MSG nguyên chất</sub> = 0,995 tấn ⇒ n = 0,995/169 Mmol.<br>m<sub>tinh thể glutamic acid</sub> = (0,995/169) × 147 / (0,90 × 0,80) = 1,202 ≈ <b>1,2</b> tấn.</p>"
+  },
+  {
+    "id": "hcbs_q26",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Khi thay thế một nguyên tử hydrogen trong phân tử ammonia (NH<sub>3</sub>) bằng một gốc hydrocarbon ta thu được hợp chất amine bậc mấy?</p>",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Thay thế 1 nguyên tử H trong NH<sub>3</sub> thu được R–NH<sub>2</sub> là amine bậc <b>1</b>.</p>"
+  },
+  {
+    "id": "hcbs_q27",
+    "grade": "12",
+    "chapter": "Chương 4: Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Có bao nhiêu tơ tổng hợp trong các tơ sau: capron, cellulose acetate, visco, nylon-6,6?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Tơ tổng hợp gồm capron và nylon-6,6 (cellulose acetate và visco là tơ bán tổng hợp) ⇒ <b>2</b> loại tơ.</p>"
+  },
+  {
+    "id": "hcbs_q28",
+    "grade": "12",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Thủy phân hoàn toàn một tripeptide thu được 3 amino acid là Ala, Gly và Val. Có bao nhiêu tripeptide đồng phân cấu tạo thỏa mãn tính chất trên?</p>",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Số hoán vị của 3 gốc amino acid khác nhau là 3! = <b>6</b> tripeptide.</p>"
+  }
+]

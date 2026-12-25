@@ -1,7 +1,7 @@
 {
-  "version": "2.27.0",
+  "version": "2.28.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 8289,
+  "totalQuestions": 8525,
   "totalImages": 1019,
   "banks": [
     {
@@ -2559,6 +2559,99 @@
       "sizeKB": 107.6
     },
     {
+      "id": "sa-huu-co-01",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 01",
+      "group": "Chuyên đề nâng cao",
+      "count": 54,
+      "path": "data/sa-huu-co-01.json",
+      "byType": {
+        "sa": 54
+      },
+      "byLevel": {
+        "Cơ bản": 38,
+        "Vận dụng": 15,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate"
+      ],
+      "sizeKB": 53.5
+    },
+    {
+      "id": "sa-huu-co-02",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 02",
+      "group": "Chuyên đề nâng cao",
+      "count": 54,
+      "path": "data/sa-huu-co-02.json",
+      "byType": {
+        "sa": 54
+      },
+      "byLevel": {
+        "Cơ bản": 35,
+        "Vận dụng": 18,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen"
+      ],
+      "sizeKB": 56.1
+    },
+    {
+      "id": "sa-huu-co-03",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 03",
+      "group": "Chuyên đề nâng cao",
+      "count": 48,
+      "path": "data/sa-huu-co-03.json",
+      "byType": {
+        "sa": 48
+      },
+      "byLevel": {
+        "Cơ bản": 28,
+        "Vận dụng": 19,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate"
+      ],
+      "sizeKB": 48.4
+    },
+    {
+      "id": "sa-huu-co-04",
+      "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 04",
+      "group": "Chuyên đề nâng cao",
+      "count": 52,
+      "path": "data/sa-huu-co-04.json",
+      "byType": {
+        "sa": 52
+      },
+      "byLevel": {
+        "Cơ bản": 37,
+        "Vận dụng": 14,
+        "VDC": 1
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate"
+      ],
+      "sizeKB": 47.2
+    },
+    {
       "id": "sa-huu-co-05",
       "title": "68 Câu Trả Lời Ngắn Hữu Cơ — Số 05",
       "group": "Chuyên đề nâng cao",
@@ -2702,6 +2795,31 @@
         "Chương 4: Polymer"
       ],
       "sizeKB": 70.1
+    },
+    {
+      "id": "sa-huu-co-bo-sung",
+      "title": "Trả Lời Ngắn Hữu Cơ — Bổ Sung (Số 05–10)",
+      "group": "Chuyên đề nâng cao",
+      "count": 28,
+      "path": "data/sa-huu-co-bo-sung.json",
+      "byType": {
+        "sa": 28
+      },
+      "byLevel": {
+        "Vận dụng": 11,
+        "Cơ bản": 15,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer"
+      ],
+      "sizeKB": 22.8
     },
     {
       "id": "lt-chuyen-biet-klct-phuc-chat-01",
@@ -5366,5 +5484,5 @@
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 204
+  "totalBanks": 209
 }

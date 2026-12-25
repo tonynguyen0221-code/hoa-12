@@ -1,0 +1,900 @@
+[
+  {
+    "id": "hc4_q01",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Hàm lượng glucose trong máu người trưởng thành, khỏe mạnh lúc đói nằm trong khoảng từ <i>x</i> mmol/L đến 7,2 mmol/L. Giá trị của <i>x</i> là bao nhiêu?</p>",
+    "answer": "4,4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Theo kiến thức SGK Hóa học 12, nồng độ glucose trong máu người khỏe mạnh lúc đói khoảng <b>4,4</b> – 7,2 mmol/L (80 – 130 mg/dL) ⇒ <i>x</i> = <b>4,4</b>.</p>"
+  },
+  {
+    "id": "hc4_q02",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho 4 phương trình hóa học:<br>(1) CH<sub>2</sub>=CHCOOCH<sub>3</sub> + H<sub>2</sub> (Ni, t°) → CH<sub>3</sub>CH<sub>2</sub>COOCH<sub>3</sub><br>(2) CH<sub>2</sub>=CHCOOCH<sub>3</sub> + NaOH (t°) → CH<sub>2</sub>=CHCOONa + CH<sub>3</sub>OH<br>(3) CH<sub>2</sub>=CHCOOH + NaOH → CH<sub>2</sub>=CHCOONa + H<sub>2</sub>O<br>(4) Phản ứng ở hình bên.<br>Gán số thứ tự các phản ứng theo tên gọi: trung hòa, thủy phân, trùng hợp, cộng (ghi dãy 4 số liền nhau).</p>",
+    "answer": "3241",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Trung hòa: (3); Thủy phân: (2); Trùng hợp: (4); Cộng: (1) ⇒ <b>3241</b>.</p>",
+    "image": "images/sa-huu-co/hc4_q02.webp"
+  },
+  {
+    "id": "hc4_q03",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Dầu thực vật chứa khoảng 99% lipid (cung cấp 9 kcal/g). Một người chạy bộ với tốc độ 8 km/h tiêu tốn 10 kcal/phút. Để có đủ năng lượng chạy quãng đường 10 km, người đó cần dùng tối thiểu bao nhiêu gam dầu thực vật? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "84,2",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Thời gian chạy 10 km: t = (10/8) × 60 = 75 phút ⇒ năng lượng cần = 75 × 10 = 750 kcal.<br>m<sub>lipid</sub> = 750 / 9 = 83,333 g ⇒ m<sub>dầu thực vật</sub> = 83,333 / 0,99 = 84,18 ≈ <b>84,2</b> g.</p>"
+  },
+  {
+    "id": "hc4_q04",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Hợp chất hữu cơ X (sodium dodecylbenzenesulfonate) có công thức cấu tạo như hình bên. Tổng số nguyên tử trong một phân tử X là bao nhiêu?</p>",
+    "answer": "52",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Công thức phân tử của X là C<sub>12</sub>H<sub>25</sub>C<sub>6</sub>H<sub>4</sub>SO<sub>3</sub>Na (C<sub>18</sub>H<sub>29</sub>SO<sub>3</sub>Na) ⇒ tổng số nguyên tử = 18 + 29 + 1 + 3 + 1 = <b>52</b>.</p>",
+    "image": "images/sa-huu-co/hc4_q04.webp"
+  },
+  {
+    "id": "hc4_q05",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Số nguyên tử carbon trong phân tử glucose là bao nhiêu?</p>",
+    "answer": "6",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Glucose có công thức phân tử C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> ⇒ có <b>6</b> nguyên tử C.</p>"
+  },
+  {
+    "id": "hc4_q07",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho dãy các chất: glucose, fructose, cellulose, methyl acetate, saccharose. Số chất trong dãy tham gia phản ứng tráng gương là bao nhiêu?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Chỉ có glucose và fructose tham gia phản ứng tráng gương ⇒ <b>2</b> chất.</p>"
+  },
+  {
+    "id": "hc4_q09",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho dãy các dung dịch: glucose, saccharose, ethanol, glycerol. Số dung dịch trong dãy phản ứng với Cu(OH)<sub>2</sub> ở nhiệt độ thường tạo dung dịch màu xanh lam là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Glucose, saccharose và glycerol hòa tan Cu(OH)<sub>2</sub> tạo dung dịch xanh lam ⇒ <b>3</b> dung dịch.</p>"
+  },
+  {
+    "id": "hc4_q10",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các chất: saccharose, glucose, fructose, ethyl formate, formic acid và acetic aldehyde. Số chất vừa tham gia phản ứng tráng bạc vừa phản ứng với Cu(OH)<sub>2</sub> ở điều kiện thường là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Gồm glucose, fructose và formic acid ⇒ <b>3</b> chất.</p>"
+  },
+  {
+    "id": "hc4_q11",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các chất: CH<sub>3</sub>[CH<sub>2</sub>]<sub>14</sub>COONa, CH<sub>3</sub>[CH<sub>2</sub>]<sub>10</sub>CH<sub>2</sub>OSO<sub>3</sub>Na, C<sub>2</sub>H<sub>5</sub>OSO<sub>3</sub>Na, CH<sub>3</sub>[CH<sub>2</sub>]<sub>16</sub>COOK, CH<sub>3</sub>[CH<sub>2</sub>]<sub>11</sub>C<sub>6</sub>H<sub>4</sub>CO<sub>3</sub>Na. Có bao nhiêu chất là chất giặt rửa tổng hợp?</p>",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Chỉ có CH<sub>3</sub>[CH<sub>2</sub>]<sub>10</sub>CH<sub>2</sub>OSO<sub>3</sub>Na (sodium lauryl sulfate) là chất giặt rửa tổng hợp (C<sub>2</sub>H<sub>5</sub>OSO<sub>3</sub>Na có gốc kị nước quá ngắn; CH<sub>3</sub>[CH<sub>2</sub>]<sub>11</sub>C<sub>6</sub>H<sub>4</sub>CO<sub>3</sub>Na không phải sulfonate) ⇒ <b>1</b> chất.</p>"
+  },
+  {
+    "id": "hc4_q12",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Cho công thức cấu tạo của các acid béo (1) đến (6) như hình bên. Số acid béo omega-3 và omega-6 lần lượt là <i>x</i> và <i>y</i>. Giá trị của (<i>x + y</i>) là bao nhiêu?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Đánh số từ đầu nhóm –CH<sub>3</sub>:<br>• Omega-3: (1), (3), (4), (6) ⇒ x = 4.<br>• Omega-6: (2) ⇒ y = 1 ((5) là oleic acid, omega-9).<br>Tổng x + y = 4 + 1 = <b>5</b>.</p>",
+    "image": "images/sa-huu-co/hc4_q12.webp"
+  },
+  {
+    "id": "hc4_q13",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các phát biểu sau về glucose và fructose:<br>(a) Cả glucose và fructose đều là chất rắn, dễ tan trong nước, có vị ngọt.<br>(b) Glucose có nhiều trong quả chín, fructose có nhiều trong mật ong.<br>(c) Dạng vòng của glucose chứa nhóm –OH hemiketal và dạng vòng của fructose chứa nhóm –OH hemiacetal.<br>(d) Glucose và fructose chuyển hóa qua lại lẫn nhau trong môi trường acid.<br>(e) Cho glucose và fructose vào thuốc thử Tollens đều thu được sản phẩm như nhau.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>(a), (b), (e) Đúng (trong môi trường kiềm của thuốc thử Tollens, fructose chuyển thành glucose nên tạo cùng sản phẩm ammonium gluconate + Ag).<br>(c) Sai (ngược: glucose có –OH hemiacetal, fructose có –OH hemiketal); (d) Sai (môi trường kiềm) ⇒ <b>3</b> phát biểu đúng.</p>"
+  },
+  {
+    "id": "hc4_q14",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Cho triglyceride X có công thức cấu tạo như hình bên. Khi hydrogen hóa hoàn toàn 427 kg X bằng khí hydrogen dư (t°, p, Ni xúc tác, hiệu suất 100%) thu được bao nhiêu kg chất béo rắn?</p>",
+    "answer": "431",
+    "tolerance": 0,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>X gồm 1 gốc palmitate (no), 1 gốc oleate (1 C=C) và 1 gốc α-linolenate (3 C=C) ⇒ C<sub>55</sub>H<sub>98</sub>O<sub>6</sub> (M = 854), tổng 4 liên kết C=C.<br>n<sub>X</sub> = 427/854 = 0,5 kmol ⇒ n<sub>H2</sub> = 4 × 0,5 = 2 kmol (4 kg).<br>Khối lượng chất béo rắn = 427 + 4 = <b>431</b> kg.</p>",
+    "image": "images/sa-huu-co/hc4_q14.webp"
+  },
+  {
+    "id": "hc4_q15",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Đun nóng dung dịch chứa 10 gam glucose với thuốc thử Tollens dư, phản ứng xảy ra hoàn toàn. Khối lượng silver (Ag) thu được là bao nhiêu gam?</p>",
+    "answer": "12",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>glucose</sub> = 10/180 = 1/18 mol ⇒ n<sub>Ag</sub> = 2/18 = 1/9 mol ⇒ m<sub>Ag</sub> = (1/9) × 108 = <b>12</b> g.</p>"
+  },
+  {
+    "id": "hc4_q16",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Đun nóng 4,0 mL acetic acid (D = 1,05 g/mL) với 8,0 mL isoamyl alcohol (D = 0,81 g/mL, xúc tác H<sub>2</sub>SO<sub>4</sub> đặc), thu được 5,2 mL isoamyl acetate (D = 0,88 g/mL). Hiệu suất phản ứng là <i>y</i>%. Giá trị của <i>y</i> (làm tròn đến hàng phần mười) là bao nhiêu?</p>",
+    "answer": "50,3",
+    "tolerance": 0,
+    "unit": "%",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>CH3COOH</sub> = (4,0×1,05)/60 = 0,07 mol &lt; n<sub>alcohol</sub> = (8,0×0,81)/88 = 0,0736 mol (tính theo acid).<br>m<sub>ester thực tế</sub> = 5,2 × 0,88 = 4,576 g; m<sub>lí thuyết</sub> = 0,07 × 130 = 9,1 g.<br>y = (4,576 / 9,1) × 100% = 50,29 ≈ <b>50,3</b>%.</p>"
+  },
+  {
+    "id": "hc4_q17",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các carbohydrate sau: glucose, fructose, saccharose, maltose, tinh bột và cellulose. Có bao nhiêu carbohydrate thuộc loại polysaccharide?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Tinh bột và cellulose thuộc loại polysaccharide ⇒ <b>2</b> chất.</p>"
+  },
+  {
+    "id": "hc4_q18",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Thủy phân một chất béo trong dung dịch NaOH thu được hỗn hợp muối sodium palmitate (C<sub>15</sub>H<sub>31</sub>COONa) và sodium stearate (C<sub>17</sub>H<sub>35</sub>COONa) có tỉ lệ mol 1 : 2. Phân tử khối của chất béo đó là bao nhiêu amu?</p>",
+    "answer": "862",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Chất béo có công thức (C<sub>15</sub>H<sub>31</sub>COO)(C<sub>17</sub>H<sub>35</sub>COO)<sub>2</sub>C<sub>3</sub>H<sub>5</sub> (C<sub>55</sub>H<sub>106</sub>O<sub>6</sub>) ⇒ M = 55×12 + 106 + 96 = <b>862</b> amu.</p>"
+  },
+  {
+    "id": "hc4_q19",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Từ 250 gam glucose thực hiện quá trình lên men rượu, số mol ethyl alcohol tạo thành theo thời gian được biểu diễn ở đồ thị bên. Đến ngày thứ 10, hiệu suất quá trình lên men rượu là <i>x</i>%. Tính <i>x</i> (làm tròn tới hàng đơn vị).</p>",
+    "answer": "72",
+    "tolerance": 0,
+    "unit": "%",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>glucose</sub> = 250/180 = 25/18 mol ⇒ n<sub>C2H5OH lí thuyết</sub> = 25/9 mol.<br>Từ đồ thị, tại ngày thứ 10 thu được 2,0 mol ethyl alcohol.<br>x = [2,0 / (25/9)] × 100% = <b>72</b>%.</p>",
+    "image": "images/sa-huu-co/hc4_q19.webp"
+  },
+  {
+    "id": "hc4_q21",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Polymer thiên nhiên X sinh ra trong quá trình quang hợp, tạo hợp chất màu xanh tím với dung dịch iodine ở nhiệt độ thường. Số nguyên tử oxygen trong mỗi đơn vị mắt xích cấu tạo nên polymer X là bao nhiêu?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>X là tinh bột (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> ⇒ mỗi mắt xích có <b>5</b> nguyên tử O.</p>"
+  },
+  {
+    "id": "hc4_q22",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các chất: glucose, fructose, saccharose, maltose, tinh bột, cellulose. Có bao nhiêu cặp chất là đồng phân của nhau?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Có <b>2</b> cặp đồng phân: (glucose – fructose, cùng C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) và (saccharose – maltose, cùng C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>). Tinh bột và cellulose không là đồng phân vì hệ số <i>n</i> khác nhau.</p>"
+  },
+  {
+    "id": "hc4_q23",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Thực hiện sơ đồ phản ứng:<br>(1) X + H<sub>2</sub>O (H<sup>+</sup>, t°) → Y + Z<br>(2) Y + O<sub>2</sub> (men giấm) → Z + H<sub>2</sub>O<br>(3) Y (xt, t°) → T + H<sub>2</sub>O<br>(4) T (t°, p, xt) → polyethylene.<br>Phân tử khối của X là bao nhiêu amu?</p>",
+    "answer": "88",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>T là C<sub>2</sub>H<sub>4</sub> ⇒ Y là C<sub>2</sub>H<sub>5</sub>OH ⇒ Z là CH<sub>3</sub>COOH ⇒ X là CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> (M = <b>88</b> amu).</p>"
+  },
+  {
+    "id": "hc4_q24",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các chất: saccharose, glucose, ethyl formate, maltose. Số chất tham gia phản ứng thủy phân là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Saccharose, ethyl formate và maltose tham gia phản ứng thủy phân; glucose không bị thủy phân ⇒ <b>3</b> chất.</p>"
+  },
+  {
+    "id": "hc4_q25",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Mỗi mắt xích của hyaluronic acid (HA) là một đơn vị disaccharide như hình bên. Mỗi mắt xích của hyaluronic acid có bao nhiêu nguyên tử hydrogen?</p>",
+    "answer": "21",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Mỗi mắt xích HA gồm 1 gốc D-glucuronic acid và 1 gốc N-acetyl-D-glucosamine liên kết glycoside có công thức C<sub>14</sub>H<sub>21</sub>NO<sub>11</sub> ⇒ có <b>21</b> nguyên tử H.</p>",
+    "image": "images/sa-huu-co/hc4_q25.webp"
+  },
+  {
+    "id": "hc4_q26",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các dung dịch: saccharose, glucose, acetaldehyde, glycerol, ethyl alcohol, fructose. Số dung dịch phản ứng với Cu(OH)<sub>2</sub> ở điều kiện thường là bao nhiêu?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Gồm saccharose, glucose, glycerol và fructose (đều có các nhóm –OH liền kề) ⇒ <b>4</b> dung dịch.</p>"
+  },
+  {
+    "id": "hc4_q27a",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Có bao nhiêu hợp chất là đồng phân cấu tạo có cùng công thức phân tử C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>, tác dụng được với dung dịch NaOH nhưng không tác dụng với Na?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Tác dụng với NaOH nhưng không tác dụng với Na ⇒ là ester đơn chức C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>: HCOOCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>, HCOOCH(CH<sub>3</sub>)<sub>2</sub>, CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>, C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub> ⇒ <b>4</b> đồng phân.</p>"
+  },
+  {
+    "id": "hc4_q27b",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Giả sử 1 gam tinh bột cung cấp 17 kJ và năng lượng từ tinh bột chiếm 60% tổng năng lượng thức ăn. Mỗi ngày một học sinh cần 9180 kJ thì nên ăn bao nhiêu gam tinh bột cho phù hợp?</p>",
+    "answer": "324",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Năng lượng từ tinh bột = 9180 × 0,60 = 5508 kJ ⇒ m<sub>tinh bột</sub> = 5508 / 17 = <b>324</b> g.</p>"
+  },
+  {
+    "id": "hc4_q30",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Khối lượng phân tử trung bình của cellulose trong cây bạch đàn là 1 377 000 amu. Số gốc glucose trong phân tử loại cellulose này là bao nhiêu?</p>",
+    "answer": "8500",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Hệ số trùng hợp n = 1 377 000 / 162 = <b>8500</b> gốc glucose.</p>"
+  },
+  {
+    "id": "hc4_q31a",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho glycerol tác dụng với hỗn hợp CH<sub>3</sub>COOH và C<sub>2</sub>H<sub>5</sub>COOH, thu được tối đa bao nhiêu triester chứa cả hai gốc acid?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Gồm 2 đồng phân chứa (2 gốc acetat + 1 gốc propionat) và 2 đồng phân chứa (1 gốc acetat + 2 gốc propionat) ⇒ tổng cộng <b>4</b> triester.</p>"
+  },
+  {
+    "id": "hc4_q32a",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho cấu trúc phân tử xà phòng sodium palmitate như hình bên. Xét các phát biểu:<br>a) Phân tử gồm đầu ưa nước gắn với đuôi dài kị nước.<br>b) Cấu trúc này làm phân tử vừa ưa nước, vừa ưa dầu.<br>c) Hòa tan vào nước làm giảm sức căng bề mặt, giúp vật cần giặt rửa dễ thấm ướt.<br>d) Xâm nhập vào vết bẩn dầu mỡ nhờ đầu ưa nước và kéo vào nước nhờ đuôi kị nước.<br>e) Acid béo tạo ra muối này thuộc loại omega-3.<br>f) Có thể điều chế muối này từ phản ứng ester hóa của tripalmitin.<br>Số phát biểu sai là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Các phát biểu sai là <b>(d), (e), (f)</b>: (d) ngược vai trò đầu ưa nước và đuôi kị nước; (e) palmitic acid là acid béo no; (f) điều chế bằng phản ứng <b>xà phòng hóa</b> ⇒ <b>3</b> phát biểu sai.</p>",
+    "image": "images/sa-huu-co/hc4_q32a.webp"
+  },
+  {
+    "id": "hc4_q32b",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Chất béo X có công thức cấu tạo:<br>CH<sub>3</sub>[CH<sub>2</sub>]<sub>14</sub>COO–CH<sub>2</sub><br>CH<sub>3</sub>[CH<sub>2</sub>]<sub>4</sub>CH=CH–CH<sub>2</sub>–CH=CH[CH<sub>2</sub>]<sub>7</sub>COO–CH<br>CH<sub>3</sub>[CH<sub>2</sub>]<sub>7</sub>CH=CH[CH<sub>2</sub>]<sub>7</sub>COO–CH<sub>2</sub><br>Cho các phát biểu:<br>1) Thủy phân X trong môi trường acid thu được acid béo omega-6.<br>2) Ở điều kiện thường, X ở trạng thái lỏng.<br>3) Khi hydrogen hóa hoàn toàn X thu được tristearin.<br>4) Công thức phân tử của X là C<sub>55</sub>H<sub>100</sub>O<sub>6</sub>.<br>Liệt kê các phát biểu đúng theo số thứ tự tăng dần.</p>",
+    "answer": "124",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>1) Đúng (có gốc linoleic acid omega-6); 2) Đúng (chất béo không no); 3) Sai (có gốc palmitate C16 nên không tạo tristearin); 4) Đúng (16 + 18 + 18 + 3 = 55C; 31 + 31 + 33 + 5 = 100H ⇒ C<sub>55</sub>H<sub>100</sub>O<sub>6</sub>) ⇒ <b>124</b>.</p>"
+  },
+  {
+    "id": "hc4_q33a",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho dãy các chất: cellulose, amylopectin, amylose, glucose, fructose, maltose. Có bao nhiêu chất bị thủy phân trong môi trường acid loãng, nóng?</p>",
+    "answer": "4",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Gồm cellulose, amylopectin, amylose và maltose (glucose và fructose là monosaccharide không bị thủy phân) ⇒ <b>4</b> chất.</p>"
+  },
+  {
+    "id": "hc4_q34a",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho dãy các chất: glycerol, ethylene glycol, glucose, maltose, acetic acid, acetic aldehyde. Có bao nhiêu chất mà dung dịch của nó hòa tan được Cu(OH)<sub>2</sub> ở nhiệt độ thường?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Trừ acetic aldehyde, cả 5 chất còn lại (4 polyalcohol/carbohydrate + acetic acid) đều hòa tan Cu(OH)<sub>2</sub> ở nhiệt độ thường ⇒ <b>5</b> chất.</p>"
+  },
+  {
+    "id": "hc4_q34b",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Cho cấu trúc của cellulose như hình bên. Xét các phát biểu:<br>(1) Cellulose là polymer mạch không phân nhánh.<br>(2) Phân tử cellulose tạo bởi nhiều đơn vị α-glucose nối nhau qua liên kết α-1,4-glycoside.<br>(3) Cellulose có nhiều nhất trong trái cây chín.<br>(4) Từ 1 tấn cellulose tạo được 400 lít ethanol (D = 0,79 g/mL) thì hiệu suất quá trình đạt 55,6%.<br>Sắp xếp các phát biểu đúng theo thứ tự tăng dần.</p>",
+    "answer": "14",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>(1) Đúng; (2) Sai (β-glucose và liên kết β-1,4-glycoside); (3) Sai (có nhiều trong bông, gỗ, tre, nứa); (4) Đúng: H = (400×0,79) / [(1000/162)×2×46] × 100% = 55,64 ≈ 55,6% ⇒ <b>14</b>.</p>",
+    "image": "images/sa-huu-co/hc4_q34b.webp"
+  },
+  {
+    "id": "hc4_q37",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Geranyl acetate (mùi hoa hồng) có công thức khung phân tử như hình bên. Xét các phát biểu:<br>1) Thủy phân hoàn toàn geranyl acetate trong dung dịch NaOH thu được carboxylic acid và alcohol.<br>2) Geranyl acetate có cấu trúc dạng <i>cis</i>.<br>3) Geranyl acetate có công thức phân tử là C<sub>12</sub>H<sub>20</sub>O<sub>2</sub>.<br>4) Geranyl acetate có thể cộng hợp với Br<sub>2</sub> theo tỉ lệ mol 1 : 3.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "1",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Chỉ <b>(3)</b> đúng (C<sub>12</sub>H<sub>20</sub>O<sub>2</sub>). 1) Sai (trong NaOH thu được <b>muối</b>, không phải acid); 2) Sai (cấu hình <i>trans</i>/<i>E</i>); 4) Sai (chỉ có 2 liên kết C=C nên tỉ lệ 1 : 2) ⇒ <b>1</b>.</p>",
+    "image": "images/sa-huu-co/hc4_q37.webp"
+  },
+  {
+    "id": "hc4_q38",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Cho 1,8 gam fructose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) tác dụng hết với lượng dư dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub>, thu được <i>m</i> gam Ag. Giá trị của <i>m</i> là bao nhiêu?</p>",
+    "answer": "2,16",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>fructose</sub> = 1,8/180 = 0,01 mol ⇒ n<sub>Ag</sub> = 0,02 mol ⇒ m = 0,02 × 108 = <b>2,16</b> g.</p>"
+  },
+  {
+    "id": "hc4_q41",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Số nguyên tử hydrogen có trong phân tử oleic acid là bao nhiêu?</p>",
+    "answer": "34",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Oleic acid là C<sub>17</sub>H<sub>33</sub>COOH (C<sub>18</sub>H<sub>34</sub>O<sub>2</sub>) ⇒ có <b>34</b> nguyên tử H.</p>"
+  },
+  {
+    "id": "hc4_q42",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Xét các nhận xét về carbohydrate:<br>(1) Saccharose, tinh bột và cellulose đều có thể bị thủy phân.<br>(2) Glucose, fructose, saccharose đều tác dụng với Cu(OH)<sub>2</sub> và tham gia phản ứng tráng bạc.<br>(3) Tinh bột và cellulose là đồng phân cấu tạo của nhau.<br>(4) Phân tử cellulose được cấu tạo bởi nhiều gốc β-glucose.<br>(5) Thủy phân tinh bột trong môi trường acid sinh ra fructose.<br>Số nhận xét đúng là bao nhiêu?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>(1) và (4) Đúng; (2) Sai (saccharose không tráng bạc); (3) Sai (hệ số <i>n</i> khác nhau); (5) Sai (sinh ra glucose) ⇒ <b>2</b> nhận xét đúng.</p>"
+  },
+  {
+    "id": "hc4_q43",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "math",
+    "stem": "<p>Từ 16,20 tấn cellulose sản xuất được <i>m</i> tấn cellulose trinitrate (hiệu suất 90%). Giá trị của <i>m</i> (làm tròn đến hàng phần mười) là bao nhiêu tấn?</p>",
+    "answer": "26,7",
+    "tolerance": 0,
+    "unit": "tấn",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>m = (16,20 / 162) × 297 × 0,90 = 26,73 ≈ <b>26,7</b> tấn.</p>"
+  },
+  {
+    "id": "hc4_q44",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Đun nóng mỡ lợn (giả sử là tristearin) với dung dịch NaOH, khuấy đều. Cho các phát biểu:<br>(1) Công thức của tristearin là (C<sub>17</sub>H<sub>33</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>.<br>(2) Khi khuấy đều và đun sôi một thời gian thu được hỗn hợp đồng nhất.<br>(3) Sản phẩm phản ứng là stearic acid và glycerol.<br>(4) Sau phản ứng thêm muối ăn bão hòa thấy tách hai lớp, lớp rắn màu trắng phía trên là sodium stearate.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>(2) và (4) Đúng; (1) Sai (tristearin là (C<sub>17</sub>H<sub>35</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>); (3) Sai (sản phẩm là muối sodium stearate và glycerol) ⇒ <b>2</b> phát biểu đúng.</p>"
+  },
+  {
+    "id": "hc4_q45",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các tính chất: (1) làm mất màu nước bromine; (2) tạo kết tủa màu vàng với thuốc thử Tollens; (3) có phản ứng thủy phân trong môi trường acid; (4) chỉ tồn tại dạng mạch vòng; (5) phân tử dạng mạch hở có nhóm aldehyde. Có bao nhiêu tính chất đúng với glucose?</p>",
+    "answer": "2",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Chỉ (1) và (5) Đúng; (2) Sai (kết tủa bạc trắng sáng); (3) Sai (không thủy phân); (4) Sai (tồn tại đồng thời mạch vòng và mạch hở) ⇒ <b>2</b>.</p>"
+  },
+  {
+    "id": "hc4_q47",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Thí nghiệm điều chế cellulose trinitrate từ bông và hỗn hợp HNO<sub>3</sub> đặc/H<sub>2</sub>SO<sub>4</sub> đặc. Xét các phát biểu:<br>a) Sau bước 2 thu được sản phẩm có chứa cellulose trinitrate.<br>b) Thí nghiệm chứng minh trong mỗi mắt xích cellulose có 3 nhóm –OH tự do.<br>c) Khi đốt, sản phẩm cháy nhanh, không khói, không tàn.<br>d) Sản phẩm dùng để chế tạo thuốc súng không khói.<br>e) Dùng nước lạnh và NaHCO<sub>3</sub> loãng để loại bỏ acid dư.<br>f) Có thể làm khô sản phẩm bằng cách hơ trên ngọn lửa đèn cồn.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Các phát biểu (a), (b), (c), (d), (e) Đúng; (f) Sai vì cellulose trinitrate rất dễ cháy nổ, không được hơ trên ngọn lửa ⇒ <b>5</b> phát biểu đúng.</p>"
+  },
+  {
+    "id": "hc4_q48",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Adenosine triphosphate (ATP, M = 507 g/mol, hình bên) chứa hai liên kết phosphate năng lượng cao (mỗi liên kết giải phóng 30 514 J/mol) và một liên kết phosphate năng lượng thấp (giải phóng 14 212 J/mol). Khi 50,7 gam ATP được thủy phân hoàn toàn cả ba liên kết phosphate thì giải phóng bao nhiêu J? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "7524",
+    "tolerance": 0,
+    "unit": "J",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>ATP</sub> = 50,7 / 507 = 0,1 mol.<br>Năng lượng giải phóng = 0,1 × (2 × 30 514 + 14 212) = 0,1 × 75 240 = <b>7524</b> J.</p>",
+    "image": "images/sa-huu-co/hc4_q48.webp"
+  },
+  {
+    "id": "hc4_q49",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Quan sát quy trình sản xuất đường từ mía ở hình bên. Phương pháp kết tinh được sử dụng chủ yếu trong công đoạn số mấy?</p>",
+    "answer": "8",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Trong sơ đồ quy trình sản xuất đường kính từ mía: công đoạn 7 là cô đặc, công đoạn <b>8</b> là giai đoạn kết tinh thu đường kính (sau đó công đoạn 9 là ly tâm tách tinh thể) ⇒ <b>8</b>.</p>",
+    "image": "images/sa-huu-co/hc4_q49.webp"
+  },
+  {
+    "id": "hc4_q50",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Thí nghiệm thủy phân saccharose trong môi trường acid (H<sub>2</sub>SO<sub>4</sub> loãng), trung hòa bằng NaHCO<sub>3</sub> rồi thực hiện phản ứng tráng bạc với [Ag(NH<sub>3</sub>)<sub>2</sub>]OH (so sánh với ống chứng không thêm acid). Xét các phát biểu:<br>1) Ống nghiệm (1) và (2) có sự hình thành phức chất của cation Ag<sup>+</sup>.<br>2) Trong thí nghiệm 2, vai trò của NaHCO<sub>3</sub> là loại bỏ H<sub>2</sub>SO<sub>4</sub> dư.<br>3) Ở thí nghiệm 2, lớp kim loại bám thành ống nghiệm là sản phẩm tráng bạc của saccharose.<br>4) Thí nghiệm chứng minh saccharose bị thủy phân trong môi trường acid.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>1), 2), 4) Đúng; 3) Sai vì lớp Ag là sản phẩm tráng bạc của <b>glucose và fructose</b> sinh ra sau thủy phân, không phải của saccharose ⇒ <b>3</b> phát biểu đúng.</p>"
+  },
+  {
+    "id": "hc4_q53",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Dầu dừa có chỉ số xà phòng hóa là 257 (mg KOH/g dầu). Để xà phòng hóa hoàn toàn 500 gam dầu dừa đó bằng NaOH thay cho KOH thì khối lượng NaOH cần lấy là bao nhiêu gam? (Làm tròn đến hàng phần mười)</p>",
+    "answer": "91,8",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>m<sub>KOH</sub> = 500 × 257 mg = 128,5 g ⇒ n<sub>NaOH</sub> = n<sub>KOH</sub> = 128,5 / 56 = 2,2946 mol.<br>m<sub>NaOH</sub> = 2,2946 × 40 = 91,79 ≈ <b>91,8</b> g.</p>"
+  },
+  {
+    "id": "hc4_q57",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>D-Ribose (thành phần của RNA) có công thức dạng mạch vòng và mạch hở như hình bên. Cho các phát biểu:<br>(1) Ribose có công thức phân tử là C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>.<br>(2) Ribose có chứa 6,6% hydrogen về khối lượng.<br>(3) Trong phân tử ribose có 4 nhóm –OH và một nhóm >C=O (ketone).<br>(4) Ribose không tác dụng với thuốc thử Tollens.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "0",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>(1) Sai (ribose là pentose C<sub>5</sub>H<sub>10</sub>O<sub>5</sub>, M = 150); (2) Sai (%H = 10/150 = 6,67%); (3) Sai (có nhóm –CHO aldehyde, không phải ketone); (4) Sai (có nhóm –CHO nên tráng bạc được) ⇒ <b>0</b> phát biểu đúng.</p>",
+    "image": "images/sa-huu-co/hc4_q57.webp"
+  },
+  {
+    "id": "hc4_q58",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Lên men 121,5 kg sắn khô (chứa 36% tinh bột) thành ethanol qua 2 giai đoạn với hiệu suất lần lượt là 90% và 80%. Dùng toàn bộ lượng ethanol thu được (D = 0,8 g/mL) để pha chế xăng E5 (5% thể tích ethanol). Thể tích xăng E5 thu được (lít, làm tròn đến hàng đơn vị) là bao nhiêu?</p>",
+    "answer": "447",
+    "tolerance": 0,
+    "unit": "L",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>mắt xích tinh bột</sub> = (121 500 × 0,36)/162 = 270 mol.<br>n<sub>C2H5OH</sub> = 270 × 2 × 0,90 × 0,80 = 388,8 mol ⇒ m = 17 884,8 g ⇒ V<sub>C2H5OH</sub> = 22,356 L.<br>V<sub>E5</sub> = 22,356 / 0,05 = 447,12 ≈ <b>447</b> L.</p>"
+  },
+  {
+    "id": "hc4_q59",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Benzyl benzoate được dùng trong điều trị bệnh ghẻ. Số nguyên tử carbon trong phân tử benzyl benzoate là bao nhiêu?</p>",
+    "answer": "14",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Benzyl benzoate có công thức C<sub>6</sub>H<sub>5</sub>COOCH<sub>2</sub>C<sub>6</sub>H<sub>5</sub> (C<sub>14</sub>H<sub>12</sub>O<sub>2</sub>) ⇒ có <b>14</b> nguyên tử C.</p>"
+  },
+  {
+    "id": "hc4_q60",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Khảo sát ảnh hưởng của nồng độ enzyme VISCOZYME® L (1%, 3%, 5%, 7%, 9%) đến hàm lượng đường khử khi thủy phân lõi ngô thu được biểu đồ như hình bên. Nồng độ phần trăm enzyme tối ưu (đạt hiệu suất cao mà không gây lãng phí enzyme) là bao nhiêu %?</p>",
+    "answer": "5",
+    "tolerance": 0,
+    "unit": "%",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Từ 1% → 5%, hàm lượng đường khử tăng mạnh (31,13 → 63,54 g/L). Từ 5% → 9%, hàm lượng đường khử gần như không đổi (63,54 → 64,09 g/L) ⇒ nồng độ tối ưu là <b>5</b>%.</p>",
+    "image": "images/sa-huu-co/hc4_q60.webp"
+  },
+  {
+    "id": "hc4_q64",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Thí nghiệm thủy phân cellulose: Bước 1: bông + 2 mL H<sub>2</sub>SO<sub>4</sub> 70%, đun nóng đến đồng nhất. Bước 2: trung hòa bằng NaOH đến môi trường kiềm, thêm 5 giọt CuSO<sub>4</sub> 5%, lắc đều và đun nóng nhẹ. Xét các phát biểu:<br>1) Ở bước (1) dung dịch thu được có chứa glucose.<br>2) Thay H<sub>2</sub>SO<sub>4</sub> 70% bằng H<sub>2</sub>SO<sub>4</sub> 98% hiện tượng không đổi.<br>3) Ở bước (1) xảy ra phản ứng thủy phân cellulose.<br>4) Ở bước (2) ban đầu xuất hiện kết tủa xanh nhạt, sau đó tan tạo dung dịch xanh lam.<br>Số phát biểu đúng là bao nhiêu?</p>",
+    "answer": "3",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>1), 3), 4) Đúng; 2) Sai (H<sub>2</sub>SO<sub>4</sub> 98% làm than hóa bông) ⇒ <b>3</b> phát biểu đúng.</p>"
+  },
+  {
+    "id": "hc4_q65",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các đặc điểm sau: (1) công thức (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub>; (2) có nhiều trong lúa, ngô, khoai, sắn; (3) có nhiều trong bông, gỗ, tre, nứa; (4) chất rắn màu trắng; (5) không tan trong nước lạnh nhưng trương phồng trong nước nóng; (6) có phản ứng thủy phân; (7) có phản ứng màu với iodine; (8) tạo thành nhờ quang hợp; (9) là lương thực quan trọng; (10) dùng sản xuất vải sợi, giấy. Gọi <i>a</i> là số đặc điểm của tinh bột, <i>b</i> là số đặc điểm của cellulose. Tổng (<i>a + b</i>) bằng bao nhiêu?</p>",
+    "answer": "14",
+    "tolerance": 0,
+    "unit": "",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>Tinh bột: (1), (2), (4), (5), (6), (7), (8), (9) ⇒ a = 8.<br>Cellulose: (1), (3), (4), (6), (8), (10) ⇒ b = 6.<br>Tổng a + b = 8 + 6 = <b>14</b>.</p>"
+  },
+  {
+    "id": "hc4_q67",
+    "grade": "12",
+    "chapter": "Chương 1: Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "math",
+    "stem": "<p>Một loại dầu olive chứa 11% tripalmitin, 84% triolein, 5% trilinolein về khối lượng. Xà phòng hóa hoàn toàn 100 gam dầu olive bằng dung dịch chứa <i>m</i><sub>1</sub> gam NaOH vừa đủ, tách lấy toàn bộ muối trộn phụ gia thu được <i>m</i><sub>2</sub> gam xà phòng (chứa 96% muối). Tổng giá trị (<i>m</i><sub>1</sub> + <i>m</i><sub>2</sub>) là bao nhiêu gam? (Làm tròn đến hàng đơn vị)</p>",
+    "answer": "121",
+    "tolerance": 0,
+    "unit": "g",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>n<sub>chất béo</sub> = 11/806 + 84/884 + 5/878 = 0,11437 mol.<br>m<sub>1</sub> = 3 × 0,11437 × 40 = 13,724 g.<br>m<sub>muối</sub> = 100 + 13,724 − 0,11437 × 92 = 103,202 g ⇒ m<sub>2</sub> = 103,202 / 0,96 = 107,502 g.<br>m<sub>1</sub> + m<sub>2</sub> = 13,724 + 107,502 = 121,23 ≈ <b>121</b> g.</p>"
+  },
+  {
+    "id": "hc4_q68",
+    "grade": "12",
+    "chapter": "Chương 2: Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "math",
+    "stem": "<p>Glucosamine hydrochloride (C<sub>6</sub>H<sub>14</sub>ClNO<sub>5</sub>, M = 215,5) được điều chế từ chitin (mắt xích C<sub>8</sub>H<sub>13</sub>NO<sub>5</sub>, M = 203) trong vỏ tôm theo sơ đồ ở hình bên. Để sản xuất 1000 hộp thuốc (mỗi hộp 10 vỉ, mỗi vỉ 12 viên, mỗi viên 1500 mg glucosamine hydrochloride) cần <i>m</i> kg vỏ tôm (chứa 28% chitin, hiệu suất điều chế 40%). Giá trị của <i>m</i> (làm tròn đến hàng đơn vị) là bao nhiêu kg?</p>",
+    "answer": "1514",
+    "tolerance": 0,
+    "unit": "kg",
+    "traps": [],
+    "hints": [
+      "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
+    ],
+    "solution": "<p>m<sub>glucosamine HCl</sub> = 1000 × 10 × 12 × 1,5 g = 180 kg ⇒ n = 180/215,5 kmol.<br>m<sub>chitin</sub> = (180/215,5) × 203 / 0,40 = 423,90 kg.<br>m<sub>vỏ tôm</sub> = 423,90 / 0,28 = 1513,9 ≈ <b>1514</b> kg.</p>",
+    "image": "images/sa-huu-co/hc4_q68.webp"
+  }
+]
