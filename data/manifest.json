@@ -1,7 +1,7 @@
 {
-  "version": "2.25.0",
+  "version": "2.26.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 7600,
+  "totalQuestions": 8039,
   "totalImages": 1019,
   "banks": [
     {
@@ -5273,8 +5273,68 @@
       "grades": [
         "10"
       ]
+    },
+    {
+      "id": "hoa11-cbhh-ly-thuyet",
+      "title": "Cân bằng hóa học – Lý thuyết tổng hợp",
+      "group": "Chuyên đề Hóa 11 – Vô cơ",
+      "path": "data/hoa11-cbhh-ly-thuyet.json",
+      "count": 127,
+      "byType": {
+        "mcq": 94,
+        "tf": 16,
+        "sa": 17
+      },
+      "grades": [
+        "11"
+      ]
+    },
+    {
+      "id": "hoa11-cbhh-chuan-do",
+      "title": "Cân bằng hóa học & Chuẩn độ Acid – Base (TLN VD–VDC)",
+      "group": "Chuyên đề Hóa 11 – Vô cơ",
+      "path": "data/hoa11-cbhh-chuan-do.json",
+      "count": 58,
+      "byType": {
+        "mcq": 0,
+        "tf": 0,
+        "sa": 58
+      },
+      "grades": [
+        "11"
+      ]
+    },
+    {
+      "id": "hoa11-nitrogen",
+      "title": "Nitrogen và hợp chất",
+      "group": "Chuyên đề Hóa 11 – Vô cơ",
+      "path": "data/hoa11-nitrogen.json",
+      "count": 129,
+      "byType": {
+        "mcq": 94,
+        "tf": 16,
+        "sa": 19
+      },
+      "grades": [
+        "11"
+      ]
+    },
+    {
+      "id": "hoa11-sulfur",
+      "title": "Sulfur và hợp chất",
+      "group": "Chuyên đề Hóa 11 – Vô cơ",
+      "path": "data/hoa11-sulfur.json",
+      "count": 125,
+      "byType": {
+        "mcq": 91,
+        "tf": 15,
+        "sa": 19
+      },
+      "grades": [
+        "11"
+      ]
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 198
+  "totalBanks": 202
 }

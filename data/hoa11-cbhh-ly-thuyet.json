@@ -1,0 +1,2250 @@
+[
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Cho phản ứng sau: 2NO(g) + O<sub>2</sub>(g) ⇌ 2NO<sub>2</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –115 kJ. Nhận xét nào sau đây <b>sai</b>?",
+    "options": [
+      "Nếu tăng áp suất thì cân bằng trên chuyển dịch theo chiều thuận.",
+      "Nếu tăng nhiệt độ thì cân bằng trên chuyển dịch theo chiều thuận.",
+      "Phản ứng thuận là phản ứng tỏa nhiệt.",
+      "Hằng số cân bằng của phản ứng trên phụ thuộc vào nhiệt độ."
+    ],
+    "answer": 1,
+    "explanation": "Phản ứng thuận tỏa nhiệt (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0), nên khi tăng nhiệt độ cân bằng chuyển dịch theo chiều nghịch (thu nhiệt).",
+    "id": "h11-cbhh-lt-001"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Khái niệm cân bằng hóa học",
+    "level": "NB",
+    "question": "Phản ứng thuận nghịch là phản ứng",
+    "options": [
+      "xảy ra theo hai chiều ngược nhau trong cùng điều kiện.",
+      "có phương trình hóa học được biểu diễn bằng mũi tên một chiều.",
+      "chỉ xảy ra theo một chiều nhất định.",
+      "xảy ra giữa hai chất khí."
+    ],
+    "answer": 0,
+    "explanation": "Phản ứng thuận nghịch là phản ứng xảy ra đồng thời theo hai chiều ngược nhau trong cùng điều kiện.",
+    "id": "h11-cbhh-lt-002"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Dung dịch nào sau đây có khả năng dẫn điện?",
+    "options": [
+      "Dung dịch đường.",
+      "Dung dịch muối ăn.",
+      "Dung dịch rượu.",
+      "Dung dịch benzene trong ethanol."
+    ],
+    "answer": 1,
+    "explanation": "Muối ăn (NaCl) là chất điện li mạnh, phân li thành ion Na<sup>+</sup> và Cl<sup>–</sup> giúp dung dịch dẫn điện.",
+    "id": "h11-cbhh-lt-003"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Chất nào sau đây thuộc loại chất điện li mạnh?",
+    "options": [
+      "CO<sub>2</sub>.",
+      "NaOH.",
+      "H<sub>2</sub>O.",
+      "H<sub>2</sub>S."
+    ],
+    "answer": 1,
+    "explanation": "NaOH là base mạnh, phân li hoàn toàn trong nước thành Na<sup>+</sup> và OH<sup>–</sup>.",
+    "id": "h11-cbhh-lt-004"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Nồng độ mol của ion NO<sub>3</sub><sup>–</sup> trong dung dịch Al(NO<sub>3</sub>)<sub>3</sub> 0,05 M là",
+    "options": [
+      "0,02 M.",
+      "0,15 M.",
+      "0,1 M.",
+      "0,05 M."
+    ],
+    "answer": 1,
+    "explanation": "Al(NO<sub>3</sub>)<sub>3</sub> → Al<sup>3+</sup> + 3NO<sub>3</sub><sup>–</sup> ⇒ [NO<sub>3</sub><sup>–</sup>] = 3 × 0,05 = 0,15 M.",
+    "id": "h11-cbhh-lt-005"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Dung dịch chất nào sau đây có pH > 7?",
+    "options": [
+      "NaNO<sub>3</sub>.",
+      "KCl.",
+      "H<sub>2</sub>SO<sub>4</sub>.",
+      "KOH."
+    ],
+    "answer": 3,
+    "explanation": "KOH là base mạnh nên dung dịch có môi trường kiềm, pH > 7.",
+    "id": "h11-cbhh-lt-006"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH và sự thủy phân muối",
+    "level": "TH",
+    "question": "Dung dịch chất nào sau đây làm quỳ tím chuyển thành màu xanh?",
+    "options": [
+      "HCl.",
+      "CH<sub>3</sub>COONa.",
+      "KNO<sub>3</sub>.",
+      "C<sub>2</sub>H<sub>5</sub>OH."
+    ],
+    "answer": 1,
+    "explanation": "CH<sub>3</sub>COONa là muối của acid yếu và base mạnh, ion CH<sub>3</sub>COO<sup>–</sup> bị thủy phân tạo OH<sup>–</sup> làm quỳ tím hóa xanh.",
+    "id": "h11-cbhh-lt-007"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Giá trị pH của dung dịch NaOH 0,1 M là",
+    "options": [
+      "1.",
+      "13.",
+      "11.",
+      "3."
+    ],
+    "answer": 1,
+    "explanation": "[OH<sup>–</sup>] = 0,1 = 10<sup>–1</sup> M ⇒ pOH = 1 ⇒ pH = 14 – 1 = 13.",
+    "id": "h11-cbhh-lt-008"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Khái niệm cân bằng hóa học",
+    "level": "TH",
+    "question": "Quan sát hai đồ thị biến thiên nồng độ theo thời gian dưới đây và chọn phát biểu đúng.",
+    "options": [
+      "Cả hai đồ thị đều mô tả phản ứng đã đạt đến trạng thái cân bằng.",
+      "Cả hai đồ thị đều không mô tả phản ứng đã đạt đến trạng thái cân bằng.",
+      "Chỉ đồ thị (a) mô tả phản ứng đã đạt đến trạng thái cân bằng.",
+      "Chỉ đồ thị (b) mô tả phản ứng đã đạt đến trạng thái cân bằng."
+    ],
+    "answer": 0,
+    "explanation": "Ở cả hai đồ thị (a) và (b), sau một thời gian các đường nồng độ đều nằm ngang (không đổi), chứng tỏ phản ứng đều đã đạt trạng thái cân bằng.",
+    "image": "images/hoa11/cbhh_do_thi_hi.webp",
+    "id": "h11-cbhh-lt-009"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Chất nào sau đây là chất điện li?",
+    "options": [
+      "Cl<sub>2</sub>.",
+      "HNO<sub>3</sub>.",
+      "MgO.",
+      "CH<sub>4</sub>."
+    ],
+    "answer": 1,
+    "explanation": "HNO<sub>3</sub> là acid mạnh, tan và phân li hoàn toàn thành ion trong nước.",
+    "id": "h11-cbhh-lt-010"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Theo thuyết Brønsted – Lowry, dãy các chất nào sau đây đều là acid?",
+    "options": [
+      "Fe<sup>2+</sup>, HCl, PO<sub>4</sub><sup>3–</sup>.",
+      "CO<sub>3</sub><sup>2–</sup>, SO<sub>3</sub><sup>2–</sup>, PO<sub>4</sub><sup>3–</sup>.",
+      "Na<sup>+</sup>, H<sup>+</sup>, Al<sup>3+</sup>.",
+      "Fe<sup>3+</sup>, Ag<sup>+</sup>, H<sub>2</sub>CO<sub>3</sub>."
+    ],
+    "answer": 3,
+    "explanation": "Các cation Fe<sup>3+</sup>, Ag<sup>+</sup> (thủy phân cho H<sup>+</sup>) và H<sub>2</sub>CO<sub>3</sub> đều đóng vai trò là acid; các dãy khác chứa base (PO<sub>4</sub><sup>3–</sup>, CO<sub>3</sub><sup>2–</sup>) hoặc ion trung tính (Na<sup>+</sup>).",
+    "id": "h11-cbhh-lt-011"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Trong công nghiệp, quá trình sản xuất ammonia được thực hiện theo phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –92 kJ. Biện pháp được áp dụng để tăng hiệu suất tổng hợp NH<sub>3</sub> là",
+    "options": [
+      "Tăng áp suất.",
+      "Tăng nhiệt độ.",
+      "Giảm nồng độ khí N<sub>2</sub>.",
+      "Giảm áp suất."
+    ],
+    "answer": 0,
+    "explanation": "Chiều thuận giảm số mol khí (4 → 2 mol) nên tăng áp suất làm cân bằng chuyển dịch sang chiều thuận, tăng hiệu suất.",
+    "id": "h11-cbhh-lt-012"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số cân bằng",
+    "level": "TH",
+    "question": "Cho phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Nếu ở trạng thái cân bằng nồng độ của NH<sub>3</sub> là 0,30 mol/L, nồng độ của N<sub>2</sub> là 0,5 mol/L và nồng độ của H<sub>2</sub> là 0,25 mol/L thì hằng số cân bằng K<sub>C</sub> của phản ứng là bao nhiêu?",
+    "options": [
+      "2,400.",
+      "0,416.",
+      "11,520.",
+      "0,086."
+    ],
+    "answer": 2,
+    "explanation": "K<sub>C</sub> = [NH<sub>3</sub>]<sup>2</sup> / ([N<sub>2</sub>]·[H<sub>2</sub>]<sup>3</sup>) = 0,30<sup>2</sup> / (0,5 × 0,25<sup>3</sup>) = 0,09 / 0,0078125 = 11,520.",
+    "id": "h11-cbhh-lt-013"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Nhận biết ion",
+    "level": "NB",
+    "question": "Trong phòng thí nghiệm, dung dịch chất nào sau đây phù hợp để kiểm tra sự có mặt của ion SO<sub>4</sub><sup>2–</sup>(aq)?",
+    "options": [
+      "NaCl.",
+      "NaNO<sub>3</sub>.",
+      "BaCl<sub>2</sub>.",
+      "HCl."
+    ],
+    "answer": 2,
+    "explanation": "Ion Ba<sup>2+</sup> trong BaCl<sub>2</sub> tác dụng với SO<sub>4</sub><sup>2–</sup> tạo kết tủa trắng BaSO<sub>4</sub> không tan trong acid mạnh.",
+    "id": "h11-cbhh-lt-014"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số cân bằng",
+    "level": "NB",
+    "question": "Cho phản ứng thuận nghịch sau: H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g). Ở trạng thái cân bằng, nồng độ (mol·L<sup>–1</sup>) của H<sub>2</sub>(g), I<sub>2</sub>(g) và HI(g) được kí hiệu lần lượt là [H<sub>2</sub>], [I<sub>2</sub>] và [HI]. Biểu thức hằng số cân bằng K<sub>C</sub> của phản ứng là",
+    "options": [
+      "K<sub>C</sub> = [HI]<sup>2</sup> / ([H<sub>2</sub>][I<sub>2</sub>]).",
+      "K<sub>C</sub> = [HI] / ([H<sub>2</sub>][I<sub>2</sub>]).",
+      "K<sub>C</sub> = ([H<sub>2</sub>][I<sub>2</sub>]) / [HI]<sup>2</sup>.",
+      "K<sub>C</sub> = (2[HI]) / ([H<sub>2</sub>][I<sub>2</sub>])."
+    ],
+    "answer": 0,
+    "explanation": "Hằng số cân bằng K<sub>C</sub> bằng tích nồng độ sản phẩm chia tích nồng độ chất phản ứng với số mũ là hệ số tỉ lượng: K<sub>C</sub> = [HI]<sup>2</sup> / ([H<sub>2</sub>][I<sub>2</sub>]).",
+    "id": "h11-cbhh-lt-015"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số cân bằng",
+    "level": "TH",
+    "question": "Biểu thức tính hằng số cân bằng của phản ứng: CaO(s) + CO<sub>2</sub>(g) ⇌ CaCO<sub>3</sub>(s) là",
+    "options": [
+      "K<sub>C</sub> = [CaCO<sub>3</sub>] / ([CaO][CO<sub>2</sub>]).",
+      "K<sub>C</sub> = ([CaO][CO<sub>2</sub>]) / [CaCO<sub>3</sub>].",
+      "K<sub>C</sub> = [CO<sub>2</sub>].",
+      "K<sub>C</sub> = 1 / [CO<sub>2</sub>]."
+    ],
+    "answer": 3,
+    "explanation": "Chất rắn (CaO, CaCO<sub>3</sub>) không xuất hiện trong biểu thức K<sub>C</sub>, do đó K<sub>C</sub> = 1 / [CO<sub>2</sub>].",
+    "id": "h11-cbhh-lt-016"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số cân bằng",
+    "level": "TH",
+    "question": "Xét hai cân bằng ở cùng nhiệt độ:<br>(1) H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g), hằng số cân bằng K<sub>C(1)</sub>.<br>(2) ½H<sub>2</sub>(g) + ½I<sub>2</sub>(g) ⇌ HI(g), hằng số cân bằng K<sub>C(2)</sub>.<br>Mối quan hệ giữa K<sub>C(1)</sub> và K<sub>C(2)</sub> là",
+    "options": [
+      "K<sub>C(1)</sub> = K<sub>C(2)</sub>.",
+      "K<sub>C(1)</sub> = (K<sub>C(2)</sub>)<sup>2</sup>.",
+      "K<sub>C(1)</sub> = 1 / K<sub>C(2)</sub>.",
+      "K<sub>C(1)</sub> = 2K<sub>C(2)</sub>."
+    ],
+    "answer": 1,
+    "explanation": "K<sub>C(1)</sub> = [HI]<sup>2</sup>/([H<sub>2</sub>][I<sub>2</sub>]) = ([HI]/([H<sub>2</sub>]<sup>1/2</sup>[I<sub>2</sub>]<sup>1/2</sup>))<sup>2</sup> = (K<sub>C(2)</sub>)<sup>2</sup>.",
+    "id": "h11-cbhh-lt-017"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Xét cân bằng sau: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g). Nếu tăng nồng độ SO<sub>2</sub>(g) (các điều kiện khác giữ không đổi), cân bằng sẽ chuyển dịch theo chiều nào?",
+    "options": [
+      "Chuyển dịch theo chiều nghịch.",
+      "Chuyển dịch theo chiều thuận.",
+      "Có thể chuyển dịch theo chiều thuận hoặc nghịch tùy thuộc vào lượng SO<sub>2</sub> thêm vào.",
+      "Không thay đổi."
+    ],
+    "answer": 1,
+    "explanation": "Tăng nồng độ chất tham gia (SO<sub>2</sub>) làm cân bằng chuyển dịch theo chiều làm giảm nồng độ SO<sub>2</sub>, tức là chiều thuận.",
+    "id": "h11-cbhh-lt-018"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Cho cân bằng hóa học: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g); phản ứng thuận là phản ứng tỏa nhiệt. Cân bằng hóa học <b>không</b> bị chuyển dịch khi",
+    "options": [
+      "thay đổi áp suất của hệ.",
+      "thay đổi nồng độ N<sub>2</sub>.",
+      "thay đổi nhiệt độ.",
+      "thêm chất xúc tác Fe."
+    ],
+    "answer": 3,
+    "explanation": "Chất xúc tác làm tăng tốc độ phản ứng thuận và nghịch như nhau nên không làm chuyển dịch cân bằng hóa học.",
+    "id": "h11-cbhh-lt-019"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "NB",
+    "question": "Cho phương trình: NH<sub>3</sub> + H<sub>2</sub>O ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>–</sup>. Trong phản ứng thuận, theo thuyết Brønsted – Lowry chất nào là base?",
+    "options": [
+      "NH<sub>3</sub>.",
+      "H<sub>2</sub>O.",
+      "NH<sub>4</sub><sup>+</sup>.",
+      "OH<sup>–</sup>."
+    ],
+    "answer": 0,
+    "explanation": "Trong chiều thuận, NH<sub>3</sub> nhận proton (H<sup>+</sup>) từ H<sub>2</sub>O để tạo NH<sub>4</sub><sup>+</sup> nên NH<sub>3</sub> là base.",
+    "id": "h11-cbhh-lt-020"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "NB",
+    "question": "Cho phương trình: CH<sub>3</sub>COOH + H<sub>2</sub>O ⇌ CH<sub>3</sub>COO<sup>–</sup> + H<sub>3</sub>O<sup>+</sup>. Trong phản ứng nghịch, theo thuyết Brønsted – Lowry chất nào là acid?",
+    "options": [
+      "CH<sub>3</sub>COOH.",
+      "H<sub>2</sub>O.",
+      "CH<sub>3</sub>COO<sup>–</sup>.",
+      "H<sub>3</sub>O<sup>+</sup>."
+    ],
+    "answer": 3,
+    "explanation": "Trong chiều nghịch, H<sub>3</sub>O<sup>+</sup> nhường H<sup>+</sup> cho CH<sub>3</sub>COO<sup>–</sup> nên H<sub>3</sub>O<sup>+</sup> đóng vai trò là acid.",
+    "id": "h11-cbhh-lt-021"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho cân bằng hóa học sau: 4NH<sub>3</sub>(g) + 5O<sub>2</sub>(g) ⇌ 4NO(g) + 6H<sub>2</sub>O(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –905 kJ. Yếu tố nào sau đây cần tác động để cân bằng trên chuyển dịch sang phải?",
+    "options": [
+      "Giảm nhiệt độ.",
+      "Tăng áp suất.",
+      "Giảm nồng độ của O<sub>2</sub>.",
+      "Thêm xúc tác Pt."
+    ],
+    "answer": 0,
+    "explanation": "Phản ứng thuận tỏa nhiệt (ΔH < 0) nên giảm nhiệt độ làm cân bằng chuyển dịch sang phải (chiều thuận). Tăng áp suất dịch sang trái (9 < 10 mol khí).",
+    "id": "h11-cbhh-lt-022"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho cân bằng sau trong bình kín: 2NO<sub>2</sub>(g, nâu đỏ) ⇌ N<sub>2</sub>O<sub>4</sub>(g, không màu). Biết khi hạ nhiệt độ của bình thì màu nâu đỏ nhạt dần. Phản ứng thuận có",
+    "options": [
+      "Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0, phản ứng tỏa nhiệt.",
+      "Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0, phản ứng tỏa nhiệt.",
+      "Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0, phản ứng thu nhiệt.",
+      "Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0, phản ứng thu nhiệt."
+    ],
+    "answer": 1,
+    "explanation": "Hạ nhiệt độ làm màu nâu đỏ nhạt dần ⇒ cân bằng dịch chuyển theo chiều thuận ⇒ chiều thuận là chiều tỏa nhiệt (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0).",
+    "id": "h11-cbhh-lt-023"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho cân bằng (trong bình kín) sau: CO(g) + H<sub>2</sub>O(g) ⇌ CO<sub>2</sub>(g) + H<sub>2</sub>(g); Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0. Trong các yếu tố:<br>(1) tăng nhiệt độ; (2) thêm một lượng hơi nước; (3) thêm một lượng H<sub>2</sub>; (4) tăng áp suất chung của hệ; (5) dùng chất xúc tác.<br>Dãy gồm các yếu tố đều làm thay đổi cân bằng của hệ là",
+    "options": [
+      "(1), (4), (5).",
+      "(1), (2), (3).",
+      "(2), (3), (4).",
+      "(1), (2), (4)."
+    ],
+    "answer": 1,
+    "explanation": "Tổng số mol khí hai vế bằng nhau (2 = 2) nên áp suất không ảnh hưởng; xúc tác không làm chuyển dịch cân bằng. Các yếu tố (1), (2), (3) đều làm chuyển dịch cân bằng.",
+    "id": "h11-cbhh-lt-024"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho các cân bằng hóa học:<br>(1) N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g)<br>(2) H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)<br>(3) 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g)<br>(4) 2NO<sub>2</sub>(g) ⇌ N<sub>2</sub>O<sub>4</sub>(g)<br>Khi thay đổi áp suất, những cân bằng hóa học bị chuyển dịch là",
+    "options": [
+      "(1), (2), (3).",
+      "(2), (3), (4).",
+      "(1), (3), (4).",
+      "(1), (2), (4)."
+    ],
+    "answer": 2,
+    "explanation": "Áp suất chỉ làm chuyển dịch các cân bằng có tổng số mol khí hai vế khác nhau: (1) 4≠2, (3) 3≠2, (4) 2≠1. Cân bằng (2) có 2 = 2 nên không chuyển dịch.",
+    "id": "h11-cbhh-lt-025"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "VD",
+    "question": "Trong một bình kín có cân bằng hóa học sau: 2NO<sub>2</sub>(g) ⇌ N<sub>2</sub>O<sub>4</sub>(g). Tỉ khối hơi của hỗn hợp khí trong bình so với H<sub>2</sub> ở nhiệt độ T<sub>1</sub> bằng 27,6 và ở nhiệt độ T<sub>2</sub> bằng 34,5. Biết T<sub>1</sub> > T<sub>2</sub>. Phát biểu nào sau đây về cân bằng trên là đúng?",
+    "options": [
+      "Khi tăng nhiệt độ, áp suất chung của hệ cân bằng giảm.",
+      "Khi giảm nhiệt độ, áp suất chung của hệ cân bằng tăng.",
+      "Phản ứng thuận là phản ứng tỏa nhiệt.",
+      "Phản ứng nghịch là phản ứng tỏa nhiệt."
+    ],
+    "answer": 2,
+    "explanation": "Khi nhiệt độ giảm từ T<sub>1</sub> xuống T<sub>2</sub>, tỉ khối (tức M̄) tăng từ 55,2 lên 69 ⇒ số mol khí giảm ⇒ cân bằng chuyển dịch theo chiều thuận ⇒ phản ứng thuận tỏa nhiệt.",
+    "id": "h11-cbhh-lt-026"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Khái niệm cân bằng hóa học",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(1) Các yếu tố ảnh hưởng đến tốc độ phản ứng là: nhiệt độ, nồng độ, áp suất, chất xúc tác, diện tích bề mặt.<br>(2) Cân bằng hóa học là cân bằng động.<br>(3) Khi thay đổi trạng thái cân bằng của phản ứng thuận nghịch, cân bằng sẽ chuyển dịch về phía chống lại sự thay đổi đó.<br>(4) Phản ứng thuận nghịch là phản ứng xảy ra theo 2 chiều ngược nhau.<br>(5) Cân bằng hóa học là trạng thái mà phản ứng đã xảy ra hoàn toàn.<br>(6) Khi phản ứng thuận nghịch đạt trạng thái cân bằng hóa học, phản ứng dừng lại.<br>Số phát biểu đúng là",
+    "options": [
+      "4.",
+      "3.",
+      "6.",
+      "5."
+    ],
+    "answer": 0,
+    "explanation": "Các phát biểu đúng là (1), (2), (3), (4) (gồm 4 phát biểu). (5) và (6) sai vì phản ứng thuận nghịch không hoàn toàn và ở cân bằng phản ứng vẫn tiếp diễn với v<sub>t</sub> = v<sub>n</sub>.",
+    "id": "h11-cbhh-lt-027"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số cân bằng",
+    "level": "NB",
+    "question": "Cho phản ứng thuận nghịch sau: 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g). Ở trạng thái cân bằng, nồng độ (mol·L<sup>–1</sup>) của H<sub>2</sub>(g), I<sub>2</sub>(g) và HI(g) được kí hiệu lần lượt là [H<sub>2</sub>], [I<sub>2</sub>] và [HI]. Biểu thức hằng số cân bằng K<sub>C</sub> của phản ứng là",
+    "options": [
+      "K<sub>C</sub> = ([H<sub>2</sub>][I<sub>2</sub>]) / [HI].",
+      "K<sub>C</sub> = [HI] / ([H<sub>2</sub>][I<sub>2</sub>]).",
+      "K<sub>C</sub> = ([H<sub>2</sub>][I<sub>2</sub>]) / [HI]<sup>2</sup>.",
+      "K<sub>C</sub> = [HI]<sup>2</sup> / ([H<sub>2</sub>][I<sub>2</sub>])."
+    ],
+    "answer": 2,
+    "explanation": "Biểu thức hằng số cân bằng của phản ứng phân hủy HI là K<sub>C</sub> = ([H<sub>2</sub>][I<sub>2</sub>]) / [HI]<sup>2</sup>.",
+    "id": "h11-cbhh-lt-028"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Cho các chất (phân tử và ion): NaOH, H<sub>2</sub>S, NH<sub>3</sub>, CO<sub>3</sub><sup>2–</sup>, S<sup>2–</sup>, NH<sub>4</sub><sup>+</sup>, HSO<sub>4</sub><sup>–</sup>, PO<sub>4</sub><sup>3–</sup>. Theo quan điểm của Brønsted – Lowry có bao nhiêu chất có thể là base?",
+    "options": [
+      "4.",
+      "3.",
+      "6.",
+      "5."
+    ],
+    "answer": 3,
+    "explanation": "Các chất có khả năng nhận H<sup>+</sup> (base) gồm 5 chất: NaOH (chứa OH<sup>–</sup>), NH<sub>3</sub>, CO<sub>3</sub><sup>2–</sup>, S<sup>2–</sup>, PO<sub>4</sub><sup>3–</sup>.",
+    "id": "h11-cbhh-lt-029"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH và sự thủy phân muối",
+    "level": "TH",
+    "question": "Cho các dung dịch: HCl, Na<sub>2</sub>SO<sub>4</sub>, AlCl<sub>3</sub>, Fe(NO<sub>3</sub>)<sub>3</sub>, KOH, Na<sub>3</sub>PO<sub>4</sub>, HNO<sub>3</sub>. Có bao nhiêu dung dịch làm quỳ tím chuyển sang màu đỏ?",
+    "options": [
+      "4.",
+      "3.",
+      "6.",
+      "5."
+    ],
+    "answer": 0,
+    "explanation": "Có 4 dung dịch môi trường acid làm quỳ tím hóa đỏ: HCl, HNO<sub>3</sub> (acid mạnh) và AlCl<sub>3</sub>, Fe(NO<sub>3</sub>)<sub>3</sub> (muối của acid mạnh và base yếu).",
+    "id": "h11-cbhh-lt-030"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Cho các chất (phân tử và ion): H<sub>2</sub>SO<sub>4</sub>, KOH, Al(OH)<sub>3</sub>, CaO, ZnO, HCO<sub>3</sub><sup>–</sup>, HS<sup>–</sup>, NH<sub>4</sub><sup>+</sup>, CO<sub>3</sub><sup>2–</sup>, HSO<sub>4</sub><sup>–</sup>, H<sub>2</sub>O. Theo quan điểm của Brønsted – Lowry có bao nhiêu chất có thể là chất lưỡng tính?",
+    "options": [
+      "4.",
+      "7.",
+      "6.",
+      "5."
+    ],
+    "answer": 3,
+    "explanation": "Có 5 chất lưỡng tính (vừa cho vừa nhận H<sup>+</sup>): Al(OH)<sub>3</sub>, ZnO, HCO<sub>3</sub><sup>–</sup>, HS<sup>–</sup>, H<sub>2</sub>O. (HSO<sub>4</sub><sup>–</sup> là acid mạnh, không nhận H<sup>+</sup> trong nước).",
+    "id": "h11-cbhh-lt-031"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho cân bằng hóa học sau: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g); Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0. Cho các biện pháp:<br>(1) tăng nhiệt độ; (2) tăng áp suất chung của hệ phản ứng; (3) hạ nhiệt độ; (4) dùng thêm chất xúc tác V<sub>2</sub>O<sub>5</sub>; (5) giảm nồng độ SO<sub>3</sub>; (6) giảm áp suất chung của hệ phản ứng.<br>Những biện pháp nào làm cân bằng trên chuyển dịch theo chiều thuận?",
+    "options": [
+      "(2), (3), (4), (6).",
+      "(1), (2), (4).",
+      "(1), (2), (4), (5).",
+      "(2), (3), (5)."
+    ],
+    "answer": 3,
+    "explanation": "Chiều thuận giảm số mol khí (3→2) và tỏa nhiệt (ΔH < 0) nên tăng áp suất (2), hạ nhiệt độ (3), giảm nồng độ SO<sub>3</sub> (5) làm cân bằng dịch chuyển theo chiều thuận.",
+    "id": "h11-cbhh-lt-032"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Khi tăng áp suất, những cân bằng hóa học nào dưới đây chuyển dịch theo chiều thuận?<br>(1) H<sub>2</sub>(g) + Cl<sub>2</sub>(g) ⇌ 2HCl(g)<br>(2) NH<sub>4</sub>Cl(s) ⇌ NH<sub>3</sub>(g) + HCl(g)<br>(3) 2H<sub>2</sub>O<sub>2</sub>(aq) ⇌ 2H<sub>2</sub>O(l) + O<sub>2</sub>(g)<br>(4) 3O<sub>2</sub>(g) ⇌ 2O<sub>3</sub>(g)",
+    "options": [
+      "(1) và (2).",
+      "(2) và (3).",
+      "Chỉ có (4).",
+      "(1) và (4)."
+    ],
+    "answer": 2,
+    "explanation": "Tăng áp suất làm cân bằng chuyển dịch theo chiều giảm số mol khí. Chỉ (4) có chiều thuận giảm số mol khí (3 mol → 2 mol).",
+    "id": "h11-cbhh-lt-033"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số cân bằng",
+    "level": "TH",
+    "question": "Fe(OH)<sub>3</sub>(s) được thêm vào nước và phân li thành các ion thành phần của nó theo phương trình: Fe(OH)<sub>3</sub>(s) ⇌ Fe<sup>3+</sup>(aq) + 3OH<sup>–</sup>(aq). Biểu thức hằng số cân bằng của cân bằng trên là",
+    "options": [
+      "K<sub>cb</sub> = [Fe<sup>3+</sup>][OH<sup>–</sup>].",
+      "K<sub>cb</sub> = [Fe<sup>3+</sup>][3OH<sup>–</sup>].",
+      "K<sub>cb</sub> = [Fe<sup>3+</sup>][3OH<sup>–</sup>]<sup>3</sup>.",
+      "K<sub>cb</sub> = [Fe<sup>3+</sup>][OH<sup>–</sup>]<sup>3</sup>."
+    ],
+    "answer": 3,
+    "explanation": "Chất rắn Fe(OH)<sub>3</sub>(s) không có trong biểu thức hằng số cân bằng nên K<sub>cb</sub> = [Fe<sup>3+</sup>][OH<sup>–</sup>]<sup>3</sup>.",
+    "id": "h11-cbhh-lt-034"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Trong dung dịch H<sub>3</sub>PO<sub>4</sub> (bỏ qua sự điện li của nước) có bao nhiêu loại ion khác nhau?",
+    "options": [
+      "3.",
+      "4.",
+      "5.",
+      "6."
+    ],
+    "answer": 1,
+    "explanation": "H<sub>3</sub>PO<sub>4</sub> là acid 3 nấc phân li tạo ra 4 loại ion: H<sup>+</sup>, H<sub>2</sub>PO<sub>4</sub><sup>–</sup>, HPO<sub>4</sub><sup>2–</sup> và PO<sub>4</sub><sup>3–</sup>.",
+    "id": "h11-cbhh-lt-035"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "NB",
+    "question": "Xét phương trình hóa học: NH<sub>3</sub>(aq) + H<sub>2</sub>O(l) ⇌ NH<sub>4</sub><sup>+</sup>(aq) + OH<sup>–</sup>(aq). Các chất đóng vai trò là acid trong phản ứng trên là",
+    "options": [
+      "NH<sub>3</sub> và NH<sub>4</sub><sup>+</sup>.",
+      "NH<sub>3</sub> và OH<sup>–</sup>.",
+      "H<sub>2</sub>O và NH<sub>4</sub><sup>+</sup>.",
+      "H<sub>2</sub>O và OH<sup>–</sup>."
+    ],
+    "answer": 2,
+    "explanation": "Trong chiều thuận H<sub>2</sub>O cho H<sup>+</sup> (acid); trong chiều nghịch NH<sub>4</sub><sup>+</sup> cho H<sup>+</sup> (acid).",
+    "id": "h11-cbhh-lt-036"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "VD",
+    "question": "Phương trình hóa học của phản ứng tổng hợp ammonia bằng quá trình Haber: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) (400–600 °C, 200 bar, Fe), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –92 kJ. Cho các phát biểu:<br>(a) Là quá trình thuận nghịch nên tại thời điểm cân bằng, hỗn hợp gồm ammonia, nitrogen và hydrogen.<br>(b) Do ammonia dễ hóa lỏng hơn nên khi làm lạnh hỗn hợp sẽ tách được ammonia lỏng ra khỏi hỗn hợp khí.<br>(c) Nếu không sử dụng chất xúc tác thì không thể tạo thành ammonia.<br>(d) Nếu giảm áp suất của hệ thì phản ứng sẽ chuyển dịch theo chiều thuận.<br>(e) Phản ứng thuận tỏa nhiệt nên để chuyển dịch theo chiều thuận cần giảm nhiệt độ; tuy nhiên nếu giảm quá thấp thì tốc độ phản ứng lại nhỏ.<br>(g) Từ Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> và năng lượng liên kết H–H (436 kJ/mol), N–H (389 kJ/mol) xác định được năng lượng liên kết trong phân tử N<sub>2</sub> là 934 kJ/mol.<br>Số phát biểu đúng là",
+    "options": [
+      "5.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": 3,
+    "explanation": "Các phát biểu đúng là (a), (b), (e), (g) (4 phát biểu). Tính (g): E<sub>b</sub>(N≡N) = 6×389 – 3×436 – 92 = 934 kJ/mol. (c) sai vì không xúc tác phản ứng vẫn xảy ra nhưng rất chậm; (d) sai vì giảm áp suất dịch theo chiều nghịch.",
+    "id": "h11-cbhh-lt-037"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Cho các chất: NaCl, CH<sub>4</sub>, KOH, CH<sub>3</sub>COOH, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (glucose), CaCl<sub>2</sub>. Có bao nhiêu chất điện li trong các chất trên?",
+    "options": [
+      "5.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": 3,
+    "explanation": "Có 4 chất điện li: NaCl, KOH, CH<sub>3</sub>COOH, CaCl<sub>2</sub>. (CH<sub>4</sub> và glucose là chất không điện li).",
+    "id": "h11-cbhh-lt-038"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Cho phản ứng thuận nghịch ở trạng thái cân bằng: H<sub>2</sub>(g) + Cl<sub>2</sub>(g) ⇌ 2HCl(g), ΔH < 0. Cân bằng sẽ chuyển dịch theo chiều nghịch khi tăng",
+    "options": [
+      "nhiệt độ.",
+      "áp suất.",
+      "nồng độ H<sub>2</sub>.",
+      "nồng độ Cl<sub>2</sub>."
+    ],
+    "answer": 0,
+    "explanation": "Phản ứng thuận tỏa nhiệt (ΔH < 0) nên khi tăng nhiệt độ cân bằng chuyển dịch theo chiều nghịch (thu nhiệt).",
+    "id": "h11-cbhh-lt-039"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Cho các cân bằng hóa học sau:<br>(a) H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)<br>(b) 2NO<sub>2</sub>(g) ⇌ N<sub>2</sub>O<sub>4</sub>(g)<br>(c) 3H<sub>2</sub>(g) + N<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g)<br>(d) 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g)<br>Ở nhiệt độ không đổi, khi thay đổi áp suất chung của mỗi hệ cân bằng, cân bằng nào ở trên <b>không</b> bị chuyển dịch?",
+    "options": [
+      "(b).",
+      "(c).",
+      "(a).",
+      "(d)."
+    ],
+    "answer": 2,
+    "explanation": "Cân bằng (a) có tổng số mol khí ở hai vế bằng nhau (1 + 1 = 2 mol) nên không bị chuyển dịch khi thay đổi áp suất.",
+    "id": "h11-cbhh-lt-040"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Các yếu tố có thể ảnh hưởng đến cân bằng hóa học là",
+    "options": [
+      "nồng độ, áp suất và diện tích bề mặt.",
+      "nồng độ, nhiệt độ và áp suất.",
+      "nồng độ, nhiệt độ và chất xúc tác.",
+      "áp suất, nhiệt độ và chất xúc tác."
+    ],
+    "answer": 1,
+    "explanation": "Ba yếu tố ảnh hưởng đến cân bằng hóa học là nồng độ, nhiệt độ và áp suất (xúc tác và diện tích bề mặt không làm chuyển dịch cân bằng).",
+    "id": "h11-cbhh-lt-041"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "VD",
+    "question": "Trong bình kín có cân bằng hóa học: CH<sub>4</sub>(g) + H<sub>2</sub>O(g) ⇌ CO(g) + 3H<sub>2</sub>(g). Khi tăng nhiệt độ thì tỉ khối của hỗn hợp khí trong bình so với H<sub>2</sub> giảm. Phát biểu nào sau đây đúng?",
+    "options": [
+      "Phản ứng theo chiều thuận là phản ứng tỏa nhiệt (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0).",
+      "Khi cân bằng, nếu giảm thể tích bình chứa khí thì cân bằng sẽ chuyển dịch theo chiều nghịch.",
+      "Nếu cho thêm chất xúc tác vào thì cân bằng trên sẽ chuyển dịch theo chiều thuận.",
+      "Biểu thức hằng số cân bằng nồng độ là K<sub>C</sub> = [CO]·[H<sub>2</sub>]<sup>3</sup> / [CH<sub>4</sub>]."
+    ],
+    "answer": 1,
+    "explanation": "Giảm thể tích làm tăng áp suất nên cân bằng dịch chuyển theo chiều giảm số mol khí (4 → 2 mol), tức chiều nghịch. A sai (tăng T làm M̄ giảm ⇒ n tăng ⇒ dịch thuận ⇒ thuận thu nhiệt), C sai (xúc tác không dịch cân bằng), D sai (thiếu [H<sub>2</sub>O] ở mẫu).",
+    "id": "h11-cbhh-lt-042"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Khái niệm cân bằng hóa học",
+    "level": "TH",
+    "question": "Cho các phát biểu:<br>(a) Trong phản ứng thuận nghịch, tại thời điểm cân bằng tốc độ phản ứng thuận luôn bằng tốc độ phản ứng nghịch.<br>(b) Trạng thái cân bằng của phản ứng thuận nghịch là trạng thái tại đó tất cả các chất phản ứng có nồng độ bằng 0.<br>(c) Trong phản ứng thuận nghịch, hằng số cân bằng K<sub>C</sub> của phản ứng xác định chỉ phụ thuộc vào nhiệt độ.<br>(d) Tại thời điểm cân bằng phản ứng thuận nghịch hỗn hợp luôn chứa nhiều chất sản phẩm hơn chất phản ứng.<br>(e) Ở trạng thái cân bằng, phản ứng thuận và phản ứng nghịch vẫn tiếp diễn với tốc độ bằng nhau.<br>(f) Với phản ứng thuận nghịch, hằng số K<sub>C</sub> càng lớn thì chiều thuận càng chiếm ưu thế và ngược lại.<br>(g) Cân bằng hóa học là trạng thái cân bằng động.<br>Số phát biểu đúng là",
+    "options": [
+      "6.",
+      "5.",
+      "4.",
+      "3."
+    ],
+    "answer": 1,
+    "explanation": "Có 5 phát biểu đúng: (a), (c), (e), (f), (g). (b) và (d) sai.",
+    "id": "h11-cbhh-lt-043"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho một ống nghiệm chứa đầy khí NO<sub>2</sub>, đậy nút kín, ở nhiệt độ phòng (~25 °C) có cân bằng: 2NO<sub>2</sub>(g, nâu đỏ) ⇌ N<sub>2</sub>O<sub>4</sub>(g, không màu), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –58 kJ. Nhận định nào sau đây đúng?",
+    "options": [
+      "Nếu ngâm ống nghiệm vào cốc nước đá thì thấy màu của hỗn hợp khí đậm hơn.",
+      "Nếu ngâm ống nghiệm vào cốc nước đá thì thấy màu của hỗn hợp khí không thay đổi.",
+      "Nếu ngâm ống nghiệm vào cốc nước nóng (khoảng 70–80 °C) thì thấy hỗn hợp khí có màu đậm hơn.",
+      "Phản ứng thuận chuyển hóa NO<sub>2</sub> thành N<sub>2</sub>O<sub>4</sub> là phản ứng thu nhiệt."
+    ],
+    "answer": 2,
+    "explanation": "Phản ứng thuận tỏa nhiệt (ΔH < 0). Khi ngâm vào nước nóng (tăng T), cân bằng chuyển dịch theo chiều nghịch tạo thêm khí NO<sub>2</sub> màu nâu đỏ nên màu đậm hơn.",
+    "id": "h11-cbhh-lt-044"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Phương trình điện li nào sau đây viết <b>sai</b>?",
+    "options": [
+      "HNO<sub>3</sub> → H<sup>+</sup> + NO<sub>3</sub><sup>–</sup>.",
+      "HF ⇌ H<sup>+</sup> + F<sup>–</sup>.",
+      "Mg(OH)<sub>2</sub> → Mg<sup>2+</sup> + 2OH<sup>–</sup>.",
+      "NaHCO<sub>3</sub> → Na<sup>+</sup> + HCO<sub>3</sub><sup>–</sup>."
+    ],
+    "answer": 2,
+    "explanation": "Mg(OH)<sub>2</sub> là base yếu (ít tan), phần tan điện li yếu theo mũi tên hai chiều chứ không điện li hoàn toàn một chiều.",
+    "id": "h11-cbhh-lt-045"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "VD",
+    "question": "Ammonia được tổng hợp theo phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Giản đồ bên thể hiện sự phụ thuộc của hiệu suất tổng hợp ammonia (tỉ lệ mol N<sub>2</sub> : H<sub>2</sub> = 1 : 3) vào áp suất và nhiệt độ. Cho các phát biểu:<br>(a) Phản ứng theo chiều thuận là phản ứng thu nhiệt (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0).<br>(b) Hiệu suất phản ứng tỉ lệ thuận với nhiệt độ và áp suất.<br>(c) Nếu thêm chất xúc tác thì hiệu suất phản ứng tổng hợp NH<sub>3</sub> sẽ cao hơn so với khi không có chất xúc tác.<br>(d) Nếu thực hiện phản ứng ở áp suất 300 atm và nhiệt độ 400 °C thì hỗn hợp khí khi cân bằng có %V<sub>NH<sub>3</sub></sub> > 25%.<br>Số phát biểu đúng là",
+    "options": [
+      "2.",
+      "1.",
+      "4.",
+      "3."
+    ],
+    "answer": 1,
+    "explanation": "Chỉ có (d) đúng (1 phát biểu): ở 300 atm và 400 °C, từ giản đồ H ≈ 50% ⇒ lấy 1 mol N<sub>2</sub> + 3 mol H<sub>2</sub> thì n<sub>NH<sub>3</sub></sub> = 1 mol, n<sub>sau</sub> = 3 mol ⇒ %V<sub>NH<sub>3</sub></sub> = 33,3% > 25%. (a), (b) sai (nhiệt độ tăng H giảm ⇒ tỏa nhiệt), (c) sai (xúc tác không tăng hiệu suất cân bằng).",
+    "image": "images/hoa11/cbhh_haber_yield_1.webp",
+    "id": "h11-cbhh-lt-046"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Trong bình kín có hệ cân bằng hóa học sau: CO<sub>2</sub>(g) + H<sub>2</sub>(g) ⇌ CO(g) + H<sub>2</sub>O(g); Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0. Xét các tác động: (a) tăng nhiệt độ; (b) thêm một lượng hơi nước; (c) tăng áp suất chung của hệ; (d) dùng chất xúc tác; (e) thêm một lượng CO<sub>2</sub>. Số yếu tố tác động làm cân bằng chuyển dịch theo chiều thuận là",
+    "options": [
+      "3.",
+      "1.",
+      "4.",
+      "2."
+    ],
+    "answer": 3,
+    "explanation": "Có 2 yếu tố làm cân bằng chuyển dịch theo chiều thuận: (a) tăng nhiệt độ (vì thuận thu nhiệt) và (e) thêm CO<sub>2</sub>.",
+    "id": "h11-cbhh-lt-047"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho các cân bằng sau:<br>(1) 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0)<br>(2) N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0)<br>(3) C(s) + H<sub>2</sub>O(g) ⇌ CO(g) + H<sub>2</sub>(g) (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0)<br>(4) 2HI(g) ⇌ H<sub>2</sub>(g) + I<sub>2</sub>(g) (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0)<br>(5) CO<sub>2</sub>(g) + C(s) ⇌ 2CO(g) (Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0)<br>Số cân bằng hóa học chuyển dịch theo chiều thuận khi tăng áp suất hoặc giảm nhiệt độ là",
+    "options": [
+      "2.",
+      "1.",
+      "3.",
+      "4."
+    ],
+    "answer": 0,
+    "explanation": "Cần phản ứng có chiều thuận giảm số mol khí và Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0 ⇒ thỏa mãn gồm (1) và (2) (2 cân bằng).",
+    "id": "h11-cbhh-lt-048"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho cân bằng hóa học sau: 2NH<sub>3</sub>(g) ⇌ N<sub>2</sub>(g) + 3H<sub>2</sub>(g). Khi tăng nhiệt độ của hệ thì tỉ khối của hỗn hợp so với hydrogen giảm.",
+    "statements": [
+      {
+        "text": "a) Khi tăng nhiệt độ của hệ, cân bằng chuyển dịch theo chiều thuận.",
+        "answer": true
+      },
+      {
+        "text": "b) Phản ứng thuận là phản ứng tỏa nhiệt.",
+        "answer": false
+      },
+      {
+        "text": "c) Khi tăng áp suất của hệ, cân bằng chuyển dịch theo chiều nghịch.",
+        "answer": true
+      },
+      {
+        "text": "d) Khi tăng nồng độ của NH<sub>3</sub>, cân bằng chuyển dịch theo chiều nghịch.",
+        "answer": false
+      }
+    ],
+    "explanation": "Tăng nhiệt độ làm tỉ khối giảm ⇒ số mol khí tăng ⇒ cân bằng chuyển dịch theo chiều thuận (2 → 4 mol) ⇒ phản ứng thuận thu nhiệt (a đúng, b sai). Tăng áp suất dịch về chiều ít mol khí là chiều nghịch (c đúng). Tăng [NH<sub>3</sub>] dịch theo chiều thuận (d sai).",
+    "id": "h11-cbhh-lt-049"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Cho dung dịch Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> 0,02 M (bỏ qua sự điện li của H<sub>2</sub>O và sự thủy phân của các ion).",
+    "statements": [
+      {
+        "text": "a) Phương trình điện li của Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> là Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → Al<sub>2</sub><sup>3+</sup> + 3SO<sub>4</sub><sup>2–</sup>.",
+        "answer": false
+      },
+      {
+        "text": "b) Dung dịch Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> trong nước chứa các phần tử: Al<sup>3+</sup>, SO<sub>4</sub><sup>2–</sup>, H<sub>2</sub>O.",
+        "answer": true
+      },
+      {
+        "text": "c) Nồng độ cation trong dung dịch là 0,04 M.",
+        "answer": true
+      },
+      {
+        "text": "d) Nồng độ anion trong dung dịch là 0,03 M.",
+        "answer": false
+      }
+    ],
+    "explanation": "Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> → 2Al<sup>3+</sup> + 3SO<sub>4</sub><sup>2–</sup> (a sai). [Al<sup>3+</sup>] = 2 × 0,02 = 0,04 M (c đúng); [SO<sub>4</sub><sup>2–</sup>] = 3 × 0,02 = 0,06 M (d sai).",
+    "id": "h11-cbhh-lt-050"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Cho hai phản ứng:<br>(1) HCO<sub>3</sub><sup>–</sup> + H<sub>2</sub>O ⇌ CO<sub>3</sub><sup>2–</sup> + H<sub>3</sub>O<sup>+</sup><br>(2) HCO<sub>3</sub><sup>–</sup> + H<sub>2</sub>O ⇌ H<sub>2</sub>CO<sub>3</sub> + OH<sup>–</sup><br>Xét theo thuyết acid – base của Brønsted – Lowry:",
+    "statements": [
+      {
+        "text": "a) Trong phản ứng thuận của phản ứng (1) thì HCO<sub>3</sub><sup>–</sup> là base, H<sub>2</sub>O là acid.",
+        "answer": false
+      },
+      {
+        "text": "b) Trong phản ứng thuận của phản ứng (2) thì HCO<sub>3</sub><sup>–</sup> là acid, H<sub>2</sub>O là base.",
+        "answer": false
+      },
+      {
+        "text": "c) HCO<sub>3</sub><sup>–</sup> vừa có tính acid, vừa có tính base nên là chất lưỡng tính.",
+        "answer": true
+      },
+      {
+        "text": "d) H<sub>2</sub>O vừa có tính acid, vừa có tính base nên là chất lưỡng tính.",
+        "answer": true
+      }
+    ],
+    "explanation": "Ở (1), HCO<sub>3</sub><sup>–</sup> cho H<sup>+</sup> (acid), H<sub>2</sub>O nhận H<sup>+</sup> (base) ⇒ a sai. Ở (2), HCO<sub>3</sub><sup>–</sup> nhận H<sup>+</sup> (base), H<sub>2</sub>O cho H<sup>+</sup> (acid) ⇒ b sai. Cả HCO<sub>3</sub><sup>–</sup> và H<sub>2</sub>O đều lưỡng tính ⇒ c, d đúng.",
+    "id": "h11-cbhh-lt-051"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "VD",
+    "question": "Cho các cân bằng hóa học sau:<br>(1) N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0<br>(2) H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0<br>(3) C(s) + H<sub>2</sub>O(g) ⇌ CO(g) + H<sub>2</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0<br>(4) CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0",
+    "statements": [
+      {
+        "text": "a) Khi 4 phản ứng trên đạt trạng thái cân bằng mà tăng áp suất thì chỉ có cân bằng (1) chuyển dịch theo chiều thuận, các cân bằng (2), (3), (4) chuyển dịch theo chiều nghịch.",
+        "answer": false
+      },
+      {
+        "text": "b) Khi 4 phản ứng trên đạt trạng thái cân bằng mà tăng nhiệt độ thì các cân bằng (1), (2) chuyển dịch theo chiều nghịch, cân bằng (3), (4) chuyển dịch theo chiều thuận.",
+        "answer": true
+      },
+      {
+        "text": "c) Khi tăng nhiệt độ thì tốc độ phản ứng ở các cân bằng trên đều tăng lên.",
+        "answer": true
+      },
+      {
+        "text": "d) Khi cân bằng (1) đạt đến trạng thái cân bằng mà giảm nhiệt độ thì tỉ khối của hỗn hợp khí trong hệ so với khí O<sub>2</sub> tăng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a sai vì cân bằng (2) có số mol khí hai vế bằng nhau (2 = 2) nên không chuyển dịch khi tăng áp suất. b, c đúng. d đúng vì giảm nhiệt độ làm (1) dịch thuận ⇒ số mol khí giảm ⇒ M̄ tăng ⇒ tỉ khối tăng.",
+    "id": "h11-cbhh-lt-052"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Trong công nghiệp, khí hydrogen được điều chế qua hai giai đoạn:<br>(1) C(s) + H<sub>2</sub>O(g) ⇌ CO(g) + H<sub>2</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = 130 kJ.<br>(2) CO(g) + H<sub>2</sub>O(g) ⇌ H<sub>2</sub>(g) + CO<sub>2</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –42 kJ (xúc tác Fe<sub>2</sub>O<sub>3</sub>).",
+    "statements": [
+      {
+        "text": "a) Khi tăng nhiệt độ, cân bằng (1) sẽ chuyển dịch theo chiều thuận.",
+        "answer": true
+      },
+      {
+        "text": "b) Khi giảm nhiệt độ, cân bằng (2) sẽ chuyển dịch theo chiều nghịch.",
+        "answer": false
+      },
+      {
+        "text": "c) Ở phản ứng (2), nếu lượng hơi nước lấy dư nhiều lần so với khí CO thì hiệu suất phản ứng sẽ tăng.",
+        "answer": true
+      },
+      {
+        "text": "d) Khi tăng áp suất, cả hai phản ứng (1) và (2) đều chuyển dịch theo chiều nghịch.",
+        "answer": false
+      }
+    ],
+    "explanation": "a đúng (phản ứng (1) thu nhiệt). b sai (phản ứng (2) tỏa nhiệt nên giảm T dịch thuận). c đúng (tăng nồng độ H<sub>2</sub>O làm (2) dịch thuận). d sai vì (2) có 2 mol khí = 2 mol khí nên không bị ảnh hưởng bởi áp suất.",
+    "id": "h11-cbhh-lt-053"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Trong dung dịch muối dichromate luôn có cân bằng: Cr<sub>2</sub>O<sub>7</sub><sup>2–</sup> (da cam) + H<sub>2</sub>O ⇌ 2CrO<sub>4</sub><sup>2–</sup> (vàng) + 2H<sup>+</sup>.",
+    "statements": [
+      {
+        "text": "a) Nếu thêm vài giọt dung dịch acid HCl vào dung dịch K<sub>2</sub>CrO<sub>4</sub> thì dung dịch từ màu vàng chuyển thành màu da cam.",
+        "answer": true
+      },
+      {
+        "text": "b) Nếu thêm dung dịch NaOH vào dung dịch K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> thì dung dịch từ màu da cam chuyển sang màu vàng.",
+        "answer": true
+      },
+      {
+        "text": "c) Nếu thêm vài giọt dung dịch K<sub>2</sub>CrO<sub>4</sub> thì cân bằng trên chuyển dịch theo chiều thuận.",
+        "answer": false
+      },
+      {
+        "text": "d) Dung dịch có màu da cam trong môi trường kiềm.",
+        "answer": false
+      }
+    ],
+    "explanation": "Thêm HCl làm tăng [H<sup>+</sup>] ⇒ dịch nghịch (vàng → da cam, a đúng). Thêm NaOH làm giảm [H<sup>+</sup>] ⇒ dịch thuận (da cam → vàng, b đúng, d sai). Thêm K<sub>2</sub>CrO<sub>4</sub> làm tăng [CrO<sub>4</sub><sup>2–</sup>] ⇒ dịch nghịch (c sai).",
+    "id": "h11-cbhh-lt-054"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "VD",
+    "question": "Trong công nghiệp, ammonia được tổng hợp theo phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) (*). Kết quả nghiên cứu sự phụ thuộc của hiệu suất vào áp suất và nhiệt độ được thể hiện trong giản đồ sau:",
+    "statements": [
+      {
+        "text": "a) Phản ứng (*) thực hiện ở nhiệt độ cao nên là phản ứng thu nhiệt (Δ<sub>r</sub>H > 0).",
+        "answer": false
+      },
+      {
+        "text": "b) Khi tăng áp suất thì cân bằng của phản ứng (*) chuyển dịch theo chiều thuận.",
+        "answer": true
+      },
+      {
+        "text": "c) Hiệu suất của phản ứng ở 550 °C, 300 atm cao hơn hiệu suất ở 500 °C, 200 atm.",
+        "answer": false
+      },
+      {
+        "text": "d) Ở nhiệt độ 450 °C, 250 atm, trộn 2 mol N<sub>2</sub> với 4,5 mol H<sub>2</sub> thu được 1,2 mol NH<sub>3</sub>.",
+        "answer": true
+      }
+    ],
+    "explanation": "a sai vì khi tăng T hiệu suất giảm ⇒ thuận tỏa nhiệt (ΔH < 0). b đúng. c sai vì từ giản đồ: H(550 °C, 300 atm) ≈ 21% < H(500 °C, 200 atm) ≈ 29%. d đúng: H<sub>2</sub> hết trước (4,5/3 = 1,5 < 2), từ giản đồ H(450 °C, 250 atm) ≈ 40% ⇒ n<sub>NH<sub>3</sub></sub> = 1,5 × 2 × 40% = 1,2 mol.",
+    "image": "images/hoa11/cbhh_haber_yield_2.webp",
+    "id": "h11-cbhh-lt-055"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số và chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Xét cân bằng hóa học sau: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0.",
+    "statements": [
+      {
+        "text": "a) Phản ứng nghịch là phản ứng thu nhiệt.",
+        "answer": true
+      },
+      {
+        "text": "b) Khi giảm áp suất, cân bằng trên chuyển dịch theo chiều thuận.",
+        "answer": false
+      },
+      {
+        "text": "c) Ở nhiệt độ không đổi, nếu hằng số cân bằng của phản ứng 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g) là K<sub>C</sub> thì hằng số cân bằng của phản ứng 2SO<sub>3</sub>(g) ⇌ 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) là 1/K<sub>C</sub>.",
+        "answer": true
+      },
+      {
+        "text": "d) Khi tăng nhiệt độ thì tỉ khối của hỗn hợp khí so với H<sub>2</sub> giảm đi.",
+        "answer": true
+      }
+    ],
+    "explanation": "a đúng (thuận tỏa nhiệt nên nghịch thu nhiệt). b sai (giảm áp suất dịch về chiều tăng số mol khí là chiều nghịch). c đúng. d đúng (tăng T dịch nghịch ⇒ số mol khí tăng ⇒ M̄ giảm ⇒ tỉ khối giảm).",
+    "id": "h11-cbhh-lt-056"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Khái niệm cân bằng hóa học",
+    "level": "NB",
+    "question": "Cho các phản ứng sau:<br>(a) NaOH + HCl → NaCl + H<sub>2</sub>O<br>(b) H<sub>2</sub> + I<sub>2</sub> ⇌ 2HI<br>(c) CaCO<sub>3</sub> ⇌ CaO + CO<sub>2</sub><br>(d) KClO<sub>3</sub> → KCl + O<sub>2</sub><br>Có bao nhiêu phản ứng thuận nghịch trong các phản ứng trên?",
+    "answer": "2",
+    "explanation": "Có 2 phản ứng thuận nghịch là (b) và (c).",
+    "id": "h11-cbhh-lt-057"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho các cân bằng sau:<br>(a) 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g)<br>(b) CO(g) + H<sub>2</sub>O(g) ⇌ H<sub>2</sub>(g) + CO<sub>2</sub>(g)<br>(c) PCl<sub>5</sub>(g) ⇌ Cl<sub>2</sub>(g) + PCl<sub>3</sub>(g)<br>(d) H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)<br>Nếu tăng áp suất và giữ nguyên nhiệt độ thì có bao nhiêu cân bằng bị chuyển dịch?",
+    "answer": "2",
+    "explanation": "Có 2 cân bằng có tổng số mol khí hai vế khác nhau bị chuyển dịch là (a) (3 ≠ 2) và (c) (1 ≠ 2).",
+    "id": "h11-cbhh-lt-058"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho cân bằng hóa học sau: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2SO<sub>3</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> < 0. Cho các tác động: (1) tăng nhiệt độ, (2) tăng áp suất chung của hệ, (3) hạ nhiệt độ, (4) dùng thêm chất xúc tác V<sub>2</sub>O<sub>5</sub>, (5) giảm nồng độ SO<sub>3</sub>, (6) giảm áp suất chung của hệ. Có bao nhiêu tác động làm cân bằng chuyển dịch theo chiều nghịch?",
+    "answer": "2",
+    "explanation": "Có 2 tác động làm cân bằng chuyển dịch theo chiều nghịch là (1) tăng nhiệt độ và (6) giảm áp suất chung của hệ.",
+    "id": "h11-cbhh-lt-059"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Cho các chất (phân tử và ion): NaCl, NaOH, HNO<sub>3</sub>, H<sub>3</sub>PO<sub>4</sub>, CH<sub>3</sub>COOH, CO<sub>3</sub><sup>2–</sup>, NH<sub>4</sub><sup>+</sup>, HSO<sub>4</sub><sup>–</sup>, PO<sub>4</sub><sup>3–</sup>, OH<sup>–</sup>. Theo quan điểm của Brønsted – Lowry có bao nhiêu chất có thể là acid?",
+    "answer": "5",
+    "explanation": "Có 5 chất là acid (có khả năng cho proton H<sup>+</sup>): HNO<sub>3</sub>, H<sub>3</sub>PO<sub>4</sub>, CH<sub>3</sub>COOH, NH<sub>4</sub><sup>+</sup>, HSO<sub>4</sub><sup>–</sup>.",
+    "id": "h11-cbhh-lt-060"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Sản xuất ammonia trong công nghiệp dựa trên phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –92 kJ. Khi hệ đang ở trạng thái cân bằng, thực hiện các tác động: (a) Tăng nhiệt độ; (b) Tăng áp suất; (c) Thêm chất xúc tác; (d) Giảm nhiệt độ; (e) Lấy NH<sub>3</sub> ra khỏi hệ. Có bao nhiêu tác động làm cân bằng chuyển dịch theo chiều nghịch?",
+    "answer": "1",
+    "explanation": "Chỉ có 1 tác động là (a) tăng nhiệt độ làm cân bằng chuyển dịch theo chiều nghịch.",
+    "id": "h11-cbhh-lt-061"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Cho các chất: KNO<sub>3</sub>, HCl, HClO, H<sub>2</sub>S, Cu(OH)<sub>2</sub>, Ba(OH)<sub>2</sub>, NaHCO<sub>3</sub>. Có bao nhiêu chất điện li mạnh trong các chất trên?",
+    "answer": "4",
+    "explanation": "Có 4 chất điện li mạnh: KNO<sub>3</sub>, HCl, Ba(OH)<sub>2</sub>, NaHCO<sub>3</sub>.",
+    "id": "h11-cbhh-lt-062"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số cân bằng",
+    "level": "VD",
+    "question": "Trong một bình kín xảy ra cân bằng hóa học sau: H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g). Cho 1 mol H<sub>2</sub> và 1 mol I<sub>2</sub> vào bình kín dung tích 2 lít. Lượng HI tạo thành theo thời gian được biểu diễn bằng đồ thị dưới đây. Tính hằng số cân bằng K<sub>C</sub> (làm tròn kết quả đến hàng đơn vị).",
+    "answer": "128",
+    "explanation": "Từ đồ thị, tại trạng thái cân bằng n<sub>HI</sub> = 1,7 mol ⇒ n<sub>H<sub>2</sub></sub> = n<sub>I<sub>2</sub></sub> = 1 – 0,85 = 0,15 mol. Vì Δn = 0 nên K<sub>C</sub> = n<sub>HI</sub><sup>2</sup> / (n<sub>H<sub>2</sub></sub>·n<sub>I<sub>2</sub></sub>) = 1,7<sup>2</sup> / (0,15 × 0,15) = 128,44 ≈ 128.",
+    "image": "images/hoa11/cbhh_do_thi_mol_hi.webp",
+    "id": "h11-cbhh-lt-063"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuẩn độ acid – base",
+    "level": "TH",
+    "question": "Tiến hành chuẩn độ dung dịch NaOH chưa biết nồng độ bằng dung dịch chuẩn HCl 0,10 M với chất chỉ thị phenolphthalein: lấy 10 mL dung dịch HCl 0,10 M vào bình tam giác, thêm 1–2 giọt phenolphthalein rồi nhỏ từ từ dung dịch NaOH từ burette xuống cho đến khi dung dịch xuất hiện màu hồng nhạt bền trong 10 giây. Nếu thể tích dung dịch NaOH đã dùng là 12 mL thì nồng độ mol/L của dung dịch NaOH ban đầu là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0,08",
+    "explanation": "Tại điểm tương đương: C<sub>NaOH</sub> · V<sub>NaOH</sub> = C<sub>HCl</sub> · V<sub>HCl</sub> ⇒ C<sub>NaOH</sub> = (0,10 × 10) / 12 ≈ 0,0833 M ≈ 0,08 M.",
+    "id": "h11-cbhh-lt-064"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Trong bình kín có hệ cân bằng hóa học sau: CO<sub>2</sub>(g) + H<sub>2</sub>(g) ⇌ CO(g) + H<sub>2</sub>O(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> > 0. Thay đổi các yếu tố: (a) tăng nhiệt độ; (b) thêm một lượng hơi nước; (c) giảm áp suất chung của hệ; (d) dùng chất xúc tác; (e) thêm một lượng CO<sub>2</sub>. Có bao nhiêu sự thay đổi làm cân bằng chuyển dịch theo chiều thuận?",
+    "answer": "2",
+    "explanation": "Có 2 tác động làm cân bằng dịch chuyển theo chiều thuận là (a) tăng nhiệt độ và (e) thêm CO<sub>2</sub>.",
+    "id": "h11-cbhh-lt-065"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Xét cân bằng: 2NO<sub>2</sub>(g, nâu đỏ) ⇌ N<sub>2</sub>O<sub>4</sub>(g, không màu). Lấy 3 ống nghiệm chứa khí NO<sub>2</sub> màu giống nhau, nút kín: ống (1) để ở nhiệt độ thường, ống (2) ngâm vào cốc nước đá, ống (3) ngâm vào cốc nước nóng (như hình vẽ). Cho các phát biểu:<br>(1) Thí nghiệm nhằm chứng minh ảnh hưởng của nhiệt độ tới sự chuyển dịch cân bằng hóa học.<br>(2) Ống nghiệm ngâm trong nước đá có màu nhạt dần, chứng tỏ phản ứng thuận là phản ứng tỏa nhiệt.<br>(3) Thí nghiệm nhằm chứng minh ảnh hưởng của áp suất tới sự chuyển dịch cân bằng hóa học.<br>(4) Để thu được nhiều N<sub>2</sub>O<sub>4</sub> hơn, nên ngâm ống nghiệm chứa NO<sub>2</sub> vào cốc nước nóng.<br>(5) Sắp xếp theo chiều giảm dần màu nâu của các ống nghiệm là (1) > (2) > (3).<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ: 12, 234…).",
+    "answer": "12",
+    "explanation": "Các phát biểu đúng là (1) và (2) ⇒ 12. (3) sai (ảnh hưởng của nhiệt độ), (4) sai (nên ngâm nước đá), (5) sai (chiều giảm dần màu nâu là (3) > (1) > (2)).",
+    "image": "images/hoa11/cbhh_no2_n2o4_nhiet_do.webp",
+    "id": "h11-cbhh-lt-066"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Khái niệm cân bằng hóa học",
+    "level": "NB",
+    "question": "Tại nhiệt độ không đổi, ở trạng thái cân bằng,",
+    "options": [
+      "nồng độ của các chất trong hỗn hợp phản ứng không thay đổi.",
+      "nồng độ của các chất trong hỗn hợp phản ứng vẫn liên tục thay đổi.",
+      "phản ứng hóa học không xảy ra.",
+      "tốc độ phản ứng hóa học xảy ra chậm dần."
+    ],
+    "answer": 0,
+    "explanation": "Ở trạng thái cân bằng động, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch nên nồng độ các chất không đổi.",
+    "id": "h11-cbhh-lt-067"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Phương trình điện li viết đúng là",
+    "options": [
+      "H<sub>2</sub>SO<sub>4</sub> → 2H<sup>+</sup> + SO<sub>4</sub><sup>–</sup>.",
+      "NaOH ⇌ Na<sup>+</sup> + OH<sup>–</sup>.",
+      "HF ⇌ H<sup>+</sup> + F<sup>–</sup>.",
+      "AlCl<sub>3</sub> → Al<sup>3+</sup> + Cl<sub>3</sub><sup>–</sup>."
+    ],
+    "answer": 2,
+    "explanation": "HF là acid yếu nên điện li thuận nghịch: HF ⇌ H<sup>+</sup> + F<sup>–</sup>. Các phương trình còn lại sai điện tích ion hoặc sai mũi tên điện li mạnh.",
+    "id": "h11-cbhh-lt-068"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH và ứng dụng muối",
+    "level": "NB",
+    "question": "Hợp chất vô cơ X có một số ứng dụng: trong y học điều trị chứng dư acid ở dạ dày; điều chỉnh vị chua của nước giải khát; làm tăng độ xốp của bánh, làm mềm thực phẩm. X là chất nào trong các chất sau?",
+    "options": [
+      "Na<sub>2</sub>CO<sub>3</sub>.",
+      "NaOH.",
+      "NaHCO<sub>3</sub>.",
+      "NaCl."
+    ],
+    "answer": 2,
+    "explanation": "NaHCO<sub>3</sub> (baking soda) có tính kiềm nhẹ và dễ phân hủy sinh CO<sub>2</sub> nên dùng làm thuốc đau dạ dày và bột nở thực phẩm.",
+    "id": "h11-cbhh-lt-069"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Cho cân bằng hóa học: CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g). Biết phản ứng thuận là phản ứng thu nhiệt. Tác động nào sau đây vào hệ để cân bằng chuyển dịch theo chiều thuận?",
+    "options": [
+      "Tăng nồng độ khí CO<sub>2</sub>.",
+      "Tăng áp suất.",
+      "Giảm nhiệt độ.",
+      "Tăng nhiệt độ."
+    ],
+    "answer": 3,
+    "explanation": "Phản ứng thuận thu nhiệt nên tăng nhiệt độ làm cân bằng chuyển dịch theo chiều thuận.",
+    "id": "h11-cbhh-lt-070"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH và sự thủy phân muối",
+    "level": "TH",
+    "question": "Đạm (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> được khuyến cáo không nên bón cho đất có pH thấp (đất chua). Nguyên nhân chính của khuyến cáo là",
+    "options": [
+      "làm tăng khả năng bị rửa trôi dinh dưỡng.",
+      "tăng NH<sub>3</sub> gây độc hại cho cây trồng.",
+      "làm đất mất độ tơi xốp.",
+      "làm tăng độ chua của đất."
+    ],
+    "answer": 3,
+    "explanation": "Ion NH<sub>4</sub><sup>+</sup> bị thủy phân trong nước tạo H<sup>+</sup> (NH<sub>4</sub><sup>+</sup> + H<sub>2</sub>O ⇌ NH<sub>3</sub> + H<sub>3</sub>O<sup>+</sup>), làm đất càng chua thêm.",
+    "id": "h11-cbhh-lt-071"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Đo pH của một cốc nước chanh thấy giá trị pH bằng 2,4. Nhận định nào sau đây <b>không đúng</b>?",
+    "options": [
+      "Nước chanh có môi trường acid.",
+      "Nồng độ ion [H<sup>+</sup>] của nước chanh bằng 10<sup>–2,4</sup> mol/L.",
+      "Nồng độ ion [H<sup>+</sup>] của nước chanh bằng 2,4 mol/L.",
+      "Nồng độ ion [OH<sup>–</sup>] của nước chanh nhỏ hơn 10<sup>–7</sup> mol/L."
+    ],
+    "answer": 2,
+    "explanation": "pH = 2,4 tương ứng [H<sup>+</sup>] = 10<sup>–2,4</sup> M, không phải 2,4 mol/L.",
+    "id": "h11-cbhh-lt-072"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuẩn độ acid – base",
+    "level": "NB",
+    "question": "Một học sinh đang tiến hành chuẩn độ bằng chất chỉ thị phenolphthalein. Màu đúng của chất chỉ thị này trong môi trường acid và môi trường kiềm lần lượt là",
+    "options": [
+      "Hồng – Không màu.",
+      "Không màu – Hồng.",
+      "Đỏ – Vàng.",
+      "Hồng – Xanh."
+    ],
+    "answer": 1,
+    "explanation": "Phenolphthalein không màu trong môi trường acid/trung tính và chuyển sang màu hồng trong môi trường kiềm (pH > 8,3).",
+    "id": "h11-cbhh-lt-073"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuẩn độ acid – base",
+    "level": "TH",
+    "question": "Một học sinh tiến hành chuẩn độ để khảo sát thể tích dung dịch sulfuric acid 0,1 M (trên burette) cần dùng để trung hòa 25 mL dung dịch potassium hydroxide 0,5 M (trong bình tam giác có thêm phenolphthalein) như hình vẽ. Phát biểu nào dưới đây là đúng?",
+    "options": [
+      "Tại điểm tương đương, dung dịch chuyển từ màu hồng sang không màu.",
+      "Khi tiến hành chuẩn độ, cần nhỏ nhanh dung dịch HCl vào bình tam giác có chứa dung dịch NaOH + phenolphthalein.",
+      "Cần thực hiện phép chuẩn độ trên ít nhất 2 lần và tính giá trị trung bình cho thể tích dung dịch đã dùng.",
+      "Tại điểm tương đương, dung dịch chuyển từ không màu sang màu hồng."
+    ],
+    "answer": 0,
+    "explanation": "Bình tam giác ban đầu chứa KOH + phenolphthalein nên có màu hồng; khi nhỏ H<sub>2</sub>SO<sub>4</sub> đến điểm tương đương dung dịch mất màu hồng (chuyển sang không màu). Phép chuẩn độ chuẩn cần lặp lại ít nhất 3 lần.",
+    "image": "images/hoa11/cbhh_chuan_do_h2so4_koh.webp",
+    "id": "h11-cbhh-lt-074"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuẩn độ acid – base",
+    "level": "TH",
+    "question": "Tiến hành chuẩn độ 25 mL dung dịch potassium hydroxide (KOH) 0,5 M bằng dung dịch sulfuric acid (H<sub>2</sub>SO<sub>4</sub>) 0,1 M như hình vẽ. Thể tích dung dịch sulfuric acid cần dùng để trung hòa vừa đủ là",
+    "options": [
+      "125 mL.",
+      "62,5 mL.",
+      "50 mL.",
+      "100 mL."
+    ],
+    "answer": 1,
+    "explanation": "n<sub>OH<sup>–</sup></sub> = 0,025 × 0,5 = 0,0125 mol ⇒ n<sub>H<sub>2</sub>SO<sub>4</sub></sub> = 0,0125 / 2 = 0,00625 mol ⇒ V = 0,00625 / 0,1 = 0,0625 L = 62,5 mL.",
+    "image": "images/hoa11/cbhh_chuan_do_h2so4_koh.webp",
+    "id": "h11-cbhh-lt-075"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuẩn độ acid – base",
+    "level": "VD",
+    "question": "Trong phép chuẩn độ HNO<sub>3</sub> bằng KOH, hình nào dưới đây thể hiện đúng nhất các ion có mặt tại điểm cuối được biểu thị trên đường chuẩn độ?",
+    "options": [
+      "Hình A.",
+      "Hình B.",
+      "Hình C.",
+      "Hình D."
+    ],
+    "answer": 0,
+    "explanation": "Trên đường chuẩn độ, điểm cuối có pH > 7 (dư một lượng nhỏ KOH) nên trong bình tam giác có mặt ion K<sup>+</sup>, NO<sub>3</sub><sup>–</sup> và lượng nhỏ OH<sup>–</sup> dư, tương ứng Hình A.",
+    "image": "images/hoa11/cbhh_chuan_do_hno3_koh.webp",
+    "id": "h11-cbhh-lt-076"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuẩn độ acid – base",
+    "level": "TH",
+    "question": "Các bước mô tả cách tiến hành chuẩn độ dung dịch NaOH bằng dung dịch HCl:<br>(1) Thêm vài giọt chất chỉ thị thích hợp vào dung dịch.<br>(2) Ghi lại thể tích HCl cuối cùng và lặp lại để thu được kết quả phù hợp.<br>(3) Thêm HCl vào burette và ghi thể tích.<br>(4) Lấy 25 mL dung dịch NaOH vào bình nón bằng pipette.<br>(5) Mở khóa burette, nhỏ từng giọt dung dịch HCl vào NaOH, lắc đều cho đến khi đạt đến điểm kết thúc.<br>Thứ tự thực hiện hợp lí các bước trên là",
+    "options": [
+      "(4) → (3) → (1) → (5) → (2).",
+      "(4) → (1) → (3) → (5) → (2).",
+      "(4) → (1) → (5) → (3) → (2).",
+      "(3) → (1) → (4) → (5) → (2)."
+    ],
+    "answer": 1,
+    "explanation": "Quy trình chuẩn: lấy NaOH vào bình nón (4) → thêm chỉ thị vào bình nón (1) → nạp HCl vào burette và ghi vạch đầu (3) → nhỏ từ từ HCl đến điểm kết thúc (5) → ghi thể tích và lặp lại (2).",
+    "id": "h11-cbhh-lt-077"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Trong dung dịch nitric acid HNO<sub>3</sub> (bỏ qua sự phân li của H<sub>2</sub>O) có những phần tử nào?",
+    "options": [
+      "H<sup>+</sup>, NO<sub>3</sub><sup>–</sup>.",
+      "H<sup>+</sup>, NO<sub>3</sub><sup>–</sup>, H<sub>2</sub>O.",
+      "H<sup>+</sup>, NO<sub>3</sub><sup>–</sup>, HNO<sub>3</sub>.",
+      "H<sup>+</sup>, NO<sub>3</sub><sup>–</sup>, HNO<sub>3</sub>, H<sub>2</sub>O."
+    ],
+    "answer": 1,
+    "explanation": "HNO<sub>3</sub> là chất điện li mạnh, phân li hoàn toàn thành H<sup>+</sup> và NO<sub>3</sub><sup>–</sup> trong nước, nên dung dịch gồm H<sup>+</sup>, NO<sub>3</sub><sup>–</sup> và H<sub>2</sub>O.",
+    "id": "h11-cbhh-lt-078"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Trong dung dịch acetic acid CH<sub>3</sub>COOH (bỏ qua sự phân li của H<sub>2</sub>O) có những phần tử nào?",
+    "options": [
+      "H<sup>+</sup>, CH<sub>3</sub>COO<sup>–</sup>.",
+      "H<sup>+</sup>, CH<sub>3</sub>COO<sup>–</sup>, H<sub>2</sub>O.",
+      "CH<sub>3</sub>COOH, H<sup>+</sup>, CH<sub>3</sub>COO<sup>–</sup>, H<sub>2</sub>O.",
+      "CH<sub>3</sub>COOH, CH<sub>3</sub>COO<sup>–</sup>, H<sup>+</sup>."
+    ],
+    "answer": 2,
+    "explanation": "CH<sub>3</sub>COOH là chất điện li yếu, chỉ phân li một phần nên trong dung dịch có cả phân tử CH<sub>3</sub>COOH, ion H<sup>+</sup>, CH<sub>3</sub>COO<sup>–</sup> và dung môi H<sub>2</sub>O.",
+    "id": "h11-cbhh-lt-079"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "NB",
+    "question": "Dãy chất nào sau đây khi tan trong nước đều là chất điện li mạnh?",
+    "options": [
+      "H<sub>2</sub>SO<sub>4</sub>, Cu(NO<sub>3</sub>)<sub>2</sub>, CaCl<sub>2</sub>, H<sub>2</sub>S.",
+      "HCl, H<sub>3</sub>PO<sub>4</sub>, Fe(NO<sub>3</sub>)<sub>3</sub>, NaOH.",
+      "HNO<sub>3</sub>, CH<sub>3</sub>COOH, BaCl<sub>2</sub>, KOH.",
+      "H<sub>2</sub>SO<sub>4</sub>, MgCl<sub>2</sub>, Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>, Ba(OH)<sub>2</sub>."
+    ],
+    "answer": 3,
+    "explanation": "H<sub>2</sub>SO<sub>4</sub> (acid mạnh), Ba(OH)<sub>2</sub> (base mạnh), MgCl<sub>2</sub> và Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> (muối tan) đều là chất điện li mạnh.",
+    "id": "h11-cbhh-lt-080"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Cho các chất dưới đây: HClO<sub>4</sub>, HClO, HF, HNO<sub>3</sub>, H<sub>2</sub>S, H<sub>2</sub>SO<sub>3</sub>, NaOH, NaCl, CuSO<sub>4</sub>, CH<sub>3</sub>COOH. Số chất thuộc loại chất điện li mạnh là",
+    "options": [
+      "5.",
+      "6.",
+      "7.",
+      "4."
+    ],
+    "answer": 0,
+    "explanation": "Có 5 chất điện li mạnh: HClO<sub>4</sub>, HNO<sub>3</sub>, NaOH, NaCl, CuSO<sub>4</sub>. (HClO, HF, H<sub>2</sub>S, H<sub>2</sub>SO<sub>3</sub>, CH<sub>3</sub>COOH đều là acid yếu).",
+    "id": "h11-cbhh-lt-081"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Hình dưới đây biểu thị sự phân li của hai acid có dạng HX (cùng nồng độ ban đầu) trong nước. Phát biểu nào dưới đây <b>không đúng</b>?",
+    "options": [
+      "Dung dịch acid trong cốc A là acid yếu.",
+      "Trong cốc B, acid HX phân li hoàn toàn tạo ion H<sub>3</sub>O<sup>+</sup> và X<sup>–</sup>.",
+      "Trong cốc A, acid HX phân li một phần thành các ion.",
+      "Dung dịch acid trong cốc A có pH thấp hơn pH của cốc B."
+    ],
+    "answer": 3,
+    "explanation": "Cốc A là acid yếu (còn nhiều phân tử HX chưa phân li) nên [H<sub>3</sub>O<sup>+</sup>] nhỏ hơn cốc B ⇒ pH của cốc A cao hơn pH của cốc B.",
+    "image": "images/hoa11/cbhh_phan_li_hx.webp",
+    "id": "h11-cbhh-lt-082"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Hình dưới biểu thị sự phân li của ba acid HA (A = X, Y hoặc Z) có cùng nồng độ trong nước (phân tử nước đã được bỏ qua). Phát biểu nào dưới đây đúng?",
+    "options": [
+      "Acid mạnh nhất là HZ.",
+      "Acid yếu nhất là HY.",
+      "Chiều giảm dần lực acid của các HA là: HY > HZ > HX.",
+      "HX là chất điện li mạnh."
+    ],
+    "answer": 2,
+    "explanation": "Số phân tử đã phân li thành H<sub>3</sub>O<sup>+</sup> và A<sup>–</sup> giảm dần theo thứ tự: HY (5 cặp ion) > HZ (3 cặp ion) > HX (1 cặp ion) ⇒ lực acid giảm dần: HY > HZ > HX.",
+    "image": "images/hoa11/cbhh_phan_li_hx_hy_hz.webp",
+    "id": "h11-cbhh-lt-083"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Lựa chọn sản phẩm thích hợp điền vào chỗ trống trong cân bằng sau: HSO<sub>4</sub><sup>–</sup> + H<sub>2</sub>O ⇌ ... + H<sub>3</sub>O<sup>+</sup> (hoặc tương đương khi HSO<sub>4</sub><sup>–</sup> nhận proton trong môi trường phù hợp: HSO<sub>4</sub><sup>–</sup> + H<sub>2</sub>O ⇌ ... + OH<sup>–</sup>).",
+    "options": [
+      "SO<sub>4</sub><sup>2–</sup>.",
+      "H<sup>+</sup>.",
+      "H<sub>3</sub>O<sup>+</sup>.",
+      "H<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "answer": 3,
+    "explanation": "Theo phương trình trong đề: HSO<sub>4</sub><sup>–</sup> + H<sub>2</sub>O ⇌ H<sub>2</sub>SO<sub>4</sub> + OH<sup>–</sup> (bảo toàn nguyên tố và điện tích: sản phẩm còn thiếu là H<sub>2</sub>SO<sub>4</sub>).",
+    "id": "h11-cbhh-lt-084"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Quan sát hình biểu diễn cân bằng: HS<sup>–</sup>(aq) + HF(aq) ⇌ F<sup>–</sup>(aq) + H<sub>2</sub>S(aq). Phát biểu nào dưới đây đúng?",
+    "options": [
+      "Trong phản ứng thuận, HS<sup>–</sup> đóng vai trò là acid.",
+      "Trong phản ứng nghịch, F<sup>–</sup> đóng vai trò là base.",
+      "Cặp HS<sup>–</sup>/H<sub>2</sub>S là cặp acid/base liên hợp.",
+      "Trong phản ứng thuận, chất cho H<sup>+</sup> là HS<sup>–</sup>."
+    ],
+    "answer": 1,
+    "explanation": "Trong phản ứng nghịch, F<sup>–</sup> nhận proton (H<sup>+</sup>) từ H<sub>2</sub>S tạo HF nên F<sup>–</sup> là base. (Lưu ý: cặp acid/base liên hợp đúng phải viết là H<sub>2</sub>S/HS<sup>–</sup>).",
+    "image": "images/hoa11/cbhh_h2s_hf_can_bang.webp",
+    "id": "h11-cbhh-lt-085"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho cân bằng hóa học sau: H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –9,6 kJ. Nhận xét nào sau đây <b>không đúng</b>?",
+    "options": [
+      "Khi tăng nhiệt độ, cân bằng trên chuyển dịch theo chiều nghịch.",
+      "Ở nhiệt độ không đổi, khi tăng áp suất thì cân bằng không bị chuyển dịch.",
+      "Ở nhiệt độ không đổi, khi tăng nồng độ H<sub>2</sub> hoặc I<sub>2</sub> thì giá trị hằng số cân bằng tăng.",
+      "Ở trạng thái cân bằng, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch."
+    ],
+    "answer": 2,
+    "explanation": "Hằng số cân bằng K<sub>C</sub> chỉ phụ thuộc vào bản chất phản ứng và nhiệt độ, không phụ thuộc vào nồng độ.",
+    "id": "h11-cbhh-lt-086"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "NB",
+    "question": "Trong công nghiệp, ammonia được tổng hợp theo quá trình Haber: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –91,8 kJ. Nếu phản ứng đang ở trạng thái cân bằng, yếu tố nào sau đây làm cân bằng dịch chuyển theo chiều nghịch?",
+    "options": [
+      "Tăng nhiệt độ.",
+      "Tăng áp suất.",
+      "Thêm xúc tác bột sắt.",
+      "Không có yếu tố nào trong ba yếu tố trên."
+    ],
+    "answer": 0,
+    "explanation": "Phản ứng thuận tỏa nhiệt nên tăng nhiệt độ làm cân bằng dịch chuyển theo chiều nghịch (thu nhiệt).",
+    "id": "h11-cbhh-lt-087"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số cân bằng",
+    "level": "VD",
+    "question": "Cho hai phản ứng thuận nghịch ở cùng nhiệt độ:<br>(1) H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)<br>(2) ½H<sub>2</sub>(g) + ½I<sub>2</sub>(g) ⇌ HI(g)<br>Cho các nhận xét:<br>(a) Hằng số cân bằng của hai phản ứng trên không bằng nhau.<br>(b) Hằng số cân bằng của phản ứng (1) gấp đôi hằng số cân bằng của phản ứng (2).<br>(c) Nếu hằng số cân bằng của phản ứng (1) bằng 64 thì hằng số cân bằng của phản ứng (2) bằng 8.<br>(d) Nếu hằng số cân bằng của phản ứng (1) bằng 64 thì hằng số cân bằng của phản ứng HI(g) ⇌ ½H<sub>2</sub>(g) + ½I<sub>2</sub>(g) bằng 0,25.<br>Các nhận xét đúng là",
+    "options": [
+      "(a) và (b).",
+      "(b) và (c).",
+      "(a) và (c).",
+      "(a) và (d)."
+    ],
+    "answer": 2,
+    "explanation": "K<sub>C(2)</sub> = √K<sub>C(1)</sub> = √64 = 8 ⇒ (a) và (c) đúng. (b) sai; (d) sai vì K<sub>C(3)</sub> = 1/K<sub>C(2)</sub> = 1/8 = 0,125.",
+    "id": "h11-cbhh-lt-088"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Dung dịch nào sau đây có pH > 7?",
+    "options": [
+      "HCl.",
+      "NaCl.",
+      "Ca(OH)<sub>2</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "answer": 2,
+    "explanation": "Ca(OH)<sub>2</sub> là base mạnh nên dung dịch có pH > 7.",
+    "id": "h11-cbhh-lt-089"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Dung dịch nào sau đây có pH < 7?",
+    "options": [
+      "NaOH.",
+      "Ca(OH)<sub>2</sub>.",
+      "CH<sub>3</sub>COOH.",
+      "NaCl."
+    ],
+    "answer": 2,
+    "explanation": "CH<sub>3</sub>COOH là dung dịch acid nên có pH < 7.",
+    "id": "h11-cbhh-lt-090"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "pH của dung dịch nào sau đây có giá trị nhỏ nhất?",
+    "options": [
+      "Dung dịch HCl 0,1 M.",
+      "Dung dịch CH<sub>3</sub>COOH 0,1 M.",
+      "Dung dịch NaCl 0,1 M.",
+      "Dung dịch NaOH 0,01 M."
+    ],
+    "answer": 0,
+    "explanation": "HCl là acid mạnh phân li hoàn toàn cho [H<sup>+</sup>] = 0,1 M (pH = 1), nhỏ nhất trong 4 dung dịch.",
+    "id": "h11-cbhh-lt-091"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Trong số các dung dịch có cùng nồng độ 0,1 M dưới đây, dung dịch chất nào có giá trị pH nhỏ nhất?",
+    "options": [
+      "Ba(OH)<sub>2</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>.",
+      "HCl.",
+      "NaOH."
+    ],
+    "answer": 1,
+    "explanation": "H<sub>2</sub>SO<sub>4</sub> 0,1 M cho [H<sup>+</sup>] lớn nhất (≈ 0,2 M, pH ≈ 0,7 < pH của HCl 0,1 M là 1).",
+    "id": "h11-cbhh-lt-092"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Một dung dịch có nồng độ [H<sup>+</sup>] = 3,0 × 10<sup>–10</sup> M. Môi trường của dung dịch là",
+    "options": [
+      "base.",
+      "trung tính.",
+      "acid.",
+      "không xác định được."
+    ],
+    "answer": 0,
+    "explanation": "[H<sup>+</sup>] = 3,0 × 10<sup>–10</sup> < 10<sup>–7</sup> M ⇒ pH > 7 ⇒ môi trường base.",
+    "id": "h11-cbhh-lt-093"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Một dung dịch có [OH<sup>–</sup>] = 5 × 10<sup>–9</sup> M. Môi trường của dung dịch là",
+    "options": [
+      "base.",
+      "trung tính.",
+      "acid.",
+      "không xác định được."
+    ],
+    "answer": 2,
+    "explanation": "[OH<sup>–</sup>] = 5 × 10<sup>–9</sup> < 10<sup>–7</sup> M ⇒ [H<sup>+</sup>] > 10<sup>–7</sup> M ⇒ môi trường acid.",
+    "id": "h11-cbhh-lt-094"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Dung dịch X có [OH<sup>–</sup>] = 10<sup>–2</sup> M. Giá trị pH của dung dịch X là",
+    "options": [
+      "2.",
+      "11.",
+      "3.",
+      "12."
+    ],
+    "answer": 3,
+    "explanation": "pOH = –log(10<sup>–2</sup>) = 2 ⇒ pH = 14 – 2 = 12.",
+    "id": "h11-cbhh-lt-095"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Giá trị pH của dung dịch HCl 0,01 M là",
+    "options": [
+      "2.",
+      "12.",
+      "10.",
+      "4."
+    ],
+    "answer": 0,
+    "explanation": "[H<sup>+</sup>] = 0,01 = 10<sup>–2</sup> M ⇒ pH = 2.",
+    "id": "h11-cbhh-lt-096"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "NB",
+    "question": "Dung dịch Ba(OH)<sub>2</sub> 0,005 M có pH bằng",
+    "options": [
+      "3.",
+      "2.",
+      "11.",
+      "12."
+    ],
+    "answer": 3,
+    "explanation": "[OH<sup>–</sup>] = 2 × 0,005 = 0,01 = 10<sup>–2</sup> M ⇒ pOH = 2 ⇒ pH = 12.",
+    "id": "h11-cbhh-lt-097"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "TH",
+    "question": "Trong dung dịch Ba(OH)<sub>2</sub> có pH = 12, nồng độ mol của dung dịch Ba(OH)<sub>2</sub> là",
+    "options": [
+      "0,00005 M.",
+      "0,0001 M.",
+      "0,0005 M.",
+      "0,005 M."
+    ],
+    "answer": 3,
+    "explanation": "pH = 12 ⇒ pOH = 2 ⇒ [OH<sup>–</sup>] = 0,01 M ⇒ C<sub>Ba(OH)<sub>2</sub></sub> = 0,01 / 2 = 0,005 M.",
+    "id": "h11-cbhh-lt-098"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "TH",
+    "question": "Dung dịch X chứa NaOH 0,01 M và Ba(OH)<sub>2</sub> 0,005 M. Giá trị pH của dung dịch X là",
+    "options": [
+      "12,3.",
+      "1,7.",
+      "2.",
+      "12."
+    ],
+    "answer": 0,
+    "explanation": "[OH<sup>–</sup>] = 0,01 + 2 × 0,005 = 0,02 M ⇒ pOH = –log(0,02) ≈ 1,70 ⇒ pH = 14 – 1,70 = 12,3.",
+    "id": "h11-cbhh-lt-099"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "TH",
+    "question": "Dung dịch X chứa HCl 0,06 M và H<sub>2</sub>SO<sub>4</sub> 0,04 M. Giá trị pH của dung dịch X là",
+    "options": [
+      "1.",
+      "0,85.",
+      "0,80.",
+      "1,2."
+    ],
+    "answer": 1,
+    "explanation": "[H<sup>+</sup>] = 0,06 + 2 × 0,04 = 0,14 M ⇒ pH = –log(0,14) ≈ 0,85.",
+    "id": "h11-cbhh-lt-100"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "TH",
+    "question": "Thêm nước vào 10 mL dung dịch HCl 1,0 mol/L để được 1 000 mL dung dịch. Dung dịch mới thu được có pH thay đổi như thế nào so với dung dịch ban đầu?",
+    "options": [
+      "pH giảm đi 2 đơn vị.",
+      "pH giảm đi 0,5 đơn vị.",
+      "pH tăng gấp đôi.",
+      "pH tăng 2 đơn vị."
+    ],
+    "answer": 3,
+    "explanation": "Ban đầu: [H<sup>+</sup>] = 1,0 M ⇒ pH = 0. Sau khi pha loãng 100 lần: [H<sup>+</sup>] = 0,01 M ⇒ pH = 2. Vậy pH tăng 2 đơn vị.",
+    "id": "h11-cbhh-lt-101"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "TH",
+    "question": "Pha loãng dung dịch HCl có pH = 3 bao nhiêu lần để được dung dịch mới có pH = 4?",
+    "options": [
+      "5.",
+      "4.",
+      "9.",
+      "10."
+    ],
+    "answer": 3,
+    "explanation": "pH tăng 1 đơn vị ⇒ [H<sup>+</sup>] giảm 10 lần ⇒ cần pha loãng dung dịch 10 lần.",
+    "id": "h11-cbhh-lt-102"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "TH",
+    "question": "Pha loãng 1 lít dung dịch NaOH có pH = 9 bằng nước để được dung dịch mới có pH = 8. Thể tích nước cần dùng là",
+    "options": [
+      "5 lít.",
+      "4 lít.",
+      "9 lít.",
+      "10 lít."
+    ],
+    "answer": 2,
+    "explanation": "pH giảm 1 đơn vị (từ 9 xuống 8) ⇒ thể tích dung dịch tăng 10 lần (thành 10 lít) ⇒ V<sub>H<sub>2</sub>O</sub> cần thêm = 10 – 1 = 9 lít.",
+    "id": "h11-cbhh-lt-103"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "VD",
+    "question": "Ammonia được tổng hợp theo phản ứng: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) (1). Sự phụ thuộc của hiệu suất vào áp suất và nhiệt độ được cho ở giản đồ dưới. Cho các phát biểu:<br>(a) Hiệu suất của phản ứng ở 500 °C, 300 atm cao hơn hiệu suất ở 450 °C, 200 atm.<br>(b) Khi tăng áp suất thì cân bằng của phản ứng (1) chuyển dịch theo chiều thuận.<br>(c) Phản ứng (1) thực hiện ở nhiệt độ cao nên là phản ứng thu nhiệt.<br>(d) Ở nhiệt độ 500 °C, 250 atm, 2 mol N<sub>2</sub> tác dụng với 3 mol H<sub>2</sub> thu được 0,6 mol NH<sub>3</sub>.<br>Các phát biểu đúng là",
+    "options": [
+      "(a), (c).",
+      "(b), (c).",
+      "(a), (b).",
+      "(b), (d)."
+    ],
+    "answer": 3,
+    "explanation": "(b) đúng; (d) đúng vì H<sub>2</sub> hết trước (3/3 = 1 < 2), ở 500 °C, 250 atm có H ≈ 30% ⇒ n<sub>NH<sub>3</sub></sub> = 2 × 30% = 0,6 mol. (a) sai (H(500 °C, 300 atm) ≈ 31% < H(450 °C, 200 atm) ≈ 36%), (c) sai (thuận tỏa nhiệt).",
+    "image": "images/hoa11/cbhh_haber_yield_3.webp",
+    "id": "h11-cbhh-lt-104"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "TH",
+    "question": "Một học sinh tiến hành thêm từ từ dung dịch sulfuric acid vào dung dịch ammonia cho đến dư. Ý nào phù hợp với sự thay đổi pH của dung dịch phản ứng?",
+    "options": [
+      "pH của ammonia lúc bắt đầu: 11; pH sau khi sulfuric acid dư: 7.",
+      "pH của ammonia lúc bắt đầu: 7; pH sau khi sulfuric acid dư: 12.",
+      "pH của ammonia lúc bắt đầu: 11; pH sau khi sulfuric acid dư: 2.",
+      "pH của ammonia lúc bắt đầu: 3; pH sau khi sulfuric acid dư: 8."
+    ],
+    "answer": 2,
+    "explanation": "Dung dịch NH<sub>3</sub> ban đầu có môi trường base (pH ≈ 11); khi thêm dư H<sub>2</sub>SO<sub>4</sub> dung dịch có môi trường acid mạnh (pH ≈ 2).",
+    "id": "h11-cbhh-lt-105"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH trong đời sống",
+    "level": "NB",
+    "question": "Người bị đau dạ dày thường bị dư thừa acid. Người bị đau dạ dày <b>không nên</b> sử dụng nhiều sản phẩm nào sau đây?",
+    "options": [
+      "Nước tinh khiết (pH = 7).",
+      "Nước chanh (pH ≈ 2,5).",
+      "Sữa (pH = 6,5).",
+      "Nước sô đa (pH = 8,5)."
+    ],
+    "answer": 1,
+    "explanation": "Nước chanh có tính acid mạnh (pH ≈ 2,5), sẽ làm tăng lượng acid trong dạ dày.",
+    "id": "h11-cbhh-lt-106"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuẩn độ acid – base",
+    "level": "NB",
+    "question": "Thiết bị trong hình dưới đây có tên gọi là",
+    "options": [
+      "Pipette.",
+      "Ống đong.",
+      "Burette.",
+      "Ống nghiệm."
+    ],
+    "answer": 2,
+    "explanation": "Đây là ống burette có vạch chia và khóa ở phía dưới, dùng để nhỏ chính xác thể tích dung dịch chuẩn khi chuẩn độ.",
+    "image": "images/hoa11/cbhh_burette.webp",
+    "id": "h11-cbhh-lt-107"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Cho các phát biểu:<br>(a) Chất không tan trong nước là chất điện li yếu.<br>(b) Tất cả các chất tan được trong nước đều là chất điện li mạnh.<br>(c) Chất điện li yếu là chất khi tan trong nước chỉ có một số phân tử hòa tan phân li thành ion, phần còn lại vẫn tồn tại dưới dạng phân tử trong dung dịch.<br>(d) Trong phương trình điện li của chất điện li mạnh, quá trình điện li được biểu diễn bằng mũi tên một chiều.<br>(e) Nước là chất điện li yếu.<br>Số phát biểu đúng là",
+    "options": [
+      "3.",
+      "4.",
+      "5.",
+      "2."
+    ],
+    "answer": 0,
+    "explanation": "Có 3 phát biểu đúng là (c), (d), (e). (a) sai (nhiều muối ít tan như BaSO<sub>4</sub> là chất điện li mạnh phần tan hoặc không phải yếu); (b) sai (đường, ethanol tan nhưng không điện li).",
+    "id": "h11-cbhh-lt-108"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry và pH",
+    "level": "TH",
+    "question": "Cho các phát biểu:<br>(a) Trong môi trường acid, phenolphthalein chuyển màu hồng.<br>(b) Môi trường acid là môi trường có pH < 7.<br>(c) Trong các phản ứng, H<sub>2</sub>O chỉ đóng vai trò là base.<br>(d) Theo thuyết Brønsted – Lowry, acid là chất cho proton, base là chất nhận proton.<br>(e) Trong môi trường dung dịch có pH > 12, phenolphthalein có màu hồng.<br>Số phát biểu đúng là",
+    "options": [
+      "4.",
+      "5.",
+      "2.",
+      "3."
+    ],
+    "answer": 3,
+    "explanation": "Có 3 phát biểu đúng: (b), (d), (e). (a) sai (acid không màu), (c) sai (H<sub>2</sub>O lưỡng tính).",
+    "id": "h11-cbhh-lt-109"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Cho các phát biểu:<br>(a) HCl khi tan trong nước cho dung dịch có pH < 7.<br>(b) Dãy các chất: HF, NaF, NaOH đều là chất điện li mạnh.<br>(c) Dãy các chất: C<sub>2</sub>H<sub>5</sub>OH, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, CH<sub>3</sub>CHO là các chất điện li yếu.<br>(d) Những chất khi tan trong nước cho dung dịch dẫn điện được gọi là những chất điện li.<br>Số phát biểu đúng là",
+    "options": [
+      "2.",
+      "3.",
+      "1.",
+      "4."
+    ],
+    "answer": 0,
+    "explanation": "Có 2 phát biểu đúng là (a) và (d). (b) sai vì HF là chất điện li yếu; (c) sai vì cả 3 chất đều là chất không điện li.",
+    "id": "h11-cbhh-lt-110"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH của dung dịch",
+    "level": "TH",
+    "question": "Giá trị pH của một dung dịch tăng từ 3 đến 5. Cho các nhận định sau:<br>(1) Nồng độ ion H<sup>+</sup> của dung dịch giảm 20 lần.<br>(2) Nồng độ OH<sup>–</sup> của dung dịch khi pH = 5 là 10<sup>–9</sup> M.<br>(3) Nồng độ H<sup>+</sup> của dung dịch khi pH = 3 là 10<sup>–3</sup> M.<br>(4) Dung dịch ban đầu là một acid có nồng độ H<sup>+</sup> là 0,001 M.<br>(5) Dung dịch ban đầu là một base có nồng độ 0,001 M.<br>Số phát biểu <b>sai</b> là",
+    "options": [
+      "2.",
+      "3.",
+      "1.",
+      "4."
+    ],
+    "answer": 0,
+    "explanation": "Có 2 phát biểu sai là (1) (giảm 10<sup>2</sup> = 100 lần, không phải 20 lần) và (5) (pH = 3 là dung dịch acid, không phải base).",
+    "id": "h11-cbhh-lt-111"
+  },
+  {
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Khái niệm cân bằng hóa học",
+    "level": "NB",
+    "question": "Cho các nhận xét sau:<br>(a) Ở trạng thái cân bằng, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.<br>(b) Ở trạng thái cân bằng, các chất không phản ứng với nhau.<br>(c) Ở trạng thái cân bằng, nồng độ chất sản phẩm luôn lớn hơn nồng độ chất ban đầu.<br>(d) Ở trạng thái cân bằng, nồng độ các chất không thay đổi.<br>Các nhận xét đúng là",
+    "options": [
+      "(a) và (b).",
+      "(b) và (c).",
+      "(a) và (c).",
+      "(a) và (d)."
+    ],
+    "answer": 3,
+    "explanation": "Ở trạng thái cân bằng động, v<sub>thuận</sub> = v<sub>nghịch</sub> và nồng độ các chất không đổi ⇒ (a) và (d) đúng.",
+    "id": "h11-cbhh-lt-112"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Hai thuyết phổ biến trong hóa học khi định nghĩa về acid – base là thuyết Arrhenius (acid phân li ra H<sup>+</sup>, base phân li ra OH<sup>–</sup> trong nước) và thuyết Brønsted – Lowry (acid là chất cho proton H<sup>+</sup>, base là chất nhận proton H<sup>+</sup>).",
+    "statements": [
+      {
+        "text": "a) Theo thuyết Arrhenius thì HCl là acid, Ba(OH)<sub>2</sub> là base.",
+        "answer": true
+      },
+      {
+        "text": "b) Thuyết Brønsted – Lowry tổng quát hơn thuyết Arrhenius, vì những chất không có nhóm –OH như NH<sub>3</sub>, SO<sub>3</sub><sup>2–</sup>, CO<sub>3</sub><sup>2–</sup> cũng là base do có khả năng nhận proton.",
+        "answer": true
+      },
+      {
+        "text": "c) Theo thuyết Brønsted – Lowry, trong phản ứng HCl + H<sub>2</sub>O → H<sub>3</sub>O<sup>+</sup> + Cl<sup>–</sup>, HCl đóng vai trò là base.",
+        "answer": false
+      },
+      {
+        "text": "d) Theo thuyết Brønsted – Lowry, trong phản ứng nghịch của NH<sub>3</sub> + HCO<sub>3</sub><sup>–</sup> ⇌ NH<sub>4</sub><sup>+</sup> + CO<sub>3</sub><sup>2–</sup>, NH<sub>4</sub><sup>+</sup> đóng vai trò là base, CO<sub>3</sub><sup>2–</sup> đóng vai trò là acid.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, b đúng. c sai vì HCl cho H<sup>+</sup> nên là acid. d sai vì ở chiều nghịch, NH<sub>4</sub><sup>+</sup> cho H<sup>+</sup> (acid) và CO<sub>3</sub><sup>2–</sup> nhận H<sup>+</sup> (base).",
+    "id": "h11-cbhh-lt-113"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Thuyết Brønsted – Lowry được sử dụng để xác định một chất trong dung dịch là acid hay base.",
+    "statements": [
+      {
+        "text": "a) Base là một chất làm tăng nồng độ ion hydroxide trong nước.",
+        "answer": false
+      },
+      {
+        "text": "b) Acid là chất có khả năng cho proton; base là chất có khả năng nhận proton.",
+        "answer": true
+      },
+      {
+        "text": "c) Tất cả mọi acid và base đều phân li hoàn toàn trong nước.",
+        "answer": false
+      },
+      {
+        "text": "d) Các ion tác dụng với nước nếu tạo ra H<sub>3</sub>O<sup>+</sup> là acid, nếu tạo ra OH<sup>–</sup> là base.",
+        "answer": true
+      }
+    ],
+    "explanation": "a là định nghĩa theo Arrhenius chứ không phải định nghĩa tổng quát của Brønsted – Lowry (sai). b, d đúng. c sai vì có acid yếu, base yếu chỉ phân li một phần.",
+    "id": "h11-cbhh-lt-114"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Thực hiện thí nghiệm thử tính dẫn điện với 3 chất tan khác nhau là ethanol, potassium chloride 0,1 M và acetic acid 0,1 M như hình dưới đây.",
+    "statements": [
+      {
+        "text": "a) Dung dịch ethanol không dẫn điện.",
+        "answer": true
+      },
+      {
+        "text": "b) Bóng đèn nối tại cốc đựng dung dịch KCl sáng hơn bóng đèn tại cốc đựng dung dịch acetic acid.",
+        "answer": true
+      },
+      {
+        "text": "c) Trong dung dịch acetic acid chỉ chứa các ion.",
+        "answer": false
+      },
+      {
+        "text": "d) Acetic acid và potassium chloride đều là các chất điện li.",
+        "answer": true
+      }
+    ],
+    "explanation": "Ethanol không điện li nên đèn không sáng (a đúng). KCl điện li mạnh nên nồng độ ion lớn hơn CH<sub>3</sub>COOH (điện li yếu) ⇒ đèn sáng hơn (b, d đúng). Trong dung dịch CH<sub>3</sub>COOH chủ yếu vẫn là phân tử CH<sub>3</sub>COOH chưa phân li (c sai).",
+    "image": "images/hoa11/cbhh_dan_dien_3_coc.webp",
+    "id": "h11-cbhh-lt-115"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH trong đời sống",
+    "level": "TH",
+    "question": "Một học sinh làm thí nghiệm xác định độ pH của đất: lấy một lượng đất cho vào nước rồi lọc lấy phần dung dịch, dùng máy đo được giá trị pH là 4,52.",
+    "statements": [
+      {
+        "text": "a) Môi trường của dung dịch thu được là acid.",
+        "answer": true
+      },
+      {
+        "text": "b) Dung dịch trên có nồng độ [H<sup>+</sup>] < 10<sup>–7</sup> M.",
+        "answer": false
+      },
+      {
+        "text": "c) Có thể tăng độ pH của loại đất trên bằng cách bón calcium oxide (vôi sống) cho đất.",
+        "answer": true
+      },
+      {
+        "text": "d) Việc sử dụng phân đạm ammonium chloride bón cho đất trên có thể làm pH của đất thấp hơn 4,52.",
+        "answer": true
+      }
+    ],
+    "explanation": "pH = 4,52 < 7 ⇒ môi trường acid, [H<sup>+</sup>] > 10<sup>–7</sup> M (a đúng, b sai). Bón CaO giúp trung hòa acid làm tăng pH (c đúng); bón NH<sub>4</sub>Cl thủy phân tạo H<sup>+</sup> làm đất chua hơn (d đúng).",
+    "id": "h11-cbhh-lt-116"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Thí nghiệm nghiên cứu ảnh hưởng của nhiệt độ tới sự chuyển dịch cân bằng thủy phân: CH<sub>3</sub>COONa + H<sub>2</sub>O ⇌ CH<sub>3</sub>COOH + NaOH. Lấy dung dịch CH<sub>3</sub>COONa 0,5 M thêm vài giọt phenolphthalein chia vào 3 ống nghiệm: ống (1) để so sánh, ống (2) ngâm nước đá, ống (3) ngâm nước nóng như hình vẽ.",
+    "statements": [
+      {
+        "text": "a) Ở cân bằng trên, phản ứng thuận tỏa nhiệt, phản ứng nghịch thu nhiệt.",
+        "answer": false
+      },
+      {
+        "text": "b) Ống nghiệm (2) khi ngâm vào nước đá có màu nhạt đi so với ống (1), chứng tỏ cân bằng chuyển dịch theo chiều thuận.",
+        "answer": false
+      },
+      {
+        "text": "c) Ống nghiệm (3) khi ngâm vào nước nóng có màu đậm hơn so với ống (1), chứng tỏ cân bằng chuyển dịch theo chiều phản ứng thu nhiệt.",
+        "answer": true
+      },
+      {
+        "text": "d) Nếu cho thêm vào ống nghiệm (1) vài giọt dung dịch CH<sub>3</sub>COOH thấy màu của dung dịch nhạt dần.",
+        "answer": true
+      }
+    ],
+    "explanation": "Ngâm nước nóng màu hồng đậm lên ⇒ tăng T cân bằng dịch thuận ⇒ phản ứng thuận thu nhiệt (a sai, c đúng). Ngâm nước đá màu nhạt đi ⇒ dịch nghịch (b sai). Thêm CH<sub>3</sub>COOH làm tăng nồng độ sản phẩm ⇒ dịch nghịch, màu nhạt dần (d đúng).",
+    "image": "images/hoa11/cbhh_ch3coona_nhiet_do.webp",
+    "id": "h11-cbhh-lt-117"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "pH trong đời sống",
+    "level": "TH",
+    "question": "Đất chua là đất có độ pH dưới 6,5. Một nông dân lấy một lượng đất cho vào nước rồi lọc lấy phần dung dịch, dùng máy đo pH đo được giá trị pH = 3,602.",
+    "statements": [
+      {
+        "text": "a) Nồng độ [H<sup>+</sup>] trong mẫu đất trên bằng khoảng 3 × 10<sup>–5</sup> M.",
+        "answer": false
+      },
+      {
+        "text": "b) Mẫu đất trên có môi trường acid, thuộc loại đất chua.",
+        "answer": true
+      },
+      {
+        "text": "c) Nếu bón tro thực vật (K<sub>2</sub>CO<sub>3</sub>) sẽ làm tăng giá trị pH của đất vì ion CO<sub>3</sub><sup>2–</sup> bị thủy phân tạo môi trường base.",
+        "answer": true
+      },
+      {
+        "text": "d) Có thể cải tạo mẫu đất trên bằng cách bón đạm ammonium như NH<sub>4</sub>Cl.",
+        "answer": false
+      }
+    ],
+    "explanation": "[H<sup>+</sup>] = 10<sup>–3,602</sup> ≈ 2,5 × 10<sup>–4</sup> M (a sai). pH = 3,602 < 6,5 là đất chua (b đúng). CO<sub>3</sub><sup>2–</sup> thủy phân cho OH<sup>–</sup> giúp khử chua (c đúng). NH<sub>4</sub>Cl làm đất càng chua thêm (d sai).",
+    "id": "h11-cbhh-lt-118"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Hằng số và chuyển dịch cân bằng",
+    "level": "VD",
+    "question": "Cho cân bằng hóa học sau: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g). Biết khi nhiệt độ tăng, tỉ khối của hỗn hợp sau phản ứng giảm. Cho 0,3 mol H<sub>2</sub> và 0,1 mol N<sub>2</sub> vào bình kín dung tích 1 lít có bột Fe xúc tác ở 450 °C. Ở trạng thái cân bằng có 20% N<sub>2</sub> chuyển hóa thành sản phẩm.",
+    "statements": [
+      {
+        "text": "a) Phản ứng thuận là phản ứng thu nhiệt.",
+        "answer": false
+      },
+      {
+        "text": "b) Hằng số cân bằng K<sub>C</sub> của phản ứng ở nhiệt độ trên là 2,4468.",
+        "answer": false
+      },
+      {
+        "text": "c) Khi tăng áp suất của hệ, cân bằng chuyển dịch theo chiều thuận.",
+        "answer": true
+      },
+      {
+        "text": "d) Giữ nguyên nồng độ N<sub>2</sub>, tăng nồng độ H<sub>2</sub> lên 3 lần thì tốc độ phản ứng thuận tăng lên 9 lần.",
+        "answer": false
+      }
+    ],
+    "explanation": "a sai (tăng T làm M̄ giảm ⇒ dịch nghịch ⇒ thuận tỏa nhiệt). b sai: x = 0,02 ⇒ [N<sub>2</sub>]=0,08; [H<sub>2</sub>]=0,24; [NH<sub>3</sub>]=0,04 ⇒ K<sub>C</sub> = 0,04<sup>2</sup>/(0,08×0,24<sup>3</sup>) ≈ 1,4468. c đúng. d sai (v = k[N<sub>2</sub>][H<sub>2</sub>]<sup>3</sup> tăng 3<sup>3</sup> = 27 lần).",
+    "id": "h11-cbhh-lt-119"
+  },
+  {
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Cho phản ứng: 2NaHCO<sub>3</sub>(s) ⇌ Na<sub>2</sub>CO<sub>3</sub>(s) + CO<sub>2</sub>(g) + H<sub>2</sub>O(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = 129 kJ. Xét hỗn hợp phản ứng đang ở trạng thái cân bằng.",
+    "statements": [
+      {
+        "text": "a) Tăng nhiệt độ bình phản ứng thì cân bằng chuyển dịch theo chiều thuận.",
+        "answer": true
+      },
+      {
+        "text": "b) Lấy CO<sub>2</sub> ra khỏi hệ thì cân bằng chuyển dịch theo chiều thuận.",
+        "answer": true
+      },
+      {
+        "text": "c) Tăng áp suất chung của hệ không làm chuyển dịch cân bằng.",
+        "answer": false
+      },
+      {
+        "text": "d) Phản ứng trên là phản ứng tỏa nhiệt.",
+        "answer": false
+      }
+    ],
+    "explanation": "Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = +129 kJ > 0 ⇒ phản ứng thuận thu nhiệt (d sai, a đúng). Lấy CO<sub>2</sub> ra làm cân bằng dịch thuận (b đúng). Vế trái 0 mol khí, vế phải 2 mol khí ⇒ tăng áp suất dịch nghịch (c sai).",
+    "id": "h11-cbhh-lt-120"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Cho các chất: NaCl, CH<sub>4</sub>, KOH, CH<sub>3</sub>COOH, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (glucose), CaO. Có bao nhiêu chất điện li trong các chất trên?",
+    "answer": "3",
+    "explanation": "Có 3 chất điện li trong danh sách là NaCl, KOH và CH<sub>3</sub>COOH. (CH<sub>4</sub>, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> không điện li; CaO là oxide phản ứng hóa học với nước tạo Ca(OH)<sub>2</sub> chứ không tự phân li trực tiếp).",
+    "id": "h11-cbhh-lt-121"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Sự điện li",
+    "level": "TH",
+    "question": "Cho các chất: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, MgCl<sub>2</sub>, HCOOH, HClO, C<sub>2</sub>H<sub>5</sub>OH, H<sub>2</sub>S, CH<sub>3</sub>COOH, NaOH, KClO<sub>4</sub>, BaS, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> (saccharose). Trong các chất trên, khi hòa tan vào nước có x chất tạo dung dịch không dẫn điện, y chất điện li mạnh. Tổng giá trị x + y là bao nhiêu?",
+    "answer": "7",
+    "explanation": "Các chất không điện li (không dẫn điện): C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, C<sub>2</sub>H<sub>5</sub>OH, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> ⇒ x = 3. Các chất điện li mạnh: MgCl<sub>2</sub>, NaOH, KClO<sub>4</sub>, BaS ⇒ y = 4. Vậy x + y = 7.",
+    "id": "h11-cbhh-lt-122"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Cho các chất (phân tử và ion): NaOH, HCl, H<sub>3</sub>PO<sub>4</sub>, NH<sub>3</sub>, CO<sub>3</sub><sup>2–</sup>, SO<sub>4</sub><sup>2–</sup>, S<sup>2–</sup>, NH<sub>4</sub><sup>+</sup>, PO<sub>4</sub><sup>3–</sup>. Theo thuyết Brønsted – Lowry có bao nhiêu chất trong dãy trên là acid?",
+    "answer": "3",
+    "explanation": "Có 3 chất là acid (có khả năng cho proton H<sup>+</sup>): HCl, H<sub>3</sub>PO<sub>4</sub> và NH<sub>4</sub><sup>+</sup>.",
+    "id": "h11-cbhh-lt-123"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Thuyết Brønsted – Lowry",
+    "level": "TH",
+    "question": "Cho các chất (phân tử và ion): H<sub>2</sub>SO<sub>4</sub>, KOH, Al(OH)<sub>3</sub>, CaO, HCO<sub>3</sub><sup>–</sup>, HS<sup>–</sup>, NH<sub>4</sub><sup>+</sup>, CO<sub>3</sub><sup>2–</sup>, HSO<sub>4</sub><sup>–</sup>, H<sub>2</sub>O. Theo quan điểm của Brønsted – Lowry có bao nhiêu chất có thể là chất lưỡng tính?",
+    "answer": "4",
+    "explanation": "Có 4 chất lưỡng tính: Al(OH)<sub>3</sub>, HCO<sub>3</sub><sup>–</sup>, HS<sup>–</sup> và H<sub>2</sub>O.",
+    "id": "h11-cbhh-lt-124"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Xét phản ứng tổng hợp ammonia: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –92 kJ. Trong các biện pháp sau có bao nhiêu biện pháp làm tăng hiệu suất phản ứng tổng hợp NH<sub>3</sub>?<br>(a) Lấy bớt NH<sub>3</sub> ra khỏi hệ sản phẩm.<br>(b) Giảm nhiệt độ của phản ứng.<br>(c) Tăng áp suất.<br>(d) Tăng nhiệt độ của phản ứng.<br>(e) Thêm chất xúc tác Fe.<br>(g) Thêm H<sub>2</sub> vào hệ phản ứng.",
+    "answer": "4",
+    "explanation": "Có 4 biện pháp làm cân bằng chuyển dịch theo chiều thuận (tăng hiệu suất): (a), (b), (c), (g).",
+    "id": "h11-cbhh-lt-125"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Khái niệm cân bằng hóa học",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(1) Khi phản ứng thuận nghịch đạt trạng thái cân bằng hóa học, phản ứng dừng lại.<br>(2) Cân bằng hóa học là cân bằng động.<br>(3) Khi thay đổi trạng thái cân bằng của phản ứng thuận nghịch, cân bằng sẽ chuyển dịch chống lại sự thay đổi đó.<br>(4) Các yếu tố luôn ảnh hưởng đến cân bằng hóa học là: nhiệt độ, nồng độ, áp suất.<br>(5) Phản ứng thuận nghịch là phản ứng xảy ra theo 2 chiều ngược nhau trong cùng một điều kiện.<br>(6) Cân bằng hóa học là trạng thái mà phản ứng đã xảy ra hoàn toàn.<br>(7) Khi phản ứng thuận nghịch đạt trạng thái cân bằng hóa học, lượng các chất sẽ không đổi.<br>Số phát biểu đúng là bao nhiêu?",
+    "answer": "4",
+    "explanation": "Có 4 phát biểu đúng là (2), (3), (5), (7). Phát biểu (4) sai vì áp suất không luôn ảnh hưởng (không ảnh hưởng khi Δn<sub>khí</sub> = 0); (1) và (6) sai.",
+    "id": "h11-cbhh-lt-126"
+  },
+  {
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Cân bằng hóa học",
+    "topic": "Chuyển dịch cân bằng",
+    "level": "TH",
+    "question": "Phương trình hóa học của phản ứng tổng hợp ammonia bằng quá trình Haber: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), Δ<sub>r</sub>H<sup>o</sup><sub>298</sub> = –91,8 kJ. Cho các phát biểu sau:<br>(1) Là quá trình thuận nghịch nên tại thời điểm cân bằng, hỗn hợp trong buồng phản ứng gồm ammonia, nitrogen và hydrogen.<br>(2) Do ammonia dễ hóa lỏng hơn nên khi làm lạnh hỗn hợp sẽ tách được ammonia lỏng ra khỏi hỗn hợp khí.<br>(3) Nếu giảm áp suất của hệ thì phản ứng sẽ chuyển dịch theo chiều thuận.<br>(4) Phản ứng thuận là phản ứng tỏa nhiệt nên để chuyển dịch theo chiều thuận cần giảm nhiệt độ; tuy nhiên nếu giảm nhiệt độ xuống thấp thì tốc độ phản ứng lại giảm.<br>Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ: 12, 124…).",
+    "answer": "124",
+    "explanation": "Các phát biểu đúng là (1), (2), (4) ⇒ 124. (3) sai vì giảm áp suất làm cân bằng dịch chuyển theo chiều nghịch (tăng số mol khí).",
+    "id": "h11-cbhh-lt-127"
+  }
+]
