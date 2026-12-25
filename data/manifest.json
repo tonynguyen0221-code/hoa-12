@@ -1,7 +1,7 @@
 {
-  "version": "2.25.0",
+  "version": "2.24.9",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 7600,
+  "totalQuestions": 7171,
   "totalImages": 1019,
   "banks": [
     {
@@ -5198,83 +5198,8 @@
         "11",
         "12"
       ]
-    },
-    {
-      "id": "hoa10-lien-ket",
-      "title": "Hóa 10 – Chuyên đề Liên kết hóa học",
-      "group": "Chuyên đề Hóa 10",
-      "path": "data/hoa10-lien-ket.json",
-      "count": 58,
-      "byType": {
-        "mcq": 42,
-        "tf": 8,
-        "sa": 8
-      },
-      "grades": [
-        "10"
-      ]
-    },
-    {
-      "id": "hoa10-nang-luong",
-      "title": "Hóa 10 – Chuyên đề Năng lượng hóa học",
-      "group": "Chuyên đề Hóa 10",
-      "path": "data/hoa10-nang-luong.json",
-      "count": 88,
-      "byType": {
-        "mcq": 36,
-        "tf": 33,
-        "sa": 19
-      },
-      "grades": [
-        "10"
-      ]
-    },
-    {
-      "id": "hoa10-toc-do",
-      "title": "Hóa 10 – Chuyên đề Tốc độ phản ứng",
-      "group": "Chuyên đề Hóa 10",
-      "path": "data/hoa10-toc-do.json",
-      "count": 115,
-      "byType": {
-        "mcq": 38,
-        "tf": 53,
-        "sa": 24
-      },
-      "grades": [
-        "10"
-      ]
-    },
-    {
-      "id": "hoa10-halogen-p1",
-      "title": "Hóa 10 – Chuyên đề Nhóm Halogen (Phần 1: Đơn chất)",
-      "group": "Chuyên đề Hóa 10",
-      "path": "data/hoa10-halogen-p1.json",
-      "count": 85,
-      "byType": {
-        "mcq": 48,
-        "tf": 20,
-        "sa": 17
-      },
-      "grades": [
-        "10"
-      ]
-    },
-    {
-      "id": "hoa10-halogen-p2",
-      "title": "Hóa 10 – Chuyên đề Nhóm Halogen (Phần 2: Hydrogen halide & Muối halide)",
-      "group": "Chuyên đề Hóa 10",
-      "path": "data/hoa10-halogen-p2.json",
-      "count": 83,
-      "byType": {
-        "mcq": 44,
-        "tf": 18,
-        "sa": 21
-      },
-      "grades": [
-        "10"
-      ]
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 198
+  "totalBanks": 193
 }
