@@ -1431,9 +1431,9 @@
     "statements": [
       {
         "label": "a",
-        "text": "Nồng độ của dung dịch HCl xác định được từ thí nghiệm 1 là 0,10⁵⁰ M.",
+        "text": "Nồng độ của dung dịch HCl xác định được từ thí nghiệm 1 là 0,1050 M.",
         "ans": false,
-        "trap": "C(HCl) = 10,35 × 0,0985 / 10,0 = 0,10¹⁹ M!"
+        "trap": "C(HCl) = 10,35 × 0,0985 / 10,0 = 0,1019 M!"
       },
       {
         "label": "b",
@@ -1451,12 +1451,12 @@
         "label": "d",
         "text": "Nếu nồng độ dung dịch HCl xác định được từ TN1 và TN2 là như nhau thì giá trị của V<sub>1</sub> bằng 10,35 mL.",
         "ans": false,
-        "trap": "V₁ = (10,0 × 0,0985) / 0,10¹⁹⁵ = 9,66 mL (vì C_HCl > C_NaOH)!"
+        "trap": "V₁ = (10,0 × 0,0985) / 0,10195 = 9,66 mL (vì C_HCl > C_NaOH)!"
       }
     ],
     "hints": [
       "Tính C(HCl) = 10,³⁵ × 0,0985 / 10,⁰ rồi suy ra V₁ = 10,⁰ × 0,0985 / C(HCl)."
     ],
-    "solution": "<b>a) Sai:</b> C<sub>HCl</sub> = (10,35 × 0,0985) / 10,0 = <b>0,10¹⁹⁵ M</b> (≈ 0,10¹⁹ M, không phải 0,10⁵⁰ M).<br><b>b) Sai:</b> Ở TN1 pH tăng dần từ acid sang kiềm nhẹ; ở TN2 pH giảm dần từ kiềm sang trung tính/acid.<br><b>c) Sai:</b> TN1 (HCl trong bình tam giác) đổi từ <b>không màu → hồng nhạt</b>; TN2 (NaOH trong bình tam giác) mới đổi từ hồng → không màu.<br><b>d) Sai:</b> V<sub>1</sub> = (10,0 × 0,0985) / 0,10¹⁹⁵ = <b>9,66 mL</b> (không phải 10,35 mL)."
+    "solution": "<b>a) Sai:</b> C<sub>HCl</sub> = (10,35 × 0,0985) / 10,0 = <b>0,10195 M</b> (≈ 0,1019 M, không phải 0,1050 M).<br><b>b) Sai:</b> Ở TN1 pH tăng dần từ acid sang kiềm nhẹ; ở TN2 pH giảm dần từ kiềm sang trung tính/acid.<br><b>c) Sai:</b> TN1 (HCl trong bình tam giác) đổi từ <b>không màu → hồng nhạt</b>; TN2 (NaOH trong bình tam giác) mới đổi từ hồng → không màu.<br><b>d) Sai:</b> V<sub>1</sub> = (10,0 × 0,0985) / 0,10195 = <b>9,66 mL</b> (không phải 10,35 mL)."
   }
 ]

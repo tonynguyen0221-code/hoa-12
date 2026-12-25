@@ -783,7 +783,7 @@
         "label": "a",
         "text": "Cho pin hoạt động trong 24 giờ tại điều kiện chuẩn với dòng điện không đổi 0,12 A (O<sub>2</sub> và H<sub>2</sub>O dư). Khối lượng Fe bị oxi hóa thành Fe<sup>2+</sup> sau 24 giờ là 3 gam (làm tròn đến hàng đơn vị).",
         "ans": true,
-        "trap": "n<sub>e</sub> = It/F = 0,12 × 24 × 3600 / 96500 = 0,10⁷⁴⁴ mol ⇒ m<sub>Fe</sub> = (0,10⁷⁴⁴ / 2) × 56 = 3,008 g ≈ 3 g."
+        "trap": "n<sub>e</sub> = It/F = 0,12 × 24 × 3600 / 96500 = 0,10744 mol ⇒ m<sub>Fe</sub> = (0,10744 / 2) × 56 = 3,008 g ≈ 3 g."
       },
       {
         "label": "b",

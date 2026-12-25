@@ -146,9 +146,9 @@
     ],
     "hints": [
       "n(KOH tổng) = 17,92/56 = 0,32 mol; n(acid tự do) = 100×0,007/56 = 0,0125 mol.",
-      "n(glycerol) = (0,32 − 0,0125)/3 = 0,10²⁵ mol."
+      "n(glycerol) = (0,32 − 0,0125)/3 = 0,1025 mol."
     ],
-    "solution": "<p>n<sub>KOH</sub> = 17,92 / 56 = 0,32 mol; n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (100 × 7×10<sup>−3</sup>) / 56 = 0,0125 mol.</p><p>n<sub>KOH (ester)</sub> = 0,32 − 0,0125 = 0,3075 mol ⇒ n<sub>glycerol</sub> = 0,3075 / 3 = 0,10²⁵ mol.</p><p>Bảo toàn khối lượng: m<sub>muối</sub> = 100 + 17,92 − 0,0125×18 − 0,10²⁵×92 = 108,265 g ≈ <b>108 g</b>.</p>"
+    "solution": "<p>n<sub>KOH</sub> = 17,92 / 56 = 0,32 mol; n<sub>RCOOH</sub> = n<sub>H<sub>2</sub>O</sub> = (100 × 7×10<sup>−3</sup>) / 56 = 0,0125 mol.</p><p>n<sub>KOH (ester)</sub> = 0,32 − 0,0125 = 0,3075 mol ⇒ n<sub>glycerol</sub> = 0,3075 / 3 = 0,1025 mol.</p><p>Bảo toàn khối lượng: m<sub>muối</sub> = 100 + 17,92 − 0,0125×18 − 0,1025×92 = 108,265 g ≈ <b>108 g</b>.</p>"
   },
   {
     "id": "vdc17_q8",
@@ -235,7 +235,7 @@
       "Gọi khối lượng chất béo nguyên chất đã phản ứng là m (kg): n(H₂O) = 0,125m (mol); n(glycerol) = (3500 − 0,125m)/3.",
       "Bảo toàn khối lượng tìm m, sau đó chia cho (0,70 × 0,95) rồi đổi sang tấn."
     ],
-    "solution": "<p><b>Bước 1:</b> Khối lượng muối tạo thành: m<sub>muối</sub> = 8677 × 120 × 0,72 = 749 692,8 g = 749,6928 kg.</p><p>Số mol NaOH phản ứng: n<sub>NaOH</sub> = 140 000 / 40 = 3500 mol.</p><p><b>Bước 2:</b> Đặt m (kg) là khối lượng chất béo nguyên chất đã phản ứng:</p><p>n<sub>H<sub>2</sub>O</sub> = 1000m × 0,007 / 56 = 0,125m mol; n<sub>glycerol</sub> = (3500 − 0,125m) / 3 mol.</p><p>Bảo toàn khối lượng (theo gam): 1000m + 140 000 = 749 692,8 + 18(0,125m) + 92(3500 − 0,125m)/3 ⇒ m ≈ 715,89 kg.</p><p><b>Bước 3:</b> Do hiệu suất 70% và chất béo chứa 5% tạp chất (95% nguyên chất):</p><p>m<sub>nguyên liệu</sub> = 715,89 / (0,70 × 0,95) ≈ 10⁷⁶,5 kg ≈ <b>1,1 tấn</b>.</p>"
+    "solution": "<p><b>Bước 1:</b> Khối lượng muối tạo thành: m<sub>muối</sub> = 8677 × 120 × 0,72 = 749 692,8 g = 749,6928 kg.</p><p>Số mol NaOH phản ứng: n<sub>NaOH</sub> = 140 000 / 40 = 3500 mol.</p><p><b>Bước 2:</b> Đặt m (kg) là khối lượng chất béo nguyên chất đã phản ứng:</p><p>n<sub>H<sub>2</sub>O</sub> = 1000m × 0,007 / 56 = 0,125m mol; n<sub>glycerol</sub> = (3500 − 0,125m) / 3 mol.</p><p>Bảo toàn khối lượng (theo gam): 1000m + 140 000 = 749 692,8 + 18(0,125m) + 92(3500 − 0,125m)/3 ⇒ m ≈ 715,89 kg.</p><p><b>Bước 3:</b> Do hiệu suất 70% và chất béo chứa 5% tạp chất (95% nguyên chất):</p><p>m<sub>nguyên liệu</sub> = 715,89 / (0,70 × 0,95) ≈ 1076,5 kg ≈ <b>1,1 tấn</b>.</p>"
   },
   {
     "id": "vdc17_q12",

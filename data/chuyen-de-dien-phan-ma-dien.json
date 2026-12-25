@@ -402,7 +402,7 @@
     "hints": [
       "m = 1000 / (0,97 × 0,95)."
     ],
-    "solution": "m = 1000 / (0,97 × 0,95) ≈ 10⁸⁵,19 ≈ <strong>10⁸⁵ g</strong>."
+    "solution": "m = 1000 / (0,97 × 0,95) ≈ 1085,19 ≈ <strong>1085 g</strong>."
   },
   {
     "id": "ma_5",
@@ -511,13 +511,13 @@
     "level": "VDC",
     "category": "vdc",
     "source": "Mạ điện & Tinh chế",
-    "stem": "<p>Để tinh chế đồng từ một mẫu đồng thô hoặc đồng phế liệu (chứa đồng và phần tạp chất còn lại không tham gia vào quá trình điện phân), một nhóm học sinh thực hiện thí nghiệm:</p><div class=\"step-card\">− Nối mẫu đồng thô với một điện cực và miếng đồng tinh khiết với điện cực còn lại của nguồn điện một chiều, rồi nhúng vào bình điện phân chứa dung dịch CuSO<sub>4</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub>.</div><div class=\"step-card\">− Tiến hành điện phân với cường độ dòng điện <strong>24 A</strong>. Sau <em>t</em> giờ, các điện cực được lấy ra, làm khô và đem cân.</div><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thời điểm</th><th>Mẫu đồng thô (g)</th><th>Miếng đồng tinh khiết (g)</th></tr></thead><tbody><tr><td>Trước điện phân</td><td>10³⁰</td><td>155</td></tr><tr><td>Sau <em>t</em> giờ</td><td>85,6</td><td>980</td></tr></tbody></table></div><p class=\"note-line\">Giả sử hiệu suất điện phân là 100%; q = n<sub>e</sub>·F = I·t, F = 96 500 C/mol.</p>",
+    "stem": "<p>Để tinh chế đồng từ một mẫu đồng thô hoặc đồng phế liệu (chứa đồng và phần tạp chất còn lại không tham gia vào quá trình điện phân), một nhóm học sinh thực hiện thí nghiệm:</p><div class=\"step-card\">− Nối mẫu đồng thô với một điện cực và miếng đồng tinh khiết với điện cực còn lại của nguồn điện một chiều, rồi nhúng vào bình điện phân chứa dung dịch CuSO<sub>4</sub> trong dung dịch H<sub>2</sub>SO<sub>4</sub>.</div><div class=\"step-card\">− Tiến hành điện phân với cường độ dòng điện <strong>24 A</strong>. Sau <em>t</em> giờ, các điện cực được lấy ra, làm khô và đem cân.</div><div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thời điểm</th><th>Mẫu đồng thô (g)</th><th>Miếng đồng tinh khiết (g)</th></tr></thead><tbody><tr><td>Trước điện phân</td><td>1030</td><td>155</td></tr><tr><td>Sau <em>t</em> giờ</td><td>85,6</td><td>980</td></tr></tbody></table></div><p class=\"note-line\">Giả sử hiệu suất điện phân là 100%; q = n<sub>e</sub>·F = I·t, F = 96 500 C/mol.</p>",
     "statements": [
       {
         "label": "a",
         "text": "Mẫu đồng thô có độ tinh khiết lớn hơn 90%.",
         "ans": false,
-        "trap": "Sai — Cu bám vào cực âm chỉ 825 g / 10³⁰ g = <strong>80,1%</strong> (944,4 g bị mất ở anode bao gồm cả tạp chất rơi xuống)."
+        "trap": "Sai — Cu bám vào cực âm chỉ 825 g / 1030 g = <strong>80,1%</strong> (944,4 g bị mất ở anode bao gồm cả tạp chất rơi xuống)."
       },
       {
         "label": "b",
@@ -730,16 +730,16 @@
     "category": "vdc",
     "source": "Mạ điện & Tinh chế",
     "image": "images/ma_c21.webp",
-    "stem": "<p>Trong công nghiệp, nhôm được sản xuất từ quặng bauxite theo 2 giai đoạn chính: (1) Tinh chế quặng bauxite; (2) Điện phân Al<sub>2</sub>O<sub>3</sub> nóng chảy (trộn cùng cryolite Na<sub>3</sub>AlF<sub>6</sub>). Sản phẩm ở cathode là Al lỏng và ở anode là hỗn hợp khí CO<sub>2</sub>, CO (cấu tạo bể điện phân như hình bên).</p><p>Một mẫu quặng bauxite chứa <strong>60% Al<sub>2</sub>O<sub>3</sub></strong>, còn lại là tạp chất. Giả sử chỉ <strong>85%</strong> lượng Al trong quặng chuyển hóa thành kim loại.</p><p class=\"ask-box\">Để sản xuất 500 km dây cáp nhôm (khối lượng 10⁸⁰ kg/km) từ quặng trên bằng phương pháp điện phân nóng chảy Al<sub>2</sub>O<sub>3</sub>, cần sử dụng <em>m</em> tấn quặng. Tính <em>m</em>.</p>",
+    "stem": "<p>Trong công nghiệp, nhôm được sản xuất từ quặng bauxite theo 2 giai đoạn chính: (1) Tinh chế quặng bauxite; (2) Điện phân Al<sub>2</sub>O<sub>3</sub> nóng chảy (trộn cùng cryolite Na<sub>3</sub>AlF<sub>6</sub>). Sản phẩm ở cathode là Al lỏng và ở anode là hỗn hợp khí CO<sub>2</sub>, CO (cấu tạo bể điện phân như hình bên).</p><p>Một mẫu quặng bauxite chứa <strong>60% Al<sub>2</sub>O<sub>3</sub></strong>, còn lại là tạp chất. Giả sử chỉ <strong>85%</strong> lượng Al trong quặng chuyển hóa thành kim loại.</p><p class=\"ask-box\">Để sản xuất 500 km dây cáp nhôm (khối lượng 1080 kg/km) từ quặng trên bằng phương pháp điện phân nóng chảy Al<sub>2</sub>O<sub>3</sub>, cần sử dụng <em>m</em> tấn quặng. Tính <em>m</em>.</p>",
     "answer": "2000",
     "accept": [
       "2000"
     ],
     "placeholder": "Nhập đáp số (tấn)...",
     "hints": [
-      "m(Al) = 500 × 1,08 = 540 tấn ⇒ m(Al<sub>2</sub>O<sub>3</sub>) = 540 × (102/54) = 10²⁰ tấn."
+      "m(Al) = 500 × 1,08 = 540 tấn ⇒ m(Al<sub>2</sub>O<sub>3</sub>) = 540 × (102/54) = 1020 tấn."
     ],
-    "solution": "m(quặng) = 10²⁰ / (0,60 × 0,85) = <strong>2000 tấn</strong>."
+    "solution": "m(quặng) = 1020 / (0,60 × 0,85) = <strong>2000 tấn</strong>."
   },
   {
     "id": "ma_23",

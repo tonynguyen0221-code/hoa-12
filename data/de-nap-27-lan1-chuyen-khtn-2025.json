@@ -457,7 +457,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "source": "Đề 27 – THPT Chuyên KHTN Lần 1 (2024–2025)",
-    "stem": "Có hai miếng sắt hình hộp chữ nhật kích thước giống hệt nhau: miếng (A) đặc và miếng (B) xốp có nhiều lỗ nhỏ li ti bên trong và trên bề mặt. Thả hai miếng sắt vào hai cốc đựng dung dịch HCl cùng thể tích và nồng độ, theo dõi thể tích khí H₂ thoát ra theo thời gian thu được hai đường cong (1) và (2) như đồ thị dưới đây.\nTừ phút thứ 4 trở đi, ở cốc chứa miếng sắt (A), số mol khí H₂ hầu như không đổi và bằng 3,125 × 10⁻³ mol. Giả thiết: nguyên tử Fe chiếm 74% thể tích miếng sắt; khối lượng riêng D(Fe) = 7,874 g/cm³; diện tích bề mặt miếng sắt (A) bằng 0,4 cm²; coi nguyên tử Fe là hình cầu bán kính R với V(cầu) = (4/3)πR³, π = 3,14 và NA = 6,02 × 10²³.",
+    "stem": "Có hai miếng sắt hình hộp chữ nhật kích thước giống hệt nhau: miếng (A) đặc và miếng (B) xốp có nhiều lỗ nhỏ li ti bên trong và trên bề mặt. Thả hai miếng sắt vào hai cốc đựng dung dịch HCl cùng thể tích và nồng độ, theo dõi thể tích khí H₂ thoát ra theo thời gian thu được hai đường cong (1) và (2) như đồ thị dưới đây.\nTừ phút thứ 4 trở đi, ở cốc chứa miếng sắt (A), số mol khí H₂ hầu như không đổi và bằng 3,125 × 10⁻³ mol. Giả thiết: nguyên tử Fe chiếm 74% thể tích miếng sắt; khối lượng riêng D(Fe) = 7,874 g/cm³; diện tích bề mặt miếng sắt (A) bằng 0,4 cm²; coi nguyên tử Fe là hình cầu bán kính R với V(cầu) = (4/3)πR³, π = 3,14 và NA = 6,02 × 1023.",
     "statements": [
       {
         "label": "a",
@@ -480,7 +480,7 @@
         "ans": true
       }
     ],
-    "solution": "a. Đúng: n(Fe) = n(H₂) = 3,125 × 10⁻³ mol → m(Fe) = 0,175 g → V(A) = 0,175 / 7,874 = 0,022225 cm³ → bề dày h = V / S = 0,022225 / 0,4 ≈ 0,0556 cm (≈ 0,055 cm).\nb, c. Đúng: miếng (B) xốp nên diện tích tiếp xúc ban đầu lớn hơn (tốc độ thoát khí ban đầu nhanh hơn) nhưng khối lượng sắt ít hơn nên tổng thể tích H₂ ít hơn → đường (2) là (B), đường (1) là (A).\nd. Đúng: V(1 nguyên tử Fe) = (0,74 × 56) / (7,874 × 6,02 × 10²³) = 8,74 × 10⁻²⁴ cm³ → R = ∛(3V / 4π) = 1,28 × 10⁻⁸ cm = 1,28 Å.",
+    "solution": "a. Đúng: n(Fe) = n(H₂) = 3,125 × 10⁻³ mol → m(Fe) = 0,175 g → V(A) = 0,175 / 7,874 = 0,022225 cm³ → bề dày h = V / S = 0,022225 / 0,4 ≈ 0,0556 cm (≈ 0,055 cm).\nb, c. Đúng: miếng (B) xốp nên diện tích tiếp xúc ban đầu lớn hơn (tốc độ thoát khí ban đầu nhanh hơn) nhưng khối lượng sắt ít hơn nên tổng thể tích H₂ ít hơn → đường (2) là (B), đường (1) là (A).\nd. Đúng: V(1 nguyên tử Fe) = (0,74 × 56) / (7,874 × 6,02 × 1023) = 8,74 × 10⁻²⁴ cm³ → R = ∛(3V / 4π) = 1,28 × 10⁻⁸ cm = 1,28 Å.",
     "image": "images/nap27_tf4.webp"
   },
   {

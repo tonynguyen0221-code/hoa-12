@@ -830,7 +830,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Bài toán Độ tan – Muối ngậm nước (Đề 03)",
-    "stem": "<p>Hạ nhiệt độ 10²⁶,4 gam dung dịch Na<sub>2</sub>SO<sub>4</sub> bão hòa ở 80 °C xuống 10 °C thấy có <em>m</em> gam tinh thể Na<sub>2</sub>SO<sub>4</sub>·10H<sub>2</sub>O tách ra. Biết độ tan của Na<sub>2</sub>SO<sub>4</sub> ở 80 °C là 28,3 gam và ở 10 °C là 9,0 gam. Giá trị của <em>m</em> là bao nhiêu? <em>(Làm tròn đến hàng đơn vị)</em></p>",
+    "stem": "<p>Hạ nhiệt độ 1026,4 gam dung dịch Na<sub>2</sub>SO<sub>4</sub> bão hòa ở 80 °C xuống 10 °C thấy có <em>m</em> gam tinh thể Na<sub>2</sub>SO<sub>4</sub>·10H<sub>2</sub>O tách ra. Biết độ tan của Na<sub>2</sub>SO<sub>4</sub> ở 80 °C là 28,3 gam và ở 10 °C là 9,0 gam. Giá trị của <em>m</em> là bao nhiêu? <em>(Làm tròn đến hàng đơn vị)</em></p>",
     "answer": "395",
     "tolerance": 1,
     "unit": "gam",
@@ -838,10 +838,10 @@
       "Quên trừ 180x khối lượng nước trong tinh thể Na₂SO₄·10H₂O"
     ],
     "hints": [
-      "10²⁶,4 g dd ở 80 °C chứa 800 g H₂O và 226,4 g Na₂SO₄.",
+      "1026,4 g dd ở 80 °C chứa 800 g H₂O và 226,4 g Na₂SO₄.",
       "(226,4 − 142x)/(800 − 180x) = 0,09."
     ],
-    "solution": "<p>Trong 10²⁶,4 g dd ở 80 °C: m(H<sub>2</sub>O) = 800 g; m(Na<sub>2</sub>SO<sub>4</sub>) = 226,4 g.<br>(226,4 − 142x)/(800 − 180x) = 0,09 ⇒ x = 1,2274 mol ⇒ m = 1,2274 × 322 = 395,2 ≈ <strong>395 gam</strong>.</p>"
+    "solution": "<p>Trong 1026,4 g dd ở 80 °C: m(H<sub>2</sub>O) = 800 g; m(Na<sub>2</sub>SO<sub>4</sub>) = 226,4 g.<br>(226,4 − 142x)/(800 − 180x) = 0,09 ⇒ x = 1,2274 mol ⇒ m = 1,2274 × 322 = 395,2 ≈ <strong>395 gam</strong>.</p>"
   },
   {
     "id": "vdc16_q39",
@@ -1042,7 +1042,7 @@
     "hints": [
       "1877 g dd ở 85 °C chứa 1000 g H₂O và 877 g CuSO₄."
     ],
-    "solution": "<p>(877 − 160x)/(1000 − 90x) = 0,355 ⇒ x = 4,0765 mol ⇒ m = 4,0765 × 250 = <strong>10¹⁹,13 gam</strong>.</p>"
+    "solution": "<p>(877 − 160x)/(1000 − 90x) = 0,355 ⇒ x = 4,0765 mol ⇒ m = 4,0765 × 250 = <strong>1019,13 gam</strong>.</p>"
   },
   {
     "id": "vdc16_q49",

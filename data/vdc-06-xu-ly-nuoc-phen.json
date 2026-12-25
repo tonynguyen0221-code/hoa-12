@@ -16,7 +16,7 @@
     ],
     "hints": [
       "Tính số mol cả 3 chất: n<sub>Cl₂</sub> = 7/71 = 0,09859; n<sub>Fe(HCO₃)₂</sub> = 38,982/178 = 0,219; n<sub>Ca(HCO₃)₂</sub> = 16,2/162 = 0,100.",
-      "Cl<sub>2</sub> phản ứng hết (0,09859 &lt; 0,100 &lt; 0,10⁹⁵)."
+      "Cl<sub>2</sub> phản ứng hết (0,09859 &lt; 0,100 &lt; 0,1095)."
     ],
     "solution": "• n<sub>Cl₂</sub> = 7,00 / 71 = 0,09859 mol; n<sub>Fe(HCO₃)₂</sub> = 38,982 / 178 = 0,219 mol; n<sub>Ca(HCO₃)₂</sub> = 16,2 / 162 = 0,100 mol.<br>• So sánh tỉ lệ theo phương trình: 0,09859/1 &lt; 0,100/1 &lt; 0,219/2 ⇒ Cl<sub>2</sub> phản ứng hết.<br>• n<sub>Fe(OH)₃</sub> = 2·n<sub>Cl₂</sub> = 0,19718 mol ⇒ m<sub>Fe(OH)₃</sub> = 0,19718 × 107 = 21,10 ≈ <b>21,1 g</b>."
   },
@@ -49,7 +49,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Hấp phụ là khả năng của vật liệu tạo liên kết và giữ các chất trên bề mặt của nó. Đốt vỏ trấu trong điều kiện yếm khí (thiếu oxygen) thu được phần bã rắn gọi là than tồn tính. Loại than này có cấu trúc xốp, diện tích bề mặt lớn nên có khả năng hấp phụ cao. Để đánh giá khả năng hấp phụ ion kim loại chì của than tồn tính so với cát, một nhóm học sinh đã cho nước nhiễm ion kim loại chì chảy qua vật liệu hấp phụ (100 gam cát hoặc 100 gam cát và 15 gam than tồn tính) theo sơ đồ thiết bị dưới đây với tốc độ dòng chảy 0,33 lít/phút. Phần nước ra (xem trong sơ đồ 1) được lấy mang đi phân tích là phần nước sau cùng sau khi cho lượng nước nhiễm ion kim loại chì chảy qua hệ lần lượt là 0 lít (nước chưa xử lí), 4 lít, 8 lít, 12 lít, 16 lít. Mức độ hấp phụ (A%) được tính bằng tỉ lệ phần trăm khối lượng ion kim loại chì đã hấp phụ so với lượng ion kim loại chì có trong dung dịch ban đầu. Kết quả thu được như sau:\nThể tích nước nhiễm chì được xử lí 0 lít 4 lít 8 lít 12 lít 16 lít Mức độ hấp phụ của cát (A1%) 0 16,7 10,3 9,1 3,7 Mức độ hấp phụ của hỗn hợp cát và than 0 84,5 80,2 72,0 60,4 (A2%) Sơ đồ 1. Sơ đồ thiết bị xử lý nước bằng than tồn tính làm từ vỏ trấu Căn cứ kết quả thí nghiệm, tại cuối thời điểm xử lý 8 lít nước nhiễm ion kim loại chì, mức độ hấp phụ ion kim loại chì của 1 gam than tồn tính là? (Làm tròn kết quả đến hàng phần mười)",
+    "stem": "Hấp phụ là khả năng của vật liệu tạo liên kết và giữ các chất trên bề mặt của nó. Đốt vỏ trấu trong điều kiện yếm khí (thiếu oxygen) thu được phần bã rắn gọi là than hoạt tính. Loại than này có cấu trúc xốp, diện tích bề mặt lớn nên có khả năng hấp phụ cao. Để đánh giá khả năng hấp phụ ion kim loại chì của than hoạt tính so với cát, một nhóm học sinh đã cho nước nhiễm ion kim loại chì chảy qua vật liệu hấp phụ (100 gam cát hoặc 100 gam cát và 15 gam than hoạt tính) theo sơ đồ thiết bị dưới đây với tốc độ dòng chảy 0,33 lít/phút. Phần nước ra (xem trong sơ đồ 1) được lấy mang đi phân tích là phần nước sau cùng sau khi cho lượng nước nhiễm ion kim loại chì chảy qua hệ lần lượt là 0 lít (nước chưa xử lí), 4 lít, 8 lít, 12 lít, 16 lít. Mức độ hấp phụ (A%) được tính bằng tỉ lệ phần trăm khối lượng ion kim loại chì đã hấp phụ so với lượng ion kim loại chì có trong dung dịch ban đầu. Kết quả thu được như sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thể tích nước nhiễm chì được xử lí</th><th>0 lít</th><th>4 lít</th><th>8 lít</th><th>12 lít</th><th>16 lít</th></tr></thead><tbody><tr><td>Mức độ hấp phụ của cát (A₁%)</td><td>0</td><td>16,7</td><td>10,3</td><td>9,1</td><td>3,7</td></tr><tr><td>Mức độ hấp phụ của hỗn hợp cát và than (A₂%)</td><td>0</td><td>84,5</td><td>80,2</td><td>72,0</td><td>60,4</td></tr></tbody></table></div>\nCăn cứ kết quả thí nghiệm, tại cuối thời điểm xử lý 8 lít nước nhiễm ion kim loại chì, mức độ hấp phụ ion kim loại chì của 1 gam than hoạt tính là? (Làm tròn kết quả đến hàng phần mười)",
     "answer": "4,7",
     "tolerance": 0.1,
     "unit": "%",
@@ -59,7 +59,7 @@
     "hints": [
       "Tại 8 L: phần do 15 g than hấp phụ = 80,2% − 10,³% = 69,9%."
     ],
-    "solution": "• Tại thời điểm 8 L: mức độ hấp phụ của riêng 15 g than tồn tính = A<sub>2</sub> − A<sub>1</sub> = 80,2% − 10,3% = 69,9%.<br>• Mức độ hấp phụ của 1 gam than tồn tính = 69,9% / 15 = 4,66% ≈ <b>4,7%</b>.",
+    "solution": "• Tại thời điểm 8 L: mức độ hấp phụ của riêng 15 g than hoạt tính = A<sub>2</sub> − A<sub>1</sub> = 80,2% − 10,3% = 69,9%.<br>• Mức độ hấp phụ của 1 gam than hoạt tính = 69,9% / 15 = 4,66% ≈ <b>4,7%</b>.",
     "image": "images/vdc06_q3_than_ton_tinh.webp"
   },
   {
@@ -112,7 +112,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Copper (II) sulfate pentahydrate được sử dụng làm thuốc diệt nấm, diệt khuẩn và cung cấp ion Cu²⁺ trong công nghiệp xi mạ. Copper (II) sulfate pentahydrate được sản xuất từ kim loại đồng theo hai giai đoạn sau:\nGiai đoạn 1: Ngâm bột đồng trong dung dịch sulfuric acid loãng và sục dòng khí oxygen liên tục đến khi bột đồng tan hết.\nGiai đoạn 2: Kết tinh dung dịch sau giai đoạn 1 để thu được copper (II) sulfate pentahydrate. Cho các phát biểu sau:\n(1) Phương trình phản ứng ở giai đoạn 1 là 2Cu(s)+ 2H₂SO₄ (aq) + O₂(g) → 2CuSO₄(aq) + 2H₂O(l)\n(2) Từ 1,6 tấn đồng tái chế chứa 76,8% đồng kim loại, còn lại là tạp chất không chứa đồng và hợp chất của đồng, thực hiện theo quy trình trên có thể sản xuất được 4,8 tấn copper (II) sulfate pentahydrate, biết hiệu suất của quá trình sản xuất trên đạt 80%.\n(3) Hiện tượng phú duỡng là hiện tượng dư thừa chất dinh dưỡng chứa nguyên tố nitrogen lớn hơn 300 μg/L và nguyên tố phosphorus 20μ g/, nên các loại tảo, rong, rêu phát triển gây mất cân bằng lượng oxygen hoà tan trong nước. Một ao nuôi thuý sản có diện tích bề mặt nước là 6000 m², chiều sâu của nước có trong ao là 2,0 m đang bị hiện tượng phú dưỡng. Theo tư vấn của các nhà khoa học cứ 1000 m³ nước ao sẽ phải sử dụng 0,5 kilogam CuSO₄;30 kilogam CaO cho mỗi lần và cần thực hiện 3 lần trong 15 ngày để xử lý hết hiện tượng này. Khối lượng CuSO₄·5H₂O và khối lượng CaO cần dùng để xử lý hết hiện tượng phú dưỡng với ao nuôi trên lần lượt là 28,125 kg và 10⁸⁰ kg\n(4) Ngoài phương pháp sản xuất Copper (II) sulfate pentahydrate theo cách của đề bài đã cho, ta còn có cách sử dụng phản ứng trực tiếp của đồng với dung dịch sulfuric acid đặc sẽ tiết kiệm được lượng H₂SO₄ hơn và góp phần bảo vệ môi trường.\nLiệt kê các phát biểu đúng tăng dần:",
+    "stem": "Copper (II) sulfate pentahydrate được sử dụng làm thuốc diệt nấm, diệt khuẩn và cung cấp ion Cu²⁺ trong công nghiệp xi mạ. Copper (II) sulfate pentahydrate được sản xuất từ kim loại đồng theo hai giai đoạn sau:\nGiai đoạn 1: Ngâm bột đồng trong dung dịch sulfuric acid loãng và sục dòng khí oxygen liên tục đến khi bột đồng tan hết.\nGiai đoạn 2: Kết tinh dung dịch sau giai đoạn 1 để thu được copper (II) sulfate pentahydrate. Cho các phát biểu sau:\n(1) Phương trình phản ứng ở giai đoạn 1 là 2Cu(s)+ 2H₂SO₄ (aq) + O₂(g) → 2CuSO₄(aq) + 2H₂O(l)\n(2) Từ 1,6 tấn đồng tái chế chứa 76,8% đồng kim loại, còn lại là tạp chất không chứa đồng và hợp chất của đồng, thực hiện theo quy trình trên có thể sản xuất được 4,8 tấn copper (II) sulfate pentahydrate, biết hiệu suất của quá trình sản xuất trên đạt 80%.\n(3) Hiện tượng phú duỡng là hiện tượng dư thừa chất dinh dưỡng chứa nguyên tố nitrogen lớn hơn 300 μg/L và nguyên tố phosphorus 20μ g/, nên các loại tảo, rong, rêu phát triển gây mất cân bằng lượng oxygen hoà tan trong nước. Một ao nuôi thuý sản có diện tích bề mặt nước là 6000 m², chiều sâu của nước có trong ao là 2,0 m đang bị hiện tượng phú dưỡng. Theo tư vấn của các nhà khoa học cứ 1000 m³ nước ao sẽ phải sử dụng 0,5 kilogam CuSO₄;30 kilogam CaO cho mỗi lần và cần thực hiện 3 lần trong 15 ngày để xử lý hết hiện tượng này. Khối lượng CuSO₄·5H₂O và khối lượng CaO cần dùng để xử lý hết hiện tượng phú dưỡng với ao nuôi trên lần lượt là 28,125 kg và 1080 kg\n(4) Ngoài phương pháp sản xuất Copper (II) sulfate pentahydrate theo cách của đề bài đã cho, ta còn có cách sử dụng phản ứng trực tiếp của đồng với dung dịch sulfuric acid đặc sẽ tiết kiệm được lượng H₂SO₄ hơn và góp phần bảo vệ môi trường.\nLiệt kê các phát biểu đúng tăng dần:",
     "answer": "13",
     "tolerance": 0,
     "unit": "",
@@ -134,7 +134,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Theo QCVN 01-1:2018/BYT, hàm lượng sắt tối đa cho phép trong nước sinh hoạt là 0,3 mg/L. Một mẫu nước có hàm lượng sắt tồn tại ở dạng Fe₂(SO₄)₃ và FeSO₄ với tỉ lệ mol tương ứng là 1:8. Để đánh giá hàm lượng sắt trong mẫu nước trên người ta tiến hành tách loại sắt trong 10 m³ mẫu nước bằng cách sử dụng 122,1 gam vôi tôi (vừa đủ) để tăng pH, sau đó sục không khí, các phản ứng hoá học xảy ra theo các phương trình sau:\nFe₂(SO₄)₃ + 3Ca(OH)₂ → 2Fe(OH)₃ + 3CaSO₄ (1) 4FeSO₄ + 4Ca(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃ + 4CaSO₄ (2) Giả thiết vôi tôi chỉ chứa Ca(OH)₂. Xác định hàm lượng sắt (mg/L) trong mẫu nước trên (Kết quả cuối cùng làm tròn đến hàng phần mười). BÀI TẬP TỰ LUYỆN",
+    "stem": "Theo QCVN 01-1:2018/BYT, hàm lượng sắt tối đa cho phép trong nước sinh hoạt là 0,3 mg/L. Một mẫu nước có hàm lượng sắt tồn tại ở dạng Fe₂(SO₄)₃ và FeSO₄ với tỉ lệ mol tương ứng là 1:8. Để đánh giá hàm lượng sắt trong mẫu nước trên người ta tiến hành tách loại sắt trong 10 m³ mẫu nước bằng cách sử dụng 122,1 gam vôi tôi (vừa đủ) để tăng pH, sau đó sục không khí, các phản ứng hoá học xảy ra theo các phương trình sau:\nFe₂(SO₄)₃ + 3Ca(OH)₂ → 2Fe(OH)₃ + 3CaSO₄ (1) 4FeSO₄ + 4Ca(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃ + 4CaSO₄ (2) Giả thiết vôi tôi chỉ chứa Ca(OH)₂. Xác định hàm lượng sắt (mg/L) trong mẫu nước trên (Kết quả cuối cùng làm tròn đến hàng phần mười).",
     "answer": "8,4",
     "tolerance": 0.1,
     "unit": "mg/L",
@@ -155,17 +155,17 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Copper (II) sulfate pentahydrate được sử dụng làm thuốc diệt nấm, diệt khuẩn và cung cấp ion Cu²⁺ trong công nghiệp xi mạ. Copper (II) sulfate pentahydrate được sản xuất từ kim loại đồng theo hai giai đoạn sau:\nGiai đoạn 1: Ngâm bột đồng trong dung dịch sulfuric acid loãng và sục dòng khí oxygen liên tục đến khi bột đồng tan hết.\nGiai đoạn 2: Kết tinh dung dịch sau giai đoạn 1 để thu được copper (II) sulfate pentahydrate. Cho các phát biểu sau:\n(1) Phương trình phản ứng ở giai đoạn 1 là 2Cu(s)+ 2H₂SO₄ (aq) + O₂(g) → 2CuSO₄(aq) + 2H₂O(l)\n(2) Từ 1,6 tấn đồng tái chế chứa 76,8% đồng kim loại, còn lại là tạp chất không chứa đồng và hợp chất của đồng, thực hiện theo quy trình trên có thể sản xuất được 4,8 tấn copper (II) sulfate pentahydrate, biết hiệu suất của quá trình sản xuất trên đạt 80%.\n(3) Hiện tượng phú duỡng là hiện tượng dư thừa chất dinh dưỡng chứa nguyên tố nitrogen lớn hơn 300 μg/L và nguyên tố phosphorus 20μ g/, nên các loại tảo, rong, rêu phát triển gây mất cân bằng lượng oxygen hoà tan trong nước. Một ao nuôi thuý sản có diện tích bề mặt nước là 6000 m², chiều sâu của nước có trong ao là 2,0 m đang bị hiện tượng phú dưỡng. Theo tư vấn của các nhà khoa học cứ 1000 m³ nước ao sẽ phải sử dụng 0,5 kilogam CuSO₄;30 kilogam CaO cho mỗi lần và cần thực hiện 3 lần trong 15 ngày để xử lý hết hiện tượng này. Khối lượng CuSO₄·5H₂O và khối lượng CaO cần dùng để xử lý hết hiện tượng phú dưỡng với ao nuôi trên lần lượt là 28,125 kg và 10⁸⁰ kg\n(4) Ngoài phương pháp sản xuất Copper (II) sulfate pentahydrate theo cách của đề bài đã cho, ta còn có cách sử dụng phản ứng trực tiếp của đồng với dung dịch sulfuric acid đặc sẽ tiết kiệm được lượng H₂SO₄ hơn và góp phần bảo vệ môi trường.\nLiệt kê các phát biểu đúng tăng dần:",
-    "answer": "1,05",
-    "tolerance": 0.01,
-    "unit": "kg",
+    "stem": "Copper (II) sulfate pentahydrate được sử dụng làm thuốc diệt nấm, diệt khuẩn và cung cấp ion Cu²⁺ trong công nghiệp xi mạ. Copper (II) sulfate pentahydrate được sản xuất từ kim loại đồng theo hai giai đoạn sau:\nGiai đoạn 1: Ngâm bột đồng trong dung dịch sulfuric acid loãng và sục dòng khí oxygen liên tục đến khi bột đồng tan hết.\nGiai đoạn 2: Kết tinh dung dịch sau giai đoạn 1 để thu được copper (II) sulfate pentahydrate. Cho các phát biểu sau:\n(1) Phương trình phản ứng ở giai đoạn 1 là 2Cu(s)+ 2H₂SO₄ (aq) + O₂(g) → 2CuSO₄(aq) + 2H₂O(l)\n(2) Từ 1,6 tấn đồng tái chế chứa 76,8% đồng kim loại, còn lại là tạp chất không chứa đồng và hợp chất của đồng, thực hiện theo quy trình trên có thể sản xuất được 4,8 tấn copper (II) sulfate pentahydrate, biết hiệu suất của quá trình sản xuất trên đạt 80%.\n(3) Hiện tượng phú duỡng là hiện tượng dư thừa chất dinh dưỡng chứa nguyên tố nitrogen lớn hơn 300 μg/L và nguyên tố phosphorus 20μ g/, nên các loại tảo, rong, rêu phát triển gây mất cân bằng lượng oxygen hoà tan trong nước. Một ao nuôi thuý sản có diện tích bề mặt nước là 6000 m², chiều sâu của nước có trong ao là 2,0 m đang bị hiện tượng phú dưỡng. Theo tư vấn của các nhà khoa học cứ 1000 m³ nước ao sẽ phải sử dụng 0,5 kilogam CuSO₄;30 kilogam CaO cho mỗi lần và cần thực hiện 3 lần trong 15 ngày để xử lý hết hiện tượng này. Khối lượng CuSO₄·5H₂O và khối lượng CaO cần dùng để xử lý hết hiện tượng phú dưỡng với ao nuôi trên lần lượt là 28,125 kg và 1080 kg\n(4) Ngoài phương pháp sản xuất Copper (II) sulfate pentahydrate theo cách của đề bài đã cho, ta còn có cách sử dụng phản ứng trực tiếp của đồng với dung dịch sulfuric acid đặc sẽ tiết kiệm được lượng H₂SO₄ hơn và góp phần bảo vệ môi trường.\nLiệt kê các phát biểu đúng tăng dần:",
+    "answer": "13",
+    "tolerance": 0,
+    "unit": "",
     "traps": [
       "Quên nhân với 3 ngày hoặc quên đổi gam sang kg"
     ],
     "hints": [
       "V<sub>ao</sub> = 2 000 × 0,7 = 1 400 m<sup>3</sup>."
     ],
-    "solution": "• Thể tích nước trong ao: V = 2 000 × 0,7 = 1 400 m<sup>3</sup>.<br>• Tổng khối lượng CuSO<sub>4</sub>·5H<sub>2</sub>O = 1 400 × 0,25 × 3 = 1 050 g = <b>1,05 kg</b>."
+    "solution": "<p>(1) <b>Đúng</b>: 2Cu(s) + 2H₂SO₄(aq) + O₂(g) → 2CuSO₄(aq) + 2H₂O(l).</p><p>(2) <b>Sai</b>: m(Cu) = 1,6 × 76,8% = 1,2288 tấn (0,0192 Mmol) ⇒ với H = 80% thu được 0,0192 × 250 × 0,8 = 3,84 tấn (≠ 4,8 tấn).</p><p>(3) <b>Đúng</b>: V(ao) = 6000 × 2,0 = 12 000 m³ ⇒ 3 lần cần m(CuSO₄) = 12 × 0,5 × 3 = 18 kg ⇒ m(CuSO₄·5H₂O) = 18 × 250 / 160 = 28,125 kg; m(CaO) = 12 × 30 × 3 = 1080 kg.</p><p>(4) <b>Sai</b>: dùng H₂SO₄ đặc tốn gấp đôi lượng H₂SO₄ và sinh khí SO₂ gây ô nhiễm môi trường.</p><p>⇒ Các phát biểu đúng: <b>13</b>.</p>"
   },
   {
     "id": "vdc06_q9",
@@ -236,17 +236,17 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 06",
-    "stem": "Trong công nghiệp, chất rắn copper (II) pentahydrate có thể được sản xuất từ copper (II) oxide theo hai giai đoạn của quá trình:\nCuO(s)—(+dd H₂SO₄ loãng)→ CuSO (aq)—(kết tinh)→ CuSO .5H O(s) (a) Từ 1 tấn nguyên liệu chứa 96% copper(II) oxide theo khối lượng (còn lại là tạp chất trơ) sẽ thu được bao nhiêu kilôgam copper (II) sulfate pentahydrate rắn? Cho hiệu quá trình là 85%. (b) Một ao nuôi thủy sản có diện tích bề mặt nước là 2000 m², độ sâu trung bình của nước trong ao là 0,7m đang có hiện tượng phú dưỡng. Để xử lí tảo xanh có trong ao, người dân cho copper(II) sulfate pentahydrate vào ao trong 3 ngày, mỗi ngày một lần, mỗi lần là 0,25g cho 1 m³ nước trong ao. Hãy cho biết tổng khối lượng (kg) copper(II) sulfate pentahydrate người dân cần sử dụng. (c) Có thể pha chế dung dịch copper(II) sulfate 10⁻⁴ M dùng để diệt một số loại sinh vật. Tính số mg copper(II) sulfate pentahydrate cần dùng để pha chế nhanh thành 1,0 L dung dịch copper(II) sulfate 10⁻⁴ M. ❖ BÀI TẬP TỰ LUYỆN 1. Trắc nghiệm nhiều phương án lựa chọn",
-    "answer": "1125",
-    "tolerance": 0,
-    "unit": "g",
+    "stem": "Một ao nuôi thủy sản có diện tích bề mặt nước là 2000 m², độ sâu trung bình của nước trong ao là 0,7 m đang có hiện tượng phú dưỡng. Để xử lí tảo xanh có trong ao, người dân cho copper(II) sulfate pentahydrate (CuSO₄·5H₂O) vào ao trong 3 ngày, mỗi ngày một lần, mỗi lần là 0,25 g cho 1 m³ nước trong ao. Hãy cho biết tổng khối lượng (kg) copper(II) sulfate pentahydrate người dân cần sử dụng.",
+    "answer": "1,05",
+    "tolerance": 0.01,
+    "unit": "kg",
     "traps": [
       "Đổi nhầm đơn vị sang kg thay vì gam theo yêu cầu"
     ],
     "hints": [
       "V = 1 000 × 1,5 = 1 500 m<sup>3</sup>; m = 1 500 × 0,25 × 3."
     ],
-    "solution": "• V<sub>ao</sub> = 1 000 × 1,5 = 1 500 m<sup>3</sup>.<br>• Tổng khối lượng CuSO<sub>4</sub>·5H<sub>2</sub>O = 1 500 × 0,25 × 3 = <b>1125 g</b>.<br><i>(Phú dưỡng là hiện tượng dư thừa dinh dưỡng N, P làm tảo phát triển bùng nổ, gây thiếu oxygen hòa tan và chết sinh vật thủy sinh.)</i>"
+    "solution": "<p>• Thể tích nước trong ao: V = 2000 × 0,7 = 1400 m³.</p><p>• Tổng khối lượng CuSO₄·5H₂O cần dùng trong 3 ngày: m = 1400 × 0,25 × 3 = 1050 g = <b>1,05 kg</b>.</p>"
   },
   {
     "id": "vdc06_q11c",

@@ -68,7 +68,7 @@
     "category": "theory",
     "source": "Lương Tài 2 – BN",
     "image": "images/lt2_p1c3.webp",
-    "stem": "Chất X là một ester có mùi thơm nồng của hoa dạ lan hương (hoa huệ tây) có công thức cấu tạo như hình bên. Phát biểu nào sau đây về chất X là <strong>không đúng</strong>?",
+    "stem": "Chất X là một ester có mùi thơm nồng của hoa dạ lan hương (hoa huệ tây) có công thức cấu tạo như hình bên.\nPhát biểu nào sau đây về chất X là <strong>không đúng</strong>?",
     "options": [
       "A. X có phản ứng tráng bạc",
       "B. Công thức phân tử của X là C₇H₆O₂",
@@ -385,7 +385,7 @@
     "category": "calc",
     "source": "Lương Tài 2 – BN",
     "image": "images/lt2_p2c18.webp",
-    "stem": "Thực hiện tách hỗn hợp hexene và nước như hình vẽ (khối lượng riêng hexene là 0,66 g/cm<sup>3</sup>). Phát biểu nào sau đây là đúng?",
+    "stem": "Thực hiện tách hỗn hợp hexene và nước như hình vẽ (khối lượng riêng hexene là 0,66 g/cm<sup>3</sup>).\nPhát biểu nào sau đây là đúng?",
     "options": [
       "A. Dụng cụ để tách hỗn hợp gọi là phễu tách",
       "B. Vì hexene và nước không tan vào nhau nên có thể dùng phễu chiết để tách chúng ra khỏi nhau",
@@ -493,7 +493,7 @@
         "label": "a",
         "text": "Hiệu suất toàn bộ quá trình điều chế isoamyl acetate là 49,9%.",
         "ans": true,
-        "trap": "n(alcohol) = 11×0,81/88 = 0,10¹²⁵ mol; n(acid) = 24×1,049/60 = 0,4196 mol (dư) ⇒ H = (7,5×0,876/130) / 0,10¹²⁵ = 49,91% ≈ 49,9%."
+        "trap": "n(alcohol) = 11×0,81/88 = 0,10125 mol; n(acid) = 24×1,049/60 = 0,4196 mol (dư) ⇒ H = (7,5×0,876/130) / 0,10125 = 49,91% ≈ 49,9%."
       },
       {
         "label": "b",
@@ -517,7 +517,7 @@
     "hints": [
       "Tính số mol isoamyl alcohol (M = 88) và acetic acid (M = 60) để xác định chất hết."
     ],
-    "solution": "<div class=\"eq-box\">n(alcohol) = 11 × 0,81 / 88 = 0,10¹²⁵ mol<br>n(acid) = 24 × 1,049 / 60 = 0,4196 mol (dư)<br>n(ester) = 7,5 × 0,876 / 130 = 0,05054 mol<br>H = 0,05054 / 0,10¹²⁵ × 100% ≈ <strong>49,9%</strong></div>Đáp án: <strong>a) Đ — b) Đ — c) Đ — d) S</strong>."
+    "solution": "<div class=\"eq-box\">n(alcohol) = 11 × 0,81 / 88 = 0,10125 mol<br>n(acid) = 24 × 1,049 / 60 = 0,4196 mol (dư)<br>n(ester) = 7,5 × 0,876 / 130 = 0,05054 mol<br>H = 0,05054 / 0,10125 × 100% ≈ <strong>49,9%</strong></div>Đáp án: <strong>a) Đ — b) Đ — c) Đ — d) S</strong>."
   },
   {
     "id": "lt2_p2c4",

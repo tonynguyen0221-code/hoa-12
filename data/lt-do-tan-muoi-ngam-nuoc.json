@@ -120,7 +120,7 @@
     "hints": [
       "Đặt số mol tinh thể CuSO₄·5H₂O tách ra là x mol (chứa 160x g CuSO₄ và 90x g H₂O), lập tỉ lệ độ tan ở 12°C cho phần dung dịch còn lại."
     ],
-    "solution": "Trong 1877 g dd bão hòa ở 85°C: m<sub>H<sub>2</sub>O</sub> = 1000 g; m<sub>CuSO<sub>4</sub></sub> = 877 g. Gọi n<sub>CuSO<sub>4</sub>·5H<sub>2</sub>O</sub> = x mol: (877 – 160x) / (1000 – 90x) = 35,5 / 100 ⇒ 12 805x = 52 200 ⇒ x = 4,07653 mol ⇒ m = 4,07653 × 250 = 10¹⁹,13 g ≈ <b>10¹⁹,1</b> g.",
+    "solution": "Trong 1877 g dd bão hòa ở 85°C: m<sub>H<sub>2</sub>O</sub> = 1000 g; m<sub>CuSO<sub>4</sub></sub> = 877 g. Gọi n<sub>CuSO<sub>4</sub>·5H<sub>2</sub>O</sub> = x mol: (877 – 160x) / (1000 – 90x) = 35,5 / 100 ⇒ 12 805x = 52 200 ⇒ x = 4,07653 mol ⇒ m = 4,07653 × 250 = 1019,13 g ≈ <b>1019,1</b> g.",
     "traps": [
       "Quên trừ đi khối lượng nước kết tinh (90x) trong dung dịch còn lại."
     ]
@@ -342,7 +342,7 @@
     "source": "Bổ sung một số bài toán độ tan",
     "stem": "<p>CuSO<sub>4</sub> là hoá chất được sử dụng làm tăng sức đề kháng, chống chọi sâu bệnh cho cây trồng, làm thuốc kháng nấm, diệt sâu bệnh… Độ tan của CuSO<sub>4</sub> ở 85°C và 12°C lần lượt là 87,7 gam và 35,5 gam. Khi làm lạnh 2024 gam dung dịch bão hoà CuSO<sub>4</sub> từ 85°C xuống 12°C thì khối lượng tinh thể CuSO<sub>4</sub>.5H<sub>2</sub>O tách ra là ?</p>",
     "options": [
-      "A. 10⁹⁹ gam.",
+      "A. 1099 gam.",
       "B. 1250 gam.",
       "C. 1461 gam.",
       "D. 925 gam."
@@ -351,7 +351,7 @@
     "hints": [
       "Tính khối lượng CuSO₄ và H₂O trong 2024 g dung dịch ở 85°C, rồi đặt x là mol CuSO₄·5H₂O tách ra."
     ],
-    "solution": "<p>Ở 85°C (S = 87,7): m<sub>H₂O</sub> = 2024×100/187,7 = 10⁷⁸,32 g; m<sub>CuSO₄</sub> = 945,68 g.</p><p>Gọi x là mol CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250) tách ra ở 12°C (S = 35,5): (945,68 − 160x)/(10⁷⁸,32 − 90x) = 35,5/100 ⇒ x ≈ 4,3958 mol ⇒ m ≈ <b>10⁹⁹ gam</b>. Chọn <b>A</b>.</p>"
+    "solution": "<p>Ở 85°C (S = 87,7): m<sub>H₂O</sub> = 2024×100/187,7 = 1078,32 g; m<sub>CuSO₄</sub> = 945,68 g.</p><p>Gọi x là mol CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250) tách ra ở 12°C (S = 35,5): (945,68 − 160x)/(1078,32 − 90x) = 35,5/100 ⇒ x ≈ 4,3958 mol ⇒ m ≈ <b>1099 gam</b>. Chọn <b>A</b>.</p>"
   },
   {
     "id": "dt2_q3",

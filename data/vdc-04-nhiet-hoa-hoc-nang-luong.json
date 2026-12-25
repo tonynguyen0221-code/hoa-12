@@ -71,7 +71,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Methane hydrate hay còn được gọi là methane clathrate, có công thức (CH₄)x(H₂O)y. Đây là hợp chất kết tinh, có khả năng cung cấp nhu cầu khi đốt có giá trị và được tìm thấy với trữ lượng lớn ở đây hồ Baikal, Nga. Đốt cháy hoàn toàn một mẫu methane hydrate đã nêu trong bình kín với lượng dư oxygen. Sau khi làm nguội thu được 27,9 gam nước và khi lắc với nước vôi dư, tạo ra 20 gam kết tủa CaCO₃. Cho các phát biểu sau:\n1. Methane hydrate thuộc nhóm carbohydrate. 2. Giá trị của tỉ lệ x: y trong mẫu methane hydrate đã nếu là xấp xỉ 0,17. 3. Với ước tính 6,67·10¹¹ kg methane hydrate ở đáy hồ Baikal thì thể tích methane thu được nếu chúng thoát ra hết ở điều kiện chuẩn là khoảng 8·10¹³ m³. 4. Nếu mẫu methane hydrate trên có khối lượng mol là 956 g/mol và khối lượng riêng là 0,95 g/cm³ thì thể tích của khối tinh thể methane hydrate dưới đáy hồ Baikal là khoảng 2·10¹¹ m³. Liệt kê phát biểu sai theo thứ tự tăng dần",
+    "stem": "Methane hydrate hay còn được gọi là methane clathrate, có công thức (CH₄)x(H₂O)y. Đây là hợp chất kết tinh, có khả năng cung cấp nhu cầu khi đốt có giá trị và được tìm thấy với trữ lượng lớn ở đây hồ Baikal, Nga. Đốt cháy hoàn toàn một mẫu methane hydrate đã nêu trong bình kín với lượng dư oxygen. Sau khi làm nguội thu được 27,9 gam nước và khi lắc với nước vôi dư, tạo ra 20 gam kết tủa CaCO₃. Cho các phát biểu sau:\n1. Methane hydrate thuộc nhóm carbohydrate. 2. Giá trị của tỉ lệ x: y trong mẫu methane hydrate đã nếu là xấp xỉ 0,17. 3. Với ước tính 6,67·10¹¹ kg methane hydrate ở đáy hồ Baikal thì thể tích methane thu được nếu chúng thoát ra hết ở điều kiện chuẩn là khoảng 8·10¹³ m³. 4. Nếu mẫu methane hydrate trên có khối lượng mol là 956 g/mol và khối lượng riêng là 0,95 g/cm³ thì thể tích của khối tinh thể methane hydrate dưới đáy hồ Baikal là khoảng 2·10¹¹ m³.\nLiệt kê phát biểu sai theo thứ tự tăng dần",
     "answer": "134",
     "tolerance": 0,
     "unit": "",
@@ -92,7 +92,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "Cho rằng sự hòa tan của muối NH₄NO₃ vào trong nước gồm hai giai đoạn:\n– Giai đoạn 1: Tinh thể NH₄NO₃ bị phá vỡ thành các ion, các ion được khuếch tán trong dung môi nước. – Giai đoạn 2: Sự kết hợp giữa các ion và nước để tạo thành dung dịch đồng nhất (quá trình hydrate hóa). Quá trình hòa tan này làm cho nước thay đổi nhiệt độ. Cho 56,56 gam muối NH₄NO₃ vào 1 000 gam nước ở 25 °C. Biết năng lượng phân li thành các ion của NH₄NO₃ là +646 kJ/mol, tổng năng lượng hydration của hai ion NH₄⁺ và NO₃⁻ là -621 kJ/mol, nhiệt dung riêng của dung dịch (nhiệt lượng cần cung cấp để tăng nhiệt độ của 1 gam dung dịch lên 1 °C) là 4,184 J/g.K. Sau quá trình hòa tan, nhiệt độ của dung dịch là a °C. Giá trị của a là bao nhiêu (làm tròn kết quả đến hàng đơn vị)?",
+    "stem": "Cho rằng sự hòa tan của muối NH₄NO₃ vào trong nước gồm hai giai đoạn:\n– Giai đoạn 1: Tinh thể NH₄NO₃ bị phá vỡ thành các ion, các ion được khuếch tán trong dung môi nước.\n– Giai đoạn 2: Sự kết hợp giữa các ion và nước để tạo thành dung dịch đồng nhất (quá trình hydrate hóa). Quá trình hòa tan này làm cho nước thay đổi nhiệt độ. Cho 56,56 gam muối NH₄NO₃ vào 1 000 gam nước ở 25 °C. Biết năng lượng phân li thành các ion của NH₄NO₃ là +646 kJ/mol, tổng năng lượng hydration của hai ion NH₄⁺ và NO₃⁻ là -621 kJ/mol, nhiệt dung riêng của dung dịch (nhiệt lượng cần cung cấp để tăng nhiệt độ của 1 gam dung dịch lên 1 °C) là 4,184 J/g.K. Sau quá trình hòa tan, nhiệt độ của dung dịch là a °C. Giá trị của a là bao nhiêu (làm tròn kết quả đến hàng đơn vị)?",
     "answer": "21",
     "tolerance": 0,
     "unit": "°C",
@@ -102,9 +102,9 @@
     ],
     "hints": [
       "ΔH<sub>hòa tan</sub> = +646 − 621 = +25 kJ/mol (thu nhiệt ⇒ nhiệt độ giảm).",
-      "ΔT = (n × 25 000) / (10⁵⁶,56 × 4,184) = 4,00 °C."
+      "ΔT = (n × 25 000) / (1056,56 × 4,184) = 4,00 °C."
     ],
-    "solution": "• ΔH<sub>hòa tan</sub> = +646 + (−621) = +25 kJ/mol &gt; 0 (quá trình thu nhiệt).<br>• n<sub>NH₄NO₃</sub> = 56,56 / 80 = 0,707 mol ⇒ Q<sub>thu</sub> = 0,707 × 25 000 = 17 675 J.<br>• m<sub>dd</sub> = 1000 + 56,56 = 10⁵⁶,56 g ⇒ ΔT = 17 675 / (10⁵⁶,56 × 4,184) = 4,00 °C.<br>• Nhiệt độ sau hòa tan: a = 25 − 4 = <b>21 °C</b>."
+    "solution": "• ΔH<sub>hòa tan</sub> = +646 + (−621) = +25 kJ/mol &gt; 0 (quá trình thu nhiệt).<br>• n<sub>NH₄NO₃</sub> = 56,56 / 80 = 0,707 mol ⇒ Q<sub>thu</sub> = 0,707 × 25 000 = 17 675 J.<br>• m<sub>dd</sub> = 1000 + 56,56 = 1056,56 g ⇒ ΔT = 17 675 / (1056,56 × 4,184) = 4,00 °C.<br>• Nhiệt độ sau hòa tan: a = 25 − 4 = <b>21 °C</b>."
   },
   {
     "id": "vdc04_q6",
@@ -177,7 +177,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 04",
-    "stem": "PETN (pentaerythritol tetranitrate, công thức hóa học: C(CH₂ONO₂)₄) là một trong số những chất nổ mạnh nhất đã biết, nó nhạy nổ ma sát và nhạy nổ chấn động hơn TNT, không bao giờ sử dụng một mình làm thuốc dẫn nổ. PETN ban đầu được dùng làm thuốc dẫn nổ và thuốc nổ chính của đạn nhỏ, nay nó được dùng làm thuốc nổ sau trong kíp nổ, được dùng làm thuốc lõi của dây truyền nổ. PETN cũng được sử dụng y học như một thuốc giãn mạch trong điều trị bệnh tim. Những loại thuốc này hoạt động bằng cách giải phóng tín hiệu khí nitric oxide trong cơ thể. Thuốc tim Lentonitrat gần như là PETN tinh khiết. Năng lượng nổ của PETN là 5,8 MJ/kg. Cho các phát biểu sau:\n(1) Trong phản ứng phân hủy nổ của PETN, cứ 1 gam PETN tạo ra 0,784 L hơi (CO₂, CO, N₂, H₂O) ở đkc.\n(2) Khi phân hủy nổ, 1 gam PETN tạo ra lượng nhiệt nhiều hơn lượng nhiệt tạo ra khi đốt cháy 1 gam butane (biết 30% năng lượng nổ của PETN chuyển thành nhiệt, còn lại là sóng xung kích; đốt cháy 1 mol butane tỏa ra nhiệt lượng 2875 kJ)\n(3) Để sản xuất 1 kg PETN từ pentaerythritol (C(CH₂OH)₄) và HNO₃ đặc (H₂SO₄ đặc xúc tác), hiệu suất 80% cần 0,538 kg alcohol.\n(4) Thuốc tim Lentonitrat 7% chứa PETN và 7% sáp. Để sản xuất 100 gam thuốc Lentonitrat cần 7 gam PETN. Liệt kê các phát biểu sai theo thứ tự tăng dần:\nBÀI TẬP TỰ LUYỆN",
+    "stem": "PETN (pentaerythritol tetranitrate, công thức hóa học: C(CH₂ONO₂)₄) là một trong số những chất nổ mạnh nhất đã biết, nó nhạy nổ ma sát và nhạy nổ chấn động hơn TNT, không bao giờ sử dụng một mình làm thuốc dẫn nổ. PETN ban đầu được dùng làm thuốc dẫn nổ và thuốc nổ chính của đạn nhỏ, nay nó được dùng làm thuốc nổ sau trong kíp nổ, được dùng làm thuốc lõi của dây truyền nổ. PETN cũng được sử dụng y học như một thuốc giãn mạch trong điều trị bệnh tim. Những loại thuốc này hoạt động bằng cách giải phóng tín hiệu khí nitric oxide trong cơ thể. Thuốc tim Lentonitrat gần như là PETN tinh khiết. Năng lượng nổ của PETN là 5,8 MJ/kg. Cho các phát biểu sau:\n(1) Trong phản ứng phân hủy nổ của PETN, cứ 1 gam PETN tạo ra 0,784 L hơi (CO₂, CO, N₂, H₂O) ở đkc.\n(2) Khi phân hủy nổ, 1 gam PETN tạo ra lượng nhiệt nhiều hơn lượng nhiệt tạo ra khi đốt cháy 1 gam butane (biết 30% năng lượng nổ của PETN chuyển thành nhiệt, còn lại là sóng xung kích; đốt cháy 1 mol butane tỏa ra nhiệt lượng 2875 kJ)\n(3) Để sản xuất 1 kg PETN từ pentaerythritol (C(CH₂OH)₄) và HNO₃ đặc (H₂SO₄ đặc xúc tác), hiệu suất 80% cần 0,538 kg alcohol.\n(4) Thuốc tim Lentonitrat 7% chứa PETN và 7% sáp. Để sản xuất 100 gam thuốc Lentonitrat cần 7 gam PETN.\nLiệt kê các phát biểu sai theo thứ tự tăng dần:",
     "answer": "124",
     "tolerance": 0,
     "unit": "",

@@ -18,7 +18,7 @@
       "n<sub>NaOH tổng</sub> = n<sub>KOH tổng</sub> = 190,96 / 56 mol; n<sub>acid tự do</sub> = 6,16 / 56 mol.",
       "Bảo toàn khối lượng: m<sub>muối</sub> = 1000 + 40·n<sub>NaOH</sub> − 92·n<sub>glycerol</sub> − 18·n<sub>H₂O</sub>."
     ],
-    "solution": "• Với 1,0 kg E: n<sub>NaOH tổng</sub> = 190,96 / 56 = 3,41 mol; n<sub>H₂O</sub> = n<sub>acid tự do</sub> = 6,16 / 56 = 0,11 mol.<br>• n<sub>glycerol</sub> = (3,41 − 0,11) / 3 = 1,10 mol.<br>• Bảo toàn khối lượng: m<sub>muối</sub> = 1000 + 3,41×40 − 1,10×92 − 0,11×18 = 10³³,22 g.<br>• Số bánh xà phòng: k = (10³³,22 / 0,72) / 90 = 15,94 ≈ <b>16 bánh</b>."
+    "solution": "• Với 1,0 kg E: n<sub>NaOH tổng</sub> = 190,96 / 56 = 3,41 mol; n<sub>H₂O</sub> = n<sub>acid tự do</sub> = 6,16 / 56 = 0,11 mol.<br>• n<sub>glycerol</sub> = (3,41 − 0,11) / 3 = 1,10 mol.<br>• Bảo toàn khối lượng: m<sub>muối</sub> = 1000 + 3,41×40 − 1,10×92 − 0,11×18 = 1033,22 g.<br>• Số bánh xà phòng: k = (1033,22 / 0,72) / 90 = 15,94 ≈ <b>16 bánh</b>."
   },
   {
     "id": "vdc03_q2",
@@ -80,7 +80,7 @@
       "Xét 1 g E: n<sub>Y</sub> = 6,18·10<sup>−3</sup> / 56; n<sub>X</sub> = (191,61 − 6,18)·10<sup>−3</sup> / (3×56).",
       "Giải phương trình n<sub>X</sub>(3M<sub>Y</sub> + 38) + n<sub>Y</sub>M<sub>Y</sub> = 1 ⇒ M<sub>Y</sub> = 280."
     ],
-    "solution": "• Vì chỉ thu được một muối nên X là (RCOO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub> và Y là RCOOH ⇒ M<sub>X</sub> = 3M<sub>Y</sub> + 38.<br>• Xét 1 gam E: n<sub>KOH tổng</sub> = 0,19161/56 = 3,4216·10<sup>−3</sup> mol; n<sub>Y</sub> = 0,00618/56 = 1,10³⁶·10<sup>−4</sup> mol; n<sub>X</sub> = (n<sub>KOH tổng</sub> − n<sub>Y</sub>)/3 = 1,10³⁷⁵·10<sup>−3</sup> mol.<br>• Ta có: n<sub>X</sub>(3M<sub>Y</sub> + 38) + n<sub>Y</sub>M<sub>Y</sub> = 1 ⇒ 3,4216·10<sup>−3</sup>·M<sub>Y</sub> + 38×1,10³⁷⁵·10<sup>−3</sup> = 1 ⇒ M<sub>Y</sub> = 280 (C<sub>17</sub>H<sub>31</sub>COOH).<br>• Khối lượng Y trong 9,06 g E: m = 9,06 × 1,10³⁶·10<sup>−4</sup> × 280·1000 = 279,96 ≈ <b>280 mg</b>."
+    "solution": "• Vì chỉ thu được một muối nên X là (RCOO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub> và Y là RCOOH ⇒ M<sub>X</sub> = 3M<sub>Y</sub> + 38.<br>• Xét 1 gam E: n<sub>KOH tổng</sub> = 0,19161/56 = 3,4216·10<sup>−3</sup> mol; n<sub>Y</sub> = 0,00618/56 = 1,1036·10<sup>−4</sup> mol; n<sub>X</sub> = (n<sub>KOH tổng</sub> − n<sub>Y</sub>)/3 = 1,10375·10<sup>−3</sup> mol.<br>• Ta có: n<sub>X</sub>(3M<sub>Y</sub> + 38) + n<sub>Y</sub>M<sub>Y</sub> = 1 ⇒ 3,4216·10<sup>−3</sup>·M<sub>Y</sub> + 38×1,10375·10<sup>−3</sup> = 1 ⇒ M<sub>Y</sub> = 280 (C<sub>17</sub>H<sub>31</sub>COOH).<br>• Khối lượng Y trong 9,06 g E: m = 9,06 × 1,1036·10<sup>−4</sup> × 280·1000 = 279,96 ≈ <b>280 mg</b>."
   },
   {
     "id": "vdc03_q5",
@@ -120,9 +120,9 @@
     ],
     "hints": [
       "Tính khối lượng muối sodium tạo ra từ 100 kg chất béo: 81,8208 kg.",
-      "Tổng muối cần tạo = 15000 × 0,09 × 0,72 / 0,96 = 10¹²,5 kg."
+      "Tổng muối cần tạo = 15000 × 0,09 × 0,72 / 0,96 = 1012,5 kg."
     ],
-    "solution": "• Xét 100 kg chất béo:<br>– n<sub>C₁₇H₃₅COONa</sub> = (53,4/890)×3×0,90 + (1,136/284) = 0,162 + 0,004 = 0,166 kmol.<br>– n<sub>C₁₅H₃₁COONa</sub> = (32,24/806)×3×0,88 + (1,536/256) = 0,10⁵⁶ + 0,006 = 0,1116 kmol.<br>– m<sub>muối</sub> = 0,166×306 + 0,1116×278 = 50,796 + 31,0248 = 81,8208 kg.<br>• Lượng muối cần sản xuất trước khi đóng gói = (15 000 × 0,09 × 0,72) / 0,96 = 10¹²,5 kg.<br>• Khối lượng chất béo cần dùng: x = 10¹²,5 / 0,818208 = 1237,46 ≈ <b>1237 kg</b>."
+    "solution": "• Xét 100 kg chất béo:<br>– n<sub>C₁₇H₃₅COONa</sub> = (53,4/890)×3×0,90 + (1,136/284) = 0,162 + 0,004 = 0,166 kmol.<br>– n<sub>C₁₅H₃₁COONa</sub> = (32,24/806)×3×0,88 + (1,536/256) = 0,1056 + 0,006 = 0,1116 kmol.<br>– m<sub>muối</sub> = 0,166×306 + 0,1116×278 = 50,796 + 31,0248 = 81,8208 kg.<br>• Lượng muối cần sản xuất trước khi đóng gói = (15 000 × 0,09 × 0,72) / 0,96 = 1012,5 kg.<br>• Khối lượng chất béo cần dùng: x = 1012,5 / 0,818208 = 1237,46 ≈ <b>1237 kg</b>."
   },
   {
     "id": "vdc03_q7",
@@ -132,7 +132,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 03",
-    "stem": "Một loại chất béo có chứa tristearin, tripalmitin, stearic acid, palmitic acid. Thành phần phần trăm về khối lượng và hiệu suất phản ứng của các chất khi xà phòng hóa chất béo này bằng dung dịch NaOH như sau:\nThành phần Tristearin Tripalmitin Stearic acid Palmitic acid Tạp chất Phần trăm khối lượng 53,4% 32,24% 1,136% 1,536% 11,688%\nHiệu suất phản ứng với NaOH 90% 88% 100% 100% 0% Một nhà máy cần sản xuất 15 000 bánh xà phòng, khối lượng tịnh của mỗi bánh xà phòng là 90 gam (chứa 72% khối lượng muối sodium của các acid béo) bằng cách xà phòng hóa x kg chất béo nói trên với dung dịch NaOH. Biết trong quá trình đóng gói, lượng xà phòng bị hao hụt 4%. Giá trị của x là (làm tròn tới hàng đơn vị) BÀI TẬP TỰ LUYỆN",
+    "stem": "Một loại chất béo có chứa tristearin, tripalmitin, stearic acid, palmitic acid. Thành phần phần trăm về khối lượng và hiệu suất phản ứng của các chất khi xà phòng hóa chất béo này bằng dung dịch NaOH như sau:\nThành phần Tristearin Tripalmitin Stearic acid Palmitic acid Tạp chất Phần trăm khối lượng 53,4% 32,24% 1,136% 1,536% 11,688%\nHiệu suất phản ứng với NaOH 90% 88% 100% 100% 0% Một nhà máy cần sản xuất 15 000 bánh xà phòng, khối lượng tịnh của mỗi bánh xà phòng là 90 gam (chứa 72% khối lượng muối sodium của các acid béo) bằng cách xà phòng hóa x kg chất béo nói trên với dung dịch NaOH. Biết trong quá trình đóng gói, lượng xà phòng bị hao hụt 4%. Giá trị của x là (làm tròn tới hàng đơn vị)",
     "answer": "1375",
     "tolerance": 1,
     "unit": "kg",
