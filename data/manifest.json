@@ -1,8 +1,8 @@
 {
-  "version": "2.21.1",
+  "version": "2.21.2",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 5351,
-  "totalImages": 1012,
+  "totalQuestions": 5552,
+  "totalImages": 1019,
   "banks": [
     {
       "id": "de-nap-35-lan1-hoi-hoa-hoc-nghe-an-2025",
@@ -4518,8 +4518,54 @@
       ],
       "path": "data/toan-c5-dien-phan-1chat-hon-hop.json",
       "sizeKB": 28.8
+    },
+    {
+      "id": "bt-c5-bai15-the-dien-cuc-pin",
+      "title": "Bài tập Ch.5 – Bài 15: Thế điện cực & Pin điện hóa (134 câu)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 134,
+      "byType": {
+        "mcq": 82,
+        "tf": 38,
+        "sa": 14
+      },
+      "byLevel": {
+        "Cơ bản": 82,
+        "Vận dụng": 52
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 5: Pin điện và điện phân"
+      ],
+      "path": "data/bt-c5-bai15-the-dien-cuc-pin.json",
+      "sizeKB": 109.7
+    },
+    {
+      "id": "bt-c5-bai16-dien-phan",
+      "title": "Bài tập Ch.5 – Bài 16: Điện phân (67 câu)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 67,
+      "byType": {
+        "mcq": 38,
+        "tf": 17,
+        "sa": 12
+      },
+      "byLevel": {
+        "Cơ bản": 38,
+        "Vận dụng": 29
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 5: Pin điện và điện phân"
+      ],
+      "path": "data/bt-c5-bai16-dien-phan.json",
+      "sizeKB": 53.4
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 155
+  "totalBanks": 157
 }
