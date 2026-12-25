@@ -1,0 +1,1542 @@
+{
+  "id": "bt-c6-bai21-hop-kim-an-mon-kl",
+  "title": "Chương 6 – Bài 21: Hợp kim – Sự ăn mòn kim loại",
+  "group": "Chuyên đề Đại cương Kim loại",
+  "chapter": "Chương 6: Đại cương về kim loại",
+  "questions": [
+    {
+      "id": "c6b21-m001",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Hợp kim là",
+      "options": [
+        "một kim loại tinh khiết.",
+        "hỗn hợp các kim loại có thành phần tuỳ ý.",
+        "hỗn hợp của kim loại nền với kim loại khác hoặc phi kim, có thành phần xác định.",
+        "hỗn hợp hai phi kim."
+      ],
+      "answer": "C",
+      "explanation": "Hợp kim là vật liệu kim loại chứa một kim loại cơ bản và một số kim loại khác hoặc phi kim với thành phần xác định."
+    },
+    {
+      "id": "c6b21-m002",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Hợp kim là vật liệu kim loại chứa một kim loại cơ bản với",
+      "options": [
+        "một số kim loại khác hoặc phi kim.",
+        "một số oxide của kim loại đó.",
+        "một số oxide kim loại khác hoặc phi kim.",
+        "một số phi kim và oxide của phi kim đó."
+      ],
+      "answer": "A",
+      "explanation": "Hợp kim chứa một kim loại cơ bản với một số kim loại khác hoặc phi kim."
+    },
+    {
+      "id": "c6b21-m003",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Chọn phát biểu đúng nhất trong số các phát biểu sau.",
+      "options": [
+        "Hợp kim là hỗn hợp các kim loại.",
+        "Hợp kim là hỗn hợp các phi kim.",
+        "Hợp kim là hỗn hợp của một kim loại cơ bản và phi kim hoặc kim loại khác.",
+        "Hợp kim là kim loại nguyên chất được chế tạo thành các vật dụng hoặc chi tiết máy có cấu trúc khác nhau."
+      ],
+      "answer": "C",
+      "explanation": "Hợp kim là hỗn hợp của một kim loại cơ bản và phi kim hoặc kim loại khác."
+    },
+    {
+      "id": "c6b21-m004",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Nguyên nhân chủ yếu làm cho hợp kim cứng hơn các kim loại thành phần là do",
+      "options": [
+        "hợp kim chứa các nguyên tử của các nguyên tố khác nhau làm cho các lớp tinh thể kim loại trong hợp kim khó trượt lên nhau.",
+        "hợp kim chứa các kim loại pha trộn cứng hơn kim loại cơ bản.",
+        "trong hợp kim, các nguyên tố khác nhau tạo nên hợp chất hoá học.",
+        "hợp kim được chế tạo ở nhiệt độ cao làm cho hợp kim cứng hơn kim loại nguyên chất."
+      ],
+      "answer": "A",
+      "explanation": "Các nguyên tử khác nhau có kích thước khác nhau làm biến dạng mạng tinh thể, cản trở các lớp nguyên tử trượt lên nhau nên hợp kim cứng hơn."
+    },
+    {
+      "id": "c6b21-m005",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Đồng đỏ hay đồng thiếc là một hợp kim của",
+      "options": [
+        "đồng và nickel.",
+        "đồng và sắt.",
+        "đồng và thiếc.",
+        "đồng và aluminium."
+      ],
+      "answer": "C",
+      "explanation": "Đồng thiếc (bronze) là hợp kim của đồng và thiếc."
+    },
+    {
+      "id": "c6b21-m006",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Đồng thau là một hợp kim của",
+      "options": [
+        "Đồng và thiếc.",
+        "Đồng và nickel.",
+        "Đồng và aluminium.",
+        "Đồng và kẽm."
+      ],
+      "answer": "D",
+      "explanation": "Đồng thau (brass) là hợp kim của đồng và kẽm."
+    },
+    {
+      "id": "c6b21-m007",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Chất hay hỗn hợp chất nào sau đây không phải là hợp kim?",
+      "options": [
+        "Thép.",
+        "Đồng.",
+        "Đồng thau.",
+        "Đồng thiếc."
+      ],
+      "answer": "B",
+      "explanation": "Đồng (Cu) là đơn chất kim loại nguyên chất, không phải hợp kim."
+    },
+    {
+      "id": "c6b21-m008",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Thêm chromium vào thép thì tính chất nào sau đây được tăng cường?",
+      "options": [
+        "Chống ăn mòn.",
+        "Tính dẫn điện.",
+        "Tính chất từ.",
+        "Tính dễ kéo sợi."
+      ],
+      "answer": "A",
+      "explanation": "Thêm Cr vào thép tạo lớp màng oxide bền giúp tăng cường khả năng chống ăn mòn (thép không gỉ)."
+    },
+    {
+      "id": "c6b21-m009",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Duralumin là hợp kim của nhôm có thành phần chính là",
+      "options": [
+        "nhôm và đồng.",
+        "nhôm và sắt.",
+        "nhôm và carbon.",
+        "nhôm và thuỷ ngân."
+      ],
+      "answer": "A",
+      "explanation": "Duralumin có thành phần chính là nhôm (~90–95%) và đồng (~3–5%), kèm một ít Mg, Mn."
+    },
+    {
+      "id": "c6b21-m010",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Gang là vật liệu kim loại có thành phần chính là",
+      "options": [
+        "nhôm và magnesium.",
+        "sắt và carbon.",
+        "đồng và kẽm.",
+        "đồng và thiếc."
+      ],
+      "answer": "B",
+      "explanation": "Gang là hợp kim của sắt với carbon (2% – 5% C) và một lượng nhỏ nguyên tố khác."
+    },
+    {
+      "id": "c6b21-m011",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Duralumin là vật liệu kim loại chứa nguyên tố kim loại cơ bản nào sau đây?",
+      "options": [
+        "Nhôm.",
+        "Kẽm.",
+        "Sắt.",
+        "Nickel."
+      ],
+      "answer": "A",
+      "explanation": "Kim loại cơ bản trong duralumin là nhôm (Al)."
+    },
+    {
+      "id": "c6b21-m012",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Hợp kim nào sau đây được sử dụng để làm cấu trúc thân vỏ máy bay?",
+      "options": [
+        "Duralumin.",
+        "Đồng thau (Brass).",
+        "Đồng thiếc (Bronze).",
+        "Manganin."
+      ],
+      "answer": "A",
+      "explanation": "Duralumin nhẹ, cứng và bền cơ học nên được dùng chế tạo thân vỏ máy bay."
+    },
+    {
+      "id": "c6b21-m013",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "“Thép 304” là một loại thép không gỉ được dùng phổ biến trong đời sống. Các kim loại chủ yếu tạo nên loại thép này bao gồm:",
+      "options": [
+        "Fe, C, Cr.",
+        "Fe, Cu, Cr.",
+        "Fe, Cr, Ni.",
+        "Fe, C, Cr, Ni."
+      ],
+      "answer": "C",
+      "explanation": "Thép không gỉ 304 chứa các kim loại chủ yếu là Fe, Cr và Ni (C là phi kim)."
+    },
+    {
+      "id": "c6b21-m014",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Dural là một loại hợp kim quan trọng của nhôm, có đặc điểm là nhẹ, cứng, bền cơ học phù hợp với các ứng dụng nào sau đây? (1) Chế tạo cánh máy bay. (2) Áo giáp, khiên bảo vệ. (3) Làm ống dẫn dầu, mỏ neo.",
+      "options": [
+        "(1), (2).",
+        "(1).",
+        "(1), (2), (3).",
+        "(1), (3)."
+      ],
+      "answer": "A",
+      "explanation": "Duralumin nhẹ, bền cơ học dùng làm cánh máy bay, áo giáp/khiên bảo vệ (không dùng làm mỏ neo cần nặng và chịu nước biển)."
+    },
+    {
+      "id": "c6b21-m015",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Thép là hợp kim của sắt và carbon, có thể chứa chromium và nickel. Tính chất của thép phụ thuộc vào hàm lượng các nguyên tố pha tạp. Loại thép nào sau đây được sử dụng để làm dụng cụ y tế?",
+      "options": [
+        "Thép có hàm lượng carbon cao.",
+        "Thép có hàm lượng carbon thấp.",
+        "Thép không gỉ.",
+        "Thép silicon."
+      ],
+      "answer": "C",
+      "explanation": "Thép không gỉ (inox) bền, không bị ăn mòn và đảm bảo vệ sinh nên dùng làm dụng cụ y tế."
+    },
+    {
+      "id": "c6b21-m016",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Đồng thau là hợp kim chứa khoảng 70% đồng và 30% kẽm. Ứng dụng nào sau đây không phải là ứng dụng của đồng thau?",
+      "options": [
+        "Làm thiết bị dẫn điện.",
+        "Làm dụng cụ nấu ăn.",
+        "Làm thân vỏ máy bay.",
+        "Làm nhạc cụ."
+      ],
+      "answer": "C",
+      "explanation": "Đồng thau nặng (D > 8 g/cm³) nên không dùng làm thân vỏ máy bay (dùng hợp kim nhôm duralumin)."
+    },
+    {
+      "id": "c6b21-m017",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Khi chế tạo thép từ gang, có thể làm giảm tỉ lệ phần trăm carbon trong gang bằng cách nào sau đây?",
+      "options": [
+        "Sử dụng oxygen để đốt cháy carbon trong gang nóng chảy.",
+        "Lọc carbon ra khỏi gang.",
+        "Hoà tan carbon trong dung dịch sulfuric acid.",
+        "Cạo carbon ra khỏi bề mặt kim loại."
+      ],
+      "answer": "A",
+      "explanation": "Luyện thép từ gang bằng cách thổi khí oxygen vào gang nóng chảy để oxi hoá bớt carbon thành CO, CO₂."
+    },
+    {
+      "id": "c6b21-m018",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Một loại đồng thau có chứa 59,63% Cu và 40,37% Zn. Hợp kim này có cấu tạo tinh thể của hợp chất hoá học giữa đồng và kẽm. Công thức hoá học của hợp chất là",
+      "options": [
+        "Cu₃Zn₂.",
+        "Cu₂Zn₃.",
+        "Cu₂Zn.",
+        "CuZn₂."
+      ],
+      "answer": "A",
+      "explanation": "n(Cu) : n(Zn) = (59,63/64) : (40,37/65) = 0,9317 : 0,6211 = 1,5 = 3 : 2 → Cu₃Zn₂."
+    },
+    {
+      "id": "c6b21-m019",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Trong hợp kim Al Mg, cứ có 9 mol Al thì có 1 mol Mg. Thành phần phần trăm khối lượng của hợp kim là",
+      "options": [
+        "80% Al và 20% Mg.",
+        "81% Al và 19% Mg.",
+        "91% Al và 9% Mg.",
+        "83% Al và 17% Mg."
+      ],
+      "answer": "C",
+      "explanation": "m(Al) = 9×27 = 243 g; m(Mg) = 1×24 = 24 g → %Al = 243/267 = 91,0%; %Mg = 9,0%."
+    },
+    {
+      "id": "c6b21-m020",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Sự phá huỷ kim loại hay hợp kim do kim loại tác dụng trực tiếp với các chất oxi hoá trong môi trường được gọi là",
+      "options": [
+        "sự khử kim loại.",
+        "sự tác dụng của kim loại với nước.",
+        "sự ăn mòn hoá học.",
+        "sự ăn mòn điện hoá học."
+      ],
+      "answer": "C",
+      "explanation": "Kim loại tác dụng trực tiếp với các chất oxi hoá trong môi trường (không phát sinh dòng điện) là ăn mòn hoá học."
+    },
+    {
+      "id": "c6b21-m021",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Sự ăn mòn kim loại không phải là",
+      "options": [
+        "sự khử kim loại.",
+        "sự oxi hoá kim loại.",
+        "sự phá huỷ kim loại hoặc hợp kim do tác dụng của các chất trong môi trường.",
+        "sự biến đơn chất kim loại thành hợp chất."
+      ],
+      "answer": "A",
+      "explanation": "Ăn mòn kim loại là sự oxi hoá kim loại thành ion dương, không phải sự khử kim loại."
+    },
+    {
+      "id": "c6b21-m022",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Phản ứng hoá học nào xảy ra trong sự ăn mòn kim loại?",
+      "options": [
+        "Phản ứng trao đổi.",
+        "Phản ứng oxi hoá – khử.",
+        "Phản ứng thủy phân.",
+        "Phản ứng acid – base."
+      ],
+      "answer": "B",
+      "explanation": "Bản chất ăn mòn kim loại là quá trình oxi hoá – khử (kim loại bị oxi hoá)."
+    },
+    {
+      "id": "c6b21-m023",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Trong hiện tượng ăn mòn kim loại xảy ra quá trình nào sau đây?",
+      "options": [
+        "Quá trình oxi hoá kim loại.",
+        "Quá trình khử kim loại.",
+        "Quá trình điện phân.",
+        "Sự mài mòn kim loại."
+      ],
+      "answer": "A",
+      "explanation": "Trong ăn mòn kim loại xảy ra quá trình oxi hoá kim loại: M → Mⁿ⁺ + ne."
+    },
+    {
+      "id": "c6b21-m024",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Hiện tượng nào sau đây không phải là hiện tượng ăn mòn kim loại?",
+      "options": [
+        "Ống thép bị gỉ sắt màu nâu đỏ.",
+        "Vòng bạc bị xỉn màu.",
+        "Công trình bằng đá bị ăn mòn bởi mưa acid.",
+        "Chuông đồng bị gỉ đồng màu xanh."
+      ],
+      "answer": "C",
+      "explanation": "Đá vôi (CaCO₃) bị ăn mòn bởi mưa acid là ăn mòn khoáng vật/đá, không phải ăn mòn kim loại."
+    },
+    {
+      "id": "c6b21-m025",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Phát biểu về hiện tượng ăn mòn kim loại nào sau đây đúng?",
+      "options": [
+        "Khi kim loại bị ăn mòn, các đặc tính hữu ích của kim loại như tính dẻo, dễ dát mỏng, dễ kéo sợi và tính dẫn điện bị suy giảm.",
+        "Khi kim loại bị ăn mòn, các đặc tính hữu ích của kim loại như tính dẻo, dễ dát mỏng, dễ kéo sợi và tính dẫn điện không bị ảnh hưởng.",
+        "Khi kim loại bị ăn mòn, các đặc tính hữu ích của kim loại như tính dẻo, dễ dát mỏng, dễ kéo sợi và tính dẫn điện được tăng cường.",
+        "Khi kim loại bị ăn mòn, các kim loại không phản ứng với dung dịch acid."
+      ],
+      "answer": "A",
+      "explanation": "Khi bị ăn mòn, kim loại chuyển thành hợp chất (gỉ, oxide...) làm suy giảm các tính chất cơ lí hữu ích."
+    },
+    {
+      "id": "c6b21-m026",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Đinh sắt bị ăn mòn khi gắn với kim loại nào sau đây?",
+      "options": [
+        "Magnesium.",
+        "Nhôm.",
+        "Kẽm.",
+        "Đồng."
+      ],
+      "answer": "D",
+      "explanation": "Khi gắn Fe với Cu (kém hoạt động hơn Fe), Fe làm anode nên bị ăn mòn điện hoá nhanh hơn."
+    },
+    {
+      "id": "c6b21-m027",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Ngâm các mẫu sau vào dung dịch acid rồi để ngoài không khí, mẫu nào không xảy ra ăn mòn điện hoá?",
+      "options": [
+        "Miếng gang.",
+        "Lá đồng.",
+        "Miếng tôn.",
+        "Đinh sắt."
+      ],
+      "answer": "B",
+      "explanation": "Lá đồng nguyên chất chỉ có 1 kim loại và không phản ứng với acid thường nên không xảy ra ăn mòn điện hoá."
+    },
+    {
+      "id": "c6b21-m028",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Nhúng thanh kim loại Zn vào dung dịch chất nào sau đây thì xảy ra hiện tượng ăn mòn điện hoá?",
+      "options": [
+        "KCl.",
+        "HCl.",
+        "CuSO₄.",
+        "MgCl₂."
+      ],
+      "answer": "C",
+      "explanation": "Zn + CuSO₄ → ZnSO₄ + Cu; Cu bám lên Zn tạo cặp pin điện hoá Zn–Cu trong dung dịch điện li."
+    },
+    {
+      "id": "c6b21-m029",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Nhúng một thanh Zn vào dung dịch gồm muối X thì có xảy ra sự ăn mòn điện hoá của Zn. Muối nào sau đây phù hợp với X?",
+      "options": [
+        "CuSO₄.",
+        "Na₂SO₄.",
+        "Al 2 (SO 4) 3.",
+        "MgSO₄."
+      ],
+      "answer": "A",
+      "explanation": "Zn đẩy Cu ra khỏi CuSO₄ tạo cặp điện cực Zn–Cu tiếp xúc trực tiếp trong dung dịch muối."
+    },
+    {
+      "id": "c6b21-m030",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Quấn sợi dây kim loại X quanh một đinh sắt rồi nhúng vào ống nghiệm đựng dung dịch HCl loãng. Biết rằng thí nghiệm xảy ra sự ăn mòn điện hoá của đinh sắt. Kim loại X là",
+      "options": [
+        "Mg.",
+        "Al.",
+        "Cu.",
+        "Zn."
+      ],
+      "answer": "C",
+      "explanation": "Để đinh sắt bị ăn mòn điện hoá (làm anode), kim loại X phải yếu hơn Fe → X là Cu."
+    },
+    {
+      "id": "c6b21-m031",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Trường hợp nào sau đây kim loại bị ăn mòn điện hoá học?",
+      "options": [
+        "Đốt dây sắt trong khí oxygen khô.",
+        "Thép carbon để trong không khí ẩm.",
+        "Kim loại kẽm trong dung dịch HCl.",
+        "Kim loại sắt trong dung dịch HNO₃ loãng."
+      ],
+      "answer": "B",
+      "explanation": "Thép carbon (hợp kim Fe–C) để trong không khí ẩm tạo vô số pin điện hoá Fe–C."
+    },
+    {
+      "id": "c6b21-m032",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Điều kiện nào sau đây là điều kiện cần thiết để xảy ra hiện tượng gỉ sắt?",
+      "options": [
+        "Môi trường có oxygen và nước.",
+        "Môi trường có oxygen và nhiệt độ cao.",
+        "Môi trường có nước và nhiệt độ cao.",
+        "Môi trường có oxygen, nước và nhiệt độ cao."
+      ],
+      "answer": "A",
+      "explanation": "Gỉ sắt xảy ra khi sắt tiếp xúc đồng thời với oxygen và nước (không khí ẩm)."
+    },
+    {
+      "id": "c6b21-m033",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Cho các trường hợp sau: (1) Bọc đinh sắt bằng dây đồng; (2) Bọc đinh sắt bằng dây kẽm; (3) Nhúng đinh sắt vào dung dịch acid. Trường hợp đinh sắt bị rỉ nhanh hơn là",
+      "options": [
+        "(1) và (2).",
+        "(1) và (3).",
+        "(2) và (3).",
+        "(1), (2) và (3)."
+      ],
+      "answer": "B",
+      "explanation": "(1) Bọc dây đồng làm Fe trở thành anode bị ăn mòn điện hoá nhanh; (3) nhúng vào acid làm Fe tan nhanh."
+    },
+    {
+      "id": "c6b21-m034",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Cho các cặp kim loại nguyên chất tiếp xúc trực tiếp với nhau: Fe và Pb; Fe và Zn; Fe và Sn; Fe và Ni. Khi nhúng các cặp kim loại trên vào dung dịch acid, số cặp kim loại trong đó Fe bị phá huỷ trước là",
+      "options": [
+        "1.",
+        "3.",
+        "2.",
+        "4."
+      ],
+      "answer": "B",
+      "explanation": "Fe hoạt động mạnh hơn Pb, Sn, Ni → Fe bị phá huỷ trước trong 3 cặp (Fe–Pb, Fe–Sn, Fe–Ni). Trong cặp Fe–Zn thì Zn bị ăn mòn trước."
+    },
+    {
+      "id": "c6b21-m035",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Để các hợp kim: Fe – Cu; Fe – C; Zn – Fe; Mg – Fe lâu ngày trong không khí ẩm. Số hợp kim mà trong đó Fe bị ăn mòn điện hoá là",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "B",
+      "explanation": "Fe là anode bị ăn mòn trong 2 hợp kim: Fe–Cu và Fe–C (trong Zn–Fe và Mg–Fe thì Zn, Mg bị ăn mòn trước)."
+    },
+    {
+      "id": "c6b21-m036",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Cho 4 dung dịch riêng biệt: (1) HCl, (2) CuCl₂, (3) FeCl₃, (4) hỗn hợp HCl, CuCl₂. Nhúng một thanh sắt nguyên chất vào mỗi dung dịch nếu trên. Số trường hợp xuất hiện ăn mòn điện hoá là",
+      "options": [
+        "0.",
+        "1.",
+        "2.",
+        "3."
+      ],
+      "answer": "C",
+      "explanation": "Xảy ra ăn mòn điện hoá ở 2 trường hợp: (2) CuCl₂ và (4) hỗn hợp HCl + CuCl₂ (do tạo cặp Fe–Cu)."
+    },
+    {
+      "id": "c6b21-m037",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Lần lượt nối thanh Zn với mỗi kim loại sau đây và cho vào dung dịch HCl. Quá trình ăn mòn thanh Zn xảy ra nhanh nhất khi nối với",
+      "options": [
+        "Mg.",
+        "Pb.",
+        "Ag.",
+        "Cu."
+      ],
+      "answer": "C",
+      "explanation": "Hiệu thế điện cực giữa hai điện cực càng lớn, dòng điện ăn mòn càng mạnh → cặp Zn–Ag ăn mòn Zn nhanh nhất."
+    },
+    {
+      "id": "c6b21-m038",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Cho một thanh Fe tiếp xúc với một thanh Cu, sau đó nhúng vào dung dịch HCl, hiện tượng sẽ quan sát được là",
+      "options": [
+        "thanh Fe tan và bọt khí chỉ thoát ra từ thanh Cu.",
+        "cả 2 thanh tan đồng thời và khí thoát ra từ 2 thanh.",
+        "thanh Fe tan trước và bọt khí thoát ra trên thanh Fe.",
+        "thanh Fe tan và bọt khí thoát ra từ cả thanh Fe và thanh Cu."
+      ],
+      "answer": "D",
+      "explanation": "Thanh Fe tan (anode); ion H⁺ nhận electron tạo khí H₂ chủ yếu ở thanh Cu (cathode) và một phần ngay trên bề mặt thanh Fe tiếp xúc trực tiếp với HCl."
+    },
+    {
+      "id": "c6b21-m039",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Cho lá Al vào dung dịch HCl, có khí thoát ra. Thêm vài giọt dung dịch CuSO₄ vào thì",
+      "options": [
+        "tốc độ thoát khí tăng.",
+        "tốc độ thoát khí không đổi.",
+        "phản ứng ngừng lại.",
+        "tốc độ thoát khí giảm."
+      ],
+      "answer": "A",
+      "explanation": "Thêm CuSO₄ tạo Cu bám lên Al → xuất hiện ăn mòn điện hoá Al–Cu làm tốc độ thoát khí H₂ tăng mạnh."
+    },
+    {
+      "id": "c6b21-m040",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Biết rằng ion Pb²⁺ trong dung dịch oxi hóa được Sn. Khi nhúng hai thanh kim loại Pb và Sn được nối với nhau bằng dây dẫn điện vào một dung dịch chất điện li thì",
+      "options": [
+        "cả Pb và Sn đều bị ăn mòn điện hoá.",
+        "cả Pb và Sn đều không bị ăn mòn điện hoá.",
+        "chỉ có Pb bị ăn mòn điện hoá.",
+        "chỉ có Sn bị ăn mòn điện hoá."
+      ],
+      "answer": "D",
+      "explanation": "Pb²⁺ oxi hoá được Sn chứng tỏ Sn khử mạnh hơn Pb → Sn là anode bị ăn mòn điện hoá."
+    },
+    {
+      "id": "c6b21-m041",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Khi một vật bằng sắt tây (sắt tráng thiếc) bị xây sát sâu tới lớp sắt bên trong để lâu trong không khí ẩm sẽ xảy ra quá trình nào sau đây?",
+      "options": [
+        "Sn bị ăn mòn điện hoá.",
+        "Fe bị ăn mòn điện hoá.",
+        "Fe bị ăn mòn hoá học.",
+        "Sn bị ăn mòn hoá học."
+      ],
+      "answer": "B",
+      "explanation": "Sắt hoạt động mạnh hơn thiếc (Sn), khi lớp Sn trầy xước để lộ Fe trong không khí ẩm thì Fe làm anode bị ăn mòn điện hoá."
+    },
+    {
+      "id": "c6b21-m042",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Nếu vật làm bằng hợp kim Fe – Zn bị ăn mòn điện hoá thì trong quá trình ăn mòn",
+      "options": [
+        "zinc (Zn) đóng vài trò cathode và bị oxi hóa.",
+        "iron (Fe) đóng vài trò anode và bị oxi hoá.",
+        "iron (Fe) đóng vài trò cathode và ion H⁺ bị oxi hóa.",
+        "zinc (Zn) đóng vài trò anode và bị oxi hoá."
+      ],
+      "answer": "D",
+      "explanation": "Zn mạnh hơn Fe nên Zn đóng vai trò anode (cực âm) và bị oxi hoá."
+    },
+    {
+      "id": "c6b21-m043",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Thí nghiệm nào sau đây chỉ xảy ra ăn mòn hóa học?",
+      "options": [
+        "Nhúng thanh Zn vào dung dịch hỗn hợp gồm H₂SO₄ và CuSO₄.",
+        "Nhúng thanh Zn vào dung dịch H₂SO₄ loãng.",
+        "Để đinh iron (Fe) (làm bằng thép carbon) trong không khí ẩm.",
+        "Nhúng thanh iron (Fe) (làm bằng thép carbon) vào dung dịch H₂SO₄ loãng."
+      ],
+      "answer": "B",
+      "explanation": "Thanh Zn nguyên chất trong H₂SO₄ loãng chỉ xảy ra ăn mòn hoá học."
+    },
+    {
+      "id": "c6b21-m044",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Trường hợp nào sau đây kim loại bị phá huỷ chủ yếu do ăn mòn hoá học?",
+      "options": [
+        "Thiết bị làm bằng thép trong lò đốt lâu ngày bị phá huỷ.",
+        "Thép xây dựng bị gỉ khi để lâu ngày trong không khí ẩm.",
+        "Ống nước làm bằng gang bị gì khi chôn dưới đất lâu ngày.",
+        "Vỏ tàu biển làm bằng thép bị gỉ sau một thời gian sử dụng."
+      ],
+      "answer": "A",
+      "explanation": "Thiết bị thép trong lò đốt (nhiệt độ cao, khí khô) bị phá huỷ chủ yếu do ăn mòn hoá học."
+    },
+    {
+      "id": "c6b21-m045",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Trường hợp nào sau đây kim loại bị phá huỷ chủ yếu do ăn mòn điện hoá học?",
+      "options": [
+        "Thiết bị làm bằng sắt trong lò đốt lâu ngày bị phá huỷ.",
+        "Thước nhôm để trong không khi bị phủ bởi lớp Al₂O₃ ở bề mặt.",
+        "Cánh cửa làm bằng thép nhanh bị gì khi để ngoài trời mưa.",
+        "Đốt dây sắt trong bình khí chlorine."
+      ],
+      "answer": "C",
+      "explanation": "Cửa thép ngoài trời mưa (có nước mưa hoà tan chất điện li và cặp Fe–C) bị phá huỷ chủ yếu do ăn mòn điện hoá."
+    },
+    {
+      "id": "c6b21-m046",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Thí nghiệm nào sau đây không xảy ra ăn mòn điện hoá?",
+      "options": [
+        "Đốt cháy dây sắt trong không khí khô.",
+        "Cho hợp kim Fe – Cu vào dung dịch CuSO₄.",
+        "Đặt mẫu gang lâu ngày trong không khí ẩm.",
+        "Cho kim loại Fe vào dung dịch AgNO₃."
+      ],
+      "answer": "A",
+      "explanation": "Đốt cháy dây sắt trong không khí khô chỉ xảy ra ăn mòn hoá học."
+    },
+    {
+      "id": "c6b21-m047",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Để bảo vệ khung xe đạp khỏi bị ăn mòn có thể dùng cách nào sau đây?",
+      "options": [
+        "Ngâm trong dung dịch acid.",
+        "Bọc dây đồng quanh khung xe.",
+        "Phủ kín bề mặt bằng lớp sơn.",
+        "Để trong không khí ẩm."
+      ],
+      "answer": "C",
+      "explanation": "Phủ kín bề mặt bằng lớp sơn giúp cách li kim loại với không khí ẩm (phương pháp bảo vệ bề mặt)."
+    },
+    {
+      "id": "c6b21-m048",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Trường hợp nào sau đây đã sử dụng phương pháp điện hoá để chống ăn mòn kim loại?",
+      "options": [
+        "Mạ vàng lên quai đồng hồ.",
+        "Bôi dầu mỡ lên xích xe đạp.",
+        "Gắn tấm kẽm lên mặt ngoài vỏ tàu biển.",
+        "Sơn kín bề mặt khung cửa thép."
+      ],
+      "answer": "C",
+      "explanation": "Gắn tấm kẽm (hy sinh anode) lên vỏ tàu thép là phương pháp bảo vệ điện hoá."
+    },
+    {
+      "id": "c6b21-m049",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Để bảo vệ vỏ tàu biển làm bằng thép người ta thường gắn vào vỏ tàu (phần ngâm dưới nước) những tấm kim loại nào sau đây?",
+      "options": [
+        "Sn.",
+        "Pb.",
+        "Cu.",
+        "Zn."
+      ],
+      "answer": "D",
+      "explanation": "Gắn tấm kẽm (Zn) hoạt động mạnh hơn sắt để kẽm bị ăn mòn thay cho vỏ tàu thép."
+    },
+    {
+      "id": "c6b21-m050",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Phương pháp nào sau đây không dùng để bảo vệ vật làm sắt thép khỏi bị ăn mòn?",
+      "options": [
+        "Gắn thêm kẽm.",
+        "Gắn thêm magnesium.",
+        "Gắn thêm chì.",
+        "Phủ sơn hoặc dầu mỡ."
+      ],
+      "answer": "C",
+      "explanation": "Chì (Pb) hoạt động yếu hơn sắt nên gắn chì sẽ làm sắt bị ăn mòn điện hoá nhanh hơn."
+    },
+    {
+      "id": "c6b21-m051",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Cho một số phương pháp bảo vệ kim loại khỏi bị ăn mòn: (1) Cách li kim loại với môi trường xung quanh. (2) Dùng hợp kim chống gỉ. (3) Dùng chất kìm hãm. (4) Ngâm kim loại trong H₂O. (5) Dùng phương pháp điện hoá. Các phương pháp đúng là",
+      "options": [
+        "(1), (3), (4), (5).",
+        "(1), (2), (3), (4).",
+        "(2), (3), (4), (5).",
+        "(1), (2), (3), (5)."
+      ],
+      "answer": "D",
+      "explanation": "Các phương pháp chống ăn mòn đúng là (1), (2), (3), (5); ngâm trong H₂O làm tăng ăn mòn."
+    },
+    {
+      "id": "c6b21-m052",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Tiến hành các thí nghiệm sau: (a) Nhúng thanh copper (Cu) nguyên chất vào dung dịch FeCl₃. (b) Cắt miếng iron (Fe) tây (Fe tráng Sn), để trong không khí ẩm. (c) Nhúng thanh zinc (Zn) vào dung dịch H₂SO₄ loãng có nhỏ vài giọt dung dịch CuSO₄. (d) Quấn sợi dây copper (Cu) vào đinh iron (Fe) rồi nhúng vào cốc nước muối. Trong các thí nghiệm trên, số thí nghiệm chỉ xảy ra ăn mòn hóa học là",
+      "options": [
+        "2.",
+        "3.",
+        "4.",
+        "1."
+      ],
+      "answer": "D",
+      "explanation": "Chỉ có (a) Cu + FeCl₃ chỉ xảy ra ăn mòn hoá học (1 thí nghiệm); (b), (c), (d) đều xảy ra ăn mòn điện hoá."
+    },
+    {
+      "id": "c6b21-m053",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Thực hiện các thí nghiệm sau: (1) Ngâm lá đồng trong dung dịch AgNO₃. (2) Ngâm lá kẽm trong dung dịch HCl loãng. (4) Ngâm lá sắt được cuộn dây đồng trong dung dịch HCl. (5) Đặt một vật làm bằng gang ngoài không khí ẩm trong nhiều ngày. (6) Ngâm một miếng đồng vào dung dịch Fe 2 (SO 4) 3. Số thí nghiệm xảy ra ăn mòn điện hoá là",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "C",
+      "explanation": "3 thí nghiệm xảy ra ăn mòn điện hoá: (1) Cu + AgNO₃, (4) Fe–Cu + HCl, (5) gang trong không khí ẩm."
+    },
+    {
+      "id": "c6b21-m054",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Thực hiện các thí nghiệm sau: (1) Nhúng sợi dây bạc trong dung dịch HNO₃. (2) Đốt dây nhôm trong không khí. (3) Lấy sợi dây đồng quấn quanh đinh sắt rồi nhúng vào dung dịch HCl. (4) Nhúng thanh kẽm trong dung dịch CuSO₄. Số trường hợp xuất hiện ăn mòn điện hoá là",
+      "options": [
+        "2.",
+        "3.",
+        "4.",
+        "5."
+      ],
+      "answer": "A",
+      "explanation": "2 trường hợp xảy ra ăn mòn điện hoá: (3) Fe–Cu + HCl và (4) Zn + CuSO₄."
+    },
+    {
+      "id": "c6b21-m055",
+      "type": "mcq",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Thực hiện các thí nghiệm sau: (1) Cho khí CO đi qua ống đựng Fe₂O₃ nung nóng. (2) Ngâm một đinh sắt nguyên chất vào dung dịch H₂SO₄ loãng có nhỏ thêm vài giọt dung dịch CuSO₄. (3) Nhỏ từng giọt dung dịch Fe(NO 3) 2 vào dung dịch AgNO₃. (4) Đặt một thanh thép trong không khí ẩm. (5) Ngâm một lá kẽm nguyên chất vào dung dịch CuSO₄. (6) Quấn hai sợi dây điện làm bằng nhôm và đồng rồi để trong không khí ẩm. Số trường hợp xảy ra ăn mòn điện hoá là",
+      "options": [
+        "3.",
+        "4.",
+        "5.",
+        "6."
+      ],
+      "answer": "B",
+      "explanation": "4 trường hợp xảy ra ăn mòn điện hoá: (2), (4), (5), (6)."
+    },
+    {
+      "id": "c6b21-t056",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Gang và thép là hai hợp kim quan trọng của sắt. Chúng được sử dụng trong nhiều lĩnh vực quan trọng của đời sống, sản xuất, xây dựng và công nghiệp.",
+      "statements": [
+        {
+          "text": "Thép và gang đều là hợp kim chứa kim loại cơ bản là sắt.",
+          "answer": true
+        },
+        {
+          "text": "Hàm lượng carbon trong gang cao hơn trong thép.",
+          "answer": true
+        },
+        {
+          "text": "Trong thép và gang chỉ có hai đơn chất là sắt và carbon.",
+          "answer": false
+        },
+        {
+          "text": "Tính chất cơ học của thép có thể thay đổi khi có sự điều chỉnh thành phần.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng (gang 2–5% C, thép < 2% C). c) Sai: còn có Si, Mn, Cr, Ni... d) Đúng."
+    },
+    {
+      "id": "c6b21-t057",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Hợp kim duralumin được sử dụng rộng rãi trong ngành công nghiệp chế tạo máy bay.",
+      "statements": [
+        {
+          "text": "Hợp kim duralumin là hợp kim của nhôm (aluminium).",
+          "answer": true
+        },
+        {
+          "text": "Hợp kim duralumin có đặc điểm nhẹ, cứng, bền cơ học.",
+          "answer": true
+        },
+        {
+          "text": "Hợp kim duralumin được sản xuất bằng cách nấu chảy quặng bauxite.",
+          "answer": false
+        },
+        {
+          "text": "Hợp kim duralumin bền trong môi trường acid và môi trường kiềm.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng. c) Sai: sản xuất bằng nấu chảy nhôm kim loại với Cu, Mg, Mn. d) Sai: nhôm dễ tan trong cả acid và kiềm."
+    },
+    {
+      "id": "c6b21-t058",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Xét các phát biểu sau về hợp kim:",
+      "statements": [
+        {
+          "text": "Trong hợp kim, kim loại chính có hàm lượng lớn nhất được gọi là kim loại cơ bản.",
+          "answer": true
+        },
+        {
+          "text": "Trong hợp kim, tên của kim loại cơ bản được sử dụng làm tên gọi của hợp kim.",
+          "answer": false
+        },
+        {
+          "text": "Trong hợp kim, kim loại cơ bản có hàm lượng lớn nhất được gọi là chất tan.",
+          "answer": false
+        },
+        {
+          "text": "Trong hợp kim, kim loại cơ bản có hàm lượng trên 90%.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Sai: nhiều hợp kim có tên riêng (gang, thép, đồng thau, duralumin). c) Sai: kim loại cơ bản đóng vai trò nền/dung môi. d) Sai: không bắt buộc trên 90%."
+    },
+    {
+      "id": "c6b21-t059",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Thép là hợp kim quan trọng và được con người sử dụng với khối lượng lớn nhất trong tất cả các hợp kim.",
+      "statements": [
+        {
+          "text": "Thép là hợp kim của sắt chứa ít hơn 2,0% carbon và một số nguyên tố khác.",
+          "answer": true
+        },
+        {
+          "text": "Tính chất cơ học của thép không phụ thuộc vào thành phần nguyên tố pha tạp.",
+          "answer": false
+        },
+        {
+          "text": "Thép là vật liệu chủ yếu trong ngành chế tạo máy, vật liệu xây dựng.",
+          "answer": true
+        },
+        {
+          "text": "Thép không gỉ có khả năng chống ăn mòn cao hơn so với sắt nguyên chất.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng. b) Sai: tính chất cơ học phụ thuộc mạnh vào thành phần nguyên tố pha tạp. c) Đúng. d) Đúng."
+    },
+    {
+      "id": "c6b21-t060",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Phát biểu nào sau đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Kim loại A có nhiệt độ nóng chảy cao hơn kim loại B, nhiệt độ nóng chảy của hợp kim A-B luôn cao hơn nhiệt độ nóng chảy của B.",
+          "answer": false
+        },
+        {
+          "text": "Tính chất hoá học của hợp kim thường tương tự tính chất của các kim loại thành phần.",
+          "answer": true
+        },
+        {
+          "text": "Hợp kim có thể cứng hơn rất nhiều các kim loại tạo nên nó.",
+          "answer": true
+        },
+        {
+          "text": "Hợp kim thường khó bị oxi hoá hơn các đơn kim loại thành phần.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Sai: nhiệt độ nóng chảy của hợp kim thường thấp hơn kim loại thành phần. b) Đúng. c) Đúng. d) Sai: hợp kim thường dễ bị ăn mòn điện hoá hơn đơn chất tinh khiết (trừ hợp kim chuyên chống gỉ)."
+    },
+    {
+      "id": "c6b21-t061",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Sự ăn mòn điện hoá xảy ra khi",
+      "statements": [
+        {
+          "text": "cho miếng hợp kim Ag – Cu trong dung dịch HCl loãng.",
+          "answer": false
+        },
+        {
+          "text": "đặt hợp kim Zn – Cu trong không khí ẩm.",
+          "answer": true
+        },
+        {
+          "text": "đốt hợp kim Zn – Fe trong bình chứa khí O₂ dư.",
+          "answer": false
+        },
+        {
+          "text": "ngâm kim loại Cu tinh khiết trong dung dịch muối ăn.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Sai: Ag và Cu đều không phản ứng với HCl loãng. b) Đúng. c) Sai: ăn mòn hoá học ở nhiệt độ cao. d) Sai: chỉ có một kim loại Cu tinh khiết."
+    },
+    {
+      "id": "c6b21-t062",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Phát biểu nào sau đây là đúng hay sai khi nói về sự ăn mòn của gang, thép trong không khí ẩm?",
+      "statements": [
+        {
+          "text": "Dạng ăn mòn hoá học là chủ yếu, do sắt dễ dàng phản ứng với oxygen trong không khí.",
+          "answer": false
+        },
+        {
+          "text": "Oxygen đóng vai trò là chất oxi hoá.",
+          "answer": true
+        },
+        {
+          "text": "Tại anode, Fe bị oxi hoá thành Fe²⁺.",
+          "answer": true
+        },
+        {
+          "text": "Carbon đóng vai trò là cực âm (anode), sắt là cực dương (cathode) khi sự ăn mòn xảy ra.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Sai: chủ yếu là ăn mòn điện hoá. b) Đúng. c) Đúng. d) Sai: Fe là anode (cực âm), C là cathode (cực dương)."
+    },
+    {
+      "id": "c6b21-t063",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Phát biểu nào dưới đây là đúng hay sai về chống ăn mòn kim loại?",
+      "statements": [
+        {
+          "text": "Phủ lên bề mặt của kim loại một lớp sơn, dầu, mỡ, chất dẻo hoặc tráng, mạ bằng một kim loại khác là những các cách chống ăn mòn kim loại theo phương pháp phủ bề mặt.",
+          "answer": true
+        },
+        {
+          "text": "Nối kim loại cần bảo vệ với một kim loại hoạt động hoá học mạnh hơn là cách chống ăn mòn kim loại theo phương pháp điện hoá.",
+          "answer": true
+        },
+        {
+          "text": "Quấn một dây kẽm quanh đinh sắt là cách để chống ăn mòn kẽm trong môi trường có chất điện li.",
+          "answer": false
+        },
+        {
+          "text": "Đồ trang sức bằng bạc có thể bị chuyển sang màu đen do có phản ứng giữa bạc với O₂ và H₂S trong không khí để tạo thành Ag₂S và hơi nước. Đây là sự ăn mòn hoá học đối với đồ trang sức bằng bạc.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng. c) Sai: quấn Zn quanh đinh sắt là để chống ăn mòn sắt (Zn bị ăn mòn thay). d) Đúng."
+    },
+    {
+      "id": "c6b21-t064",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Vỏ tàu biển làm bằng thép, khi sử dụng lâu ngày sẽ bị gỉ.",
+      "statements": [
+        {
+          "text": "Vỏ tàu bị gì chủ yếu do xảy ra ăn mòn điện hoá học.",
+          "answer": true
+        },
+        {
+          "text": "Để chống sự ăn mòn vỏ tàu người ta phải phủ kín vỏ tàu bằng một lớp sơn.",
+          "answer": true
+        },
+        {
+          "text": "Vỏ tàu bị ăn mòn là do sắt tác dụng với NaCl trong nước biển.",
+          "answer": false
+        },
+        {
+          "text": "Người ta gắn một số tấm kẽm (Zn) vào phần chìm dưới nước của vỏ tàu để hạn chế sự ăn mòn.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng. c) Sai: Fe không phản ứng trực tiếp với NaCl; NaCl chỉ là chất điện li thúc đẩy ăn mòn điện hoá. d) Đúng."
+    },
+    {
+      "id": "c6b21-t065",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Để lợp nhà, các tấm tôn (thép mỏng mạ kẽm) được gắn với nhau bởi các đinh thép. Theo thời gian, các tấm tôn bị ăn mòn.",
+      "statements": [
+        {
+          "text": "Vị trí đóng đinh thép dễ xảy ra ăn mòn hơn các vị trí khác.",
+          "answer": true
+        },
+        {
+          "text": "Tấm tôn bị ăn mòn từ trong ra ngoài do thép bị ăn mòn trước kẽm.",
+          "answer": false
+        },
+        {
+          "text": "Sắt trong tấm tôn không bị ăn mòn theo thời gian.",
+          "answer": false
+        },
+        {
+          "text": "Lớp tráng kẽm bị ăn mòn trước.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng (tiếp xúc đinh thép – lớp tôn tạo pin điện hoá). b) Sai: kẽm bị ăn mòn trước bảo vệ thép. c) Sai: khi hết lớp kẽm thì sắt vẫn bị ăn mòn. d) Đúng."
+    },
+    {
+      "id": "c6b21-t066",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Trong không khí ẩm, các vật dụng, thiết bị làm bằng gang, thép rất dễ bị ăn mòn và bị phá huỷ ở điều kiện thường. Phát biểu sau đây đúng hay sai khi nói về sự ăn mòn của gang, thép carbon trong không khi ẩm?",
+      "statements": [
+        {
+          "text": "Gang, thép carbon bị phá huỷ chủ yếu do ăn mòn điện hoá học.",
+          "answer": true
+        },
+        {
+          "text": "Chất oxi hoá trong quá trình ăn mòn là oxygen trong không khí.",
+          "answer": true
+        },
+        {
+          "text": "Khi để trong không khí ẩm, trên bề mặt gang và thép xuất hiện vô số pin điện hoá.",
+          "answer": true
+        },
+        {
+          "text": "Các electron của sắt (iron) được chuyển trực tiếp cho oxygen trong không khí.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng. c) Đúng. d) Sai: trong ăn mòn điện hoá, electron đi từ Fe (anode) sang C (cathode) rồi mới chuyển cho O₂."
+    },
+    {
+      "id": "c6b21-t067",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Khi để trong không khí ẩm lâu ngày, các vật dụng làm bằng thép carbon sẽ bị gỉ (bị ăn mòn).",
+      "statements": [
+        {
+          "text": "Thép bị ăn mòn trong không khí ẩm chủ yếu là do ăn mòn điện hoá học.",
+          "answer": true
+        },
+        {
+          "text": "Khi xảy ra ăn mòn, có sự di chuyển electron từ nguyên tử iron sang nguyên tử carbon.",
+          "answer": true
+        },
+        {
+          "text": "Sản phẩm quá trình ăn mòn của thép chủ yếu là Fe(OH)₂.",
+          "answer": false
+        },
+        {
+          "text": "Nếu thép được ngâm trong dầu hoả hoặc dầu nhờn sẽ chống được ăn mòn.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng. c) Sai: sản phẩm gỉ sắt chủ yếu là Fe₂O₃·nH₂O. d) Đúng (dầu cách li thép khỏi không khí ẩm)."
+    },
+    {
+      "id": "c6b21-t068",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Tiến hành thí nghiệm như sau: Rót dung dịch NaCl bão hoà vào cốc 1, cốc 2, cốc 3; cho dầu nhờn vào cốc 4. Cho vào cốc 1 và cốc 4 một đinh sắt sạch, cho vào cốc 2 đinh sắt sạch được quấn bởi dây kẽm, cho vào cốc 3 đinh sắt sạch được quấn bởi dây đồng. Để 4 cốc trong không khí khoảng 5 ngày.",
+      "statements": [
+        {
+          "text": "Ở cốc 4, đinh sắt không bị gỉ (không bị ăn mòn).",
+          "answer": true
+        },
+        {
+          "text": "Ở cốc 2, đinh sắt không bị gỉ, dây Zn bị ăn mòn và có khí thoát ra.",
+          "answer": false
+        },
+        {
+          "text": "Ở cốc 3, đinh sắt bị gỉ nhiều nhất và dây đồng không bị ăn mòn.",
+          "answer": true
+        },
+        {
+          "text": "Ở cốc 1, đinh sắt bị gỉ và dung dịch có màu vàng của FeCl₂.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng (dầu nhờn cách li không khí và nước). b) Sai: trong NaCl trung tính O₂ là chất oxi hoá, không có khí thoát ra. c) Đúng. d) Sai: gỉ sắt màu nâu đỏ không tan, dung dịch FeCl₂ có màu lục nhạt."
+    },
+    {
+      "id": "c6b21-t069",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Cho vào cốc thuỷ tinh 30 mL dung dịch H₂SO₄ 0,5 M. Bước 2: Cho một lá nhôm và một lá đồng vào cốc sao cho chúng không tiếp xúc với nhau. Để yên khoảng 1 phút. Bước 3: Dùng dây dẫn điện nối lá nhôm và lá đồng với một vôn kế. Biết: E°(Al³⁺/Al) = –1,676 V; E°(2H⁺/H₂) = 0 V; E°(Cu²⁺/Cu) = +0,34 V.",
+      "statements": [
+        {
+          "text": "Ở bước 2, lá nhôm bị ăn mòn hoá học còn lá đồng không bị ăn mòn.",
+          "answer": true
+        },
+        {
+          "text": "Ở bước 3, có sự tạo thành cặp pin điện hoá, trong đó lá nhôm là cathode và lá đồng là anode.",
+          "answer": false
+        },
+        {
+          "text": "Ở bước 3, khí chỉ thoát ra ở bề mặt lá đồng, còn ở lá nhôm không có khí thoát ra.",
+          "answer": false
+        },
+        {
+          "text": "Ở bước 3, kim vôn kế chỉ 1,336 V.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Sai: Al là anode, Cu là cathode. c) Sai: khí thoát ra mạnh ở Cu và vẫn có trên bề mặt Al. d) Sai: E° = E°(2H⁺/H₂) – E°(Al³⁺/Al) = 0 – (–1,676) = 1,676 V (không phải 1,336 V)."
+    },
+    {
+      "id": "c6b21-t070",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Chuẩn bị hai dây thép sạch cùng loại có kích thước như nhau, hai cốc chứa cùng thể tích nước muối có nồng độ NaCl như nhau. Quấn một dây kẽm vào một dây thép rồi cho vào cốc (1), quấn dây đồng vào dây thép còn lại rồi cho vào cốc (2). Để yên vài ngày trong không khí.",
+      "statements": [
+        {
+          "text": "Ở cốc (1) xảy ra hiện tượng ăn mòn điện hoá, ở cốc (2) không xảy ra ăn mòn kim loại.",
+          "answer": false
+        },
+        {
+          "text": "Dây thép ở cốc (1) bị gỉ chậm hơn dây thép ở cốc (2).",
+          "answer": true
+        },
+        {
+          "text": "Nếu thay cốc nước muối bằng cốc nước cất thì dây thép sẽ bị gỉ chậm hơn.",
+          "answer": true
+        },
+        {
+          "text": "Dung dịch trong cốc (2) có màu xanh xuất hiện.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Sai: cả 2 cốc đều xảy ra ăn mòn điện hoá. b) Đúng (ở cốc 1 dây Zn bảo vệ thép). c) Đúng (nước cất ít chất điện li hơn nước muối). d) Sai: Cu không bị oxi hoá nên không có Cu²⁺ màu xanh."
+    },
+    {
+      "id": "c6b21-t071",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Lấy hai ống nghiệm sạch, cho 3 mL dung dịch H₂SO₄ 1 M vào ống (1), cho 3 mL dung dịch H₂SO₄ 1 M và 2 – 3 giọt dung dịch CuSO₄ vào ống (2). Bước 2: Cho đồng thời vào hai ống, mỗi ống một đinh sắt có kích thước như nhau đã được làm sạch bề mặt rồi để yên một thời gian.",
+      "statements": [
+        {
+          "text": "Ở bước 2, tốc độ thoát khí ở ống (1) và ống (2) là như nhau.",
+          "answer": false
+        },
+        {
+          "text": "Ở bước 2, ống (1) chỉ xảy ra ăn mòn hoá học, ống (2) chỉ xảy ra ăn mòn điện hoá.",
+          "answer": false
+        },
+        {
+          "text": "Ở bước 2, trong ống (2) có chất rắn màu đỏ cam bám lên bề mặt đinh sắt.",
+          "answer": true
+        },
+        {
+          "text": "Nếu thay dung dịch CuSO₄ bằng MgSO₄ thì khí thoát ra ở ống (2) sẽ nhanh hơn ống (1).",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Sai: ống 2 thoát khí nhanh hơn do ăn mòn điện hoá. b) Sai: ống 2 xảy ra cả ăn mòn hoá học và điện hoá. c) Đúng (Cu màu đỏ bám lên Fe). d) Sai: Fe không đẩy được Mg²⁺."
+    },
+    {
+      "id": "c6b21-t072",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Tiến hành thí nghiệm về ăn mòn điện hoá như hình sau:",
+      "statements": [
+        {
+          "text": "Điện cực Zn là anode, điện cực Cu là cathode.",
+          "answer": true
+        },
+        {
+          "text": "Khí H₂ chỉ thoát ra trên bề mặt thanh Cu, trên thanh Zn không có khí thoát ra.",
+          "answer": false
+        },
+        {
+          "text": "Nồng độ cation Zn²⁺ trong dung dịch tăng dần.",
+          "answer": true
+        },
+        {
+          "text": "Sau một thời gian tốc độ thoát khí sẽ giảm dần và màu xanh của dung dịch đậm dần.",
+          "answer": false
+        }
+      ],
+      "image": "images/c6/c6_p35_1.webp",
+      "explanation": "a) Đúng. b) Sai: khí H₂ thoát ra nhiều trên Cu và vẫn có một phần trên thanh Zn tiếp xúc với H₂SO₄ loãng. c) Đúng (Zn → Zn²⁺ + 2e). d) Sai: thanh Cu không tan nên dung dịch không có màu xanh."
+    },
+    {
+      "id": "c6b21-t073",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Tiến hành thí nghiệm theo các bước sau: Bước 1. Cho 1 viên kẽm (zinc, Zn) vào ống nghiệm chứa 5 mL dung dịch H₂SO₄ 1 M. Để yên khoảng 2 phút. Bước 2. Sau bước 1, nhỏ tiếp 5 giọt dung dịch CuSO₄ 1M vào ống nghiệm trên.",
+      "statements": [
+        {
+          "text": "Ở bước 1, viên kẽm tan và có khí không màu thoát ra.",
+          "answer": true
+        },
+        {
+          "text": "Ở bước 2, xuất hiện chất rắn màu đỏ bám lên viên Zn.",
+          "answer": true
+        },
+        {
+          "text": "Ở bước 2, tốc độ thoát khí tăng lên so với thời điểm cuối bước 1.",
+          "answer": true
+        },
+        {
+          "text": "Ở bước 1, nếu thay dung dịch H₂SO₄ 1 M bằng dung dịch HCl 1 M thì tốc độ hoà tan Zn vẫn không đổi.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng (Cu bám lên Zn). c) Đúng (xuất hiện ăn mòn điện hoá Zn–Cu). d) Sai: H₂SO₄ 1 M có [H⁺] = 2 M lớn gấp đôi HCl 1 M ([H⁺] = 1 M) nên tốc độ hoà tan thay đổi."
+    },
+    {
+      "id": "c6b21-t074",
+      "type": "tf",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Cho lá kim loại kẽm (Zn) vào ống nghiệm chứa lượng dư dung dịch copper(II) sulfate màu xanh, thấy: màu xanh của dung dịch nhạt dần; có hiện tượng sủi bọt khí quanh lá kim loại. Mỗi phát biểu sau đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Tính oxi hoá của Zn²⁺ mạnh hơn tính oxi hoá của Cu²⁺.",
+          "answer": false
+        },
+        {
+          "text": "Trong ống nghiệm có diễn ra quá trình ăn mòn điện hoá.",
+          "answer": true
+        },
+        {
+          "text": "Muối ZnSO₄ không tan trong nước.",
+          "answer": false
+        },
+        {
+          "text": "Trong ống nghiệm có diễn ra quá trình các ion H⁺ nhận electron.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Sai: Cu²⁺ oxi hoá mạnh hơn Zn²⁺. b) Đúng (cặp Zn–Cu). c) Sai: ZnSO₄ tan tốt trong nước. d) Đúng (dung dịch CuSO₄ có tính acid yếu do thuỷ phân, H⁺ nhận e trên cực Cu sinh khí H₂)."
+    },
+    {
+      "id": "c6b21-s075",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Có 4 dung dịch riêng biệt: CuSO₄, ZnCl₂, FeCl₃, AgNO₃. Nhúng vào mỗi dung dịch một thanh Ni. Số trường hợp xuất hiện ăn mòn điện hoá là bao nhiêu?",
+      "answer": "2",
+      "explanation": "Ni đẩy được Cu và Ag tạo cặp điện cực Ni–Cu và Ni–Ag → 2 trường hợp (CuSO₄, AgNO₃)."
+    },
+    {
+      "id": "c6b21-s076",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Cho các thí nghiệm sau: (a) Thả một viên sắt vào dung dịch HCl. (b) Thả một viên sắt vào dung dịch FeCl₃. (c) Thả một viên sắt vào dung dịch Cu(NO 3) 2. (d) Đốt một dây sắt trong bình kín chứa đầy khí O₂. (e) Nối một dây nickel với một dây sắt rồi để trong không khí ẩm. (g) Thả một viên sắt vào dung dịch chứa đồng thời CuSO₄ và HCl loãng. Số thí nghiệm mà sắt bị ăn mòn điện hoá là bao nhiêu?",
+      "answer": "3",
+      "explanation": "Sắt bị ăn mòn điện hoá ở 3 thí nghiệm: (c) Fe + Cu(NO₃)₂, (e) Fe–Ni trong không khí ẩm, (g) Fe + CuSO₄ + HCl."
+    },
+    {
+      "id": "c6b21-s077",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Cho các thí nghiệm sau: (a) Ngâm lá đồng trong dung dịch AgNO₃. (b) Ngâm lá kẽm trong dung dịch HCl loãng. (c) Ngâm lá nhôm trong dung dịch NaOH. (d) Ngâm lá sắt được quấn dây đồng trong dung dịch HCl. (e) Đặt một vật bằng gang ngoài không khí ẩm. (g) Ngâm một miếng đồng vào dung dịch Fe 2 (SO 4) 3. (h) Nhúng sợi dây bạc trong dung dịch HNO₃. (i) Đốt bột nhôm trong khí O₂. (k) Cho thanh sắt tiếp xúc với thanh đồng rồi đồng thời nhúng vào dung dịch HCl. (l) Thanh kẽm nhúng trong dung dịch CuSO₄. (m) Nhúng thanh thép vào dung dịch HNO₃ loãng. Số thí nghiệm xảy ra ăn mòn điện hóa là bao nhiêu?",
+      "answer": "6",
+      "explanation": "6 thí nghiệm xảy ra ăn mòn điện hoá: (a), (d), (e), (k), (l), (m)."
+    },
+    {
+      "id": "c6b21-s078",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Có bao nhiêu trường hợp xảy ra ăn mòn điện hoá trong các quá trình sau? (a) Vỏ tàu bằng thép có gắn các khối kẽm, neo đậu tại một cảng biển. (b) Vật dụng bằng bạc bị sẫm màu khi tiếp xúc với không khí có lẫn H₂S. (c) Tấm tôn trầy xước trên mái nhà tiếp xúc với nước mưa. (d) Hợp kim Na – K nóng đỏ, bốc cháy khi tiếp xúc với khí chlorine. (e) Một cổ vật làm bằng đồng thau (hợp kim Cu – Zn) chìm trong nước biển. (g) Dây chảy cầu chì làm bằng hợp kim Pb – Sn đứt khi cường độ dòng điện tăng đột ngột.",
+      "answer": "3",
+      "explanation": "3 trường hợp xảy ra ăn mòn điện hoá: (a) vỏ tàu thép gắn kẽm trong nước biển, (c) tấm tôn trầy xước tiếp xúc nước mưa, (e) đồng thau chìm trong nước biển."
+    },
+    {
+      "id": "c6b21-s079",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Thực hiện các thí nghiệm sau Thí nghiệm 1: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn sạch. Thí nghiệm 2: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn sạch, sau đó thêm vài giọt dung dịch CuSO₄. Thí nghiệm 3: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một mẩu dây đồng. Thí nghiệm 4: Rót khoảng 2 mL dung dịch HCl vào ống nghiệm có một viên Zn và một mẩu dây Cu tiếp xúc với nhau. Số thí nghiệm xuất hiện ăn mòn điện hóa là bao nhiêu?",
+      "answer": "2",
+      "explanation": "Xuất hiện ăn mòn điện hoá ở Thí nghiệm 2 và Thí nghiệm 4 → 2 thí nghiệm."
+    },
+    {
+      "id": "c6b21-s080",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Tiến hành các thí nghiệm: (1) Đốt dây nhôm trong bình khí oxygen. (2) Cho đinh thép sạch vào dung dịch H₂SO₄ loãng. (3) Cho lá Al vào dung dịch CuSO₄. (4) Nối dây nhôm với dây đồng rồi để trong không khí ẩm. Liệt kê những thí nghiệm có xảy ra ăn mòn điện hoá học theo số thứ tự tăng dần.",
+      "answer": "234",
+      "explanation": "Các thí nghiệm xảy ra ăn mòn điện hoá: (2) đinh thép + H₂SO₄, (3) Al + CuSO₄, (4) Al–Cu trong không khí ẩm → 234."
+    },
+    {
+      "id": "c6b21-s081",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Để xảy ra ăn mòn điện hoá học thì cần đủ các yếu tố nào sau đây? (1) Phải có hai điện cực khác chất nhau (hai kim loại khác nhau hoặc kim loại với phi kim). (2) Hai điện cực phải tiếp xúc với nhau (trực tiếp hoặc gián tiếp qua dây dẫn). (3) Hai điện cực phải được nối qua vôn kế hoặc ampe kế. (4) Hai điện cực phải cùng tiếp xúc với một dung dịch chất điện li. Liệt kê các yếu tố theo số thứ tự tăng dần.",
+      "answer": "124",
+      "explanation": "3 điều kiện cần và đủ của ăn mòn điện hoá: (1), (2), (4) → 124."
+    },
+    {
+      "id": "c6b21-s082",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "NB",
+      "stem": "Để bảo vệ vật bằng thép khỏi bị ăn mòn điện hoá, trong thực tế người ta đã thực hiện một số cách sau: (1) Sơn kín bề mặt cánh cửa làm bằng thép. (2) Tráng kẽm lên tấm thép mỏng khi sản xuất tôn. (3) Gắn một số tấm kẽm lên vỏ tàu làm bằng thép. (4) Cho dầu mỡ lên các ốc vít trên đường ray. Liệt kê những cách sử dụng phương pháp bảo vệ bề mặt theo số thứ tự tăng dần.",
+      "answer": "124",
+      "explanation": "Phương pháp bảo vệ bề mặt: (1) sơn, (2) tráng kẽm, (4) bôi dầu mỡ → 124 ((3) là phương pháp điện hoá)."
+    },
+    {
+      "id": "c6b21-s083",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Thành phần của một loại đồng thau chứa 70% đồng và 30% zinc về khối lượng. Trong hợp kim, cứ bao nhiêu nguyên tử đồng sẽ có 1 nguyên tử zinc? (Làm tròn kết quả đến phần mười).",
+      "answer": "2,4",
+      "explanation": "n(Cu)/n(Zn) = (70/64) : (30/65) = 1,09375 / 0,46154 ≈ 2,37 ≈ 2,4."
+    },
+    {
+      "id": "c6b21-s084",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Trong một loại vàng tây 18 K có chứa 75% khối lượng vàng và 25% khối lượng bạc. Trong loại vàng tây trên, cứ bao nhiêu nguyên tử vàng sẽ có 1 nguyên tử bạc? (Làm tròn kết quả đến phần trăm).",
+      "answer": "1,64",
+      "explanation": "n(Au)/n(Ag) = (75/197) : (25/108) = 0,38071 / 0,23148 ≈ 1,6447 ≈ 1,64."
+    },
+    {
+      "id": "c6b21-s085",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Trong một loại gang, cứ 6 nguyên tử sắt thì có 1 nguyên tử carbon. Giả thiết gang chỉ chứa hai nguyên tố sắt và carbon. Thành phần phần trăm khối lượng của sắt trong gang là a%. Giá trị của a bằng bao nhiêu? (Làm tròn kết quả đến phần mười).",
+      "answer": "96,6",
+      "explanation": "%m(Fe) = (6×56) / (6×56 + 12) × 100% = 336 / 348 × 100% ≈ 96,55% ≈ 96,6%."
+    },
+    {
+      "id": "c6b21-s086",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Hợp kim duralumin có thể bị phá huỷ trong dung dịch kiềm do xảy ra phản ứng: 2Al + 2NaOH + 2H₂O → 2NaAlO₂ + 3H₂. Để xác định hàm lượng Al trong hợp kim duralumin, người ta ngâm 10 gam mẫu hợp kim trong dung dịch kiềm dư, sau khi phản ứng xảy ra hoàn toàn, lọc lấy chất rắn, làm khô cân lại thấy còn 0,8 gam chất rắn không tan. Giả sử chỉ có Al tan trong kiềm. Trong hợp kim duralumin trên, Al chiếm bao nhiêu phần trăm về khối lượng? (Làm tròn kết quả đến hàng phần mười).",
+      "answer": "92",
+      "explanation": "m(Al) = 10 – 0,8 = 9,2 g → %m(Al) = (9,2 / 10) × 100% = 92%."
+    },
+    {
+      "id": "c6b21-s087",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Ngâm 9 g hợp kim Cu – Zn trong dung dịch acid HCl dư thu được 991,6 mL khí H₂ (đkc). Khối lượng của Cu trong hợp kim là bao nhiêu?",
+      "answer": "6,4",
+      "explanation": "n(H₂) = 0,9916 / 24,79 = 0,04 mol → n(Zn) = 0,04 mol → m(Zn) = 0,04 × 65 = 2,6 g → m(Cu) = 9 – 2,6 = 6,4 g."
+    },
+    {
+      "id": "c6b21-s088",
+      "type": "sa",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "topic": "Hợp kim & Ăn mòn kim loại",
+      "level": "TH",
+      "stem": "Đồng thau là hợp kim của đồng và kẽm (các tạp chất khác không đáng kể). Đồng thau được sử dụng để trang trí, làm ổ khoá, bánh răng, vòng bi, tay nắm cửa, vỏ đạn, các hệ thống ống nước, điện và một số nhạc cụ,... Để xác định hàm lượng Cu trong một loại đồng thau, người ta cho 10 gam mảnh đồng thau vào dung dịch H₂SO₄ (loãng, dư); sau khi các phản ứng xảy ra hoàn toàn, lọc lấy phần chất rắn đem làm khô, cân lại thu được 6,5 gam chất rắn. Hàm lượng đồng trong loại đồng thau trên bằng bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+      "answer": "65",
+      "explanation": "Chất rắn không tan là Cu (6,5 g) → %m(Cu) = (6,5 / 10) × 100% = 65%."
+    }
+  ]
+}

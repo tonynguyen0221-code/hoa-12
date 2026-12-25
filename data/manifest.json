@@ -1,7 +1,7 @@
 {
-  "version": "2.21.3",
+  "version": "2.21.4",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 5921,
+  "totalQuestions": 6206,
   "totalImages": 1019,
   "banks": [
     {
@@ -4640,8 +4640,84 @@
       "chapters": [
         "Chương 7: Nguyên tố nhóm IA và IIA"
       ]
+    },
+    {
+      "id": "bt-c6-bai18-cau-tao-tinh-chat-vat-li",
+      "title": "Chương 6 – Bài 18: Cấu tạo và tính chất vật lí của kim loại",
+      "group": "Chuyên đề Đại cương Kim loại",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "path": "data/bt-c6-bai18-cau-tao-tinh-chat-vat-li.json",
+      "count": 69,
+      "byType": {
+        "mcq": 52,
+        "tf": 8,
+        "sa": 9
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 6: Đại cương về kim loại"
+      ]
+    },
+    {
+      "id": "bt-c6-bai19-tinh-chat-hoa-hoc",
+      "title": "Chương 6 – Bài 19: Tính chất hoá học của kim loại",
+      "group": "Chuyên đề Đại cương Kim loại",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "path": "data/bt-c6-bai19-tinh-chat-hoa-hoc.json",
+      "count": 62,
+      "byType": {
+        "mcq": 30,
+        "tf": 17,
+        "sa": 15
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 6: Đại cương về kim loại"
+      ]
+    },
+    {
+      "id": "bt-c6-bai20-kim-loai-tu-nhien-tach-kl",
+      "title": "Chương 6 – Bài 20: Kim loại trong tự nhiên & Phương pháp tách kim loại",
+      "group": "Chuyên đề Đại cương Kim loại",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "path": "data/bt-c6-bai20-kim-loai-tu-nhien-tach-kl.json",
+      "count": 66,
+      "byType": {
+        "mcq": 44,
+        "tf": 9,
+        "sa": 13
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 6: Đại cương về kim loại"
+      ]
+    },
+    {
+      "id": "bt-c6-bai21-hop-kim-an-mon-kl",
+      "title": "Chương 6 – Bài 21: Hợp kim – Sự ăn mòn kim loại",
+      "group": "Chuyên đề Đại cương Kim loại",
+      "chapter": "Chương 6: Đại cương về kim loại",
+      "path": "data/bt-c6-bai21-hop-kim-an-mon-kl.json",
+      "count": 88,
+      "byType": {
+        "mcq": 55,
+        "tf": 19,
+        "sa": 14
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 6: Đại cương về kim loại"
+      ]
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 161
+  "totalBanks": 165
 }
