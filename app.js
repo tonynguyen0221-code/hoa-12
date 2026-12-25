@@ -848,6 +848,32 @@
       });
     }
 
+    const MATH_ASK_RE = /(?:tính\s+(?:khối lượng|thể tích|nồng độ|giá trị|hiệu suất|phần trăm|số gam|số mol|sức điện động|ph|khối lượng riêng|tổng|thời gian|cường độ|điện lượng|m\b|v\b|x\b|y\b|a\b|b\b)|giá trị của\s+[a-zA-Z0-9]|làm tròn\s+(?:đến|kết quả)|bằng bao nhiêu|cần dùng bao nhiêu|thu được bao nhiêu|khối lượng\s+.*?\s+là|thể tích\s+.*?\s+là|nồng độ\s+.*?\s+là|hiệu suất\s+(?:đạt|là|=)|sức điện động chuẩn\s+.*?\s+(?:là|bằng))/i;
+    const MATH_OPT_NUM_RE = /^\s*(?:[A-D][.)]\s*)?[−\-+]?\d+(?:[.,]\d+)?\s*(?:gam|g|kg|tấn|ml|lít|l|mol|m|%|kj|j|a|v|giây|phút|giờ|cm²|cm³|dm³|ppm|mg)?\s*$/i;
+    const THEORY_COUNT_SA_RE = /(?:có bao nhiêu|số phát biểu|số nhận định|số chất|số phản ứng|số thí nghiệm|số kim loại|số polymer|số ester|số amine|số đồng phân|liệt kê.*số thứ tự|gán số|đánh số|thứ tự)/i;
+
+    function isMathQuestion(q) {
+      if (!q) return false;
+      const cat = String(q.category || '').toLowerCase();
+      if (cat === 'calc' || cat === 'calculation' || cat === 'math') return true;
+      if (cat === 'theory') return false;
+      const bid = String(q._bankId || '').toLowerCase();
+      if (bid.startsWith('toan-')) return true;
+      if (bid.startsWith('lt-')) return false;
+      const stem = String(q.stem || '');
+      if (q.type === 'sa') {
+        if (THEORY_COUNT_SA_RE.test(stem) && !MATH_ASK_RE.test(stem)) return false;
+        return true;
+      }
+      if (MATH_ASK_RE.test(stem)) return true;
+      if (q.type === 'mcq' && Array.isArray(q.options) && q.options.length >= 2) {
+        const numOpts = q.options.filter(op => MATH_OPT_NUM_RE.test(String(op || '').replace(/<[^>]+>/g, '').trim())).length;
+        if (numOpts >= 3) return true;
+      }
+      if (bid.startsWith('vdc-') && /\d+(?:[.,]\d+)?\s*(?:gam|g\b|kg|ml|lít|mol|%|kJ|A\b|V\b)/i.test(stem)) return true;
+      return false;
+    }
+
     function renderChapters() {
       populateChapterDropdown();
       const g = document.getElementById('filter-grade').value;
@@ -856,8 +882,21 @@
       const kw = document.getElementById('filter-search').value.trim().toLowerCase();
       const trap = document.getElementById('toggle-trap-chapters').checked;
 
+      // Update active bank banner if filtering by a specific Special Math bank
+      const bankBanner = document.getElementById('active-bank-banner');
+      const bankTitleEl = document.getElementById('active-bank-title');
+      if (bankBanner && bankTitleEl) {
+        if (activeBankFilter) {
+          bankTitleEl.textContent = activeBankFilter.title;
+          bankBanner.classList.remove('hidden');
+        } else {
+          bankBanner.classList.add('hidden');
+        }
+      }
+
       const numMatch = kw.match(/^(?:c[aâ]u\s*|#)?(\d+)$/i);
-      const list = state.questions.filter((q, idx) => {
+      const baseList = state.questions.filter((q, idx) => {
+        if (activeBankFilter && q._bankId !== activeBankFilter.id) return false;
         if (numMatch) {
           return (idx + 1) === parseInt(numMatch[1], 10);
         }
@@ -867,6 +906,30 @@
         if (kw && !(q.stem + ' ' + q.chapter + ' ' + (q.rawChapter || '') + ' ' + (q.id || '') + ' ' + (q.source || '') + ' ' + (q.solution || '')).toLowerCase().includes(kw)) return false;
         return true;
       });
+
+      // Live counts for Tất cả / Lý thuyết / Toán
+      let cntMath = 0;
+      for (const q of baseList) {
+        if (isMathQuestion(q)) cntMath++;
+      }
+      const cntTheory = baseList.length - cntMath;
+      const elAll = document.getElementById('kind-count-all');
+      const elTh = document.getElementById('kind-count-theory');
+      const elMa = document.getElementById('kind-count-math');
+      if (elAll) elAll.textContent = baseList.length.toLocaleString('vi-VN');
+      if (elTh) elTh.textContent = cntTheory.toLocaleString('vi-VN');
+      if (elMa) elMa.textContent = cntMath.toLocaleString('vi-VN');
+
+      const list = chapterKindFilter === 'all'
+        ? baseList
+        : baseList.filter(q => chapterKindFilter === 'math' ? isMathQuestion(q) : !isMathQuestion(q));
+
+      const sumEl = document.getElementById('chapters-result-summary');
+      if (sumEl) {
+        const kindTxt = chapterKindFilter === 'math' ? 'câu Toán' : (chapterKindFilter === 'theory' ? 'câu Lý thuyết' : 'câu hỏi');
+        sumEl.textContent = `Hiển thị ${list.length.toLocaleString('vi-VN')} ${kindTxt}`;
+      }
+
       const el = document.getElementById('chapters-list');
       if (!list.length) {
         el.innerHTML = `<div class="bg-white dark:bg-slate-900 rounded-2xl p-10 text-center text-slate-500 border border-slate-200 dark:border-slate-800">Không tìm thấy câu hỏi phù hợp bộ lọc.</div>`;
@@ -2317,6 +2380,11 @@
     const PAGE_LIMIT = { chapters: 25, basic: 25, theory: 25, vdc: 25, notebook: 30 };
     const PAGE_SIZE = 25;
     let theorySubFilter = 'all';
+    let chapterKindFilter = 'all';
+    let activeBankFilter = null;
+    let chapterExamPreset = 'standard50';
+    let specialMathCat = 'all';
+    let specialMathOpen = false;
 
     function renderPaginatedList(el, list, key, cardOpts = {}) {
       const limit = PAGE_LIMIT[key] || 25;
@@ -2479,6 +2547,324 @@
       } catch (e) {
         toast('Không tải được bộ đề: ' + e.message);
       }
+    }
+
+    // =========================================================================
+    // v2.22.0: THI THỬ THEO CHƯƠNG (HÓA 12) & KHO DẠNG TOÁN ĐẶC BIỆT
+    // =========================================================================
+    const CHAPTER_EXAM_DEFS = [
+      { num: 1, short: 'Ester – Lipid', canonical: 'Chương 1: Ester – Lipid', color: 'blue' },
+      { num: 2, short: 'Carbohydrate', canonical: 'Chương 2: Carbohydrate', color: 'emerald' },
+      { num: 3, short: 'Hợp chất chứa N', canonical: 'Chương 3: Hợp chất chứa nitrogen', color: 'violet' },
+      { num: 4, short: 'Polymer', canonical: 'Chương 4: Polymer', color: 'amber' },
+      { num: 5, short: 'Pin điện & Điện phân', canonical: 'Chương 5: Pin điện và điện phân', color: 'rose' },
+      { num: 6, short: 'Đại cương Kim loại', canonical: 'Chương 6: Đại cương về kim loại', color: 'cyan' },
+      { num: 7, short: 'Nhóm IA & IIA', canonical: 'Chương 7: Nguyên tố nhóm IA và IIA', color: 'indigo' },
+      { num: 8, short: 'KL chuyển tiếp & Phức', canonical: 'Chương 8: Kim loại chuyển tiếp & Phức chất', color: 'teal' }
+    ];
+
+    const CHAPTER_EXAM_PRESETS = {
+      standard50: { label: 'Chuẩn 50p', p1: 18, p2: 4, p3: 6, mins: 50, preferHard: false },
+      fast25:     { label: 'Nhanh 25p', p1: 10, p2: 2, p3: 3, mins: 25, preferHard: false },
+      deep40:     { label: 'Chuyên sâu 40p', p1: 12, p2: 4, p3: 4, mins: 40, preferHard: true }
+    };
+
+    function getChapterExamConfig() {
+      if (chapterExamPreset === 'custom') {
+        const p1 = Math.max(0, Math.min(40, Number(document.getElementById('ch-cb-p1')?.value || 0)));
+        const p2 = Math.max(0, Math.min(12, Number(document.getElementById('ch-cb-p2')?.value || 0)));
+        const p3 = Math.max(0, Math.min(20, Number(document.getElementById('ch-cb-p3')?.value || 0)));
+        const mins = Math.max(0, Math.min(180, Number(document.getElementById('ch-cb-mins')?.value || 0)));
+        const preferHard = !!document.getElementById('ch-cb-prefer-math')?.checked;
+        return { label: mins > 0 ? `Tùy chỉnh ${mins}p` : 'Tùy chỉnh (tự do)', p1, p2, p3, mins, preferHard };
+      }
+      return CHAPTER_EXAM_PRESETS[chapterExamPreset] || CHAPTER_EXAM_PRESETS.standard50;
+    }
+
+    function updateChapterExamPresetSummary() {
+      const cfg = getChapterExamConfig();
+      const el = document.getElementById('ch-exam-preset-summary');
+      if (el) {
+        const timeTxt = cfg.mins > 0 ? `${cfg.mins}p` : 'Tự do';
+        el.textContent = `${cfg.label}: ${cfg.p1} TN • ${cfg.p2} Đ/S • ${cfg.p3} TLN (${timeTxt})`;
+      }
+    }
+
+    function selectChapterExamPreset(presetKey) {
+      chapterExamPreset = presetKey;
+      document.querySelectorAll('[data-ch-preset]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.chPreset === presetKey);
+      });
+      const customRow = document.getElementById('ch-exam-custom-row');
+      if (customRow) customRow.classList.toggle('hidden', presetKey !== 'custom');
+      updateChapterExamPresetSummary();
+    }
+
+    function renderChapterExamGrid() {
+      const grid = document.getElementById('chapter-exam-grid');
+      if (!grid) return;
+      const statsMap = new Map();
+      CHAPTER_EXAM_DEFS.forEach(d => statsMap.set(d.canonical, { total: 0, mcq: 0, tf: 0, sa: 0 }));
+      state.questions.forEach(q => {
+        const st = statsMap.get(q.chapter);
+        if (!st) return;
+        st.total++;
+        if (q.type === 'mcq') st.mcq++;
+        else if (q.type === 'tf') st.tf++;
+        else if (q.type === 'sa') st.sa++;
+      });
+
+      grid.innerHTML = CHAPTER_EXAM_DEFS.map(d => {
+        const st = statsMap.get(d.canonical) || { total: 0, mcq: 0, tf: 0, sa: 0 };
+        return `<div class="ch-exam-card p-3 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-slate-50/60 dark:bg-slate-800/40 flex flex-col justify-between gap-2.5">
+          <div>
+            <div class="flex items-center justify-between gap-1.5">
+              <span class="text-[10px] font-extrabold uppercase tracking-wide px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300">Chương ${d.num}</span>
+              <span class="text-[11px] font-bold text-slate-600 dark:text-slate-300">${st.total} câu</span>
+            </div>
+            <div class="font-bold text-xs sm:text-sm text-slate-900 dark:text-slate-100 mt-1.5 leading-snug">${escapeHtml(d.short)}</div>
+            <div class="text-[10px] text-slate-500 dark:text-slate-400 mt-0.5">${st.mcq} TN · ${st.tf} Đ/S · ${st.sa} TLN</div>
+          </div>
+          <div class="flex items-center gap-1.5 pt-1">
+            <button type="button" data-ch-exam="${escapeHtml(d.canonical)}" class="flex-1 py-1.5 px-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold transition inline-flex items-center justify-center gap-1">
+              <i data-lucide="play" class="w-3 h-3"></i>Thi thử
+            </button>
+            <button type="button" data-ch-practice="${escapeHtml(d.canonical)}" title="Luyện tập chương này" class="py-1.5 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-blue-400 text-slate-700 dark:text-slate-200 text-[11px] font-semibold transition">
+              Ôn
+            </button>
+          </div>
+        </div>`;
+      }).join('');
+
+      grid.querySelectorAll('[data-ch-exam]').forEach(btn => {
+        btn.addEventListener('click', () => startChapterExam(btn.dataset.chExam));
+      });
+      grid.querySelectorAll('[data-ch-practice]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          activeBankFilter = null;
+          chapterKindFilter = 'all';
+          syncKindFilterPills();
+          document.getElementById('filter-grade').value = 'all';
+          document.getElementById('filter-type').value = 'all';
+          document.getElementById('filter-search').value = '';
+          const sel = document.getElementById('filter-chapter');
+          if (sel) sel.value = btn.dataset.chPractice;
+          PAGE_LIMIT.chapters = PAGE_SIZE;
+          switchTab('practice');
+          renderChapters();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+      if (window.lucide) lucide.createIcons({ nodes: [grid] });
+    }
+
+    function startChapterExam(chapterCanonical) {
+      const cfg = getChapterExamConfig();
+      const totalReq = cfg.p1 + cfg.p2 + cfg.p3;
+      if (totalReq <= 0) {
+        toast('Vui lòng chọn ít nhất 1 câu hỏi cho đề thi chương.');
+        return;
+      }
+      const chPool = state.questions.filter(q => q.chapter === chapterCanonical);
+      if (!chPool.length) {
+        toast('Chương này chưa có câu hỏi nào.');
+        return;
+      }
+      const doShuffle = document.getElementById('opt-shuffle-choices')?.checked !== false;
+      const used = new Set();
+
+      const pickForPart = (type, need) => {
+        if (need <= 0) return [];
+        const pool = chPool.filter(q => q.type === type);
+        if (!cfg.preferHard) {
+          return pickDiverse(pool, need, used);
+        }
+        const priority = pool.filter(q => isVdc(q) || ['Vận dụng', 'VD'].includes(normLevel(q.level)) || isMathQuestion(q));
+        const out = pickDiverse(priority, need, used);
+        if (out.length < need) out.push(...pickDiverse(pool, need - out.length, used));
+        return out;
+      };
+
+      const p1 = pickForPart('mcq', cfg.p1).sort((a, b) => levelRank(a.level) - levelRank(b.level));
+      const p2 = pickForPart('tf', cfg.p2).sort((a, b) => levelRank(a.level) - levelRank(b.level));
+      const p3 = pickForPart('sa', cfg.p3).sort((a, b) => levelRank(a.level) - levelRank(b.level));
+
+      const items = [
+        ...p1.map(q => prepareExamItem(q, 'I', doShuffle)),
+        ...p2.map(q => prepareExamItem(q, 'II', doShuffle)),
+        ...p3.map(q => prepareExamItem(q, 'III', doShuffle))
+      ];
+      if (!items.length) {
+        toast('Không đủ câu hỏi cho cấu hình đã chọn.');
+        return;
+      }
+
+      if (state.antiRepeat) {
+        const now = Date.now();
+        items.forEach(it => { state.seenMap[it.q.id] = now; });
+        saveState();
+      }
+      updateAntiRepeatBadge();
+
+      clearInterval(examTimerId);
+      const mins = cfg.mins;
+      const chShort = CHAPTER_EXAM_DEFS.find(d => d.canonical === chapterCanonical);
+      const labelTitle = chShort ? `Chương ${chShort.num}: ${chShort.short}` : chapterCanonical;
+      state.exam = {
+        items,
+        idx: 0,
+        answers: {},
+        times: items.map(() => 0),
+        lastSwitch: Date.now(),
+        remainingSec: mins > 0 ? mins * 60 : null,
+        totalSec: mins > 0 ? mins * 60 : null,
+        elapsedSec: 0,
+        preset: 'chapter',
+        presetLabel: `Thi ${labelTitle} — ${cfg.label}`
+      };
+
+      if (window.Hoa12Highlighter) window.Hoa12Highlighter.resetSession();
+      document.getElementById('exam-lobby').classList.add('hidden');
+      document.getElementById('exam-result').classList.add('hidden');
+      document.getElementById('exam-active').classList.remove('hidden');
+      document.getElementById('hero-stats')?.classList.add('hidden');
+      if (window.Hoa12StrictExam && window.Hoa12StrictExam.isEnabled()) {
+        window.Hoa12StrictExam.start({
+          getExam: () => state.exam,
+          onAutoSubmit: (reason) => submitExam(reason),
+          onToast: toast
+        });
+      }
+      renderExamQuestion();
+      examTimerId = setInterval(() => {
+        if (!state.exam) return;
+        state.exam.elapsedSec += 1;
+        if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) {
+          window.Hoa12StrictExam.persistSession();
+        }
+        if (state.exam.remainingSec !== null) {
+          state.exam.remainingSec -= 1;
+          const tStr = formatClock(state.exam.remainingSec);
+          document.getElementById('exam-timer').textContent = tStr;
+          const tm = document.getElementById('exam-timer-mobile');
+          if (tm) tm.textContent = tStr;
+          if (state.exam.remainingSec <= 0) submitExam();
+        } else {
+          const tStr = formatClock(state.exam.elapsedSec);
+          document.getElementById('exam-timer').textContent = tStr;
+          const tm = document.getElementById('exam-timer-mobile');
+          if (tm) tm.textContent = tStr;
+        }
+      }, 1000);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function isSpecialMathBank(bank) {
+      if (!bank || !bank.id) return false;
+      const id = bank.id.toLowerCase();
+      return id.startsWith('vdc-') || id.startsWith('toan-') || id.startsWith('chuyen-de-') || id.startsWith('sa-chuan-do-');
+    }
+
+    function getSpecialMathCategory(bank) {
+      const id = (bank.id || '').toLowerCase();
+      if (/vdc-2[0-3]-/.test(id)) return 'graph';
+      if (/chuan-do|ph-acid|can-bang/.test(id)) return 'titration';
+      if (/toan-c[57]-|pin-dien|dien-phan|luyen-kim|xu-ly-nuoc|do-cung|do-tan|bien-hoa-vo-co/.test(id)) return 'inorg';
+      return 'org';
+    }
+
+    function getSpecialMathCatLabel(cat) {
+      if (cat === 'inorg') return 'Điện hóa & Kim loại';
+      if (cat === 'titration') return 'Chuẩn độ & Cân bằng';
+      if (cat === 'graph') return 'Đồ thị & Thực tế';
+      return 'Hữu cơ & Nhiệt–CN';
+    }
+
+    function syncKindFilterPills() {
+      document.querySelectorAll('#filter-kind-bar [data-kind]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.kind === chapterKindFilter);
+      });
+    }
+
+    function openBankInPractice(bankMeta) {
+      activeBankFilter = { id: bankMeta.id, title: bankMeta.title };
+      chapterKindFilter = 'all';
+      syncKindFilterPills();
+      document.getElementById('filter-grade').value = 'all';
+      document.getElementById('filter-chapter').value = 'all';
+      document.getElementById('filter-type').value = 'all';
+      document.getElementById('filter-search').value = '';
+      PAGE_LIMIT.chapters = PAGE_SIZE;
+      switchTab('practice');
+      renderChapters();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      toast(`Đã mở chuyên đề: ${bankMeta.title}`);
+    }
+
+    function renderSpecialMathDrawer() {
+      const grid = document.getElementById('special-math-grid');
+      const totalBadge = document.getElementById('special-math-total-badge');
+      const banks = (window.DataManager?.manifest?.banks || []).filter(isSpecialMathBank);
+      if (totalBadge) {
+        const sumQ = banks.reduce((acc, b) => acc + (Number(b.count) || 0), 0);
+        totalBadge.textContent = `${banks.length} dạng • ${sumQ.toLocaleString('vi-VN')} câu`;
+      }
+      if (!grid) return;
+
+      const kw = (document.getElementById('special-math-search')?.value || '').trim().toLowerCase();
+      const kwNoAcc = stripAccents(kw);
+      // Put newest toan-* and chuyen-de-* first, then vdc-01..26 in order
+      const ordered = [
+        ...banks.filter(b => b.id.startsWith('toan-')),
+        ...banks.filter(b => b.id.startsWith('chuyen-de-')),
+        ...banks.filter(b => b.id.startsWith('sa-chuan-do-')),
+        ...banks.filter(b => b.id.startsWith('vdc-'))
+      ];
+
+      const filtered = ordered.filter(b => {
+        const cat = getSpecialMathCategory(b);
+        if (specialMathCat !== 'all' && cat !== specialMathCat) return false;
+        if (kw) {
+          const hay = (b.title || '').toLowerCase() + ' ' + (b.group || '').toLowerCase() + ' ' + (b.id || '').toLowerCase();
+          if (!hay.includes(kw) && !stripAccents(hay).includes(kwNoAcc)) return false;
+        }
+        return true;
+      });
+
+      grid.innerHTML = filtered.map(b => {
+        const cat = getSpecialMathCategory(b);
+        const isToan = b.id.startsWith('toan-');
+        return `<div class="special-math-card p-3 rounded-xl border ${isToan ? 'border-amber-300 dark:border-amber-700/80 bg-amber-50/40 dark:bg-amber-950/20' : 'border-slate-200 dark:border-slate-700/80 bg-slate-50/50 dark:bg-slate-800/40'} flex flex-col justify-between gap-2">
+          <div class="min-w-0">
+            <div class="flex items-center justify-between gap-1.5 mb-1">
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-100/90 dark:bg-amber-900/50 text-amber-800 dark:text-amber-200 truncate">${getSpecialMathCatLabel(cat)}</span>
+              <span class="text-[11px] font-bold text-slate-600 dark:text-slate-300 shrink-0">${b.count} câu</span>
+            </div>
+            <div class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 leading-snug line-clamp-2">${escapeHtml(b.title)}</div>
+          </div>
+          <div class="flex items-center gap-1.5 pt-1">
+            <button type="button" data-sm-practice="${escapeHtml(b.id)}" class="flex-1 py-1.5 px-2.5 rounded-lg border border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 hover:bg-amber-50 dark:hover:bg-amber-950/40 text-amber-800 dark:text-amber-300 text-[11px] font-bold transition">
+              Luyện tập
+            </button>
+            <button type="button" data-sm-exam="${escapeHtml(b.id)}" class="flex-1 py-1.5 px-2.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-[11px] font-bold transition">
+              Thi thử
+            </button>
+          </div>
+        </div>`;
+      }).join('') || '<p class="text-xs text-slate-500 col-span-2 text-center py-4">Không tìm thấy dạng toán phù hợp.</p>';
+
+      grid.querySelectorAll('[data-sm-practice]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const b = banks.find(x => x.id === btn.dataset.smPractice);
+          if (b) openBankInPractice(b);
+        });
+      });
+      grid.querySelectorAll('[data-sm-exam]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const b = banks.find(x => x.id === btn.dataset.smExam);
+          if (b) startSpecificBankExam(b);
+        });
+      });
     }
 
     function renderBankLibrary() {
@@ -2896,7 +3282,56 @@
         bankLibraryLimit += 12;
         renderBankLibrary();
       });
+      // v2.22.0: Bộ lọc Tất cả / Lý thuyết / Toán + Active Bank banner
+      document.querySelectorAll('#filter-kind-bar [data-kind]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          chapterKindFilter = btn.dataset.kind;
+          PAGE_LIMIT.chapters = PAGE_SIZE;
+          syncKindFilterPills();
+          renderChapters();
+        });
+      });
+      document.getElementById('btn-clear-active-bank')?.addEventListener('click', () => {
+        activeBankFilter = null;
+        PAGE_LIMIT.chapters = PAGE_SIZE;
+        renderChapters();
+      });
+
+      // v2.22.0: Thi thử theo Chương (4 presets + inline custom controls)
+      document.querySelectorAll('[data-ch-preset]').forEach(btn => {
+        btn.addEventListener('click', () => selectChapterExamPreset(btn.dataset.chPreset));
+      });
+      ['ch-cb-p1', 'ch-cb-p2', 'ch-cb-p3', 'ch-cb-mins', 'ch-cb-prefer-math'].forEach(id => {
+        document.getElementById(id)?.addEventListener('input', updateChapterExamPresetSummary);
+        document.getElementById(id)?.addEventListener('change', updateChapterExamPresetSummary);
+      });
+      updateChapterExamPresetSummary();
+
+      // v2.22.0: Ngăn Kho Dạng Toán & VDC Đặc Biệt
+      document.getElementById('btn-toggle-special-math')?.addEventListener('click', () => {
+        specialMathOpen = !specialMathOpen;
+        const body = document.getElementById('special-math-drawer-body');
+        const btn = document.getElementById('btn-toggle-special-math');
+        const lbl = document.getElementById('special-math-toggle-label');
+        const chev = document.getElementById('special-math-chevron');
+        if (body) body.classList.toggle('hidden', !specialMathOpen);
+        if (btn) btn.setAttribute('aria-expanded', specialMathOpen ? 'true' : 'false');
+        if (lbl) lbl.textContent = specialMathOpen ? 'Thu gọn' : 'Mở ngăn';
+        if (chev) chev.style.transform = specialMathOpen ? 'rotate(180deg)' : '';
+        if (specialMathOpen) renderSpecialMathDrawer();
+      });
+      document.querySelectorAll('#special-math-cat-pills [data-sm-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          specialMathCat = btn.dataset.smCat;
+          document.querySelectorAll('#special-math-cat-pills [data-sm-cat]').forEach(x => x.classList.toggle('active', x === btn));
+          renderSpecialMathDrawer();
+        });
+      });
+      document.getElementById('special-math-search')?.addEventListener('input', renderSpecialMathDrawer);
+
       updateTinhHoaPoolBadge();
+      renderChapterExamGrid();
+      renderSpecialMathDrawer();
       renderBankLibrary();
       renderChapters();
       if (window.Hoa12Highlighter) {

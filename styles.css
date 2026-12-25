@@ -1027,3 +1027,100 @@ mark.hl-mark.hl-blue   { background-color: #bae6fd; }
 .exam-q-partial {
   border-left-color: #f59e0b !important;
 }
+
+/* =========================================================================
+   v2.22.0 UI/UX Upgrade: Kind Filter, Chapter Exam Cards & Special Math Drawer
+   ========================================================================= */
+.kind-pill {
+  color: #475569;
+  background: transparent;
+}
+.dark .kind-pill {
+  color: #cbd5e1;
+}
+.kind-pill:hover {
+  color: #0f172a;
+}
+.dark .kind-pill:hover {
+  color: #f8fafc;
+}
+.kind-pill .kind-badge {
+  background: rgba(148, 163, 184, 0.22);
+  color: inherit;
+}
+.kind-pill.active {
+  background: #ffffff;
+  color: #1d4ed8;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+.dark .kind-pill.active {
+  background: #0f172a;
+  color: #60a5fa;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+.kind-pill.active .kind-badge {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+.dark .kind-pill.active .kind-badge {
+  background: rgba(59, 130, 246, 0.25);
+  color: #93c5fd;
+}
+
+/* Chapter Exam Presets */
+.ch-preset-pill {
+  border-color: #e2e8f0;
+  background: #f8fafc;
+  color: #334155;
+}
+.dark .ch-preset-pill {
+  border-color: #334155;
+  background: rgba(30, 41, 59, 0.55);
+  color: #cbd5e1;
+}
+.ch-preset-pill:hover {
+  border-color: #34d399;
+}
+.ch-preset-pill.active {
+  border-color: #10b981;
+  background: #ecfdf5;
+  color: #065f46;
+  box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.25);
+}
+.dark .ch-preset-pill.active {
+  border-color: #10b981;
+  background: rgba(6, 78, 59, 0.35);
+  color: #6ee7b7;
+}
+
+/* Chapter Exam Cards */
+.ch-exam-card {
+  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+}
+.ch-exam-card:hover {
+  transform: translateY(-1px);
+  border-color: #10b981;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.09);
+}
+
+/* Special Math Category Pills */
+.sm-cat-pill {
+  border-color: #e2e8f0;
+  background: #f8fafc;
+  color: #475569;
+}
+.dark .sm-cat-pill {
+  border-color: #334155;
+  background: #1e293b;
+  color: #cbd5e1;
+}
+.sm-cat-pill.active {
+  border-color: #f59e0b;
+  background: #fef3c7;
+  color: #92400e;
+}
+.dark .sm-cat-pill.active {
+  border-color: #d97706;
+  background: rgba(217, 119, 6, 0.25);
+  color: #fcd34d;
+}

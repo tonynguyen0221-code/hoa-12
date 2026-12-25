@@ -22,7 +22,7 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=2.100" />
+  <link rel="stylesheet" href="styles.css?v=2.220" />
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
   <!-- Header -->
@@ -154,6 +154,25 @@
           </label>
         </div>
 
+        <!-- Bộ lọc Tất cả / Lý thuyết / Toán -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
+          <div id="filter-kind-bar" class="inline-flex items-center gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700/80" role="group" aria-label="Lọc theo Lý thuyết hoặc Toán">
+            <button type="button" data-kind="all" class="kind-pill active px-3 py-1.5 rounded-lg text-xs font-bold transition inline-flex items-center gap-1.5">
+              <span>Tất cả</span>
+              <span id="kind-count-all" class="kind-badge text-[10px] px-1.5 py-0.5 rounded-full">0</span>
+            </button>
+            <button type="button" data-kind="theory" class="kind-pill px-3 py-1.5 rounded-lg text-xs font-bold transition inline-flex items-center gap-1.5">
+              <span>Lý thuyết</span>
+              <span id="kind-count-theory" class="kind-badge text-[10px] px-1.5 py-0.5 rounded-full">0</span>
+            </button>
+            <button type="button" data-kind="math" class="kind-pill px-3 py-1.5 rounded-lg text-xs font-bold transition inline-flex items-center gap-1.5">
+              <span>Toán</span>
+              <span id="kind-count-math" class="kind-badge text-[10px] px-1.5 py-0.5 rounded-full">0</span>
+            </button>
+          </div>
+          <span id="chapters-result-summary" class="text-[11px] font-medium text-slate-500 dark:text-slate-400"></span>
+        </div>
+
         <div id="chapters-filter-drawer" class="hidden pt-3 border-t border-slate-100 dark:border-slate-800 space-y-3">
           <div class="flex flex-wrap items-center gap-2">
             <select id="filter-grade" class="text-xs sm:text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3 py-2 font-medium focus:outline-none focus:ring-2 focus:ring-blue-500">
@@ -187,6 +206,16 @@
           </button>
         </div>
         <div id="chapter-weakness-bars" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-2.5"></div>
+      </div>
+
+      <div id="active-bank-banner" class="hidden px-4 py-3 rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/70 flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 min-w-0 text-xs sm:text-sm text-indigo-900 dark:text-indigo-200">
+          <i data-lucide="layers" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0"></i>
+          <span class="truncate">Đang luyện chuyên đề: <strong id="active-bank-title"></strong></span>
+        </div>
+        <button id="btn-clear-active-bank" type="button" class="px-3 py-1 rounded-lg text-xs font-bold bg-white dark:bg-slate-800 border border-indigo-200 dark:border-indigo-700 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition shrink-0">
+          ✕ Xem toàn kho
+        </button>
       </div>
 
       <div id="chapters-list" class="space-y-4"></div>
@@ -501,6 +530,108 @@
           </button>
         </div>
 
+        <!-- Thi thử theo Chương (Hóa 12: Chương 1 → Chương 8) -->
+        <div id="chapter-exam-card" class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-4">
+          <div class="flex flex-wrap items-start justify-between gap-2.5">
+            <div class="flex items-center gap-2.5">
+              <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                <i data-lucide="book-marked" class="w-4 h-4"></i>
+              </div>
+              <div>
+                <h3 class="font-bold text-sm sm:text-base leading-tight">Thi thử theo Chương (Hóa 12)</h3>
+                <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400">Chọn khung đề rồi bấm vào từng chương để thi ngay — hỗ trợ Chế độ nghiêm túc &amp; chấm điểm chuẩn 2025.</p>
+              </div>
+            </div>
+            <span id="ch-exam-preset-summary" class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-800/70">Chuẩn 50p: 18 TN • 4 Đ/S • 6 TLN</span>
+          </div>
+
+          <!-- 4 Presets -->
+          <div id="ch-exam-presets" class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <button type="button" data-ch-preset="standard50" class="ch-preset-pill active text-left px-3 py-2 rounded-xl border transition">
+              <div class="text-xs font-bold">Chuẩn 50p</div>
+              <div class="text-[10px] opacity-80">18 TN • 4 Đ/S • 6 TLN</div>
+            </button>
+            <button type="button" data-ch-preset="fast25" class="ch-preset-pill text-left px-3 py-2 rounded-xl border transition">
+              <div class="text-xs font-bold">Nhanh 25p</div>
+              <div class="text-[10px] opacity-80">10 TN • 2 Đ/S • 3 TLN</div>
+            </button>
+            <button type="button" data-ch-preset="deep40" class="ch-preset-pill text-left px-3 py-2 rounded-xl border transition">
+              <div class="text-xs font-bold">Chuyên sâu 40p</div>
+              <div class="text-[10px] opacity-80">12 TN • 4 Đ/S • 4 TLN (VD/VDC)</div>
+            </button>
+            <button type="button" data-ch-preset="custom" class="ch-preset-pill text-left px-3 py-2 rounded-xl border transition">
+              <div class="text-xs font-bold">✨ Tùy chỉnh</div>
+              <div class="text-[10px] opacity-80">Tự chọn số câu &amp; phút</div>
+            </button>
+          </div>
+
+          <!-- Inline Custom Controls for Chapter Exam -->
+          <div id="ch-exam-custom-row" class="hidden p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 grid grid-cols-2 sm:grid-cols-5 gap-2.5 items-end">
+            <div>
+              <label for="ch-cb-p1" class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Trắc nghiệm</label>
+              <input id="ch-cb-p1" type="number" min="0" max="40" value="12" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold" />
+            </div>
+            <div>
+              <label for="ch-cb-p2" class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Đúng / Sai</label>
+              <input id="ch-cb-p2" type="number" min="0" max="12" value="3" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold" />
+            </div>
+            <div>
+              <label for="ch-cb-p3" class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Trả lời ngắn</label>
+              <input id="ch-cb-p3" type="number" min="0" max="20" value="4" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold" />
+            </div>
+            <div>
+              <label for="ch-cb-mins" class="block text-[10px] font-bold uppercase text-slate-500 mb-1">Phút (0=tự do)</label>
+              <input id="ch-cb-mins" type="number" min="0" max="180" value="35" class="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-900 text-xs font-bold" />
+            </div>
+            <label class="col-span-2 sm:col-span-1 inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-700 dark:text-slate-200 cursor-pointer pb-1.5 select-none">
+              <input id="ch-cb-prefer-math" type="checkbox" class="rounded accent-emerald-600" />
+              <span>Ưu tiên Toán/VDC</span>
+            </label>
+          </div>
+
+          <!-- 8 Chapter Cards -->
+          <div id="chapter-exam-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5"></div>
+        </div>
+
+        <!-- Ngăn Chuyên đề Toán & VDC Đặc biệt (Expandable Drawer) -->
+        <div id="special-math-drawer-card" class="bg-white dark:bg-slate-900 rounded-2xl border border-amber-200/90 dark:border-amber-800/60 shadow-sm overflow-hidden">
+          <button id="btn-toggle-special-math" type="button" aria-expanded="false" class="w-full p-4 sm:p-5 bg-gradient-to-r from-amber-50/80 via-orange-50/50 to-white dark:from-amber-950/30 dark:via-slate-900 dark:to-slate-900 flex items-center justify-between gap-3 text-left hover:brightness-[0.98] transition">
+            <div class="flex items-center gap-3 min-w-0">
+              <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500 to-orange-600 text-white flex items-center justify-center shrink-0 shadow-sm">
+                <i data-lucide="calculator" class="w-4 h-4"></i>
+              </div>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <h3 class="font-bold text-sm sm:text-base text-slate-900 dark:text-white">Kho Dạng Toán &amp; VDC Đặc Biệt</h3>
+                  <span id="special-math-total-badge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-200">0 dạng</span>
+                </div>
+                <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">Điện phân, Pin điện, CO₂–kiềm, Chuẩn độ, Chất béo, Độ tan, Đồ thị thực tế — 1 chạm Luyện tập hoặc Thi thử.</p>
+              </div>
+            </div>
+            <span class="inline-flex items-center gap-1 text-xs font-bold text-amber-700 dark:text-amber-300 shrink-0 px-2.5 py-1.5 rounded-xl bg-amber-100/70 dark:bg-amber-900/40">
+              <span id="special-math-toggle-label">Mở ngăn</span>
+              <i id="special-math-chevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200"></i>
+            </span>
+          </button>
+
+          <div id="special-math-drawer-body" class="hidden p-4 sm:p-5 pt-3 border-t border-amber-100 dark:border-amber-900/40 space-y-3.5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+              <div id="special-math-cat-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+                <button type="button" data-sm-cat="all" class="sm-cat-pill active whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border transition">Tất cả</button>
+                <button type="button" data-sm-cat="inorg" class="sm-cat-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border transition">Điện hóa &amp; Kim loại</button>
+                <button type="button" data-sm-cat="titration" class="sm-cat-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border transition">Chuẩn độ &amp; Cân bằng</button>
+                <button type="button" data-sm-cat="org" class="sm-cat-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border transition">Hữu cơ &amp; Nhiệt–CN</button>
+                <button type="button" data-sm-cat="graph" class="sm-cat-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border transition">Đồ thị &amp; Thực tế</button>
+              </div>
+              <div class="relative w-full sm:w-56 shrink-0">
+                <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+                <input id="special-math-search" type="search" placeholder="Tìm dạng toán (điện phân, CO₂...)" class="w-full text-xs pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-amber-500" />
+              </div>
+            </div>
+            <div id="special-math-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-h-[460px] overflow-y-auto pr-0.5"></div>
+          </div>
+        </div>
+
         <!-- Exam History -->
         <div id="exam-history-card" class="hidden bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3">
           <div class="flex items-center justify-between">
@@ -777,10 +908,10 @@
   <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-4 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-xs font-semibold shadow-xl"></div>
 
   
-  <script src="data-manager.js?v=2.3"></script>
+  <script src="data-manager.js?v=2.220"></script>
   <script src="exam-formatter.js?v=2.97"></script>
   <script src="strict-exam.js?v=2.100"></script>
   <script src="exam-highlighter.js?v=2.100"></script>
-  <script src="app.js?v=2.100"></script>
+  <script src="app.js?v=2.220"></script>
 </body>
 </html>

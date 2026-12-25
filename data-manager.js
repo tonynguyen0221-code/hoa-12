@@ -160,6 +160,8 @@
             continue;
           }
           seenIds.add(q.id);
+          q._bankId = r.value.bank.id;
+          q._bankGroup = r.value.bank.group || '';
           merged.push(q);
         }
       }
