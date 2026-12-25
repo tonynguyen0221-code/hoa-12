@@ -1,0 +1,2408 @@
+[
+  {
+    "id": "h10_td_001",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "NB",
+    "question": "Tốc độ của một phản ứng hóa học",
+    "options": [
+      "chỉ phụ thuộc vào nồng độ các chất tham gia phản ứng.",
+      "tăng khi nhiệt độ phản ứng tăng.",
+      "càng nhanh khi giá trị năng lượng hoạt hóa càng lớn.",
+      "không phụ thuộc vào diện tích bề mặt."
+    ],
+    "answer": 1,
+    "explanation": "Tốc độ phản ứng tăng khi nhiệt độ tăng; phụ thuộc nồng độ, nhiệt độ, áp suất, diện tích bề mặt, xúc tác và càng nhanh khi năng lượng hoạt hóa càng nhỏ."
+  },
+  {
+    "id": "h10_td_002",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "NB",
+    "question": "Khi cho một lượng xác định chất phản ứng vào bình để cho phản ứng hóa học xảy ra, tốc độ phản ứng sẽ",
+    "options": [
+      "không đổi cho đến khi kết thúc.",
+      "tăng dần cho đến khi kết thúc.",
+      "chậm dần cho đến khi kết thúc.",
+      "luôn tuân theo định luật tác dụng khối lượng."
+    ],
+    "answer": 2,
+    "explanation": "Theo thời gian, nồng độ các chất phản ứng giảm dần nên số va chạm hiệu quả giảm, tốc độ phản ứng chậm dần cho đến khi kết thúc."
+  },
+  {
+    "id": "h10_td_003",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Phản ứng 3H<sub>2</sub> + N<sub>2</sub> → 2NH<sub>3</sub> có tốc độ mất đi của H<sub>2</sub> so với tốc độ hình thành NH<sub>3</sub> bằng",
+    "options": [
+      "1/2.",
+      "3/2.",
+      "2/3.",
+      "1/3."
+    ],
+    "answer": 1,
+    "explanation": "Theo tỉ lệ hệ số phương trình: v<sub>mất</sub>(H<sub>2</sub>) / 3 = v<sub>tạo</sub>(NH<sub>3</sub>) / 2 ⇒ tỉ số bằng 3/2."
+  },
+  {
+    "id": "h10_td_004",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Từ một miếng đá vôi và một lọ đựng dung dịch acid HCl 1 M, thí nghiệm được tiến hành trong điều kiện nào sau đây sẽ thu được một lượng CO<sub>2</sub> lớn nhất trong một khoảng thời gian xác định?",
+    "options": [
+      "Tán nhỏ miếng đá vôi, cho vào dung dịch HCl 1 M, không đun nóng.",
+      "Tán nhỏ miếng đá vôi, cho vào dung dịch HCl 1 M, đun nóng.",
+      "Cho miếng đá vôi vào dung dịch HCl 1 M, không đun nóng.",
+      "Cho miếng đá vôi vào dung dịch HCl 1 M, đun nóng."
+    ],
+    "answer": 1,
+    "explanation": "Tán nhỏ đá vôi làm tăng diện tích bề mặt tiếp xúc và đun nóng làm tăng nhiệt độ → cả hai yếu tố đều làm tăng tốc độ phản ứng mạnh nhất."
+  },
+  {
+    "id": "h10_td_005",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "NB",
+    "question": "Chất xúc tác là chất",
+    "options": [
+      "làm tăng tốc độ phản ứng và không bị mất đi sau phản ứng.",
+      "làm tăng tốc độ phản ứng và bị mất đi sau phản ứng.",
+      "làm giảm tốc độ phản ứng và không bị mất đi sau phản ứng.",
+      "làm giảm tốc độ phản ứng và bị mất đi sau phản ứng."
+    ],
+    "answer": 0,
+    "explanation": "Chất xúc tác làm tăng tốc độ phản ứng hóa học nhưng vẫn giữ nguyên về lượng và chất sau khi phản ứng kết thúc."
+  },
+  {
+    "id": "h10_td_006",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Cho phương trình hóa học: 2KMnO<sub>4</sub>(aq) + 10FeSO<sub>4</sub>(aq) + 8H<sub>2</sub>SO<sub>4</sub>(aq) → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>(aq) + K<sub>2</sub>SO<sub>4</sub>(aq) + 2MnSO<sub>4</sub>(aq) + 8H<sub>2</sub>O(l). Với cùng một lượng mol ban đầu các chất tham gia phản ứng, chất phản ứng hết nhanh nhất là",
+    "options": [
+      "KMnO<sub>4</sub>.",
+      "FeSO<sub>4</sub>.",
+      "H<sub>2</sub>SO<sub>4</sub>.",
+      "Cả 3 chất hết cùng lúc."
+    ],
+    "answer": 1,
+    "explanation": "FeSO<sub>4</sub> có hệ số tỉ lượng lớn nhất (10) nên tốc độ tiêu thụ lớn nhất và hết nhanh nhất."
+  },
+  {
+    "id": "h10_td_007",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Đối với phản ứng: A + 3B → 2C, phát biểu nào sau đây đúng?",
+    "options": [
+      "Tốc độ tiêu hao chất B bằng 3/2 tốc độ tạo thành chất C.",
+      "Tốc độ tiêu hao chất B bằng 2/3 tốc độ tạo thành chất C.",
+      "Tốc độ tiêu hao chất B bằng 3 lần tốc độ tạo thành chất C.",
+      "Tốc độ tiêu hao chất B bằng 1/3 tốc độ tạo thành chất C."
+    ],
+    "answer": 0,
+    "explanation": "Theo hệ số phương trình: v(B)/3 = v(C)/2 ⇒ v(B) = (3/2)v(C)."
+  },
+  {
+    "id": "h10_td_008",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Đồ thị dưới đây biểu diễn đường cong động học của phản ứng giữa oxygen và hydrogen tạo thành nước: O<sub>2</sub>(g) + 2H<sub>2</sub>(g) → 2H<sub>2</sub>O(g) (với nồng độ đầu O<sub>2</sub> và H<sub>2</sub> bằng nhau). Đường cong nào của hydrogen?",
+    "options": [
+      "Đường cong số (1).",
+      "Đường cong số (2).",
+      "Đường cong số (3).",
+      "Đường cong số (2) hoặc (3) đều đúng."
+    ],
+    "answer": 2,
+    "explanation": "Đường (1) tăng từ 0 là sản phẩm H<sub>2</sub>O; đường (2) và (3) giảm là chất tham gia. Do hệ số H<sub>2</sub> gấp đôi O<sub>2</sub> nên nồng độ H<sub>2</sub> giảm nhanh hơn → đường (3).",
+    "image": "images/hoa10/h10_td_mcq08.webp"
+  },
+  {
+    "id": "h10_td_009",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Phương trình tổng hợp ammonia (NH<sub>3</sub>): N<sub>2</sub>(g) + 3H<sub>2</sub>(g) → 2NH<sub>3</sub>(g). Nếu tốc độ tạo thành NH<sub>3</sub> là 0,345 M/s thì tốc độ tiêu thụ chất phản ứng H<sub>2</sub> là",
+    "options": [
+      "0,345 M/s.",
+      "0,690 M/s.",
+      "0,173 M/s.",
+      "0,518 M/s."
+    ],
+    "answer": 3,
+    "explanation": "v(H<sub>2</sub>) = (3/2) × v(NH<sub>3</sub>) = 1,5 × 0,345 = 0,5175 ≈ 0,518 M/s."
+  },
+  {
+    "id": "h10_td_010",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "TH",
+    "question": "Phản ứng 2NO(g) + O<sub>2</sub>(g) → 2NO<sub>2</sub>(g) có biểu thức tốc độ tức thời v = k·C<sub>NO</sub><sup>2</sup>·C<sub>O2</sub>. Nếu nồng độ của NO giảm 2 lần, giữ nguyên nồng độ oxygen thì tốc độ phản ứng sẽ",
+    "options": [
+      "giảm 2 lần.",
+      "giảm 4 lần.",
+      "giảm 3 lần.",
+      "giữ nguyên."
+    ],
+    "answer": 1,
+    "explanation": "C<sub>NO</sub> giảm 2 lần ⇒ v' = k·(C<sub>NO</sub>/2)<sup>2</sup>·C<sub>O2</sub> = v / 4 (giảm 4 lần)."
+  },
+  {
+    "id": "h10_td_011",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "TH",
+    "question": "Cho phản ứng đơn giản: CHCl<sub>3</sub>(g) + Cl<sub>2</sub>(g) → CCl<sub>4</sub>(g) + HCl(g). Khi nồng độ của CHCl<sub>3</sub> giảm 4 lần, nồng độ Cl<sub>2</sub> giữ nguyên thì tốc độ phản ứng sẽ",
+    "options": [
+      "tăng gấp đôi.",
+      "giảm một nửa.",
+      "tăng 4 lần.",
+      "giảm 4 lần."
+    ],
+    "answer": 3,
+    "explanation": "v = k·C<sub>CHCl3</sub>·C<sub>Cl2</sub>; khi C<sub>CHCl3</sub> giảm 4 lần thì tốc độ phản ứng giảm 4 lần."
+  },
+  {
+    "id": "h10_td_012",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "TH",
+    "question": "Cho phản ứng đơn giản: 2A + B → sản phẩm. Khi tăng nồng độ chất A lên gấp đôi (giữ nguyên nồng độ B), tốc độ phản ứng thay đổi như thế nào?",
+    "options": [
+      "Tăng 2 lần.",
+      "Tăng 6 lần.",
+      "Tăng 4 lần.",
+      "Không đổi."
+    ],
+    "answer": 2,
+    "explanation": "v = k·C<sub>A</sub><sup>2</sup>·C<sub>B</sub> ⇒ khi C<sub>A</sub> tăng 2 lần thì v tăng 2<sup>2</sup> = 4 lần."
+  },
+  {
+    "id": "h10_td_013",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Khi tăng nồng độ chất tham gia phản ứng thì",
+    "options": [
+      "tốc độ phản ứng tăng.",
+      "tốc độ phản ứng giảm.",
+      "không ảnh hưởng đến tốc độ phản ứng.",
+      "có thể tăng hoặc giảm tốc độ phản ứng."
+    ],
+    "answer": 0,
+    "explanation": "Tăng nồng độ chất tham gia làm tăng mật độ hạt và số va chạm hiệu quả, do đó tốc độ phản ứng tăng."
+  },
+  {
+    "id": "h10_td_014",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Yếu tố nào sau đây làm giảm tốc độ phản ứng?",
+    "options": [
+      "Sử dụng enzyme cho phản ứng.",
+      "Thêm chất ức chế vào hỗn hợp chất tham gia.",
+      "Tăng nồng độ chất tham gia.",
+      "Nghiền chất tham gia dạng khối thành bột."
+    ],
+    "answer": 1,
+    "explanation": "Chất ức chế làm giảm tốc độ phản ứng; các yếu tố còn lại đều làm tăng tốc độ phản ứng."
+  },
+  {
+    "id": "h10_td_015",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "NB",
+    "question": "Các enzyme là chất xúc tác sinh học, có chức năng",
+    "options": [
+      "giảm năng lượng hoạt hóa của phản ứng.",
+      "tăng năng lượng hoạt hóa của phản ứng.",
+      "tăng nhiệt độ của phản ứng.",
+      "giảm nhiệt độ của phản ứng."
+    ],
+    "answer": 0,
+    "explanation": "Chất xúc tác (kể cả enzyme) làm tăng tốc độ phản ứng bằng cách làm giảm năng lượng hoạt hóa."
+  },
+  {
+    "id": "h10_td_016",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "NB",
+    "question": "Cho phản ứng xảy ra trong pha khí: H<sub>2</sub> + Cl<sub>2</sub> → 2HCl. Biểu thức tốc độ trung bình của phản ứng là",
+    "options": [
+      "v = ΔC<sub>H2</sub>/Δt = ΔC<sub>Cl2</sub>/Δt = ΔC<sub>HCl</sub>/Δt.",
+      "v = –ΔC<sub>H2</sub>/Δt = ΔC<sub>Cl2</sub>/Δt = ΔC<sub>HCl</sub>/Δt.",
+      "v = –ΔC<sub>H2</sub>/Δt = –ΔC<sub>Cl2</sub>/Δt = ΔC<sub>HCl</sub>/Δt.",
+      "v = –ΔC<sub>H2</sub>/Δt = –ΔC<sub>Cl2</sub>/Δt = ΔC<sub>HCl</sub>/(2Δt)."
+    ],
+    "answer": 3,
+    "explanation": "Chất tham gia mang dấu âm, sản phẩm mang dấu dương và chia cho hệ số tỉ lượng tương ứng → D."
+  },
+  {
+    "id": "h10_td_017",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Xét phản ứng S<sub>2</sub>O<sub>8</sub><sup>2–</sup> + 3I<sup>–</sup> → 2SO<sub>4</sub><sup>2–</sup> + I<sub>3</sub><sup>–</sup>. Tốc độ trung bình của sự mất đi S<sub>2</sub>O<sub>8</sub><sup>2–</sup> tương đương với biểu thức nào sau đây?",
+    "options": [
+      "–3·(ΔC<sub>I<sup>–</sup></sub>/Δt).",
+      "–(1/3)·(ΔC<sub>I<sup>–</sup></sub>/Δt).",
+      "–ΔC<sub>I<sub>3</sub><sup>–</sup></sub>/Δt.",
+      "–(1/2)·(ΔC<sub>SO<sub>4</sub><sup>2–</sup></sub>/Δt)."
+    ],
+    "answer": 1,
+    "explanation": "–ΔC(S<sub>2</sub>O<sub>8</sub><sup>2–</sup>)/Δt = –(1/3)·ΔC(I<sup>–</sup>)/Δt = +(1/2)·ΔC(SO<sub>4</sub><sup>2–</sup>)/Δt = +ΔC(I<sub>3</sub><sup>–</sup>)/Δt → B."
+  },
+  {
+    "id": "h10_td_018",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Tốc độ trung bình v của một phản ứng được viết theo biến thiên nồng độ các chất theo thời gian như sau: v = (1/2)·(ΔC<sub>C</sub>/Δt) = –(1/5)·(ΔC<sub>D</sub>/Δt) = (1/3)·(ΔC<sub>A</sub>/Δt) = –(ΔC<sub>B</sub>/Δt). Phản ứng đó là",
+    "options": [
+      "4A + B → 2C + 3D.",
+      "B + 5D → 2C + 3A.",
+      "4A + 2B → 2C + 3D.",
+      "½D + B → 4A + 2C."
+    ],
+    "answer": 1,
+    "explanation": "Chất có dấu âm (B hệ số 1, D hệ số 5) là chất tham gia; chất có dấu dương (C hệ số 2, A hệ số 3) là sản phẩm → B + 5D → 2C + 3A."
+  },
+  {
+    "id": "h10_td_019",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Phản ứng giữa bromate ion và bromide ion trong dung dịch acid: BrO<sub>3</sub><sup>–</sup> + 5Br<sup>–</sup> + 6H<sup>+</sup> → 3Br<sub>2</sub> + 3H<sub>2</sub>O. Sau một khoảng thời gian, đo được –ΔC<sub>Br<sup>–</sup></sub>/Δt = 2,0·10<sup>–3</sup> M·s<sup>–1</sup>. Tốc độ trung bình của phản ứng trong khoảng thời gian đó là",
+    "options": [
+      "1,2·10<sup>–3</sup> M·s<sup>–1</sup>.",
+      "0,4·10<sup>–3</sup> M·s<sup>–1</sup>.",
+      "3,3·10<sup>–3</sup> M·s<sup>–1</sup>.",
+      "3,3·10<sup>–5</sup> M·s<sup>–1</sup>."
+    ],
+    "answer": 1,
+    "explanation": "v = (1/5)·(–ΔC<sub>Br<sup>–</sup></sub>/Δt) = 2,0·10<sup>–3</sup> / 5 = 0,4·10<sup>–3</sup> M·s<sup>–1</sup>."
+  },
+  {
+    "id": "h10_td_020",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Cho phản ứng: A + 2B → 3C + D. Nếu tốc độ trung bình của phản ứng là 1,0 M·s<sup>–1</sup> thì biến thiên nồng độ trung bình của các chất A (–ΔC<sub>A</sub>/Δt), B (–ΔC<sub>B</sub>/Δt), C (ΔC<sub>C</sub>/Δt) và D (ΔC<sub>D</sub>/Δt) lần lượt là",
+    "options": [
+      "1,0 M·s<sup>–1</sup>; 1,0 M·s<sup>–1</sup>; 1,0 M·s<sup>–1</sup> và 1,0 M·s<sup>–1</sup>.",
+      "1,0 M·s<sup>–1</sup>; 0,5 M·s<sup>–1</sup>; 1/3 M·s<sup>–1</sup> và 1,0 M·s<sup>–1</sup>.",
+      "1,0 M·s<sup>–1</sup>; 2,0 M·s<sup>–1</sup>; 3,0 M·s<sup>–1</sup> và 1,0 M·s<sup>–1</sup>.",
+      "2,0 M·s<sup>–1</sup>; 4,0 M·s<sup>–1</sup>; 6,0 M·s<sup>–1</sup> và 2,0 M·s<sup>–1</sup>."
+    ],
+    "answer": 2,
+    "explanation": "Nhân tốc độ trung bình (1,0 M·s<sup>–1</sup>) với hệ số tỉ lượng (1, 2, 3, 1) được lần lượt 1,0; 2,0; 3,0 và 1,0 M·s<sup>–1</sup>."
+  },
+  {
+    "id": "h10_td_021",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của nhiệt độ",
+    "level": "NB",
+    "question": "Cách nào sau đây sẽ làm củ khoai tây chín nhanh nhất?",
+    "options": [
+      "Luộc trong nước sôi.",
+      "Hấp cách thủy trong nồi cơm.",
+      "Nướng ở 180 °C.",
+      "Hấp trên nồi hơi."
+    ],
+    "answer": 2,
+    "explanation": "Nướng ở 180 °C có nhiệt độ cao nhất so với luộc/hấp ở khoảng 100 °C nên tốc độ phản ứng làm chín diễn ra nhanh nhất."
+  },
+  {
+    "id": "h10_td_022",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Quy tắc Van't Hoff",
+    "level": "TH",
+    "question": "Nồi áp suất dùng để ninh, hầm thức ăn có thể làm nóng nước tới 120 °C so với 100 °C khi dùng nồi thường. Khi sử dụng nồi áp suất thay cho nồi thường, tốc độ quá trình thủy phân collagen thành gelatin thay đổi như thế nào (biết hệ số nhiệt độ γ thường từ 2 đến 4)?",
+    "options": [
+      "Không thay đổi.",
+      "Giảm đi 4 lần.",
+      "Ít nhất tăng 4 lần.",
+      "Ít nhất giảm 16 lần."
+    ],
+    "answer": 2,
+    "explanation": "Δt = 120 – 100 = 20 °C ⇒ v<sub>2</sub>/v<sub>1</sub> = γ<sup>20/10</sup> = γ<sup>2</sup>. Với γ ≥ 2 thì tốc độ tăng ít nhất 2<sup>2</sup> = 4 lần."
+  },
+  {
+    "id": "h10_td_023",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của áp suất",
+    "level": "NB",
+    "question": "Đối với các phản ứng có chất khí tham gia, khi tăng áp suất, tốc độ phản ứng tăng là do",
+    "options": [
+      "nồng độ của các chất khí tăng lên.",
+      "nồng độ của các chất khí giảm xuống.",
+      "chuyển động của các chất khí tăng lên.",
+      "nồng độ của các chất khí không thay đổi."
+    ],
+    "answer": 0,
+    "explanation": "Tăng áp suất chất khí làm giảm thể tích, dẫn đến mật độ (nồng độ) các phân tử khí tăng lên → số va chạm hiệu quả tăng."
+  },
+  {
+    "id": "h10_td_024",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Cho phản ứng hóa học sau: C(s) + O<sub>2</sub>(g) → CO<sub>2</sub>(g). Yếu tố nào sau đây không ảnh hưởng đến tốc độ phản ứng trên?",
+    "options": [
+      "Nhiệt độ.",
+      "Áp suất O<sub>2</sub>.",
+      "Hàm lượng carbon.",
+      "Diện tích bề mặt carbon."
+    ],
+    "answer": 2,
+    "explanation": "Với chất rắn C(s), diện tích bề mặt ảnh hưởng đến tốc độ phản ứng, còn lượng (khối lượng/hàm lượng) chất rắn không làm thay đổi tốc độ."
+  },
+  {
+    "id": "h10_td_025",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Phát biểu nào sau đây không đúng?",
+    "options": [
+      "Nhiên liệu cháy ở trên vùng cao nhanh hơn khi cháy ở vùng thấp.",
+      "Thực phẩm được bảo quản ở nhiệt độ thấp hơn sẽ giữ được lâu hơn.",
+      "Dùng men làm chất xúc tác để chuyển hóa cơm nếp thành rượu.",
+      "Nếu không cho nước dưa chua khi muối dưa thì dưa vẫn sẽ chua nhưng chậm hơn."
+    ],
+    "answer": 0,
+    "explanation": "Trên vùng cao không khí loãng (nồng độ và áp suất riêng phần O<sub>2</sub> thấp hơn) nên nhiên liệu cháy chậm hơn ở vùng thấp."
+  },
+  {
+    "id": "h10_td_026",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Ý nào trong các ý sau đây là đúng?",
+    "options": [
+      "Bất cứ phản ứng nào cũng chỉ vận dụng được một trong các yếu tố ảnh hưởng đến tốc độ phản ứng để tăng tốc độ phản ứng.",
+      "Bất cứ phản ứng nào cũng phải vận dụng đủ các yếu tố ảnh hưởng đến tốc độ phản ứng mới tăng được tốc độ phản ứng.",
+      "Tùy theo phản ứng mà vận dụng một, một số hay tất cả các yếu tố ảnh hưởng đến tốc độ phản ứng để tăng tốc độ phản ứng.",
+      "Bất cứ phản ứng nào cũng cần chất xúc tác để tăng tốc độ phản ứng."
+    ],
+    "answer": 2,
+    "explanation": "Tùy đặc điểm từng phản ứng mà lựa chọn vận dụng một, một số hoặc nhiều yếu tố phù hợp để điều chỉnh tốc độ."
+  },
+  {
+    "id": "h10_td_027",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Yếu tố nào dưới đây không ảnh hưởng đến tốc độ phản ứng?",
+    "options": [
+      "Nhiệt độ chất phản ứng.",
+      "Thể vật lí của chất phản ứng (rắn, lỏng, kích thước lớn, nhỏ,…).",
+      "Nồng độ chất phản ứng.",
+      "Tỉ trọng của chất phản ứng."
+    ],
+    "answer": 3,
+    "explanation": "5 yếu tố ảnh hưởng đến tốc độ phản ứng là: nồng độ, áp suất, nhiệt độ, diện tích bề mặt và chất xúc tác; tỉ trọng không phải yếu tố ảnh hưởng."
+  },
+  {
+    "id": "h10_td_028",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của nhiệt độ",
+    "level": "TH",
+    "question": "Cho bột iron (Fe) vào dung dịch HCl loãng, sau đó đun nóng hỗn hợp này. Phát biểu nào sau đây không đúng?",
+    "options": [
+      "Khí H<sub>2</sub> thoát ra nhanh hơn.",
+      "Bột Fe tan nhanh hơn.",
+      "Lượng muối thu được nhiều hơn.",
+      "Nồng độ HCl giảm nhanh hơn."
+    ],
+    "answer": 2,
+    "explanation": "Đun nóng chỉ làm tăng tốc độ phản ứng, không làm tăng tổng lượng sản phẩm muối tạo thành (do lượng chất đầu không đổi)."
+  },
+  {
+    "id": "h10_td_029",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của nhiệt độ",
+    "level": "TH",
+    "question": "Cho phản ứng xảy ra trong pha khí: N<sub>2</sub> + 3H<sub>2</sub> → 2NH<sub>3</sub>. Khi nhiệt độ phản ứng tăng lên, phát biểu nào sau đây không đúng?",
+    "options": [
+      "Tốc độ chuyển động của phân tử chất đầu (N<sub>2</sub>, H<sub>2</sub>) tăng lên.",
+      "Tốc độ va chạm giữa phân tử N<sub>2</sub> và H<sub>2</sub> tăng lên.",
+      "Số va chạm hiệu quả tăng lên.",
+      "Tốc độ chuyển động của phân tử chất sản phẩm (NH<sub>3</sub>) giảm."
+    ],
+    "answer": 3,
+    "explanation": "Khi nhiệt độ tăng, tốc độ chuyển động nhiệt của tất cả các phân tử khí (cả chất đầu và sản phẩm) đều tăng."
+  },
+  {
+    "id": "h10_td_030",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Cho phản ứng hóa học sau: Zn(s) + H<sub>2</sub>SO<sub>4</sub>(aq) → ZnSO<sub>4</sub>(aq) + H<sub>2</sub>(g). Yếu tố nào sau đây không ảnh hưởng đến tốc độ phản ứng?",
+    "options": [
+      "Diện tích bề mặt zinc (Zn).",
+      "Nồng độ dung dịch sulfuric acid.",
+      "Thể tích dung dịch sulfuric acid.",
+      "Nhiệt độ của dung dịch sulfuric acid."
+    ],
+    "answer": 2,
+    "explanation": "Thay đổi thể tích dung dịch H<sub>2</sub>SO<sub>4</sub> (giữ nguyên nồng độ) không làm thay đổi tốc độ phản ứng."
+  },
+  {
+    "id": "h10_td_031",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "TH",
+    "question": "Cho phản ứng thủy phân tinh bột có xúc tác là HCl. Phát biểu nào sau đây không đúng?",
+    "options": [
+      "HCl không tác dụng với tinh bột trong quá trình phản ứng.",
+      "Nếu nồng độ HCl tăng, tốc độ phản ứng tăng.",
+      "Khi không có HCl, phản ứng thủy phân tinh bột vẫn xảy ra nhưng với tốc độ chậm.",
+      "Nồng độ HCl không đổi sau phản ứng."
+    ],
+    "answer": 0,
+    "explanation": "Trong cơ chế xúc tác đồng thể, H<sup>+</sup> của HCl tham gia tương tác tạo chất trung gian với tinh bột rồi được tái sinh ở cuối phản ứng, chứ không hoàn toàn không tác dụng."
+  },
+  {
+    "id": "h10_td_032",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Nội dung nào thể hiện trong các câu sau đây là sai?",
+    "options": [
+      "Nhiên liệu cháy ở tầng khí quyển trên cao nhanh hơn khi cháy ở mặt đất.",
+      "Nước giải khát được nén khí CO<sub>2</sub> vào ở áp suất cao hơn sẽ có độ chua (độ acid) lớn hơn.",
+      "Thực phẩm được bảo quản ở nhiệt độ thấp hơn sẽ giữ được lâu hơn.",
+      "Than cháy trong oxygen nguyên chất nhanh hơn khi cháy trong không khí."
+    ],
+    "answer": 0,
+    "explanation": "Ở tầng khí quyển trên cao, áp suất và nồng độ O<sub>2</sub> rất thấp nên nhiên liệu cháy chậm hơn ở mặt đất."
+  },
+  {
+    "id": "h10_td_033",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Cho 4 gam calcium carbonate (dạng bột) phản ứng với 100 mL dung dịch HCl 0,10 M. Thể tích khí CO<sub>2</sub> tăng dần theo thời gian rồi dừng hẳn ở 120 mL (từ 210 s đến 240 s). Vì sao tốc độ phản ứng thay đổi theo thời gian và vì sao phản ứng dừng lại?",
+    "options": [
+      "Tốc độ phản ứng giảm dần vì số va chạm ít dần; phản ứng dừng lại vì calcium carbonate phản ứng hết.",
+      "Tốc độ phản ứng giảm dần vì số va chạm ít dần; phản ứng dừng lại vì hydrochloric acid phản ứng hết.",
+      "Tốc độ phản ứng tăng dần vì số va chạm nhiều lên; phản ứng dừng lại vì calcium carbonate phản ứng hết.",
+      "Tốc độ phản ứng tăng dần vì số va chạm nhiều lên; phản ứng dừng lại vì hydrochloric acid phản ứng hết."
+    ],
+    "answer": 1,
+    "explanation": "n<sub>CaCO3</sub> = 4/100 = 0,04 mol; n<sub>HCl</sub> = 0,01 mol (cần 0,005 mol CaCO<sub>3</sub>) → HCl hết trước, CaCO<sub>3</sub> dư. Nồng độ HCl giảm dần làm số va chạm ít dần."
+  },
+  {
+    "id": "h10_td_034",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(a) Tốc độ của phản ứng hóa học là đại lượng mô tả mức độ nhanh hay chậm của chất phản ứng được sử dụng hoặc sản phẩm được tạo thành.<br>(b) Tốc độ của phản ứng hóa học là hiệu số nồng độ của một chất trong hỗn hợp phản ứng tại hai thời điểm khác nhau.<br>(c) Tốc độ của phản ứng hóa học có thể có giá trị âm hoặc dương.<br>(d) Trong cùng một phản ứng hóa học, tốc độ tạo thành của các chất sản phẩm khác nhau có thể khác nhau, tùy thuộc vào hệ số cân bằng của chúng trong phương trình hóa học.<br>(e) Trong cùng một phản ứng hóa học, tốc độ tiêu thụ của các chất phản ứng khác nhau sẽ như nhau nếu chúng được lấy với cùng một nồng độ.<br>Số phát biểu đúng là",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": 1,
+    "explanation": "Chỉ có (a) và (d) đúng. (b) thiếu chia cho Δt; (c) tốc độ luôn không âm; (e) tốc độ tiêu thụ phụ thuộc hệ số tỉ lượng → 2 phát biểu đúng."
+  },
+  {
+    "id": "h10_td_035",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(a) Tốc độ của phản ứng hóa học chỉ có thể được xác định theo sự thay đổi nồng độ chất phản ứng theo thời gian.<br>(b) Tốc độ của phản ứng hóa học không thể xác định được từ sự thay đổi nồng độ chất sản phẩm tạo thành theo thời gian.<br>(c) Theo công thức tính, tốc độ trung bình của phản ứng hóa học trong một khoảng thời gian nhất định là không thay đổi trong khoảng thời gian ấy.<br>(d) Dấu “–” trong biểu thức tính tốc độ trung bình theo biến thiên nồng độ chất phản ứng là để đảm bảo cho giá trị của tốc độ phản ứng không âm.<br>(e) Tốc độ trung bình của một phản ứng trong một khoảng thời gian nhất định được biểu thị bằng biến thiên nồng độ chất phản ứng hoặc sản phẩm tạo thành chia cho khoảng thời gian đó (kèm hệ số tỉ lượng).<br>Số phát biểu không đúng là",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": 1,
+    "explanation": "Có 2 phát biểu không đúng là (a) và (b) vì tốc độ phản ứng có thể xác định theo cả chất tham gia lẫn sản phẩm."
+  },
+  {
+    "id": "h10_td_036",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(a) Phản ứng đơn giản là phản ứng xảy ra theo một bước.<br>(b) Phản ứng đơn giản là phản ứng có các hệ số tỉ lượng trong phương trình hóa học bằng nhau và bằng 1.<br>(c) Tốc độ của một phản ứng đơn giản tuân theo định luật tác dụng khối lượng.<br>(d) Hằng số tốc độ phản ứng là tốc độ của phản ứng khi nồng độ của tất cả các chất trong hỗn hợp phản ứng đều bằng nhau và bằng 1.<br>(e) Tốc độ của mọi phản ứng hóa học đều tuân theo định luật tác dụng khối lượng.<br>(g) Hằng số tốc độ của phản ứng phụ thuộc vào thời gian.<br>(h) Hằng số tốc độ phản ứng là tốc độ của phản ứng khi nồng độ các chất phản ứng bằng nhau và bằng 1 M.<br>Số phát biểu không đúng là",
+    "options": [
+      "5.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": 3,
+    "explanation": "4 phát biểu không đúng là (b), (d), (e), (g). (a), (c), (h) đúng."
+  },
+  {
+    "id": "h10_td_037",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "TH",
+    "question": "Khí oxygen được điều chế trong phòng thí nghiệm bằng cách nhiệt phân potassium chlorate (KClO<sub>3</sub>). Xét các biện pháp sau:<br>(1) Dùng chất xúc tác manganese dioxide (MnO<sub>2</sub>).<br>(2) Nung ở nhiệt độ cao.<br>(3) Dùng phương pháp dời nước để thu khí oxygen.<br>(4) Đập nhỏ potassium chlorate.<br>(5) Trộn đều bột potassium chlorate và xúc tác.<br>Số biện pháp dùng để tăng tốc độ phản ứng là",
+    "options": [
+      "2.",
+      "3.",
+      "4.",
+      "5."
+    ],
+    "answer": 2,
+    "explanation": "4 biện pháp làm tăng tốc độ phản ứng là (1), (2), (4), (5). Biện pháp (3) chỉ là cách thu khí."
+  },
+  {
+    "id": "h10_td_038",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(a) Để phản ứng hóa học xảy ra, các hạt (phân tử, nguyên tử, ion) của chất phản ứng phải va chạm với nhau.<br>(b) Khi áp suất khí CO tăng, tốc độ phản ứng 4CO + Fe<sub>3</sub>O<sub>4</sub> → 4CO<sub>2</sub> + 3Fe tăng lên.<br>(c) Khi tăng nhiệt độ lên 10 °C, tốc độ của các phản ứng hóa học đều gấp đôi.<br>(d) Nếu năng lượng va chạm giữa hai phân tử chất phản ứng nhỏ hơn năng lượng hoạt hóa thì sẽ gây ra phản ứng hóa học.<br>(e) Phản ứng có năng lượng hoạt hóa càng thấp thì xảy ra càng nhanh.<br>Số phát biểu đúng là",
+    "options": [
+      "2.",
+      "3.",
+      "4.",
+      "5."
+    ],
+    "answer": 1,
+    "explanation": "3 phát biểu đúng là (a), (b), (e). (c) Sai (tăng từ 2 đến 4 lần tùy phản ứng); (d) Sai (phải lớn hơn hoặc bằng năng lượng hoạt hóa)."
+  },
+  {
+    "id": "h10_td_039",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "NB",
+    "question": "Xét các phát biểu về tốc độ phản ứng hóa học:",
+    "statements": [
+      {
+        "text": "a) Là đại lượng đặc trưng cho sự thay đổi nồng độ của chất phản ứng hoặc sản phẩm trong một đơn vị thời gian.",
+        "answer": true
+      },
+      {
+        "text": "b) Kí hiệu là v, có đơn vị là mol/L.",
+        "answer": false
+      },
+      {
+        "text": "c) Dùng để đánh giá mức độ nhanh hay chậm của một phản ứng hóa học.",
+        "answer": true
+      },
+      {
+        "text": "d) Phụ thuộc vào nồng độ và thời gian phản ứng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, c, d) Đúng; b) Sai (đơn vị tốc độ là mol/(L·s), mol/(L·min),... không phải mol/L)."
+  },
+  {
+    "id": "h10_td_040",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "NB",
+    "question": "Xét các phát biểu về sự biến đổi tốc độ phản ứng:",
+    "statements": [
+      {
+        "text": "a) Tốc độ phản ứng giảm theo thời gian vì nồng độ chất phản ứng giảm.",
+        "answer": true
+      },
+      {
+        "text": "b) Tốc độ phản ứng là như nhau tại bất kì thời điểm nào trong suốt quá trình phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "c) Tốc độ phản ứng phụ thuộc vào nhiệt độ và thường tăng khi nhiệt độ tăng.",
+        "answer": true
+      },
+      {
+        "text": "d) Tốc độ phản ứng giảm khi tăng nồng độ chất phản ứng.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, c) Đúng; b) Sai (giảm dần theo thời gian); d) Sai (tăng nồng độ làm tăng tốc độ phản ứng)."
+  },
+  {
+    "id": "h10_td_041",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "NB",
+    "question": "Xét các phát biểu về chất xúc tác:",
+    "statements": [
+      {
+        "text": "a) Xúc tác giúp làm giảm năng lượng hoạt hóa của phản ứng.",
+        "answer": true
+      },
+      {
+        "text": "b) Khối lượng xúc tác giảm dần theo thời gian trong quá trình phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "c) Xúc tác làm tăng tốc độ phản ứng.",
+        "answer": true
+      },
+      {
+        "text": "d) Xúc tác kết hợp với sản phẩm phản ứng tạo thành hợp chất bền.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, c) Đúng; b, d) Sai (chất xúc tác không bị tiêu hao và giữ nguyên sau khi phản ứng kết thúc)."
+  },
+  {
+    "id": "h10_td_042",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Xét các tác động sau đến tốc độ của một phản ứng hóa học. Tốc độ phản ứng giảm đi khi",
+    "statements": [
+      {
+        "text": "a) giảm áp suất đối với phản ứng có chất tham gia phản ứng ở thể lỏng hoặc rắn.",
+        "answer": false
+      },
+      {
+        "text": "b) thêm chất ức chế vào hỗn hợp chất tham gia phản ứng.",
+        "answer": true
+      },
+      {
+        "text": "c) tăng nồng độ chất tham gia phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "d) nghiền chất tham gia dạng khối thành dạng bột.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (áp suất không ảnh hưởng đáng kể đến chất lỏng/rắn); b) Đúng; c, d) Sai (đều làm tăng tốc độ phản ứng)."
+  },
+  {
+    "id": "h10_td_043",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của diện tích bề mặt",
+    "level": "NB",
+    "question": "Vì sao nếu xẻ một khúc củi to thành những mảnh củi nhỏ sẽ cháy nhanh hơn?",
+    "statements": [
+      {
+        "text": "a) Nhiều mảnh củi nhỏ sẽ có tổng diện tích tiếp xúc với oxygen nhiều hơn là một khúc củi to.",
+        "answer": true
+      },
+      {
+        "text": "b) Khúc củi to có bề mặt lớn nên cần nhiều thời gian hơn mới cháy.",
+        "answer": false
+      },
+      {
+        "text": "c) Tất cả những mảnh củi nhỏ đều bắt lửa cùng một lúc.",
+        "answer": false
+      },
+      {
+        "text": "d) Khúc củi to nặng hơn nên cháy khó hơn.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng (xẻ nhỏ làm tăng tổng diện tích tiếp xúc với O<sub>2</sub>); b, c, d) Sai."
+  },
+  {
+    "id": "h10_td_044",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Xét phản ứng: H<sub>2</sub> + I<sub>2</sub> → 2HI (*). Nghiên cứu sự thay đổi nồng độ các chất tham gia và chất tạo thành trong phản ứng theo thời gian, thu được đồ thị dưới đây:",
+    "statements": [
+      {
+        "text": "a) Đường (a) mô tả sự thay đổi nồng độ của H<sub>2</sub> và I<sub>2</sub> theo thời gian.",
+        "answer": false
+      },
+      {
+        "text": "b) Đường (b) mô tả sự thay đổi nồng độ của HI theo thời gian.",
+        "answer": false
+      },
+      {
+        "text": "c) Biểu thức tính tốc độ trung bình của phản ứng (*) là v = –ΔC<sub>H2</sub>/Δt = –ΔC<sub>I2</sub>/Δt = +2·ΔC<sub>HI</sub>/Δt.",
+        "answer": false
+      },
+      {
+        "text": "d) Đơn vị tốc độ phản ứng trong phản ứng (*) có thể tính theo mmol/(L·s).",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b) Sai (đường (a) tăng từ 0 là sản phẩm HI; đường (b) giảm từ 5·10<sup>–3</sup> M là H<sub>2</sub> và I<sub>2</sub>); c) Sai (phải là +½·ΔC<sub>HI</sub>/Δt); d) Đúng (trục tung là 10<sup>–3</sup> mol/L = mmol/L).",
+    "image": "images/hoa10/h10_td_tf06.webp"
+  },
+  {
+    "id": "h10_td_045",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "NB",
+    "question": "Cho phản ứng đơn giản: aA + bB → cC + dD. Tốc độ tức thời của phản ứng được tính theo biểu thức: v = k·C<sub>A</sub><sup>a</sup>·C<sub>B</sub><sup>b</sup>.",
+    "statements": [
+      {
+        "text": "a) Hằng số tốc độ phản ứng k là tốc độ của phản ứng khi nồng độ của các chất A, B đều bằng 1 M.",
+        "answer": true
+      },
+      {
+        "text": "b) Hằng số tốc độ phản ứng k phụ thuộc vào nồng độ chất phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "c) Giá trị v luôn không đổi trong thời gian phản ứng xảy ra.",
+        "answer": false
+      },
+      {
+        "text": "d) Ở nhiệt độ không đổi, tốc độ phản ứng tỉ lệ thuận với tích số nồng độ các chất phản ứng hoặc sản phẩm với số mũ thích hợp.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng; b) Sai (k chỉ phụ thuộc bản chất phản ứng và nhiệt độ); c) Sai (v giảm dần); d) Sai (chỉ phụ thuộc nồng độ chất phản ứng, không phụ thuộc sản phẩm)."
+  },
+  {
+    "id": "h10_td_046",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "NB",
+    "question": "Cho phản ứng hóa học tổng quát: aA + bB → cC + dD (*) có tốc độ phản ứng là v.",
+    "statements": [
+      {
+        "text": "a) Giá trị của v phụ thuộc vào nồng độ của chất C hoặc D.",
+        "answer": false
+      },
+      {
+        "text": "b) Giá trị của v phụ thuộc vào nồng độ của chất A hoặc B.",
+        "answer": true
+      },
+      {
+        "text": "c) Sau một đơn vị thời gian, nồng độ của chất A và B giảm xuống còn nồng độ của chất C và D tăng lên.",
+        "answer": true
+      },
+      {
+        "text": "d) Tốc độ tiêu hao của chất A luôn bằng tốc độ tạo thành của chất C.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (không phụ thuộc sản phẩm); b, c) Đúng; d) Sai (chỉ bằng nhau khi a = c)."
+  },
+  {
+    "id": "h10_td_047",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của nồng độ",
+    "level": "NB",
+    "question": "Nghiên cứu ảnh hưởng của nồng độ đến tốc độ phản ứng: Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> + H<sub>2</sub>SO<sub>4</sub> → Na<sub>2</sub>SO<sub>4</sub> + S↓ + SO<sub>2</sub>↑ + H<sub>2</sub>O. Cho 30 mL dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> các nồng độ 0,05 M; 0,10 M và 0,30 M vào 3 bình tam giác đặt trên chữ X, rồi rót nhanh vào mỗi bình 30 mL H<sub>2</sub>SO<sub>4</sub> 0,5 M và bấm giờ.",
+    "statements": [
+      {
+        "text": "a) Phản ứng ở bình chứa dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> có nồng độ 0,30 M xảy ra nhanh nhất.",
+        "answer": true
+      },
+      {
+        "text": "b) Phản ứng ở bình chứa dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> có nồng độ 0,05 M xảy ra chậm nhất.",
+        "answer": true
+      },
+      {
+        "text": "c) Khi nồng độ các chất tham gia giảm, tốc độ phản ứng sẽ tăng.",
+        "answer": false
+      },
+      {
+        "text": "d) Khi nồng độ các chất tham gia tăng, tốc độ phản ứng sẽ tăng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b, d) Đúng (nồng độ càng lớn phản ứng càng nhanh); c) Sai."
+  },
+  {
+    "id": "h10_td_048",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của diện tích bề mặt",
+    "level": "NB",
+    "question": "Nghiên cứu ảnh hưởng của diện tích bề mặt đến tốc độ phản ứng: CaCO<sub>3</sub>(s) + 2HCl(aq) → CaCl<sub>2</sub>(aq) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l). Cho 2 g đá vôi dạng viên vào bình (1) và 2 g đá vôi đập nhỏ vào bình (2), rồi rót 20 mL dung dịch HCl 0,5 M vào mỗi bình.",
+    "statements": [
+      {
+        "text": "a) Phản ứng trong bình tam giác (1) có tốc độ thoát khí nhanh hơn.",
+        "answer": false
+      },
+      {
+        "text": "b) Đá vôi dạng viên có tổng diện tích bề mặt nhỏ hơn đá vôi dạng đập nhỏ.",
+        "answer": true
+      },
+      {
+        "text": "c) Nếu lấy cùng một lượng đá vôi thì đá vôi dạng đập nhỏ tan nhanh hơn đá vôi dạng viên.",
+        "answer": true
+      },
+      {
+        "text": "d) Khi tăng diện tích bề mặt tiếp xúc, số va chạm giữa các chất đầu tăng lên, số va chạm hiệu quả cũng tăng theo, dẫn đến tốc độ phản ứng tăng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (bình (2) chứa đá vôi đập nhỏ thoát khí nhanh hơn); b, c, d) Đúng."
+  },
+  {
+    "id": "h10_td_049",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "NB",
+    "question": "Nghiên cứu ảnh hưởng của chất xúc tác đến phản ứng: 2H<sub>2</sub>O<sub>2</sub>(aq) → 2H<sub>2</sub>O(l) + O<sub>2</sub>(g). Rót 2 mL H<sub>2</sub>O<sub>2</sub> 30% vào 2 ống nghiệm (1), (2); thêm ít bột MnO<sub>2</sub> vào ống nghiệm (2) rồi đưa tàn đóm đỏ vào miệng hai ống nghiệm.",
+    "statements": [
+      {
+        "text": "a) Tàn đóm ở ống nghiệm (1) chỉ cháy nhẹ hoặc không bùng cháy rõ.",
+        "answer": true
+      },
+      {
+        "text": "b) Tàn đóm ở ống nghiệm (2) bùng cháy mãnh liệt hơn.",
+        "answer": true
+      },
+      {
+        "text": "c) Sau khi phản ứng kết thúc, chất xúc tác MnO<sub>2</sub> cũng bị tiêu hao hết.",
+        "answer": false
+      },
+      {
+        "text": "d) Khi có xúc tác, phản ứng xảy ra qua các giai đoạn có năng lượng hoạt hóa thấp hơn, làm tăng số hạt đủ năng lượng hoạt hóa nên tốc độ phản ứng tăng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b, d) Đúng; c) Sai (MnO<sub>2</sub> là xúc tác nên không bị tiêu hao sau phản ứng)."
+  },
+  {
+    "id": "h10_td_050",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Cùng một lượng kim loại Zn phản ứng với cùng một thể tích dung dịch H<sub>2</sub>SO<sub>4</sub> 1 M ở hai nhiệt độ khác nhau theo phản ứng: Zn + H<sub>2</sub>SO<sub>4</sub> → ZnSO<sub>4</sub> + H<sub>2</sub>. Thể tích khí H<sub>2</sub> sinh ra theo thời gian được biểu diễn như đồ thị dưới đây:",
+    "statements": [
+      {
+        "text": "a) Đồ thị (1) mô tả phản ứng xảy ra ở nhiệt độ cao hơn đồ thị (2).",
+        "answer": true
+      },
+      {
+        "text": "b) Thể tích khí sinh ra ở đồ thị (1) nhiều hơn thể tích khí sinh ra ở đồ thị (2).",
+        "answer": false
+      },
+      {
+        "text": "c) Lượng muối thu được ở cả hai thí nghiệm là như nhau.",
+        "answer": true
+      },
+      {
+        "text": "d) Sau một thời gian, hai đồ thị chụm lại với nhau do phản ứng đã dừng lại.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng (đường (1) dốc hơn ⇒ tốc độ lớn hơn ⇒ nhiệt độ cao hơn); b) Sai (hai đường tiến tới cùng một thể tích khí cực đại); c, d) Đúng.",
+    "image": "images/hoa10/h10_td_tf12.webp"
+  },
+  {
+    "id": "h10_td_051",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Có hai miếng sắt kích thước ngoài giống hệt nhau: một khối sắt đặc (A) và một miếng có nhiều lỗ nhỏ li ti (B). Thả hai miếng vào hai cốc đựng dung dịch HCl cùng thể tích và nồng độ (dư), thu được đồ thị thể tích khí H<sub>2</sub> theo thời gian như hình dưới đây:",
+    "statements": [
+      {
+        "text": "a) Đồ thị (1) mô tả tốc độ thoát khí từ miếng sắt (A).",
+        "answer": true
+      },
+      {
+        "text": "b) Đồ thị (2) mô tả tốc độ thoát khí từ miếng sắt (B).",
+        "answer": true
+      },
+      {
+        "text": "c) Miếng sắt (B) có nhiều lỗ nên diện tích bề mặt nhỏ hơn miếng sắt (A).",
+        "answer": false
+      },
+      {
+        "text": "d) Lượng khí hydrogen sinh ra từ đồ thị (1) nhiều hơn lượng khí sinh ra từ đồ thị (2).",
+        "answer": true
+      }
+    ],
+    "explanation": "Miếng (B) xốp có diện tích bề mặt lớn hơn (ban đầu dốc hơn → đường 2) nhưng khối lượng Fe nhỏ hơn (tổng V<sub>H2</sub> ít hơn); miếng (A) đặc ngược lại → đường 1. Do đó a, b, d Đúng; c Sai.",
+    "image": "images/hoa10/h10_td_tf13.webp"
+  },
+  {
+    "id": "h10_td_052",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Cho 6 gam Zn hạt vào một cốc đựng dung dịch H<sub>2</sub>SO<sub>4</sub> 4 M (dư) ở nhiệt độ 20 °C.",
+    "statements": [
+      {
+        "text": "a) Thay 6 gam Zn hạt bằng 6 gam Zn bột làm tốc độ phản ứng tăng lên.",
+        "answer": true
+      },
+      {
+        "text": "b) Thay dung dịch H<sub>2</sub>SO<sub>4</sub> 4 M bằng dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M làm tốc độ phản ứng giảm xuống.",
+        "answer": true
+      },
+      {
+        "text": "c) Thực hiện phản ứng ở nhiệt độ cao hơn (khoảng 50 °C) làm tốc độ phản ứng giảm xuống.",
+        "answer": false
+      },
+      {
+        "text": "d) Tăng thể tích dung dịch H<sub>2</sub>SO<sub>4</sub> 4 M lên gấp đôi ban đầu làm tăng tốc độ phản ứng.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, b) Đúng; c) Sai (tăng nhiệt độ làm tăng tốc độ); d) Sai (tăng thể tích mà giữ nguyên nồng độ không làm thay đổi tốc độ)."
+  },
+  {
+    "id": "h10_td_053",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "TH",
+    "question": "Trong quy trình sản xuất sulfuric acid, xảy ra phản ứng: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) → 2SO<sub>3</sub>(g) (xúc tác V<sub>2</sub>O<sub>5</sub>).",
+    "statements": [
+      {
+        "text": "a) Xúc tác V<sub>2</sub>O<sub>5</sub> sẽ dần chuyển hóa thành chất khác nhưng khối lượng của V<sub>2</sub>O<sub>5</sub> không thay đổi.",
+        "answer": false
+      },
+      {
+        "text": "b) Khi giảm nhiệt độ của phản ứng thì tốc độ phản ứng giảm xuống.",
+        "answer": true
+      },
+      {
+        "text": "c) Trong quá trình phản ứng thì nồng độ SO<sub>2</sub> tăng còn nồng độ SO<sub>3</sub> giảm dần.",
+        "answer": false
+      },
+      {
+        "text": "d) Khi tăng áp suất khí SO<sub>2</sub> hoặc O<sub>2</sub> thì tốc độ phản ứng đều tăng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (chất xúc tác không bị biến đổi về bản chất sau phản ứng); b, d) Đúng; c) Sai (SO<sub>2</sub> là chất tham gia nên nồng độ giảm, SO<sub>3</sub> tăng)."
+  },
+  {
+    "id": "h10_td_054",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Quy tắc Van't Hoff",
+    "level": "TH",
+    "question": "Mối quan hệ của hệ số nhiệt độ Van't Hoff với tốc độ và nhiệt độ được biểu diễn bằng công thức: v<sub>2</sub>/v<sub>1</sub> = γ<sup>(T<sub>2</sub>–T<sub>1</sub>)/10</sup>.",
+    "statements": [
+      {
+        "text": "a) Quy tắc Van't Hoff chỉ gần đúng trong khoảng nhiệt độ không cao.",
+        "answer": true
+      },
+      {
+        "text": "b) Với đa số các phản ứng, khi nhiệt độ tăng 1 °C thì tốc độ phản ứng tăng từ 2 đến 4 lần.",
+        "answer": false
+      },
+      {
+        "text": "c) Với phản ứng có γ = 2, nếu nhiệt độ tăng từ 20 °C lên 60 °C thì tốc độ phản ứng tăng 8 lần.",
+        "answer": false
+      },
+      {
+        "text": "d) Với phản ứng có γ = 3, tốc độ phản ứng giảm 9 lần khi giảm nhiệt độ từ 70 °C xuống 40 °C.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng; b) Sai (tăng 10 °C mới tăng 2–4 lần); c) Sai (2<sup>(60–20)/10</sup> = 2<sup>4</sup> = 16 lần); d) Sai (3<sup>(70–40)/10</sup> = 3<sup>3</sup> = 27 lần)."
+  },
+  {
+    "id": "h10_td_055",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "TH",
+    "question": "Một học sinh cho 100 mL dung dịch HCl vào cốc (1) và 100 mL dung dịch HCl khác vào cốc (2), rồi thêm vào mỗi cốc một mẫu Zn và nhận thấy khí H<sub>2</sub> thoát ra ở cốc (2) nhanh hơn cốc (1).",
+    "statements": [
+      {
+        "text": "a) Phản ứng ở cốc (2) nhanh hơn nhờ có chất xúc tác.",
+        "answer": false
+      },
+      {
+        "text": "b) Lượng Zn ở cốc (1) nhiều hơn ở cốc (2).",
+        "answer": false
+      },
+      {
+        "text": "c) Acid HCl ở cốc (1) có nồng độ thấp hơn acid ở cốc (2).",
+        "answer": true
+      },
+      {
+        "text": "d) Zn ở cốc (1) được nghiền nhỏ còn Zn ở cốc (2) ở dạng viên.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (không thêm xúc tác); b) Sai (lượng chất rắn không quyết định tốc độ nhanh hơn); c) Đúng (nồng độ HCl cao hơn ở cốc (2) làm phản ứng nhanh hơn); d) Sai (nghiền nhỏ ở cốc 1 sẽ làm cốc 1 nhanh hơn)."
+  },
+  {
+    "id": "h10_td_056",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Thực hiện phản ứng: CaCO<sub>3</sub> + 2HCl → CaCl<sub>2</sub> + CO<sub>2</sub> + H<sub>2</sub>O. Theo dõi thể tích CO<sub>2</sub> thoát ra theo thời gian, thu được đồ thị dưới đây:",
+    "statements": [
+      {
+        "text": "a) Ở thời điểm 90 giây, tốc độ phản ứng bằng 0.",
+        "answer": true
+      },
+      {
+        "text": "b) Tốc độ trung bình của phản ứng trong khoảng thời gian từ thời điểm đầu đến 75 giây là 0,33 mL/s.",
+        "answer": true
+      },
+      {
+        "text": "c) Tốc độ phản ứng giảm dần theo thời gian.",
+        "answer": true
+      },
+      {
+        "text": "d) Tốc độ trung bình của phản ứng trong các khoảng thời gian 15 giây là như nhau.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng (phản ứng kết thúc từ 75 s); b) Đúng (v<sub>tb</sub> = 25/75 ≈ 0,33 mL/s); c) Đúng (độ dốc giảm dần); d) Sai (càng về sau càng nhỏ).",
+    "image": "images/hoa10/h10_td_tf18.webp"
+  },
+  {
+    "id": "h10_td_057",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "TH",
+    "question": "Trong quy trình sản xuất sulfuric acid, xảy ra phản ứng: 2SO<sub>2</sub> + O<sub>2</sub> → 2SO<sub>3</sub> (xúc tác V<sub>2</sub>O<sub>5</sub> rắn).",
+    "statements": [
+      {
+        "text": "a) Khi tăng áp suất khí SO<sub>2</sub> hay O<sub>2</sub> thì tốc độ phản ứng đều tăng lên.",
+        "answer": true
+      },
+      {
+        "text": "b) Tăng diện tích bề mặt của xúc tác V<sub>2</sub>O<sub>5</sub> sẽ làm tăng tốc độ phản ứng.",
+        "answer": true
+      },
+      {
+        "text": "c) Xúc tác sẽ dần chuyển hóa thành chất khác nhưng khối lượng không đổi.",
+        "answer": false
+      },
+      {
+        "text": "d) Cần làm nóng bình phản ứng để đẩy nhanh tốc độ phản ứng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b, d) Đúng; c) Sai (chất xúc tác không bị biến đổi thành chất khác sau phản ứng)."
+  },
+  {
+    "id": "h10_td_058",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "TH",
+    "question": "Trong dung dịch, phản ứng thủy phân ethyl acetate (CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>) có xúc tác acid vô cơ xảy ra như sau: CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> + H<sub>2</sub>O → CH<sub>3</sub>COOH + C<sub>2</sub>H<sub>5</sub>OH (xúc tác HCl).",
+    "statements": [
+      {
+        "text": "a) Nồng độ acid CH<sub>3</sub>COOH tăng dần theo thời gian.",
+        "answer": true
+      },
+      {
+        "text": "b) Thời điểm ban đầu, nồng độ acid trong bình phản ứng bằng 0.",
+        "answer": false
+      },
+      {
+        "text": "c) Tỉ lệ mol giữa chất đầu và chất sản phẩm tại mọi thời điểm luôn bằng 1.",
+        "answer": false
+      },
+      {
+        "text": "d) HCl chuyển hóa dần thành CH<sub>3</sub>COOH nên nồng độ HCl giảm dần theo thời gian.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng; b) Sai (ban đầu đã có acid xúc tác HCl); c) Sai (tỉ lệ mol thay đổi theo tiến trình phản ứng); d) Sai (HCl là xúc tác nên nồng độ không đổi)."
+  },
+  {
+    "id": "h10_td_059",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "TH",
+    "question": "Phản ứng: 2NO(g) + O<sub>2</sub>(g) → 2NO<sub>2</sub>(g) có biểu thức tốc độ v = k[NO]<sup>2</sup>[O<sub>2</sub>]. Nếu thể tích của bình phản ứng đột ngột giảm một nửa (ở nhiệt độ không đổi):",
+    "statements": [
+      {
+        "text": "a) Áp suất của các khí NO và O<sub>2</sub> giảm xuống.",
+        "answer": false
+      },
+      {
+        "text": "b) Áp suất của các khí NO và O<sub>2</sub> tăng lên.",
+        "answer": true
+      },
+      {
+        "text": "c) Tốc độ phản ứng tăng gấp 4 lần so với khi chưa giảm thể tích.",
+        "answer": false
+      },
+      {
+        "text": "d) Tốc độ phản ứng tăng 8 lần so với khi chưa giảm thể tích.",
+        "answer": true
+      }
+    ],
+    "explanation": "Thể tích giảm 2 lần ⇒ áp suất và nồng độ mỗi khí tăng 2 lần ⇒ v' = k(2[NO])<sup>2</sup>(2[O<sub>2</sub>]) = 8v → a, c Sai; b, d Đúng."
+  },
+  {
+    "id": "h10_td_060",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Thực hiện phản ứng: H<sub>2</sub>SO<sub>4</sub> + Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> → Na<sub>2</sub>SO<sub>4</sub> + SO<sub>2</sub> + S + H<sub>2</sub>O. Theo dõi thể tích SO<sub>2</sub> thoát ra theo thời gian thu được bảng: t = 0; 10; 20; 30; 40; 50; 60; 70 (s) ứng với V<sub>SO2</sub> = 0,0; 12,5; 20,0; 26,5; 31,0; 32,5; 33; 33 (mL).",
+    "statements": [
+      {
+        "text": "a) Thời điểm đầu, tốc độ phản ứng diễn ra chậm.",
+        "answer": false
+      },
+      {
+        "text": "b) Thời điểm kết thúc phản ứng, đồ thị V<sub>SO2</sub> theo thời gian có dạng nằm ngang.",
+        "answer": true
+      },
+      {
+        "text": "c) Tốc độ trung bình của phản ứng trong khoảng 0 – 10 giây là 1,25 mL/s.",
+        "answer": true
+      },
+      {
+        "text": "d) Tốc độ trung bình của phản ứng trong khoảng 20 – 40 giây là 0,55 mL/s.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (ban đầu nồng độ lớn nhất nên tốc độ nhanh nhất); b) Đúng; c) Đúng (12,5/10 = 1,25 mL/s); d) Đúng ((31,0–20,0)/20 = 0,55 mL/s)."
+  },
+  {
+    "id": "h10_td_061",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Xét phản ứng phân hủy khí N<sub>2</sub>O<sub>5</sub>: 2N<sub>2</sub>O<sub>5</sub>(g) → 4NO<sub>2</sub>(g) + O<sub>2</sub>(g). Sau khoảng thời gian t (s), tốc độ tạo thành O<sub>2</sub> là 9,0·10<sup>–6</sup> M/s.",
+    "statements": [
+      {
+        "text": "a) Biểu thức tính tốc độ trung bình của phản ứng là v = ΔC<sub>O2</sub>/Δt = (1/4)·ΔC<sub>NO2</sub>/Δt = –(1/2)·ΔC<sub>N2O5</sub>/Δt.",
+        "answer": true
+      },
+      {
+        "text": "b) Tốc độ phản ứng tăng dần theo thời gian.",
+        "answer": false
+      },
+      {
+        "text": "c) Tốc độ tạo thành NO<sub>2</sub> là 3,6·10<sup>–5</sup> M/s.",
+        "answer": true
+      },
+      {
+        "text": "d) Tốc độ phân hủy N<sub>2</sub>O<sub>5</sub> là 3,6·10<sup>–5</sup> M/s.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng; b) Sai (giảm dần); c) Đúng (4 × 9,0·10<sup>–6</sup> = 3,6·10<sup>–5</sup> M/s); d) Sai (2 × 9,0·10<sup>–6</sup> = 1,8·10<sup>–5</sup> M/s)."
+  },
+  {
+    "id": "h10_td_062",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "TH",
+    "question": "Cho phản ứng hóa học sau: H<sub>2</sub>O<sub>2</sub> → H<sub>2</sub>O + ½O<sub>2</sub>. Biết tốc độ phản ứng này tuân theo định luật tác dụng khối lượng.",
+    "statements": [
+      {
+        "text": "a) Theo thời gian, nồng độ H<sub>2</sub>O<sub>2</sub> giảm dần nên tốc độ phản ứng giảm dần.",
+        "answer": true
+      },
+      {
+        "text": "b) Biểu thức tốc độ phản ứng là v = k·C<sub>H2O2</sub> = k·C<sub>H2O</sub>·C<sub>O2</sub><sup>1/2</sup>.",
+        "answer": false
+      },
+      {
+        "text": "c) Tốc độ phản ứng tăng lên 2 lần khi nồng độ H<sub>2</sub>O<sub>2</sub> tăng lên 2 lần.",
+        "answer": true
+      },
+      {
+        "text": "d) Tốc độ phản ứng giảm xuống 3 lần khi nồng độ O<sub>2</sub> tăng lên 9 lần và giữ nguyên nồng độ H<sub>2</sub>O.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, c) Đúng (v = k·C<sub>H2O2</sub>); b, d) Sai (tốc độ phản ứng thuận không phụ thuộc nồng độ sản phẩm H<sub>2</sub>O và O<sub>2</sub>)."
+  },
+  {
+    "id": "h10_td_063",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "TH",
+    "question": "Cho phản ứng đơn giản xảy ra trong bình kín: 2NO(g) + O<sub>2</sub>(g) → 2NO<sub>2</sub>(g).",
+    "statements": [
+      {
+        "text": "a) Theo thời gian, nồng độ NO<sub>2</sub> tăng dần nên tốc độ phản ứng tăng dần.",
+        "answer": false
+      },
+      {
+        "text": "b) Biểu thức tốc độ phản ứng là v = k·2C<sub>NO</sub>·C<sub>O2</sub>.",
+        "answer": false
+      },
+      {
+        "text": "c) Khi nồng độ O<sub>2</sub> tăng 4 lần và nồng độ NO giảm 2 lần thì tốc độ phản ứng tăng 2 lần.",
+        "answer": false
+      },
+      {
+        "text": "d) Để tốc độ phản ứng tăng lên 27 lần thì nồng độ NO và O<sub>2</sub> đều có thể tăng cùng 3 lần.",
+        "answer": true
+      }
+    ],
+    "explanation": "v = k·C<sub>NO</sub><sup>2</sup>·C<sub>O2</sub>. a) Sai (tốc độ giảm dần); b) Sai (C<sub>NO</sub><sup>2</sup>, không phải 2C<sub>NO</sub>); c) Sai (v' = (1/2)<sup>2</sup>×4·v = v, không đổi); d) Đúng (3<sup>2</sup>×3 = 27)."
+  },
+  {
+    "id": "h10_td_064",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "VD",
+    "question": "Xét phản ứng đơn giản A + B → C có biểu thức tốc độ v = k·C<sub>A</sub>·C<sub>B</sub> (*). Kết quả thực nghiệm:<br>TN(1): C<sub>A</sub> = 0,20 M; C<sub>B</sub> = 0,050 M; v = 0,24 M/s.<br>TN(2): C<sub>A</sub> = x M; C<sub>B</sub> = 0,030 M; v = 0,20 M/s.<br>TN(3): C<sub>A</sub> = 0,40 M; C<sub>B</sub> = y M; v = 0,80 M/s.",
+    "statements": [
+      {
+        "text": "a) Hằng số tốc độ phản ứng k là tốc độ của phản ứng khi nồng độ các chất phản ứng bằng nhau và bằng 0 M.",
+        "answer": false
+      },
+      {
+        "text": "b) Giá trị của k trong biểu thức (*) là 24 L/(mol·s).",
+        "answer": true
+      },
+      {
+        "text": "c) Giá trị x trong thí nghiệm (2) là 0,28 M (làm tròn đến hàng phần trăm).",
+        "answer": true
+      },
+      {
+        "text": "d) Giá trị y trong thí nghiệm (3) là 0,83 M (làm tròn đến hàng phần trăm).",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (bằng 1 M); b) Đúng (k = 0,24/(0,20×0,050) = 24); c) Đúng (x = 0,20/(24×0,030) = 0,278 ≈ 0,28 M); d) Sai (y = 0,80/(24×0,40) = 0,083 M, không phải 0,83 M)."
+  },
+  {
+    "id": "h10_td_065",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "NB",
+    "question": "Trong dung dịch NaOH, phản ứng thủy phân ethyl acetate xảy ra như sau: CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub> + NaOH → CH<sub>3</sub>COONa + C<sub>2</sub>H<sub>5</sub>OH (t°).",
+    "statements": [
+      {
+        "text": "a) Khi phản ứng xảy ra, nồng độ muối CH<sub>3</sub>COONa tăng dần theo thời gian.",
+        "answer": true
+      },
+      {
+        "text": "b) Thời điểm ban đầu, nồng độ C<sub>2</sub>H<sub>5</sub>OH trong bình phản ứng bằng 0.",
+        "answer": true
+      },
+      {
+        "text": "c) Tại mọi thời điểm, số mol chất phản ứng và sản phẩm luôn bằng nhau.",
+        "answer": false
+      },
+      {
+        "text": "d) Khi phản ứng xảy ra, nồng độ của ethyl acetate giảm dần theo thời gian.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b, d) Đúng; c) Sai (số mol chất phản ứng giảm dần, sản phẩm tăng dần nên không luôn bằng nhau ở mọi thời điểm)."
+  },
+  {
+    "id": "h10_td_066",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Cho 5 gam kẽm viên vào cốc đựng 50 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 4 M ở nhiệt độ thường (25 °C).",
+    "statements": [
+      {
+        "text": "a) Thay 5 gam kẽm viên bằng 5 gam kẽm bột thì tốc độ phản ứng tăng.",
+        "answer": true
+      },
+      {
+        "text": "b) Thêm 25 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 4 M nữa vào hỗn hợp phản ứng thì tốc độ phản ứng không đổi.",
+        "answer": true
+      },
+      {
+        "text": "c) Thay 50 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 4 M bằng 100 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 2 M thì tốc độ phản ứng tăng.",
+        "answer": false
+      },
+      {
+        "text": "d) Đun nóng dung dịch làm tốc độ phản ứng giảm.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, b) Đúng; c) Sai (nồng độ giảm từ 4 M xuống 2 M nên tốc độ giảm); d) Sai (đun nóng làm tốc độ tăng)."
+  },
+  {
+    "id": "h10_td_067",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Cho a gam kim loại Zn dạng hạt vào lượng dư dung dịch HCl 2 M: Zn(s) + 2HCl(aq) → ZnCl<sub>2</sub>(aq) + H<sub>2</sub>(g).",
+    "statements": [
+      {
+        "text": "a) Thay a gam Zn hạt bằng a gam bột Zn làm giảm diện tích tiếp xúc của chất phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "b) Thay a gam Zn hạt bằng a gam bột Zn làm tốc độ khí H<sub>2</sub> thoát ra nhanh hơn.",
+        "answer": true
+      },
+      {
+        "text": "c) Thay dung dịch HCl 2 M bằng dung dịch HCl 1 M làm tốc độ khí H<sub>2</sub> thoát ra chậm hơn.",
+        "answer": true
+      },
+      {
+        "text": "d) Thực hiện phản ứng bằng cách đun nóng nhẹ dung dịch HCl làm tốc độ khí H<sub>2</sub> thoát ra nhanh hơn.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (dạng bột có diện tích tiếp xúc lớn hơn); b, c, d) Đúng."
+  },
+  {
+    "id": "h10_td_068",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của áp suất",
+    "level": "TH",
+    "question": "Xét các phản ứng xảy ra trong bình kín theo phương trình hóa học:<br>(1) 2CO(g) + O<sub>2</sub>(g) → 2CO<sub>2</sub>(g)<br>(2) NH<sub>4</sub>Cl(s) → NH<sub>3</sub>(g) + HCl(g)",
+    "statements": [
+      {
+        "text": "a) Yếu tố áp suất ảnh hưởng đến tốc độ của phản ứng (1).",
+        "answer": true
+      },
+      {
+        "text": "b) Khi tăng áp suất của hệ, tốc độ của phản ứng (1) tăng.",
+        "answer": true
+      },
+      {
+        "text": "c) Yếu tố áp suất không ảnh hưởng đến tốc độ của phản ứng (2).",
+        "answer": true
+      },
+      {
+        "text": "d) Khi tăng áp suất của hệ, tốc độ của phản ứng (2) giảm.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, b) Đúng (phản ứng (1) có chất khí tham gia); c) Đúng và d) Sai (phản ứng (2) chất tham gia là chất rắn NH<sub>4</sub>Cl nên áp suất không ảnh hưởng đến tốc độ phản ứng thuận)."
+  },
+  {
+    "id": "h10_td_069",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "TH",
+    "question": "Hai chất MnO<sub>2</sub> và Fe<sub>2</sub>O<sub>3</sub> đều có khả năng xúc tác cho phản ứng phân hủy H<sub>2</sub>O<sub>2</sub>. Đo nồng độ H<sub>2</sub>O<sub>2</sub> theo thời gian, thu được đồ thị dưới đây:",
+    "statements": [
+      {
+        "text": "a) Khi dùng xúc tác MnO<sub>2</sub> và Fe<sub>2</sub>O<sub>3</sub> đều làm tăng tốc độ phản ứng.",
+        "answer": true
+      },
+      {
+        "text": "b) Trong quá trình phản ứng, nồng độ của H<sub>2</sub>O<sub>2</sub> giảm dần.",
+        "answer": true
+      },
+      {
+        "text": "c) Xúc tác MnO<sub>2</sub> có hiệu quả cao hơn vì đồ thị nồng độ H<sub>2</sub>O<sub>2</sub> theo thời gian khi có mặt MnO<sub>2</sub> dốc hơn khi có Fe<sub>2</sub>O<sub>3</sub>.",
+        "answer": true
+      },
+      {
+        "text": "d) Sau phản ứng, khối lượng MnO<sub>2</sub> và Fe<sub>2</sub>O<sub>3</sub> giảm.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, b, c) Đúng theo đồ thị; d) Sai (khối lượng chất xúc tác không thay đổi sau phản ứng).",
+    "image": "images/hoa10/h10_td_tf31.webp"
+  },
+  {
+    "id": "h10_td_070",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "NB",
+    "question": "Thực nghiệm cho biết tốc độ phản ứng A<sub>2</sub> + B<sub>2</sub> → 2AB được tính theo biểu thức: v = k·[A<sub>2</sub>][B<sub>2</sub>].",
+    "statements": [
+      {
+        "text": "a) Tốc độ của phản ứng hóa học có thể có giá trị âm hoặc dương.",
+        "answer": false
+      },
+      {
+        "text": "b) Hằng số tốc độ phản ứng k là tốc độ phản ứng khi nồng độ các chất phản ứng đều bằng 1 M.",
+        "answer": true
+      },
+      {
+        "text": "c) Khi tăng nồng độ A<sub>2</sub> lên 2 lần và nồng độ B<sub>2</sub> lên 4 lần thì tốc độ phản ứng tăng 8 lần.",
+        "answer": true
+      },
+      {
+        "text": "d) Hằng số tốc độ của phản ứng phụ thuộc vào thời gian.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (tốc độ luôn không âm); b, c) Đúng (2 × 4 = 8); d) Sai (k không phụ thuộc thời gian)."
+  },
+  {
+    "id": "h10_td_071",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ứng dụng thực tế tốc độ phản ứng",
+    "level": "TH",
+    "question": "Hệ thống phun nhiên liệu điện tử (EFI) trên ô tô, xe máy: nhiên liệu được phun dạng giọt cực nhỏ (1); điều chỉnh chính xác tỉ lệ nhiên liệu – không khí đồng đều (2); khi thay đổi vận tốc, hệ thống tự thay đổi lượng nhiên liệu – không khí phun vào buồng đốt (3).",
+    "statements": [
+      {
+        "text": "a) Ý (1) vận dụng yếu tố diện tích bề mặt tiếp xúc để điều chỉnh tốc độ phản ứng.",
+        "answer": true
+      },
+      {
+        "text": "b) Ý (2) vận dụng yếu tố nhiệt độ để điều chỉnh tốc độ phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "c) Ý (3) vận dụng yếu tố nồng độ để điều chỉnh tốc độ phản ứng.",
+        "answer": true
+      },
+      {
+        "text": "d) Việc vận dụng các yếu tố (1), (2), (3) giúp tiết kiệm nhiên liệu, xe vận hành êm ái và giảm ô nhiễm môi trường.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, c, d) Đúng; b) Sai (ý (2) vận dụng yếu tố nồng độ/tỉ lệ chất tham gia, không phải nhiệt độ)."
+  },
+  {
+    "id": "h10_td_072",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Thí nghiệm tốc độ phản ứng",
+    "level": "TH",
+    "question": "Một học sinh tiến hành thí nghiệm nghiên cứu tốc độ phản ứng giữa đá vôi (CaCO<sub>3</sub>) và dung dịch hydrochloric acid (HCl) trên cân điện tử như hình dưới đây:",
+    "statements": [
+      {
+        "text": "a) Phản ứng xảy ra trong thí nghiệm là CaCO<sub>3</sub> + 2HCl → CaCl<sub>2</sub> + H<sub>2</sub>O + CO<sub>2</sub>.",
+        "answer": true
+      },
+      {
+        "text": "b) Sau khi phản ứng kết thúc, đem cân thấy khối lượng của hệ (bình nón + dung dịch) không đổi so với trước khi phản ứng xảy ra.",
+        "answer": false
+      },
+      {
+        "text": "c) Nếu thay đá vôi viên bằng đá vôi bột thì tốc độ phản ứng xảy ra nhanh hơn.",
+        "answer": true
+      },
+      {
+        "text": "d) Có thể xác định tốc độ phản ứng giữa đá vôi và HCl bằng cách đo thể tích khí CO<sub>2</sub> sinh ra trong một khoảng thời gian nhất định.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, c, d) Đúng; b) Sai (khí CO<sub>2</sub> thoát qua nút bông A làm khối lượng hệ trên cân giảm dần).",
+    "image": "images/hoa10/h10_td_tf34.webp"
+  },
+  {
+    "id": "h10_td_073",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Thực hiện phản ứng: H<sub>2</sub>SO<sub>4</sub> + Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> → Na<sub>2</sub>SO<sub>4</sub> + SO<sub>2</sub> + S + H<sub>2</sub>O. Theo dõi thể tích SO<sub>2</sub> thoát ra theo thời gian thu được đồ thị dưới đây:",
+    "statements": [
+      {
+        "text": "a) Theo thời gian, tốc độ phản ứng giảm dần.",
+        "answer": true
+      },
+      {
+        "text": "b) Tốc độ trung bình của phản ứng trong khoảng thời gian từ 0 – 20 giây là 1,25 mL/s.",
+        "answer": false
+      },
+      {
+        "text": "c) Tại 70 giây, phản ứng đã dừng lại.",
+        "answer": true
+      },
+      {
+        "text": "d) Thể tích khí SO<sub>2</sub> thu được ở 75 giây là 30 mL.",
+        "answer": false
+      }
+    ],
+    "explanation": "a, c) Đúng (đồ thị nằm ngang từ 60 s); b) Sai (tại t = 20 s, V = 20 mL ⇒ v<sub>tb</sub> = 20/20 = 1,0 mL/s); d) Sai (thể tích cực đại là 33 mL).",
+    "image": "images/hoa10/h10_td_tf35.webp"
+  },
+  {
+    "id": "h10_td_074",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Xét phản ứng: H<sub>2</sub> + Cl<sub>2</sub> → 2HCl. Nghiên cứu sự thay đổi nồng độ một chất trong phản ứng theo thời gian, thu được đồ thị dưới đây:",
+    "statements": [
+      {
+        "text": "a) Tốc độ phản ứng xảy ra nhanh nhất trong khoảng thời gian từ 2,0 – 3,0 phút.",
+        "answer": false
+      },
+      {
+        "text": "b) Tốc độ phản ứng theo đồ thị có thể tính theo đơn vị mol/(mL·min).",
+        "answer": false
+      },
+      {
+        "text": "c) Tốc độ tạo thành HCl gấp 2 lần tốc độ mất đi của H<sub>2</sub>.",
+        "answer": true
+      },
+      {
+        "text": "d) Đồ thị này mô tả sự thay đổi nồng độ theo thời gian của HCl.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (nhanh nhất ở khoảng 0 – 1,0 min vì độ dốc lớn nhất); b) Sai (đơn vị trên trục là mol/L và min ⇒ mol/(L·min)); c, d) Đúng (nồng độ tăng từ 0 nên là sản phẩm HCl).",
+    "image": "images/hoa10/h10_td_tf36.webp"
+  },
+  {
+    "id": "h10_td_075",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Cho một mẩu nhỏ magnesium vào lượng dư dung dịch HCl loãng. Thể tích khí H<sub>2</sub> thoát ra theo thời gian: t = 0; 1; 2; 3; 4; 5; 6 (phút) ứng với V<sub>H2</sub> = 0; 14; 25; 33; 38; 40; 40 (mL).",
+    "statements": [
+      {
+        "text": "a) Tốc độ trung bình trong 3 phút đầu tiên tính theo thể tích khí H<sub>2</sub> thoát ra là 11 mL/min.",
+        "answer": true
+      },
+      {
+        "text": "b) Sau 5 phút thì phản ứng đã kết thúc (tại phút thứ 6 không có thêm khí sinh ra).",
+        "answer": true
+      },
+      {
+        "text": "c) Tổng thể tích khí thu được sau 6 phút là 190 mL.",
+        "answer": false
+      },
+      {
+        "text": "d) Tốc độ thoát khí trung bình trong mỗi khoảng thời gian 1 phút giảm dần.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng (33/3 = 11 mL/min); b, d) Đúng (tốc độ từng phút: 14, 11, 8, 5, 2, 0 mL/min); c) Sai (tổng thể tích khí là 40 mL, không cộng dồn các mốc đo)."
+  },
+  {
+    "id": "h10_td_076",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Magnesium phản ứng với dung dịch acid loãng, thể tích khí H<sub>2</sub> thoát ra theo thời gian được biểu diễn trên đồ thị dưới đây:",
+    "statements": [
+      {
+        "text": "a) Thể tích khí thu được khi phản ứng kết thúc là 30 cm<sup>3</sup>.",
+        "answer": true
+      },
+      {
+        "text": "b) Tại 8 phút, tốc độ phản ứng khác 0.",
+        "answer": false
+      },
+      {
+        "text": "c) Phản ứng xảy ra nhanh nhất trong khoảng thời gian từ 2 đến 3 phút.",
+        "answer": true
+      },
+      {
+        "text": "d) Tốc độ trung bình của phản ứng từ 0 – 5,4 phút là 5,55 cm<sup>3</sup>/phút.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng (đường cong nằm ngang ở 30 cm<sup>3</sup> từ phút thứ 7); b) Sai (tại 8 phút phản ứng đã dừng, v = 0); c) Đúng (độ dốc lớn nhất từ 2–3 phút, tăng ~12 cm<sup>3</sup>); d) Sai (tại 5,4 phút, V ≈ 28 cm<sup>3</sup> ⇒ v<sub>tb</sub> ≈ 5,19 cm<sup>3</sup>/phút).",
+    "image": "images/hoa10/h10_td_tf38.webp"
+  },
+  {
+    "id": "h10_td_077",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "NB",
+    "question": "Cho phản ứng đơn giản xảy ra trong bình kín: 2NO(g) + O<sub>2</sub>(g) → 2NO<sub>2</sub>(g) (*).",
+    "statements": [
+      {
+        "text": "a) Biểu thức tốc độ của phản ứng (*) là v = k[NO]<sup>2</sup>[O<sub>2</sub>].",
+        "answer": true
+      },
+      {
+        "text": "b) Khi tăng nồng độ chất tham gia thì tốc độ phản ứng tăng.",
+        "answer": true
+      },
+      {
+        "text": "c) Ở nhiệt độ không đổi, khi nồng độ NO tăng 3 lần, nồng độ O<sub>2</sub> không đổi thì tốc độ phản ứng tăng 3 lần.",
+        "answer": false
+      },
+      {
+        "text": "d) Trong biểu thức tính tốc độ phản ứng, hằng số tốc độ k chỉ phụ thuộc vào nhiệt độ và bản chất của phản ứng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b, d) Đúng; c) Sai (tăng 3<sup>2</sup> = 9 lần)."
+  },
+  {
+    "id": "h10_td_078",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "VD",
+    "question": "Cho phản ứng đơn giản ở thể khí: I<sub>2</sub> + H<sub>2</sub> → 2HI. Ở một nhiệt độ xác định, hằng số tốc độ k = 2,5·10<sup>–4</sup> L/(mol·s), nồng độ đầu của I<sub>2</sub> và H<sub>2</sub> lần lượt là 0,02 M và 0,03 M.",
+    "statements": [
+      {
+        "text": "a) Phương trình tốc độ của phản ứng là v = k·C<sub>I2</sub>·C<sub>H2</sub>.",
+        "answer": true
+      },
+      {
+        "text": "b) Trong phản ứng trên, tốc độ phản ứng tỉ lệ thuận với nồng độ của các chất tham gia với số mũ là hệ số tỉ lượng của chất đó trong phương trình hóa học.",
+        "answer": true
+      },
+      {
+        "text": "c) Tại thời điểm đầu, tốc độ phản ứng là 2,5·10<sup>–7</sup> mol/(L·s).",
+        "answer": false
+      },
+      {
+        "text": "d) Tại nhiệt độ trên, khi tốc độ phản ứng là 5,0·10<sup>–8</sup> mol/(L·s) thì nồng độ I<sub>2</sub> còn lại là 0,01 M.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b) Đúng; c) Sai (v<sub>0</sub> = 2,5·10<sup>–4</sup> × 0,02 × 0,03 = 1,5·10<sup>–7</sup> mol/(L·s)); d) Đúng (khi [I<sub>2</sub>] = 0,01 M thì đã phản ứng 0,01 M ⇒ [H<sub>2</sub>] = 0,02 M ⇒ v = 2,5·10<sup>–4</sup>×0,01×0,02 = 5,0·10<sup>–8</sup>)."
+  },
+  {
+    "id": "h10_td_079",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "NB",
+    "question": "Cho phản ứng đơn giản sau: H<sub>2</sub>(g) + Cl<sub>2</sub>(g) → 2HCl(g).",
+    "statements": [
+      {
+        "text": "a) Biểu thức tốc độ tức thời của phản ứng là v = k·[H<sub>2</sub>]·[Cl<sub>2</sub>].",
+        "answer": true
+      },
+      {
+        "text": "b) Trong phản ứng trên, khi tăng nồng độ chất phản ứng thì tốc độ phản ứng tăng.",
+        "answer": true
+      },
+      {
+        "text": "c) Khi nồng độ H<sub>2</sub> giảm 2 lần và giữ nguyên nồng độ Cl<sub>2</sub> thì tốc độ phản ứng giảm 4 lần.",
+        "answer": false
+      },
+      {
+        "text": "d) Tốc độ phản ứng tỉ lệ thuận với nồng độ của H<sub>2</sub>, Cl<sub>2</sub> với số mũ là hệ số tỉ lượng của chất đó trong phương trình hóa học.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b, d) Đúng; c) Sai (bậc 1 với H<sub>2</sub> nên giảm 2 lần)."
+  },
+  {
+    "id": "h10_td_080",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Xét phản ứng đơn giản: 2W(g) + Y(g) → Z(g). Biểu đồ dưới đây cho thấy sự thay đổi nồng độ của một chất trong phản ứng theo thời gian ở nhiệt độ không đổi:",
+    "statements": [
+      {
+        "text": "a) Đồ thị trên biểu thị sự thay đổi nồng độ của chất W.",
+        "answer": false
+      },
+      {
+        "text": "b) Trong phản ứng trên, khi tăng nồng độ của W hoặc Y lên 2 lần thì tốc độ phản ứng đều tăng lên 2 lần.",
+        "answer": false
+      },
+      {
+        "text": "c) Biểu thức tính tốc độ của phản ứng là v = k·[W]<sup>2</sup>·[Y].",
+        "answer": true
+      },
+      {
+        "text": "d) Khi sử dụng nồng độ W và nồng độ Y đều bằng 1 M thì tốc độ phản ứng có giá trị bằng hằng số tốc độ k tại nhiệt độ trên.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (nồng độ tăng từ 0 nên là sản phẩm Z); b) Sai (tăng [W] 2 lần làm v tăng 4 lần); c, d) Đúng.",
+    "image": "images/hoa10/h10_td_tf42.webp"
+  },
+  {
+    "id": "h10_td_081",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "VD",
+    "question": "Nitrosyl chloride (NOCl) phân hủy: 2NOCl(g) → 2NO(g) + Cl<sub>2</sub>(g). Kết quả thực nghiệm:<br>TN1: [NOCl] = 0,10 M; v = 8,0·10<sup>–10</sup> mol/(L·h).<br>TN2: [NOCl] = 0,20 M; v = 3,2·10<sup>–9</sup> mol/(L·h).<br>TN3: [NOCl] = 0,30 M; v = 7,2·10<sup>–9</sup> mol/(L·h).",
+    "statements": [
+      {
+        "text": "a) Khi tăng nồng độ NOCl, tốc độ phản ứng tăng.",
+        "answer": true
+      },
+      {
+        "text": "b) Phản ứng có bậc 2 đối với NOCl.",
+        "answer": true
+      },
+      {
+        "text": "c) Hằng số tốc độ của phản ứng k = 8,0·10<sup>–7</sup> L/(mol·h).",
+        "answer": false
+      },
+      {
+        "text": "d) Biểu thức tính tốc độ phản ứng là v = k·[NOCl]<sup>2</sup>.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, b, d) Đúng (nồng độ tăng 2 lần ⇒ v tăng 4 lần; tăng 3 lần ⇒ v tăng 9 lần); c) Sai (k = 8,0·10<sup>–10</sup> / 0,10<sup>2</sup> = 8,0·10<sup>–8</sup> L/(mol·h))."
+  },
+  {
+    "id": "h10_td_082",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "VD",
+    "question": "Hydrogen phản ứng với NO: H<sub>2</sub>(g) + 2NO(g) → N<sub>2</sub>O(g) + H<sub>2</sub>O(g). Kết quả thực nghiệm:<br>TN1: [NO] = 0,30 M; [H<sub>2</sub>] = 0,35 M; v = 2,835·10<sup>–3</sup> mol/(L·h).<br>TN2: [NO] = 0,60 M; [H<sub>2</sub>] = 0,35 M; v = 1,134·10<sup>–2</sup> mol/(L·h).<br>TN3: [NO] = 0,60 M; [H<sub>2</sub>] = 0,70 M; v = 2,268·10<sup>–2</sup> mol/(L·h).",
+    "statements": [
+      {
+        "text": "a) Bậc phản ứng đối với H<sub>2</sub> là 2.",
+        "answer": false
+      },
+      {
+        "text": "b) Bậc tổng cộng của phản ứng trên là 3.",
+        "answer": true
+      },
+      {
+        "text": "c) Hằng số tốc độ của phản ứng trên là 9·10<sup>–3</sup> M<sup>–2</sup>·s<sup>–1</sup>.",
+        "answer": false
+      },
+      {
+        "text": "d) Khi tăng nồng độ NO lên 3 lần (giữ nguyên [H<sub>2</sub>]), tốc độ phản ứng tăng lên 9 lần.",
+        "answer": true
+      }
+    ],
+    "explanation": "TN1→2: [NO] ×2 ⇒ v ×4 (bậc 2 với NO). TN2→3: [H<sub>2</sub>] ×2 ⇒ v ×2 (bậc 1 với H<sub>2</sub>). Tổng bậc = 3. k = 2,835·10<sup>–3</sup>/(0,30<sup>2</sup>×0,35) = 0,09 M<sup>–2</sup>·h<sup>–1</sup> = 2,5·10<sup>–5</sup> M<sup>–2</sup>·s<sup>–1</sup>. Do đó a, c Sai; b, d Đúng."
+  },
+  {
+    "id": "h10_td_083",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Quy tắc Van't Hoff",
+    "level": "VD",
+    "question": "Cho 10 g đá vôi (viên) vào cốc đựng 100 g dung dịch HCl loãng đặt trên cân điện tử và đọc khối lượng cốc ban đầu và sau 1 phút:<br>TN1 (25 °C): ban đầu 235,40 g; sau 1 phút còn 235,13 g.<br>TN2 (35 °C): ban đầu 235,78 g; sau 1 phút còn 235,21 g.",
+    "statements": [
+      {
+        "text": "a) Tốc độ phản ứng tại 25 °C là 0,57 g/min.",
+        "answer": false
+      },
+      {
+        "text": "b) Hệ số nhiệt độ Van't Hoff của phản ứng là 2,11.",
+        "answer": true
+      },
+      {
+        "text": "c) Nếu thực hiện phản ứng tại 45 °C thì tốc độ phản ứng là 1,5 g/min.",
+        "answer": false
+      },
+      {
+        "text": "d) Nếu ban đầu cốc nặng 235,40 g và thực hiện ở 45 °C thì sau 1 phút khối lượng cốc là 236,40 g.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (v<sub>25</sub> = 235,40 – 235,13 = 0,27 g/min; 0,57 là ở 35 °C); b) Đúng (γ = 0,57/0,27 ≈ 2,11); c) Sai (v<sub>45</sub> = 0,57 × 2,11 ≈ 1,20 g/min); d) Sai (khí bay ra nên khối lượng giảm còn ~234,2 g)."
+  },
+  {
+    "id": "h10_td_084",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Quy tắc Van't Hoff",
+    "level": "VD",
+    "question": "Phản ứng phân hủy 2NOCl → 2NO + Cl<sub>2</sub> có tốc độ ở 70 °C là 2,0·10<sup>–7</sup> mol/(L·s) và ở 80 °C là 4,5·10<sup>–7</sup> mol/(L·s).",
+    "statements": [
+      {
+        "text": "a) Khi tăng nhiệt độ từ 70 °C lên 80 °C, tốc độ phản ứng tăng.",
+        "answer": true
+      },
+      {
+        "text": "b) Hệ số nhiệt độ của phản ứng trên là 2,0.",
+        "answer": false
+      },
+      {
+        "text": "c) Tại 60 °C, tốc độ của phản ứng là 8,89·10<sup>–8</sup> mol/(L·s).",
+        "answer": true
+      },
+      {
+        "text": "d) Tốc độ phản ứng tại 70 °C gấp khoảng 5 lần tốc độ phản ứng tại 50 °C.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng; b) Sai (γ = 4,5/2,0 = 2,25); c) Đúng (v<sub>60</sub> = 2,0·10<sup>–7</sup> / 2,25 = 8,89·10<sup>–8</sup>); d) Đúng (v<sub>70</sub>/v<sub>50</sub> = 2,25<sup>2</sup> = 5,06 ≈ 5)."
+  },
+  {
+    "id": "h10_td_085",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Quy tắc Van't Hoff",
+    "level": "VD",
+    "question": "Ở vùng đồng bằng nước sôi ở 100 °C, trên đỉnh Fansipan nước sôi ở 90 °C. Luộc chín một miếng thịt ở vùng đồng bằng mất 3,2 phút, trên đỉnh Fansipan mất 3,8 phút.",
+    "statements": [
+      {
+        "text": "a) Luộc chín thức ăn trên đỉnh núi Fansipan xảy ra chậm hơn so với ở vùng đồng bằng.",
+        "answer": true
+      },
+      {
+        "text": "b) Tốc độ phản ứng tỉ lệ thuận với thời gian phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "c) Hệ số nhiệt độ của phản ứng làm chín miếng thịt trên là 1,1875.",
+        "answer": true
+      },
+      {
+        "text": "d) Khi luộc miếng thịt ở nơi nước sôi ở 80 °C thì mất thời gian là 4,4 phút.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng; b) Sai (tốc độ tỉ lệ nghịch với thời gian); c) Đúng (γ = t<sub>90</sub>/t<sub>100</sub> = 3,8/3,2 = 1,1875); d) Sai (t<sub>80</sub> = 3,8 × 1,1875 ≈ 4,51 phút)."
+  },
+  {
+    "id": "h10_td_086",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "NB",
+    "question": "Hai bạn thực hiện thí nghiệm phân hủy hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) có thêm bột manganese dioxide (MnO<sub>2</sub>) và thấy sủi bọt khí rất mạnh.",
+    "statements": [
+      {
+        "text": "a) Manganese dioxide đóng vai trò là chất xúc tác trong phản ứng phân hủy hydrogen peroxide.",
+        "answer": true
+      },
+      {
+        "text": "b) Chất khí thoát ra trong thí nghiệm trên là hydrogen.",
+        "answer": false
+      },
+      {
+        "text": "c) Sau khi phản ứng kết thúc, khối lượng của manganese dioxide giảm còn một nửa.",
+        "answer": false
+      },
+      {
+        "text": "d) Có thể thu hồi manganese dioxide sau khi phản ứng kết thúc bằng phương pháp lọc.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, d) Đúng (MnO<sub>2</sub> là chất rắn không tan); b) Sai (khí thoát ra là O<sub>2</sub>); c) Sai (khối lượng xúc tác không đổi)."
+  },
+  {
+    "id": "h10_td_087",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "TH",
+    "question": "Năng lượng hoạt hóa E<sub>a</sub> (kJ·mol<sup>–1</sup>) của phản ứng phân hủy 2N<sub>2</sub>O(g) → 2N<sub>2</sub>(g) + O<sub>2</sub>(g): Không xúc tác: 245; Au: 121; Fe: 116; Pt: 136.",
+    "statements": [
+      {
+        "text": "a) Khi có mặt chất xúc tác, tốc độ phản ứng xảy ra nhanh hơn.",
+        "answer": true
+      },
+      {
+        "text": "b) Sử dụng iron (Fe) làm chất xúc tác sẽ cho hiệu quả cao nhất trong các kim loại trên.",
+        "answer": true
+      },
+      {
+        "text": "c) Sự có mặt của chất xúc tác làm tăng năng lượng hoạt hóa của phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "d) Trong quá trình phản ứng, các kim loại Au, Fe, Pt không bị tiêu hao.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, d) Đúng; b) Đúng (Fe cho E<sub>a</sub> = 116 kJ/mol thấp nhất); c) Sai (chất xúc tác làm giảm năng lượng hoạt hóa)."
+  },
+  {
+    "id": "h10_td_088",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Thí nghiệm tốc độ phản ứng",
+    "level": "TH",
+    "question": "Hai nhóm học sinh làm thí nghiệm Zn với HCl:<br>– Nhóm 1: 1 g Zn miếng + 200 mL dung dịch HCl 2 M.<br>– Nhóm 2: 1 g Zn bột + 300 mL dung dịch HCl 2 M.",
+    "statements": [
+      {
+        "text": "a) Tốc độ thoát khí ở cốc của nhóm 2 nhanh hơn so với nhóm 1.",
+        "answer": true
+      },
+      {
+        "text": "b) Nhóm 2 sử dụng nhiều thể tích acid hơn nên tốc độ phản ứng xảy ra nhanh hơn.",
+        "answer": false
+      },
+      {
+        "text": "c) Có thể sử dụng thí nghiệm trên để chứng minh ảnh hưởng của diện tích bề mặt tiếp xúc tới tốc độ phản ứng.",
+        "answer": true
+      },
+      {
+        "text": "d) Khi phản ứng xảy ra, quan sát được hiện tượng sủi bọt khí không màu.",
+        "answer": true
+      }
+    ],
+    "explanation": "a, c, d) Đúng (cùng nồng độ HCl 2 M, lượng HCl đều dư, khác biệt tốc độ do Zn bột có diện tích bề mặt lớn hơn Zn miếng); b) Sai (thể tích dung dịch không làm tăng tốc độ)."
+  },
+  {
+    "id": "h10_td_089",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "TH",
+    "question": "Thêm 0,5 g bột CuO xúc tác vào 100 mL dung dịch H<sub>2</sub>O<sub>2</sub> (2H<sub>2</sub>O<sub>2</sub> → O<sub>2</sub> + 2H<sub>2</sub>O). Thể tích O<sub>2</sub> thoát ra theo thời gian: t = 0; 10; 20; 30; 40; 50; 60; 70; 80 (phút) ứng với V<sub>O2</sub> = 0; 17; 30; 40; 48; 54; 57; 58; 58 (mL).",
+    "statements": [
+      {
+        "text": "a) Thể tích khí tăng dần theo thời gian cho thấy tốc độ phản ứng tăng dần theo thời gian.",
+        "answer": false
+      },
+      {
+        "text": "b) Tại thời điểm 80 phút sau khi bắt đầu phản ứng, trong bình vẫn còn H<sub>2</sub>O<sub>2</sub> chưa phân hủy.",
+        "answer": false
+      },
+      {
+        "text": "c) Sau khi phản ứng kết thúc, khối lượng CuO vẫn là 0,5 gam.",
+        "answer": true
+      },
+      {
+        "text": "d) Lặp lại thí nghiệm và sử dụng 1,0 gam CuO thì tổng thể tích khí O<sub>2</sub> thu được gấp đôi.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (tốc độ giảm dần); b) Sai (từ 70–80 phút V<sub>O2</sub> không đổi ⇒ H<sub>2</sub>O<sub>2</sub> đã phân hủy hết); c) Đúng; d) Sai (xúc tác không làm thay đổi tổng lượng sản phẩm)."
+  },
+  {
+    "id": "h10_td_090",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Theo dõi thể tích khí H<sub>2</sub> thoát ra khi cho Zn tác dụng với dung dịch HCl: t = 0; 10; 20; 30; 40 (giây) ứng với V<sub>H2</sub> = 0; 20; 40; 58; 72 (cm<sup>3</sup>).",
+    "statements": [
+      {
+        "text": "a) Tốc độ trung bình của khí thoát ra trong 40 giây đầu là 2,8 cm<sup>3</sup>/s.",
+        "answer": false
+      },
+      {
+        "text": "b) Để tăng tốc độ phản ứng, có thể thay Zn dạng viên bằng Zn dạng bột.",
+        "answer": true
+      },
+      {
+        "text": "c) Khi tăng nồng độ dung dịch acid, thấy tốc độ khí thoát ra chậm hơn.",
+        "answer": false
+      },
+      {
+        "text": "d) Để tăng tốc độ phản ứng có thể áp dụng một trong các cách: tăng áp suất, pha loãng acid HCl, hoặc đun nóng nhẹ dung dịch acid HCl.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (72/40 = 1,8 cm<sup>3</sup>/s); b) Đúng; c) Sai (tăng nồng độ làm khí thoát nhanh hơn); d) Sai (pha loãng làm giảm tốc độ, áp suất không ảnh hưởng đến chất rắn/dung dịch)."
+  },
+  {
+    "id": "h10_td_091",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ứng dụng thực tế tốc độ phản ứng",
+    "level": "TH",
+    "question": "Xét tính đúng, sai của các phát biểu sau về tốc độ phản ứng trong đời sống:",
+    "statements": [
+      {
+        "text": "a) Khi đốt củi, nếu thêm một ít dầu hỏa lửa sẽ cháy to hơn; như vậy dầu hỏa đóng vai trò chất xúc tác cho quá trình này.",
+        "answer": false
+      },
+      {
+        "text": "b) Để thực phẩm tươi lâu, người ta bảo quản lạnh vì ở nhiệt độ thấp quá trình phân hủy các chất diễn ra chậm hơn.",
+        "answer": true
+      },
+      {
+        "text": "c) Khi làm sữa chua, lúc đầu pha sữa trong nước ấm và thêm men để tăng tốc độ lên men, sau đó làm lạnh để kìm hãm quá trình này.",
+        "answer": true
+      },
+      {
+        "text": "d) Tùy theo phản ứng mà có thể dùng một, một số hoặc tất cả các yếu tố để tăng tốc độ phản ứng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (dầu hỏa bị đốt cháy tiêu hao hết nên là chất mồi lửa/nhiên liệu, không phải chất xúc tác); b, c, d) Đúng."
+  },
+  {
+    "id": "h10_td_092",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Trong chương trình Hóa học phổ thông, có mấy yếu tố chính ảnh hưởng đến tốc độ phản ứng hóa học?",
+    "answer": "5",
+    "explanation": "Có 5 yếu tố chính: nồng độ, nhiệt độ, áp suất (với chất khí), diện tích bề mặt tiếp xúc (với chất rắn) và chất xúc tác."
+  },
+  {
+    "id": "h10_td_093",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Khái niệm tốc độ phản ứng",
+    "level": "NB",
+    "question": "Sắp xếp tốc độ các phản ứng sau theo chiều tăng dần (ghi dãy số liên tiếp, ví dụ 123): (1) phản ứng than cháy trong không khí, (2) phản ứng gỉ sắt, (3) phản ứng nổ của khí bình gas.",
+    "answer": "213",
+    "explanation": "Gỉ sắt xảy ra rất chậm (2) < than cháy trung bình (1) < nổ khí gas tức thời (3) → 213."
+  },
+  {
+    "id": "h10_td_094",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Đồ thị tốc độ phản ứng",
+    "level": "TH",
+    "question": "Thực hiện phản ứng: 2ICl + H<sub>2</sub> → I<sub>2</sub> + 2HCl với nồng độ đầu của ICl và H<sub>2</sub> lấy đúng theo tỉ lệ hợp thức (2 M và 1 M). Dựa vào đồ thị dưới đây, đường cong biểu diễn sự thay đổi nồng độ của ICl là đường cong số mấy?",
+    "answer": "3",
+    "explanation": "ICl là chất tham gia nên nồng độ giảm dần theo thời gian và bắt đầu từ 2 M (gấp đôi H<sub>2</sub>) → đường cong số 3.",
+    "image": "images/hoa10/h10_td_sa03.webp"
+  },
+  {
+    "id": "h10_td_095",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của nồng độ",
+    "level": "TH",
+    "question": "Cho các phản ứng hóa học sau:<br>(1) CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>(l) + H<sub>2</sub>O(l) → CH<sub>3</sub>COOH(l) + C<sub>2</sub>H<sub>5</sub>OH(l)<br>(2) Zn(s) + H<sub>2</sub>SO<sub>4</sub>(aq) → ZnSO<sub>4</sub>(aq) + H<sub>2</sub>(g)<br>(3) 5H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>(aq) + 2KMnO<sub>4</sub>(aq) + 3H<sub>2</sub>SO<sub>4</sub>(aq) → 10CO<sub>2</sub>(g) + 2MnSO<sub>4</sub>(aq) + K<sub>2</sub>SO<sub>4</sub>(aq) + 8H<sub>2</sub>O(l)<br>Liệt kê theo số thứ tự tăng dần các trường hợp giảm tốc độ phản ứng khi thêm nước vào bình phản ứng.",
+    "answer": "23",
+    "explanation": "Thêm nước làm loãng nồng độ các chất tan trong dung dịch ở phản ứng (2) và (3) nên làm giảm tốc độ → 23. (Ở (1), H<sub>2</sub>O là chất tham gia)."
+  },
+  {
+    "id": "h10_td_096",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của áp suất",
+    "level": "TH",
+    "question": "Cho các phản ứng hóa học sau:<br>(a) Fe<sub>3</sub>O<sub>4</sub>(s) + 4CO(g) → 3Fe(s) + 4CO<sub>2</sub>(g)<br>(b) 2NO<sub>2</sub>(g) → N<sub>2</sub>O<sub>4</sub>(g)<br>(c) H<sub>2</sub>(g) + Cl<sub>2</sub>(g) → 2HCl(g)<br>(d) CaO(s) + SiO<sub>2</sub>(s) → CaSiO<sub>3</sub>(s)<br>(e) CaO(s) + CO<sub>2</sub>(g) → CaCO<sub>3</sub>(s)<br>(g) 2KI(aq) + H<sub>2</sub>O<sub>2</sub>(aq) → I<sub>2</sub>(s) + 2KOH(aq)<br>Có bao nhiêu phản ứng thay đổi tốc độ khi áp suất thay đổi?",
+    "answer": "4",
+    "explanation": "Các phản ứng có chất khí tham gia là (a), (b), (c), (e) → 4 phản ứng."
+  },
+  {
+    "id": "h10_td_097",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "NB",
+    "question": "Xét phản ứng: 4NH<sub>3</sub>(g) + 5O<sub>2</sub>(g) → 4NO(g) + 6H<sub>2</sub>O(g). Có các biện pháp: (1) Tăng áp suất; (2) Giảm nồng độ các chất tham gia; (3) Tăng nhiệt độ; (4) Sử dụng chất xúc tác Pt. Liệt kê các biện pháp làm tăng tốc độ phản ứng theo thứ tự tăng dần.",
+    "answer": "134",
+    "explanation": "Tăng áp suất (1), tăng nhiệt độ (3) và dùng xúc tác Pt (4) đều làm tăng tốc độ phản ứng → 134."
+  },
+  {
+    "id": "h10_td_098",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ứng dụng thực tế tốc độ phản ứng",
+    "level": "TH",
+    "question": "Để ngăn ngừa và hạn chế nổ bụi trong các nhà xưởng (như xưởng nghiền bột mì, than), có thể áp dụng các biện pháp nào sau đây?<br>(1) Giảm nồng độ bụi.<br>(2) Kiểm soát nguồn nhiệt trong khu vực sản xuất (hệ thống điện, ổ cắm...).<br>(3) Đóng kín các cửa công xưởng để giảm lượng không khí lưu thông.<br>(4) Giữ cho nhà xưởng luôn thông thoáng.<br>Liệt kê đáp án đúng theo thứ tự tăng dần.",
+    "answer": "124",
+    "explanation": "Cần giảm nồng độ bụi (1), kiểm soát nguồn nhiệt (2) và giữ thông thoáng tránh không gian kín (4). Đóng kín cửa (3) làm tăng nguy cơ nổ bụi → 124."
+  },
+  {
+    "id": "h10_td_099",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Ảnh hưởng của nhiệt độ",
+    "level": "NB",
+    "question": "Khi nghiên cứu ảnh hưởng của nhiệt độ tới tốc độ phản ứng giữa Mg(s) và HCl(aq), xét các mô tả:<br>(1) Khi đun nóng, bọt khí thoát ra nhanh hơn so với không đun nóng.<br>(2) Khi đun nóng, bọt khí thoát ra chậm hơn so với không đun nóng.<br>(3) Khi đun nóng, dây Mg tan nhanh hơn so với không đun nóng.<br>(4) Khi đun nóng, dây Mg tan chậm hơn so với không đun nóng.<br>Liệt kê các mô tả đúng theo thứ tự tăng dần.",
+    "answer": "13",
+    "explanation": "Đun nóng làm tăng tốc độ phản ứng nên bọt khí thoát nhanh hơn (1) và dây Mg tan nhanh hơn (3) → 13."
+  },
+  {
+    "id": "h10_td_100",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "TH",
+    "question": "Cho các quá trình sau:<br>(a) Nung đá vôi ở nhiệt độ cao để sản xuất vôi sống.<br>(b) Nghiền nguyên liệu trước khi đưa vào lò nung xi măng.<br>(c) Rắc men vào tinh bột đã nấu chín để ủ rượu.<br>(d) Tạo những lỗ rỗng trong viên than tổ ong.<br>Có tất cả bao nhiêu yếu tố khác nhau ảnh hưởng đến tốc độ phản ứng đã được vận dụng trong các quá trình trên?",
+    "answer": "3",
+    "explanation": "Có 3 yếu tố: nhiệt độ (a), diện tích bề mặt tiếp xúc (b, d) và chất xúc tác (c)."
+  },
+  {
+    "id": "h10_td_101",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Các yếu tố ảnh hưởng tốc độ",
+    "level": "TH",
+    "question": "Cho các trường hợp:<br>(a) Dùng quạt thổi thêm không khí vào bếp than củi đang cháy.<br>(b) Dùng V<sub>2</sub>O<sub>5</sub> cho phản ứng oxi hóa SO<sub>2</sub> thành SO<sub>3</sub>.<br>(c) Bột Al phản ứng với HCl nhanh hơn lá Al.<br>(d) Bảo quản thực phẩm trong tủ lạnh.<br>(e) Dùng nồi áp suất để hầm thức ăn.<br>(g) Dùng men làm sữa chua, lên men rượu.<br>Tổng số trường hợp bị ảnh hưởng bởi nhiệt độ và chất xúc tác là bao nhiêu?",
+    "answer": "4",
+    "explanation": "Yếu tố nhiệt độ: (d), (e); yếu tố chất xúc tác: (b), (g) → tổng cộng 4 trường hợp."
+  },
+  {
+    "id": "h10_td_102",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "VD",
+    "question": "Xét phản ứng: 2SO<sub>2</sub>(g) + O<sub>2</sub>(g) → 2SO<sub>3</sub>(g). Tại t = 300 s: [SO<sub>2</sub>] = 0,0270 M; [O<sub>2</sub>] = 0,0500 M; [SO<sub>3</sub>] = 0,0072 M. Tại t = 720 s: [SO<sub>2</sub>] = 0,0194 M; [O<sub>2</sub>] = 0,0462 M; [SO<sub>3</sub>] = 0,0148 M. Tốc độ trung bình của phản ứng trong khoảng thời gian trên là x·10<sup>–6</sup> M/s. Giá trị của x là bao nhiêu? (Làm tròn đến hàng phần trăm).",
+    "answer": "9,05",
+    "explanation": "v<sub>tb</sub> = (0,0500 – 0,0462) / (720 – 300) = 0,0038 / 420 = 9,048·10<sup>–6</sup> M/s ⇒ x ≈ 9,05."
+  },
+  {
+    "id": "h10_td_103",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Phương trình tổng hợp ammonia: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) → 2NH<sub>3</sub>(g). Nếu tốc độ tạo thành NH<sub>3</sub> là 0,345 M/s thì tốc độ tiêu thụ H<sub>2</sub> là bao nhiêu M/s? (Làm tròn đến hàng phần trăm).",
+    "answer": "0,52",
+    "explanation": "v(H<sub>2</sub>) = (3/2) × 0,345 = 0,5175 ≈ 0,52 M/s."
+  },
+  {
+    "id": "h10_td_104",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "NB",
+    "question": "Thả một mảnh magnesium có khối lượng 0,1 g vào dung dịch HCl loãng. Sau 5 giây thấy mảnh magnesium tan hết. Tốc độ trung bình của phản ứng hòa tan magnesium theo đơn vị g/s là bao nhiêu?",
+    "answer": "0,02",
+    "explanation": "v<sub>tb</sub> = 0,1 / 5 = 0,02 g/s."
+  },
+  {
+    "id": "h10_td_105",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Tốc độ trung bình của phản ứng giữa zinc (dạng bột) với dung dịch H<sub>2</sub>SO<sub>4</sub> loãng là 0,005 mol/s. Nếu ban đầu cho 0,4 mol zinc phản ứng thì sau bao nhiêu giây còn lại 0,05 mol zinc?",
+    "answer": "70",
+    "explanation": "Δn<sub>Zn</sub> = 0,4 – 0,05 = 0,35 mol ⇒ Δt = 0,35 / 0,005 = 70 giây."
+  },
+  {
+    "id": "h10_td_106",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "VD",
+    "question": "Xét hai phản ứng xảy ra với cùng lượng Cl<sub>2</sub>:<br>(1) Mg(s) + Cl<sub>2</sub>(g) → MgCl<sub>2</sub>(s)<br>(2) 2Na(s) + Cl<sub>2</sub>(g) → 2NaCl(s)<br>Sau 1 phút, khối lượng MgCl<sub>2</sub> tạo ra là 2 gam. Nếu tốc độ trung bình của phản ứng (2) bằng phản ứng (1) thì khối lượng NaCl thu được sau 1 phút là bao nhiêu gam? (Làm tròn đến hàng phần trăm).",
+    "answer": "2,46",
+    "explanation": "n<sub>MgCl2</sub> = 2/95 mol. Tốc độ hai phản ứng bằng nhau ⇒ n<sub>Cl2</sub> phản ứng như nhau ⇒ n<sub>NaCl</sub> = 2 × (2/95) mol ⇒ m<sub>NaCl</sub> = (4/95) × 58,5 = 2,463 ≈ 2,46 g."
+  },
+  {
+    "id": "h10_td_107",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Tốc độ trung bình",
+    "level": "TH",
+    "question": "Phản ứng phân hủy ozone: 2O<sub>3</sub>(g) → 3O<sub>2</sub>(g) có tốc độ trung bình của sự hình thành O<sub>2</sub> là 1,5·10<sup>–3</sup> M·s<sup>–1</sup>. Tốc độ trung bình của sự phân hủy O<sub>3</sub> bằng bao nhiêu mM/s?",
+    "answer": "1",
+    "explanation": "v(O<sub>3</sub>) = (2/3) × 1,5·10<sup>–3</sup> = 1,0·10<sup>–3</sup> M/s = 1 mM/s."
+  },
+  {
+    "id": "h10_td_108",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Chất xúc tác",
+    "level": "TH",
+    "question": "Enzyme catalase phân hủy H<sub>2</sub>O<sub>2</sub> nhanh gấp 10<sup>7</sup> lần khi không có xúc tác. Giả sử không có xúc tác mất 360 ngày để phân hủy một lượng H<sub>2</sub>O<sub>2</sub> thì khi có enzyme catalase mất bao nhiêu giây? (Làm tròn đến hàng phần trăm).",
+    "answer": "3,11",
+    "explanation": "t = (360 × 24 × 3600) / 10<sup>7</sup> = 31 104 000 / 10<sup>7</sup> = 3,1104 ≈ 3,11 giây."
+  },
+  {
+    "id": "h10_td_109",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "TH",
+    "question": "Phản ứng A + B → 2C có biểu thức tốc độ v = k·[A]·[B]. Trường hợp 1: nồng độ mỗi chất là 0,01 M. Trường hợp 2: nồng độ mỗi chất là 0,04 M. Tốc độ ban đầu ở trường hợp 2 gấp bao nhiêu lần trường hợp 1?",
+    "answer": "16",
+    "explanation": "v<sub>2</sub>/v<sub>1</sub> = (0,04 × 0,04) / (0,01 × 0,01) = 16 lần."
+  },
+  {
+    "id": "h10_td_110",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "VD",
+    "question": "Cho phản ứng đơn giản H<sub>2</sub> + I<sub>2</sub> → 2HI có tốc độ phản ứng v = ½·(ΔC<sub>HI</sub>/Δt) = k·C<sub>H2</sub>·C<sub>I2</sub>. Thực nghiệm ở 20 giây đầu: khi C<sub>H2</sub> = 0,10 M và C<sub>I2</sub> = 0,20 M thì tốc độ tạo thành HI (ΔC<sub>HI</sub>/Δt) là 5,00 M·s<sup>–1</sup>. Hằng số tốc độ phản ứng k có giá trị bằng bao nhiêu?",
+    "answer": "125",
+    "explanation": "v = ½ × 5,00 = 2,50 M·s<sup>–1</sup> ⇒ k = 2,50 / (0,10 × 0,20) = 125 L/(mol·s)."
+  },
+  {
+    "id": "h10_td_111",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Định luật tác dụng khối lượng",
+    "level": "VD",
+    "question": "Xét phản ứng 2ClO<sub>2</sub> + 2NaOH → NaClO<sub>3</sub> + NaClO<sub>2</sub> + H<sub>2</sub>O có v = k·C<sub>ClO2</sub><sup>x</sup>·C<sub>NaOH</sub><sup>y</sup>. Thực nghiệm:<br>TN1: [ClO<sub>2</sub>] = 0,01 M; [NaOH] = 0,01 M; v = 2·10<sup>–4</sup>.<br>TN2: [ClO<sub>2</sub>] = 0,02 M; [NaOH] = 0,01 M; v = 8·10<sup>–4</sup>.<br>TN3: [ClO<sub>2</sub>] = 0,01 M; [NaOH] = 0,02 M; v = 4·10<sup>–4</sup>.<br>Tổng giá trị (x + y) là bao nhiêu?",
+    "answer": "3",
+    "explanation": "TN1→2: [ClO<sub>2</sub>] ×2 ⇒ v ×4 ⇒ x = 2. TN1→3: [NaOH] ×2 ⇒ v ×2 ⇒ y = 1. Tổng x + y = 3."
+  },
+  {
+    "id": "h10_td_112",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Quy tắc Van't Hoff",
+    "level": "VD",
+    "question": "Khi để ở 30 °C, một quả táo bị hư sau 3 ngày. Khi bảo quản ở 0 °C (trong tủ lạnh), quả táo bị hư sau 24 ngày. Nếu bảo quản ở 20 °C, quả táo bị hư sau bao nhiêu ngày?",
+    "answer": "6",
+    "explanation": "t<sub>0</sub>/t<sub>30</sub> = γ<sup>(30–0)/10</sup> = γ<sup>3</sup> = 24/3 = 8 ⇒ γ = 2. Ở 20 °C: t<sub>20</sub> = t<sub>30</sub> × γ<sup>(30–20)/10</sup> = 3 × 2 = 6 ngày."
+  },
+  {
+    "id": "h10_td_113",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Quy tắc Van't Hoff",
+    "level": "VD",
+    "question": "Để hòa tan hết một tấm Zn trong dung dịch HCl ở 20 °C cần 27 phút, ở 40 °C cần 3 phút. Hỏi để hòa tan hết tấm Zn đó trong dung dịch HCl trên ở 55 °C cần bao nhiêu giây? (Làm tròn đến hàng phần mười).",
+    "answer": "34,6",
+    "explanation": "γ<sup>(40–20)/10</sup> = 27/3 = 9 ⇒ γ = 3. Ở 55 °C: t<sub>55</sub> = 3 / 3<sup>(55–40)/10</sup> = 3 / 3<sup>1,5</sup> = 1/√3 phút = 60/√3 ≈ 34,6 giây."
+  },
+  {
+    "id": "h10_td_114",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Quy tắc Van't Hoff",
+    "level": "VD",
+    "question": "Cho 10 g đá vôi vào cốc đựng 100 g dung dịch HCl đặt trên cân điện tử: ở 25 °C khối lượng cốc giảm từ 235,40 g xuống 235,13 g sau 1 phút; ở 35 °C giảm từ 235,78 g xuống 235,21 g sau 1 phút. Tính hệ số nhiệt độ Van't Hoff (γ) của phản ứng (làm tròn đến hàng phần mười).",
+    "answer": "2,1",
+    "explanation": "v<sub>25</sub> = 235,40 – 235,13 = 0,27 g/phút; v<sub>35</sub> = 235,78 – 235,21 = 0,57 g/phút ⇒ γ = 0,57 / 0,27 = 2,11 ≈ 2,1."
+  },
+  {
+    "id": "h10_td_115",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Tốc độ phản ứng",
+    "topic": "Bài toán chu kì bán hủy",
+    "level": "VD",
+    "question": "Chất độc màu da cam dioxin phân hủy rất chậm trong đất: cứ sau 8 năm thì lượng dioxin giảm đi một nửa. Nếu một mảnh đất chứa 0,128 mg dioxin thì sau bao nhiêu năm lượng dioxin còn lại là 10<sup>–6</sup> g?",
+    "answer": "56",
+    "explanation": "Đổi 0,128 mg = 128·10<sup>–6</sup> g. Tỉ số còn lại: 10<sup>–6</sup> / (128·10<sup>–6</sup>) = 1/128 = (1/2)<sup>7</sup> ⇒ thời gian = 7 × 8 = 56 năm."
+  }
+]

@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "h10_lk_p1_q01",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Khái niệm liên kết hóa học",
+    "level": "NB",
+    "question": "Liên kết hóa học là",
+    "options": [
+      "A. sự kết hợp của các hạt cơ bản hình thành nguyên tử bền vững.",
+      "B. sự kết hợp giữa các nguyên tử tạo thành phân tử hay tinh thể bền vững hơn.",
+      "C. sự kết hợp giữa các phân tử hình thành các chất bền vững.",
+      "D. sự kết hợp của chất tạo thành vật thể bền vững."
+    ],
+    "answer": 1,
+    "explanation": "Liên kết hóa học là sự kết hợp giữa các nguyên tử tạo thành phân tử hay tinh thể bền vững hơn."
+  },
+  {
+    "id": "h10_lk_p1_q02",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Quy tắc octet",
+    "level": "NB",
+    "question": "Để đạt quy tắc octet, nguyên tử của nguyên tố potassium (Z = 19) phải",
+    "options": [
+      "A. nhường đi 2 electron.",
+      "B. nhường đi 1 electron.",
+      "C. nhận thêm 2 electron.",
+      "D. nhận thêm 1 electron."
+    ],
+    "answer": 1,
+    "explanation": "K (Z = 19) có cấu hình [Ar]4s<sup>1</sup>, có 1 electron lớp ngoài cùng nên nhường 1 electron để đạt cấu hình bền của Ar."
+  },
+  {
+    "id": "h10_lk_p1_q03",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Quy tắc octet",
+    "level": "NB",
+    "question": "Nguyên tử oxygen (Z = 8) có xu hướng nhường hay nhận bao nhiêu electron để đạt lớp vỏ thoả mãn quy tắc octet?",
+    "options": [
+      "A. Nhường 6 electron.",
+      "B. Nhận 2 electron.",
+      "C. Nhường 8 electron.",
+      "D. Nhận 6 electron."
+    ],
+    "answer": 1,
+    "explanation": "O (Z = 8) có cấu hình 1s<sup>2</sup>2s<sup>2</sup>2p<sup>4</sup> (6 electron lớp ngoài cùng) nên nhận thêm 2 electron để đạt 8 electron (octet)."
+  },
+  {
+    "id": "h10_lk_p1_q04",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Ngoại lệ quy tắc octet",
+    "level": "TH",
+    "question": "Quy tắc octet không đúng với trường hợp phân tử chất nào sau đây?",
+    "options": [
+      "A. H<sub>2</sub>S.",
+      "B. PCl<sub>5</sub>.",
+      "C. SiO<sub>2</sub>.",
+      "D. Br<sub>2</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Trong PCl<sub>5</sub>, nguyên tử P tạo 5 liên kết đơn nên có 10 electron ở lớp vỏ hóa trị (mở rộng octet), không tuân theo quy tắc octet."
+  },
+  {
+    "id": "h10_lk_p1_q05",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Ngoại lệ quy tắc octet",
+    "level": "TH",
+    "question": "Phân tử nào sau đây không tuân theo quy tắc octet?",
+    "options": [
+      "A. NH<sub>3</sub>.",
+      "B. SF<sub>6</sub>.",
+      "C. CO<sub>2</sub>.",
+      "D. H<sub>2</sub>O."
+    ],
+    "answer": 1,
+    "explanation": "Trong SF<sub>6</sub>, nguyên tử S tạo 6 liên kết đơn nên có 12 electron ở lớp vỏ hóa trị, vượt quá quy tắc octet."
+  },
+  {
+    "id": "h10_lk_p1_q06",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Quy tắc octet – Hợp chất ion",
+    "level": "TH",
+    "question": "Potassium iodide (KI) được sử dụng như một loại thuốc long đờm, giúp làm lỏng và phá vỡ chất nhầy trong đường thở, thường dùng cho các bệnh nhân hen suyễn, viêm phế quản mãn tính. Trong trường hợp bị nhiễm phóng xạ, KI còn giúp ngăn tuyến giáp hấp thụ iodide phóng xạ, bảo vệ và làm giảm nguy cơ ung thu tuyến giáp. Trong phân tử KI, các nguyên tử K và I đều đã đạt được cơ cấu bền của khí hiếm gần nhất. Đó lần lượt là những khí hiếm nào?",
+    "options": [
+      "A. Neon và argon.",
+      "B. Argon và xenon.",
+      "C. Helium và radon.",
+      "D. Argon và krypton."
+    ],
+    "answer": 1,
+    "explanation": "K (Z = 19) nhường 1e tạo K<sup>+</sup> (18e, giống <strong>Argon</strong>); I (Z = 53) nhận 1e tạo I<sup>–</sup> (54e, giống <strong>Xenon</strong>)."
+  },
+  {
+    "id": "h10_lk_p1_q07",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Cấu tạo ion đa nguyên tử",
+    "level": "TH",
+    "question": "Số electron và số proton trong ion NH<sub>4</sub><sup>+</sup> là",
+    "options": [
+      "A. 11 electron và 11 proton.",
+      "B. 10 electron và 11 proton.",
+      "C. 11 electron và 10 proton.",
+      "D. 11 electron và 12 proton."
+    ],
+    "answer": 1,
+    "explanation": "Trong NH<sub>4</sub><sup>+</sup>: số proton = 7 + 4·1 = 11; số electron = 11 – 1 = 10."
+  },
+  {
+    "id": "h10_lk_p1_q08",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Công thức hợp chất ion",
+    "level": "TH",
+    "question": "Cặp nguyên tử nào sau đây <strong>không</strong> tạo ra hợp chất dạng X<sup>+</sup><sub>2</sub>Y<sup>2–</sup> hoặc X<sup>2+</sup>Y<sup>–</sup><sub>2</sub>?",
+    "options": [
+      "A. Na và O.",
+      "B. K và S.",
+      "C. Ca và O.",
+      "D. Ca và Cl."
+    ],
+    "answer": 2,
+    "explanation": "Na<sub>2</sub>O, K<sub>2</sub>S (dạng X<sup>+</sup><sub>2</sub>Y<sup>2–</sup>) và CaCl<sub>2</sub> (dạng X<sup>2+</sup>Y<sup>–</sup><sub>2</sub>) đều có tỉ lệ 2:1 hoặc 1:2; riêng Ca và O tạo CaO (Ca<sup>2+</sup>O<sup>2–</sup>, tỉ lệ 1:1)."
+  },
+  {
+    "id": "h10_lk_p1_q09",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Sự hình thành liên kết ion",
+    "level": "NB",
+    "question": "Liên kết hóa học trong NaCl được hình thành là do",
+    "options": [
+      "A. hai hạt nhân nguyên tử hút electron rất mạnh.",
+      "B. mỗi nguyên tử Na và Cl góp chung 1 electron.",
+      "C. mỗi nguyên tử đó nhường hoặc thu electron để trở thành các ion trái dấu hút nhau.",
+      "D. Na → Na<sup>+</sup> + e; Cl + e → Cl<sup>–</sup>; Na<sup>+</sup> + Cl<sup>–</sup> → NaCl."
+    ],
+    "answer": 2,
+    "explanation": "Liên kết ion trong NaCl hình thành do nguyên tử Na nhường 1e tạo Na<sup>+</sup> và Cl nhận 1e tạo Cl<sup>–</sup>, sau đó hai ion trái dấu hút nhau bằng lực hút tĩnh điện."
+  },
+  {
+    "id": "h10_lk_p1_q10",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Nhận diện hợp chất ion",
+    "level": "NB",
+    "question": "Chất nào sau đây là hợp chất ion?",
+    "options": [
+      "A. SO<sub>2</sub>.",
+      "B. CO<sub>2</sub>.",
+      "C. K<sub>2</sub>O.",
+      "D. HCl."
+    ],
+    "answer": 2,
+    "explanation": "K<sub>2</sub>O tạo thành giữa kim loại điển hình (K) và phi kim điển hình (O) nên là hợp chất ion; các chất còn lại là hợp chất cộng hóa trị."
+  },
+  {
+    "id": "h10_lk_p1_q11",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Hiệu độ âm điện & tính ion",
+    "level": "TH",
+    "question": "Cho các phân tử sau: HCl, NaCl, CaCl<sub>2</sub> và AlCl<sub>3</sub>. Phân tử có liên kết mang nhiều tính chất ion nhất là",
+    "options": [
+      "A. HCl.",
+      "B. NaCl.",
+      "C. CaCl<sub>2</sub>.",
+      "D. AlCl<sub>3</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Hiệu độ âm điện Δχ lớn nhất thuộc về NaCl (3,16 – 0,93 = 2,23 > 1,7), nên liên kết trong NaCl mang nhiều tính chất ion nhất."
+  },
+  {
+    "id": "h10_lk_p1_q12",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Nhận diện hợp chất ion",
+    "level": "NB",
+    "question": "Dãy gồm các phân tử đều có liên kết ion là",
+    "options": [
+      "A. Cl<sub>2</sub>, Br<sub>2</sub>, I<sub>2</sub>, HCl.",
+      "B. HCl, H<sub>2</sub>S, NaCl, N<sub>2</sub>O.",
+      "C. Na<sub>2</sub>O, KCl, BaCl<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub>.",
+      "D. MgO, H<sub>2</sub>SO<sub>4</sub>, H<sub>3</sub>PO<sub>4</sub>, HCl."
+    ],
+    "answer": 2,
+    "explanation": "Na<sub>2</sub>O, KCl, BaCl<sub>2</sub>, Al<sub>2</sub>O<sub>3</sub> đều tạo bởi kim loại và phi kim điển hình (chứa liên kết ion)."
+  },
+  {
+    "id": "h10_lk_p1_q13",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Tinh thể ion NaCl",
+    "level": "NB",
+    "question": "Cho mô hình tinh thể NaCl như hình dưới: Số ion chloride (Cl<sup>–</sup>) bao quanh gần nhất với ion sodium (Na<sup>+</sup>) là",
+    "image": "images/hoa10/h10_lk_q15.webp",
+    "options": [
+      "A. 3.",
+      "B. 5.",
+      "C. 6.",
+      "D. 4."
+    ],
+    "answer": 2,
+    "explanation": "Trong mạng tinh thể lập phương tâm diện của NaCl, mỗi ion Na<sup>+</sup> được bao quanh gần nhất bởi <strong>6</strong> ion Cl<sup>–</sup> (và ngược lại)."
+  },
+  {
+    "id": "h10_lk_p1_q14",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Hợp chất ion Al2O3",
+    "level": "NB",
+    "question": "Hợp chất tạo nên bởi ion Al<sup>3+</sup> và O<sup>2–</sup> là hợp chất (a) cộng hóa trị. (b) ion. (c) có công thức Al<sub>2</sub>O<sub>3</sub>. (d) có công thức Al<sub>3</sub>O<sub>2</sub>. Số nhận định đúng là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": 1,
+    "explanation": "Các nhận định đúng là (b) hợp chất ion và (c) có công thức Al<sub>2</sub>O<sub>3</sub> → 2 nhận định đúng."
+  },
+  {
+    "id": "h10_lk_p1_q15",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Liên kết cộng hóa trị phân cực",
+    "level": "TH",
+    "question": "Hợp chất nào sau đây có liên kết cộng hóa trị phân cực?",
+    "options": [
+      "A. H<sub>2</sub>.",
+      "B. CHCl<sub>3</sub>.",
+      "C. CH<sub>4</sub>.",
+      "D. N<sub>2</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Trong CHCl<sub>3</sub>, liên kết C–Cl có Δχ = 3,16 – 2,55 = 0,61 (0,4 ≤ Δχ < 1,7) là liên kết cộng hóa trị phân cực. (H<sub>2</sub>, N<sub>2</sub> không cực; CH<sub>4</sub> có Δχ<sub>C–H</sub> = 0,35 < 0,4)."
+  },
+  {
+    "id": "h10_lk_p1_q16",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Phân loại liên kết cộng hóa trị",
+    "level": "TH",
+    "question": "Chất vừa có liên kết cộng hóa trị phân cực, vừa có liên kết cộng hóa trị không cực là",
+    "options": [
+      "A. HCl.",
+      "B. H<sub>2</sub>O.",
+      "C. NH<sub>3</sub>.",
+      "D. C<sub>2</sub>F<sub>6</sub>."
+    ],
+    "answer": 3,
+    "explanation": "Phân tử C<sub>2</sub>F<sub>6</sub> (F<sub>3</sub>C–CF<sub>3</sub>) vừa có liên kết C–C không phân cực, vừa có các liên kết C–F phân cực."
+  },
+  {
+    "id": "h10_lk_p1_q17",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Hợp chất chứa cả liên kết ion và CHT",
+    "level": "TH",
+    "question": "Hợp chất nào sau chứa cả liên kết cộng hóa trị và liên kết ion?",
+    "options": [
+      "A. CH<sub>3</sub>OH.",
+      "B. CH<sub>4</sub>.",
+      "C. Na<sub>2</sub>O.",
+      "D. KOH."
+    ],
+    "answer": 3,
+    "explanation": "KOH gồm liên kết ion giữa K<sup>+</sup> và OH<sup>–</sup>, đồng thời có liên kết cộng hóa trị phân cực O–H trong nhóm OH<sup>–</sup>."
+  },
+  {
+    "id": "h10_lk_p1_q18",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Nhận diện hợp chất cộng hóa trị",
+    "level": "NB",
+    "question": "Dãy nào sau đây gồm các chất chỉ có liên kết cộng hóa trị?",
+    "options": [
+      "A. BaCl<sub>2</sub>, NaCl, NO<sub>2</sub>.",
+      "B. SO<sub>2</sub>, CO<sub>2</sub>, Na<sub>2</sub>O.",
+      "C. SO<sub>3</sub>, H<sub>2</sub>S, H<sub>2</sub>O.",
+      "D. CaCl<sub>2</sub>, F<sub>2</sub>O, HCl."
+    ],
+    "answer": 2,
+    "explanation": "SO<sub>3</sub>, H<sub>2</sub>S, H<sub>2</sub>O đều tạo bởi các nguyên tố phi kim nên chỉ chứa liên kết cộng hóa trị."
+  },
+  {
+    "id": "h10_lk_p1_q19",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Xác định công thức và loại liên kết",
+    "level": "TH",
+    "question": "Cho hai nguyên tố X (Z = 20) và Y (Z = 17). Công thức hợp chất tạo thành từ hai nguyên tố X, Y và liên kết trong phân tử là",
+    "options": [
+      "A. XY; liên kết cộng hóa trị.",
+      "B. X<sub>2</sub>Y<sub>3</sub>; liên kết cộng hóa trị.",
+      "C. X<sub>2</sub>Y; liên kết ion.",
+      "D. XY<sub>2</sub>; liên kết ion."
+    ],
+    "answer": 3,
+    "explanation": "X (Z = 20) là Ca (kim loại nhóm IIA, tạo Ca<sup>2+</sup>); Y (Z = 17) là Cl (phi kim nhóm VIIA, tạo Cl<sup>–</sup>) ⇒ công thức XY<sub>2</sub> (CaCl<sub>2</sub>), liên kết ion."
+  },
+  {
+    "id": "h10_lk_p1_q20",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Sự xen phủ orbital",
+    "level": "TH",
+    "question": "Liên kết trong phân tử nào sau đây được hình thành nhờ sự xen phủ orbital p – p?",
+    "options": [
+      "A. H<sub>2</sub>.",
+      "B. Cl<sub>2</sub>.",
+      "C. NH<sub>3</sub>.",
+      "D. HCl."
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tử Cl có 1 electron độc thân ở orbital 3p, nên phân tử Cl<sub>2</sub> hình thành nhờ sự xen phủ trục p – p."
+  },
+  {
+    "id": "h10_lk_p1_q21",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Orbital tham gia xen phủ của F",
+    "level": "NB",
+    "question": "Khi tham gia hình thành liên kết trong các phân tử HF, F<sub>2</sub>; orbital tham gia xen phủ tạo liên kết của nguyên tử F thuộc về phân lớp nào, có hình dạng gì?",
+    "options": [
+      "A. Phân lớp 2s, hình cầu.",
+      "B. Phân lớp 2s, hình số tám nổi.",
+      "C. Phân lớp 2p, hình số tám nổi.",
+      "D. Phân lớp 2p, hình cánh hoa."
+    ],
+    "answer": 2,
+    "explanation": "F (Z = 9): 1s<sup>2</sup>2s<sup>2</sup>2p<sup>5</sup> có 1 electron độc thân thuộc phân lớp <strong>2p</strong>, có hình dạng số tám nổi."
+  },
+  {
+    "id": "h10_lk_p1_q22",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Sự xen phủ orbital trong N2",
+    "level": "TH",
+    "question": "Các liên kết trong phân tử nitrogen được tạo thành do sự xen phủ của",
+    "options": [
+      "A. các orbital s với nhau.",
+      "B. 2 orbital s và 1 orbital p với nhau.",
+      "C. 1 orbital s và 2 orbital p với nhau.",
+      "D. 3 orbital p giống nhau về hình dạng và kích thước, chỉ khác nhau về sự định hướng trong không gian."
+    ],
+    "answer": 3,
+    "explanation": "Mỗi nguyên tử N (2s<sup>2</sup>2p<sup>3</sup>) có 3 orbital 2p chứa 1e độc thân, xen phủ với nhau tạo 1 liên kết σ (trục) và 2 liên kết π (bên)."
+  },
+  {
+    "id": "h10_lk_p1_q23",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Năng lượng và độ bền liên kết",
+    "level": "NB",
+    "question": "Năng lượng liên kết của các hydrogen halide được liệt kê trong bảng sau: HF (565 kJ/mol), HCl (427 kJ/mol), HBr (363 kJ/mol), HI (295 kJ/mol). Thứ tự chiều tăng dần độ bền liên kết trong các phân tử là",
+    "options": [
+      "A. HI < HBr < HCl < HF.",
+      "B. HF < HCl < HBr < HI.",
+      "C. HI < HBr < HF < HCl.",
+      "D. HF < HCl < HI < HBr."
+    ],
+    "answer": 0,
+    "explanation": "Năng lượng liên kết càng lớn thì liên kết càng bền: 295 (HI) < 363 (HBr) < 427 (HCl) < 565 (HF) ⇒ HI < HBr < HCl < HF."
+  },
+  {
+    "id": "h10_lk_p1_q24",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Độ dài liên kết đơn, đôi, ba",
+    "level": "TH",
+    "question": "Đặt độ dài liên kết N–N, N=N và N≡N lần lượt là <i>l</i><sub>1</sub>, I<sub>2</sub> và <i>l</i><sub>3</sub>. Thứ tự tăng dần độ dài các liên kết là",
+    "options": [
+      "A. <i>l</i><sub>1</sub>, I<sub>2</sub>, <i>l</i><sub>3</sub>.",
+      "B. <i>l</i><sub>1</sub>, <i>l</i><sub>3</sub>, I<sub>2</sub>.",
+      "C. I<sub>2</sub>, <i>l</i><sub>1</sub>, <i>l</i><sub>3</sub>.",
+      "D. <i>l</i><sub>3</sub>, I<sub>2</sub>, <i>l</i><sub>1</sub>."
+    ],
+    "answer": 3,
+    "explanation": "Bậc liên kết càng lớn thì độ dài liên kết càng ngắn: N≡N (<i>l</i><sub>3</sub>) < N=N (<i>l</i><sub>2</sub>) < N–N (<i>l</i><sub>1</sub>)."
+  },
+  {
+    "id": "h10_lk_p1_q25",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Điều kiện tạo liên kết hydrogen",
+    "level": "NB",
+    "question": "Liên kết hydrogen xuất hiện giữa những phân tử cùng loại nào sau đây?",
+    "options": [
+      "A. CH<sub>4</sub>.",
+      "B. NH<sub>3</sub>.",
+      "C. CH<sub>3</sub>–O–CH<sub>3</sub>.",
+      "D. PH<sub>3</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Liên kết hydrogen hình thành giữa các phân tử có nguyên tử H liên kết trực tiếp với nguyên tử có độ âm điện lớn (F, O, N) như NH<sub>3</sub>."
+  },
+  {
+    "id": "h10_lk_p1_q26",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Tương tác van der Waals ở khí hiếm",
+    "level": "NB",
+    "question": "Cho các khí hiếm sau: He, Ne, Ar, Kr, Xe. Khí hiếm có nhiệt độ nóng chảy thấp nhất và cao nhất là",
+    "options": [
+      "A. Xe và He.",
+      "B. Ar và Ne.",
+      "C. He và Xe.",
+      "D. He và Kr."
+    ],
+    "answer": 2,
+    "explanation": "Trong nhóm khí hiếm, phân tử khối tăng dần từ He đến Xe làm tương tác van der Waals tăng dần ⇒ nhiệt độ nóng chảy thấp nhất là He, cao nhất là Xe."
+  },
+  {
+    "id": "h10_lk_p1_q27",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Nhận diện chất có liên kết hydrogen",
+    "level": "TH",
+    "question": "Cho các chất sau: C<sub>2</sub>H<sub>6</sub>, H<sub>2</sub>O, NH<sub>3</sub>, PF<sub>3</sub>, C<sub>2</sub>H<sub>5</sub>OH. Số chất tạo được liên kết hydrogen là",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 4.",
+      "D. 5."
+    ],
+    "answer": 1,
+    "explanation": "Có 3 chất tạo được liên kết hydrogen liên phân tử là H<sub>2</sub>O, NH<sub>3</sub> và C<sub>2</sub>H<sub>5</sub>OH."
+  },
+  {
+    "id": "h10_lk_p1_q28",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Tương tác van der Waals ở halogen",
+    "level": "NB",
+    "question": "Cho các chất sau: F<sub>2</sub>, Cl<sub>2</sub>, Br<sub>2</sub>, I<sub>2</sub>. Chất có nhiệt độ nóng chảy cao nhất là",
+    "options": [
+      "A. F<sub>2</sub>.",
+      "B. Cl<sub>2</sub>.",
+      "C. Br<sub>2</sub>.",
+      "D. I<sub>2</sub>."
+    ],
+    "answer": 3,
+    "explanation": "Từ F<sub>2</sub> đến I<sub>2</sub>, khối lượng phân tử và kích thước tăng dần làm tương tác van der Waals tăng ⇒ I<sub>2</sub> có nhiệt độ nóng chảy cao nhất."
+  },
+  {
+    "id": "h10_lk_p1_q29",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Liên kết hydrogen liên phân tử",
+    "level": "NB",
+    "question": "Hợp chất nào sau đây tạo được liên kết hydrogen liên phân tử?",
+    "options": [
+      "A. H<sub>2</sub>S.",
+      "B. PH<sub>3</sub>.",
+      "C. HI.",
+      "D. CH<sub>3</sub>OH."
+    ],
+    "answer": 3,
+    "explanation": "CH<sub>3</sub>OH có nhóm –OH nên tạo được liên kết hydrogen liên phân tử (H<sub>2</sub>S, PH<sub>3</sub>, HI không tạo được)."
+  },
+  {
+    "id": "h10_lk_p1_q30",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Ảnh hưởng của liên kết hydrogen đến nhiệt độ sôi",
+    "level": "NB",
+    "question": "Vì sao HF có nhiệt độ sôi cao hơn hẳn so với HCl, HBr và HI?",
+    "options": [
+      "A. HF có phân tử khối lớn nhất.",
+      "B. HF có liên kết hydrogen.",
+      "C. HF có tương tác van der Waals lớn nhất.",
+      "D. HF là hợp chất phân cực nhất."
+    ],
+    "answer": 1,
+    "explanation": "Giữa các phân tử HF có liên kết hydrogen liên phân tử bền vững hơn nhiều so với tương tác van der Waals ở HCl, HBr, HI."
+  },
+  {
+    "id": "h10_lk_p1_q31",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Bản chất tương tác van der Waals",
+    "level": "NB",
+    "question": "Trong phân tử, các electron chuyển động không ngừng, khi các electron tập trung về một phía sẽ hình thành nên",
+    "options": [
+      "A. cation.",
+      "B. anion.",
+      "C. một lưỡng cực tạm thời.",
+      "D. một lưỡng cực vĩnh viễn."
+    ],
+    "answer": 2,
+    "explanation": "Khi các electron chuyển động không ngừng và tạm thời tập trung về một phía của phân tử sẽ hình thành một <strong>lưỡng cực tạm thời</strong>."
+  },
+  {
+    "id": "h10_lk_p1_q32",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Trạng thái vật lí & liên kết hydrogen",
+    "level": "TH",
+    "question": "Chất nào trong số các chất sau tồn tại ở thể lỏng trong điều kiện thường?",
+    "options": [
+      "A. CH<sub>3</sub>OH.",
+      "B. CF<sub>4</sub>.",
+      "C. SiH<sub>4</sub>",
+      "D. CO<sub>2</sub>."
+    ],
+    "answer": 0,
+    "explanation": "CH<sub>3</sub>OH có liên kết hydrogen liên phân tử nên ở thể lỏng ở điều kiện thường (nhiệt độ sôi ~65 °C); CF<sub>4</sub>, SiH<sub>4</sub>, CO<sub>2</sub> đều ở thể khí."
+  },
+  {
+    "id": "h10_lk_p1_q33",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Tương tác giữa các nguyên tử khí hiếm",
+    "level": "NB",
+    "question": "Giữa các nguyên từ khí hiếm Ne, có thể hình thành loại liên kết hay tương tác hoá học nào?",
+    "options": [
+      "A. Liên kết ion.",
+      "B. Liên kết hydrogen.",
+      "C. Liên kết cộng hoá trị.",
+      "D. Tương tác van der Waals."
+    ],
+    "answer": 3,
+    "explanation": "Giữa các nguyên tử khí hiếm Ne không tạo liên kết hóa học mà chỉ tồn tại <strong>tương tác van der Waals</strong> yếu."
+  },
+  {
+    "id": "h10_lk_p1_q34",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Tính tan của ethanol trong nước",
+    "level": "NB",
+    "question": "Ethanol tan vô hạn trong nước do",
+    "options": [
+      "A. cả nước và ethanol đều là phân tử phân cực.",
+      "B. nước và ethanol có thể tạo liên kết hydrogen với nhau.",
+      "C. ethanol có thể tạo liên kết hydrogen với các phân tử ethanol khác.",
+      "D. ethanol và nước có tương tác van der Waals mạnh."
+    ],
+    "answer": 1,
+    "explanation": "Ethanol (C<sub>2</sub>H<sub>5</sub>OH) tan vô hạn trong nước chủ yếu do tạo được <strong>liên kết hydrogen</strong> với các phân tử nước."
+  },
+  {
+    "id": "h10_lk_p1_q35",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "So sánh nhiệt độ sôi đồng phân",
+    "level": "TH",
+    "question": "Ethanol (C<sub>2</sub>H<sub>5</sub>OH) và dimethylether (CH<sub>3</sub>–O–CH<sub>3</sub>) có cùng công thức phân tử là C<sub>2</sub>H<sub>6</sub>O. Phát biểu nào sau đây là đúng?",
+    "options": [
+      "A. Ethanol có nhiệt độ sôi cao hơn dimethylether.",
+      "B. Dimethylether có nhiệt độ sôi cao hơn ethanol.",
+      "C. Hai chất có nhiệt độ sôi bằng nhau.",
+      "D. Hai chất có nhiệt độ sôi không xác định."
+    ],
+    "answer": 0,
+    "explanation": "Ethanol tạo được liên kết hydrogen liên phân tử còn dimethyl ether (CH<sub>3</sub>–O–CH<sub>3</sub>) không tạo được ⇒ nhiệt độ sôi của ethanol cao hơn hẳn."
+  },
+  {
+    "id": "h10_lk_p1_q36",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "So sánh độ bền các loại liên kết",
+    "level": "NB",
+    "question": "Thứ tự nào sau đây thể hiện độ mạnh giảm dần của các loại liên kết?",
+    "options": [
+      "A. Liên kết ion > liên kết cộng hoá trị > liên kết hydrogen > tương tác van der Waals.",
+      "B. Liên kết ion > liên kết cộng hoá trị > tương tác van der Waals > liên kết hydrogen.",
+      "C. Liên kết cộng hoá trị > liên kết ion > liên kết hydrogen > tương tác van der Waals.",
+      "D. Tương tác van der Waals > liên kết hydrogen > liên kết cộng hoá trị > liên kết ion."
+    ],
+    "answer": 0,
+    "explanation": "Độ mạnh giảm dần: Liên kết ion > liên kết cộng hóa trị > liên kết hydrogen > tương tác van der Waals."
+  },
+  {
+    "id": "h10_lk_p1_q37",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Điều kiện hình thành liên kết hydrogen",
+    "level": "TH",
+    "question": "Mặc dù chlorine có độ âm điện là 3,16 xếp xỉ với nitrogen là 3,04 nhưng giữa các phân tử HCl không tạo được liên kết hydrogen với nhau, trong khi giữa các phân tử NH<sub>3</sub> tạo được liên kết hydrogen với nhau, nguyên nhân là do",
+    "options": [
+      "A. độ âm điện của chlorine nhỏ hơn nitrogen.",
+      "B. phân tử NH<sub>3</sub> chứa nhiều nguyên tử hydrogen nhỏ hơn phân tử HCl.",
+      "C. tổng số nguyên tử trong phân tử NH<sub>3</sub> nhiều hơn so với phân tử HCl.",
+      "D. kích thước nguyên tử chlorine lớn hơn nguyên tử nitrogen nên mật độ điện tích âm trên chlorine không đủ lớn để hình thành liên kết hydrogen."
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tử Cl có bán kính lớn hơn N nên mật độ điện tích âm trên Cl không đủ lớn để hình thành liên kết hydrogen giữa các phân tử HCl."
+  },
+  {
+    "id": "h10_lk_p1_q38",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Tính tan & phân cực phân tử",
+    "level": "TH",
+    "question": "Nếu giữa phân tử chất tan và dung môi có thể tạo thành liên kết hydrogen hoặc có tương tác van der Waals càng mạnh với nhau thì càng tan tốt vào nhau. Lí do nào sau đây là phù hợp để giải thích dầu hoả (thành phần chính là hydrocarbon) không tan trong nước?",
+    "options": [
+      "A. Cả nước và dầu đều là các phân tử có cực.",
+      "B. Nước là phân tử phân cực và dầu là phân tử không phân cực.",
+      "C. Nước là phân tử không phân cực và dầu là phân tử phân cực.",
+      "D. Cả nước và dầu đều không phân cực."
+    ],
+    "answer": 1,
+    "explanation": "Nước là phân tử phân cực còn dầu hỏa (hydrocarbon) là phân tử không phân cực nên không thể tạo tương tác mạnh với nhau để hòa tan."
+  },
+  {
+    "id": "h10_lk_p1_q39",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Xen phủ orbital tạo liên kết đôi",
+    "level": "TH",
+    "question": "Quá trình hình thành phân tử X<sub>2</sub> có sự xen phủ orbital như sau: X<sub>2</sub> là chất nào sau đây?",
+    "image": "images/hoa10/h10_lk_q47.webp",
+    "options": [
+      "A. N<sub>2</sub>.",
+      "B. Br<sub>2</sub>.",
+      "C. O<sub>2</sub>",
+      "D. H<sub>2</sub>."
+    ],
+    "answer": 2,
+    "explanation": "Hình vẽ biểu diễn sự xen phủ của 2 orbital p (1 xen phủ trục tạo liên kết σ và 1 xen phủ bên tạo liên kết π) → liên kết đôi trong phân tử <strong>O<sub>2</sub></strong>."
+  },
+  {
+    "id": "h10_lk_p1_q40",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Nhiệt độ nóng chảy hợp chất ion",
+    "level": "NB",
+    "question": "Trong số các hợp chất: KCl, CO<sub>2</sub>, CH<sub>4</sub>, H<sub>2</sub>S, hợp chất có nhiệt độ nóng chảy cao nhất là :",
+    "options": [
+      "A. KCl.",
+      "B. H<sub>2</sub>S.",
+      "C. CH<sub>4</sub>.",
+      "D. CO<sub>2</sub>."
+    ],
+    "answer": 0,
+    "explanation": "KCl là hợp chất ion (tinh thể ion bền vững) nên có nhiệt độ nóng chảy cao hơn hẳn các chất phân tử CO<sub>2</sub>, CH<sub>4</sub>, H<sub>2</sub>S."
+  },
+  {
+    "id": "h10_lk_p1_q41",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Xen phủ orbital trong HF",
+    "level": "TH",
+    "question": "Liên kết cộng hoá trị được hình thành do sự xen phủ của các orbital. Cho các hình ảnh biểu diễn sự xen phủ orbital tạo liên kết hoá học sau: Kiểu xen phủ orbital nào xuất hiện trong phân tử HF? Biết: H (Z = 1), F (Z = 9).",
+    "image": "images/hoa10/h10_lk_q49.webp",
+    "options": [
+      "A. (a) và (c).",
+      "B. (b).",
+      "C. (a) và (b).",
+      "D. (a) và (d)."
+    ],
+    "answer": 1,
+    "explanation": "Trong phân tử HF, orbital 1s (hình cầu) của H xen phủ trục với orbital 2p (hình số 8 nổi) của F → kiểu xen phủ <strong>(b)</strong>."
+  },
+  {
+    "id": "h10_lk_p1_q42",
+    "type": "mcq",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Nhận diện xen phủ bên tạo liên kết π",
+    "level": "TH",
+    "question": "Liên kết cộng hóa trị được tạo thành do sự xen phủ các obital nguyên tử. Có một số kiểu xen phủ orbital thường gặp như sau: Sự xen phủ giữa hai orbital trong trường hợp nào tạo thành liên kết π?",
+    "image": "images/hoa10/h10_lk_q50.webp",
+    "options": [
+      "A. (1).",
+      "B. (2).",
+      "C. (3).",
+      "D. (4)."
+    ],
+    "answer": 3,
+    "explanation": "Hình (4) biểu diễn sự xen phủ bên giữa hai orbital p có trục song song và vuông góc với đường nối hai hạt nhân → tạo liên kết <strong>π</strong>."
+  },
+  {
+    "id": "h10_lk_p2_q01",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Hợp chất ion XY",
+    "level": "VD",
+    "question": "Trong hợp chất ion XY (X là kim loại, Y là phi kim), số electron của cation bằng số electron của anion và tổng số electron trong XY là 20.",
+    "statements": [
+      {
+        "text": "a) Số electron trong nguyên tử X và Y lần lượt là: 11 và 9.",
+        "answer": true
+      },
+      {
+        "text": "b) X có xu hướng nhường 1 electron để tạo thành cation X<sup>+</sup>; Y có xu hướng nhận 2 electron để tạo thành anion Y<sup>2–</sup>.",
+        "answer": false
+      },
+      {
+        "text": "c) Liên kết hóa học trong hợp chất XY là liên kết ion.",
+        "answer": true
+      },
+      {
+        "text": "d) Hợp chất XY tan nhiều trong nước và tạo thành dung dịch có khả năng dẫn điện.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng: Tổng 20e và số e hai ion bằng nhau ⇒ mỗi ion có 10e. X là kim loại (Na, Z = 11 → Na<sup>+</sup>), Y là phi kim (F, Z = 9 → F<sup>–</sup>).<br>b) Sai: Y (F) nhận 1 electron tạo anion Y<sup>–</sup> (không phải nhận 2e thành Y<sup>2–</sup>).<br>c) Đúng: NaF được tạo từ kim loại điển hình và phi kim điển hình nên là hợp chất ion.<br>d) Đúng: NaF là hợp chất ion tan tốt trong nước, phân li thành ion nên dung dịch dẫn điện."
+  },
+  {
+    "id": "h10_lk_p2_q02",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Hợp chất ion MgO",
+    "level": "TH",
+    "question": "Mỗi phát biểu nào sau đây là đúng hay sai khi nói về hợp chất magnesium oxide (MgO)?",
+    "statements": [
+      {
+        "text": "a) Trong phân tử MgO, ion Mg<sup>2+</sup> và ion O<sup>2–</sup> đều đạt cấu hình electron bền vững của khí hiếm neon.",
+        "answer": true
+      },
+      {
+        "text": "b) Phân tử MgO tạo bởi lực hút tĩnh điện giữa một ion Mg<sup>2+</sup> và một ion O<sup>2–</sup>.",
+        "answer": true
+      },
+      {
+        "text": "c) Là chất rắn trong điều kiện thường.",
+        "answer": true
+      },
+      {
+        "text": "d) MgO có nhiệt độ nóng chảy thấp hơn NaCl",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng: Mg<sup>2+</sup> (10e) và O<sup>2–</sup> (10e) đều đạt cấu hình electron bền của khí hiếm Ne.<br>b) Đúng: MgO hình thành nhờ lực hút tĩnh điện giữa cation Mg<sup>2+</sup> và anion O<sup>2–</sup>.<br>c) Đúng: Các hợp chất ion như MgO đều tồn tại ở thể rắn trong điều kiện thường.<br>d) Sai: MgO có điện tích ion lớn hơn (2+/2– so với 1+/1–) và bán kính ion nhỏ hơn NaCl nên lực hút tĩnh điện mạnh hơn ⇒ nhiệt độ nóng chảy của MgO (~2852 °C) cao hơn nhiều so với NaCl (~801 °C)."
+  },
+  {
+    "id": "h10_lk_p2_q03",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Liên kết trong phân tử H2O",
+    "level": "TH",
+    "question": "Độ âm điện của O và H tương ứng là 3,44 và 2,20. Mỗi phát biểu sau là đúng hay sai?",
+    "statements": [
+      {
+        "text": "a) Liên kết H – O là liên kết cộng hoá trị không phân cực.",
+        "answer": false
+      },
+      {
+        "text": "b) Liên kết H – O là liên kết cộng hoá trị phân cực.",
+        "answer": true
+      },
+      {
+        "text": "c) Cặp electron dùng chung trong liên kết H – O lệch về phía nguyên tử O.",
+        "answer": true
+      },
+      {
+        "text": "d) Trong phân tử H<sub>2</sub>O có 2 liên kết σ và 2 liên kết π.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai: Δχ = 3,44 – 2,20 = 1,24 (0,4 ≤ Δχ < 1,7) nên liên kết O–H là liên kết cộng hóa trị phân cực.<br>b) Đúng: Hiệu độ âm điện Δχ = 1,24 thuộc khoảng liên kết cộng hóa trị phân cực.<br>c) Đúng: O có độ âm điện lớn hơn H nên cặp electron dùng chung lệch về phía nguyên tử O.<br>d) Sai: Phân tử H<sub>2</sub>O (H–O–H) chỉ có 2 liên kết đơn (2 liên kết σ), không có liên kết π."
+  },
+  {
+    "id": "h10_lk_p2_q04",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Năng lượng liên kết H–Br và H–I",
+    "level": "TH",
+    "question": "Cho biết năng lượng liên kết H – I và H – Br lần lượt là 297 kJ·mol<sup>–1</sup> và 364 kJ·mol<sup>–1</sup>.",
+    "statements": [
+      {
+        "text": "a) Khi đun nóng, HI bị phân huỷ (thành H<sub>2</sub> và I<sub>2</sub>) ở nhiệt độ thấp hơn so với HBr (thành H<sub>2</sub> và Br<sub>2</sub>).",
+        "answer": true
+      },
+      {
+        "text": "b) Liên kết H – Br là bền vững hơn so với liên kết H – I.",
+        "answer": true
+      },
+      {
+        "text": "c) Khi đun nóng, HI bị phân huỷ (thành H<sub>2</sub> và I<sub>2</sub>) ở nhiệt độ cao hơn so với HBr (thành H<sub>2</sub> và Br<sub>2</sub>).",
+        "answer": false
+      },
+      {
+        "text": "d) Liên kết H – I là bền vững hơn so với liên kết H – Br.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng: E<sub>b</sub>(H–I) = 297 < E<sub>b</sub>(H–Br) = 364 kJ·mol<sup>–1</sup> nên liên kết H–I kém bền hơn, dễ bị phân hủy ở nhiệt độ thấp hơn.<br>b) Đúng: Năng lượng liên kết lớn hơn chứng tỏ liên kết H–Br bền vững hơn H–I.<br>c) Sai: HI phân hủy ở nhiệt độ thấp hơn HBr.<br>d) Sai: Liên kết H–I kém bền hơn H–Br."
+  },
+  {
+    "id": "h10_lk_p2_q05",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Liên kết trong đơn chất halogen",
+    "level": "TH",
+    "question": "Các nguyên tố phổ biến thuộc nhóm halogen (VIIA) gồm: F (Z = 9), Cl (Z = 17), Br (Z = 35) và I (Z = 53). Năng lượng liên kết X–X ở 25 °C và 1 bar lần lượt là: F–F (159 kJ·mol<sup>–1</sup>), Cl–Cl (243 kJ·mol<sup>–1</sup>), Br–Br (193 kJ·mol<sup>–1</sup>), I–I (151 kJ·mol<sup>–1</sup>). Năng lượng liên kết X–X càng lớn thì liên kết càng bền.",
+    "statements": [
+      {
+        "text": "a) Cấu hình electron lớp ngoài cùng của nguyên tử X có dạng ns<sup>2</sup>np<sup>5</sup>.",
+        "answer": true
+      },
+      {
+        "text": "b) Liên kết giữa các nguyên tử trong X<sub>2</sub> là liên kết cộng hoá trị không phân cực.",
+        "answer": true
+      },
+      {
+        "text": "c) Tương tác giữa các phân tử X<sub>2</sub> là tương tác van der Waals.",
+        "answer": true
+      },
+      {
+        "text": "d) Năng lượng liên kết Cl – Cl lớn nhất trong dãy trên vì Cl có bán kính nguyên tử nhỏ nhất.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng: Các nguyên tố nhóm VIIA (halogen) đều có 7 electron lớp ngoài cùng dạng ns<sup>2</sup>np<sup>5</sup>.<br>b) Đúng: Hai nguyên tử X giống nhau (Δχ = 0) tạo liên kết cộng hóa trị không phân cực.<br>c) Đúng: Các phân tử X<sub>2</sub> không phân cực tương tác với nhau bằng tương tác van der Waals.<br>d) Sai: Nguyên tử có bán kính nhỏ nhất là F (không phải Cl); năng lượng liên kết F–F nhỏ bất thường do lực đẩy mạnh giữa các cặp electron không liên kết ở lớp vỏ nhỏ của F."
+  },
+  {
+    "id": "h10_lk_p2_q06",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Liên kết hydrogen & tương tác van der Waals",
+    "level": "TH",
+    "question": "Mỗi phát biểu sau là đúng hay sai?",
+    "statements": [
+      {
+        "text": "a) H<sub>2</sub>O có nhiệt độ sôi cao hơn H<sub>2</sub>S.",
+        "answer": true
+      },
+      {
+        "text": "b) Isobutane [(CH<sub>3</sub>)<sub>3</sub>CH] có nhiệt độ sôi cao hơn butane (CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>).",
+        "answer": false
+      },
+      {
+        "text": "c) Ethanol tan vô hạn trong nước do có thể hình thành liên kết hydrogen giữa các phân tử ethanol và các phân tử nước.",
+        "answer": true
+      },
+      {
+        "text": "d) Nhiệt độ sôi của HF < HCl < HBr < HI do khối lượng phân tử tăng dần.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng: H<sub>2</sub>O tạo được liên kết hydrogen liên phân tử còn H<sub>2</sub>S thì không nên t°<sub>sôi</sub>(H<sub>2</sub>O) > t°<sub>sôi</sub>(H<sub>2</sub>S).<br>b) Sai: Isobutane có mạch phân nhánh làm giảm diện tích tiếp xúc nên tương tác van der Waals yếu hơn ⇒ nhiệt độ sôi thấp hơn butane mạch không nhánh.<br>c) Đúng: Ethanol và nước tạo được liên kết hydrogen với nhau nên tan vô hạn.<br>d) Sai: Do có liên kết hydrogen, HF có nhiệt độ sôi cao nhất trong dãy: HCl < HBr < HI < HF."
+  },
+  {
+    "id": "h10_lk_p2_q07",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "So sánh H2O và H2S",
+    "level": "TH",
+    "question": "Cho bảng số liệu nhiệt độ sôi (ở 1 atm): Nước (H<sub>2</sub>O) là 100,0 °C; Hydrogen sulfide (H<sub>2</sub>S) là –60,7 °C.",
+    "statements": [
+      {
+        "text": "a) Do có liên kết hydrogen giữa các phân tử nên nước có nhiệt độ sôi cao hơn hydrogen sulfide.",
+        "answer": true
+      },
+      {
+        "text": "b) Trong phân tử H<sub>2</sub>O và phân tử H<sub>2</sub>S chỉ có các liên kết cộng hóa trị.",
+        "answer": true
+      },
+      {
+        "text": "c) Số liên kết trong phân tử H<sub>2</sub>O bằng số liên kết trong phân tử H<sub>2</sub>S.",
+        "answer": true
+      },
+      {
+        "text": "d) Liên kết O – H trong phân tử H<sub>2</sub>O kém phân cực hơn liên kết S – H trong phân tử H<sub>2</sub>S.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng: Giữa các phân tử H<sub>2</sub>O có liên kết hydrogen nên nhiệt độ sôi (100 °C) cao hơn hẳn H<sub>2</sub>S (–60,7 °C).<br>b) Đúng: Cả H<sub>2</sub>O và H<sub>2</sub>S đều được tạo từ các nguyên tố phi kim nên chỉ có liên kết cộng hóa trị.<br>c) Đúng: Cả hai phân tử đều có 2 liên kết đơn cộng hóa trị.<br>d) Sai: O có độ âm điện (3,44) lớn hơn S (2,58) nên liên kết O–H phân cực mạnh hơn S–H."
+  },
+  {
+    "id": "h10_lk_p2_q08",
+    "type": "tf",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "So sánh H2O và NH3",
+    "level": "TH",
+    "question": "Cho bảng số liệu nhiệt độ sôi (ở 1 atm): Nước (H<sub>2</sub>O) là 100,0 °C; Ammonia (NH<sub>3</sub>) là –33,3 °C.",
+    "statements": [
+      {
+        "text": "a) Do có liên kết hydrogen giữa các phân tử nên nước có nhiệt độ sôi cao hơn ammonia.",
+        "answer": true
+      },
+      {
+        "text": "b) Trong phân tử H<sub>2</sub>O và phân tử NH<sub>3</sub> chỉ có các liên kết cộng hóa trị.",
+        "answer": true
+      },
+      {
+        "text": "c) Số liên kết trong phân tử H<sub>2</sub>O nhiều hơn số liên kết trong phân tử NH<sub>3</sub>.",
+        "answer": false
+      },
+      {
+        "text": "d) Liên kết O – H trong phân tử H<sub>2</sub>O phân cực mạnh hơn liên kết N – H trong phân tử NH<sub>3</sub>.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng: H<sub>2</sub>O tạo được mạng liên kết hydrogen bền hơn và nhiều hơn NH<sub>3</sub> nên có nhiệt độ sôi cao hơn.<br>b) Đúng: Cả H<sub>2</sub>O và NH<sub>3</sub> đều chỉ chứa liên kết cộng hóa trị.<br>c) Sai: H<sub>2</sub>O có 2 liên kết O–H, ít hơn NH<sub>3</sub> (3 liên kết N–H).<br>d) Đúng: O có độ âm điện (3,44) lớn hơn N (3,04) nên liên kết O–H phân cực mạnh hơn N–H."
+  },
+  {
+    "id": "h10_lk_p3_q01",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Công thức Lewis của HNO3",
+    "level": "VD",
+    "question": "Cho số hiệu của nguyên tố N và O lần lượt là 7 và 8. Biết rằng hóa trị của nguyên tố N trong phân từ HNO<sub>3</sub> bằng tổng số liên kết σ và liên kết π mà nguyên tử N tạo thành khi liên kết với các nguyên tử xung quanh. Trong phân tử HNO<sub>3</sub>, nguyên tử N không liên kết với nguyên tử H mà liên kết với 3 nguyên tử O. Từ đó viết được công thức Lewis phù hợp của phân tử HNO<sub>3</sub> với hóa trị của N là n. Giá trị của n là bao nhiêu?",
+    "answer": "4",
+    "explanation": "Trong phân tử HNO<sub>3</sub> (H–O–N(=O)→O), nguyên tử N tạo 1 liên kết đơn N–O, 1 liên kết đôi N=O (1σ + 1π) và 1 liên kết cho–nhận N→O (1σ) ⇒ tổng 3σ + 1π = <strong>4</strong> (cộng hóa trị 4)."
+  },
+  {
+    "id": "h10_lk_p3_q02",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Cặp electron dùng chung trong C2H2",
+    "level": "TH",
+    "question": "Tổng số cặp electron dùng chung giữa các nguyên tử trong phân tử acetylene (C<sub>2</sub>H<sub>2</sub>) là bao nhiêu?",
+    "answer": "5",
+    "explanation": "Công thức cấu tạo của acetylene là H–C≡C–H gồm 2 liên kết đơn C–H (2 cặp) và 1 liên kết ba C≡C (3 cặp) ⇒ tổng cộng <strong>5</strong> cặp electron dùng chung."
+  },
+  {
+    "id": "h10_lk_p3_q03",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Đếm chất có liên kết cộng hóa trị",
+    "level": "NB",
+    "question": "Cho các chất sau: (1) H<sub>2</sub>S; (2) SO<sub>2</sub>; (3) NaCl; (4) CaO; (5) NH<sub>3</sub>; (6) HBr; (7) CO<sub>2</sub>; (8) K<sub>2</sub>S. Số chất có liên kết cộng hóa trị là bao nhiêu?",
+    "answer": "5",
+    "explanation": "Các chất có liên kết cộng hóa trị là (1) H<sub>2</sub>S, (2) SO<sub>2</sub>, (5) NH<sub>3</sub>, (6) HBr, (7) CO<sub>2</sub> ⇒ <strong>5</strong> chất. (NaCl, CaO, K<sub>2</sub>S là hợp chất ion)."
+  },
+  {
+    "id": "h10_lk_p3_q04",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Cấu tạo phân tử CO2",
+    "level": "TH",
+    "question": "Cho các phát biểu sau về phân tử CO<sub>2</sub>: (a) Liên kết giữa hai nguyên tử C và O là liên kết cộng hoá trị không phân cực. (b) Liên kết giữa hai nguyên tử C và O là liên kết cộng hoá trị phân cực. (c) Phân tử CO<sub>2</sub> có 4 electron hoá trị riêng. (d) Phân tử CO<sub>2</sub> có 4 cặp electron hoá trị riêng. (e) Trong phân tử CO<sub>2</sub> có 3 liên kết σ và 1 liên kết π. (g) Trong phân tử CO<sub>2</sub> có 2 liên kết σ và 2 liên kết π. (h) Trong phân tử CO<sub>2</sub> có 1 liên kết σ và 3 liên kết π. Số phát biểu đúng là bao nhiêu?",
+    "answer": "3",
+    "explanation": "Công thức Lewis của CO<sub>2</sub> là :Ö=C=Ö:. Các phát biểu đúng là (b) liên kết C=O phân cực, (d) có 4 cặp electron hóa trị riêng (trên 2 nguyên tử O), và (g) có 2 liên kết σ và 2 liên kết π ⇒ <strong>3</strong> phát biểu đúng."
+  },
+  {
+    "id": "h10_lk_p3_q05",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Phân tử tạo liên kết hydrogen với nước",
+    "level": "TH",
+    "question": "Trong các phân tử sau: H<sub>2</sub>O, CH<sub>4</sub>, NH<sub>3</sub>, HF, CO<sub>2</sub>, H<sub>2</sub>. Số phân tử có thể tạo liên kết hydrogen với phân tử nước là bao nhiêu?",
+    "answer": "3",
+    "explanation": "Các phân tử tạo được liên kết hydrogen với H<sub>2</sub>O là H<sub>2</sub>O, NH<sub>3</sub> và HF ⇒ <strong>3</strong> phân tử. (CH<sub>4</sub>, CO<sub>2</sub>, H<sub>2</sub> không tạo liên kết hydrogen với nước)."
+  },
+  {
+    "id": "h10_lk_p3_q06",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Sắp xếp nhiệt độ sôi",
+    "level": "TH",
+    "question": "Cho dãy các chất sau: (1) CH<sub>4</sub>; (2) NH<sub>3</sub>; (3) H<sub>2</sub>S và (4) H<sub>2</sub>O. Sắp xếp dãy các chất theo thứ tự nhiệt độ sôi tăng dần (ghi dãy 4 chữ số, ví dụ 1234)?",
+    "answer": "1324",
+    "explanation": "Nhiệt độ sôi tăng dần: CH<sub>4</sub> (–162 °C, không cực, M nhỏ nhất) < H<sub>2</sub>S (–60,7 °C, không có LK hydrogen) < NH<sub>3</sub> (–33,3 °C, có LK hydrogen) < H<sub>2</sub>O (100 °C, LK hydrogen mạnh hơn) ⇒ <strong>1324</strong>."
+  },
+  {
+    "id": "h10_lk_p3_q07",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Nhiệt độ sôi dãy alkane",
+    "level": "TH",
+    "question": "Nhiệt độ sôi của từng chất methane (CH<sub>4</sub>), ethane (C<sub>2</sub>H<sub>6</sub>), propane (C<sub>3</sub>H<sub>8</sub>) và butane (C<sub>4</sub>H<sub>10</sub>) là một trong bốn giá trị sau: 0 °C, –164 °C, –42 °C và –88 °C. Nhiệt độ sôi của butane (C<sub>4</sub>H<sub>10</sub>) là bao nhiêu °C?",
+    "answer": "0",
+    "explanation": "Trong dãy alkane không phân nhánh, phân tử khối tăng dần làm tương tác van der Waals tăng ⇒ nhiệt độ sôi tăng: CH<sub>4</sub> (–164 °C) < C<sub>2</sub>H<sub>6</sub> (–88 °C) < C<sub>3</sub>H<sub>8</sub> (–42 °C) < C<sub>4</sub>H<sub>10</sub> (<strong>0</strong> °C)."
+  },
+  {
+    "id": "h10_lk_p3_q08",
+    "type": "sa",
+    "grade": 10,
+    "chapter": "Liên kết hóa học",
+    "topic": "Nhiệt độ sôi dãy halogen",
+    "level": "TH",
+    "question": "Nhiệt độ sôi của từng chất iodine (I<sub>2</sub>), chlorine (Cl<sub>2</sub>), bromine (Br<sub>2</sub>) và fluorine (F<sub>2</sub>) là một trong bốn nhiệt độ sau: 184 °C, –101 °C, 59 °C và –188 °C. Nhiệt độ sôi của bromine (Br<sub>2</sub>) là bao nhiêu?",
+    "answer": "59",
+    "explanation": "Từ F<sub>2</sub> đến I<sub>2</sub>, tương tác van der Waals tăng dần ⇒ nhiệt độ sôi tăng: F<sub>2</sub> (–188 °C) < Cl<sub>2</sub> (–101 °C) < Br<sub>2</sub> (<strong>59</strong> °C) < I<sub>2</sub> (184 °C)."
+  }
+]
