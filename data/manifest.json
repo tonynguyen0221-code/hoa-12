@@ -1,7 +1,7 @@
 {
-  "version": "2.23.1",
+  "version": "2.24.4",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 6472,
+  "totalQuestions": 6612,
   "totalImages": 1019,
   "banks": [
     {
@@ -4773,8 +4773,93 @@
       "chapters": [
         "Chương 8: Kim loại chuyển tiếp & Phức chất"
       ]
+    },
+    {
+      "id": "de-moon26-06",
+      "title": "Đề Minh Họa 06 – 60 Đề Moon 2026 (ID 68306)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-06.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "de-moon26-07",
+      "title": "Đề Minh Họa 07 – 60 Đề Moon 2026 (ID 68307)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-07.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "de-moon26-08",
+      "title": "Đề Minh Họa 08 – 60 Đề Moon 2026 (ID 68308)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-08.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "de-moon26-09",
+      "title": "Đề Minh Họa 09 – 60 Đề Moon 2026 (ID 68309)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-09.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "de-moon26-10",
+      "title": "Đề Minh Họa 10 – 60 Đề Moon 2026 (ID 68310)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-10.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 168
+  "totalBanks": 173
 }
