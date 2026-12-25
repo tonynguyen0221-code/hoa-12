@@ -1,7 +1,7 @@
 {
-  "version": "2.24.6",
+  "version": "2.24.5",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 6892,
+  "totalQuestions": 6752,
   "totalImages": 1019,
   "banks": [
     {
@@ -4943,93 +4943,8 @@
         "11",
         "12"
       ]
-    },
-    {
-      "id": "de-moon26-16",
-      "title": "Đề Minh Họa 16 – 60 Đề Moon 2026 (ID 68316)",
-      "group": "60 Đề Minh Họa 2026 (Moon)",
-      "path": "data/de-moon26-16.json",
-      "count": 28,
-      "byType": {
-        "mcq": 18,
-        "tf": 4,
-        "sa": 6
-      },
-      "grades": [
-        "10",
-        "11",
-        "12"
-      ]
-    },
-    {
-      "id": "de-moon26-17",
-      "title": "Đề Minh Họa 17 – 60 Đề Moon 2026 (ID 68317)",
-      "group": "60 Đề Minh Họa 2026 (Moon)",
-      "path": "data/de-moon26-17.json",
-      "count": 28,
-      "byType": {
-        "mcq": 18,
-        "tf": 4,
-        "sa": 6
-      },
-      "grades": [
-        "10",
-        "11",
-        "12"
-      ]
-    },
-    {
-      "id": "de-moon26-18",
-      "title": "Đề Minh Họa 18 – 60 Đề Moon 2026 (ID 68318)",
-      "group": "60 Đề Minh Họa 2026 (Moon)",
-      "path": "data/de-moon26-18.json",
-      "count": 28,
-      "byType": {
-        "mcq": 18,
-        "tf": 4,
-        "sa": 6
-      },
-      "grades": [
-        "10",
-        "11",
-        "12"
-      ]
-    },
-    {
-      "id": "de-moon26-19",
-      "title": "Đề Minh Họa 19 – 60 Đề Moon 2026 (ID 68319)",
-      "group": "60 Đề Minh Họa 2026 (Moon)",
-      "path": "data/de-moon26-19.json",
-      "count": 28,
-      "byType": {
-        "mcq": 18,
-        "tf": 4,
-        "sa": 6
-      },
-      "grades": [
-        "10",
-        "11",
-        "12"
-      ]
-    },
-    {
-      "id": "de-moon26-20",
-      "title": "Đề Minh Họa 20 – 60 Đề Moon 2026 (ID 68320)",
-      "group": "60 Đề Minh Họa 2026 (Moon)",
-      "path": "data/de-moon26-20.json",
-      "count": 28,
-      "byType": {
-        "mcq": 18,
-        "tf": 4,
-        "sa": 6
-      },
-      "grades": [
-        "10",
-        "11",
-        "12"
-      ]
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 183
+  "totalBanks": 178
 }
