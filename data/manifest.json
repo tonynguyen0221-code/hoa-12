@@ -1,7 +1,7 @@
 {
-  "version": "2.28.0",
+  "version": "2.29.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 8525,
+  "totalQuestions": 8817,
   "totalImages": 1019,
   "banks": [
     {
@@ -5481,8 +5481,38 @@
         "tf": 16,
         "sa": 17
       }
+    },
+    {
+      "id": "hoa11-dx-halogen-alcohol-phenol",
+      "title": "Hóa 11 – Chuyên đề Dẫn xuất Halogen – Alcohol – Phenol",
+      "group": "Chuyên đề Hóa 11 – Hữu cơ",
+      "path": "data/hoa11-dx-halogen-alcohol-phenol.json",
+      "grades": [
+        "11"
+      ],
+      "count": 174,
+      "byType": {
+        "mcq": 93,
+        "tf": 13,
+        "sa": 68
+      }
+    },
+    {
+      "id": "hoa11-carbonyl-carboxylic-acid",
+      "title": "Hóa 11 – Chuyên đề Hợp chất Carbonyl – Carboxylic acid",
+      "group": "Chuyên đề Hóa 11 – Hữu cơ",
+      "path": "data/hoa11-carbonyl-carboxylic-acid.json",
+      "grades": [
+        "11"
+      ],
+      "count": 118,
+      "byType": {
+        "mcq": 91,
+        "tf": 12,
+        "sa": 15
+      }
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 209
+  "totalBanks": 211
 }
