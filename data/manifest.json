@@ -1,7 +1,7 @@
 {
-  "version": "2.26.0",
+  "version": "2.27.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 8039,
+  "totalQuestions": 8289,
   "totalImages": 1019,
   "banks": [
     {
@@ -5333,8 +5333,38 @@
       "grades": [
         "11"
       ]
+    },
+    {
+      "id": "hoa11-dai-cuong-huu-co",
+      "title": "Hóa 11 – Chuyên đề Đại cương Hữu cơ & Tách tinh chế",
+      "group": "Chuyên đề Hóa 11 – Hữu cơ",
+      "path": "data/hoa11-dai-cuong-huu-co.json",
+      "grades": [
+        "11"
+      ],
+      "count": 122,
+      "byType": {
+        "mcq": 51,
+        "tf": 61,
+        "sa": 10
+      }
+    },
+    {
+      "id": "hoa11-hydrocarbon",
+      "title": "Hóa 11 – Chuyên đề Hydrocarbon (Alkane – Alkene – Alkyne – Arene)",
+      "group": "Chuyên đề Hóa 11 – Hữu cơ",
+      "path": "data/hoa11-hydrocarbon.json",
+      "grades": [
+        "11"
+      ],
+      "count": 128,
+      "byType": {
+        "mcq": 95,
+        "tf": 16,
+        "sa": 17
+      }
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 202
+  "totalBanks": 204
 }

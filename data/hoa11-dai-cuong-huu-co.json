@@ -1,0 +1,2731 @@
+[
+  {
+    "id": "h11_dc_001",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp tách biệt và tinh chế",
+    "level": "NB",
+    "question": "Thực hiện tách hỗn hợp hexene (có khối lượng riêng là 0,66 g/cm<sup>3</sup>) và nước bằng phễu chiết. Phát biểu nào sau đây là đúng?",
+    "options": [
+      "A. Dụng cụ để tách hỗn hợp gọi là phễu tách.",
+      "B. Lớp nổi lên trên là nước và lớp ở dưới là hexene.",
+      "C. Phương pháp dùng để tách hỗn hợp là phương pháp chưng cất chất lỏng.",
+      "D. Vì hexene và nước không tan vào nhau nên có thể dùng phễu chiết để tách chúng ra khỏi nhau."
+    ],
+    "answer": 3,
+    "explanation": "Hexene (D = 0,66 g/cm³) nhẹ hơn nước và không tan trong nước nên nổi lên trên, dùng phễu chiết (chiết lỏng – lỏng) để tách.",
+    "image": "images/hoa11/h11_dc_pheu_chiet.webp"
+  },
+  {
+    "id": "h11_dc_002",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chưng cất",
+    "level": "NB",
+    "question": "Cho hỗn hợp các alkane có mạch carbon thẳng sau: pentane (sôi ở 36°C), heptane (sôi ở 98°C), octane (sôi ở 126°C) và nonane (sôi ở 151°C). Có thể tách riêng các chất đó bằng cách nào sau đây?",
+    "options": [
+      "A. Chiết.",
+      "B. Kết tinh.",
+      "C. Bay hơi.",
+      "D. Chưng cất."
+    ],
+    "answer": 3,
+    "explanation": "Các alkane lỏng hòa tan vào nhau và có nhiệt độ sôi khác nhau rõ rệt nên tách bằng phương pháp chưng cất."
+  },
+  {
+    "id": "h11_dc_003",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chiết lỏng – lỏng",
+    "level": "NB",
+    "question": "Bộ dụng cụ chiết (được mô tả như hình vẽ bên) dùng để",
+    "options": [
+      "A. Tách hai chất rắn tan trong dung dịch.",
+      "B. Tách hai chất lỏng không tan vào nhau.",
+      "C. Tách hai chất lỏng tan tốt vào nhau.",
+      "D. Tách chất lỏng và chất rắn."
+    ],
+    "answer": 1,
+    "explanation": "Phễu chiết dùng để tách hai chất lỏng không hòa tan vào nhau và tách lớp riêng biệt.",
+    "image": "images/hoa11/h11_dc_pheu_chiet.webp"
+  },
+  {
+    "id": "h11_dc_004",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Kết tinh",
+    "level": "NB",
+    "question": "Hình vẽ dưới đây mô tả các bước tiến hành của phương pháp tách biệt và tinh chế nào?",
+    "options": [
+      "A. Chiết.",
+      "B. Kết tinh.",
+      "C. Sắc kí cột.",
+      "D. Chưng cất."
+    ],
+    "answer": 1,
+    "explanation": "Sơ đồ gồm hòa tan nóng – lọc nóng – làm nguội kết tinh – lọc tách tinh thể, đây là phương pháp kết tinh.",
+    "image": "images/hoa11/h11_dc_ket_tinh_4buoc.webp"
+  },
+  {
+    "id": "h11_dc_005",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Kết tinh – Độ tan",
+    "level": "VD",
+    "question": "Biết độ tan trong nước của monosodium glutamate (mì chính hay bột ngọt) ở 60°C là 112 g/100 g nước; ở 25°C là 74 g/100 g nước. Có bao nhiêu gam monosodium glutamate kết tinh khi làm nguội 1000 g dung dịch monosodium glutamate bão hòa ở 60°C xuống 25°C? (giả thiết lượng nước bay hơi không đáng kể)",
+    "options": [
+      "A. 38 gam.",
+      "B. 103,1 gam.",
+      "C. 179,24 gam.",
+      "D. 145,67 gam."
+    ],
+    "answer": 2,
+    "explanation": "Trong 1000 g dd bão hòa ở 60°C: m<sub>H2O</sub> = 1000 × 100 / (100 + 112) = 471,70 g; m<sub>chất tan</sub> = 528,30 g. Ở 25°C, m<sub>tan tối đa</sub> = 471,70 × 74 / 100 = 349,06 g ⇒ m<sub>kết tinh</sub> = 528,30 − 349,06 = 179,24 g."
+  },
+  {
+    "id": "h11_dc_006",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chiết và kết tinh Lycopen",
+    "level": "VD",
+    "question": "Lycopen tinh khiết được chiết tách từ màng hạt gấc bằng phương pháp Soxhlet, sử dụng dung môi hữu cơ là dichloromethane, tinh chế lycopen bằng dung môi ethanol (sơ đồ như hình). Cho các phát biểu sau:<br>(a) Dichloromethane là dung môi chiết, còn ethanol là dung môi kết tinh.<br>(b) Chiết lycopen từ màng hạt gấc dựa theo nguyên tắc chiết lỏng – rắn.<br>(c) Có thể thay dichloromethane bằng toluene do có nhiệt độ sôi tương tự.<br>(d) Thí nghiệm trên sử dụng 2 phương pháp là chiết và kết tinh.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 1.",
+      "D. 2."
+    ],
+    "answer": 1,
+    "explanation": "(a), (b), (d) đúng. (c) sai vì dichloromethane sôi ở ~40°C còn toluene sôi ở ~111°C (khác nhau rất xa và toluene độc/khó bay hơi hơn nhiều). ⇒ 3 phát biểu đúng.",
+    "image": "images/hoa11/h11_dc_lycopen.webp"
+  },
+  {
+    "id": "h11_dc_007",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chiết tách Iodine",
+    "level": "TH",
+    "question": "Học sinh Mai quan sát thấy dung dịch Iodine (I<sub>2</sub>) trong nước có màu vàng nâu nhạt. Mai thêm hexane vào dung dịch, lắc đều bằng phễu chiết rồi để yên (hình minh họa).",
+    "statements": [
+      {
+        "text": "Sau khi để yên, hỗn hợp trong phễu chiết tách thành 2 lớp, lớp trên có màu tím (hoặc hồng tía) đặc trưng của Iodine trong hexane.",
+        "answer": true
+      },
+      {
+        "text": "Hexane được chọn làm dung môi chiết vì nó không tan trong nước và hòa tan Iodine tốt hơn nước.",
+        "answer": true
+      },
+      {
+        "text": "Để thu được Iodine rắn từ lớp dung môi hữu cơ, Mai cần thực hiện thêm bước lọc chân không.",
+        "answer": false
+      },
+      {
+        "text": "Giả sử ban đầu có 0,1 gam Iodine trong 100 mL nước. Sau một lần chiết với 20 mL hexane, nồng độ Iodine còn lại trong nước là 0,02 gam/100 mL. Hiệu suất chiết của lần này là 80%.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng (hexane nhẹ hơn nước, I<sub>2</sub> tan trong hexane có màu tím). b) Đúng. c) Sai (cần cho bay hơi dung môi hexane, không phải lọc chân không). d) Đúng: H = (0,1 − 0,02)/0,1 × 100% = 80%.",
+    "image": "images/hoa11/h11_dc_chiet_iodine.webp"
+  },
+  {
+    "id": "h11_dc_008",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Sắc ký lớp mỏng (TLC)",
+    "level": "TH",
+    "question": "Học sinh Tuấn chấm một vết mực bút bi màu xanh lên bản mỏng silica gel và nhúng vào dung môi ethanol (dung môi khai triển) như hình vẽ.",
+    "statements": [
+      {
+        "text": "Vạch xuất phát (nơi chấm mẫu) phải được ngâm ngập trong dung môi khai triển để mẫu tan nhanh hơn.",
+        "answer": false
+      },
+      {
+        "text": "Sau khi dung môi chạy qua, nếu vết mực tách thành màu xanh dương và màu tím ở các vị trí khác nhau, chứng tỏ mực là hỗn hợp.",
+        "answer": true
+      },
+      {
+        "text": "Thành phần nào di chuyển xa hơn trên bản mỏng chứng tỏ thành phần đó có ái lực với pha động (dung môi) mạnh hơn và bị pha tĩnh hấp phụ yếu hơn.",
+        "answer": true
+      },
+      {
+        "text": "Kết quả sắc ký đồ cho thấy vết chất A di chuyển được 3 cm, dung môi di chuyển được 6 cm. Hệ số lưu R<sub>f</sub> của chất A là 2,0.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (vạch xuất phát phải nằm trên mực dung môi, nếu ngập sẽ bị hòa tan hết vào dung môi). b) Đúng. c) Đúng. d) Sai: R<sub>f</sub> = 3 / 6 = 0,5 (luôn ≤ 1).",
+    "image": "images/hoa11/h11_dc_tlc_muc.webp"
+  },
+  {
+    "id": "h11_dc_009",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Khái niệm hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Hợp chất hữu cơ nhất thiết phải chứa nguyên tố",
+    "options": [
+      "A. hydrogen.",
+      "B. carbon.",
+      "C. oxygen.",
+      "D. nitrogen."
+    ],
+    "answer": 1,
+    "explanation": "Hợp chất hữu cơ là hợp chất của carbon (trừ CO, CO<sub>2</sub>, muối carbonate, cyanide, carbide,...), nên nhất thiết phải chứa carbon."
+  },
+  {
+    "id": "h11_dc_010",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Khái niệm hóa học hữu cơ",
+    "level": "NB",
+    "question": "Hóa học hữu cơ là ngành hóa học chuyên nghiên cứu",
+    "options": [
+      "A. các hợp chất của carbon.",
+      "B. các hợp chất của carbon trừ (CO, CO<sub>2</sub>).",
+      "C. các hợp chất của carbon trừ (CO, CO<sub>2</sub>, muối carbonate, cyanide, carbide,…).",
+      "D. các hợp chất chỉ có trong cơ thể sống."
+    ],
+    "answer": 2,
+    "explanation": "Hóa học hữu cơ nghiên cứu các hợp chất của carbon trừ CO, CO<sub>2</sub>, muối carbonate, cyanide, carbide,..."
+  },
+  {
+    "id": "h11_dc_011",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Thành phần hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Thành phần các nguyên tố trong hợp chất hữu cơ",
+    "options": [
+      "A. nhất thiết phải có carbon, thường có H, hay gặp O, N sau đó đến halogen, S, P...",
+      "B. gồm có C, H và các nguyên tố khác.",
+      "C. bao gồm tất cả các nguyên tố trong bảng tuần hoàn.",
+      "D. thường có C, H hay gặp O, N, sau đó đến halogen, S, P."
+    ],
+    "answer": 0,
+    "explanation": "Hợp chất hữu cơ nhất thiết phải chứa C, thường có H, hay gặp O, N, halogen, S, P..."
+  },
+  {
+    "id": "h11_dc_012",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhận biết hợp chất hữu cơ",
+    "level": "TH",
+    "question": "Trong các hợp chất sau: CH<sub>4</sub>; CHCl<sub>3</sub>; C<sub>2</sub>H<sub>7</sub>N; HCN; CH<sub>3</sub>COONa; C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>; Al<sub>4</sub>C<sub>3</sub>; NH<sub>4</sub>NO<sub>3</sub>; CH<sub>8</sub>O<sub>3</sub>N<sub>2</sub>; C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>. Số chất hữu cơ là",
+    "options": [
+      "A. 8.",
+      "B. 6.",
+      "C. 5.",
+      "D. 7."
+    ],
+    "answer": 1,
+    "explanation": "6 chất hữu cơ: CH<sub>4</sub>, CHCl<sub>3</sub>, C<sub>2</sub>H<sub>7</sub>N, CH<sub>3</sub>COONa, C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>. (HCN, Al<sub>4</sub>C<sub>3</sub>, NH<sub>4</sub>NO<sub>3</sub>, (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub> = CH<sub>8</sub>O<sub>3</sub>N<sub>2</sub> là vô cơ)."
+  },
+  {
+    "id": "h11_dc_013",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhận biết hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Chất nào sau đây không phải là hợp chất hữu cơ?",
+    "options": [
+      "A. CH<sub>4</sub>.",
+      "B. CH<sub>3</sub>COOH.",
+      "C. HCN.",
+      "D. HCOONa."
+    ],
+    "answer": 2,
+    "explanation": "HCN thuộc nhóm cyanide là hợp chất vô cơ."
+  },
+  {
+    "id": "h11_dc_014",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhận biết hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Chất nào sau đây là chất hữu cơ?",
+    "options": [
+      "A. C<sub>2</sub>H<sub>2</sub>.",
+      "B. NaHCO<sub>3</sub>.",
+      "C. Na<sub>2</sub>CO<sub>3</sub>.",
+      "D. CO."
+    ],
+    "answer": 0,
+    "explanation": "C<sub>2</sub>H<sub>2</sub> (acetylene) là hydrocarbon (hợp chất hữu cơ); các chất còn lại là hợp chất vô cơ."
+  },
+  {
+    "id": "h11_dc_015",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhận biết hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Dãy chất nào sau đây chỉ chứa hợp chất hữu cơ?",
+    "options": [
+      "A. (NH<sub>4</sub>)<sub>2</sub>CO<sub>3</sub>, CO<sub>2</sub>, CH<sub>4</sub>, C<sub>2</sub>H<sub>6</sub>.",
+      "B. C<sub>2</sub>H<sub>4</sub>, CH<sub>4</sub>, C<sub>2</sub>H<sub>6</sub>O, C<sub>3</sub>H<sub>9</sub>N.",
+      "C. CO<sub>2</sub>, K<sub>2</sub>CO<sub>3</sub>, NaHCO<sub>3</sub>, C<sub>2</sub>H<sub>5</sub>Cl.",
+      "D. NH<sub>4</sub>HCO<sub>3</sub>, CH<sub>3</sub>OH, CH<sub>4</sub>, CCl<sub>4</sub>."
+    ],
+    "answer": 1,
+    "explanation": "C<sub>2</sub>H<sub>4</sub>, CH<sub>4</sub>, C<sub>2</sub>H<sub>6</sub>O, C<sub>3</sub>H<sub>9</sub>N đều là hợp chất hữu cơ."
+  },
+  {
+    "id": "h11_dc_016",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phân loại hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Chất nào sau đây là hydrocarbon?",
+    "options": [
+      "A. C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub>.",
+      "B. CH<sub>3</sub>COOH.",
+      "C. C<sub>2</sub>H<sub>5</sub>OH.",
+      "D. C<sub>2</sub>H<sub>6</sub>."
+    ],
+    "answer": 3,
+    "explanation": "Hydrocarbon chỉ chứa 2 nguyên tố C và H → C<sub>2</sub>H<sub>6</sub>."
+  },
+  {
+    "id": "h11_dc_017",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phân loại hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Cho dãy các chất: CH<sub>4</sub>; C<sub>6</sub>H<sub>6</sub>; C<sub>6</sub>H<sub>5</sub>OH; C<sub>2</sub>H<sub>5</sub>Cl; C<sub>2</sub>H<sub>6</sub>. Nhận xét nào sau đây đúng?",
+    "options": [
+      "A. Các chất trong dãy đều là hydrocarbon.",
+      "B. Các chất trong dãy đều là dẫn xuất của hydrocarbon.",
+      "C. Các chất trong dãy đều là hợp chất hữu cơ.",
+      "D. Có cả chất vô cơ và hữu cơ nhưng đều là hợp chất của carbon."
+    ],
+    "answer": 2,
+    "explanation": "Cả 5 chất đều là hợp chất hữu cơ (gồm hydrocarbon và dẫn xuất hydrocarbon)."
+  },
+  {
+    "id": "h11_dc_018",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đặc điểm chung hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Đặc điểm chung của các phân tử hợp chất hữu cơ là:<br>(1) Thành phần nguyên tố chủ yếu là C và H.<br>(2) Có thể chứa nguyên tố khác như Cl, N, P, O.<br>(3) Liên kết hóa học chủ yếu là liên kết cộng hóa trị.<br>(4) Liên kết hóa học chủ yếu là liên kết ion.<br>(5) Dễ bay hơi, khó cháy.<br>(6) Phản ứng hóa học xảy ra nhanh.<br>Nhóm các ý đúng là:",
+    "options": [
+      "A. (4), (5), (6).",
+      "B. (1), (2), (3).",
+      "C. (1), (3), (5).",
+      "D. (2), (4), (6)."
+    ],
+    "answer": 1,
+    "explanation": "Ý đúng là (1), (2), (3). Hợp chất hữu cơ dễ cháy, liên kết chủ yếu cộng hóa trị, phản ứng thường chậm."
+  },
+  {
+    "id": "h11_dc_019",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đặc điểm chung hợp chất hữu cơ",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(a) Liên kết hóa học trong phân tử các hợp chất hữu cơ chủ yếu là liên kết cộng hóa trị.<br>(b) Đa số các chất hữu cơ có nhiệt độ sôi và nhiệt độ nóng chảy thấp, ít tan trong nước.<br>(c) Theo thành phần nguyên tố trong phân tử, các hợp chất hữu cơ được phân loại thành hydrocarbon và dẫn xuất của hydrocarbon.<br>(d) Các chất methane (CH<sub>4</sub>), glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>), saccharose (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>), glycine (C<sub>2</sub>H<sub>5</sub>NO<sub>2</sub>) và sodium hydrogencarbonate (NaHCO<sub>3</sub>) đều là chất hữu cơ.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 4.",
+      "D. 1."
+    ],
+    "answer": 1,
+    "explanation": "(a), (b), (c) đúng. (d) sai vì NaHCO<sub>3</sub> là hợp chất vô cơ. ⇒ 3 phát biểu đúng."
+  },
+  {
+    "id": "h11_dc_020",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đặc điểm phản ứng hữu cơ",
+    "level": "NB",
+    "question": "Phản ứng hóa học của các hợp chất hữu cơ có đặc điểm là",
+    "options": [
+      "A. thường xảy ra rất nhanh và cho một sản phẩm duy nhất.",
+      "B. thường xảy ra chậm, không hoàn toàn, không theo một hướng nhất định.",
+      "C. thường xảy ra rất nhanh, không hoàn toàn, không theo một hướng nhất định.",
+      "D. thường xảy ra rất chậm, nhưng hoàn toàn, không theo một hướng xác định."
+    ],
+    "answer": 1,
+    "explanation": "Phản ứng hữu cơ thường xảy ra chậm, không hoàn toàn và không theo một hướng nhất định (tạo hỗn hợp sản phẩm)."
+  },
+  {
+    "id": "h11_dc_021",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ hồng ngoại (IR)",
+    "level": "TH",
+    "question": "Cho phổ hồng ngoại của chất X như hình dưới đây. Phân tử chất X có chứa nhóm chức?",
+    "options": [
+      "A. Aldehyde.",
+      "B. Carboxylic acid.",
+      "C. Alcohol.",
+      "D. Amine."
+    ],
+    "answer": 1,
+    "explanation": "Phổ IR có dải hấp thụ rất rộng ở vùng 3300–2500 cm<sup>−1</sup> (O–H của acid) kèm mũi nhọn mạnh ở ~1710 cm<sup>−1</sup> (C=O) ⇒ nhóm chức Carboxylic acid.",
+    "image": "images/hoa11/h11_dc_ir_acid.webp"
+  },
+  {
+    "id": "h11_dc_022",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ hồng ngoại (IR)",
+    "level": "TH",
+    "question": "Cho sơ đồ phổ hồng ngoại (IR) của chất X như hình bên. X là chất nào sau đây?",
+    "options": [
+      "A. CH<sub>3</sub>CH<sub>2</sub>OH.",
+      "B. CH<sub>3</sub>COOH.",
+      "C. CH<sub>3</sub>CHO.",
+      "D. CH<sub>3</sub>COOCH<sub>3</sub>."
+    ],
+    "answer": 0,
+    "explanation": "Phổ IR có mũi tù rộng ở 3391 cm<sup>−1</sup> (O–H alcohol), mũi C–O ở 1055 cm<sup>−1</sup> và KHÔNG có tín hiệu C=O vùng 1700 cm<sup>−1</sup> ⇒ CH<sub>3</sub>CH<sub>2</sub>OH.",
+    "image": "images/hoa11/h11_dc_ir_ethanol.webp"
+  },
+  {
+    "id": "h11_dc_023",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đặc điểm chung hợp chất hữu cơ",
+    "level": "TH",
+    "question": "Cho các phát biểu sau đây về đặc điểm chung của hợp chất hữu cơ:<br>(a) Hợp chất hữu cơ nhất thiết phải chứa nguyên tố carbon và hydrogen.<br>(b) Nguyên tử carbon có khả năng liên kết với nhau tạo thành mạch carbon.<br>(c) Hợp chất hữu cơ thường có nhiệt độ nóng chảy và nhiệt độ sôi cao.<br>(d) Các hợp chất hữu cơ thường dễ cháy nhưng kém bền với nhiệt.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": 1,
+    "explanation": "(b) và (d) đúng. (a) sai (không nhất thiết có H, vd CCl<sub>4</sub>); (c) sai (t<sub>nc</sub>, t<sub>s</sub> thường thấp). ⇒ 2 phát biểu đúng."
+  },
+  {
+    "id": "h11_dc_024",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhóm chức",
+    "level": "TH",
+    "question": "Cho các phát biểu sau về nhóm chức:<br>(a) Các hợp chất CH<sub>3</sub>OH, C<sub>2</sub>H<sub>5</sub>OH, C<sub>3</sub>H<sub>7</sub>OH có một số tính chất giống nhau do có cùng nhóm chức –OH.<br>(b) Hợp chất CH<sub>3</sub>OH và CH<sub>3</sub>CH=O có tính chất giống nhau do cùng nhóm chức –CH<sub>3</sub>.<br>(c) Hợp chất CH<sub>3</sub>–O–CH<sub>3</sub> và C<sub>2</sub>H<sub>5</sub>OH có cùng công thức phân tử C<sub>2</sub>H<sub>6</sub>O nhưng tính chất hóa học khác nhau do khác nhóm chức.<br>(d) Từ phản ứng đặc trưng của nhóm chức có thể xác định sự có mặt của nhóm chức đó trong hợp chất hữu cơ.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": 2,
+    "explanation": "(a), (c), (d) đúng. (b) sai vì –CH<sub>3</sub> là gốc hydrocarbon, không phải nhóm chức. ⇒ 3 phát biểu đúng."
+  },
+  {
+    "id": "h11_dc_025",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp chiết",
+    "level": "NB",
+    "question": "Hình bên mô tả dụng cụ dùng để tách hỗn hợp các chất. Phương pháp nào đã được sử dụng trong trường hợp này?",
+    "options": [
+      "A. Kết tinh.",
+      "B. Chưng cất.",
+      "C. Bay hơi.",
+      "D. Chiết."
+    ],
+    "answer": 3,
+    "explanation": "Dụng cụ trong hình là phễu chiết dùng cho phương pháp chiết lỏng – lỏng.",
+    "image": "images/hoa11/h11_dc_chiet_gia.webp"
+  },
+  {
+    "id": "h11_dc_026",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp chiết",
+    "level": "NB",
+    "question": "Để tách dầu ăn ra khỏi hỗn hợp gồm dầu ăn và nước, có thể sử dụng phương pháp",
+    "options": [
+      "A. Sắc kí.",
+      "B. Chưng cất.",
+      "C. Bay hơi.",
+      "D. Chiết."
+    ],
+    "answer": 3,
+    "explanation": "Dầu ăn không tan trong nước và tách thành 2 lớp nên dùng phương pháp chiết."
+  },
+  {
+    "id": "h11_dc_027",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp chưng cất",
+    "level": "NB",
+    "question": "Phương pháp chưng cất được sử dụng để tách hỗn hợp các chất lỏng dựa trên nguyên tắc?",
+    "options": [
+      "A. Sự khác nhau về độ hòa tan của hai chất.",
+      "B. Sự khác nhau về nhiệt độ nóng chảy của hai chất.",
+      "C. Sự khác nhau về nhiệt độ sôi của hai chất.",
+      "D. Sự khác nhau về khả năng hấp phụ, hòa tan chất trong hai pha động và pha tĩnh."
+    ],
+    "answer": 2,
+    "explanation": "Chưng cất dựa trên sự khác nhau về nhiệt độ sôi của các chất lỏng trong hỗn hợp."
+  },
+  {
+    "id": "h11_dc_028",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp chưng cất",
+    "level": "NB",
+    "question": "Nước và rượu dễ dàng được tách ra khỏi hỗn hợp rượu và nước bằng cách chưng cất vì chúng có",
+    "options": [
+      "A. mật độ khác nhau.",
+      "B. điểm nóng chảy khác nhau.",
+      "C. nhiệt độ sôi khác nhau.",
+      "D. màu sắc khác nhau."
+    ],
+    "answer": 2,
+    "explanation": "Ethanol sôi ở 78,3°C, nước sôi ở 100°C — khác nhau về nhiệt độ sôi."
+  },
+  {
+    "id": "h11_dc_029",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Sắc kí cột",
+    "level": "NB",
+    "question": "Trong sắc kí cột, pha động có thể được tạo thành từ chất nào sau đây?",
+    "options": [
+      "A. Chất lỏng.",
+      "B. Chất rắn.",
+      "C. Chất khí.",
+      "D. Chất lỏng hoặc chất rắn."
+    ],
+    "answer": 0,
+    "explanation": "Trong sắc kí cột cổ điển, pha động là chất lỏng (dung môi và dung dịch mẫu)."
+  },
+  {
+    "id": "h11_dc_030",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Sắc kí cột",
+    "level": "NB",
+    "question": "Trong sắc kí cột, pha động và pha tĩnh lần lượt là",
+    "options": [
+      "A. dung môi và dung dịch mẫu; chất rắn có diện tích bề mặt lớn.",
+      "B. dung dịch mẫu; chất rắn có diện tích bề mặt lớn.",
+      "C. dung môi và chất khí mẫu; chất rắn có diện tích bề mặt lớn.",
+      "D. dung môi và hỗn hợp rắn mẫu; chất rắn có diện tích bề mặt lớn."
+    ],
+    "answer": 0,
+    "explanation": "Pha động gồm dung môi và dung dịch mẫu di chuyển qua pha tĩnh là chất rắn hấp phụ (như silica gel, Al<sub>2</sub>O<sub>3</sub>) có diện tích bề mặt lớn."
+  },
+  {
+    "id": "h11_dc_031",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng phân cấu tạo",
+    "level": "NB",
+    "question": "Nguyên nhân của hiện tượng đồng phân cấu tạo trong hóa học hữu cơ là do",
+    "options": [
+      "A. trong hợp chất hữu cơ, nguyên tố carbon luôn có hóa trị IV.",
+      "B. nguyên tử carbon có thể liên kết với chính nó để tạo thành mạch carbon.",
+      "C. sự thay đổi thứ tự liên kết giữa các nguyên tử trong phân tử.",
+      "D. trong hợp chất hữu cơ chứa nguyên tố hydrogen."
+    ],
+    "answer": 2,
+    "explanation": "Đồng phân cấu tạo hình thành do sự khác nhau về thứ tự liên kết giữa các nguyên tử trong phân tử."
+  },
+  {
+    "id": "h11_dc_032",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chưng cất rượu thủ công",
+    "level": "TH",
+    "question": "Quá trình nấu rượu gạo thủ công gồm ủ men tạo hỗn hợp nước, ethanol, bã rượu rồi đun nóng để hơi bay ra, làm lạnh ngưng tụ (như hình). Phát biểu nào dưới đây không đúng?",
+    "options": [
+      "A. Trong nấu rượu thủ công có sử dụng phương pháp chưng cất.",
+      "B. Ethanol có nhiệt độ sôi thấp hơn nước sẽ bay hơi ra sau rồi được ngưng tụ và lấy ở bình hứng.",
+      "C. Vai trò của thùng nước lạnh là để ngưng tụ ethanol.",
+      "D. Trong quá trình chưng cất, tỉ lệ ethanol/nước tăng dần đến điểm đẳng phí."
+    ],
+    "answer": 1,
+    "explanation": "B sai: ethanol có nhiệt độ sôi thấp hơn nước (78,3°C < 100°C) nên sẽ bay hơi ra TRƯỚC, không phải ra sau.",
+    "image": "images/hoa11/h11_dc_nau_ruou.webp"
+  },
+  {
+    "id": "h11_dc_033",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chiết β-carotene",
+    "level": "TH",
+    "question": "Thí nghiệm tách β-carotene từ nước ép cà rốt bằng cách cho 20 mL nước ép cà rốt + 20 mL hexane vào phễu chiết, lắc đều, để yên tách 2 lớp rồi mở khóa cho nước ở dưới chảy xuống. Cho các phát biểu sau:<br>(1) Hexane đóng vai trò là dung môi có khả năng hòa tan β-carotene.<br>(2) Thí nghiệm tách β-carotene từ nước cà rốt dựa theo nguyên tắc chiết lỏng – lỏng.<br>(3) Thí nghiệm tách β-carotene từ nước cà rốt dựa theo nguyên tắc chiết lỏng – rắn.<br>(4) Phễu chiết tách thành hai lớp, lớp phía dưới là β-carotene hòa tan trong hexane, lớp phía trên là nước.<br>(5) β-carotene được tách ra khỏi nước dựa trên tính chất tan ít trong nước, tan nhiều trong các dung môi hữu cơ.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 4.",
+      "D. 5."
+    ],
+    "answer": 1,
+    "explanation": "(1), (2), (5) đúng. (3) sai (là chiết lỏng – lỏng); (4) sai (hexane nhẹ hơn nước nên lớp trên là β-carotene trong hexane, lớp dưới là nước). ⇒ 3 phát biểu đúng."
+  },
+  {
+    "id": "h11_dc_034",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Tinh chế benzene chứa thiophene",
+    "level": "VD",
+    "question": "Benzene thương mại (t<sub>s</sub> = 80,1°C) chứa 3–5% thiophene (t<sub>s</sub> = 84,2°C). Khi lắc với dung dịch H<sub>2</sub>SO<sub>4</sub> đậm đặc, chỉ thiophene phản ứng tạo thiophene-2-sulfonic acid tan trong H<sub>2</sub>SO<sub>4</sub>. Chiết lấy lớp benzene, rửa nhiều lần bằng nước rồi làm khô bằng CuSO<sub>4</sub> khan và chưng cất thu benzene tinh khiết. Cho các phát biểu sau:<br>(a) Tạp chất trong benzene thương mại là thiophene.<br>(b) Có thể dùng phương pháp chưng cất thường để tách trực tiếp benzene ra khỏi thiophene.<br>(c) Khi chiết hỗn hợp với dung dịch H<sub>2</sub>SO<sub>4</sub> đậm đặc chỉ xảy ra các quá trình vật lí.<br>(d) Lớp benzene sau khi chiết cần rửa nhiều lần bằng nước vì còn một lượng tạp chất thiophene-2-sulfonic acid (và acid dư).<br>Số phát biểu đúng là",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 4.",
+      "D. 1."
+    ],
+    "answer": 0,
+    "explanation": "(a) và (d) đúng. (b) sai vì nhiệt độ sôi quá gần nhau (80,1°C và 84,2°C); (c) sai vì có xảy ra phản ứng hóa học sulfonation thiophene. ⇒ 2 phát biểu đúng."
+  },
+  {
+    "id": "h11_dc_035",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chưng cất lôi cuốn hơi nước",
+    "level": "NB",
+    "question": "Để chiết xuất tinh dầu sả, tiến hành phương pháp chưng cất lôi cuốn hơi nước, sau đó tiến hành ngưng tụ sẽ thu được",
+    "options": [
+      "A. tinh dầu sả tinh khiết.",
+      "B. hỗn hợp đồng nhất là tinh dầu sả hòa tan trong nước.",
+      "C. hỗn hợp 2 lớp: lớp phía trên là tinh dầu sả, lớp phía dưới là nước.",
+      "D. hỗn hợp 2 lớp: lớp phía trên là nước, lớp phía dưới là tinh dầu sả."
+    ],
+    "answer": 2,
+    "explanation": "Tinh dầu sả không tan trong nước và nhẹ hơn nước nên nổi lên trên, nước ở phía dưới."
+  },
+  {
+    "id": "h11_dc_036",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng đẳng – Đồng phân – Liên kết",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(a) Liên kết hóa học chủ yếu trong hợp chất hữu cơ là liên kết cộng hóa trị.<br>(b) Các chất có cấu tạo và tính chất tương tự nhau nhưng về thành phần phân tử khác nhau một hay nhiều nhóm –CH<sub>2</sub>– là đồng đẳng của nhau.<br>(c) Các chất có cùng khối lượng phân tử là đồng phân của nhau.<br>(d) Liên kết ba gồm hai liên kết π và một liên kết σ.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 2.",
+      "B. 3.",
+      "C. 4.",
+      "D. 1."
+    ],
+    "answer": 1,
+    "explanation": "(a), (b), (d) đúng. (c) sai vì cùng phân tử khối chưa chắc cùng công thức phân tử (vd C<sub>3</sub>H<sub>8</sub> và CO<sub>2</sub> cùng M = 44). ⇒ 3 phát biểu đúng."
+  },
+  {
+    "id": "h11_dc_037",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng phân alkadiene",
+    "level": "TH",
+    "question": "Số lượng đồng phân mạch hở, có hai liên kết đôi C=C, ứng với công thức phân tử C<sub>4</sub>H<sub>6</sub> là",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 5.",
+      "D. 2."
+    ],
+    "answer": 3,
+    "explanation": "Có 2 đồng phân alkadiene mạch hở: CH<sub>2</sub>=CH–CH=CH<sub>2</sub> (buta-1,3-diene) và CH<sub>2</sub>=C=CH–CH<sub>3</sub> (buta-1,2-diene)."
+  },
+  {
+    "id": "h11_dc_038",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức phân tử",
+    "level": "NB",
+    "question": "Hydrocarbon X có tỉ khối so với He bằng 14. Công thức phân tử của X là",
+    "options": [
+      "A. C<sub>4</sub>H<sub>10</sub>.",
+      "B. C<sub>4</sub>H<sub>6</sub>.",
+      "C. C<sub>4</sub>H<sub>4</sub>.",
+      "D. C<sub>4</sub>H<sub>8</sub>."
+    ],
+    "answer": 3,
+    "explanation": "M<sub>X</sub> = 14 × 4 = 56 ⇒ C<sub>4</sub>H<sub>8</sub> (4×12 + 8 = 56)."
+  },
+  {
+    "id": "h11_dc_039",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức đơn giản nhất",
+    "level": "NB",
+    "question": "Cho dãy các chất hữu cơ: C<sub>6</sub>H<sub>6</sub>, C<sub>2</sub>H<sub>2</sub>, C<sub>4</sub>H<sub>4</sub>. Công thức đơn giản nhất của dãy các hợp chất trên là",
+    "options": [
+      "A. CH.",
+      "B. C<sub>2</sub>H<sub>2</sub>.",
+      "C. CH<sub>2</sub>.",
+      "D. (CH)<sub>n</sub>."
+    ],
+    "answer": 0,
+    "explanation": "Tỉ lệ tối giản C : H = 1 : 1 ⇒ công thức đơn giản nhất là CH."
+  },
+  {
+    "id": "h11_dc_040",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đếm đồng phân cấu tạo",
+    "level": "TH",
+    "question": "Trong số các chất: C<sub>3</sub>H<sub>8</sub>, C<sub>3</sub>H<sub>7</sub>Cl, C<sub>3</sub>H<sub>8</sub>O và C<sub>3</sub>H<sub>9</sub>N; chất có nhiều đồng phân cấu tạo nhất là",
+    "options": [
+      "A. C<sub>3</sub>H<sub>7</sub>Cl.",
+      "B. C<sub>3</sub>H<sub>8</sub>O.",
+      "C. C<sub>3</sub>H<sub>8</sub>.",
+      "D. C<sub>3</sub>H<sub>9</sub>N."
+    ],
+    "answer": 3,
+    "explanation": "Số đồng phân cấu tạo: C<sub>3</sub>H<sub>8</sub> (1), C<sub>3</sub>H<sub>7</sub>Cl (2), C<sub>3</sub>H<sub>8</sub>O (3), C<sub>3</sub>H<sub>9</sub>N (4: 2 amine bậc I, 1 bậc II, 1 bậc III)."
+  },
+  {
+    "id": "h11_dc_041",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức phân tử",
+    "level": "TH",
+    "question": "Geranyl acetate là ester có trong tinh dầu hoa hồng với công thức cấu tạo thu gọn: CH<sub>3</sub>COO–CH<sub>2</sub>–CH=C(CH<sub>3</sub>)–CH<sub>2</sub>–CH<sub>2</sub>–CH=C(CH<sub>3</sub>)<sub>2</sub>. Công thức phân tử của geranyl acetate là",
+    "options": [
+      "A. C<sub>11</sub>H<sub>16</sub>O<sub>2</sub>.",
+      "B. C<sub>12</sub>H<sub>18</sub>O<sub>2</sub>.",
+      "C. C<sub>12</sub>H<sub>20</sub>O<sub>2</sub>.",
+      "D. C<sub>11</sub>H<sub>18</sub>O<sub>2</sub>."
+    ],
+    "answer": 2,
+    "explanation": "Đếm nguyên tử: 12 C, 20 H, 2 O (k = 3: 1 C=O và 2 C=C ⇒ H = 2×12 + 2 − 2×3 = 20) ⇒ C<sub>12</sub>H<sub>20</sub>O<sub>2</sub>."
+  },
+  {
+    "id": "h11_dc_042",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng phân alkyne",
+    "level": "TH",
+    "question": "Số đồng phân cấu tạo (mạch hở, chứa liên kết ba C≡C) của hợp chất có công thức phân tử C<sub>5</sub>H<sub>8</sub> là",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": 1,
+    "explanation": "Có 3 đồng phân alkyne: pent-1-yne, pent-2-yne và 3-methylbut-1-yne."
+  },
+  {
+    "id": "h11_dc_043",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Lập công thức phân tử",
+    "level": "VD",
+    "question": "Một chất hữu cơ X có chứa 51,3% C; 9,4% H; 12% N; 27,3% O. Tỉ khối hơi của X so với không khí là 4,034. Công thức phân tử của hợp chất hữu cơ X là",
+    "options": [
+      "A. C<sub>5</sub>H<sub>12</sub>O<sub>2</sub>N.",
+      "B. C<sub>5</sub>H<sub>11</sub>O<sub>2</sub>N.",
+      "C. C<sub>5</sub>H<sub>11</sub>O<sub>3</sub>N.",
+      "D. C<sub>5</sub>H<sub>10</sub>O<sub>2</sub>N."
+    ],
+    "answer": 1,
+    "explanation": "M<sub>X</sub> ≈ 4,034 × 29 = 117. Số C = 117×0,513/12 = 5; H = 117×0,094 = 11; N = 117×0,12/14 = 1; O = 117×0,273/16 = 2 ⇒ C<sub>5</sub>H<sub>11</sub>O<sub>2</sub>N."
+  },
+  {
+    "id": "h11_dc_044",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Lập công thức phân tử",
+    "level": "VD",
+    "question": "Phenolphthalein X có tỉ lệ khối lượng m<sub>C</sub> : m<sub>H</sub> : m<sub>O</sub> = 60 : 3,5 : 16. Biết khối lượng phân tử của X nằm trong khoảng 300 đến 320 amu. Số nguyên tử carbon trong phân tử hợp chất X là",
+    "options": [
+      "A. 20.",
+      "B. 10.",
+      "C. 5.",
+      "D. 12."
+    ],
+    "answer": 0,
+    "explanation": "n<sub>C</sub> : n<sub>H</sub> : n<sub>O</sub> = 60/12 : 3,5/1 : 16/16 = 5 : 3,5 : 1 = 10 : 7 : 2 ⇒ CTĐGN C<sub>10</sub>H<sub>7</sub>O<sub>2</sub> (M = 159). Vì 300 < 159n < 320 ⇒ n = 2 ⇒ C<sub>20</sub>H<sub>14</sub>O<sub>4</sub> (20 nguyên tử C)."
+  },
+  {
+    "id": "h11_dc_045",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ khối lượng (MS)",
+    "level": "VD",
+    "question": "Kết quả phân tích nguyên tố hợp chất hữu cơ X cho thấy thành phần phần trăm về khối lượng của C và H lần lượt là 48,64% và 8,11%, còn lại là O. Dựa trên phổ khối lượng của X ở hình bên, công thức phân tử của X là",
+    "options": [
+      "A. C<sub>2</sub>H<sub>6</sub>O.",
+      "B. C<sub>3</sub>H<sub>8</sub>O.",
+      "C. C<sub>3</sub>H<sub>6</sub>O<sub>2</sub>.",
+      "D. C<sub>2</sub>H<sub>4</sub>O."
+    ],
+    "answer": 2,
+    "explanation": "Từ phổ MS: [M]<sup>+</sup> = 74. Số C = 74×0,4864/12 = 3; H = 74×0,0811 = 6; O = (74 − 36 − 6)/16 = 2 ⇒ C<sub>3</sub>H<sub>6</sub>O<sub>2</sub>.",
+    "image": "images/hoa11/h11_dc_ms_74.webp"
+  },
+  {
+    "id": "h11_dc_046",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ khối lượng (MS)",
+    "level": "VD",
+    "question": "Safrol là một chất có trong tinh dầu xá xị. Phổ MS cho thấy phân tử khối của safrol là 162. Kết quả phân tích nguyên tố cho thấy %C = 74,07%; %H = 6,18% và %O = 19,75%. Công thức phân tử của safrol là",
+    "options": [
+      "A. C<sub>8</sub>H<sub>8</sub>O<sub>2</sub>.",
+      "B. C<sub>10</sub>H<sub>10</sub>O<sub>2</sub>.",
+      "C. C<sub>8</sub>H<sub>14</sub>O<sub>3</sub>.",
+      "D. C<sub>8</sub>H<sub>16</sub>O<sub>3</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Số C = 162×0,7407/12 = 10; H = 162×0,0618 = 10; O = 162×0,1975/16 = 2 ⇒ C<sub>10</sub>H<sub>10</sub>O<sub>2</sub>."
+  },
+  {
+    "id": "h11_dc_047",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhận biết đồng phân",
+    "level": "NB",
+    "question": "Cho công thức cấu tạo các chất A, B, C, D, E, F như hình bên. Cặp chất nào là đồng phân của nhau?",
+    "options": [
+      "A. A và B.",
+      "B. E và F.",
+      "C. A và E.",
+      "D. C và D."
+    ],
+    "answer": 3,
+    "explanation": "C là CH<sub>3</sub>CH<sub>2</sub>OH và D là CH<sub>3</sub>–O–CH<sub>3</sub> có cùng CTPT C<sub>2</sub>H<sub>6</sub>O nhưng khác cấu tạo ⇒ là đồng phân của nhau.",
+    "image": "images/hoa11/h11_dc_dong_phan_af.webp"
+  },
+  {
+    "id": "h11_dc_048",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng phân alkane",
+    "level": "NB",
+    "question": "Số lượng đồng phân cấu tạo mạch hở ứng với công thức phân tử C<sub>5</sub>H<sub>12</sub> là",
+    "options": [
+      "A. 3.",
+      "B. 5.",
+      "C. 4.",
+      "D. 2."
+    ],
+    "answer": 0,
+    "explanation": "C<sub>5</sub>H<sub>12</sub> có 3 đồng phân: pentane, 2-methylbutane và 2,2-dimethylpropane."
+  },
+  {
+    "id": "h11_dc_049",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng phân dẫn xuất halogen",
+    "level": "NB",
+    "question": "Số lượng đồng phân cấu tạo mạch hở ứng với công thức phân tử C<sub>4</sub>H<sub>9</sub>Cl là",
+    "options": [
+      "A. 3.",
+      "B. 4.",
+      "C. 5.",
+      "D. 6."
+    ],
+    "answer": 1,
+    "explanation": "Gốc –C<sub>4</sub>H<sub>9</sub> có 4 đồng phân (n-butyl, sec-butyl, isobutyl, tert-butyl) ⇒ C<sub>4</sub>H<sub>9</sub>Cl có 4 đồng phân cấu tạo."
+  },
+  {
+    "id": "h11_dc_050",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức phân tử & Đồng đẳng",
+    "level": "TH",
+    "question": "Cho các phát biểu sau:<br>(a) Công thức phân tử cho biết thành phần nguyên tố và số lượng nguyên tử của mỗi nguyên tố trong phân tử.<br>(b) Công thức đơn giản nhất cho biết tỉ lệ tối giản số nguyên tử của mỗi nguyên tố trong phân tử hợp chất hữu cơ.<br>(c) C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> có công thức đơn giản nhất là C<sub>2</sub>H<sub>4</sub>O.<br>(d) CH≡CH và CH<sub>2</sub>=CH–CH=CH<sub>2</sub> hơn kém nhau một nhóm –CH<sub>2</sub>– nên là đồng đẳng của nhau.<br>(e) Hợp chất hữu cơ C<sub>3</sub>H<sub>8</sub> có hai đồng phân cấu tạo, mạch hở.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 4.",
+      "B. 3.",
+      "C. 2.",
+      "D. 1."
+    ],
+    "answer": 1,
+    "explanation": "(a), (b), (c) đúng. (d) sai (C<sub>2</sub>H<sub>2</sub> và C<sub>4</sub>H<sub>6</sub> khác nhau C<sub>2</sub>H<sub>4</sub> và khác loại liên kết); (e) sai (C<sub>3</sub>H<sub>8</sub> chỉ có 1 CTCT). ⇒ 3 phát biểu đúng."
+  },
+  {
+    "id": "h11_dc_051",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức cấu tạo",
+    "level": "TH",
+    "question": "Hợp chất hữu cơ X có công thức cấu tạo như hình vẽ (CH<sub>3</sub>–CO–O–CH<sub>2</sub>–CH<sub>3</sub>). Cho các phát biểu sau:<br>(a) X có 6 nguyên tử carbon trong phân tử.<br>(b) Trong một phân tử X có 1 liên kết đôi.<br>(c) Công thức phân tử của X là C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>.<br>(d) Công thức đơn giản nhất của X là CH<sub>2</sub>O.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 1.",
+      "B. 3.",
+      "C. 2.",
+      "D. 4."
+    ],
+    "answer": 2,
+    "explanation": "(b) và (c) đúng. (a) sai (X có 4 C); (d) sai (CTĐGN là C<sub>2</sub>H<sub>4</sub>O). ⇒ 2 phát biểu đúng.",
+    "image": "images/hoa11/h11_dc_ethyl_acetate.webp"
+  },
+  {
+    "id": "h11_dc_052",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Khái niệm đồng phân – đồng đẳng",
+    "level": "NB",
+    "question": "Phát biểu nào sau đây không chính xác?",
+    "options": [
+      "A. Các chất có cùng công thức phân tử nhưng khác nhau về công thức cấu tạo là đồng phân của nhau.",
+      "B. Các chất có cùng khối lượng phân tử là đồng phân của nhau.",
+      "C. Các chất là đồng phân của nhau thì có cùng công thức phân tử.",
+      "D. Đồng đẳng là các chất có cấu tạo tương tự nhau (nên tính chất hóa học tương tự nhau), phân tử hơn kém nhau một hay nhiều nhóm –CH<sub>2</sub>–."
+    ],
+    "answer": 1,
+    "explanation": "B sai vì các chất cùng khối lượng phân tử chưa chắc cùng công thức phân tử (vd C<sub>2</sub>H<sub>4</sub> và CO cùng M = 28)."
+  },
+  {
+    "id": "h11_dc_053",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhóm chức trong Vanillin",
+    "level": "TH",
+    "question": "Vanillin là hợp chất thiên nhiên có mùi thơm đặc trưng, có công thức cấu tạo như hình vẽ. Nhận định nào sai về vanillin?",
+    "options": [
+      "A. Phân tử vanillin có nhóm chức aldehyde.",
+      "B. Phân tử vanillin có chứa nhóm chức alcohol.",
+      "C. Vanillin có công thức phân tử C<sub>8</sub>H<sub>8</sub>O<sub>3</sub>.",
+      "D. Vanillin thuộc loại hợp chất hữu cơ tạp chức."
+    ],
+    "answer": 1,
+    "explanation": "B sai: nhóm –OH gắn trực tiếp vào vòng benzene là nhóm chức PHENOL, không phải alcohol.",
+    "image": "images/hoa11/h11_dc_vanillin.webp"
+  },
+  {
+    "id": "h11_dc_054",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Cinnamaldehyde & o-Methoxycinnamaldehyde",
+    "level": "VD",
+    "question": "Trong tinh dầu quế có cinnamaldehyde (C<sub>6</sub>H<sub>5</sub>–CH=CH–CHO) và o-methoxycinnamaldehyde (o-CH<sub>3</sub>O–C<sub>6</sub>H<sub>4</sub>–CH=CH–CHO).",
+    "statements": [
+      {
+        "text": "Hai chất có cùng thành phần nguyên tố.",
+        "answer": true
+      },
+      {
+        "text": "Công thức đơn giản nhất của cinnamaldehyde giống với công thức phân tử.",
+        "answer": true
+      },
+      {
+        "text": "Hai chất đều có cùng độ bất bão hòa trong phân tử.",
+        "answer": true
+      },
+      {
+        "text": "Trên phổ hồng ngoại (IR), hai chất đều có sóng hấp thụ đặc trưng trong khoảng 1740–1685 cm<sup>−1</sup>.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng (đều gồm C, H, O). b) Đúng (C<sub>9</sub>H<sub>8</sub>O tối giản). c) Đúng (đều có vòng benzene k=4 + 1 C=C + 1 C=O ⇒ k = 6). d) Đúng (đều chứa nhóm –CHO có C=O vùng 1740–1685 cm<sup>−1</sup>)."
+  },
+  {
+    "id": "h11_dc_055",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Cấu tạo Proline",
+    "level": "TH",
+    "question": "Proline (công thức cấu tạo như hình bên) là xúc tác hữu cơ bất đối xứng nổi tiếng của giải Nobel Hóa học 2021.",
+    "statements": [
+      {
+        "text": "Proline là hợp chất đa chức.",
+        "answer": false
+      },
+      {
+        "text": "Proline có chứa một nhóm chức alcohol.",
+        "answer": false
+      },
+      {
+        "text": "Một phân tử proline có chứa 8 nguyên tử H.",
+        "answer": false
+      },
+      {
+        "text": "Phân tử proline chứa 17 nguyên tử của các nguyên tố.",
+        "answer": true
+      }
+    ],
+    "explanation": "Proline có CTPT C<sub>5</sub>H<sub>9</sub>NO<sub>2</sub> (5 + 9 + 1 + 2 = 17 nguyên tử): chứa 1 nhóm –COOH và 1 nhóm –NH– nên là hợp chất TẠP CHỨC (không phải đa chức, không có –OH alcohol), có 9 nguyên tử H.",
+    "image": "images/hoa11/h11_dc_proline.webp"
+  },
+  {
+    "id": "h11_dc_056",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chiết tinh dầu cam",
+    "level": "TH",
+    "question": "Cho sơ đồ tách tinh dầu cam bằng phương pháp chiết như hình vẽ.",
+    "statements": [
+      {
+        "text": "Cần nghiền nhỏ vỏ quả cam để chiết tinh dầu được nhanh hơn.",
+        "answer": true
+      },
+      {
+        "text": "Phần tinh dầu nằm chủ yếu ở phần màu vàng của quả cam.",
+        "answer": true
+      },
+      {
+        "text": "Có thể thay cồn 96° bằng nước.",
+        "answer": false
+      },
+      {
+        "text": "Trong quá trình ngâm ta đem ra ngoài ánh sáng để chiết nhanh hơn.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng (tăng diện tích tiếp xúc). b) Đúng (túi tinh dầu nằm ở lớp vỏ vàng). c) Sai (tinh dầu không tan trong nước). d) Sai (ánh sáng làm oxi hóa, phân hủy tinh dầu).",
+    "image": "images/hoa11/h11_dc_tinh_dau_cam.webp"
+  },
+  {
+    "id": "h11_dc_057",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Sắc kí cột",
+    "level": "TH",
+    "question": "Quan sát hình mô phỏng thí nghiệm sắc kí cột tách hỗn hợp 3 chất (a, b, c) ở hình bên.",
+    "statements": [
+      {
+        "text": "Chất bị hấp phụ mạnh nhất là chất a.",
+        "answer": true
+      },
+      {
+        "text": "Chất bị hấp phụ kém nhất là chất c.",
+        "answer": true
+      },
+      {
+        "text": "Thứ tự hòa tan trong dung môi giảm dần là a < b < c.",
+        "answer": false
+      },
+      {
+        "text": "Cơ sở của sắc kí dựa trên sự khác nhau về khả năng phân bố của mỗi chất trong dung môi thích hợp.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng (a di chuyển chậm nhất nên bị pha tĩnh hấp phụ mạnh nhất). b) Đúng (c di chuyển nhanh nhất). c) Sai (thứ tự hòa tan tăng dần a < b < c, giảm dần phải là c > b > a). d) Sai (sắc kí dựa trên sự khác nhau về khả năng hấp phụ lên pha tĩnh và hòa tan trong pha động).",
+    "image": "images/hoa11/h11_dc_sac_ky_cot_abc.webp"
+  },
+  {
+    "id": "h11_dc_058",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Ứng dụng tách biệt và tinh chế",
+    "level": "VD",
+    "question": "Xét các ứng dụng tách biệt và tinh chế hợp chất hữu cơ sau:",
+    "statements": [
+      {
+        "text": "Có thể tách riêng được acetic acid (t<sub>s</sub> = 118°C), ethanol (t<sub>s</sub> = 78,3°C) và ethyl acetate (t<sub>s</sub> = 77,1°C) ra khỏi hỗn hợp ester hóa bằng phương pháp chưng cất thường.",
+        "answer": false
+      },
+      {
+        "text": "Oxi hóa không hoàn toàn hỗn hợp o-xylene và p-xylene bằng HNO<sub>3</sub> thu được benzene-1,2-dicarboxylic acid (độ tan 6 g/L ở 25°C) và benzene-1,4-dicarboxylic acid (độ tan 0,065 g/L ở 25°C). Có thể tách 2 acid này bằng phương pháp kết tinh.",
+        "answer": true
+      },
+      {
+        "text": "Xăng, dầu là các phân đoạn chưng cất dầu mỏ gồm các hydrocarbon có nhiệt độ sôi gần nhau, được sử dụng làm nhiên liệu động cơ.",
+        "answer": true
+      },
+      {
+        "text": "Để tách tinh dầu chanh, bưởi, quế, hồi từ các cây, quả tương ứng, người ta thường sử dụng phương pháp chưng cất lôi cuốn hơi nước.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai vì ethanol (78,3°C) và ethyl acetate (77,1°C) có nhiệt độ sôi quá gần nhau (lại tạo hỗn hợp đẳng phí) nên không tách riêng được bằng chưng cất thường. b), c), d) Đúng."
+  },
+  {
+    "id": "h11_dc_059",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng đẳng – Đồng phân",
+    "level": "TH",
+    "question": "Xét các phát biểu về đồng đẳng và đồng phân:",
+    "statements": [
+      {
+        "text": "Đồng đẳng là hiện tượng các chất hơn kém nhau 1 hay nhiều nhóm –CH<sub>2</sub>–.",
+        "answer": false
+      },
+      {
+        "text": "Đồng phân là hiện tượng các chất cùng công thức phân tử và cùng công thức cấu tạo.",
+        "answer": false
+      },
+      {
+        "text": "C<sub>3</sub>H<sub>8</sub> và C<sub>4</sub>H<sub>10</sub> là đồng đẳng.",
+        "answer": true
+      },
+      {
+        "text": "C<sub>3</sub>H<sub>6</sub> và C<sub>4</sub>H<sub>8</sub> luôn là đồng đẳng.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (phải có thêm điều kiện cấu tạo và tính chất hóa học tương tự nhau). b) Sai (phải KHÁC công thức cấu tạo). c) Đúng (đều là alkane). d) Sai (nếu 1 chất là alkene, 1 chất là cycloalkane thì không cùng cấu tạo tương tự)."
+  },
+  {
+    "id": "h11_dc_060",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức khung phân tử",
+    "level": "TH",
+    "question": "Cho 5 công thức cấu tạo (1)–(5) như hình vẽ.",
+    "statements": [
+      {
+        "text": "Các công thức trên là công thức khung phân tử của chất.",
+        "answer": true
+      },
+      {
+        "text": "Công thức (2) và (4) biểu diễn cùng một hợp chất.",
+        "answer": false
+      },
+      {
+        "text": "(3) và (5) là hai chất đồng phân vì có cùng công thức phân tử.",
+        "answer": true
+      },
+      {
+        "text": "Có 2 chất là đồng phân vị trí nhóm chức của nhau.",
+        "answer": true
+      }
+    ],
+    "explanation": "(1) but-1-ene (C<sub>4</sub>H<sub>8</sub>); (2) butan-1-ol (C<sub>4</sub>H<sub>10</sub>O); (3) 2-methylpropene (C<sub>4</sub>H<sub>8</sub>); (4) butan-2-ol (C<sub>4</sub>H<sub>10</sub>O); (5) but-2-ene (C<sub>4</sub>H<sub>8</sub>). ⇒ a) Đúng; b) Sai (butan-1-ol và butan-2-ol là đồng phân vị trí); c) Đúng; d) Đúng ((2) và (4) là đồng phân vị trí nhóm –OH).",
+    "image": "images/hoa11/h11_dc_khung_5chat.webp"
+  },
+  {
+    "id": "h11_dc_061",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Tính khối lượng kết tinh",
+    "level": "TH",
+    "question": "Độ tan trong nước của monosodium glutamate (mì chính) ở 60°C là 112 g/100 g nước; ở 25°C là 74 g/100 g nước. Tính khối lượng monosodium glutamate kết tinh (theo gam) khi làm nguội 212 g dung dịch bão hòa ở 60°C xuống 25°C.",
+    "answer": "38",
+    "explanation": "212 g dd bão hòa ở 60°C gồm đúng 100 g nước và 112 g chất tan. Ở 25°C, 100 g nước chỉ hòa tan tối đa 74 g ⇒ m<sub>kết tinh</sub> = 112 − 74 = 38 g."
+  },
+  {
+    "id": "h11_dc_062",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Điều chế ethyl acetate",
+    "level": "VD",
+    "question": "Tiến hành điều chế ethyl acetate (CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>) từ 0,026 mol C<sub>2</sub>H<sub>5</sub>OH và 0,026 mol CH<sub>3</sub>COOH (xúc tác H<sub>2</sub>SO<sub>4</sub> đặc). Biết hiệu suất phản ứng là 47,3% và khối lượng riêng của ethyl acetate là D = 0,897 g/mL. Thể tích ethyl acetate (theo mL, làm tròn đến hàng phần trăm) thu được là bao nhiêu?",
+    "answer": "1,21",
+    "explanation": "n<sub>ester</sub> = 0,026 × 0,473 = 0,012298 mol ⇒ m = 0,012298 × 88 = 1,0822 g ⇒ V = 1,0822 / 0,897 ≈ 1,21 mL."
+  },
+  {
+    "id": "h11_dc_063",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Quy trình kết tinh benzoic acid",
+    "level": "TH",
+    "question": "Hình ảnh dưới đây mô tả 4 bước thực hiện khi kết tinh lại benzoic acid (đánh số 1, 2, 3, 4 không theo thứ tự). Xác định thứ tự các bước cần thực hiện đúng (viết liền 4 chữ số).",
+    "answer": "2314",
+    "explanation": "Thứ tự đúng: (2) Đun hoàn lưu hòa tan chất rắn → (3) Lọc nóng loại tạp chất không tan → (1) Để nguội trong cốc thủy tinh cho tinh thể kết tinh → (4) Lọc hút chân không thu tinh thể sạch ⇒ 2314.",
+    "image": "images/hoa11/h11_dc_ket_tinh_benzoic.webp"
+  },
+  {
+    "id": "h11_dc_064",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Sắc kí cột tách hormone",
+    "level": "TH",
+    "question": "Phương pháp sắc kí cột dùng để tách estriol (1), estradiol (2) và estrone (3) cho kết quả như hình vẽ. Sắp xếp các chất (ghi số thứ tự viết liền không cách) theo thứ tự tăng dần khả năng hòa tan trong dung môi (pha động).",
+    "answer": "123",
+    "explanation": "Chất hòa tan càng tốt trong pha động sẽ đi xuống càng nhanh: estrone (3) đi nhanh nhất, tiếp đến estradiol (2), chậm nhất là estriol (1). Vậy thứ tự tăng dần khả năng hòa tan là 123.",
+    "image": "images/hoa11/h11_dc_estriol_estrone.webp"
+  },
+  {
+    "id": "h11_dc_065",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đếm hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Cho dãy các chất: CaC<sub>2</sub>, CO<sub>2</sub>, HCOOH, C<sub>2</sub>H<sub>6</sub>O, CH<sub>3</sub>COOH, CH<sub>3</sub>Cl, NaCl, K<sub>2</sub>CO<sub>3</sub>. Số hợp chất hữu cơ trong dãy chất trên là bao nhiêu?",
+    "answer": "4",
+    "explanation": "4 hợp chất hữu cơ: HCOOH, C<sub>2</sub>H<sub>6</sub>O, CH<sub>3</sub>COOH, CH<sub>3</sub>Cl. (CaC<sub>2</sub>, CO<sub>2</sub>, NaCl, K<sub>2</sub>CO<sub>3</sub> là vô cơ)."
+  },
+  {
+    "id": "h11_dc_066",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đặc điểm phản ứng hữu cơ",
+    "level": "NB",
+    "question": "Cho các đặc điểm của phản ứng hóa học:<br>(a) xảy ra với tốc độ chậm, thời gian phản ứng kéo dài;<br>(b) xảy ra không hoàn toàn, đến một hiệu suất nhất định;<br>(c) xảy ra theo nhiều hướng, tạo hỗn hợp sản phẩm;<br>(d) cần có xúc tác hoặc đun nóng để tăng tốc độ phản ứng.<br>Số đặc điểm là đặc điểm chung của phản ứng hữu cơ là bao nhiêu?",
+    "answer": "4",
+    "explanation": "Cả 4 ý (a), (b), (c), (d) đều là đặc điểm chung của phản ứng hóa học hữu cơ."
+  },
+  {
+    "id": "h11_dc_067",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đọc phổ khối lượng (MS)",
+    "level": "NB",
+    "question": "Phổ khối lượng của chất X được cho trong hình dưới đây. Khối lượng phân tử chất X có giá trị là bao nhiêu?",
+    "answer": "46",
+    "explanation": "Peak ion phân tử [M<sup>+</sup>] có giá trị m/z lớn nhất là 46 ⇒ M<sub>X</sub> = 46.",
+    "image": "images/hoa11/h11_dc_ms_46.webp"
+  },
+  {
+    "id": "h11_dc_068",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đọc phổ hồng ngoại (IR)",
+    "level": "TH",
+    "question": "Cho 4 chất có công thức cấu tạo (1), (2), (3), (4) như hình bên. Có mấy chất trong các chất trên có tín hiệu trên phổ hồng ngoại ở khoảng số sóng 1750–1680 cm<sup>−1</sup>?",
+    "answer": "2",
+    "explanation": "Vùng 1750–1680 cm<sup>−1</sup> đặc trưng cho liên kết C=O: có 2 chất chứa C=O là (3) carboxylic acid (–COOH) và (4) aldehyde (–CH=O).",
+    "image": "images/hoa11/h11_dc_ir_4chat.webp"
+  },
+  {
+    "id": "h11_dc_069",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Lập công thức phân tử",
+    "level": "NB",
+    "question": "Chất hữu cơ X có công thức đơn giản nhất C<sub>2</sub>H<sub>4</sub>O và có phân tử khối bằng 88. Tổng số nguyên tử trong công thức phân tử của X là bao nhiêu?",
+    "answer": "14",
+    "explanation": "(C<sub>2</sub>H<sub>4</sub>O)<sub>n</sub> = 44n = 88 ⇒ n = 2 ⇒ CTPT C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> ⇒ tổng số nguyên tử = 4 + 8 + 2 = 14."
+  },
+  {
+    "id": "h11_dc_070",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức phân tử Vitamin C",
+    "level": "TH",
+    "question": "Phân tích định lượng vitamin C thu được %C = 40,91%; %H = 4,545%; %O = 54,545%. Phổ khối lượng cho thấy phân tử khối của vitamin C là 176. Tổng số nguyên tử các nguyên tố trong phân tử vitamin C là bao nhiêu?",
+    "answer": "20",
+    "explanation": "Số C = 176×0,4091/12 = 6; H = 176×0,04545 = 8; O = 176×0,54545/16 = 6 ⇒ C<sub>6</sub>H<sub>8</sub>O<sub>6</sub> ⇒ tổng số nguyên tử = 6 + 8 + 6 = 20."
+  },
+  {
+    "id": "h11_dc_071",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Khái niệm & đặc điểm hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Hợp chất của carbon là hợp chất hữu cơ, trừ một số hợp chất như oxide của carbon, muối carbonate, các cyanide, các carbide.",
+    "statements": [
+      {
+        "text": "Hợp chất hữu cơ nhất thiết phải chứa nguyên tố C và H.",
+        "answer": false
+      },
+      {
+        "text": "Liên kết chủ yếu trong hợp chất hữu cơ là liên kết cộng hóa trị.",
+        "answer": true
+      },
+      {
+        "text": "Hợp chất hữu cơ thường có nhiệt độ nóng chảy, nhiệt độ sôi cao, tan ít trong nước.",
+        "answer": false
+      },
+      {
+        "text": "Hợp chất hữu cơ thường dễ cháy, kém bền nhiệt, phản ứng thường xảy ra chậm, theo nhiều hướng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (chỉ nhất thiết chứa C, không bắt buộc có H như CCl<sub>4</sub>). b) Đúng. c) Sai (t<sub>nc</sub>, t<sub>s</sub> thường thấp). d) Đúng."
+  },
+  {
+    "id": "h11_dc_072",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phân loại hợp chất hữu cơ",
+    "level": "TH",
+    "question": "Cho các hợp chất sau: (1) CaCO<sub>3</sub>; (2) CH<sub>2</sub>=CH–Cl; (3) C<sub>6</sub>H<sub>5</sub>–CH=O; (4) HOOC–COOH; (5) NH<sub>4</sub>HCO<sub>3</sub>; (6) CO<sub>2</sub>.",
+    "statements": [
+      {
+        "text": "Có 4 hợp chất hữu cơ trong các hợp chất trên.",
+        "answer": false
+      },
+      {
+        "text": "Các hợp chất hữu cơ trong các hợp chất trên đều chứa liên kết C–C.",
+        "answer": true
+      },
+      {
+        "text": "Chất (4) có công thức ngậm nước CO<sub>2</sub>·CO·H<sub>2</sub>O nên không phải là hợp chất hữu cơ.",
+        "answer": false
+      },
+      {
+        "text": "Các hợp chất hữu cơ trong các hợp chất trên đều chứa liên kết C=C.",
+        "answer": false
+      }
+    ],
+    "explanation": "Chỉ có 3 chất hữu cơ: (2), (3), (4) ⇒ a) Sai; b) Đúng (cả 3 đều có liên kết C–C); c) Sai (HOOC–COOH là oxalic acid, chất hữu cơ); d) Sai ((4) không có liên kết C=C)."
+  },
+  {
+    "id": "h11_dc_073",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhận biết nhóm chức",
+    "level": "NB",
+    "question": "Xét các phát biểu về phân loại hợp chất hữu cơ sau:",
+    "statements": [
+      {
+        "text": "CH<sub>4</sub>, CH<sub>2</sub>=CH<sub>2</sub> và CH≡CH là những hydrocarbon.",
+        "answer": true
+      },
+      {
+        "text": "CH<sub>3</sub>OH và HOCH<sub>2</sub>–CH<sub>2</sub>OH là những alcohol.",
+        "answer": true
+      },
+      {
+        "text": "CH<sub>3</sub>COOH và CH<sub>2</sub>(COOH)<sub>2</sub> là những carboxylic acid.",
+        "answer": true
+      },
+      {
+        "text": "CH<sub>3</sub>CH=O và CH<sub>3</sub>COCH<sub>3</sub> là những aldehyde.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), b), c) Đúng. d) Sai vì CH<sub>3</sub>COCH<sub>3</sub> (acetone) là ketone, không phải aldehyde."
+  },
+  {
+    "id": "h11_dc_074",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Hợp chất đa chức – tạp chức",
+    "level": "TH",
+    "question": "Xét các chất sau: (1) CH<sub>3</sub>–CH<sub>2</sub>OH, (2) HOCH<sub>2</sub>–CH<sub>2</sub>OH, (3) CH<sub>2</sub>OH–CHOH–CH<sub>2</sub>OH, (4) CH<sub>3</sub>–CHOH–COOH, (5) H<sub>2</sub>N[CH<sub>2</sub>]<sub>6</sub>NH<sub>2</sub>, (6) HOOC–[CH<sub>2</sub>]<sub>2</sub>–CH(NH<sub>2</sub>)–COOH, (7) HOOC[CH<sub>2</sub>]<sub>3</sub>COOH.",
+    "statements": [
+      {
+        "text": "Số hợp chất hữu cơ đa chức (có 2 nhóm chức giống nhau trở lên) bằng 4.",
+        "answer": true
+      },
+      {
+        "text": "Số hợp chất hữu cơ tạp chức (có 2 nhóm chức khác nhau trở lên) bằng 2.",
+        "answer": true
+      },
+      {
+        "text": "Số hợp chất hữu cơ thuộc loại alcohol bằng 3.",
+        "answer": true
+      },
+      {
+        "text": "Số hợp chất hữu cơ thuộc loại carboxylic acid bằng 3.",
+        "answer": false
+      }
+    ],
+    "explanation": "Đa chức: (2), (3), (5), (7) = 4 ⇒ a) Đúng. Tạp chức: (4), (6) = 2 ⇒ b) Đúng. Alcohol thuần: (1), (2), (3) = 3 ⇒ c) Đúng. Carboxylic acid thuần: chỉ có (7) = 1 (nếu tính có nhóm –COOH gồm (4), (6), (7) nhưng (4) là hydroxy acid, (6) là amino acid) ⇒ d) Sai."
+  },
+  {
+    "id": "h11_dc_075",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đặc điểm phản ứng hữu cơ",
+    "level": "TH",
+    "question": "Xét các phát biểu về đặc điểm chung của hợp chất hữu cơ và phản ứng hữu cơ:",
+    "statements": [
+      {
+        "text": "Trong hợp chất hữu cơ, nguyên tố carbon có thể liên kết với nguyên tố khác hoặc với nhau tạo thành mạch carbon.",
+        "answer": true
+      },
+      {
+        "text": "Liên kết hóa học chủ yếu trong hợp chất hữu cơ hình thành do sự góp chung electron.",
+        "answer": true
+      },
+      {
+        "text": "Phản ứng hữu cơ thường cần đun nóng để làm tăng hiệu suất phản ứng.",
+        "answer": false
+      },
+      {
+        "text": "Chất xúc tác thường dùng trong phản ứng hữu cơ chỉ đóng vai trò tăng tốc độ phản ứng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), b), d) Đúng. c) Sai (đun nóng chủ yếu để tăng tốc độ phản ứng; với phản ứng tỏa nhiệt thuận nghịch, tăng nhiệt độ còn làm giảm hiệu suất)."
+  },
+  {
+    "id": "h11_dc_076",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Hydrocarbon và dẫn xuất",
+    "level": "NB",
+    "question": "Cho các hợp chất: CH<sub>4</sub>, C<sub>2</sub>H<sub>5</sub>OH, CCl<sub>4</sub>, CH<sub>3</sub>NH<sub>2</sub>, C<sub>4</sub>H<sub>4</sub>S, NaHCO<sub>3</sub>.",
+    "statements": [
+      {
+        "text": "Có 1 chất là hydrocarbon.",
+        "answer": true
+      },
+      {
+        "text": "Có 4 hợp chất hữu cơ.",
+        "answer": false
+      },
+      {
+        "text": "Có 4 hợp chất là dẫn xuất của hydrocarbon.",
+        "answer": true
+      },
+      {
+        "text": "Hợp chất CCl<sub>4</sub> không thể là dẫn xuất của hydrocarbon vì không chứa nguyên tử H.",
+        "answer": false
+      }
+    ],
+    "explanation": "Có 5 hợp chất hữu cơ (trừ NaHCO<sub>3</sub>): 1 hydrocarbon (CH<sub>4</sub>) và 4 dẫn xuất (C<sub>2</sub>H<sub>5</sub>OH, CCl<sub>4</sub>, CH<sub>3</sub>NH<sub>2</sub>, C<sub>4</sub>H<sub>4</sub>S). CCl<sub>4</sub> là dẫn xuất halogen của CH<sub>4</sub> (thay cả 4 H bằng 4 Cl)."
+  },
+  {
+    "id": "h11_dc_077",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Tính chất vật lí hợp chất hữu cơ",
+    "level": "NB",
+    "question": "So sánh nhiệt độ nóng chảy và nhiệt độ sôi: C<sub>2</sub>H<sub>5</sub>OH (−114,14°C; 78,3°C), CH<sub>2</sub>Cl<sub>2</sub> (−95°C; 39,8°C) với KOH (406°C; 1327°C), CaCl<sub>2</sub> (775°C; 1935°C).",
+    "statements": [
+      {
+        "text": "Các hợp chất cho trong bảng đều là hợp chất hữu cơ.",
+        "answer": false
+      },
+      {
+        "text": "Bảng trên cho thấy nhiệt độ sôi của hợp chất hữu cơ cao hơn hợp chất vô cơ có khối lượng phân tử gần bằng nhau.",
+        "answer": false
+      },
+      {
+        "text": "Bảng trên cho thấy nhiệt độ nóng chảy của hợp chất hữu cơ thấp hơn hợp chất vô cơ có khối lượng phân tử gần bằng nhau.",
+        "answer": true
+      },
+      {
+        "text": "Các hợp chất CH<sub>2</sub>Cl<sub>2</sub> và C<sub>2</sub>H<sub>5</sub>OH đều là các dẫn xuất halogen.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (KOH, CaCl<sub>2</sub> là vô cơ). b) Sai (nhiệt độ sôi hợp chất hữu cơ thấp hơn nhiều). c) Đúng. d) Sai (C<sub>2</sub>H<sub>5</sub>OH là alcohol)."
+  },
+  {
+    "id": "h11_dc_078",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phân loại hợp chất hữu cơ",
+    "level": "NB",
+    "question": "Khi phân loại, người ta chia hợp chất hữu cơ thành hai loại là hydrocarbon và dẫn xuất của hydrocarbon.",
+    "statements": [
+      {
+        "text": "Hydrocarbon là những hợp chất chỉ được tạo thành từ hai nguyên tố hydrogen và oxygen.",
+        "answer": false
+      },
+      {
+        "text": "Các hợp chất CH<sub>3</sub>OH, CH<sub>3</sub>NH<sub>2</sub>, CH<sub>3</sub>COOH đều là dẫn xuất hydrocarbon.",
+        "answer": true
+      },
+      {
+        "text": "Khi một hay nhiều nguyên tử hydrogen trong phân tử hydrocarbon được thay thế bằng một hay nhiều nguyên tử hay nhóm nguyên tử khác thì thu được dẫn xuất hydrocarbon.",
+        "answer": true
+      },
+      {
+        "text": "Các chất CH<sub>4</sub>, CH<sub>2</sub>=CH<sub>2</sub>, CH<sub>3</sub>Cl đều là hydrocarbon.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (carbon và hydrogen). b), c) Đúng. d) Sai (CH<sub>3</sub>Cl là dẫn xuất halogen)."
+  },
+  {
+    "id": "h11_dc_079",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phân loại hydrocarbon qua CTCT",
+    "level": "TH",
+    "question": "Xét 8 chất (1)–(8) có công thức cấu tạo như hình vẽ.",
+    "statements": [
+      {
+        "text": "Số hydrocarbon bằng 5.",
+        "answer": true
+      },
+      {
+        "text": "Số dẫn xuất hydrocarbon bằng 3.",
+        "answer": true
+      },
+      {
+        "text": "Số hydrocarbon no bằng 2.",
+        "answer": true
+      },
+      {
+        "text": "Số hydrocarbon không no bằng 3.",
+        "answer": false
+      }
+    ],
+    "explanation": "5 hydrocarbon: (1) CH<sub>4</sub> (no), (5) C<sub>2</sub>H<sub>6</sub> (no), (6) C<sub>2</sub>H<sub>4</sub> (không no), (7) C<sub>2</sub>H<sub>2</sub> (không no), (8) C<sub>6</sub>H<sub>6</sub> (thơm). 3 dẫn xuất: (2), (3), (4). Số hydrocarbon không no mạch hở = 2 (benzene xếp loại hydrocarbon thơm) ⇒ a) Đúng, b) Đúng, c) Đúng, d) Sai.",
+    "image": "images/hoa11/h11_dc_ds_8chat.webp"
+  },
+  {
+    "id": "h11_dc_080",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nhóm chức trong hợp chất tự nhiên",
+    "level": "TH",
+    "question": "Từ một loài dương xỉ họ Gleicheniaceae, các nhà khoa học phân lập được hợp chất X (luteolin) có công thức cấu tạo như hình bên.",
+    "statements": [
+      {
+        "text": "Hợp chất X có chứa 4 nhóm chức alcohol.",
+        "answer": false
+      },
+      {
+        "text": "Hợp chất X có chứa nhóm chức ether.",
+        "answer": true
+      },
+      {
+        "text": "Hợp chất X có chứa nhóm chức ketone.",
+        "answer": true
+      },
+      {
+        "text": "Hợp chất X là hợp chất đa chức.",
+        "answer": false
+      }
+    ],
+    "explanation": "Cả 4 nhóm –OH đều gắn trực tiếp vào vòng thơm (nhóm phenol, không phải alcohol) ⇒ a) Sai; có cầu –O– (ether) và C=O (ketone) ⇒ b), c) Đúng; chứa nhiều loại nhóm chức khác nhau nên là TẠP CHỨC ⇒ d) Sai.",
+    "image": "images/hoa11/h11_dc_ds_duong_xi.webp"
+  },
+  {
+    "id": "h11_dc_081",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Nguyên tắc phổ hồng ngoại (IR)",
+    "level": "TH",
+    "question": "Xét các phát biểu về phương pháp phổ hồng ngoại (IR):",
+    "statements": [
+      {
+        "text": "Nhóm nguyên tử ứng với tín hiệu về số sóng đặc trưng trên phổ IR gọi là nhóm chức.",
+        "answer": true
+      },
+      {
+        "text": "Tín hiệu về số sóng trên phổ IR nằm trong cùng khoảng đặc trưng đối với các hợp chất hữu cơ có cùng nhóm chức.",
+        "answer": true
+      },
+      {
+        "text": "Mỗi nhóm nguyên tử khác nhau có khoảng số sóng hấp thụ đặc trưng trên phổ IR khác nhau.",
+        "answer": true
+      },
+      {
+        "text": "Phổ IR có thể xác định chính xác số lượng nhóm chức giống nhau có trong phân tử hợp chất hữu cơ.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), b), c) Đúng. d) Sai (phổ IR giúp nhận biết LOẠI nhóm chức, không trực tiếp đếm chính xác số lượng nhóm chức giống nhau)."
+  },
+  {
+    "id": "h11_dc_082",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đọc phổ hồng ngoại (IR)",
+    "level": "NB",
+    "question": "Quan sát hình ảnh minh họa phổ hồng ngoại (IR) dưới đây:",
+    "statements": [
+      {
+        "text": "Thông qua việc phân tích phổ IR, ta có thể dự đoán được sự có mặt của các nhóm chức xuất hiện trong một hợp chất nghiên cứu.",
+        "answer": true
+      },
+      {
+        "text": "Trên phổ hồng ngoại, trục nằm ngang biểu diễn số sóng (cm<sup>−1</sup>) còn trục thẳng đứng biểu diễn độ truyền qua (hoặc độ hấp thụ) theo %.",
+        "answer": true
+      },
+      {
+        "text": "Trên phổ IR có các tín hiệu (peak) của cực đại hấp thụ (hoặc cực tiểu truyền qua) ứng với những dao động đặc trưng của các nhóm nguyên tử.",
+        "answer": true
+      },
+      {
+        "text": "Dùng tín hiệu từ phổ IR có thể quy kết được hoàn toàn công thức cấu tạo của một hợp chất bất kỳ.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), b), c) Đúng. d) Sai (chỉ dựa vào phổ IR không đủ xác định hoàn toàn CTCT, cần kết hợp MS, NMR...).",
+    "image": "images/hoa11/h11_dc_ds_ir_minh_hoa.webp"
+  },
+  {
+    "id": "h11_dc_083",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phân biệt chất bằng phổ IR",
+    "level": "TH",
+    "question": "Cho hai hợp chất hữu cơ (A) C<sub>2</sub>H<sub>5</sub>OH và (B) CH<sub>3</sub>CHO có công thức cấu tạo như hình vẽ.",
+    "statements": [
+      {
+        "text": "A và B đều là dẫn xuất hydrocarbon.",
+        "answer": true
+      },
+      {
+        "text": "A có nhóm chức alcohol, B có nhóm chức carboxylic acid.",
+        "answer": false
+      },
+      {
+        "text": "Liên kết hóa học trong phân tử hai chất A và B đều là liên kết cộng hóa trị.",
+        "answer": true
+      },
+      {
+        "text": "Không thể dùng phổ hồng ngoại (IR) để phân biệt được hai hợp chất trên.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng. b) Sai (B là aldehyde –CHO). c) Đúng. d) Sai (A có mũi rộng O–H ở 3500–3200 cm<sup>−1</sup>, còn B có mũi C=O ở ~1720 cm<sup>−1</sup> nên phân biệt rất dễ).",
+    "image": "images/hoa11/h11_dc_ds_ab_c16.webp"
+  },
+  {
+    "id": "h11_dc_084",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phân tích phổ IR của hợp chất X",
+    "level": "TH",
+    "question": "Kết quả phổ IR của một hợp chất hữu cơ (X) được thể hiện qua hình dưới đây (biết O–H alcohol: 3500–3200; O–H acid: 3300–2500; C=O ketone: 1715–1666; C=O acid: 1760–1690 cm<sup>−1</sup>).",
+    "statements": [
+      {
+        "text": "Phổ IR của (X) có tín hiệu của amine bậc 1.",
+        "answer": false
+      },
+      {
+        "text": "Phổ IR của (X) có tín hiệu của –OH trong alcohol.",
+        "answer": false
+      },
+      {
+        "text": "Phổ IR của (X) có tín hiệu của –C=O trong ketone.",
+        "answer": false
+      },
+      {
+        "text": "Phổ IR của (X) có tín hiệu của –OH trong carboxylic acid.",
+        "answer": true
+      }
+    ],
+    "explanation": "Phổ có dải hấp thụ rất rộng, tù từ 3300–2500 cm<sup>−1</sup> đặc trưng cho liên kết O–H của carboxylic acid, kèm mũi C=O mạnh ở ~1710 cm<sup>−1</sup> ⇒ a), b), c) Sai; d) Đúng.",
+    "image": "images/hoa11/h11_dc_ds_ir_x17.webp"
+  },
+  {
+    "id": "h11_dc_085",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phân tích phổ IR của chất A",
+    "level": "TH",
+    "question": "Phổ IR của chất A được cho như hình dưới (có mũi 3281, 2968, 2814, 1452, 1378 cm<sup>−1</sup>; không có mũi hấp thụ mạnh quanh 1700 cm<sup>−1</sup>).",
+    "statements": [
+      {
+        "text": "Hợp chất A có chứa liên kết C=O.",
+        "answer": false
+      },
+      {
+        "text": "Hợp chất A không chứa liên kết O–H.",
+        "answer": false
+      },
+      {
+        "text": "Tín hiệu hấp thụ ở số sóng 3281 cm<sup>−1</sup> đặc trưng cho liên kết N–H.",
+        "answer": false
+      },
+      {
+        "text": "Hợp chất A có thể là aldehyde.",
+        "answer": false
+      }
+    ],
+    "explanation": "Phổ không có mũi C=O ở ~1700 cm<sup>−1</sup> (⇒ loại C=O và aldehyde), có mũi tù rộng điển hình của liên kết O–H alcohol ở 3281 cm<sup>−1</sup> ⇒ cả 4 phát biểu đều Sai.",
+    "image": "images/hoa11/h11_dc_ds_ir_a18.webp"
+  },
+  {
+    "id": "h11_dc_086",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Dự đoán nhóm chức từ số sóng IR",
+    "level": "TH",
+    "question": "Hợp chất X mạch hở có thành phần các nguyên tố C, H và O. Trên phổ hồng ngoại của hợp chất X có tín hiệu hấp thụ đặc trưng ở khoảng 1750–1700 cm<sup>−1</sup> và không có dải O–H.",
+    "statements": [
+      {
+        "text": "X có liên kết C=O.",
+        "answer": true
+      },
+      {
+        "text": "X có nhóm chức –OH.",
+        "answer": false
+      },
+      {
+        "text": "X có nhóm chức –COOH.",
+        "answer": false
+      },
+      {
+        "text": "X có nhóm chức –NH–.",
+        "answer": false
+      }
+    ],
+    "explanation": "Số sóng 1750–1700 cm<sup>−1</sup> đặc trưng cho liên kết C=O; không có dải O–H và không chứa N nên loại –OH, –COOH, –NH– ⇒ a) Đúng; b), c), d) Sai."
+  },
+  {
+    "id": "h11_dc_087",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Geraniol và Citral",
+    "level": "TH",
+    "question": "Geraniol (tinh dầu hoa hồng) và citral (tinh dầu sả) có công thức cấu tạo như hình vẽ.",
+    "statements": [
+      {
+        "text": "Geraniol có chứa nhóm chức alcohol, citral chứa nhóm chức ketone.",
+        "answer": false
+      },
+      {
+        "text": "Geraniol thuộc loại hydrocarbon.",
+        "answer": false
+      },
+      {
+        "text": "Số sóng hấp thụ đặc trưng trên phổ IR của nhóm C=O trong citral khoảng 1740–1685 cm<sup>−1</sup>.",
+        "answer": true
+      },
+      {
+        "text": "Số sóng hấp thụ đặc trưng trên phổ IR của nhóm O–H trong geraniol khoảng 1760–1690 cm<sup>−1</sup>.",
+        "answer": false
+      }
+    ],
+    "explanation": "Citral chứa nhóm –CH=O (aldehyde, không phải ketone) nên a) Sai, c) Đúng. Geraniol chứa O nên là dẫn xuất hydrocarbon (b Sai) và O–H hấp thụ vùng 3500–3200 cm<sup>−1</sup> (d Sai).",
+    "image": "images/hoa11/h11_dc_ds_geraniol_citral.webp"
+  },
+  {
+    "id": "h11_dc_088",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp chưng cất",
+    "level": "NB",
+    "question": "Chưng cất là một trong những phương pháp phổ biến dùng để tách hợp chất hữu cơ.",
+    "statements": [
+      {
+        "text": "Chưng cất là phương pháp tách chất lỏng dựa vào sự khác nhau về nhiệt độ sôi của các chất lỏng trong hỗn hợp ở một áp suất nhất định.",
+        "answer": true
+      },
+      {
+        "text": "Trong phương pháp chưng cất, chất có nhiệt độ sôi cao hơn chuyển thành hơi sớm hơn, khi gặp lạnh ngưng tụ thành chất lỏng.",
+        "answer": false
+      },
+      {
+        "text": "Để tách ethanol ra khỏi hỗn hợp ethanol và nước người ta sử dụng phương pháp chưng cất.",
+        "answer": true
+      },
+      {
+        "text": "Để tách benzene (t<sub>s</sub> = 80,1°C) và aniline (t<sub>s</sub> = 184,1°C) có thể dùng phương pháp chưng cất.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), c), d) Đúng. b) Sai vì chất có nhiệt độ sôi THẤP hơn sẽ chuyển thành hơi sớm hơn."
+  },
+  {
+    "id": "h11_dc_089",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp chiết",
+    "level": "NB",
+    "question": "Phương pháp chiết là một trong những phương pháp dùng để tách, tinh chế hợp chất hữu cơ.",
+    "statements": [
+      {
+        "text": "Phương pháp chiết dùng để tách biệt và tinh chế những chất hữu cơ có nhiệt độ sôi khác nhau.",
+        "answer": false
+      },
+      {
+        "text": "Để tách riêng hỗn hợp gồm dầu ăn và nước, có thể sử dụng phương pháp chiết.",
+        "answer": true
+      },
+      {
+        "text": "Trong phương pháp chiết, chất lỏng nhẹ hơn sẽ được chiết ra trước.",
+        "answer": false
+      },
+      {
+        "text": "Để tách β-carotene từ nước ép cà rốt người ta có thể sử dụng dung môi hexane.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (chiết dựa vào độ tan khác nhau trong hai môi trường không trộn lẫn). b) Đúng. c) Sai (chất lỏng NẶNG hơn ở lớp dưới được xả ra trước). d) Đúng."
+  },
+  {
+    "id": "h11_dc_090",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chiết iodine bằng hexane",
+    "level": "TH",
+    "question": "Thêm hexane vào dung dịch iodine trong nước, lắc đều rồi để yên, sau đó tách lớp hữu cơ và làm bay hơi dung môi (như hình vẽ).",
+    "statements": [
+      {
+        "text": "Để thu lấy iodine từ dung dịch iodine trong nước ta dùng phương pháp chiết lỏng – rắn.",
+        "answer": false
+      },
+      {
+        "text": "Dụng cụ sử dụng trong thí nghiệm trên là phễu chiết.",
+        "answer": true
+      },
+      {
+        "text": "Để tách riêng phần nước và phần hữu cơ từ phễu chiết ta mở khóa phễu chiết, lần lượt thu lấy phần nước ở dưới và phần hữu cơ ở trên riêng biệt.",
+        "answer": true
+      },
+      {
+        "text": "Sau khi lắc, iodine tan tốt trong hexane hơn nên trong hexane nồng độ iodine cao hơn và tạo thành dung dịch có màu tím.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (chiết lỏng – lỏng). b), c), d) Đúng.",
+    "image": "images/hoa11/h11_dc_ds_chiet_i2.webp"
+  },
+  {
+    "id": "h11_dc_091",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp kết tinh",
+    "level": "NB",
+    "question": "Phương pháp kết tinh là một trong những phương pháp dùng để tách, tinh chế hợp chất hữu cơ.",
+    "statements": [
+      {
+        "text": "Phương pháp kết tinh dùng để tách biệt và tinh chế những chất hữu cơ ở dạng lỏng.",
+        "answer": false
+      },
+      {
+        "text": "Cơ sở của phương pháp kết tinh là dựa vào độ tan khác nhau và sự thay đổi độ tan của chúng theo nhiệt độ.",
+        "answer": true
+      },
+      {
+        "text": "Tinh chế đường đỏ thành đường trắng có sử dụng phương pháp kết tinh.",
+        "answer": true
+      },
+      {
+        "text": "Tách lấy muối ăn từ nước biển dựa trên cơ sở của phương pháp kết tinh.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (dùng cho chất rắn). b), c), d) Đúng."
+  },
+  {
+    "id": "h11_dc_092",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phương pháp sắc kí cột",
+    "level": "NB",
+    "question": "Sắc kí cột là phương pháp tách biệt và tinh chế hỗn hợp các chất dựa vào sự phân bố khác nhau giữa pha động và pha tĩnh.",
+    "statements": [
+      {
+        "text": "Phương pháp sắc kí cột thường dùng để tách các chất vô cơ có hàm lượng nhỏ và khó tách ra khỏi nhau.",
+        "answer": false
+      },
+      {
+        "text": "Sắc ký là một phương pháp vật lý được sử dụng để tách và phân tích hỗn hợp phức tạp.",
+        "answer": true
+      },
+      {
+        "text": "Nguyên lý cơ bản của cơ chế tách sắc ký dựa trên khả năng hấp phụ lên pha tĩnh và hòa tan trong pha động của các chất phân tích.",
+        "answer": true
+      },
+      {
+        "text": "Dung môi và dung dịch mẫu chất cần tách di chuyển qua cột trong sắc kí cột thuộc pha động.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (thường dùng tách hỗn hợp chất hữu cơ). b), c), d) Đúng."
+  },
+  {
+    "id": "h11_dc_093",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Bộ dụng cụ chưng cất thường",
+    "level": "TH",
+    "question": "Để tách các chất lỏng có nhiệt độ sôi khác nhau nhiều, ta lắp bộ dụng cụ chưng cất thường như hình vẽ.",
+    "statements": [
+      {
+        "text": "Nhiệt kế giúp kiểm soát nhiệt độ của hơi đang chưng cất.",
+        "answer": true
+      },
+      {
+        "text": "Đá bọt có vai trò xúc tác cho quá trình bay hơi.",
+        "answer": false
+      },
+      {
+        "text": "Nước làm lạnh luôn đi vào ở đầu thấp và đi ra ở đầu cao hơn của ống sinh hàn.",
+        "answer": true
+      },
+      {
+        "text": "Chất lỏng thu được trong bình hứng sau chưng cất lần đầu thường chưa tinh khiết tuyệt đối, có thể cần chưng cất lại hoặc kết hợp phương pháp khác.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), c), d) Đúng. b) Sai (đá bọt có vai trò điều hòa sự sôi, chống sôi bùng, không phải chất xúc tác).",
+    "image": "images/hoa11/h11_dc_ds_chung_cat_thuong.webp"
+  },
+  {
+    "id": "h11_dc_094",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chiết và kết tinh Rutin từ hoa hòe",
+    "level": "VD",
+    "question": "Một mẫu hoa hòe có hàm lượng rutin là 26%. Đun sôi hoa hòe với nước (100°C) để chiết lấy rutin. Biết độ tan của rutin là 5,2 g/L nước ở 100°C và 0,125 g/L nước ở 25°C.",
+    "statements": [
+      {
+        "text": "Rutin được tách từ hoa hòe theo phương pháp chiết lỏng – rắn.",
+        "answer": true
+      },
+      {
+        "text": "Sử dụng nước dư nhiều có thể tách kết tinh được lượng rutin nhiều hơn.",
+        "answer": false
+      },
+      {
+        "text": "Cần dùng ít nhất 5 lít nước để hòa tan hết lượng rutin có trong 100 gam hoa hòe ở 100°C.",
+        "answer": true
+      },
+      {
+        "text": "Nếu hòa tan hoàn toàn rutin trong 100 gam hoa hòe bằng lượng nước tối thiểu ở 100°C rồi hạ xuống 25°C sẽ tách ra được 25,5 gam rutin.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng. b) Sai (nước càng nhiều thì lượng rutin còn tan lại ở 25°C càng lớn → kết tinh ít đi). c) Đúng: m<sub>rutin</sub> = 26 g ⇒ V<sub>min</sub> = 26/5,2 = 5 L. d) Sai: ở 25°C còn tan 5 × 0,125 = 0,625 g ⇒ tách ra 26 − 0,625 = 25,375 g (không phải 25,5 g)."
+  },
+  {
+    "id": "h11_dc_095",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chiết β-carotene từ nước ép cà rốt",
+    "level": "TH",
+    "question": "Thực hiện thí nghiệm chiết β-carotene từ 20 mL nước ép cà rốt bằng 20 mL hexane trong phễu chiết, lắc đều rồi để yên.",
+    "statements": [
+      {
+        "text": "Trước khi chiết lớp hexane trong phễu không có màu; sau khi chiết lớp hexane có màu vàng cam.",
+        "answer": true
+      },
+      {
+        "text": "Thí nghiệm tách β-carotene từ nước cà rốt dựa theo nguyên tắc chiết lỏng – rắn.",
+        "answer": false
+      },
+      {
+        "text": "Dùng dung môi là hexane vì hòa tan tốt β-carotene, không tan trong nước và có nhiệt độ sôi thấp.",
+        "answer": true
+      },
+      {
+        "text": "Phễu chiết tách thành hai lớp, lớp bên trên là β-carotene hòa tan trong hexane, lớp dưới là nước.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), c), d) Đúng. b) Sai (nước ép cà rốt và hexane đều là chất lỏng ⇒ chiết lỏng – lỏng)."
+  },
+  {
+    "id": "h11_dc_096",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Ethyne và Benzene",
+    "level": "NB",
+    "question": "Ethyne và benzene có công thức phân tử lần lượt là C<sub>2</sub>H<sub>2</sub> và C<sub>6</sub>H<sub>6</sub>.",
+    "statements": [
+      {
+        "text": "Ethyne và benzene đều có cùng công thức đơn giản nhất.",
+        "answer": true
+      },
+      {
+        "text": "Phần trăm khối lượng nguyên tố carbon trong ethyne và benzene đều bằng 92,3%.",
+        "answer": true
+      },
+      {
+        "text": "Ethyne và benzene đều là hydrocarbon.",
+        "answer": true
+      },
+      {
+        "text": "Tỉ lệ số nguyên tử carbon và hydrogen trong ethyne và benzene tương ứng là 1 : 1.",
+        "answer": true
+      }
+    ],
+    "explanation": "Cả 4 phát biểu đều Đúng: cùng CTĐGN CH, %C = 12/13 × 100% = 92,31% ≈ 92,3%."
+  },
+  {
+    "id": "h11_dc_097",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ khối lượng (MS)",
+    "level": "NB",
+    "question": "Cho các phát biểu sau về phổ khối lượng (MS):",
+    "statements": [
+      {
+        "text": "Phương pháp phổ khối lượng được dùng để xác định phân tử khối của hợp chất hữu cơ.",
+        "answer": true
+      },
+      {
+        "text": "Từ phổ khối lượng của acetone, xác định được ion phân tử [M<sup>+</sup>] với giá trị m/z = 58, chứng tỏ acetone có phân tử khối bằng 58.",
+        "answer": true
+      },
+      {
+        "text": "Phổ MS của hợp chất giúp cho việc xác định công thức phân tử trở nên nhanh chóng và thuận lợi.",
+        "answer": true
+      },
+      {
+        "text": "Trên phổ MS, tín hiệu (peak) có cường độ cao nhất luôn cho biết phân tử khối của chất.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), b), c) Đúng. d) Sai (phân tử khối ứng với peak ion phân tử [M<sup>+</sup>] có giá trị m/z lớn nhất, không nhất thiết là peak có cường độ cao nhất)."
+  },
+  {
+    "id": "h11_dc_098",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Các loại công thức hóa học hữu cơ",
+    "level": "TH",
+    "question": "Cho các nhận định sau về công thức hóa học của hợp chất hữu cơ:",
+    "statements": [
+      {
+        "text": "Công thức tổng quát cho ta biết thành phần nguyên tố trong hợp chất.",
+        "answer": true
+      },
+      {
+        "text": "Hai chất C<sub>2</sub>H<sub>4</sub> và C<sub>2</sub>H<sub>4</sub>Cl<sub>2</sub> khác nhau về công thức phân tử nhưng có cùng công thức đơn giản nhất.",
+        "answer": false
+      },
+      {
+        "text": "Dựa vào phổ MS có thể xác định được nhóm chức đặc trưng của hợp chất hữu cơ.",
+        "answer": false
+      },
+      {
+        "text": "Hai chất có cùng công thức thực nghiệm (đơn giản nhất) có thể có phân tử khối khác nhau.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), d) Đúng. b) Sai (CH<sub>2</sub> khác CH<sub>2</sub>Cl). c) Sai (xác định nhóm chức dùng phổ IR, phổ MS xác định phân tử khối)."
+  },
+  {
+    "id": "h11_dc_099",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức phân tử Acetic acid",
+    "level": "NB",
+    "question": "Acetic acid có trong giấm ăn, công thức phân tử là C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>.",
+    "statements": [
+      {
+        "text": "Tỉ lệ giữa số nguyên tử carbon và hydrogen tương ứng là 2 : 1.",
+        "answer": false
+      },
+      {
+        "text": "Tỉ khối hơi của acetic acid so với hydrogen ở cùng điều kiện bằng 30.",
+        "answer": true
+      },
+      {
+        "text": "Acetic acid có công thức đơn giản nhất là CH<sub>2</sub>O và có phân tử khối là 60.",
+        "answer": true
+      },
+      {
+        "text": "Phần trăm khối lượng của oxygen trong phân tử acetic acid là 53,33%.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (tỉ lệ C : H = 2 : 4 = 1 : 2). b) Đúng (60/2 = 30). c) Đúng. d) Đúng (32/60 × 100% = 53,33%)."
+  },
+  {
+    "id": "h11_dc_100",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức phân tử Isoprene",
+    "level": "NB",
+    "question": "Isoprene có công thức phân tử C<sub>5</sub>H<sub>8</sub>, được dùng để sản xuất cao su isoprene.",
+    "statements": [
+      {
+        "text": "Isoprene thuộc loại hydrocarbon.",
+        "answer": true
+      },
+      {
+        "text": "Isoprene có công thức phân tử trùng với công thức đơn giản nhất.",
+        "answer": true
+      },
+      {
+        "text": "Isoprene có chứa 88,24% carbon về khối lượng, còn lại là hydrogen.",
+        "answer": true
+      },
+      {
+        "text": "Tỉ lệ khối lượng giữa nguyên tử carbon và hydrogen tương ứng là 5 : 8.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), b) Đúng. c) Đúng (60/68 × 100% = 88,24%). d) Sai (5 : 8 là tỉ lệ SỐ NGUYÊN TỬ, tỉ lệ khối lượng là 60 : 8 = 15 : 2)."
+  },
+  {
+    "id": "h11_dc_101",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phenolphthalein",
+    "level": "TH",
+    "question": "Chất chỉ thị màu phenolphthalein có công thức phân tử là C<sub>20</sub>H<sub>14</sub>O<sub>4</sub>.",
+    "statements": [
+      {
+        "text": "Phenolphthalein thuộc loại hydrocarbon.",
+        "answer": false
+      },
+      {
+        "text": "Phenolphthalein có công thức phân tử trùng với công thức đơn giản nhất.",
+        "answer": false
+      },
+      {
+        "text": "Phần trăm khối lượng nguyên tố oxygen trong phenolphthalein là 21,54%.",
+        "answer": false
+      },
+      {
+        "text": "Phân tử khối của phenolphthalein là 318.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (có chứa O). b) Sai (CTĐGN là C<sub>10</sub>H<sub>7</sub>O<sub>2</sub>). c) Sai (%O = 64/318 × 100% = 20,13%). d) Đúng (20×12 + 14 + 4×16 = 318)."
+  },
+  {
+    "id": "h11_dc_102",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Aspartame",
+    "level": "TH",
+    "question": "Xét phân tử hợp chất hữu cơ X có công thức phân tử C<sub>14</sub>H<sub>16</sub>N<sub>2</sub>O<sub>5</sub>.",
+    "statements": [
+      {
+        "text": "X có công thức đơn giản nhất trùng với công thức phân tử.",
+        "answer": true
+      },
+      {
+        "text": "X được tạo thành từ bốn nguyên tố khác nhau.",
+        "answer": true
+      },
+      {
+        "text": "Tổng số nguyên tử trong phân tử X là 36.",
+        "answer": false
+      },
+      {
+        "text": "Phần trăm khối lượng nguyên tố nitrogen trong X là 4,8%.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng (ƯCLN(14,16,2,5) = 1). b) Đúng (C, H, N, O). c) Sai (14 + 16 + 2 + 5 = 37). d) Sai (M = 292 ⇒ %N = 28/292 × 100% = 9,59%)."
+  },
+  {
+    "id": "h11_dc_103",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ khối lượng Ethanol",
+    "level": "NB",
+    "question": "Cho phổ khối lượng (MS) của ethanol (C<sub>2</sub>H<sub>5</sub>OH) như hình bên.",
+    "statements": [
+      {
+        "text": "Công thức phân tử của ethanol là C<sub>2</sub>H<sub>6</sub>O.",
+        "answer": true
+      },
+      {
+        "text": "Từ phổ khối lượng có thể xác định được ethanol có nhóm chức –OH.",
+        "answer": false
+      },
+      {
+        "text": "Peak ion phân tử [M<sup>+</sup>] lớn nhất ứng với m/z = 31.",
+        "answer": false
+      },
+      {
+        "text": "Công thức đơn giản nhất của ethanol là C<sub>2</sub>H<sub>6</sub>O.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), d) Đúng. b) Sai (xác định nhóm chức dùng phổ IR). c) Sai (peak ion phân tử [M<sup>+</sup>] ứng với m/z = 46; m/z = 31 là peak cơ bản cường độ 100%).",
+    "image": "images/hoa11/h11_dc_ms_46.webp"
+  },
+  {
+    "id": "h11_dc_104",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Lập CTPT từ phổ MS",
+    "level": "TH",
+    "question": "Hai hợp chất X, Y có cùng công thức đơn giản nhất là CH<sub>2</sub>O. Phổ MS cho thấy X có các peak m/z = 29 (19%), 31 (100%), 60 (39%); Y có các peak m/z = 31 (100%), 59 (50%), 90 (16%). Biết mảnh ion [M<sup>+</sup>] có giá trị m/z lớn nhất.",
+    "statements": [
+      {
+        "text": "Phân tử khối của X và Y đều bằng 100.",
+        "answer": false
+      },
+      {
+        "text": "Công thức phân tử của X, Y lần lượt là C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> và C<sub>4</sub>H<sub>8</sub>O<sub>2</sub>.",
+        "answer": false
+      },
+      {
+        "text": "Phần trăm khối lượng các nguyên tố C, H, O tương ứng trong X và Y đều bằng nhau.",
+        "answer": true
+      },
+      {
+        "text": "Số nguyên tử hydrogen trong Y gấp hai lần số nguyên tử hydrogen trong X.",
+        "answer": false
+      }
+    ],
+    "explanation": "M<sub>X</sub> = 60 ⇒ C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>; M<sub>Y</sub> = 90 ⇒ C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>. a) Sai; b) Sai (Y là C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>); c) Đúng (cùng CTĐGN CH<sub>2</sub>O); d) Sai (6/4 = 1,5 lần)."
+  },
+  {
+    "id": "h11_dc_105",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Công thức phân tử và đơn giản nhất",
+    "level": "NB",
+    "question": "Xét các phát biểu về công thức hóa học của hợp chất hữu cơ:",
+    "statements": [
+      {
+        "text": "Công thức phân tử cho biết thành phần nguyên tố và số lượng nguyên tử mỗi nguyên tố có trong phân tử hợp chất hữu cơ.",
+        "answer": true
+      },
+      {
+        "text": "Glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) và acetic acid (CH<sub>3</sub>COOH) có cùng công thức đơn giản nhất.",
+        "answer": true
+      },
+      {
+        "text": "Các hợp chất hữu cơ khác nhau luôn có công thức phân tử khác nhau.",
+        "answer": false
+      },
+      {
+        "text": "Phân tử khối của hợp chất hữu cơ bằng số nguyên lần khối lượng phân tử của công thức đơn giản nhất.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), b), d) Đúng. c) Sai (các đồng phân là những chất khác nhau nhưng có cùng CTPT)."
+  },
+  {
+    "id": "h11_dc_106",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Tổng hợp kiến thức đại cương hữu cơ",
+    "level": "TH",
+    "question": "Xét các phát biểu sau:",
+    "statements": [
+      {
+        "text": "Các chất có cùng công thức đơn giản nhất sẽ có cùng công thức phân tử.",
+        "answer": false
+      },
+      {
+        "text": "Nhiều chất khác nhau nhưng có thể có cùng công thức đơn giản nhất.",
+        "answer": true
+      },
+      {
+        "text": "Có thể tách riêng hoàn toàn ethanol (t<sub>s</sub> = 78,3°C) và ethyl acetate (t<sub>s</sub> = 77,1°C) bằng phương pháp chưng cất thường.",
+        "answer": false
+      },
+      {
+        "text": "Phương pháp chiết lỏng – lỏng dùng để tách 2 chất lỏng không tan vào nhau.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (vd CH<sub>2</sub>O là CTĐGN của HCHO, CH<sub>3</sub>COOH, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>). b) Đúng. c) Sai (nhiệt độ sôi quá gần nhau). d) Đúng."
+  },
+  {
+    "id": "h11_dc_107",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ MS Aniline và 2-Aminopyridine",
+    "level": "TH",
+    "question": "Cho hai hợp chất hữu cơ là aniline (C<sub>6</sub>H<sub>7</sub>N), 2-aminopyridine (C<sub>5</sub>H<sub>6</sub>N<sub>2</sub>) và phổ khối lượng (a), (b) như hình vẽ.",
+    "statements": [
+      {
+        "text": "Phổ khối lượng ở hình (a) tương ứng với phân tử aniline.",
+        "answer": true
+      },
+      {
+        "text": "Mảnh ion phân tử ở hình (b) có giá trị m/z là 94.",
+        "answer": true
+      },
+      {
+        "text": "Phổ khối lượng ở hình (b) tương ứng với phân tử 2-aminopyridine.",
+        "answer": true
+      },
+      {
+        "text": "Phân tử khối của hai hợp chất hữu cơ A và B bằng nhau.",
+        "answer": false
+      }
+    ],
+    "explanation": "M(C<sub>6</sub>H<sub>7</sub>N) = 93 (hình a); M(C<sub>5</sub>H<sub>6</sub>N<sub>2</sub>) = 94 (hình b) ⇒ a), b), c) Đúng; d) Sai (93 ≠ 94).",
+    "image": "images/hoa11/h11_dc_ds_ms_aniline_py.webp"
+  },
+  {
+    "id": "h11_dc_108",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ MS của Isooctane (chất chuẩn xăng)",
+    "level": "VD",
+    "question": "Hợp chất X dùng làm chất chuẩn đánh giá chất lượng xăng, có %C = 84,21%; %H = 15,79% và phổ khối lượng (MS) như hình vẽ.",
+    "statements": [
+      {
+        "text": "Thành phần của X chỉ có carbon và hydrogen.",
+        "answer": true
+      },
+      {
+        "text": "Ion phân tử [X<sup>+</sup>] có giá trị m/z bằng 117.",
+        "answer": false
+      },
+      {
+        "text": "Tỉ lệ số nguyên tử C và H trong X là 4 : 5.",
+        "answer": false
+      },
+      {
+        "text": "Tổng số nguyên tử trong phân tử X là 26.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng (84,21 + 15,79 = 100%). b) Sai (peak [M<sup>+</sup>] là 114, không phải 117). c) Sai (C = 8, H = 18 ⇒ C<sub>8</sub>H<sub>18</sub>, tỉ lệ 4 : 9). d) Đúng (8 + 18 = 26).",
+    "image": "images/hoa11/h11_dc_ds_ms_114.webp"
+  },
+  {
+    "id": "h11_dc_109",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Phổ MS của Camphor (Long não)",
+    "level": "VD",
+    "question": "Camphor (có trong cây long não) có %C = 78,94%; %H = 10,53%; %O = 10,53% và phổ khối lượng như hình vẽ.",
+    "statements": [
+      {
+        "text": "Phân tử khối của camphor là 152 ứng với mảnh ion phân tử [M<sup>+</sup>].",
+        "answer": true
+      },
+      {
+        "text": "Camphor có tỉ lệ số nguyên tử 2 nguyên tố C và H là 5 : 7.",
+        "answer": false
+      },
+      {
+        "text": "Tổng số nguyên tử trong phân tử camphor là 27.",
+        "answer": true
+      },
+      {
+        "text": "Peak có giá trị m/z là 138 ứng với mảnh ion có tỉ lệ C : H : O = 9 : 14 : 1.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng (m/z = 152). Số C = 10, H = 16, O = 1 ⇒ C<sub>10</sub>H<sub>16</sub>O ⇒ C:H = 5:8 (b Sai); tổng nguyên tử = 10+16+1 = 27 (c Đúng); 152 − 138 = 14 (mất nhóm CH<sub>2</sub>) ⇒ C<sub>9</sub>H<sub>14</sub>O (d Đúng).",
+    "image": "images/hoa11/h11_dc_ds_ms_152.webp"
+  },
+  {
+    "id": "h11_dc_110",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Tách và xác định CTPT Eugenol (Hương nhu)",
+    "level": "VD",
+    "question": "Chưng cất lôi cuốn hơi nước cây Hương nhu thu hỗn hợp tinh dầu với nước. Xử lí bằng NaOH dư, bỏ phần không tan, acid hóa bằng HCl thu hỗn hợp chứa chất lỏng X nặng hơn nước. Loại nước thu lấy X có %C = 73,17%; %H = 7,32%; còn lại là O và phổ MS như hình.",
+    "statements": [
+      {
+        "text": "Có 3 phương pháp tinh chế chất hữu cơ (chưng cất, chiết, kết tinh) được sử dụng để tách X.",
+        "answer": false
+      },
+      {
+        "text": "Sản phẩm ngưng tụ chứa chất X sau khi acid hóa nằm ở lớp phía trên.",
+        "answer": false
+      },
+      {
+        "text": "Tỉ lệ nguyên tử H và O trong X là 2 : 1.",
+        "answer": false
+      },
+      {
+        "text": "Tổng số nguyên tử trong phân tử X là 24.",
+        "answer": true
+      }
+    ],
+    "explanation": "Từ phổ MS: M<sub>X</sub> = 164 ⇒ C<sub>10</sub>H<sub>12</sub>O<sub>2</sub> (10 + 12 + 2 = 24 nguyên tử ⇒ d Đúng; H:O = 6:1 ⇒ c Sai). Quy trình chỉ dùng chưng cất lôi cuốn hơi nước và chiết lỏng–lỏng (2 phương pháp, a Sai); X nặng hơn nước nên nằm lớp dưới (b Sai).",
+    "image": "images/hoa11/h11_dc_ds_ms_164.webp"
+  },
+  {
+    "id": "h11_dc_111",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Thuyết cấu tạo hóa học Butlerov",
+    "level": "NB",
+    "question": "Xét các nội dung của thuyết cấu tạo hóa học do Butlerov đề xuất năm 1861:",
+    "statements": [
+      {
+        "text": "Trong phân tử chất hữu cơ, các nguyên tử liên kết với nhau theo đúng hóa trị, không nhất thiết theo một thứ tự nhất định.",
+        "answer": false
+      },
+      {
+        "text": "Trong phân tử chất hữu cơ, carbon có hóa trị IV.",
+        "answer": true
+      },
+      {
+        "text": "Tính chất của các chất phụ thuộc vào thành phần phân tử và cấu tạo hóa học.",
+        "answer": true
+      },
+      {
+        "text": "Trong phân tử hợp chất hữu cơ, các nguyên tử carbon chỉ liên kết với nhau, không liên kết được với các nguyên tố khác.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (phải theo một thứ tự nhất định). b), c) Đúng. d) Sai (carbon còn liên kết với H, O, N, halogen...)."
+  },
+  {
+    "id": "h11_dc_112",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng đẳng – Đồng phân hydrocarbon X, Y, Z",
+    "level": "TH",
+    "question": "Cho ba hydrocarbon X, Y, Z có công thức cấu tạo như hình vẽ.",
+    "statements": [
+      {
+        "text": "X, Y, Z là ba đồng phân mạch carbon của nhau.",
+        "answer": false
+      },
+      {
+        "text": "Công thức chung cho ba hydrocarbon X, Y, Z là C<sub>n</sub>H<sub>n+2</sub> (n ≥ 2).",
+        "answer": false
+      },
+      {
+        "text": "X và Y là đồng phân cấu tạo; Z là đồng đẳng của X và Y.",
+        "answer": true
+      },
+      {
+        "text": "X, Y, Z là ba hydrocarbon no, mạch hở.",
+        "answer": true
+      }
+    ],
+    "explanation": "X: CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub> (C<sub>6</sub>H<sub>14</sub>); Y: CH<sub>3</sub>CH<sub>2</sub>CH(CH<sub>3</sub>)CH<sub>2</sub>CH<sub>3</sub> (C<sub>6</sub>H<sub>14</sub>); Z: 2,4-dimethylpentane (C<sub>7</sub>H<sub>16</sub>). ⇒ a) Sai (Z khác CTPT); b) Sai (phải là C<sub>n</sub>H<sub>2n+2</sub>); c), d) Đúng.",
+    "image": "images/hoa11/h11_dc_ds_xyz.webp"
+  },
+  {
+    "id": "h11_dc_113",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng phân C2H6O",
+    "level": "NB",
+    "question": "Xét hai hợp chất (A) CH<sub>3</sub>CH<sub>2</sub>OH và (B) CH<sub>3</sub>–O–CH<sub>3</sub> có công thức khung phân tử như hình vẽ.",
+    "statements": [
+      {
+        "text": "(A) và (B) là đồng phân vị trí nhóm chức của nhau.",
+        "answer": false
+      },
+      {
+        "text": "(A) và (B) đều có cùng công thức phân tử C<sub>2</sub>H<sub>6</sub>O.",
+        "answer": true
+      },
+      {
+        "text": "Hợp chất (A) có thể phản ứng được với kim loại Na, K giải phóng khí H<sub>2</sub>, còn hợp chất (B) thì không.",
+        "answer": true
+      },
+      {
+        "text": "(A) có chứa nhóm chức alcohol, (B) có chứa nhóm chức ether.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai ((A) và (B) là đồng phân LOẠI NHÓM CHỨC, không phải vị trí). b), c), d) Đúng.",
+    "image": "images/hoa11/h11_dc_ds_ab_etanol_ether.webp"
+  },
+  {
+    "id": "h11_dc_114",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Cấu tạo Nicotine",
+    "level": "VD",
+    "question": "Nicotine có trong thành phần thuốc lá, có công thức cấu tạo như hình vẽ.",
+    "statements": [
+      {
+        "text": "Trong phân tử nicotine, vòng 5 cạnh và vòng 6 cạnh không cùng nằm trong một mặt phẳng.",
+        "answer": true
+      },
+      {
+        "text": "Oxi hóa hoàn toàn (đốt cháy hoàn toàn) nicotine thu được hỗn hợp gồm 3 chất khí và hơi.",
+        "answer": true
+      },
+      {
+        "text": "Công thức phân tử của nicotine là C<sub>10</sub>H<sub>16</sub>N<sub>2</sub>.",
+        "answer": false
+      },
+      {
+        "text": "Trong phân tử nicotine, nguyên tử N trong vòng 5 cạnh còn 1 cặp electron chưa liên kết (Z<sub>N</sub> = 7).",
+        "answer": true
+      }
+    ],
+    "explanation": "Nicotine có CTPT C<sub>10</sub>H<sub>14</sub>N<sub>2</sub> (vòng 6 cạnh thơm k=4 + vòng 5 cạnh no k=1 ⇒ k=5 ⇒ H = 2×10 + 2 + 2 − 10 = 14) ⇒ c) Sai. a) Đúng (vòng 5 cạnh lai hóa sp³ không phẳng); b) Đúng (CO<sub>2</sub>, H<sub>2</sub>O, N<sub>2</sub>); d) Đúng.",
+    "image": "images/hoa11/h11_dc_ds_nicotine.webp"
+  },
+  {
+    "id": "h11_dc_115",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Khái niệm cấu tạo – đồng đẳng – đồng phân",
+    "level": "TH",
+    "question": "Xét các phát biểu sau về cấu tạo hợp chất hữu cơ:",
+    "statements": [
+      {
+        "text": "Trong hợp chất hữu cơ, các nguyên tử carbon liên kết với nhau thành mạch hở hoặc mạch vòng.",
+        "answer": true
+      },
+      {
+        "text": "Tính chất của hợp chất hữu cơ không phụ thuộc vào số lượng các nguyên tử.",
+        "answer": false
+      },
+      {
+        "text": "Các chất trong cùng dãy đồng đẳng sẽ có cùng công thức tổng quát.",
+        "answer": true
+      },
+      {
+        "text": "Những chất khác nhau có cùng thành phần nguyên tố và phân tử khối luôn là đồng phân của nhau.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), c) Đúng. b) Sai (tính chất phụ thuộc thành phần và cấu tạo). d) Sai (ví dụ C<sub>3</sub>H<sub>8</sub>O và CH<sub>3</sub>COOH không cùng CTPT dù cùng C, H, O; phải cùng CTPT mới là đồng phân)."
+  },
+  {
+    "id": "h11_dc_116",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng đẳng – Đồng phân 4 chất hữu cơ",
+    "level": "TH",
+    "question": "Cho 4 công thức cấu tạo (1) CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH; (2) CH<sub>3</sub>CH<sub>2</sub>CHO; (3) NH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>NH<sub>2</sub>; (4) CH<sub>3</sub>CH(OH)CH<sub>3</sub> như hình vẽ.",
+    "statements": [
+      {
+        "text": "Các chất trên đều có cùng phân tử khối.",
+        "answer": false
+      },
+      {
+        "text": "Chất (1) và (2) là đồng phân nhóm chức.",
+        "answer": false
+      },
+      {
+        "text": "Có 2 chất là đồng phân vị trí nhóm chức.",
+        "answer": true
+      },
+      {
+        "text": "Chất (1) và chất (4) là chất đồng đẳng của nhau.",
+        "answer": false
+      }
+    ],
+    "explanation": "M: (1) C<sub>3</sub>H<sub>8</sub>O = 60; (2) C<sub>3</sub>H<sub>6</sub>O = 58; (3) C<sub>2</sub>H<sub>8</sub>N<sub>2</sub> = 60; (4) C<sub>3</sub>H<sub>8</sub>O = 60 ⇒ a), b) Sai; (1) và (4) là đồng phân vị trí nhóm –OH (không phải đồng đẳng) ⇒ c) Đúng, d) Sai.",
+    "image": "images/hoa11/h11_dc_ds_4chat_c62.webp"
+  },
+  {
+    "id": "h11_dc_117",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Đồng đẳng và số đồng phân",
+    "level": "NB",
+    "question": "Xét các phát biểu về đồng đẳng và đồng phân:",
+    "statements": [
+      {
+        "text": "Đồng đẳng là các chất có cấu tạo tương tự nhau và hơn kém nhau 1 hay nhiều nhóm –CH<sub>2</sub>–.",
+        "answer": true
+      },
+      {
+        "text": "C<sub>5</sub>H<sub>12</sub> có 4 đồng phân cấu tạo.",
+        "answer": false
+      },
+      {
+        "text": "C<sub>3</sub>H<sub>8</sub> và C<sub>4</sub>H<sub>10</sub> là đồng đẳng của nhau.",
+        "answer": true
+      },
+      {
+        "text": "C<sub>3</sub>H<sub>6</sub> và C<sub>4</sub>H<sub>8</sub> là đồng đẳng nếu có cùng dạng mạch carbon (cùng là alkene hoặc cùng là cycloalkane).",
+        "answer": true
+      }
+    ],
+    "explanation": "a), c), d) Đúng. b) Sai (C<sub>5</sub>H<sub>12</sub> chỉ có 3 đồng phân cấu tạo)."
+  },
+  {
+    "id": "h11_dc_118",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Cấu tạo và phổ của Methadone",
+    "level": "VD",
+    "question": "Methadone (công thức cấu tạo như hình vẽ) được dùng trong phác đồ điều trị cai nghiện opioid.",
+    "statements": [
+      {
+        "text": "Methadone là hợp chất hữu cơ đa chức.",
+        "answer": false
+      },
+      {
+        "text": "Phổ khối lượng của methadone có thể xuất hiện peak ion phân tử [M<sup>+</sup>] ứng với m/z = 309.",
+        "answer": true
+      },
+      {
+        "text": "Phổ hồng ngoại của methadone xuất hiện peak hấp thụ đặc trưng ở vùng ~1700 cm<sup>−1</sup>.",
+        "answer": true
+      },
+      {
+        "text": "Có 27 nguyên tử hydrogen trong phân tử methadone.",
+        "answer": true
+      }
+    ],
+    "explanation": "Methadone có CTPT C<sub>21</sub>H<sub>27</sub>NO (M = 21×12 + 27 + 14 + 16 = 309), chứa 1 nhóm ketone (C=O, hấp thụ ~1700 cm<sup>−1</sup>) và 1 nhóm amine bậc III ⇒ là hợp chất TẠP CHỨC (a Sai); b), c), d) Đúng.",
+    "image": "images/hoa11/h11_dc_ds_methadone.webp"
+  },
+  {
+    "id": "h11_dc_119",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Chưng cất lôi cuốn hơi nước tinh dầu bưởi",
+    "level": "TH",
+    "question": "Một nhóm học sinh lắp đặt hệ thống chưng cất lôi cuốn hơi nước như hình bên để tách tinh dầu (limonene, myrcene, pinene) từ vỏ quả bưởi.",
+    "statements": [
+      {
+        "text": "Hơi nước làm tinh dầu bay hơi chứng tỏ các chất trong tinh dầu đều có nhiệt độ sôi thấp hơn nhiệt độ sôi của nước.",
+        "answer": false
+      },
+      {
+        "text": "Nguyên liệu trong bình (2) là phần ngoài của vỏ bưởi được cắt nhỏ để tăng diện tích tiếp xúc với hơi nước, làm tăng hiệu quả chưng cất.",
+        "answer": true
+      },
+      {
+        "text": "Trong bình hứng là chất lỏng tách thành hai lớp, lớp phía trên (3) là nước, lớp phía dưới (4) là tinh dầu.",
+        "answer": false
+      },
+      {
+        "text": "Dùng phễu chiết tách lấy phần chất lỏng có mùi thơm đó là tinh dầu, chứng tỏ giả thuyết học sinh đưa ra là đúng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (nhiều terpene sôi ~175°C > 100°C, chưng cất lôi cuốn hơi nước làm hỗn hợp sôi dưới 100°C). b), d) Đúng. c) Sai (tinh dầu nhẹ hơn nước nên nổi ở lớp trên).",
+    "image": "images/hoa11/h11_dc_ds_vo_buoi.webp"
+  },
+  {
+    "id": "h11_dc_120",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Eugenol, Chavibetol và Methyl eugenol",
+    "level": "TH",
+    "question": "Cho công thức cấu tạo của eugenol, chavibetol và methyl eugenol như hình vẽ.",
+    "statements": [
+      {
+        "text": "Các chất trên có cùng thành phần nguyên tố.",
+        "answer": true
+      },
+      {
+        "text": "Eugenol và methyl eugenol là đồng phân của nhau.",
+        "answer": false
+      },
+      {
+        "text": "Eugenol và chavibetol là đồng phân vị trí nhóm chức.",
+        "answer": true
+      },
+      {
+        "text": "Nhiệt độ sôi của eugenol và chavibetol có giá trị xấp xỉ nhau.",
+        "answer": true
+      }
+    ],
+    "explanation": "Eugenol và chavibetol cùng CTPT C<sub>10</sub>H<sub>12</sub>O<sub>2</sub> (khác vị trí nhóm –OH và –OCH<sub>3</sub> trên vòng benzene ⇒ đồng phân vị trí nhóm chức, t<sub>s</sub> xấp xỉ nhau ~254°C). Methyl eugenol là C<sub>11</sub>H<sub>14</sub>O<sub>2</sub> (không phải đồng phân) ⇒ a), c), d) Đúng; b) Sai.",
+    "image": "images/hoa11/h11_dc_ds_eugenol_3chat.webp"
+  },
+  {
+    "id": "h11_dc_121",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Cấu tạo và chiết EGCG từ trà xanh",
+    "level": "VD",
+    "question": "EpiGalloCatechin Gallate (EGCG, công thức phân tử C<sub>22</sub>H<sub>18</sub>O<sub>11</sub>, gồm 8 nhóm –OH phenol, 1 nhóm ester –COO– và 1 nhóm ether –O– vòng) có nhiều trong lá trà xanh. Pha trà xanh bằng nước nóng giúp tách EGCG.",
+    "statements": [
+      {
+        "text": "Pha trà bằng nước nóng là một ứng dụng của kỹ thuật chiết lỏng – rắn.",
+        "answer": true
+      },
+      {
+        "text": "Phân tử EGCG có 4 loại nhóm chức.",
+        "answer": false
+      },
+      {
+        "text": "Phổ hồng ngoại của EGCG xuất hiện peak hấp thụ rộng, tù đặc trưng ở vùng 3600–3200 cm<sup>−1</sup>.",
+        "answer": true
+      },
+      {
+        "text": "Phân tử khối của EGCG là 458 amu.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng. b) Sai (EGCG có 3 loại nhóm chức: phenol –OH, ester –COO–, ether –O–). c) Đúng (do nhóm –OH). d) Đúng: M = 22×12 + 18 + 11×16 = 458 amu."
+  },
+  {
+    "id": "h11_dc_122",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Đại cương hóa học hữu cơ",
+    "topic": "Sản xuất đường kính từ cây mía",
+    "level": "VD",
+    "question": "Sản xuất đường kính từ cây mía qua các giai đoạn chính được thể hiện ở sơ đồ dưới đây.",
+    "statements": [
+      {
+        "text": "Phương pháp được sử dụng để tinh chế đường từ cây mía có kết hợp chiết và kết tinh.",
+        "answer": true
+      },
+      {
+        "text": "Đường tinh luyện không màu (đường kính trắng) có độ tinh khiết cao hơn đường có màu (đường đỏ).",
+        "answer": true
+      },
+      {
+        "text": "Quá trình cô đặc ở giai đoạn (5) được thực hiện bằng cách cô cạn dung môi ở áp suất thường để thu được đường kết tinh.",
+        "answer": false
+      },
+      {
+        "text": "Từ 260 L nước mía có nồng độ đường 7,5% (D = 1,103 g/mL) chế biến được 15,36 kg đường kết tinh (chứa 2% tạp chất), biết chỉ 70% lượng đường thu được ở dạng kết tinh.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), b) Đúng. c) Sai (cô đặc ở áp suất giảm/chân không để tránh đường bị phân hủy/caramel hóa ở nhiệt độ cao). d) Đúng: m<sub>đường kết tinh</sub> = 260 × 1,103 × 7,5% × 70% / 98% = 15,36 kg.",
+    "image": "images/hoa11/h11_dc_ds_duong_mia.webp"
+  }
+]

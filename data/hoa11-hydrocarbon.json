@@ -1,0 +1,2275 @@
+[
+  {
+    "id": "h11_hc_001",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Liên kết trong alkyne",
+    "level": "NB",
+    "question": "Số liên kết xích ma (σ) trong công thức cấu tạo của propyne (CH≡C–CH<sub>3</sub>) là",
+    "options": [
+      "A. 7.",
+      "B. 9.",
+      "C. 6.",
+      "D. 8."
+    ],
+    "answer": 2,
+    "explanation": "Propyne có 4 liên kết C–H (4 σ) và 2 liên kết C–C (1 σ trong C≡C và 1 σ trong C–C) ⇒ tổng 6 liên kết σ (và 2 liên kết π).",
+    "image": "images/hoa11/h11_hc_propyne.webp"
+  },
+  {
+    "id": "h11_hc_002",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Công thức alkane",
+    "level": "NB",
+    "question": "Công thức phân tử nào sau đây không phải là công thức của một alkane?",
+    "options": [
+      "A. C<sub>2</sub>H<sub>6</sub>.",
+      "B. C<sub>3</sub>H<sub>6</sub>.",
+      "C. C<sub>4</sub>H<sub>10</sub>.",
+      "D. C<sub>5</sub>H<sub>12</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Alkane có công thức tổng quát C<sub>n</sub>H<sub>2n+2</sub> ⇒ C<sub>3</sub>H<sub>6</sub> là alkene/cycloalkane, không phải alkane."
+  },
+  {
+    "id": "h11_hc_003",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng reforming",
+    "level": "NB",
+    "question": "Thực hiện phản ứng reforming chất nào sau đây để điều chế được benzene?",
+    "options": [
+      "A. 2-methylhexane.",
+      "B. 3-methylhexane.",
+      "C. hexane.",
+      "D. isoheptane."
+    ],
+    "answer": 2,
+    "explanation": "Reforming hexane (C<sub>6</sub>H<sub>14</sub>) tách 4H<sub>2</sub> đóng vòng thơm tạo benzene (C<sub>6</sub>H<sub>6</sub>)."
+  },
+  {
+    "id": "h11_hc_004",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Danh pháp alkane",
+    "level": "NB",
+    "question": "Pentane là tên theo danh pháp thay thế của",
+    "options": [
+      "A. CH<sub>3</sub>[CH<sub>2</sub>]<sub>2</sub>CH<sub>3</sub>.",
+      "B. CH<sub>3</sub>[CH<sub>2</sub>]<sub>3</sub>CH<sub>3</sub>.",
+      "C. CH<sub>3</sub>[CH<sub>2</sub>]<sub>4</sub>CH<sub>3</sub>.",
+      "D. CH<sub>3</sub>[CH<sub>2</sub>]<sub>5</sub>CH<sub>3</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Pentane có 5 nguyên tử C mạch không nhánh: CH<sub>3</sub>[CH<sub>2</sub>]<sub>3</sub>CH<sub>3</sub>."
+  },
+  {
+    "id": "h11_hc_005",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Trạng thái vật lí alkane",
+    "level": "NB",
+    "question": "Ở điều kiện thường, hydrocarbon nào sau đây ở thể lỏng?",
+    "options": [
+      "A. C<sub>4</sub>H<sub>10</sub>.",
+      "B. C<sub>2</sub>H<sub>6</sub>.",
+      "C. C<sub>3</sub>H<sub>8</sub>.",
+      "D. C<sub>5</sub>H<sub>12</sub>."
+    ],
+    "answer": 3,
+    "explanation": "Các alkane từ C<sub>1</sub>–C<sub>4</sub> ở thể khí; từ C<sub>5</sub>H<sub>12</sub> (pentane) trở đi ở thể lỏng."
+  },
+  {
+    "id": "h11_hc_006",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Hydrogen hóa alkyne",
+    "level": "NB",
+    "question": "Cho phản ứng: CH<sub>3</sub>–C≡C–CH<sub>3</sub> + H<sub>2</sub> ⎯(X)→ CH<sub>3</sub>–CH=CH–CH<sub>3</sub>. Xúc tác X là",
+    "options": [
+      "A. Ni, t°.",
+      "B. Pd, t°.",
+      "C. Lindlar, t°.",
+      "D. Pt, t°."
+    ],
+    "answer": 2,
+    "explanation": "Xúc tác Lindlar (Pd/PbCO<sub>3</sub> hoặc Pd/BaSO<sub>4</sub>) làm phản ứng cộng H<sub>2</sub> vào alkyne dừng lại ở giai đoạn tạo alkene."
+  },
+  {
+    "id": "h11_hc_007",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Nhiệt độ sôi alkane",
+    "level": "NB",
+    "question": "Trong các chất dưới đây, chất nào có nhiệt độ sôi thấp nhất?",
+    "options": [
+      "A. Butane.",
+      "B. Ethane.",
+      "C. Methane.",
+      "D. Propane."
+    ],
+    "answer": 2,
+    "explanation": "Nhiệt độ sôi của alkane tăng theo phân tử khối ⇒ methane (CH<sub>4</sub>, M = 16) thấp nhất."
+  },
+  {
+    "id": "h11_hc_008",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng làm mất màu Br2",
+    "level": "NB",
+    "question": "Cho các chất sau: methane; ethylene; ethane; propene. Số chất làm mất màu dung dịch bromine là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": 1,
+    "explanation": "Có 2 alkene làm mất màu dung dịch Br<sub>2</sub> là ethylene và propene."
+  },
+  {
+    "id": "h11_hc_009",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Khí biogas",
+    "level": "NB",
+    "question": "Hiện nay, nhiều nơi ở nông thôn đang sử dụng hầm biogas để xử lí chất thải chăn nuôi, cung cấp nhiên liệu đun nấu. Chất dễ cháy trong khí biogas là",
+    "options": [
+      "A. Cl<sub>2</sub>.",
+      "B. CH<sub>4</sub>.",
+      "C. CO<sub>2</sub>.",
+      "D. N<sub>2</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Thành phần chính dễ cháy trong khí biogas là methane (CH<sub>4</sub>)."
+  },
+  {
+    "id": "h11_hc_010",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Nhận biết đồng phân C8H18",
+    "level": "TH",
+    "question": "Tất cả các cấu trúc (a), (b), (c), (d) trong hình bên đều có công thức phân tử C<sub>8</sub>H<sub>18</sub>. Những cấu trúc nào biểu diễn cùng một phân tử?",
+    "options": [
+      "A. (a) và (b).",
+      "B. (c) và (d).",
+      "C. (a), (c) và (b).",
+      "D. (b), (c) và (d)."
+    ],
+    "answer": 1,
+    "explanation": "(a) 2,2,4-trimethylpentane; (b) 2,3-dimethylhexane; (c) 2,4-dimethylhexane; (d) 2,4-dimethylhexane ⇒ (c) và (d) là cùng một phân tử.",
+    "image": "images/hoa11/h11_hc_c8h18_4ct.webp"
+  },
+  {
+    "id": "h11_hc_011",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Danh pháp alkane",
+    "level": "NB",
+    "question": "Hydrocarbon X có công thức cấu tạo như hình bên. Danh pháp thay thế của X là",
+    "options": [
+      "A. 2,3-dimethylpentane.",
+      "B. 2,4-dimethylbutane.",
+      "C. 2,4-dimethylpentane.",
+      "D. 2,4-methylpentane."
+    ],
+    "answer": 2,
+    "explanation": "Mạch chính 5 C, có 2 nhánh methyl tại C số 2 và C số 4 ⇒ 2,4-dimethylpentane.",
+    "image": "images/hoa11/h11_hc_24dmp.webp"
+  },
+  {
+    "id": "h11_hc_012",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Danh pháp alkane",
+    "level": "NB",
+    "question": "Tên thay thế của hydrocarbon có công thức cấu tạo như hình vẽ là",
+    "options": [
+      "A. 2-methylpentane.",
+      "B. 2-methylhexane.",
+      "C. 2,5-dimethylbutane.",
+      "D. 2,4-dimethylpentane."
+    ],
+    "answer": 1,
+    "explanation": "Mạch chính dài nhất gồm 6 nguyên tử C, nhánh –CH<sub>3</sub> ở C số 2 ⇒ 2-methylhexane.",
+    "image": "images/hoa11/h11_hc_2methylhex.webp"
+  },
+  {
+    "id": "h11_hc_013",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Thành phần %C trong alkane",
+    "level": "TH",
+    "question": "Theo chiều tăng dần số nguyên tử carbon trong phân tử, phần trăm khối lượng carbon trong phân tử alkane",
+    "options": [
+      "A. không đổi.",
+      "B. tăng dần.",
+      "C. giảm dần.",
+      "D. biến đổi không theo quy luật."
+    ],
+    "answer": 1,
+    "explanation": "%C = 12n / (14n + 2) = 12 / (14 + 2/n). Khi n tăng thì 2/n giảm ⇒ %C tăng dần."
+  },
+  {
+    "id": "h11_hc_014",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Khái niệm alkyne",
+    "level": "NB",
+    "question": "Alkyne là những hydrocarbon có đặc điểm",
+    "options": [
+      "A. không no, mạch hở, có một liên kết ba C≡C.",
+      "B. không no, mạch vòng, có một liên kết đôi C=C.",
+      "C. không no, mạch hở, có một liên kết đôi C=C.",
+      "D. không no, mạch hở, có hai liên kết ba C≡C."
+    ],
+    "answer": 0,
+    "explanation": "Alkyne là hydrocarbon không no, mạch hở, phân tử có một liên kết ba C≡C (C<sub>n</sub>H<sub>2n−2</sub>, n ≥ 2)."
+  },
+  {
+    "id": "h11_hc_015",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đồng phân alkyne",
+    "level": "NB",
+    "question": "Chất nào sau đây là đồng phân của CH≡C–CH<sub>2</sub>–CH<sub>3</sub>?",
+    "options": [
+      "A. CH≡C–CH<sub>3</sub>.",
+      "B. CH<sub>3</sub>–C≡C–CH<sub>3</sub>.",
+      "C. CH<sub>2</sub>=CH–CH<sub>2</sub>–CH<sub>3</sub>.",
+      "D. CH<sub>2</sub>=CH–C≡CH."
+    ],
+    "answer": 1,
+    "explanation": "CH≡C–CH<sub>2</sub>–CH<sub>3</sub> và CH<sub>3</sub>–C≡C–CH<sub>3</sub> có cùng CTPT C<sub>4</sub>H<sub>6</sub>."
+  },
+  {
+    "id": "h11_hc_016",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Danh pháp alkene",
+    "level": "NB",
+    "question": "Alkene có công thức CH<sub>3</sub>–CH=C(CH<sub>3</sub>)–CH<sub>3</sub> (hình vẽ) có tên gọi là",
+    "options": [
+      "A. 2-methylbut-2-ene.",
+      "B. 3-methylbut-2-ene.",
+      "C. 2-methylbut-3-ene.",
+      "D. 3-methylbut-3-ene."
+    ],
+    "answer": 0,
+    "explanation": "Đánh số mạch chính 4 C từ phía gần nhánh –CH<sub>3</sub> (đều có nối đôi ở C2) ⇒ 2-methylbut-2-ene.",
+    "image": "images/hoa11/h11_hc_2mb2e.webp"
+  },
+  {
+    "id": "h11_hc_017",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng cracking alkane",
+    "level": "NB",
+    "question": "Cho phản ứng cracking isopentane (C<sub>5</sub>H<sub>12</sub>) ở 500°C, xúc tác tạo thành C<sub>2</sub>H<sub>6</sub> + X (hình vẽ). Công thức cấu tạo thu gọn của X là",
+    "options": [
+      "A. CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>.",
+      "B. CH<sub>3</sub>–CH=CH<sub>2</sub>.",
+      "C. CH<sub>3</sub>–CH=CH–CH<sub>3</sub>.",
+      "D. CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>."
+    ],
+    "answer": 1,
+    "explanation": "C<sub>5</sub>H<sub>12</sub> → C<sub>2</sub>H<sub>6</sub> + C<sub>3</sub>H<sub>6</sub> (CH<sub>3</sub>–CH=CH<sub>2</sub>).",
+    "image": "images/hoa11/h11_hc_cracking_isopent.webp"
+  },
+  {
+    "id": "h11_hc_018",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Oxi hóa không hoàn toàn butane",
+    "level": "NB",
+    "question": "Oxi hóa butane bằng oxygen ở 180°C và 70 bar (xúc tác) tạo thành sản phẩm hữu cơ X duy nhất là",
+    "options": [
+      "A. HCOOH.",
+      "B. CH<sub>3</sub>COOH.",
+      "C. C<sub>2</sub>H<sub>5</sub>COOH.",
+      "D. CO<sub>2</sub>."
+    ],
+    "answer": 1,
+    "explanation": "2C<sub>4</sub>H<sub>10</sub> + 5O<sub>2</sub> → 4CH<sub>3</sub>COOH + 2H<sub>2</sub>O."
+  },
+  {
+    "id": "h11_hc_019",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Nhiệt đốt cháy alkane",
+    "level": "TH",
+    "question": "Cho nhiệt đốt cháy hoàn toàn 1 mol các chất ethane, propane, butane và pentane lần lượt là 1570; 2220; 2875 và 3536 kJ/mol. Khi đốt cháy 1 gam chất nào sẽ thu được nhiệt lượng lớn nhất?",
+    "options": [
+      "A. Ethane.",
+      "B. Propane.",
+      "C. Butane.",
+      "D. Pentane."
+    ],
+    "answer": 0,
+    "explanation": "Nhiệt tỏa ra trên 1 gam: ethane = 1570/30 = 52,33 kJ/g; propane = 2220/44 = 50,45 kJ/g; butane = 2875/58 = 49,57 kJ/g; pentane = 3536/72 = 49,11 kJ/g ⇒ Ethane lớn nhất."
+  },
+  {
+    "id": "h11_hc_020",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng thế Br2 của hexane",
+    "level": "TH",
+    "question": "Nhỏ 1 mL nước bromine vào ống nghiệm đựng 1 mL hexane, chiếu sáng và lắc đều. Hiện tượng quan sát được là",
+    "options": [
+      "A. trong ống nghiệm có chất lỏng đồng nhất.",
+      "B. màu của nước bromine bị mất (hoặc nhạt dần khi đun nóng/chiếu sáng mạnh).",
+      "C. màu của nước bromine không thay đổi và tách hai lớp.",
+      "D. trong ống nghiệm xuất hiện kết tủa."
+    ],
+    "answer": 1,
+    "explanation": "Khi chiếu sáng (UV) và lắc đều, hexane phản ứng thế với Br<sub>2</sub> làm màu của bromine nhạt dần/mất màu."
+  },
+  {
+    "id": "h11_hc_021",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Nâng cao chỉ số octane của xăng",
+    "level": "NB",
+    "question": "Để tăng chất lượng (chỉ số octane) của xăng, dầu, người ta thực hiện cách nào sau đây?",
+    "options": [
+      "A. Thực hiện phản ứng reforming để chuyển các alkane không nhánh thành hydrocarbon mạch nhánh hoặc mạch vòng có chỉ số octane cao.",
+      "B. Thực hiện phản ứng cracking để chuyển các alkane mạch dài thành alkene và alkane mạch ngắn hơn.",
+      "C. Thực hiện phản ứng hydrogen hóa để chuyển các alkene thành alkane.",
+      "D. Bổ sung thêm heptane vào xăng, dầu."
+    ],
+    "answer": 0,
+    "explanation": "Reforming xúc tác chuyển alkane mạch thẳng thành alkane mạch nhánh, cycloalkane và arene có chỉ số octane cao."
+  },
+  {
+    "id": "h11_hc_022",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Danh pháp alkane mạch nhánh",
+    "level": "TH",
+    "question": "Alkane X có công thức cấu tạo: CH<sub>3</sub>–C(CH<sub>3</sub>)(C<sub>2</sub>H<sub>5</sub>)–CH<sub>2</sub>–CH(CH<sub>3</sub>)–CH<sub>2</sub>–CH<sub>3</sub>. Tên thay thế của X là",
+    "options": [
+      "A. 2-methyl-2,4-diethylhexane.",
+      "B. 2,4-diethyl-2-methylhexane.",
+      "C. 3,3,5-trimethylheptane.",
+      "D. 3-ethyl-5,5-dimethylheptane."
+    ],
+    "answer": 2,
+    "explanation": "Chọn mạch chính dài nhất 7 C (đi từ C<sub>2</sub>H<sub>5</sub> qua C bậc 4 đến đầu CH<sub>2</sub>–CH<sub>3</sub>), đánh số sao cho tổng chỉ số nhánh nhỏ nhất (3,3,5 < 3,5,5) ⇒ 3,3,5-trimethylheptane."
+  },
+  {
+    "id": "h11_hc_023",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng thế Cl2 của C6H14",
+    "level": "TH",
+    "question": "Đồng phân cấu tạo nào của alkane có công thức phân tử C<sub>6</sub>H<sub>14</sub> tạo ra nhiều sản phẩm thế monochloro nhất khi phản ứng với chlorine (tỉ lệ mol 1:1, chiếu sáng)?",
+    "options": [
+      "A. 2-methylpentane.",
+      "B. 3-methylpentane.",
+      "C. pentane.",
+      "D. 2,2-dimethylbutane."
+    ],
+    "answer": 0,
+    "explanation": "Số dẫn xuất monochloro: 2-methylpentane (5); 3-methylpentane (4); 2,2-dimethylbutane (3); pentane không phải C<sub>6</sub>H<sub>14</sub> ⇒ 2-methylpentane nhiều nhất."
+  },
+  {
+    "id": "h11_hc_024",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Số sản phẩm thế monochloro",
+    "level": "TH",
+    "question": "Cho các alkane sau: propane (I); 3-methylpentane (II); 2,2-dimethylbutane (III) và 2,3-dimethylbutane (IV). Chất nào tác dụng với chlorine (ánh sáng, 1:1) thu được đúng 3 dẫn xuất monochloro?",
+    "options": [
+      "A. II và III.",
+      "B. I, III và IV.",
+      "C. II, IV.",
+      "D. Chỉ III."
+    ],
+    "answer": 3,
+    "explanation": "Số sản phẩm monochloro: (I) propane = 2; (II) 3-methylpentane = 4; (III) 2,2-dimethylbutane = 3; (IV) 2,3-dimethylbutane = 2 ⇒ Chỉ (III)."
+  },
+  {
+    "id": "h11_hc_025",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Alkane cho 1 sản phẩm thế duy nhất",
+    "level": "TH",
+    "question": "Dãy alkane nào sau đây thỏa mãn: mỗi công thức phân tử có một đồng phân khi tác dụng với Cl<sub>2</sub> (tỉ lệ 1:1, ánh sáng) tạo ra duy nhất 1 dẫn xuất monochloro?",
+    "options": [
+      "A. CH<sub>4</sub>, C<sub>3</sub>H<sub>8</sub>, C<sub>4</sub>H<sub>10</sub>, C<sub>6</sub>H<sub>14</sub>.",
+      "B. CH<sub>4</sub>, C<sub>2</sub>H<sub>6</sub>, C<sub>5</sub>H<sub>12</sub>, C<sub>8</sub>H<sub>18</sub>.",
+      "C. CH<sub>4</sub>, C<sub>4</sub>H<sub>10</sub>, C<sub>5</sub>H<sub>12</sub>, C<sub>6</sub>H<sub>14</sub>.",
+      "D. CH<sub>4</sub>, C<sub>2</sub>H<sub>6</sub>, C<sub>5</sub>H<sub>12</sub>, C<sub>4</sub>H<sub>10</sub>."
+    ],
+    "answer": 1,
+    "explanation": "CH<sub>4</sub>, C<sub>2</sub>H<sub>6</sub>, neopentane (C<sub>5</sub>H<sub>12</sub>), 2,2,3,3-tetramethylbutane (C<sub>8</sub>H<sub>18</sub>) đều có tất cả các nguyên tử H tương đương nhau nên chỉ cho 1 dẫn xuất monochloro."
+  },
+  {
+    "id": "h11_hc_026",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Khái niệm hydrocarbon không no",
+    "level": "NB",
+    "question": "Hydrocarbon không no là những hydrocarbon trong phân tử có chứa",
+    "options": [
+      "A. liên kết đơn.",
+      "B. liên kết σ.",
+      "C. liên kết bội.",
+      "D. vòng benzene."
+    ],
+    "answer": 2,
+    "explanation": "Hydrocarbon không no có chứa liên kết bội (liên kết đôi C=C và/hoặc liên kết ba C≡C)."
+  },
+  {
+    "id": "h11_hc_027",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Khái niệm alkene",
+    "level": "NB",
+    "question": "Alkene là những hydrocarbon có đặc điểm",
+    "options": [
+      "A. không no, mạch hở, có một liên kết ba C≡C.",
+      "B. không no, mạch vòng, có một liên kết đôi C=C.",
+      "C. không no, mạch hở, có một liên kết đôi C=C.",
+      "D. no, mạch vòng."
+    ],
+    "answer": 2,
+    "explanation": "Alkene là hydrocarbon không no, mạch hở, phân tử chứa một liên kết đôi C=C."
+  },
+  {
+    "id": "h11_hc_028",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng thế methane + Cl2",
+    "level": "NB",
+    "question": "Cho các chất sau: chloromethane, dichloromethane, trichloromethane và tetrachloromethane. Số chất có thể là sản phẩm của phản ứng khi trộn methane với chlorine và chiếu ánh sáng tử ngoại là",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": 3,
+    "explanation": "CH<sub>4</sub> thế lần lượt 1, 2, 3, 4 nguyên tử H tạo cả 4 sản phẩm CH<sub>3</sub>Cl, CH<sub>2</sub>Cl<sub>2</sub>, CHCl<sub>3</sub>, CCl<sub>4</sub>."
+  },
+  {
+    "id": "h11_hc_029",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng monochloro hóa propane",
+    "level": "NB",
+    "question": "Cho các chất sau: (X) 1-chloropropane và (Y) 2-chloropropane. Sản phẩm của phản ứng monochloro hóa propane là",
+    "options": [
+      "A. (X).",
+      "B. (Y).",
+      "C. cả hai chất.",
+      "D. chất khác X, Y."
+    ],
+    "answer": 2,
+    "explanation": "Propane có 2 loại nguyên tử H (bậc I và bậc II) nên tạo cả 1-chloropropane (phụ) và 2-chloropropane (chính)."
+  },
+  {
+    "id": "h11_hc_030",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng thế C5H12",
+    "level": "NB",
+    "question": "Đồng phân cấu tạo nào của alkane C<sub>5</sub>H<sub>12</sub> chỉ tạo ra duy nhất một sản phẩm thế khi phản ứng với chlorine (tỉ lệ mol 1:1, chiếu sáng)?",
+    "options": [
+      "A. pentane.",
+      "B. 2-methylbutane.",
+      "C. 2,2-dimethylpropane.",
+      "D. Không có đồng phân nào."
+    ],
+    "answer": 2,
+    "explanation": "2,2-dimethylpropane (C(CH<sub>3</sub>)<sub>4</sub>) có 12 nguyên tử H hoàn toàn tương đương nhau."
+  },
+  {
+    "id": "h11_hc_031",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Danh pháp alkene",
+    "level": "NB",
+    "question": "Chất X có công thức cấu tạo: CH<sub>3</sub>–CH(CH<sub>3</sub>)–CH=CH<sub>2</sub>. Tên thay thế của X là",
+    "options": [
+      "A. 3-methylbut-1-yne.",
+      "B. 3-methylbut-1-ene.",
+      "C. 2-methylbut-3-ene.",
+      "D. 2-methylbut-3-yne."
+    ],
+    "answer": 1,
+    "explanation": "Đánh số ưu tiên gần nối đôi C=C nhất ⇒ 3-methylbut-1-ene."
+  },
+  {
+    "id": "h11_hc_032",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Công thức alkyne",
+    "level": "NB",
+    "question": "Công thức cấu tạo của 3-methylbut-1-yne là",
+    "options": [
+      "A. (CH<sub>3</sub>)<sub>2</sub>CH–C≡CH.",
+      "B. CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>–C≡CH.",
+      "C. CH<sub>3</sub>–C≡C–CH<sub>2</sub>CH<sub>3</sub>.",
+      "D. CH<sub>3</sub>CH<sub>2</sub>–C≡C–CH<sub>3</sub>."
+    ],
+    "answer": 0,
+    "explanation": "Mạch chính 4 C, nối ba ở C1, nhánh methyl ở C3 ⇒ (CH<sub>3</sub>)<sub>2</sub>CH–C≡CH."
+  },
+  {
+    "id": "h11_hc_033",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Liên kết ba",
+    "level": "NB",
+    "question": "Chất nào sau đây có một liên kết ba trong phân tử?",
+    "options": [
+      "A. Methane.",
+      "B. Ethylene.",
+      "C. Acetylene.",
+      "D. Benzene."
+    ],
+    "answer": 2,
+    "explanation": "Acetylene (HC≡CH) chứa 1 liên kết ba C≡C."
+  },
+  {
+    "id": "h11_hc_034",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Hydrogen hóa alkene",
+    "level": "NB",
+    "question": "Khi có mặt xúc tác Ni ở nhiệt độ thích hợp, alkene cộng hydrogen vào liên kết đôi tạo thành hợp chất nào dưới đây?",
+    "options": [
+      "A. alkane.",
+      "B. cycloalkane.",
+      "C. alkyne.",
+      "D. alkene lớn hơn."
+    ],
+    "answer": 0,
+    "explanation": "C<sub>n</sub>H<sub>2n</sub> + H<sub>2</sub> ⎯(Ni, t°)→ C<sub>n</sub>H<sub>2n+2</sub> (alkane)."
+  },
+  {
+    "id": "h11_hc_035",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phân loại phản ứng",
+    "level": "NB",
+    "question": "Phản ứng hydrogen hóa alkene thuộc loại phản ứng nào dưới đây?",
+    "options": [
+      "A. phản ứng thế.",
+      "B. phản ứng tách.",
+      "C. phản ứng cộng.",
+      "D. phản ứng phân hủy."
+    ],
+    "answer": 2,
+    "explanation": "Hydrogen cộng vào liên kết π của C=C ⇒ phản ứng cộng."
+  },
+  {
+    "id": "h11_hc_036",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính chất hóa học alkene",
+    "level": "NB",
+    "question": "Alkene không phản ứng được với chất nào dưới đây?",
+    "options": [
+      "A. Br<sub>2</sub>.",
+      "B. Cl<sub>2</sub>.",
+      "C. NaCl.",
+      "D. H<sub>2</sub>."
+    ],
+    "answer": 2,
+    "explanation": "Alkene cộng được Br<sub>2</sub>, Cl<sub>2</sub>, H<sub>2</sub> nhưng không phản ứng với NaCl."
+  },
+  {
+    "id": "h11_hc_037",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính chất hóa học alkene",
+    "level": "NB",
+    "question": "Chất nào sau đây không thể cộng hợp vào alkene?",
+    "options": [
+      "A. HCl.",
+      "B. NaOH.",
+      "C. H<sub>2</sub>O.",
+      "D. H<sub>2</sub>SO<sub>4</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Alkene không phản ứng cộng với dung dịch kiềm NaOH."
+  },
+  {
+    "id": "h11_hc_038",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Hydrogen hóa acetylene",
+    "level": "NB",
+    "question": "Nếu muốn phản ứng CH≡CH + H<sub>2</sub> → dừng lại ở giai đoạn tạo thành ethylene thì cần sử dụng xúc tác nào dưới đây?",
+    "options": [
+      "A. H<sub>2</sub>SO<sub>4</sub> đặc.",
+      "B. Lindlar.",
+      "C. Ni/t°.",
+      "D. HCl loãng."
+    ],
+    "answer": 1,
+    "explanation": "Dùng xúc tác Lindlar (Pd/PbCO<sub>3</sub>) để dừng ở giai đoạn alkene."
+  },
+  {
+    "id": "h11_hc_039",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cộng HBr vào acetylene",
+    "level": "NB",
+    "question": "Cho phản ứng: HC≡CH + 2HBr →. Sản phẩm chính của phản ứng trên là",
+    "options": [
+      "A. CH<sub>3</sub>–CHBr<sub>2</sub>.",
+      "B. CH<sub>2</sub>Br–CH<sub>2</sub>Br.",
+      "C. CHBr<sub>2</sub>–CHBr<sub>2</sub>.",
+      "D. CH<sub>2</sub>=CH–Br."
+    ],
+    "answer": 0,
+    "explanation": "Giai đoạn 1 tạo CH<sub>2</sub>=CHBr; giai đoạn 2 cộng HBr theo quy tắc Markovnikov tạo CH<sub>3</sub>–CHBr<sub>2</sub>."
+  },
+  {
+    "id": "h11_hc_040",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Hydrate hóa acetylene",
+    "level": "NB",
+    "question": "Cho phản ứng: HC≡CH + H<sub>2</sub>O ⎯(HgSO<sub>4</sub>, H<sub>2</sub>SO<sub>4</sub>, 80°C)→. Sản phẩm của phản ứng trên là",
+    "options": [
+      "A. CH<sub>2</sub>=CH–OH.",
+      "B. CH<sub>3</sub>–CH=O.",
+      "C. CH<sub>2</sub>=CH<sub>2</sub>.",
+      "D. CH<sub>3</sub>–O–CH<sub>3</sub>."
+    ],
+    "answer": 1,
+    "explanation": "CH<sub>2</sub>=CH–OH không bền chuyển vị ngay thành acetaldehyde (CH<sub>3</sub>–CH=O)."
+  },
+  {
+    "id": "h11_hc_041",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Trùng hợp ethylene",
+    "level": "NB",
+    "question": "Trùng hợp ethylene, sản phẩm thu được có cấu tạo là",
+    "options": [
+      "A. (–CH<sub>2</sub>=CH<sub>2</sub>–)<sub>n</sub>.",
+      "B. (–CH<sub>2</sub>–CH<sub>2</sub>–)<sub>n</sub>.",
+      "C. (–CH=CH–)<sub>n</sub>.",
+      "D. (–CH<sub>3</sub>–CH<sub>3</sub>–)<sub>n</sub>."
+    ],
+    "answer": 1,
+    "explanation": "nCH<sub>2</sub>=CH<sub>2</sub> → (–CH<sub>2</sub>–CH<sub>2</sub>–)<sub>n</sub> (polyethylene, PE)."
+  },
+  {
+    "id": "h11_hc_042",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Ứng dụng của PE",
+    "level": "NB",
+    "question": "Các chai lọ, túi, màng mỏng trong suốt, không độc, được sử dụng làm chai đựng nước, thực phẩm, màng bọc thực phẩm được sản xuất từ polymer của chất nào sau đây?",
+    "options": [
+      "A. But-1-ene.",
+      "B. Propene.",
+      "C. Vinyl chloride.",
+      "D. Ethylene."
+    ],
+    "answer": 3,
+    "explanation": "Polyethylene (PE) trùng hợp từ ethylene dùng làm màng bọc thực phẩm, túi nilon, chai lọ không độc."
+  },
+  {
+    "id": "h11_hc_043",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cộng Br2 dư vào alkyne",
+    "level": "NB",
+    "question": "Khi cho but-2-yne phản ứng với bromine dư, tới khi phản ứng xảy ra hoàn toàn thu được sản phẩm hữu cơ là",
+    "options": [
+      "A. CH<sub>3</sub>CBr<sub>2</sub>–CBr<sub>2</sub>CH<sub>3</sub>.",
+      "B. CH<sub>3</sub>CHBr–CHBrCH<sub>3</sub>.",
+      "C. CH<sub>3</sub>CH<sub>2</sub>CHBr–CBr<sub>3</sub>.",
+      "D. CHBr<sub>2</sub>–CBr<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>."
+    ],
+    "answer": 0,
+    "explanation": "CH<sub>3</sub>–C≡C–CH<sub>3</sub> + 2Br<sub>2</sub> → CH<sub>3</sub>–CBr<sub>2</sub>–CBr<sub>2</sub>–CH<sub>3</sub>."
+  },
+  {
+    "id": "h11_hc_044",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Oxi hóa ethylene bằng KMnO4",
+    "level": "NB",
+    "question": "Oxi hóa ethylene bằng dung dịch KMnO<sub>4</sub> (ở điều kiện thường) thu được sản phẩm là",
+    "options": [
+      "A. MnO<sub>2</sub>, C<sub>2</sub>H<sub>4</sub>(OH)<sub>2</sub>, KOH.",
+      "B. C<sub>2</sub>H<sub>5</sub>OH, MnO<sub>2</sub>, KOH.",
+      "C. K<sub>2</sub>CO<sub>3</sub>, H<sub>2</sub>O, MnO<sub>2</sub>.",
+      "D. C<sub>2</sub>H<sub>4</sub>(OH)<sub>2</sub>, K<sub>2</sub>CO<sub>3</sub>, MnO<sub>2</sub>."
+    ],
+    "answer": 0,
+    "explanation": "3C<sub>2</sub>H<sub>4</sub> + 2KMnO<sub>4</sub> + 4H<sub>2</sub>O → 3HO–CH<sub>2</sub>–CH<sub>2</sub>–OH + 2MnO<sub>2</sub>↓ + 2KOH."
+  },
+  {
+    "id": "h11_hc_045",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng thế ion kim loại của alk-1-yne",
+    "level": "NB",
+    "question": "Chất nào sau đây tác dụng được với dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub>?",
+    "options": [
+      "A. Ethylene.",
+      "B. Methane.",
+      "C. Benzene.",
+      "D. Propyne."
+    ],
+    "answer": 3,
+    "explanation": "Propyne (CH≡C–CH<sub>3</sub>) là alk-1-yne có nguyên tử H linh động ở C nối ba đầu mạch nên tạo kết tủa vàng nhạt CAg≡C–CH<sub>3</sub>."
+  },
+  {
+    "id": "h11_hc_046",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính tan của hexane, nước và ethanol",
+    "level": "TH",
+    "question": "Thêm các thể tích bằng nhau của hexane (D = 0,659 g/mL), nước (D = 1 g/mL) và ethanol (D = 0,789 g/mL) vào ống nghiệm, lắc đều rồi để yên (coi ethanol chỉ tan trong dung môi phân cực). Hình nào mô tả đúng sự hình thành các pha?",
+    "options": [
+      "A. Hình (4).",
+      "B. Hình (2).",
+      "C. Hình (3).",
+      "D. Hình (1)."
+    ],
+    "answer": 2,
+    "explanation": "Ethanol tan vô hạn trong nước tạo 1 pha lỏng phía dưới (2 phần thể tích); hexane không tan và nhẹ hơn nên nổi ở lớp trên (1 phần thể tích) ⇒ Hình (3).",
+    "image": "images/hoa11/h11_hc_3pha_hex_eth_h2o.webp"
+  },
+  {
+    "id": "h11_hc_047",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Chuỗi phản ứng tách và cộng",
+    "level": "TH",
+    "question": "Thực hiện phản ứng tách HCl từ dẫn xuất CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Cl thu được alkene X. Cho alkene X phản ứng với dung dịch Br<sub>2</sub>/CCl<sub>4</sub> thu được sản phẩm chính có công thức là",
+    "options": [
+      "A. CH<sub>3</sub>CH<sub>2</sub>CHBr<sub>2</sub>.",
+      "B. CH<sub>3</sub>CHBrCH<sub>3</sub>.",
+      "C. CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>Br.",
+      "D. CH<sub>3</sub>CHBrCH<sub>2</sub>Br."
+    ],
+    "answer": 3,
+    "explanation": "Tách HCl từ 1-chloropropane tạo propene (CH<sub>3</sub>–CH=CH<sub>2</sub>); cộng Br<sub>2</sub> thu được CH<sub>3</sub>–CHBr–CH<sub>2</sub>Br."
+  },
+  {
+    "id": "h11_hc_048",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cơ chế cộng electrophile Br2 vào alkene",
+    "level": "TH",
+    "question": "Cơ chế phản ứng cộng Br<sub>2</sub> vào ethylene xảy ra qua 2 giai đoạn như hình vẽ. Nhận định nào sau đây không đúng?",
+    "options": [
+      "A. Hiện tượng của phản ứng là dung dịch bromine bị nhạt màu dần.",
+      "B. Giai đoạn 2 có sự hình thành liên kết π.",
+      "C. Giai đoạn 1 có sự phá vỡ liên kết π trong liên kết đôi C=C.",
+      "D. Phản ứng trên thuộc loại phản ứng cộng."
+    ],
+    "answer": 1,
+    "explanation": "B sai: giai đoạn 2, ion Br<sup>−</sup> tấn công carbocation tạo liên kết đơn σ (C–Br), không hình thành liên kết π.",
+    "image": "images/hoa11/h11_hc_coche_br2.webp"
+  },
+  {
+    "id": "h11_hc_049",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Nhiệt tạo thành chuẩn của alkane",
+    "level": "VD",
+    "question": "Cho Δ<sub>r</sub>H°<sub>298</sub> đốt cháy CH<sub>4</sub>(g) là −890 kJ/mol và C<sub>3</sub>H<sub>8</sub>(g) là −2218 kJ/mol (tạo CO<sub>2</sub>(g) và H<sub>2</sub>O(l)). Biết Δ<sub>f</sub>H°<sub>298</sub> của CO<sub>2</sub>(g) = −393,5 kJ/mol và H<sub>2</sub>O(l) = −285,8 kJ/mol. Phát biểu nào sau đây không đúng?",
+    "options": [
+      "A. Đốt cháy cùng một khối lượng thì methane tỏa nhiều nhiệt hơn propane.",
+      "B. Nhiệt tạo thành chuẩn của methane ở 298 K là −75,1 kJ/mol.",
+      "C. Nhiệt tạo thành chuẩn của propane ở 298 K là −107,7 kJ/mol.",
+      "D. Đốt cháy cùng một số mol thì methane tỏa ít nhiệt hơn propane."
+    ],
+    "answer": 2,
+    "explanation": "C sai: Δ<sub>f</sub>H°(C<sub>3</sub>H<sub>8</sub>) = 3×(−393,5) + 4×(−285,8) − (−2218) = −105,7 kJ/mol (không phải −107,7 kJ/mol)."
+  },
+  {
+    "id": "h11_hc_050",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Danh pháp và tính chất alkene – alkyne",
+    "level": "TH",
+    "question": "Cho hai hydrocarbon không no (a) và (b) có công thức cấu tạo như hình vẽ.",
+    "statements": [
+      {
+        "text": "Tên của chất (a) là cis-4-methylhept-2-ene.",
+        "answer": true
+      },
+      {
+        "text": "Tên của chất (b) là 3-propylhex-1-yne.",
+        "answer": true
+      },
+      {
+        "text": "Cả hai chất đều phản ứng với dung dịch bromine và đều làm mất màu thuốc tím ở nhiệt độ thường.",
+        "answer": true
+      },
+      {
+        "text": "Để phân biệt hai chất có thể dùng dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng (2 nguyên tử H cùng phía ⇒ cis-4-methylhept-2-ene). b) Đúng (mạch chính 6 C chứa nối ba ở C1, nhánh propyl ở C3). c) Đúng. d) Đúng ((b) là alk-1-yne tạo kết tủa vàng nhạt, (a) không phản ứng).",
+    "image": "images/hoa11/h11_hc_2chat_c51.webp"
+  },
+  {
+    "id": "h11_hc_051",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Thí nghiệm điều chế ethylene",
+    "level": "TH",
+    "question": "Hình vẽ sau đây mô tả quá trình điều chế và thử tính chất hóa học của ethylene từ cồn 96° và H<sub>2</sub>SO<sub>4</sub> đặc.",
+    "statements": [
+      {
+        "text": "Cồn 96° có thành phần chính là ethanol (C<sub>2</sub>H<sub>5</sub>OH).",
+        "answer": true
+      },
+      {
+        "text": "Khí thoát ra khỏi bình cầu chỉ có ethylene.",
+        "answer": false
+      },
+      {
+        "text": "Vai trò của dung dịch NaOH là loại bỏ tạp chất khí có tính acid (SO<sub>2</sub>, CO<sub>2</sub>) để thu được C<sub>2</sub>H<sub>4</sub> tinh khiết hơn.",
+        "answer": true
+      },
+      {
+        "text": "Khí C<sub>2</sub>H<sub>4</sub> thoát ra làm mất màu dung dịch nước Br<sub>2</sub> hoặc dung dịch KMnO<sub>4</sub> loãng.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), c), d) Đúng. b) Sai vì H<sub>2</sub>SO<sub>4</sub> đặc oxi hóa một phần ethanol tạo thêm tạp chất SO<sub>2</sub>, CO<sub>2</sub> và hơi nước.",
+    "image": "images/hoa11/h11_hc_dc_c2h4_br2.webp"
+  },
+  {
+    "id": "h11_hc_052",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phân biệt và phản ứng acetylene – ethylene",
+    "level": "TH",
+    "question": "Dẫn dòng khí gồm acetylene và ethylene lần lượt đi qua ống nghiệm (1) đựng dung dịch AgNO<sub>3</sub>/NH<sub>3</sub> dư ở điều kiện thường, sau đó dẫn tiếp qua ống nghiệm (2) đựng nước bromine.",
+    "statements": [
+      {
+        "text": "Ở ống nghiệm (1) có kết tủa màu vàng nhạt.",
+        "answer": true
+      },
+      {
+        "text": "Ở ống nghiệm (2) màu của nước bromine nhạt dần.",
+        "answer": true
+      },
+      {
+        "text": "Ở ống nghiệm (2) chất lỏng chia thành hai lớp.",
+        "answer": true
+      },
+      {
+        "text": "Ống nghiệm (1) xảy ra phản ứng cộng, ống nghiệm (2) xảy ra phản ứng thế.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Đúng (Ag<sub>2</sub>C<sub>2</sub> kết tủa vàng nhạt). b) Đúng (C<sub>2</sub>H<sub>4</sub> cộng Br<sub>2</sub>). c) Đúng (CH<sub>2</sub>Br–CH<sub>2</sub>Br không tan, nặng hơn nước nên lắng lớp dưới). d) Sai (ngược lại: ống 1 là phản ứng thế H bằng Ag, ống 2 là phản ứng cộng Br<sub>2</sub>)."
+  },
+  {
+    "id": "h11_hc_053",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cấu tạo Ocimene (tinh dầu húng quế)",
+    "level": "VD",
+    "question": "Ocimene là chất có trong tinh dầu lá húng quế với công thức khung phân tử như hình vẽ.",
+    "statements": [
+      {
+        "text": "Ocimene có công thức phân tử là C<sub>10</sub>H<sub>16</sub>.",
+        "answer": true
+      },
+      {
+        "text": "Liên kết C=C số (2) có cấu trúc dạng cis-.",
+        "answer": true
+      },
+      {
+        "text": "Ocimene có thể cộng hợp Br<sub>2</sub> theo tỉ lệ mol tối đa 1 : 3.",
+        "answer": true
+      },
+      {
+        "text": "Hydrogen hóa hoàn toàn ocimene thu được 2,5-dimethyloctane.",
+        "answer": false
+      }
+    ],
+    "explanation": "Ocimene là (Z)-3,7-dimethylocta-1,3,6-triene (C<sub>10</sub>H<sub>16</sub>, có 3 nối đôi C=C): a), b), c) Đúng; d) Sai vì hydrogen hóa hoàn toàn thu được 2,6-dimethyloctane (không phải 2,5-dimethyloctane).",
+    "image": "images/hoa11/h11_hc_ocimene.webp"
+  },
+  {
+    "id": "h11_hc_054",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Thí nghiệm điều chế ethylene trong ống nghiệm",
+    "level": "TH",
+    "question": "Cho sơ đồ thí nghiệm điều chế ethylene từ hỗn hợp 2 mL C<sub>2</sub>H<sub>5</sub>OH và 4 mL H<sub>2</sub>SO<sub>4</sub> đặc như hình vẽ.",
+    "statements": [
+      {
+        "text": "Phản ứng tạo ethylene xảy ra ở điều kiện nhiệt độ khoảng 140°C.",
+        "answer": false
+      },
+      {
+        "text": "Nếu ống nghiệm (3) chứa dung dịch Br<sub>2</sub> thì màu của dung dịch Br<sub>2</sub> nhạt dần.",
+        "answer": true
+      },
+      {
+        "text": "Bông tẩm NaOH chỉ có tác dụng giữ lại hơi nước thoát ra cùng ethylene.",
+        "answer": false
+      },
+      {
+        "text": "Nếu ống nghiệm (3) chứa dung dịch KMnO<sub>4</sub> thì sau phản ứng ta sẽ thu được glycerol.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (tạo ethylene cần 170°C; 140°C tạo diethyl ether). b) Đúng. c) Sai (bông tẩm NaOH đặc hấp thụ khí SO<sub>2</sub>, CO<sub>2</sub>). d) Sai (thu được ethylene glycol HOCH<sub>2</sub>–CH<sub>2</sub>OH, không phải glycerol)."
+  },
+  {
+    "id": "h11_hc_055",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng thế halogen của isopentane",
+    "level": "TH",
+    "question": "Isopentane tác dụng với chlorine theo tỉ lệ số mol 1:1 (có ánh sáng) tạo ra dẫn xuất monochloro.",
+    "statements": [
+      {
+        "text": "Isopentane có tên theo danh pháp thay thế là 2-methylpentane.",
+        "answer": false
+      },
+      {
+        "text": "Phản ứng trên tạo ra tối đa 4 dẫn xuất monochloro.",
+        "answer": true
+      },
+      {
+        "text": "Phản ứng thế halogen vào alkane xảy ra dễ dàng trong bóng tối ở nhiệt độ thường.",
+        "answer": false
+      },
+      {
+        "text": "Nếu thay chlorine bằng bromine thì sản phẩm chính là 2-bromo-2-methylbutane.",
+        "answer": true
+      }
+    ],
+    "explanation": "Isopentane là CH<sub>3</sub>–CH(CH<sub>3</sub>)–CH<sub>2</sub>–CH<sub>3</sub> (2-methylbutane ⇒ a Sai); có 4 vị trí H khác nhau (b Đúng); cần chiếu sáng hoặc đun nóng (c Sai); thế ưu tiên ở C bậc III tạo 2-bromo-2-methylbutane (d Đúng)."
+  },
+  {
+    "id": "h11_hc_056",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Chỉ số octane của xăng",
+    "level": "TH",
+    "question": "Chỉ số octane đo khả năng chống kích nổ của xăng, quy ước 2,2,4-trimethylpentane = 100 và heptane = 0. Các hydrocarbon mạch nhánh và mạch vòng có chỉ số octane cao hơn mạch không phân nhánh.",
+    "statements": [
+      {
+        "text": "Chỉ số octane càng cao thì khả năng chịu nén của nhiên liệu trước khi tự nổ càng nhỏ.",
+        "answer": false
+      },
+      {
+        "text": "Ethanol có thể làm tăng chỉ số octane của xăng.",
+        "answer": true
+      },
+      {
+        "text": "Phản ứng reforming alkane được ứng dụng để làm tăng chỉ số octane của xăng.",
+        "answer": true
+      },
+      {
+        "text": "Một mẫu xăng gồm 8 phần thể tích 2,2,4-trimethylpentane và 2 phần thể tích heptane thì chỉ số octane của mẫu xăng này là 60.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (chỉ số octane càng cao, khả năng chịu nén chống kích nổ càng LỚN). b), c) Đúng. d) Sai (8 phần = 80% ⇒ chỉ số octane = 80)."
+  },
+  {
+    "id": "h11_hc_057",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tổng hợp kiến thức hydrocarbon không no",
+    "level": "TH",
+    "question": "Xét các phát biểu về hydrocarbon không no:",
+    "statements": [
+      {
+        "text": "Có thể phân biệt 3 khí propene, propane, propyne chỉ bằng dung dịch Br<sub>2</sub>.",
+        "answer": false
+      },
+      {
+        "text": "Phân tử vinylacetylene (CH<sub>2</sub>=CH–C≡CH) có 7 liên kết σ và 3 liên kết π.",
+        "answer": true
+      },
+      {
+        "text": "But-2-yne có khả năng phản ứng với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>.",
+        "answer": false
+      },
+      {
+        "text": "So với alkene mạch hở có cùng số nguyên tử carbon (n ≥ 4), alkyne mạch hở luôn có nhiều đồng phân cấu tạo hơn.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (cả propene và propyne đều làm mất màu Br<sub>2</sub>). b) Đúng (4 C–H + 3 C–C = 7 σ; 1 π đôi + 2 π ba = 3 π). c) Sai (but-2-yne không có H nối ba đầu mạch). d) Sai (ví dụ C<sub>4</sub>H<sub>8</sub> có 3 đồng phân alkene > C<sub>4</sub>H<sub>6</sub> chỉ có 2 đồng phân alkyne)."
+  },
+  {
+    "id": "h11_hc_058",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng trùng hợp",
+    "level": "NB",
+    "question": "Cho các hydrocarbon sau: propane, buta-1,3-diene, ethane, ethene, styrene, propene. Có bao nhiêu chất có thể trùng hợp tạo polymer?",
+    "answer": "4",
+    "explanation": "4 chất có liên kết đôi C=C tham gia trùng hợp: buta-1,3-diene, ethene, styrene, propene."
+  },
+  {
+    "id": "h11_hc_059",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đồng phân hình học của alkadiene",
+    "level": "TH",
+    "question": "4-methylhepta-2,4-diene (CH<sub>3</sub>–CH=CH–C(CH<sub>3</sub>)=CH–CH<sub>2</sub>–CH<sub>3</sub>) có bao nhiêu đồng phân hình học (cis, trans)?",
+    "answer": "4",
+    "explanation": "Cả 2 liên kết đôi ở C2=C3 và C4=C5 đều có 2 nhóm thế khác nhau ở mỗi C và phân tử không đối xứng ⇒ có 2 × 2 = 4 đồng phân hình học (cis-cis, cis-trans, trans-cis, trans-trans)."
+  },
+  {
+    "id": "h11_hc_060",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đếm đồng phân alkane",
+    "level": "TH",
+    "question": "C<sub>7</sub>H<sub>16</sub> có bao nhiêu đồng phân cấu tạo là alkane?",
+    "answer": "9",
+    "explanation": "C<sub>7</sub>H<sub>16</sub> có đúng 9 đồng phân alkane (mạch 7C: 1; mạch 6C: 2; mạch 5C: 5; mạch 4C: 1)."
+  },
+  {
+    "id": "h11_hc_061",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đếm đồng phân alk-1-yne",
+    "level": "TH",
+    "question": "C<sub>6</sub>H<sub>10</sub> có bao nhiêu đồng phân cấu tạo phản ứng với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub> tạo kết tủa vàng nhạt?",
+    "answer": "4",
+    "explanation": "Các đồng phân có dạng R–C≡CH với gốc –C<sub>4</sub>H<sub>9</sub> có 4 đồng phân (n-butyl, sec-butyl, isobutyl, tert-butyl) ⇒ 4 đồng phân."
+  },
+  {
+    "id": "h11_hc_062",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính nhiệt đốt cháy bình gas dân dụng",
+    "level": "VD",
+    "question": "Cho năng lượng liên kết (kJ/mol): C–C = 346, C–H = 418, O=O = 495, C=O (CO<sub>2</sub>) = 799, O–H = 467. Một bình gas dân dụng chứa 12 kg khí hóa lỏng gồm propane và butane theo tỉ lệ mol 2 : 3. Biết mỗi ấm chứa 0,9 L nước (D = 1 g/mL) ở 25°C, nhiệt dung riêng nước 4,2 J/(g·K), thất thoát nhiệt 20%. Bình gas đun sôi (100°C) được tối đa bao nhiêu ấm nước? (Làm tròn đến hàng đơn vị)",
+    "answer": "1540",
+    "explanation": "Δ<sub>r</sub>H(C<sub>3</sub>H<sub>8</sub>) = (2×346 + 8×418 + 5×495) − (6×799 + 8×467) = −2019 kJ/mol; Δ<sub>r</sub>H(C<sub>4</sub>H<sub>10</sub>) = −2626,5 kJ/mol. Số mol: 2x×44 + 3x×58 = 12000 ⇒ x = 45,8015 mol. Nhiệt có ích Q = (2x×2019 + 3x×2626,5)×0,8 = 436.672 kJ. Mỗi ấm cần 900×4,2×75/1000 = 283,5 kJ ⇒ số ấm = 436.672 / 283,5 ≈ 1540 ấm."
+  },
+  {
+    "id": "h11_hc_063",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tổng hợp Polystyrene (PS)",
+    "level": "VD",
+    "question": "Polystyrene (PS) được điều chế theo sơ đồ: Benzene + Ethylene ⎯(1)→ Ethylbenzene ⎯(2)→ Styrene ⎯(3)→ PS. Từ 200 kg benzene và 75 m<sup>3</sup> ethylene (đkc), với hiệu suất mỗi giai đoạn (1), (2), (3) lần lượt là 60%, 55% và 60%. Tính khối lượng PS (kg) thu được (làm tròn đến hàng phần mười).",
+    "answer": "52,8",
+    "explanation": "n<sub>C6H6</sub> = 200/78 = 2,5641 kmol < n<sub>C2H4</sub> = 75/24,79 = 3,0254 kmol ⇒ tính theo benzene. m<sub>PS</sub> = (200/78) × 104 × 0,60 × 0,55 × 0,60 = 52,8 kg."
+  },
+  {
+    "id": "h11_hc_064",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Nhà máy nhiệt điện khí LNG",
+    "level": "VDC",
+    "question": "Một nhà máy nhiệt điện khí có sản lượng điện 10<sup>6</sup> kWh/ngày (1 kWh = 3600 kJ) sử dụng LNG (94% CH<sub>4</sub>, 6% C<sub>2</sub>H<sub>6</sub> theo thể tích). Nhiên liệu cháy hoàn toàn tạo sản phẩm KHÍ (CO<sub>2</sub> và H<sub>2</sub>O hơi), hiệu suất chuyển hóa thành điện 62%. Biết nhiệt bay hơi H<sub>2</sub>O(l) = 44 kJ/mol; đốt cháy tạo H<sub>2</sub>O(l) có Δ<sub>r</sub>H°(CH<sub>4</sub>) = −893 kJ/mol và Δ<sub>r</sub>H°(C<sub>2</sub>H<sub>6</sub>) = −1560 kJ/mol. Tính khối lượng CO<sub>2</sub> (theo tấn, làm tròn đến hàng đơn vị) thải ra trong 1 ngày.",
+    "answer": "321",
+    "explanation": "Đốt tạo H<sub>2</sub>O(g): Q(CH<sub>4</sub>) = 893 − 2×44 = 805 kJ/mol; Q(C<sub>2</sub>H<sub>6</sub>) = 1560 − 3×44 = 1428 kJ/mol ⇒ Q<sub>1 mol LNG</sub> = 0,94×805 + 0,06×1428 = 842,38 kJ/mol. Tổng nhiệt đốt = 10<sup>6</sup>×3600/0,62 = 5,8065×10<sup>9</sup> kJ ⇒ n<sub>LNG</sub> = 6,8929×10<sup>6</sup> mol ⇒ m<sub>CO2</sub> = 6,8929×10<sup>6</sup> × (0,94 + 0,06×2) × 44 / 10<sup>6</sup> ≈ 321 tấn."
+  },
+  {
+    "id": "h11_hc_065",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Năng lượng từ Methane hydrate (Băng cháy)",
+    "level": "VDC",
+    "question": "Methane hydrate (băng cháy) có công thức (CH<sub>4</sub>)<sub>x</sub>(H<sub>2</sub>O)<sub>46</sub>, trong đó nguyên tố H chiếm 12,971% về khối lượng. Biết Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol) của CH<sub>4</sub>(g) = −74,6; CO<sub>2</sub>(g) = −393,5; H<sub>2</sub>O(l) = −285,8. Nếu đốt cháy hoàn toàn lượng CH<sub>4</sub> từ 2 tấn tinh thể methane hydrate thì năng lượng sinh ra tối đa tương đương bao nhiêu kWh? (1 kWh = 3600 kJ, làm tròn đến hàng đơn vị)",
+    "answer": "4140",
+    "explanation": "(4x + 92)/(16x + 828) = 0,12971 ⇒ x = 8 ⇒ M = 956. Số mol CH<sub>4</sub> = (2×10<sup>6</sup>/956)×8 = 16.736,4 mol. Δ<sub>r</sub>H° = −393,5 + 2×(−285,8) − (−74,6) = −890,5 kJ/mol ⇒ E = 16.736,4 × 890,5 / 3600 ≈ 4140 kWh.",
+    "image": "images/hoa11/h11_hc_methane_hydrate.webp"
+  },
+  {
+    "id": "h11_hc_066",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng của acetylene",
+    "level": "NB",
+    "question": "Sục khí acetylene vào dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub> thu được kết tủa màu gì?",
+    "options": [
+      "A. vàng nhạt.",
+      "B. trắng.",
+      "C. đen.",
+      "D. xanh."
+    ],
+    "answer": 0,
+    "explanation": "HC≡CH + 2AgNO<sub>3</sub> + 2NH<sub>3</sub> → AgC≡CAg↓ (màu vàng nhạt) + 2NH<sub>4</sub>NO<sub>3</sub>."
+  },
+  {
+    "id": "h11_hc_067",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Công thức ethylene",
+    "level": "NB",
+    "question": "Ethylene là nguyên liệu quan trọng bậc nhất trong công nghiệp tổng hợp hữu cơ hiện đại. Công thức phân tử của ethylene là",
+    "options": [
+      "A. C<sub>2</sub>H<sub>4</sub>.",
+      "B. C<sub>2</sub>H<sub>6</sub>.",
+      "C. CH<sub>4</sub>.",
+      "D. C<sub>2</sub>H<sub>2</sub>."
+    ],
+    "answer": 0,
+    "explanation": "Ethylene (ethene) có công thức phân tử C<sub>2</sub>H<sub>4</sub>."
+  },
+  {
+    "id": "h11_hc_068",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính chất hóa học của propene",
+    "level": "NB",
+    "question": "Cho khí propene (CH<sub>2</sub>=CH–CH<sub>3</sub>) lần lượt tham gia các phản ứng: (a) tác dụng với dung dịch Br<sub>2</sub>; (b) tác dụng với dung dịch KMnO<sub>4</sub>; (c) tác dụng với H<sub>2</sub> (Ni, t°); (d) tác dụng với H<sub>2</sub>O (H<sub>3</sub>PO<sub>4</sub>, t°); (e) phản ứng trùng hợp. Có bao nhiêu trường hợp xảy ra phản ứng?",
+    "options": [
+      "A. 4.",
+      "B. 5.",
+      "C. 3.",
+      "D. 2."
+    ],
+    "answer": 1,
+    "explanation": "Propene có nối đôi C=C nên tham gia cả 5 phản ứng trên ⇒ 5 trường hợp."
+  },
+  {
+    "id": "h11_hc_069",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Điều kiện đồng phân hình học",
+    "level": "NB",
+    "question": "Chất nào sau đây không có đồng phân hình học?",
+    "options": [
+      "A. CH<sub>3</sub>–CH=CH–CH<sub>3</sub>.",
+      "B. (CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>3</sub>.",
+      "C. CH<sub>3</sub>–CH=CH–CH(CH<sub>3</sub>)<sub>2</sub>.",
+      "D. (CH<sub>3</sub>)<sub>2</sub>CH–CH=CH–CH(CH<sub>3</sub>)<sub>2</sub>."
+    ],
+    "answer": 1,
+    "explanation": "(CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>3</sub> có 2 nhóm –CH<sub>3</sub> giống nhau gắn trên cùng một C nối đôi nên không có đồng phân hình học."
+  },
+  {
+    "id": "h11_hc_070",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đồng phân cis – trans",
+    "level": "NB",
+    "question": "Alkene có công thức lập thể như hình vẽ có tên gọi là",
+    "options": [
+      "A. cis-but-2-ene.",
+      "B. trans-but-2-ene.",
+      "C. but-2-ene.",
+      "D. cis-pent-2-ene."
+    ],
+    "answer": 1,
+    "explanation": "Hai nhóm –CH<sub>3</sub> nằm ở hai phía khác nhau của mặt phẳng nối đôi C=C ⇒ trans-but-2-ene.",
+    "image": "images/hoa11/h11_hc_trans_but2ene.webp"
+  },
+  {
+    "id": "h11_hc_071",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đồng phân cis – trans",
+    "level": "TH",
+    "question": "Cho hai alkene (X) và (Y) có công thức như hình vẽ. Tên gọi của (X) và (Y) tương ứng là",
+    "options": [
+      "A. cis-3-methylpent-2-ene và trans-3-methylpent-3-ene.",
+      "B. trans-3-methylpent-2-ene và cis-3-methylpent-2-ene.",
+      "C. trans-3-methylpent-3-ene và cis-3-methylpent-3-ene.",
+      "D. trans-3-methylpent-3-ene và cis-3-methylpent-2-ene."
+    ],
+    "answer": 1,
+    "explanation": "Mạch chính là 5 C (CH<sub>3</sub>–CH=C(CH<sub>3</sub>)–C<sub>2</sub>H<sub>5</sub>). Ở (X), mạch chính (–CH<sub>3</sub> và –C<sub>2</sub>H<sub>5</sub>) ở khác phía ⇒ trans-3-methylpent-2-ene; ở (Y) cùng phía ⇒ cis-3-methylpent-2-ene.",
+    "image": "images/hoa11/h11_hc_xy_c6.webp"
+  },
+  {
+    "id": "h11_hc_072",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Trạng thái vật lí alkene",
+    "level": "NB",
+    "question": "Cho nhiệt độ nóng chảy và nhiệt độ sôi (°C) của các alkene: (X) but-1-ene (−185; −6,3); (Y) trans-but-2-ene (−106; 0,9); (Z) cis-but-2-ene (−139; 3,7); (T) pent-1-ene (−165; 30). Chất nào là chất lỏng ở điều kiện thường (25°C)?",
+    "options": [
+      "A. (X).",
+      "B. (Y).",
+      "C. (Z).",
+      "D. (T)."
+    ],
+    "answer": 3,
+    "explanation": "Ở 25°C, chỉ có (T) pent-1-ene thỏa mãn t<sub>nc</sub> (−165°C) < 25°C < t<sub>s</sub> (30°C) nên ở thể lỏng."
+  },
+  {
+    "id": "h11_hc_073",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cộng Br2 vào alkene",
+    "level": "NB",
+    "question": "Sản phẩm tạo thành khi cho 2-methylpent-2-ene tác dụng với Br<sub>2</sub> có tên gọi là",
+    "options": [
+      "A. 2,3-dibromo-2-methylpent-2-ene.",
+      "B. 3,4-dibromo-4-methylpentane.",
+      "C. 2,3-dibromo-2-methylpentane.",
+      "D. 4-dibromo-2-methylpent-2-ene."
+    ],
+    "answer": 2,
+    "explanation": "(CH<sub>3</sub>)<sub>2</sub>C=CH–CH<sub>2</sub>–CH<sub>3</sub> + Br<sub>2</sub> → (CH<sub>3</sub>)<sub>2</sub>CBr–CHBr–CH<sub>2</sub>–CH<sub>3</sub> (2,3-dibromo-2-methylpentane)."
+  },
+  {
+    "id": "h11_hc_074",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cộng nước vào alkene",
+    "level": "TH",
+    "question": "Alkene X có công thức phân tử C<sub>6</sub>H<sub>12</sub>, không có đồng phân hình học, khi tác dụng với H<sub>2</sub> tạo ra alkane mạch không nhánh. Sản phẩm chính tạo ra từ phản ứng giữa X với H<sub>2</sub>O (xúc tác H<sup>+</sup>) là",
+    "options": [
+      "A. CH<sub>2</sub>OH–CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>.",
+      "B. CH<sub>3</sub>–CHOH–CH<sub>2</sub>CH(CH<sub>3</sub>)<sub>2</sub>.",
+      "C. CH<sub>3</sub>–CHOH–CH(CH<sub>3</sub>)<sub>3</sub>.",
+      "D. CH<sub>3</sub>–CHOH–CH<sub>2</sub>CH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub>."
+    ],
+    "answer": 3,
+    "explanation": "X mạch không nhánh và không có đồng phân hình học ⇒ X là hex-1-ene (CH<sub>2</sub>=CH–[CH<sub>2</sub>]<sub>3</sub>–CH<sub>3</sub>). Cộng H<sub>2</sub>O theo Markovnikov cho sản phẩm chính hexan-2-ol (D)."
+  },
+  {
+    "id": "h11_hc_075",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Thí nghiệm điều chế ethylene tác dụng KMnO4",
+    "level": "TH",
+    "question": "Thí nghiệm điều chế và thử tính chất của ethylene với KMnO<sub>4</sub> được tiến hành như hình bên. Cho các phát biểu:<br>(a) Đá bọt có vai trò làm cho chất lỏng sôi nhanh và mạnh hơn.<br>(b) Bông tẩm dung dịch NaOH đặc có tác dụng loại khí SO<sub>2</sub>, CO<sub>2</sub> sinh ra.<br>(c) Trong quá trình phản ứng, màu tím của dung dịch KMnO<sub>4</sub> nhạt dần.<br>(d) Khi kết thúc thí nghiệm, tắt đèn cồn trước rồi để nguội mới rút ống dẫn khí.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 3.",
+      "B. 1.",
+      "C. 2.",
+      "D. 4."
+    ],
+    "answer": 2,
+    "explanation": "(b), (c) đúng. (a) sai (đá bọt giúp sôi đều, tránh sôi bùng); (d) sai (phải rút ống dẫn khí trước khi tắt đèn cồn để tránh nước bị hút ngược gây vỡ ống nghiệm). ⇒ 2 phát biểu đúng.",
+    "image": "images/hoa11/h11_hc_c2h4_kmno4.webp"
+  },
+  {
+    "id": "h11_hc_076",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Hydrogen hóa alkyne bằng Lindlar",
+    "level": "TH",
+    "question": "Cho alkyne A tác dụng với H<sub>2</sub> dư (Ni, t°) thu được sản phẩm duy nhất là pentane. Khi A tác dụng với H<sub>2</sub> (xúc tác Lindlar) thu được alkene C có đồng phân hình học. Tên gọi của A là",
+    "options": [
+      "A. pent-2-yne.",
+      "B. pent-1-yne.",
+      "C. 3-methylbut-1-yne.",
+      "D. pent-1-ene."
+    ],
+    "answer": 0,
+    "explanation": "Alkyne mạch thẳng 5 C tạo alkene có đồng phân hình học (pent-2-ene) ⇒ A phải là pent-2-yne."
+  },
+  {
+    "id": "h11_hc_077",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Điều chế ethylene trong phòng thí nghiệm",
+    "level": "NB",
+    "question": "Cho 2 mL ethanol vào ống nghiệm có vài viên đá bọt, thêm từ từ 4 mL dung dịch H<sub>2</sub>SO<sub>4</sub> đặc, lắc đều rồi đun nóng ở ~170°C. Hydrocarbon sinh ra trong ống nghiệm là",
+    "options": [
+      "A. ethylene.",
+      "B. acetylene.",
+      "C. propylene.",
+      "D. methane."
+    ],
+    "answer": 0,
+    "explanation": "C<sub>2</sub>H<sub>5</sub>OH ⎯(H<sub>2</sub>SO<sub>4</sub> đặc, 170°C)→ C<sub>2</sub>H<sub>4</sub>↑ + H<sub>2</sub>O."
+  },
+  {
+    "id": "h11_hc_078",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính chất của acetylene",
+    "level": "NB",
+    "question": "Cho các phát biểu sau về acetylene:<br>(a) Nhận biết acetylene và ethylene bằng dung dịch bromine.<br>(b) Công thức phân tử của acetylene là C<sub>2</sub>H<sub>2</sub>.<br>(c) Acetylene có tên thay thế là ethyne.<br>(d) Trong phân tử acetylene chứa 1 liên kết đôi C=C.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 3.",
+      "D. 1."
+    ],
+    "answer": 1,
+    "explanation": "(b) và (c) đúng. (a) sai (cả hai đều làm mất màu Br<sub>2</sub>); (d) sai (chứa 1 liên kết ba C≡C). ⇒ 2 phát biểu đúng."
+  },
+  {
+    "id": "h11_hc_079",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phân biệt but-1-yne và but-2-yne",
+    "level": "NB",
+    "question": "Để phân biệt but-2-yne (CH<sub>3</sub>C≡CCH<sub>3</sub>) với but-1-yne (CH≡CCH<sub>2</sub>CH<sub>3</sub>) có thể dùng thuốc thử nào sau đây?",
+    "options": [
+      "A. Dung dịch HCl.",
+      "B. Dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>.",
+      "C. Nước bromine.",
+      "D. Dung dịch KMnO<sub>4</sub>."
+    ],
+    "answer": 1,
+    "explanation": "But-1-yne tạo kết tủa vàng nhạt với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>, còn but-2-yne không phản ứng."
+  },
+  {
+    "id": "h11_hc_080",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Lập công thức phân tử hydrocarbon từ MS",
+    "level": "TH",
+    "question": "Một hydrocarbon X mạch hở có %C = 85,714%. Trên phổ khối lượng của X có peak ion phân tử [M<sup>+</sup>] ứng với m/z = 42. Công thức phù hợp với X là",
+    "options": [
+      "A. CH<sub>2</sub>=CHCH<sub>3</sub>.",
+      "B. CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>.",
+      "C. CH<sub>3</sub>CH<sub>3</sub>.",
+      "D. CH≡CH."
+    ],
+    "answer": 0,
+    "explanation": "Số C = 42×0,85714/12 = 3; H = 42 − 36 = 6 ⇒ C<sub>3</sub>H<sub>6</sub> mạch hở là propene (CH<sub>2</sub>=CH–CH<sub>3</sub>)."
+  },
+  {
+    "id": "h11_hc_081",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đếm chất có đồng phân hình học",
+    "level": "TH",
+    "question": "Cho các chất: CH<sub>2</sub>=CH<sub>2</sub>; CH<sub>2</sub>=CHCH<sub>3</sub>; CH<sub>3</sub>CH=CHCH<sub>3</sub>; CH<sub>3</sub>CH<sub>2</sub>CH<sub>3</sub>; CH<sub>3</sub>CH<sub>2</sub>C(CH<sub>3</sub>)=CHCH<sub>3</sub>; CH≡CCH<sub>3</sub>; CH<sub>3</sub>C≡CCH<sub>3</sub>. Có bao nhiêu chất có đồng phân hình học?",
+    "options": [
+      "A. 2.",
+      "B. 1.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": 0,
+    "explanation": "Có 2 chất: CH<sub>3</sub>CH=CHCH<sub>3</sub> và CH<sub>3</sub>CH<sub>2</sub>C(CH<sub>3</sub>)=CHCH<sub>3</sub>."
+  },
+  {
+    "id": "h11_hc_082",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cấu tạo vòng benzene",
+    "level": "NB",
+    "question": "Trong công thức Kekulé của phân tử benzene, có bao nhiêu liên kết đôi C=C?",
+    "options": [
+      "A. 2.",
+      "B. 5.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": 2,
+    "explanation": "Vòng benzene gồm 6 nguyên tử C với 3 liên kết đôi C=C xen kẽ 3 liên kết đơn C–C."
+  },
+  {
+    "id": "h11_hc_083",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Thí nghiệm điều chế ethylene tác dụng Br2",
+    "level": "TH",
+    "question": "Hình vẽ bên mô tả thí nghiệm điều chế và thử tính chất của khí X (C<sub>2</sub>H<sub>4</sub>) với dung dịch Br<sub>2</sub>. Nhận xét nào sau đây sai?",
+    "options": [
+      "A. Đá bọt giúp chất lỏng sôi ổn định và không gây vỡ ống nghiệm.",
+      "B. Để thu được khí X ta phải đun hỗn hợp chất lỏng tới khoảng 140°C.",
+      "C. Khí X là ethylene.",
+      "D. Bông tẩm NaOH đặc có tác dụng hấp thụ khí CO<sub>2</sub>, SO<sub>2</sub> sinh ra trong quá trình thí nghiệm."
+    ],
+    "answer": 1,
+    "explanation": "B sai: điều chế ethylene từ ethanol và H<sub>2</sub>SO<sub>4</sub> đặc cần đun nóng ở khoảng 170°C (140°C tạo diethyl ether).",
+    "image": "images/hoa11/h11_hc_c2h4_br2_ong.webp"
+  },
+  {
+    "id": "h11_hc_084",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Công thức styrene",
+    "level": "NB",
+    "question": "Styrene là một hydrocarbon thơm có công thức phân tử C<sub>8</sub>H<sub>8</sub>. Công thức cấu tạo thu gọn của styrene là",
+    "options": [
+      "A. C<sub>6</sub>H<sub>5</sub>–CH<sub>2</sub>–CH<sub>3</sub>.",
+      "B. C<sub>6</sub>H<sub>5</sub>–CH=CH<sub>2</sub>.",
+      "C. C<sub>6</sub>H<sub>5</sub>–C≡CH.",
+      "D. C<sub>6</sub>H<sub>4</sub>(CH<sub>3</sub>)<sub>2</sub>."
+    ],
+    "answer": 1,
+    "explanation": "Styrene là vinylbenzene: C<sub>6</sub>H<sub>5</sub>–CH=CH<sub>2</sub>."
+  },
+  {
+    "id": "h11_hc_085",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tên gọi thông thường của arene",
+    "level": "NB",
+    "question": "Isopropylbenzene còn được gọi là",
+    "options": [
+      "A. Cumene.",
+      "B. Styrene.",
+      "C. Xylene.",
+      "D. Toluene."
+    ],
+    "answer": 0,
+    "explanation": "C<sub>6</sub>H<sub>5</sub>–CH(CH<sub>3</sub>)<sub>2</sub> có tên thông thường là cumene."
+  },
+  {
+    "id": "h11_hc_086",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "An toàn phòng cháy chữa cháy xăng dầu",
+    "level": "NB",
+    "question": "Khi bị cháy xăng dầu không nên dùng nước để dập tắt vì",
+    "options": [
+      "A. Xăng dầu tác dụng với nước.",
+      "B. Đám cháy làm H<sub>2</sub>O phân hủy giải phóng oxygen cung cấp thêm cho đám cháy.",
+      "C. Xăng dầu nhẹ hơn nước, không tan trong nước nên nổi trên mặt nước, làm đám cháy loang rộng hơn.",
+      "D. Nước xúc tác cho phản ứng cháy của xăng dầu."
+    ],
+    "answer": 2,
+    "explanation": "Xăng dầu không tan và nhẹ hơn nước nên nổi lên trên mặt nước, khiến ngọn lửa lan rộng nhanh hơn."
+  },
+  {
+    "id": "h11_hc_087",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính chất hydrocarbon A1–A4",
+    "level": "TH",
+    "question": "Cho 4 hydrocarbon có công thức khung phân tử (A<sub>1</sub>), (A<sub>2</sub>), (A<sub>3</sub>), (A<sub>4</sub>) như hình vẽ. Chọn phát biểu sai.",
+    "options": [
+      "A. Có hai chất là đồng phân của nhau.",
+      "B. Bốn chất trên đều làm mất màu nước bromine.",
+      "C. Có hai chất có đồng phân hình học là (A<sub>3</sub>) và (A<sub>4</sub>).",
+      "D. Có một chất phản ứng với dung dịch AgNO<sub>3</sub> trong NH<sub>3</sub> dư tạo ra kết tủa Ag."
+    ],
+    "answer": 3,
+    "explanation": "A<sub>1</sub>: propyne (C<sub>3</sub>H<sub>4</sub>); A<sub>2</sub>: but-1-ene (C<sub>4</sub>H<sub>8</sub>); A<sub>3</sub>: but-2-ene (C<sub>4</sub>H<sub>8</sub>); A<sub>4</sub>: 4-methylpent-2-ene. D sai vì propyne tạo kết tủa bạc propynide (CH<sub>3</sub>C≡CAg màu vàng nhạt), KHÔNG phải kết tủa kim loại Ag.",
+    "image": "images/hoa11/h11_hc_a1_a4.webp"
+  },
+  {
+    "id": "h11_hc_088",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính chất benzene và toluene",
+    "level": "NB",
+    "question": "Cho các phát biểu về benzene (C<sub>6</sub>H<sub>6</sub>) và toluene (C<sub>6</sub>H<sub>5</sub>CH<sub>3</sub>):<br>- Hai hydrocarbon trên đều độc và tan nhiều trong nước.<br>- Hai chất trên thuộc cùng dãy đồng đẳng.<br>- Toluene phản ứng với Br<sub>2</sub> (xúc tác FeBr<sub>3</sub>) nhanh hơn benzene và tạo hỗn hợp sản phẩm chính ở vị trí ortho và para.<br>Có bao nhiêu phát biểu đúng?",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 0."
+    ],
+    "answer": 1,
+    "explanation": "Phát biểu 2 và 3 đúng; phát biểu 1 sai vì benzene và toluene hầu như không tan trong nước. ⇒ 2 phát biểu đúng."
+  },
+  {
+    "id": "h11_hc_089",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Trạng thái vật lí arene",
+    "level": "NB",
+    "question": "Chất nào sau đây là chất rắn, màu trắng ở điều kiện thường?",
+    "options": [
+      "A. Benzene.",
+      "B. Toluene.",
+      "C. Styrene.",
+      "D. Naphthalene."
+    ],
+    "answer": 3,
+    "explanation": "Naphthalene (C<sub>10</sub>H<sub>8</sub>, băng phiến) là chất rắn tinh thể màu trắng, dễ thăng hoa."
+  },
+  {
+    "id": "h11_hc_090",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng benzene + Br2 (FeBr3)",
+    "level": "NB",
+    "question": "Benzene không làm mất màu nước bromine nhưng phản ứng với bromine khan khi có xúc tác FeBr<sub>3</sub>. Phản ứng này thuộc loại",
+    "options": [
+      "A. Phản ứng thế.",
+      "B. Phản ứng cộng.",
+      "C. Phản ứng tách.",
+      "D. Phản ứng đốt cháy."
+    ],
+    "answer": 0,
+    "explanation": "C<sub>6</sub>H<sub>6</sub> + Br<sub>2</sub> ⎯(FeBr<sub>3</sub>, t°)→ C<sub>6</sub>H<sub>5</sub>Br + HBr (phản ứng thế H vòng benzene)."
+  },
+  {
+    "id": "h11_hc_091",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Hydrogen hóa arene đa vòng",
+    "level": "TH",
+    "question": "Phân tử chất nào sau đây có thể cộng tối đa 5 phân tử H<sub>2</sub> (xúc tác Ni, đun nóng)?",
+    "options": [
+      "A. Benzene.",
+      "B. Toluene.",
+      "C. Styrene.",
+      "D. Naphthalene."
+    ],
+    "answer": 3,
+    "explanation": "Naphthalene (C<sub>10</sub>H<sub>8</sub>) có 5 liên kết π trong hệ 2 vòng thơm ngưng tụ ⇒ cộng tối đa 5 H<sub>2</sub> tạo decalin (C<sub>10</sub>H<sub>18</sub>)."
+  },
+  {
+    "id": "h11_hc_092",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng cộng Br2 của styrene",
+    "level": "NB",
+    "question": "Chất nào sau đây có thể làm nhạt màu dung dịch Br<sub>2</sub> trong CCl<sub>4</sub> ở điều kiện thường?",
+    "options": [
+      "A. Benzene.",
+      "B. Toluene.",
+      "C. Styrene.",
+      "D. Naphthalene."
+    ],
+    "answer": 2,
+    "explanation": "Styrene (C<sub>6</sub>H<sub>5</sub>–CH=CH<sub>2</sub>) có liên kết đôi C=C ở nhánh nên cộng nhanh Br<sub>2</sub> ở điều kiện thường."
+  },
+  {
+    "id": "h11_hc_093",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng cộng Cl2 vào benzene",
+    "level": "NB",
+    "question": "Khi được chiếu sáng (UV), benzene phản ứng với Cl<sub>2</sub> tạo thành sản phẩm nào?",
+    "options": [
+      "A. C<sub>6</sub>H<sub>5</sub>Cl.",
+      "B. C<sub>6</sub>H<sub>11</sub>Cl.",
+      "C. C<sub>6</sub>H<sub>6</sub>Cl<sub>6</sub>.",
+      "D. C<sub>6</sub>H<sub>12</sub>Cl<sub>6</sub>."
+    ],
+    "answer": 2,
+    "explanation": "C<sub>6</sub>H<sub>6</sub> + 3Cl<sub>2</sub> ⎯(ánh sáng)→ C<sub>6</sub>H<sub>6</sub>Cl<sub>6</sub> (hexachlorocyclohexane)."
+  },
+  {
+    "id": "h11_hc_094",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính chất hóa học của benzene",
+    "level": "NB",
+    "question": "Tính chất nào sau đây không phải của benzene?",
+    "options": [
+      "A. Tác dụng với Br<sub>2</sub> (t°, FeBr<sub>3</sub>).",
+      "B. Tác dụng với HNO<sub>3</sub> đặc / H<sub>2</sub>SO<sub>4</sub> đặc.",
+      "C. Tác dụng với dung dịch KMnO<sub>4</sub>.",
+      "D. Tác dụng với Cl<sub>2</sub>, ánh sáng."
+    ],
+    "answer": 2,
+    "explanation": "Benzene bền với chất oxi hóa, không làm mất màu dung dịch KMnO<sub>4</sub> ngay cả khi đun nóng."
+  },
+  {
+    "id": "h11_hc_095",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Dãy đồng đẳng benzene",
+    "level": "NB",
+    "question": "Xét các chất: (a) toluene; (b) o-xylene; (c) ethylbenzene; (d) m-dimethylbenzene; (e) styrene. Các chất thuộc dãy đồng đẳng của benzene là",
+    "options": [
+      "A. (a), (d).",
+      "B. (a), (e).",
+      "C. (a), (b), (c), (d).",
+      "D. (a), (b), (c), (e)."
+    ],
+    "answer": 2,
+    "explanation": "Đồng đẳng benzene là các alkylbenzene C<sub>n</sub>H<sub>2n−6</sub> (n ≥ 6): (a), (b), (c), (d). Styrene có nhánh không no nên không thuộc dãy đồng đẳng benzene."
+  },
+  {
+    "id": "h11_hc_096",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Độ dài liên kết trong vòng benzene",
+    "level": "NB",
+    "question": "Biết độ dài liên kết C=C là 134 pm, liên kết C–C là 154 pm. Do 3 liên kết π giải tỏa đều trên toàn bộ vòng benzene nên độ dài liên kết C–C trong phân tử benzene là",
+    "options": [
+      "A. 125 pm.",
+      "B. 132 pm.",
+      "C. 160 pm.",
+      "D. 139 pm."
+    ],
+    "answer": 3,
+    "explanation": "Độ dài liên kết C–C trong benzene bằng nhau và có giá trị trung gian giữa C=C và C–C là 139 pm."
+  },
+  {
+    "id": "h11_hc_097",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng nitro hóa arene",
+    "level": "NB",
+    "question": "Chất nào sau đây khi tác dụng với hỗn hợp HNO<sub>3</sub> đặc và H<sub>2</sub>SO<sub>4</sub> đặc nóng tạo một sản phẩm mononitro hóa duy nhất?",
+    "options": [
+      "A. Benzene.",
+      "B. Toluene.",
+      "C. o-xylene.",
+      "D. Naphthalene."
+    ],
+    "answer": 0,
+    "explanation": "Benzene có 6 vị trí H hoàn toàn tương đương nhau nên chỉ tạo duy nhất nitrobenzene."
+  },
+  {
+    "id": "h11_hc_098",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng thế Br2 của toluene",
+    "level": "TH",
+    "question": "Phản ứng C<sub>6</sub>H<sub>5</sub>–CH<sub>3</sub> + Br<sub>2</sub> (tỉ lệ 1:1, xúc tác FeBr<sub>3</sub>) có thể tạo thành tối đa bao nhiêu sản phẩm thế monobromo trên vòng benzene?",
+    "options": [
+      "A. 1.",
+      "B. 2.",
+      "C. 3.",
+      "D. 4."
+    ],
+    "answer": 2,
+    "explanation": "Có 3 vị trí thế trên vòng benzene (ortho, meta, para) nên tạo tối đa 3 đồng phân (trong đó ortho và para là sản phẩm chính)."
+  },
+  {
+    "id": "h11_hc_099",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Sản phẩm chính thế Cl2 vào toluene",
+    "level": "NB",
+    "question": "Cho 4 công thức (1), (2), (3), (4) như hình vẽ. Những chất nào là sản phẩm chính khi cho toluene tác dụng với chlorine (đun nóng, có mặt FeCl<sub>3</sub>)?",
+    "options": [
+      "A. (1) và (2).",
+      "B. (2) và (3).",
+      "C. (1) và (4).",
+      "D. (2) và (4)."
+    ],
+    "answer": 3,
+    "explanation": "Nhóm –CH<sub>3</sub> định hướng thế vào vòng benzene ở vị trí ortho (4) và para (2) ⇒ (2) và (4).",
+    "image": "images/hoa11/h11_hc_toluene_cl2_4sp.webp"
+  },
+  {
+    "id": "h11_hc_100",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phản ứng brom hóa toluene",
+    "level": "NB",
+    "question": "Sản phẩm chủ yếu trong hỗn hợp thu được khi cho toluene phản ứng với bromine theo tỉ lệ mol 1:1 (có mặt FeBr<sub>3</sub>) là",
+    "options": [
+      "A. p-bromotoluene và m-bromotoluene.",
+      "B. benzyl bromide.",
+      "C. o-bromotoluene và p-bromotoluene.",
+      "D. o-bromotoluene và m-bromotoluene."
+    ],
+    "answer": 2,
+    "explanation": "Xúc tác FeBr<sub>3</sub> ưu tiên thế vào vòng ở vị trí ortho và para tạo o-bromotoluene và p-bromotoluene."
+  },
+  {
+    "id": "h11_hc_101",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Oxi hóa mạch nhánh ethylbenzene",
+    "level": "TH",
+    "question": "Cho sơ đồ: C<sub>6</sub>H<sub>5</sub>–CH<sub>2</sub>CH<sub>3</sub> ⎯(KMnO<sub>4</sub>, H<sub>2</sub>O, t°)→ X ⎯(HCl)→ Y (X, Y là sản phẩm hữu cơ chính). Công thức của X, Y lần lượt là",
+    "options": [
+      "A. C<sub>6</sub>H<sub>5</sub>–COOH, C<sub>6</sub>H<sub>5</sub>–COOK.",
+      "B. C<sub>6</sub>H<sub>5</sub>–CH<sub>2</sub>COOK, C<sub>6</sub>H<sub>5</sub>–CH<sub>2</sub>COOH.",
+      "C. C<sub>6</sub>H<sub>5</sub>–COOK, C<sub>6</sub>H<sub>5</sub>–COOH.",
+      "D. C<sub>6</sub>H<sub>5</sub>–CH<sub>2</sub>COOH, C<sub>6</sub>H<sub>5</sub>–CH<sub>2</sub>COOK."
+    ],
+    "answer": 2,
+    "explanation": "KMnO<sub>4</sub>/H<sub>2</sub>O (t°) oxi hóa mạch nhánh alkyl gắn trực tiếp vòng benzene tạo muối benzoate C<sub>6</sub>H<sub>5</sub>–COOK (X), acid hóa bằng HCl tạo benzoic acid C<sub>6</sub>H<sub>5</sub>–COOH (Y)."
+  },
+  {
+    "id": "h11_hc_102",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Oxi hóa mạch nhánh cumene",
+    "level": "TH",
+    "question": "Cho sơ đồ: C<sub>6</sub>H<sub>5</sub>–CH(CH<sub>3</sub>)<sub>2</sub> ⎯(KMnO<sub>4</sub>, H<sub>2</sub>O, t°)→ X ⎯(HCl)→ Y. Công thức cấu tạo thu gọn của X là",
+    "options": [
+      "A. C<sub>6</sub>H<sub>5</sub>–CH(COOH)<sub>2</sub>.",
+      "B. C<sub>6</sub>H<sub>5</sub>–COOH.",
+      "C. C<sub>6</sub>H<sub>5</sub>–COOK.",
+      "D. C<sub>6</sub>H<sub>5</sub>–CH(COOK)<sub>2</sub>."
+    ],
+    "answer": 2,
+    "explanation": "Mọi nhánh alkyl có H ở carbon benzyl (α-H) khi oxi hóa bằng KMnO<sub>4</sub> đun nóng trong nước đều tạo muối C<sub>6</sub>H<sub>5</sub>–COOK."
+  },
+  {
+    "id": "h11_hc_103",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính chất acetylene",
+    "level": "NB",
+    "question": "Cho các phát biểu sau về acetylene:<br>(a) 1 mol acetylene có thể tác dụng tối đa với 2 mol H<sub>2</sub>.<br>(b) Acetylene có thể làm mất màu dung dịch bromine.<br>(c) Có thể phân biệt acetylene, ethane, ethylene chỉ bằng dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>.<br>(d) Acetylene tác dụng với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub> theo tỉ lệ mol 1:1.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 3.",
+      "D. 1."
+    ],
+    "answer": 1,
+    "explanation": "(a), (b) đúng. (c) sai (không phân biệt được ethane và ethylene); (d) sai (tỉ lệ mol 1:2 tạo Ag<sub>2</sub>C<sub>2</sub>). ⇒ 2 phát biểu đúng."
+  },
+  {
+    "id": "h11_hc_104",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phân biệt ethylbenzene và styrene",
+    "level": "NB",
+    "question": "Có thể dùng chất nào sau đây để phân biệt ethylbenzene và styrene ở điều kiện thường?",
+    "options": [
+      "A. H<sub>2</sub>/Ni, t°.",
+      "B. KMnO<sub>4</sub>/t°.",
+      "C. Dung dịch Br<sub>2</sub>.",
+      "D. Cl<sub>2</sub>/FeCl<sub>3</sub>, t°."
+    ],
+    "answer": 2,
+    "explanation": "Styrene làm mất màu dung dịch Br<sub>2</sub> ngay ở điều kiện thường, còn ethylbenzene không phản ứng."
+  },
+  {
+    "id": "h11_hc_105",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Biểu đồ nhiệt độ sôi alkene",
+    "level": "NB",
+    "question": "Biểu đồ bên thể hiện nhiệt độ sôi của 5 alkene (ethene −104°C; propene −47°C; 2-methylpropene −7°C; but-1-ene −6°C; cis-but-2-ene 4°C). Có bao nhiêu alkene trong biểu đồ ở thể khí trong điều kiện thường (25°C)?",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 3.",
+      "D. 5."
+    ],
+    "answer": 3,
+    "explanation": "Cả 5 alkene đều có nhiệt độ sôi < 25°C nên cả 5 chất đều ở thể khí ở điều kiện thường.",
+    "image": "images/hoa11/h11_hc_ts_alkene.webp"
+  },
+  {
+    "id": "h11_hc_106",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Xác định đồng phân C4H8",
+    "level": "TH",
+    "question": "X<sub>1</sub>, X<sub>2</sub>, X<sub>3</sub> là 3 alkene có CTPT C<sub>4</sub>H<sub>8</sub>. Hydrogen hóa hoàn toàn thì X<sub>1</sub> và X<sub>2</sub> cho cùng một sản phẩm, X<sub>3</sub> cho alkane khác. Khi cộng HCl thì X<sub>1</sub> chỉ cho 1 sản phẩm; X<sub>2</sub> và X<sub>3</sub> đều cho 2 sản phẩm. X<sub>1</sub>, X<sub>2</sub>, X<sub>3</sub> tương ứng là",
+    "options": [
+      "A. but-2-ene, isobutylene và but-1-ene.",
+      "B. but-2-ene, but-1-ene và isobutylene.",
+      "C. cis-but-2-ene, trans-but-2-ene và but-1-ene.",
+      "D. cis-but-2-ene, trans-but-2-ene và isobutylene."
+    ],
+    "answer": 1,
+    "explanation": "X<sub>1</sub> cộng HCl cho 1 sản phẩm ⇒ đối xứng: but-2-ene; X<sub>2</sub> cùng khung mạch thẳng ⇒ but-1-ene; X<sub>3</sub> mạch nhánh ⇒ isobutylene."
+  },
+  {
+    "id": "h11_hc_107",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cấu tạo Anthracene",
+    "level": "TH",
+    "question": "Anthracene (C<sub>14</sub>H<sub>10</sub>) là một arene đa vòng gồm 3 vòng benzene ngưng tụ thẳng hàng. Phát biểu nào sau đây là đúng?",
+    "options": [
+      "A. Công thức phân tử của anthracene là C<sub>14</sub>H<sub>12</sub>.",
+      "B. Số liên kết π trong phân tử anthracene là 7.",
+      "C. Phân tử anthracene có 2 vòng.",
+      "D. Anthracene là đồng đẳng của benzene."
+    ],
+    "answer": 1,
+    "explanation": "C<sub>14</sub>H<sub>10</sub> có độ bất bão hòa k = (2×14 + 2 − 10)/2 = 10 = 3 vòng + 7 liên kết π ⇒ B đúng."
+  },
+  {
+    "id": "h11_hc_108",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đếm alk-1-yne phản ứng AgNO3/NH3",
+    "level": "TH",
+    "question": "Cho các chất sau: acetylene; methylacetylene; ethylacetylene; dimethylacetylene; vinylacetylene; propyne (bỏ tính lặp). Có bao nhiêu chất trong danh sách trên tạo được kết tủa với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>?",
+    "options": [
+      "A. 6.",
+      "B. 3.",
+      "C. 5.",
+      "D. 4."
+    ],
+    "answer": 2,
+    "explanation": "Chỉ có dimethylacetylene (CH<sub>3</sub>–C≡C–CH<sub>3</sub>) không phản ứng; 5 chất còn lại đều có nối ba đầu mạch (HC≡C–) nên tạo kết tủa ⇒ 5 chất."
+  },
+  {
+    "id": "h11_hc_109",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tính toán hỗn hợp xăng 4 alkane",
+    "level": "VD",
+    "question": "Một loại xăng gồm 4 alkane: hexane (10% mol; t<sub>s</sub> 68,7°C; −47,52 kcal/mol), heptane (20%; 98,4°C; −53,63), octane (60%; 125,7°C; −59,74), nonane (10%; 150,8°C; −65,84). Cho các phát biểu:<br>(a) Ở điều kiện thường, cả 4 alkane đều ở trạng thái lỏng.<br>(b) Có thể tách các chất trong hỗn hợp bằng phương pháp chưng cất.<br>(c) Thể tích CO<sub>2</sub> (đkc) khi đốt cháy hoàn toàn 2 kg loại xăng trên là 3,48 m<sup>3</sup>.<br>(d) Nhiệt tỏa ra khi đốt cháy 1 kg loại xăng trên là 527,38 kcal/kg.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 4.",
+      "B. 2.",
+      "C. 3.",
+      "D. 1."
+    ],
+    "answer": 0,
+    "explanation": "M<sub>tb</sub> = 109,8 g/mol; C<sub>tb</sub> = 7,7; Q<sub>tb</sub> = 57,906 kcal/mol ⇒ V<sub>CO2</sub> = (2000/109,8)×7,7×24,79/1000 = 3,48 m<sup>3</sup>; Q/kg = (1000/109,8)×57,906 = 527,38 kcal/kg. Cả 4 phát biểu đều đúng."
+  },
+  {
+    "id": "h11_hc_110",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Tổng hợp hydrocarbon khí",
+    "level": "NB",
+    "question": "Cho các chất: methane, ethylene, acetylene, but-1-yne. Xét 4 phát biểu:<br>(1) Cả 4 chất đều là chất khí ở điều kiện thường.<br>(2) Có 2 chất tạo kết tủa với dung dịch AgNO<sub>3</sub>/NH<sub>3</sub>.<br>(3) Có 3 chất làm mất màu dung dịch bromine ở điều kiện thường.<br>(4) Cả 4 chất đều làm nhạt màu dung dịch KMnO<sub>4</sub> ở điều kiện thường.<br>Số phát biểu đúng là",
+    "options": [
+      "A. 3.",
+      "B. 2.",
+      "C. 4.",
+      "D. 1."
+    ],
+    "answer": 0,
+    "explanation": "(1), (2), (3) đúng. (4) sai vì methane không phản ứng với KMnO<sub>4</sub>. ⇒ 3 phát biểu đúng."
+  },
+  {
+    "id": "h11_hc_111",
+    "type": "mcq",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Ứng dụng và độc tính của arene",
+    "level": "NB",
+    "question": "Cho các phát biểu về arene:<br>(1) Arene là những chất độc nên khi làm việc cần tuân thủ quy tắc an toàn.<br>(2) Benzene làm tăng nguy cơ ung thư nên không tiếp xúc trực tiếp.<br>(3) Các thuốc bảo vệ thực vật thế hệ cũ là dẫn xuất của benzene đều có hại cho sức khỏe và gây ô nhiễm môi trường.<br>(4) Các arene được điều chế chủ yếu trên cơ sở phản ứng cracking alkane có trong dầu mỏ.<br>Phát biểu nào là phát biểu sai?",
+    "options": [
+      "A. (4).",
+      "B. (1).",
+      "C. (2).",
+      "D. (3)."
+    ],
+    "answer": 0,
+    "explanation": "(4) sai: arene được điều chế chủ yếu bằng phản ứng REFORMING xúc tác (dehydro hóa đóng vòng), không phải cracking."
+  },
+  {
+    "id": "h11_hc_112",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cấu tạo phân tử benzene",
+    "level": "NB",
+    "question": "Xét cấu tạo phân tử benzene (C<sub>6</sub>H<sub>6</sub>):",
+    "statements": [
+      {
+        "text": "Công thức phân tử của benzene là C<sub>6</sub>H<sub>6</sub>.",
+        "answer": true
+      },
+      {
+        "text": "Tất cả các nguyên tử carbon và hydrogen đều nằm trên một mặt phẳng.",
+        "answer": true
+      },
+      {
+        "text": "Độ dài các liên kết giữa carbon – carbon trong vòng benzene đều bằng nhau.",
+        "answer": true
+      },
+      {
+        "text": "Phản ứng cộng H<sub>2</sub> (xúc tác Ni, đun nóng) vào benzene đạt tỉ lệ mol tối đa là 1 : 2.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), b), c) Đúng. d) Sai (cộng tối đa 3 mol H<sub>2</sub> tạo cyclohexane C<sub>6</sub>H<sub>12</sub>, tỉ lệ 1 : 3)."
+  },
+  {
+    "id": "h11_hc_113",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Quy tắc Markovnikov",
+    "level": "NB",
+    "question": "Quy tắc Markovnikov giúp xác định sản phẩm chính khi cộng tác nhân bất đối xứng HX vào liên kết bội không đối xứng.",
+    "statements": [
+      {
+        "text": "Khi cộng HCl vào ethylene chỉ thu được một sản phẩm cộng duy nhất.",
+        "answer": true
+      },
+      {
+        "text": "Khi cộng HCl vào propene thu được sản phẩm chính là 2-chloropropane.",
+        "answer": true
+      },
+      {
+        "text": "Khi cộng H<sub>2</sub>O vào propyne (HgSO<sub>4</sub>/H<sub>2</sub>SO<sub>4</sub>) thu được sản phẩm chính là CH<sub>3</sub>CH<sub>2</sub>CHO.",
+        "answer": false
+      },
+      {
+        "text": "Quy tắc Markovnikov chỉ áp dụng khi thực hiện phản ứng cộng HX vào alkyne.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), b) Đúng. c) Sai (propyne + H<sub>2</sub>O tạo acetone CH<sub>3</sub>–CO–CH<sub>3</sub>). d) Sai (áp dụng cho cả alkene và alkyne bất đối xứng)."
+  },
+  {
+    "id": "h11_hc_114",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Limonene và Isooctane",
+    "level": "TH",
+    "question": "Xét hai hydrocarbon: (A) Limonene (1-methyl-4-(prop-1-en-2-yl)cyclohex-1-ene, C<sub>10</sub>H<sub>16</sub>) trong tinh dầu cam chanh và (B) Isooctane (2,2,4-trimethylpentane, C<sub>8</sub>H<sub>18</sub>) trong xăng.",
+    "statements": [
+      {
+        "text": "A là alkene mạch hở, B là alkane.",
+        "answer": false
+      },
+      {
+        "text": "A có số nguyên tử carbon nhiều hơn B.",
+        "answer": true
+      },
+      {
+        "text": "Để nhận biết A và B có thể dùng dung dịch bromine hoặc dung dịch KMnO<sub>4</sub>.",
+        "answer": true
+      },
+      {
+        "text": "B tác dụng với Cl<sub>2</sub> (ánh sáng, 1:1) cho tối đa 5 sản phẩm thế monochloro.",
+        "answer": false
+      }
+    ],
+    "explanation": "a) Sai (Limonene là hydrocarbon không no mạch vòng có 2 nối đôi, không phải alkene mạch hở). b) Đúng (10 > 8). c) Đúng (A có 2 nối đôi làm mất màu Br<sub>2</sub>/KMnO<sub>4</sub>). d) Sai (isooctane chỉ có 4 loại H khác nhau ⇒ tối đa 4 sản phẩm monochloro)."
+  },
+  {
+    "id": "h11_hc_115",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Thí nghiệm oxi hóa benzene và toluene bằng KMnO4",
+    "level": "TH",
+    "question": "Cho vào 2 ống nghiệm, mỗi ống 1 mL dd KMnO<sub>4</sub> 0,05 M và 1 mL dd H<sub>2</sub>SO<sub>4</sub> 2 M. Thêm vào ống (1) 1 mL benzene, ống (2) 1 mL toluene, lắc đều và đun cách thủy.",
+    "statements": [
+      {
+        "text": "Cả 2 ống nghiệm đều bị nhạt màu dần sau đó mất màu.",
+        "answer": false
+      },
+      {
+        "text": "Toluene và benzene đều có tính độc nên phải hết sức cẩn thận khi tiếp xúc.",
+        "answer": true
+      },
+      {
+        "text": "Ở ống nghiệm (2), sản phẩm hữu cơ thu được có công thức C<sub>6</sub>H<sub>5</sub>COOK.",
+        "answer": false
+      },
+      {
+        "text": "Sản phẩm hữu cơ thu được ở ống (2) được dùng làm chất phụ gia bảo quản thực phẩm.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (ống 1 chứa benzene không phản ứng). b) Đúng. c) Sai (trong môi trường acid H<sub>2</sub>SO<sub>4</sub> tạo benzoic acid C<sub>6</sub>H<sub>5</sub>COOH, không phải muối). d) Đúng (benzoic acid là chất bảo quản thực phẩm E210)."
+  },
+  {
+    "id": "h11_hc_116",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Thí nghiệm điều chế acetylene từ đất đèn",
+    "level": "TH",
+    "question": "Cho 5 g đất đèn vào bình cầu có nhánh, nhỏ từ từ nước cất, dẫn khí X sinh ra qua bình rửa khí chứa dung dịch NaOH rồi sục vào nước Br<sub>2</sub> như hình vẽ.",
+    "statements": [
+      {
+        "text": "Đất đèn có thành phần chính là Al<sub>4</sub>C<sub>3</sub>.",
+        "answer": false
+      },
+      {
+        "text": "Bình chứa dung dịch NaOH dùng để hấp thụ các tạp chất có mùi sốc như H<sub>2</sub>S, PH<sub>3</sub> có thể sinh ra từ tạp chất trong đất đèn.",
+        "answer": true
+      },
+      {
+        "text": "Khí X thoát ra có tên thông thường là ethyne và làm mất màu nước bromine.",
+        "answer": false
+      },
+      {
+        "text": "1 phân tử X có thể cộng tối đa với 2 phân tử bromine.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Sai (đất đèn có thành phần chính là CaC<sub>2</sub>). b) Đúng. c) Sai (tên thông thường là acetylene; ethyne là tên thay thế). d) Đúng (C<sub>2</sub>H<sub>2</sub> + 2Br<sub>2</sub> → C<sub>2</sub>H<sub>2</sub>Br<sub>4</sub>).",
+    "image": "images/hoa11/h11_hc_dc_c2h2_datden.webp"
+  },
+  {
+    "id": "h11_hc_117",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Dãy đồng đẳng benzene",
+    "level": "TH",
+    "question": "Xét các nhận xét về benzene và các alkylbenzene:",
+    "statements": [
+      {
+        "text": "Dãy đồng đẳng của benzene có công thức chung là C<sub>n</sub>H<sub>2n−6</sub> (n ≥ 6).",
+        "answer": true
+      },
+      {
+        "text": "Toluene, o-xylene, cumene và styrene đều thuộc dãy đồng đẳng của benzene.",
+        "answer": false
+      },
+      {
+        "text": "Các alkylbenzene làm mất màu dung dịch thuốc tím KMnO<sub>4</sub> ngay ở điều kiện thường.",
+        "answer": false
+      },
+      {
+        "text": "Trong các đồng phân alkylbenzene của C<sub>9</sub>H<sub>12</sub>, có duy nhất 1 đồng phân tác dụng với Br<sub>2</sub> (FeBr<sub>3</sub>, t°) chỉ cho 1 sản phẩm thế monobromo duy nhất.",
+        "answer": true
+      }
+    ],
+    "explanation": "a) Đúng. b) Sai (styrene không thuộc dãy đồng đẳng benzene). c) Sai (cần đun nóng). d) Đúng (1,3,5-trimethylbenzene / mesitylene có 3 H vòng đối xứng hoàn toàn)."
+  },
+  {
+    "id": "h11_hc_118",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Kí hiệu nhựa và Polypropylene (PP)",
+    "level": "NB",
+    "question": "Dưới đáy chai, hộp nhựa thường có kí hiệu phân loại nhựa (như hình vẽ), trong đó nhựa PP (polypropylene) được điều chế từ propylene.",
+    "statements": [
+      {
+        "text": "Phản ứng tổng hợp PP từ propylene thuộc loại phản ứng trùng hợp.",
+        "answer": true
+      },
+      {
+        "text": "Nhựa PP có mã số 5 và thuộc nhóm nhựa an toàn để đựng thực phẩm.",
+        "answer": true
+      },
+      {
+        "text": "Phân tử propylene có công thức là C<sub>2</sub>H<sub>4</sub>.",
+        "answer": false
+      },
+      {
+        "text": "Propylene thuộc dãy đồng đẳng của alkyne.",
+        "answer": false
+      }
+    ],
+    "explanation": "a), b) Đúng. c) Sai (propylene là C<sub>3</sub>H<sub>6</sub>). d) Sai (thuộc dãy đồng đẳng alkene).",
+    "image": "images/hoa11/h11_hc_ky_hieu_nhua.webp"
+  },
+  {
+    "id": "h11_hc_119",
+    "type": "tf",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Điều chế ethylene trong phòng thí nghiệm",
+    "level": "TH",
+    "question": "Hình vẽ mô phỏng thí nghiệm điều chế và thử tính chất của ethylene từ cồn 96° và H<sub>2</sub>SO<sub>4</sub> đặc.",
+    "statements": [
+      {
+        "text": "Có thể thay dung dịch NaOH (trong bình rửa khí) bằng dung dịch Ca(OH)<sub>2</sub>.",
+        "answer": true
+      },
+      {
+        "text": "Có thể thay dung dịch H<sub>2</sub>SO<sub>4</sub> đặc bằng dung dịch H<sub>2</sub>SO<sub>4</sub> 10% vẫn thu được ethylene.",
+        "answer": false
+      },
+      {
+        "text": "Khí ethylene sinh ra không làm nhạt màu ống nghiệm đựng dung dịch KMnO<sub>4</sub> loãng.",
+        "answer": false
+      },
+      {
+        "text": "Trong bình cầu ngoài sản phẩm C<sub>2</sub>H<sub>4</sub> còn có thể sinh ra khí tạp chất CO<sub>2</sub> và SO<sub>2</sub>.",
+        "answer": true
+      }
+    ],
+    "explanation": "a), d) Đúng. b) Sai (cần H<sub>2</sub>SO<sub>4</sub> đặc có tính háo nước mạnh để tách H<sub>2</sub>O). c) Sai (C<sub>2</sub>H<sub>4</sub> làm mất màu KMnO<sub>4</sub> loãng).",
+    "image": "images/hoa11/h11_hc_dc_c2h4_br2.webp"
+  },
+  {
+    "id": "h11_hc_120",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Điều chế PVC từ khí thiên nhiên",
+    "level": "VD",
+    "question": "PVC được điều chế từ khí thiên nhiên theo sơ đồ: CH<sub>4</sub> → C<sub>2</sub>H<sub>2</sub> → C<sub>2</sub>H<sub>3</sub>Cl → PVC. Nếu hiệu suất toàn bộ quá trình là 20%, muốn điều chế 1 tấn PVC thì thể tích khí thiên nhiên (chứa 80% CH<sub>4</sub>) ở điều kiện chuẩn (24,79 L/mol) cần dùng bằng bao nhiêu m<sup>3</sup>?",
+    "answer": "4958",
+    "explanation": "2CH<sub>4</sub> → PVC (M = 62,5). n<sub>PVC</sub> = 10<sup>6</sup>/62,5 = 16.000 mol ⇒ n<sub>CH4 lí thuyết</sub> = 32.000 mol ⇒ n<sub>khí thiên nhiên</sub> = 32.000 / (0,20 × 0,80) = 200.000 mol ⇒ V = 200.000 × 24,79 / 1000 = 4958 m<sup>3</sup>."
+  },
+  {
+    "id": "h11_hc_121",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đếm đồng phân cấu tạo C5H10",
+    "level": "TH",
+    "question": "Một số hydrocarbon mạch hở, đồng phân cấu tạo của nhau, có %C = 85,714% và peak ion phân tử [M<sup>+</sup>] trên phổ MS ứng với m/z = 70. Số công thức cấu tạo thỏa mãn là bao nhiêu?",
+    "answer": "5",
+    "explanation": "C = 70×0,85714/12 = 5; H = 10 ⇒ C<sub>5</sub>H<sub>10</sub> mạch hở (alkene) có 5 đồng phân cấu tạo: pent-1-ene, pent-2-ene, 2-methylbut-1-ene, 3-methylbut-1-ene, 2-methylbut-2-ene."
+  },
+  {
+    "id": "h11_hc_122",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đèn xì oxygen – acetylene",
+    "level": "VD",
+    "question": "Đốt cháy 1 mol acetylene tỏa ra 1255,82 kJ. Một người thợ cần cắt tấm thép dày 5 mm với diện tích x cm<sup>2</sup> dùng hết 130 L khí acetylene (đkc, 24,79 L/mol). Biết công suất cắt đạt 17,5 kJ/cm<sup>2</sup> và 80% nhiệt tỏa ra phục vụ việc cắt thép. Giá trị của x bằng bao nhiêu? (Làm tròn đến hàng đơn vị)",
+    "answer": "301",
+    "explanation": "n<sub>C2H2</sub> = 130/24,79 = 5,24405 mol ⇒ Q<sub>cắt</sub> = 5,24405 × 1255,82 × 0,80 = 5268,47 kJ ⇒ x = 5268,47 / 17,5 ≈ 301 cm<sup>2</sup>."
+  },
+  {
+    "id": "h11_hc_123",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Phân loại 4 phản ứng hydrocarbon",
+    "level": "NB",
+    "question": "Cho 4 phản ứng:<br>(1) 3CH<sub>2</sub>=CH<sub>2</sub> + 2KMnO<sub>4</sub> + 4H<sub>2</sub>O → 3HOCH<sub>2</sub>CH<sub>2</sub>OH + 2MnO<sub>2</sub>↓ + 2KOH<br>(2) C<sub>12</sub>H<sub>26</sub> ⎯(t°, p, xt)→ C<sub>7</sub>H<sub>16</sub> + C<sub>5</sub>H<sub>10</sub><br>(3) C<sub>6</sub>H<sub>6</sub> + Br<sub>2</sub> ⎯(FeBr<sub>3</sub>, t°)→ C<sub>6</sub>H<sub>5</sub>Br + HBr<br>(4) CH≡CH + H<sub>2</sub>O ⎯(Hg<sup>2+</sup>, H<sub>2</sub>SO<sub>4</sub>, t°)→ CH<sub>3</sub>CH=O<br>Gán số thứ tự phương trình theo đúng trình tự tên gọi: oxi hóa, cộng, thế, cracking (viết liền 4 chữ số).",
+    "answer": "1432",
+    "explanation": "(1) oxi hóa; (4) cộng; (3) thế; (2) cracking ⇒ 1432.",
+    "image": "images/hoa11/h11_hc_benzene_br2.webp"
+  },
+  {
+    "id": "h11_hc_124",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Đếm đồng phân thơm C8H10",
+    "level": "NB",
+    "question": "Ứng với công thức phân tử C<sub>8</sub>H<sub>10</sub> có bao nhiêu đồng phân cấu tạo chứa vòng benzene?",
+    "answer": "4",
+    "explanation": "4 đồng phân: ethylbenzene, o-xylene, m-xylene và p-xylene."
+  },
+  {
+    "id": "h11_hc_125",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Alkane khí cho 2 dẫn xuất monochloro",
+    "level": "TH",
+    "question": "Có bao nhiêu alkane là chất khí ở điều kiện thường khi phản ứng với chlorine (ánh sáng, tỉ lệ mol 1:1) tạo ra đúng 2 dẫn xuất monochloro?",
+    "answer": "3",
+    "explanation": "Các alkane khí là CH<sub>4</sub> (1 sp), C<sub>2</sub>H<sub>6</sub> (1 sp), C<sub>3</sub>H<sub>8</sub> (2 sp), n-butane (2 sp), isobutane (2 sp), neopentane (1 sp) ⇒ có 3 chất: propane, butane và isobutane."
+  },
+  {
+    "id": "h11_hc_126",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Hiệu suất nhiệt đèn hàn acetylene",
+    "level": "TH",
+    "question": "Cho phản ứng: 2C<sub>2</sub>H<sub>2</sub>(g) + 5O<sub>2</sub>(g) → 4CO<sub>2</sub>(g) + 2H<sub>2</sub>O(g), Δ<sub>r</sub>H°<sub>298</sub> = −2243,6 kJ. Hiệu suất sử dụng nhiệt là 85%. Nếu đốt hết 5 lít khí acetylene (đkc, 24,79 L/mol) thì thực tế có bao nhiêu kJ năng lượng được sử dụng hiệu quả? (Làm tròn đến hàng đơn vị)",
+    "answer": "192",
+    "explanation": "Nhiệt đốt 1 mol C<sub>2</sub>H<sub>2</sub> = 2243,6/2 = 1121,8 kJ. Q<sub>hiệu quả</sub> = (5/24,79) × 1121,8 × 0,85 ≈ 192 kJ."
+  },
+  {
+    "id": "h11_hc_127",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "Cân bằng oxi hóa mesitylene",
+    "level": "VD",
+    "question": "Đun mesitylene (1,3,5-trimethylbenzene, C<sub>9</sub>H<sub>12</sub>) với KMnO<sub>4</sub> trong H<sub>2</sub>SO<sub>4</sub> dư thu được trimesic acid (1,3,5-benzenetricarboxylic acid, C<sub>9</sub>H<sub>6</sub>O<sub>6</sub>), K<sub>2</sub>SO<sub>4</sub>, MnSO<sub>4</sub> và H<sub>2</sub>O. Nếu hệ số cân bằng của mesitylene là 1 thì tổng hệ số cân bằng của tất cả các chất trong phương trình là bao nhiêu?",
+    "answer": "24,8",
+    "explanation": "5C<sub>9</sub>H<sub>12</sub> + 18KMnO<sub>4</sub> + 27H<sub>2</sub>SO<sub>4</sub> → 5C<sub>9</sub>H<sub>6</sub>O<sub>6</sub> + 9K<sub>2</sub>SO<sub>4</sub> + 18MnSO<sub>4</sub> + 42H<sub>2</sub>O. Tổng hệ số nguyên = 5+18+27+5+9+18+42 = 124. Khi hệ số mesitylene là 1, tổng hệ số = 124/5 = 24,8."
+  },
+  {
+    "id": "h11_hc_128",
+    "type": "sa",
+    "grade": 11,
+    "chapter": "Hydrocarbon",
+    "topic": "So sánh nhiên liệu xăng và LPG cho ô tô",
+    "level": "VDC",
+    "question": "Nhiệt đốt cháy 1 mol propane, butane và octane lần lượt là 2024; 2668 và 5016 kJ; khối lượng riêng tương ứng là 0,50; 0,57 và 0,70 kg/L. Giả sử xăng chỉ gồm octane, LPG gồm propane và butane với số mol bằng nhau. Một ô tô tiêu thụ 13,0 L xăng/100 km. Với cùng hiệu suất động cơ, 1 lít LPG giúp ô tô đi được bao nhiêu km? (Làm tròn đến hàng đơn vị)",
+    "answer": "6",
+    "explanation": "1 L xăng (700 g octane) tỏa (700/114)×5016 = 30.800 kJ ⇒ mỗi km cần 13×30.800/100 = 4004 kJ. 1 mol C<sub>3</sub>H<sub>8</sub> (88 mL) + 1 mol C<sub>4</sub>H<sub>10</sub> (101,75 mL) = 0,18975 L LPG tỏa 4692 kJ ⇒ 1 L LPG tỏa 24.727 kJ ⇒ quãng đường = 24.727 / 4004 ≈ 6 km."
+  }
+]
