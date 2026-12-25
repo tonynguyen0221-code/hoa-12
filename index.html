@@ -22,7 +22,7 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=2.99" />
+  <link rel="stylesheet" href="styles.css?v=2.100" />
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
   <!-- Header -->
@@ -616,6 +616,11 @@
               <span>Đã trả lời: <strong id="exam-answered-count" class="text-slate-800 dark:text-slate-100">0/0</strong></span>
               <span id="exam-section-pill" class="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 font-semibold">Phần I</span>
             </div>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] text-slate-500 dark:text-slate-400">
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500 shadow-[0_0_6px_rgba(16,185,129,0.7)]"></span>Đã làm</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>Làm dở Đ/S</span>
+              <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 dark:bg-slate-700 border border-slate-300 dark:border-slate-600"></span>Chưa làm</span>
+            </div>
             <div id="exam-palette" class="grid grid-cols-6 sm:grid-cols-7 lg:grid-cols-5 gap-1.5 sm:gap-2"></div>
             <button id="btn-submit-exam" type="button" class="w-full min-h-[44px] py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition inline-flex items-center justify-center gap-2">
               <i data-lucide="send" class="w-4 h-4"></i>Nộp bài &amp; Chấm điểm
@@ -774,8 +779,8 @@
   
   <script src="data-manager.js?v=2.3"></script>
   <script src="exam-formatter.js?v=2.97"></script>
-  <script src="strict-exam.js?v=2.99"></script>
-  <script src="exam-highlighter.js?v=2.99"></script>
-  <script src="app.js?v=2.99"></script>
+  <script src="strict-exam.js?v=2.100"></script>
+  <script src="exam-highlighter.js?v=2.100"></script>
+  <script src="app.js?v=2.100"></script>
 </body>
 </html>

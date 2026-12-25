@@ -1619,6 +1619,52 @@
       if (state.exam) renderExamQuestion();
     }
 
+    function getExamAnswerState(ex, i) {
+      const it = ex.items[i];
+      const val = ex.answers[i];
+      if (!it || val === undefined || val === null) return { status: 'empty', filled: 0, total: 1 };
+      if (it.q.type === 'tf') {
+        const total = (it.q.statements && it.q.statements.length) || 4;
+        const filled = Array.isArray(val) ? val.filter(v => v === true || v === false).length : 0;
+        if (filled === 0) return { status: 'empty', filled: 0, total };
+        if (filled >= total) return { status: 'done', filled, total };
+        return { status: 'partial', filled, total };
+      }
+      const ok = String(val).trim() !== '';
+      return { status: ok ? 'done' : 'empty', filled: ok ? 1 : 0, total: 1 };
+    }
+
+    function renderQuestionStatusBadgeHtml(st) {
+      if (st.status === 'done') {
+        return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500 text-white shadow-[0_0_8px_rgba(16,185,129,0.45)]"><span class="w-1.5 h-1.5 rounded-full bg-white"></span>Đã làm</span>`;
+      }
+      if (st.status === 'partial') {
+        return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-400 text-slate-950"><span class="w-1.5 h-1.5 rounded-full bg-amber-900"></span>Đã chọn ${st.filled}/${st.total} ý</span>`;
+      }
+      return `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500">Chưa làm</span>`;
+    }
+
+    function syncQuestionCardStatusUI(qIdx) {
+      const ex = state.exam;
+      if (!ex) return;
+      const st = getExamAnswerState(ex, qIdx);
+      const badgeHost = document.querySelector(`[data-ex-status-badge="${qIdx}"]`);
+      if (badgeHost) badgeHost.innerHTML = renderQuestionStatusBadgeHtml(st);
+      const numBadge = document.querySelector(`[data-ex-num-badge="${qIdx}"]`);
+      if (numBadge) {
+        numBadge.className = st.status === 'done'
+          ? 'px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-bold shadow-[0_0_8px_rgba(16,185,129,0.4)] transition'
+          : st.status === 'partial'
+            ? 'px-2.5 py-1 rounded-lg bg-amber-500 text-white text-xs font-bold transition'
+            : 'px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold transition';
+      }
+      const itemBox = document.getElementById(`exam-q-item-${qIdx}`);
+      if (itemBox && state.examViewMode === 'scroll') {
+        itemBox.classList.toggle('exam-q-done', st.status === 'done');
+        itemBox.classList.toggle('exam-q-partial', st.status === 'partial');
+      }
+    }
+
     function updateExamStatusAndPalette() {
       const ex = state.exam;
       if (!ex) return;
@@ -1635,17 +1681,35 @@
       const pm = document.getElementById('exam-progress-mobile');
       if (pm) pm.textContent = isScroll ? `Cả đề (${ex.items.length} câu)` : `Câu ${ex.idx + 1}/${ex.items.length} • Phần ${part}`;
 
-      const ansCount = Object.values(ex.answers).filter(x => x !== undefined && x !== '' && (!Array.isArray(x) || x.some(v => v !== null))).length;
+      let ansCount = 0;
+      const states = ex.items.map((_, i) => {
+        const st = getExamAnswerState(ex, i);
+        if (st.status === 'done') ansCount += 1;
+        return st;
+      });
       document.getElementById('exam-answered-count').textContent = `${ansCount}/${ex.items.length}`;
       const am = document.getElementById('exam-answered-mobile');
       if (am) am.textContent = `Đã làm ${ansCount}/${ex.items.length}`;
 
       const palette = document.getElementById('exam-palette');
       palette.innerHTML = ex.items.map((it, i) => {
-        const val = ex.answers[i];
-        const has = val !== undefined && val !== '' && (!Array.isArray(val) || val.some(v => v !== null));
+        const st = states[i];
         const cur = i === ex.idx;
-        return `<button type="button" data-ex-jump="${i}" class="h-9 rounded-lg text-xs font-bold border transition ${cur ? 'bg-blue-600 text-white border-blue-600 ring-2 ring-blue-300' : has ? 'bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-700' : 'bg-slate-50 dark:bg-slate-800 border-slate-200 dark:border-slate-700'}">${i + 1}</button>`;
+        let colorCls = 'bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-blue-400';
+        if (st.status === 'done') {
+          colorCls = 'bg-emerald-500 text-white border-emerald-600 shadow-[0_0_8px_rgba(16,185,129,0.45)]';
+        } else if (st.status === 'partial') {
+          colorCls = 'bg-amber-400 text-slate-950 border-amber-500 shadow-[0_0_6px_rgba(245,158,11,0.35)]';
+        } else if (cur) {
+          colorCls = 'bg-blue-600 text-white border-blue-600';
+        }
+        const curRing = cur ? ' ring-2 ring-blue-500 ring-offset-1 dark:ring-offset-slate-900 scale-[1.04]' : '';
+        const dot = st.status === 'done'
+          ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-white border-2 border-emerald-600"></span>'
+          : st.status === 'partial'
+            ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-white border-2 border-amber-500"></span>'
+            : '';
+        return `<button type="button" data-ex-jump="${i}" class="relative h-9 rounded-lg text-xs font-bold border transition ${colorCls}${curRing}">${i + 1}${dot}</button>`;
       }).join('');
       palette.querySelectorAll('[data-ex-jump]').forEach(b => {
         b.addEventListener('click', () => {
@@ -1697,12 +1761,22 @@
       }
 
       const bannerHtml = includeBanner ? getExamSectionBanner({ items: ex.items, idx: qIdx }) : '';
+      const qSt = getExamAnswerState(ex, qIdx);
+      const numCls = qSt.status === 'done'
+        ? 'px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-xs font-bold shadow-[0_0_8px_rgba(16,185,129,0.4)] transition'
+        : qSt.status === 'partial'
+          ? 'px-2.5 py-1 rounded-lg bg-amber-500 text-white text-xs font-bold transition'
+          : 'px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold transition';
+      const scrollStatusCls = state.examViewMode === 'scroll'
+        ? `scroll-mt-32 pb-6 border-b border-slate-200 dark:border-slate-800 last:border-b-0 last:pb-0 pl-3 border-l-4 border-l-transparent rounded-l-sm transition-colors ${qSt.status === 'done' ? 'exam-q-done' : qSt.status === 'partial' ? 'exam-q-partial' : ''}`
+        : '';
       return `
-        <div id="exam-q-item-${qIdx}" class="${state.examViewMode === 'scroll' ? 'scroll-mt-32 pb-6 border-b border-slate-200 dark:border-slate-800 last:border-b-0 last:pb-0' : ''}">
+        <div id="exam-q-item-${qIdx}" class="${scrollStatusCls}">
           ${bannerHtml}
           <div class="flex items-start justify-between gap-2 mb-3 flex-wrap">
             <div class="flex items-center gap-2 flex-wrap">
-              <span class="px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold">Câu ${qIdx + 1}</span>
+              <span data-ex-num-badge="${qIdx}" class="${numCls}">Câu ${qIdx + 1}</span>
+              <span data-ex-status-badge="${qIdx}">${renderQuestionStatusBadgeHtml(qSt)}</span>
               ${gradeBadge(q.grade)}
               ${typeBadge(q.type)}
               <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500">${normLevel(q.level)}</span>
@@ -1775,6 +1849,7 @@
                 btn.classList.toggle('dark:border-slate-700', !on);
               });
             }
+            syncQuestionCardStatusUI(qIdx);
             updateExamStatusAndPalette();
             if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) window.Hoa12StrictExam.persistSession();
           } else {
@@ -1804,6 +1879,7 @@
                 btnFalse.className = `px-3 py-1.5 rounded-lg text-xs font-bold border ${cur === false ? 'bg-rose-600 text-white border-rose-600' : 'border-slate-300 dark:border-slate-600'}`;
               }
             }
+            syncQuestionCardStatusUI(qIdx);
             updateExamStatusAndPalette();
             if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) window.Hoa12StrictExam.persistSession();
           } else {
@@ -1817,6 +1893,7 @@
           const qIdx = Number(saInp.dataset.exQ);
           ex.idx = qIdx;
           ex.answers[qIdx] = saInp.value;
+          syncQuestionCardStatusUI(qIdx);
           updateExamStatusAndPalette();
         });
       });

@@ -1019,3 +1019,11 @@ mark.hl-mark.hl-blue   { background-color: #bae6fd; }
   box-shadow: 0 0 0 2.5px #2563eb;
   transform: scale(1.12);
 }
+
+/* Answered question visual indicator in vertical scroll exam mode */
+.exam-q-done {
+  border-left-color: #10b981 !important;
+}
+.exam-q-partial {
+  border-left-color: #f59e0b !important;
+}
