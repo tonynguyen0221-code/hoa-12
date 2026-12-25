@@ -144,28 +144,7 @@
       "Số lon bia = 78 343,2 / 52 × 10 = 15 066 lon ⇒ m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.",
       "m<sub>phế thải</sub> = 502,2 × (102/54) / 0,93 / 0,98 (kg)."
     ],
-    "solution": "• Số lon bia tương ứng: 78 343,2 / 52 × 10 = 15 066 lon.<br>• Khối lượng Al thu được: m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al₂O₃</sub> = 502,2 × (102/54) / 0,93 = 10²⁰ kg.<br>• Khối lượng phế thải: m = 10²⁰ / 0,98 = 10⁴⁰,82 kg ≈ <b>1,04 tấn</b>."
-  },
-  {
-    "id": "vdc02_q8",
-    "grade": "12",
-    "chapter": "Đại cương kim loại",
-    "type": "sa",
-    "level": "VDC",
-    "category": "calc",
-    "source": "Chuỗi live VDC Số 02",
-    "stem": "Một công ty tại Thái Nguyên chuyên sản xuất thép với công nghệ là lò luyện thép Martin (phản ứng luyện thép trong lò là: FexOy + C —(t°)→ Fe + CO₂). Nguyên liệu công ty trên sử dụng để luyện thép gồm sắt phế liệu (chứa 50% Fe₃O₄; 49% Fe; 1% C theo khối lượng) và gang (với 4% khối lượng C). Với giá thành nguyên liệu và chi phí (nhân công, điện, hao mòn thiết bị) cho theo bảng sau:\n| Hạng mục | Sắt phế liệu | Gang (4% C) | Thép thành phẩm (1% C) | Chi phí/1kg thép |\n| Giá (vnđ/kg) | 8000 | 13000 | 16000 | 1500 |\n Một mẻ luyện thép vừa đủ cần 5 tấn gang và m tấn sắt (iron) phế liệu. Số tiền công ty lãi là a (triệu). Tính a? (kết quả được làm tròn đến hàng đơn vị).",
-    "answer": "60,2",
-    "tolerance": 0.1,
-    "unit": "tấn",
-    "traps": [
-      "Quên rằng sắt phế liệu cũng chứa 1% C và Fe<sub>3</sub>O<sub>4</sub> sinh thêm Fe vào thép"
-    ],
-    "hints": [
-      "Tính tổng m<sub>Fe</sub> = 96 + 0,49m + (168/232)·0,5m và m<sub>C còn</sub> = 4 + 0,01m − (24/232)·0,5m.",
-      "Đặt m<sub>C còn</sub> / m<sub>Fe</sub> = 1 / 99 rồi giải tìm m."
-    ],
-    "solution": "• Phản ứng: Fe<sub>3</sub>O<sub>4</sub> + 2C → 3Fe + 2CO<sub>2</sub>.<br>• Trong m tấn sắt phế liệu có n<sub>Fe₃O₄</sub> = 0,5m/232 (Mmol) ⇒ m<sub>C pư</sub> = 12m/232 tấn; m<sub>Fe tạo ra</sub> = 84m/232 tấn.<br>• Tổng m<sub>Fe</sub> = 96 + 0,49m + 84m/232; tổng m<sub>C còn</sub> = 4 + 0,01m − 12m/232.<br>• Vì thép chứa 1% C và 99% Fe: 99(4 + 0,01m − 12m/232) = 96 + 0,49m + 84m/232<br>⇔ 300 = 4,98276m ⇒ m = 60,208 ≈ <b>60,2 tấn</b>."
+    "solution": "• Số lon bia tương ứng: 78 343,2 / 52 × 10 = 15 066 lon.<br>• Khối lượng Al thu được: m<sub>Al</sub> = 15 066 / 30 = 502,2 kg.<br>• Khối lượng Al<sub>2</sub>O<sub>3</sub> cần dùng: m<sub>Al₂O₃</sub> = 502,2 × (102/54) / 0,93 = 1020 kg.<br>• Khối lượng phế thải: m = 1020 / 0,98 = 1040,82 kg ≈ <b>1,04 tấn</b>."
   },
   {
     "id": "vdc02_q9",
@@ -183,10 +162,10 @@
       "Quên trừ chi phí gia công 1 500 VNĐ/kg thép"
     ],
     "hints": [
-      "Tỉ lệ với mẻ 100 tấn gang: m = 60,208 × 5 / 100 = 3,01 tấn sắt phế liệu.",
-      "Tính m<sub>thép</sub> = m<sub>Fe</sub> / 0,99 rồi tính Lãi = Doanh thu − (Tiền gang + Tiền phế liệu + Chi phí)."
+      "Đặt m (tấn) là khối lượng sắt phế liệu. Tính m<sub>Fe</sub> = 4,8 + 0,49m + (84/232)m và m<sub>C còn</sub> = 0,2 + 0,01m − (12/232)m rồi giải m<sub>C còn</sub> / m<sub>Fe</sub> = 1 / 99.",
+      "Tìm được m = 3,0104 tấn ⇒ tính m<sub>thép</sub> = m<sub>Fe</sub> / 0,99 rồi tính Lãi = Doanh thu − (Tiền gang + Tiền phế liệu + Chi phí)."
     ],
-    "solution": "• Tương tự bài toán lò Martin trên, với 5 tấn gang cần m = 60,208 × 5/100 = 3,0104 tấn sắt phế liệu.<br>• Tổng m<sub>Fe</sub> = 4,8 + 0,49×3,0104 + (84/232)×3,0104 = 7,3651 tấn ⇒ m<sub>thép</sub> = 7,3651 / 0,99 = 7,4395 tấn.<br>• Tiền lãi = 7,4395×(16 − 1,5) − 5×13 − 3,0104×8 = 107,87 − 65 − 24,08 = 18.79 ≈ <b>19 triệu đồng</b>."
+    "solution": "• Phản ứng: Fe<sub>3</sub>O<sub>4</sub> + 2C → 3Fe + 2CO<sub>2</sub>.<br>• Với 5 tấn gang (4,8 tấn Fe; 0,2 tấn C) và m tấn sắt phế liệu (0,5m tấn Fe<sub>3</sub>O<sub>4</sub>; 0,49m tấn Fe; 0,01m tấn C):<br>  m<sub>Fe tổng</sub> = 4,8 + 0,49m + (84/232)m; m<sub>C còn</sub> = 0,2 + 0,01m − (12/232)m.<br>• Thép chứa 1% C và 99% Fe ⇒ 99(0,2 + 0,01m − 12m/232) = 4,8 + 0,49m + 84m/232 ⇒ m = 3,0104 tấn.<br>• Tổng m<sub>Fe</sub> = 7,3651 tấn ⇒ m<sub>thép</sub> = 7,3651 / 0,99 = 7,4395 tấn.<br>• Tiền lãi = 7,4395×(16 − 1,5) − 5×13 − 3,0104×8 = 107,87 − 65 − 24,08 = 18,79 ≈ <b>19 triệu đồng</b>."
   },
   {
     "id": "vdc02_q11",
@@ -259,7 +238,7 @@
     "level": "VDC",
     "category": "calc",
     "source": "Chuỗi live VDC Số 02",
-    "stem": "Một công ty tại Thái Nguyên chuyên sản xuất thép với công nghệ là lò luyện thép Martin (phản ứng luyện thép trong lò là: FexOy + C —(t°)→ Fe + CO₂). Nguyên liệu công ty trên sử dụng để luyện thép gồm sắt phế liệu (chứa 50% Fe₃O₄; 49% Fe; 1% C theo khối lượng) và gang (với 4% khối lượng C). Với giá thành nguyên liệu và chi phí (nhân công, điện, hao mòn thiết bị) cho theo bảng sau:\n| Hạng mục | Sắt phế liệu | Gang (4% C) | Thép thành phẩm (1% C) | Chi phí/1kg thép |\n| Giá (vnđ/kg) | 8000 | 13000 | 16000 | 1500 |\n Một mẻ luyện thép vừa đủ cần 5 tấn gang và m tấn sắt (iron) phế liệu. Số tiền công ty lãi là a (triệu). Tính a? (kết quả được làm tròn đến hàng đơn vị).",
+    "stem": "Một công ty tại Thái Nguyên sản xuất thép (chứa 1% C và 99% Fe) bằng lò luyện thép Martin (phản ứng trong lò: Fe₃O₄ + 2C →(t°) 3Fe + 2CO₂). Nguyên liệu gồm sắt phế liệu (chứa 50% Fe₃O₄; 49% Fe; 1% C theo khối lượng) và gang (chứa 4% C và 96% Fe theo khối lượng). Một mẻ luyện thép vừa đủ cần 5 tấn gang và m tấn sắt phế liệu. Tính giá trị của m (làm tròn kết quả đến hàng đơn vị).",
     "answer": "3",
     "tolerance": 0,
     "unit": "tấn",

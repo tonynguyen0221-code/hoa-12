@@ -28,16 +28,16 @@
     "category": "calc",
     "source": "Chuẩn độ Acid–Base VDC Số 02",
     "stem": "Magnetide là một khoáng vật quan trọng trong ngành công nghiệp và khai thác quặng sắt, có thành chính là Fe₃O₄. Hàm lượng sắt trong quặng này có thể được xác định bằng phương pháp chuẩn độ. Người ta tiến hành thí nghiệm như sau:\n• Bước 1: Cân chính xác 5,0 gam mẫu quặng magnetide đã nghiền mịn và chuyển toàn bộ sang cốc thủy tinh 100 mL.\n• Bước 2: Thêm 50 mL dung dịch H₂SO₄ loãng vào cốc, đun nhẹ để hòa tan quặng. Sau khi hòa tan hoàn toàn, lọc lấy dung dịch và loại bỏ phần không tan. Sau đó định mức thành 100 mL dung dịch.\n• Bước 3: Hút chính xác 10,00 mL dung dịch sau khi định mức cho vào bình tam giác, thêm 4 mL dung dịch H₂SO₄ loãng và thêm tiếp 10 giọt dung dịch H₃PO₄ (để che màu vàng của ion Fe³⁺). Chuẩn độ dung dịch trong bình tam giác bằng dung dịch KMnO₄ nồng độ 0,02M đến khi xuất hiện màu hồng nhạt bền trong 10 giây thì dừng lại. Lặp lại thí nghiệm ba lần thấy thể tích KMnO₄ trung bình dùng là 20,04ml. Phần trăm Fe trong quặng là bao nhiêu%? (Làm tròn kết quả đến hàng phần mười). Cho phản ứng chuẩn độ như sau:10FeSO₄ + 2KMnO₄ + 8H₂SO₄ → 5Fe₂(SO₄)₃ + 2MnSO₄ + K₂SO₄ + 8H₂O",
-    "answer": "0,1",
-    "tolerance": 0.01,
-    "unit": "M",
+    "answer": "67,3",
+    "tolerance": 0.1,
+    "unit": "%",
     "traps": [
       "Quên H₂SO₄ là acid 2 nấc (2H⁺) nên tính ra 0,2 M"
     ],
     "hints": [
       "2·C(H₂SO₄)·V(H₂SO₄) = C(KOH)·V(KOH)."
     ],
-    "solution": "<p>Phản ứng: H<sub>2</sub>SO<sub>4</sub> + 2KOH → K<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O.<br>2 × C<sub>M</sub>(H<sub>2</sub>SO<sub>4</sub>) × 10 = 0,2 × 10 ⇒ C<sub>M</sub>(H<sub>2</sub>SO<sub>4</sub>) = <strong>0,1 M</strong>.</p>"
+    "solution": "<p>Hòa tan Fe₃O₄ bằng H₂SO₄ loãng: Fe₃O₄ + 4H₂SO₄ → FeSO₄ + Fe₂(SO₄)₃ + 4H₂O ⇒ n(Fe²⁺) = n(Fe₃O₄).</p><p>Trong 10 mL dung dịch chuẩn độ: n(KMnO₄) = 0,02004 × 0,02 = 4,008 × 10⁻⁴ mol ⇒ n(Fe²⁺) = 5 × n(KMnO₄) = 2,004 × 10⁻³ mol.</p><p>Trong 100 mL dung dịch (5,0 g quặng): n(Fe₃O₄) = 0,02004 mol ⇒ tổng n(Fe) = 3 × 0,02004 = 0,06012 mol.</p><p>m(Fe) = 0,06012 × 56 = 3,3667 g ⇒ %Fe = (3,3667 / 5,0) × 100% ≈ <b>67,3%</b>.</p>"
   },
   {
     "id": "vdc12_q3",

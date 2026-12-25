@@ -219,7 +219,7 @@
     "hints": [
       "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
     ],
-    "solution": "<p>m<sub>aniline</sub> = 10<sup>6</sup>×0,05% = 500 g ⇒ n<sub>HNO₃</sub> = 3×500/93 mol ⇒ V = (n×63)/(0,68×1,42) ≈ <b>10⁵² mL</b>.</p>"
+    "solution": "<p>m<sub>aniline</sub> = 10<sup>6</sup>×0,05% = 500 g ⇒ n<sub>HNO₃</sub> = 3×500/93 mol ⇒ V = (n×63)/(0,68×1,42) ≈ <b>1052 mL</b>.</p>"
   },
   {
     "id": "hc5_q15",
@@ -370,14 +370,14 @@
     "level": "Vận dụng",
     "category": "calculation",
     "stem": "Thuốc ritalin là chất kích thích hệ thần kinh trung ương được sử dụng phổ biến nhất trong điều trị rối loạn tăng động giảm chú ý và chứng ngủ rũ. Thuốc ritalin chứa muối methylphenidate hydrochloride (có cấu tạo như hình bên). Cho các phát biểu\n(1) Công thức phân tử của methylphenidate hydrochloride là C₁₄H₂₀NO₂Cl\n(2) 1 mol methylphenidate hydrochloride phản ứng tối đa với 1 mol NaOH\n(3) Độ bất bão hòa của methylphenidate hydrochloride là 4\n(4) Mỗi viên thuốc ritalin chứa 10 mg muối methylphenidate hydrochloride. Để sản xuất 1000 hộp thuốc loại 30 viên/hộp thì cần dùng tối thiểu 300 gam methylphenidate hydrochloride. (Làm tròn đến hàng đơn vị) Liệt kê phát biểu đúng theo thứ tự từ nhỏ đến lớn là ?",
-    "answer": "0.73",
-    "tolerance": 0.01,
-    "unit": "tấn",
+    "answer": "14",
+    "tolerance": 0,
+    "unit": "",
     "traps": [],
     "hints": [
       "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
     ],
-    "solution": "<p>m<sub>sản phẩm</sub> = 0,6 tấn (M = 269,5); M<sub>chất đầu</sub> = 255,5 ⇒ m = 0,6×(255,5/269,5)/0,78 ≈ <b>0,73 tấn</b>.</p>",
+    "solution": "<p>(1) <b>Đúng</b>: methylphenidate có CTPT C₁₄H₁₉NO₂ ⇒ muối hydrochloride là C₁₄H₂₀NO₂Cl.</p><p>(2) <b>Sai</b>: 1 mol muối phản ứng tối đa với 2 mol NaOH (1 mol thủy phân nhóm ester –COOCH₃ và 1 mol trung hòa nhóm muối ammonium –NH₂⁺Cl⁻).</p><p>(3) <b>Sai</b>: độ bất bão hòa k = 6 (4 ở vòng benzene + 1 ở vòng piperidine + 1 ở nhóm C=O).</p><p>(4) <b>Đúng</b>: m = 1000 × 30 × 10 mg = 300 000 mg = 300 gam.</p><p>⇒ Các phát biểu đúng: <b>14</b>.</p>",
     "image": "images/hc5_q25.webp"
   },
   {
@@ -405,7 +405,7 @@
     "type": "sa",
     "level": "Vận dụng",
     "category": "theory",
-    "stem": "Enzyme amylase là một protein có khả năng xúc tác cho phản ứng thủy phân tinh bột. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân tinh bột diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,… Một nhóm học sinh dự đoán \" pH càng tăng thì hoạt tính xúc tác của enzyme amylase càng cao\". Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra dự đoán trên như sau:\n-Bước 1: Thêm 2,0 mL dung dịch một loại enzyme amylase vào một ống nghiệm chứa 5 , 0 m L dung dịch có vai trò duy trì ổn định pH bằng 5.\n-Bước 2: Thêm tiếp 2,0 mL dung dịch tinh bột vào ống nghiệm trên, lắc đều.\n-Bước 3: Sau khoảng mỗi 10 giây, dùng ống hút lấy 1-2 giọt hỗn hợp phản ứng trong ống nghiệm và cho vào đĩa sứ chứa sẵn dung dịch iodine, quan sát để từ đó xác định thời gian tinh bột thủy phân hết. Lặp lại thí nghiệm theo ba bước trên, chỉ thay đổi pH dung dịch trong Buớc 1 lần lượt là 6 ; 7 ; 8 ; 9. Nhóm học sinh ghi lại kết quả thời gian t (giây) mà tinh bột thủy phân hết trong môi trường pH =5;6;7;8;9 và vẽ đồ thị như hình bên. Cho các phát biểu sau:\n(1) Ở Bước 3, nếu dung dịch iodine chuyển sang màu xanh tím nghĩa là tinh bột thủy phân hết.\n(2) Theo số liệu thu được, phản ứng thủy phân tinh bột ở p H = 9 diễn ra nhanh hơn ở pH =8.\n(3) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme amylase cao nhất tại p H = 7 .\n(4) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme amylase tăng khi pH tăng. Liệt kê phát biểu sai theo thứ tự từ nhỏ đến lớn là ?",
+    "stem": "Enzyme amylase là một protein có khả năng xúc tác cho phản ứng thủy phân tinh bột. Hoạt tính xúc tác của enzyme càng cao thì phản ứng thủy phân tinh bột diễn ra càng nhanh. Hoạt tính xúc tác của enzyme phụ thuộc vào các yếu tố như nhiệt độ, pH,… Một nhóm học sinh dự đoán \" pH càng tăng thì hoạt tính xúc tác của enzyme amylase càng cao\". Từ đó, học sinh tiến hành thí nghiệm ở nhiệt độ không đổi nhưng thay đổi pH của môi trường để kiểm tra dự đoán trên như sau:\n-Bước 1: Thêm 2,0 mL dung dịch một loại enzyme amylase vào một ống nghiệm chứa 5 , 0 m L dung dịch có vai trò duy trì ổn định pH bằng 5.\n-Bước 2: Thêm tiếp 2,0 mL dung dịch tinh bột vào ống nghiệm trên, lắc đều.\n-Bước 3: Sau khoảng mỗi 10 giây, dùng ống hút lấy 1-2 giọt hỗn hợp phản ứng trong ống nghiệm và cho vào đĩa sứ chứa sẵn dung dịch iodine, quan sát để từ đó xác định thời gian tinh bột thủy phân hết. Lặp lại thí nghiệm theo ba bước trên, chỉ thay đổi pH dung dịch trong Buớc 1 lần lượt là 6 ; 7 ; 8 ; 9. Nhóm học sinh ghi lại kết quả thời gian t (giây) mà tinh bột thủy phân hết trong môi trường pH =5;6;7;8;9 và vẽ đồ thị như hình bên. Cho các phát biểu sau:\n(1) Ở Bước 3, nếu dung dịch iodine chuyển sang màu xanh tím nghĩa là tinh bột thủy phân hết.\n(2) Theo số liệu thu được, phản ứng thủy phân tinh bột ở p H = 9 diễn ra nhanh hơn ở pH =8.\n(3) Ở các giá trị pH nghiên cứu, hoạt tính xúc tác của enzyme amylase cao nhất tại p H = 7 .\n(4) Từ kết quả thí nghiệm, kết luận được hoạt tính xúc tác của enzyme amylase tăng khi pH tăng.\nLiệt kê phát biểu sai theo thứ tự từ nhỏ đến lớn là ?",
     "answer": "7689",
     "tolerance": 0,
     "unit": "",
@@ -1120,6 +1120,6 @@
     "hints": [
       "Đọc kỹ yêu cầu làm tròn, thứ tự sắp xếp và điều kiện phản ứng."
     ],
-    "solution": "<p>Đúng: (b), (c), (d). Sai: (a) sinh H<sup>+</sup> nên pH giảm; (e) m<sub>vit C</sub> = 1,2×5×176 = 10⁵⁶ mg ≠ 500 mg ⇒ <b>3</b>.</p>"
+    "solution": "<p>Đúng: (b), (c), (d). Sai: (a) sinh H<sup>+</sup> nên pH giảm; (e) m<sub>vit C</sub> = 1,2×5×176 = 1056 mg ≠ 500 mg ⇒ <b>3</b>.</p>"
   }
 ]

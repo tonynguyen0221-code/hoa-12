@@ -209,7 +209,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "source": "Đúng-Sai Nâng Cao – Đề 10",
-    "stem": "<p>Xét phản ứng thuận nghịch: H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g). Nồng độ các chất (mol/L) ở trạng thái cân bằng trong 3 thí nghiệm ở cùng nhiệt độ:<br>• TN1: [H<sub>2</sub>] = 0,02000; [I<sub>2</sub>] = 0,02000; [HI] = 0,16000<br>• TN2: [H<sub>2</sub>] = 0,00532; [I<sub>2</sub>] = 0,10⁵³²; [HI] = 0,18936<br>• TN3: [H<sub>2</sub>] = 0,20290; [I<sub>2</sub>] = 0,00290; [HI] = 0,19420</p>",
+    "stem": "<p>Xét phản ứng thuận nghịch: H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g). Nồng độ các chất (mol/L) ở trạng thái cân bằng trong 3 thí nghiệm ở cùng nhiệt độ:<br>• TN1: [H<sub>2</sub>] = 0,02000; [I<sub>2</sub>] = 0,02000; [HI] = 0,16000<br>• TN2: [H<sub>2</sub>] = 0,00532; [I<sub>2</sub>] = 0,10532; [HI] = 0,18936<br>• TN3: [H<sub>2</sub>] = 0,20290; [I<sub>2</sub>] = 0,00290; [HI] = 0,19420</p>",
     "statements": [
       {
         "label": "a",
@@ -239,7 +239,7 @@
     "hints": [
       "Thay số tính K_C = [HI]² / ([H₂]·[I₂]) cho cả 3 thí nghiệm."
     ],
-    "solution": "<b>a) Đúng:</b> Đặc điểm của trạng thái cân bằng hóa học.<br><b>b) Đúng:</b> Biểu thức K<sub>C</sub> theo định luật tác dụng khối lượng.<br><b>c) Đúng:</b> TN1: 0,16<sup>2</sup>/(0,02×0,02) = 64,0; TN2: 0,18936<sup>2</sup>/(0,00532×0,10⁵³²) = 64,00; TN3: 0,1942<sup>2</sup>/(0,2029×0,0029) = 64,09 ≈ <b>64</b>.<br><b>d) Sai:</b> K<sub>C</sub> chỉ không đổi khi nhiệt độ không đổi; khi thay đổi nhiệt độ thì K<sub>C</sub> thay đổi."
+    "solution": "<b>a) Đúng:</b> Đặc điểm của trạng thái cân bằng hóa học.<br><b>b) Đúng:</b> Biểu thức K<sub>C</sub> theo định luật tác dụng khối lượng.<br><b>c) Đúng:</b> TN1: 0,16<sup>2</sup>/(0,02×0,02) = 64,0; TN2: 0,18936<sup>2</sup>/(0,00532×0,10532) = 64,00; TN3: 0,1942<sup>2</sup>/(0,2029×0,0029) = 64,09 ≈ <b>64</b>.<br><b>d) Sai:</b> K<sub>C</sub> chỉ không đổi khi nhiệt độ không đổi; khi thay đổi nhiệt độ thì K<sub>C</sub> thay đổi."
   },
   {
     "id": "ds10_q9",
