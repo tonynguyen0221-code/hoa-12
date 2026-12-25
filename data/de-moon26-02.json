@@ -1,0 +1,516 @@
+[
+  {
+    "id": "moon02-q01",
+    "type": "mcq",
+    "grade": "10",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ & Thực tiễn",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Để hình thành ion K⁺ thì mỗi nguyên tử potassium đã",
+    "options": [
+      "nhường 1 electron.",
+      "nhường 3 electron.",
+      "nhận 1 electron.",
+      "nhận 2 electron."
+    ],
+    "answer": 0,
+    "solution": "K → K⁺ + 1e: mỗi nguyên tử K nhường <b>1 electron</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "moon02-q02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 1: Ester – Lipid",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "image": "images/moon02_q02.webp",
+    "stem": "Danh pháp IUPAC của hợp chất dưới đây là methyl isobutyrate.\nNhóm phù hợp gắn vào vị trí của X được khoanh tròn trong công thức trên là",
+    "options": [
+      "CH₃.",
+      "C₂H₅.",
+      "OCH₃.",
+      "CH(CH₃)₂."
+    ],
+    "answer": 2,
+    "solution": "Methyl isobutyrate có công thức cấu tạo (CH₃)₂CH–COO–CH₃ ⇒ nhóm X gắn vào nhóm carbonyl là <b>–OCH₃</b>. Chọn <b>C</b>."
+  },
+  {
+    "id": "moon02-q03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Để làm giảm mùi tanh của cá đồng (gây ra do một số amine) khi kho cá ta có thể sử dụng loại củ, quả nào sau đây?",
+    "options": [
+      "Cà rốt.",
+      "Củ cải.",
+      "Dưa chuột.",
+      "Khế chua."
+    ],
+    "answer": 3,
+    "solution": "Mùi tanh của cá do các amine (tính base) gây ra; dùng <b>khế chua</b> chứa acid hữu cơ để trung hòa amine tạo muối không bay hơi. Chọn <b>D</b>."
+  },
+  {
+    "id": "moon02-q04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Khi điện phân muối NaCl nóng chảy, quá trình nào xảy ra ở anode?",
+    "options": [
+      "Sự khử ion Na⁺.",
+      "Sự oxi hoá ion Na⁺.",
+      "Sự oxi hoá ion Cl⁻.",
+      "Sự khử ion Cl⁻."
+    ],
+    "answer": 2,
+    "solution": "Ở anode (cực dương) xảy ra <b>sự oxi hóa ion Cl⁻</b>: 2Cl⁻ → Cl₂ + 2e. Chọn <b>C</b>."
+  },
+  {
+    "id": "moon02-q05",
+    "type": "mcq",
+    "grade": "11",
+    "level": "Cơ bản",
+    "chapter": "Nitrogen – Sulfur – Halogen",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Phát biểu nào sau đây về phân bón SA (phân ammonium sulfate) <b>không đúng</b>?",
+    "options": [
+      "Có thành phần chính là (NH₄)₂SO₄.",
+      "Được sản xuất theo phản ứng giữa ammonia và sulfuric acid đặc.",
+      "Dễ làm đất bị chua do thủy phân tạo môi trường acid.",
+      "Phù hợp với các loại đất chua hoặc ngập mặn."
+    ],
+    "answer": 3,
+    "solution": "Phân SA ((NH₄)₂SO₄) chứa ion NH₄⁺ thủy phân tạo môi trường acid (NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺), làm tăng độ chua của đất nên <b>không phù hợp</b> với đất chua. Chọn <b>D</b>."
+  },
+  {
+    "id": "moon02-q06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 1: Ester – Lipid",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Acid béo tạo nên chất béo thường là các monocarboxylic acid có mạch carbon …(1)… và có số nguyên tử carbon …(2)… Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+    "options": [
+      "hở, lẻ.",
+      "kín, chẵn.",
+      "phân nhánh, lẻ.",
+      "không phân nhánh, chẵn."
+    ],
+    "answer": 3,
+    "solution": "Acid béo thường là các carboxylic acid đơn chức có mạch carbon dài, <b>không phân nhánh</b> và có số nguyên tử carbon <b>chẵn</b> (thường từ 12 đến 24 C). Chọn <b>D</b>."
+  },
+  {
+    "id": "moon02-q07",
+    "type": "mcq",
+    "grade": "10",
+    "level": "Cơ bản",
+    "chapter": "Nitrogen – Sulfur – Halogen",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Thêm vài giọt nước bromine vào ống nghiệm chứa dung dịch potassium iodide và hồ tinh bột, lắc đều. Dự đoán hiện tượng xảy ra là gì?",
+    "options": [
+      "Xuất hiện màu xanh tím.",
+      "Xuất hiện màu nâu đỏ.",
+      "Xuất hiện kết tủa xanh.",
+      "Không có hiện tượng."
+    ],
+    "answer": 0,
+    "solution": "Br₂ oxi hóa I⁻ thành I₂ (Br₂ + 2KI → 2KBr + I₂), sau đó I₂ gặp hồ tinh bột tạo <b>màu xanh tím</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "moon02-q08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 2: Carbohydrate",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Carbohydrate nào sau đây kém tan trong nước lạnh nhưng tan được trong nước nóng tạo dung dịch keo, nhớt?",
+    "options": [
+      "Glucose.",
+      "Tinh bột.",
+      "Cellulose.",
+      "Saccharose."
+    ],
+    "answer": 1,
+    "solution": "<b>Tinh bột</b> hầu như không tan trong nước lạnh, trong nước nóng tạo dung dịch keo nhớt gọi là hồ tinh bột. Chọn <b>B</b>."
+  },
+  {
+    "id": "moon02-q09",
+    "type": "mcq",
+    "grade": "10",
+    "level": "Cơ bản",
+    "chapter": "Năng lượng hóa học & Nhiệt hóa học",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "image": "images/moon02_q09.webp",
+    "stem": "Sơ đồ phản ứng của phản ứng giữa sodium hydroxide và sulfuric acid loãng được thể hiện như hình bên. Giá trị biến thiên enthalpy của quá trình trung hòa bên trên là bao nhiêu?",
+    "options": [
+      "x.",
+      "x − y.",
+      "x/2.",
+      "(x − y)/2."
+    ],
+    "answer": 2,
+    "solution": "Phương trình 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O tạo ra 2 mol H₂O có độ giảm enthalpy bằng x. Do biến thiên enthalpy trung hòa được tính cho <b>1 mol H₂O</b> tạo thành nên có giá trị bằng <b>x/2</b>. Chọn <b>C</b>."
+  },
+  {
+    "id": "moon02-q10",
+    "type": "mcq",
+    "grade": "10",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ & Thực tiễn",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Phổ khối lượng của một mẫu lithium cho thấy nó chứa 2 đồng vị là ⁶Li và ⁷Li với tỉ lệ phần trăm số nguyên tử mỗi đồng vị lần lượt là 7,42% và 92,58%. Nguyên tử khối trung bình của mẫu lithium này (kết quả lấy đến hai chữ số thập phân) là",
+    "options": [
+      "6,07.",
+      "6,50.",
+      "6,90.",
+      "6,93."
+    ],
+    "answer": 3,
+    "solution": "Ā(Li) = (6 × 7,42 + 7 × 92,58) / 100 = 6,9258 ≈ <b>6,93</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "moon02-q11",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Nguyên tố nào sau đây nằm trong chu kì 4 nhưng không thuộc nguyên tố kim loại chuyển tiếp dãy thứ nhất?",
+    "options": [
+      "Đồng (copper).",
+      "Sắt (iron).",
+      "Potassium.",
+      "Nickel."
+    ],
+    "answer": 2,
+    "solution": "<b>Potassium (K, Z = 19)</b> thuộc chu kì 4, nhóm IA (nguyên tố s), không phải kim loại chuyển tiếp dãy thứ nhất (từ Sc đến Cu). Chọn <b>C</b>."
+  },
+  {
+    "id": "moon02-q12",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Phản ứng giữa ZnO và C để tách kim loại",
+    "options": [
+      "là phản ứng toả nhiệt.",
+      "là phản ứng không có sự thay đổi số oxi hoá.",
+      "là phản ứng dựa vào phương pháp thuỷ luyện.",
+      "có sự tạo thành kẽm ở thể hơi."
+    ],
+    "answer": 3,
+    "solution": "Phản ứng nhiệt luyện ZnO + C → Zn(g) + CO(g) tiến hành ở nhiệt độ cao (&gt; 1000 °C, cao hơn nhiệt độ sôi của Zn là 907 °C) nên <b>có sự tạo thành kẽm ở thể hơi</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "moon02-q13",
+    "type": "mcq",
+    "grade": "11",
+    "level": "Cơ bản",
+    "chapter": "Đại cương hữu cơ & Hydrocarbon",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Mùi thơm trong nhiều loại hoa quả, tinh dầu thực vật,... là mùi của ester. Để có ester dùng làm nguyên liệu - hương liệu, trước hết người ta thu hái, đem thái nhỏ và ngâm với nước. Cần sử dụng phương pháp nào sau đây để tách riêng ester ra khỏi hỗn hợp?",
+    "options": [
+      "Chưng cất.",
+      "Chiết.",
+      "Kết tinh.",
+      "Lọc."
+    ],
+    "answer": 1,
+    "solution": "Ester không tan trong nước và tách lớp lỏng không đồng nhất với nước nên dùng phương pháp <b>chiết</b> (chiết lỏng–lỏng) để tách riêng. Chọn <b>B</b>."
+  },
+  {
+    "id": "moon02-q14",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "image": "images/moon02_q14.webp",
+    "stem": "Histidine là một trong 20 loại amino acid có trong protein. Phân tử histidine được proton hoá hoàn toàn được hiển thị ở hình trên, trong đó các con số biểu thị K<sub>a</sub> của các nhóm tương ứng.\nBiết rằng ion H⁺ đầu tiên sẽ tách ra khỏi nhóm acid mạnh nhất, sau đó là nhóm acid mạnh tiếp theo,… Sau khi tách ion H⁺ của nhóm nào thì tạo ra được phân tử trung hòa về điện?",
+    "options": [
+      "Nhóm ❶.",
+      "Nhóm ❷.",
+      "Nhóm ❸.",
+      "Không tách H⁺."
+    ],
+    "answer": 1,
+    "solution": "• Dạng proton hóa hoàn toàn có tổng điện tích +2 (2 nhóm NH⁺ và 1 nhóm COOH).<br>• Thứ tự lực acid (K<sub>a</sub> giảm dần): Nhóm ❸ (K<sub>a</sub> = 10<sup>−1,82</sup>) &gt; Nhóm ❷ (K<sub>a</sub> = 10<sup>−6,00</sup>) &gt; Nhóm ❶ (K<sub>a</sub> = 10<sup>−9,17</sup>).<br>• Tách H⁺ ở nhóm ❸: điện tích +2 → +1. Tiếp tục tách H⁺ ở <b>nhóm ❷</b>: điện tích +1 → <b>0 (trung hòa điện)</b>. Chọn <b>B</b>."
+  },
+  {
+    "id": "moon02-q15",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 4: Polymer",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Cho dãy các polymer: (1) polybutadiene, (2) polyisoprene, (3) poly(methyl methacrylate), (4) poly(vinyl chloride), (5) polyacrylonitrile. Số polymer có chứa nối đôi C=C trong phân tử là",
+    "options": [
+      "3.",
+      "2.",
+      "4.",
+      "1."
+    ],
+    "answer": 1,
+    "solution": "Các polymer tạo từ alkadiene vẫn còn 1 nối đôi C=C trong mỗi mắt xích: <b>(1) polybutadiene</b> và <b>(2) polyisoprene</b> ⇒ có <b>2</b> chất. Chọn <b>B</b>."
+  },
+  {
+    "id": "moon02-q16",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "image": "images/moon02_q16.webp",
+    "stem": "<b>Sử dụng thông tin sau để trả lời câu hỏi:</b>\nMột học sinh được cấp một pin điện tiêu chuẩn gồm điện cực Cu nhúng trong dung dịch Cu(NO₃)₂ 1 M và điện cực Sn nhúng trong dung dịch Sn(NO₃)₂ 1 M (hình trên). Khi pin hoạt động, khối lượng điện cực Cu tăng và điện cực Sn giảm.\nCho nguyên tử khối của Cu và Sn lần lượt là 64,00 g/mol và 119,00 g/mol. Nếu khối lượng điện cực Cu tăng lên 9,60 gam thì khối lượng điện cực Sn giảm",
+    "options": [
+      "35,70 gam.",
+      "17,85 gam.",
+      "8,93 gam.",
+      "9,60 gam."
+    ],
+    "answer": 1,
+    "solution": "• Phản ứng pin: Sn + Cu²⁺ → Sn²⁺ + Cu.<br>• n(Cu bám vào) = 9,60 / 64 = 0,15 mol ⇒ n(Sn tan ra) = 0,15 mol.<br>• m(Sn giảm) = 0,15 × 119 = <b>17,85 gam</b>. Chọn <b>B</b>."
+  },
+  {
+    "id": "moon02-q17",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "image": "images/moon02_q16.webp",
+    "stem": "Khi pin Cu–Sn (như hình trên) hoạt động, các hạt A và B di chuyển ngược chiều nhau trong cầu muối KNO₃ (A hướng về điện cực Cu, B hướng về điện cực Sn). Trong các nhận định sau:\n(i) Hạt A là hạt ion K⁺.\n(ii) Hạt B là hạt ion NO₃⁻.\n(iii) Các electron di chuyển qua cầu muối.\n(iv) Khối lượng điện cực Cu tăng lên bằng khối lượng điện cực Sn giảm đi.\n(v) Khi điện cực Cu ngừng hoạt động thì điện cực Sn cũng ngừng hoạt động.\nCó bao nhiêu nhận định là đúng?",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": 2,
+    "solution": "• Cu là cathode (Cu²⁺ giảm nên cation K⁺ di chuyển về cốc Cu ⇒ A là K⁺: <b>(i) đúng</b>).<br>• Sn là anode (Sn²⁺ tăng nên anion NO₃⁻ di chuyển về cốc Sn ⇒ B là NO₃⁻: <b>(ii) đúng</b>).<br>• (iii) Sai: electron di chuyển ở dây dẫn mạch ngoài, không qua cầu muối.<br>• (iv) Sai: M(Sn) ≠ M(Cu) nên độ biến thiên khối lượng khác nhau.<br>• (v) <b>Đúng</b>: mạch hở hoặc phản ứng dừng ở một cực thì pin ngừng hoạt động. ⇒ Có <b>3</b> nhận định đúng. Chọn <b>C</b>."
+  },
+  {
+    "id": "moon02-q18",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "image": "images/moon02_q18.webp",
+    "stem": "Carmine là một sắc tố màu đỏ được hình thành trong phản ứng kết tủa có cấu tạo như hình trên.\nCác nhận định được đưa ra về carmine:\n(a) Trong phức chất carmine, nguyên tử Al và ion Ca²⁺ đóng vai trò là nguyên tử trung tâm.\n(b) Phối tử trong phức chất carmine có chứa phân tử glucose.\n(c) Phối tử của phức chất carmine là phối tử hai càng, có khả năng liên kết với nguyên tử trung tâm thông qua 2 nguyên tử O trong phân tử.\n(d) Phối tử của phức trên là hợp chất hữu cơ đa chức.\n(e) Trong cấu tạo của phối tử có chứa hệ vòng anthraquinone thơm, là phần tạo nên màu đỏ đặc trưng của carmine.\nCó bao nhiêu nhận định đúng?",
+    "options": [
+      "3.",
+      "2.",
+      "4.",
+      "5."
+    ],
+    "answer": 0,
+    "solution": "• (a) Sai: Al³⁺ là nguyên tử trung tâm tạo liên kết phối trí; Ca²⁺ đóng vai trò ion cân bằng điện tích ở cầu ngoại.<br>• (b) <b>Đúng</b>: Gốc đường glucose gắn trực tiếp vào vòng anthraquinone (C-glycoside).<br>• (c) <b>Đúng</b>: Mỗi phân tử carminic acid liên kết phối trí với Al³⁺ qua 2 nguyên tử O (phối tử hai càng).<br>• (d) Sai: Phối tử chứa nhiều loại nhóm chức khác nhau (–OH, –COOH, C=O, ether) nên là hợp chất hữu cơ <b>tạp chức</b>, không phải đa chức.<br>• (e) <b>Đúng</b>: Hệ 3 vòng anthraquinone tạo màu đỏ đặc trưng. ⇒ Có <b>3</b> nhận định đúng. Chọn <b>A</b>."
+  },
+  {
+    "id": "moon02-tf1",
+    "type": "tf",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Pin Leclanché thuộc loại pin muối hay còn gọi là pin acid. Pin gồm một thỏi graphite hình trụ dùng làm cathode (cực dương), đặt giữa một khối bột nhão gồm NH₄Cl, MnO₂, muội acetylene, ZnCl₂, tinh bột, đựng trong vỏ kẽm dùng làm anode (cực âm).\n▪ Phản ứng ở anode: Zn → Zn²⁺ + 2e.\n▪ Phản ứng ở cathode: 2MnO₂ + 2H⁺ + 2e → Mn₂O₃ + H₂O.\n▪ Phản ứng phụ: Zn²⁺ + 2NH₄Cl → Zn(NH₃)₂Cl₂ + 2H⁺ (hoặc tạo phức [Zn(NH₃)₄]Cl₂).\nPin này có sức điện động 1,5 V.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi pin phóng điện, xảy ra sự oxi hóa Mn⁺⁴ và sự khử NH₄⁺.",
+        "answer": false
+      },
+      {
+        "label": "b",
+        "text": "Có thể thay thanh graphite bằng một thanh Al do Al bền hơn và cũng dẫn điện tốt như graphite.",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Để lâu loại pin này trong không khí ẩm vỏ kẽm của pin sẽ bị ăn mòn, gây hỏng pin.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng tổng cộng xảy ra trong pin là: Zn + 2MnO₂ + 2NH₄Cl → Mn₂O₃ + Zn(NH₃)₂Cl₂ + H₂O (đề gốc ghi Zn(NH₃)₄Cl₂ chưa cân bằng nguyên tử N và H).",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a. Sai:</b> Khi pin phóng điện, Mn⁺⁴ (trong MnO₂) bị <b>khử</b> xuống Mn⁺³ (trong Mn₂O₃), còn Zn bị oxi hóa.<br>• <b>b. Sai:</b> Al hoạt động hóa học mạnh hơn Zn và phản ứng với dung dịch muối NH₄Cl có tính acid nên không thể thay thế điện cực trơ graphite.<br>• <b>c. Đúng:</b> Vỏ Zn tiếp xúc với môi trường ẩm và chất điện li NH₄Cl bị ăn mòn (ăn mòn điện hóa/hóa học), gây rò rỉ và hỏng pin.<br>• <b>d. Sai:</b> Phương trình ở ý d viết 2NH₄Cl nhưng sản phẩm là Zn(NH₃)₄Cl₂ (không cân bằng số nguyên tử N và H; đúng phải là Zn(NH₃)₂Cl₂ hoặc 4NH₄Cl)."
+  },
+  {
+    "id": "moon02-tf2",
+    "type": "tf",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 2: Carbohydrate",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Saccharose có phản ứng với copper(II) hydroxide tương tự như glucose, thí nghiệm được tiến hành như sau:\n▪ Bước 1: Cho vào ống nghiệm khoảng 0,5 mL dung dịch NaOH 10% và khoảng 0,5 mL dung dịch CuSO₄ 5%, lắc đều.\n▪ Bước 2: Thêm tiếp vào ống nghiệm khoảng 4 mL dung dịch saccharose 3%, lắc đều đến khi thu được dung dịch đồng nhất.\n▪ Bước 3: Đun nóng dung dịch trong ống nghiệm.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Có thể bỏ qua bước 1 và thêm trực tiếp dung dịch saccharose vào kết tủa Cu(OH)₂.",
+        "answer": false
+      },
+      {
+        "label": "b",
+        "text": "Sự hình thành phức chất sẽ hòa tan kết tủa Cu(OH)₂ ở bước 2.",
+        "answer": true
+      },
+      {
+        "label": "c",
+        "text": "Bước 2 chứng minh phân tử saccharose có ít nhất 2 nhóm OH liền kề.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Bước 3 xuất hiện kết tủa đỏ gạch Cu₂O vì saccharose trong dung dịch có tồn tại ở dạng mạch hở.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a. Sai:</b> Phản ứng tạo phức đồng(II)–saccharose cần Cu(OH)₂ mới điều chế trong môi trường kiềm dư (NaOH).<br>• <b>b. Đúng:</b> Tạo dung dịch phức màu xanh lam đồng nhất.<br>• <b>c. Đúng:</b> Tính chất đặc trưng của polyalcohol có nhiều nhóm –OH liền kề.<br>• <b>d. Sai:</b> Saccharose không còn nhóm –OH hemiacetal nên không mở vòng trong dung dịch và không tạo kết tủa đỏ gạch Cu₂O khi đun nóng."
+  },
+  {
+    "id": "moon02-tf3",
+    "type": "tf",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "image": "images/moon02_tf3.webp",
+    "stem": "Tiến hành nhỏ vài giọt hỗn hợp chứa các amino acid: arginine, alanine và aspartic acid vào giữa một tờ giấy lọc. Đặt tờ giấy lọc vào dung dịch đệm có pH = 6 giữa hai điện cực và có điện trường tác dụng thu được kết quả như hình trên (A dịch về cực âm, B đứng yên, C dịch về cực dương).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Có thể tách riêng arginine, alanine và aspartic acid tại pH = 6 bằng phương pháp điện di.",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "Tại pH = 6, A là aspartic acid (dạng cation), C là arginine (dạng anion).",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Tổng điện tích dạng tồn tại của B, C trong điện trường trên lần lượt là 0, −1.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Tại pH = 2, arginine và alanine cùng di chuyển về phía điện cực âm.",
+        "answer": true
+      }
+    ],
+    "solution": "• Tại pH = 6: Arginine (pI ≈ 10,8) tích điện dương (+1) di chuyển về cực âm ⇒ <b>A là arginine</b>; Alanine (pI ≈ 6,0) trung hòa điện (0) đứng yên ⇒ <b>B là alanine</b>; Aspartic acid (pI ≈ 2,8) tích điện âm (−1) di chuyển về cực dương ⇒ <b>C là aspartic acid</b>.<br>• <b>a. Đúng.</b><br>• <b>b. Sai:</b> Ngược lại — A là arginine (cation), C là aspartic acid (anion).<br>• <b>c. Đúng:</b> B (0), C (−1).<br>• <b>d. Đúng:</b> Ở pH = 2 (môi trường acid mạnh), cả arginine và alanine đều bị proton hóa tạo cation nên cùng di chuyển về cực âm."
+  },
+  {
+    "id": "moon02-tf4",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Kết quả phân tích thành phần của một muối sulfate ngậm nước (X) của kim loại M thu được kết quả như sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Nguyên tố</th><th>M</th><th>O</th><th>S</th><th>H</th></tr></thead><tbody><tr><td>Thành phần khối lượng (%)</td><td>25,6</td><td>57,6</td><td>12,8</td><td>4,0</td></tr></tbody></table></div>\nBiết trong thành phần của X nước chiếm 36,0% khối lượng. Trong nông nghiệp, muối X được dùng để pha chế thuốc Bordeaux 1% diệt nấm mốc:\n▪ Bước 1: Pha 0,1 kg muối X trong 8,0 lít nước.\n▪ Bước 2: Pha 0,1 kg vôi sống (CaO) trong 2,0 lít nước.\n▪ Bước 3: Đổ dung dịch muối X vào nước vôi, vừa đổ vừa khuấy, thu được dung dịch Bordeaux 1% ở dạng keo, màu xanh nhạt, pH = 7 – 8, độ lắng chậm.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Một phân tử X có chứa 5 phân tử nước.",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "Ở bước 2, nếu dùng vôi tôi thay cho vôi sống thì cần dùng 0,132 kg.",
+        "answer": true
+      },
+      {
+        "label": "c",
+        "text": "Có thể sử dụng thùng làm bằng aluminium hoặc iron để pha chế thuốc Bordeaux.",
+        "answer": false
+      },
+      {
+        "label": "d",
+        "text": "Ở bước 3, có thể thao tác ngược lại là đổ nước vôi vào dung dịch muối X.",
+        "answer": false
+      }
+    ],
+    "solution": "• Xét 100 g X: n(S) = 12,8/32 = 0,4 mol; n(H₂O) = 36,0/18 = 2,0 mol ⇒ tỉ lệ n(H₂O)/n(S) = 5. M(M) = 25,6/0,4 = 64 (Cu) ⇒ X là <b>CuSO₄·5H₂O</b>.<br>• <b>a. Đúng:</b> Chứa 5 phân tử nước.<br>• <b>b. Đúng:</b> m(Ca(OH)₂) = 0,1 × (74/56) ≈ <b>0,132 kg</b>.<br>• <b>c. Sai:</b> Al và Fe đẩy được Cu²⁺ ra khỏi dung dịch CuSO₄ (và Al còn tan trong Ca(OH)₂) nên làm hỏng dung dịch và ăn mòn thùng.<br>• <b>d. Sai:</b> Đổ ngược nước vôi vào dung dịch CuSO₄ sẽ tạo kết tủa thô, dễ lắng, không tạo được huyền phù keo mịn và pH có thể bị acid gây cháy lá cây."
+  },
+  {
+    "id": "moon02-sa1",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 4: Polymer",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Công thức cấu tạo của tơ nylon-6,6 là (–NH–[CH₂]₆–NH–CO–[CH₂]₄–CO–)ₙ. Khối lượng của một đoạn mạch tơ nylon-6,6 là 27 346 amu. Số lượng mắt xích trong đoạn mạch nylon-6,6 là bao nhiêu?",
+    "answer": "121",
+    "unit": "mắt xích",
+    "solution": "• M(1 mắt xích C₁₂H₂₂N₂O₂) = 12×12 + 22 + 2×14 + 2×16 = 226 amu.<br>• Số mắt xích n = 27 346 / 226 = <b>121</b>."
+  },
+  {
+    "id": "moon02-sa2",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Các phức chất được tạo thành từ sự tương tác giữa cation Co³⁺ với đồng thời cả anion C₂O₄²⁻ (oxalate kí hiệu là ox) và phân tử H₂O, có dạng [Co(OH₂)ₓ(ox)ᵧ]ᵖ⁺. Biết cation Co³⁺ tạo được 6 liên kết sigma cho–nhận với các phối tử và mỗi anion ox tạo 2 liên kết cho–nhận. Nếu số phối tử H₂O trong phức chất là 4 thì giá trị của p bằng bao nhiêu?",
+    "answer": "1",
+    "unit": "",
+    "solution": "• Số phối trí = x + 2y = 6; với x = 4 ⇒ y = 1 ⇒ phức là [Co(OH₂)₄(ox)]ᵖ⁺.<br>• Tổng điện tích p = (+3) + 4(0) + 1(−2) = +1 ⇒ <b>p = 1</b>."
+  },
+  {
+    "id": "moon02-sa3",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ & Thực tiễn",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Một nhóm sinh viên điều chế đồng(II) sulfate từ đồng(II) carbonate theo phản ứng:\nCuCO₃(s) + H₂SO₄(aq) + 5H₂O(l) → CuSO₄·5H₂O(s) + H₂O(l) + CO₂(g)\nNhóm chuẩn bị 2,5 gam đồng(II) carbonate và 45 mL sulfuric acid 1 M, sau phản ứng thu được 4,6 gam sản phẩm CuSO₄·5H₂O. Hiệu suất của phản ứng là bao nhiêu phần trăm (làm tròn đến hàng phần mười)?",
+    "answer": "91,3",
+    "unit": "%",
+    "solution": "• n(CuCO₃) = 2,5 / 124 = 0,02016 mol; n(H₂SO₄) = 0,045 mol ⇒ CuCO₃ hết trước.<br>• m(CuSO₄·5H₂O) lý thuyết = 0,02016 × 250 = 5,0403 g.<br>• Hiệu suất H = (4,6 / 5,0403) × 100% ≈ <b>91,3%</b>."
+  },
+  {
+    "id": "moon02-sa4",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Gắn Zn vào vỏ tàu thành phần chính là Fe để bảo vệ vỏ tàu theo phương pháp điện hóa. Cho một tấm kẽm có dạng hình hộp kích thước (dài × rộng × cao) là 80 × 14 × 6 (cm) được gắn trên tàu biển. Sau 30 ngày, lấy vật liệu ra làm khô và cân được 40,04 kg. Biết khối lượng riêng của Zn là 7,13 g/cm³. Tính tốc độ ăn mòn trung bình của tấm kẽm theo đơn vị g/ngày (làm tròn đến hàng đơn vị).",
+    "answer": "262",
+    "unit": "g/ngày",
+    "solution": "• V(Zn) = 80 × 14 × 6 = 6720 cm³ ⇒ m₀ = 6720 × 7,13 = 47 913,6 g.<br>• Khối lượng Zn bị ăn mòn = 47 913,6 − 40 040 = 7 873,6 g.<br>• Tốc độ ăn mòn trung bình = 7 873,6 / 30 = 262,45 ≈ <b>262 g/ngày</b>."
+  },
+  {
+    "id": "moon02-sa5",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 1: Ester – Lipid",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "image": "images/moon02_sa5.webp",
+    "stem": "Benzocain là chất gây tê cục bộ, được tổng hợp từ nguyên liệu ban đầu là toluidin (H₂N–C₆H₄–CH₃) theo sơ đồ 2 giai đoạn trên. Để sản xuất một lô thuốc benzocain gồm 12 500 lọ (mỗi lọ chứa 25 gam benzocain) thì cần dùng m kg toluidin. Biết hiệu suất mỗi quá trình là 75%. Giá trị của m là bao nhiêu (kết quả làm tròn đến hàng đơn vị)?",
+    "answer": "360",
+    "unit": "kg",
+    "solution": "• m(benzocain) = 12 500 × 25 g = 312,5 kg; M(benzocain, C₉H₁₁NO₂) = 165; M(toluidin, C₇H₉N) = 107.<br>• Hiệu suất toàn quá trình H = 0,75 × 0,75 = 0,5625.<br>• m(toluidin) = (312,5 / 165) × 107 / 0,5625 = 360,27 ≈ <b>360 kg</b>."
+  },
+  {
+    "id": "moon02-sa6",
+    "type": "sa",
+    "grade": "10",
+    "level": "Vận dụng",
+    "chapter": "Nitrogen – Sulfur – Halogen",
+    "source": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+    "stem": "Để xác định hàm lượng iodine (trong KIO₃) của một mẫu “muối i-ốt”, một sinh viên tiến hành:\n▪ Bước 1: Cân 30 gam “muối i-ốt” hòa tan trong nước cất thành 100 mL dung dịch X, thêm dung dịch KI 1 M (dư) và dung dịch H₂SO₄ 1 M (KIO₃ + 5KI + 3H₂SO₄ → 3K₂SO₄ + 3I₂ + 3H₂O).\n▪ Bước 2: Thêm 1 mL hồ tinh bột 1%, chuẩn độ lượng I₂ sinh ra bằng dung dịch Na₂S₂O₃ 0,005 M (I₂ + 2Na₂S₂O₃ → 2NaI + Na₂S₄O₆) thì thể tích Na₂S₂O₃ đã dùng là 11,0 mL.\nTính hàm lượng iodine (mg/kg muối) trong KIO₃ của mẫu “muối i-ốt” trên (làm tròn đến hàng đơn vị).",
+    "answer": "39",
+    "unit": "mg/kg",
+    "solution": "• n(Na₂S₂O₃) = 0,011 × 0,005 = 5,5 × 10⁻⁵ mol.<br>• Theo tỉ lệ 1 KIO₃ → 3 I₂ → 6 Na₂S₂O₃ ⇒ n(KIO₃) = 5,5 × 10⁻⁵ / 6 mol = n(I trong KIO₃).<br>• m(I) = (5,5 × 10⁻⁵ / 6) × 127 = 1,1642 × 10⁻³ g = 1,1642 mg (trong 30 g = 0,03 kg muối).<br>• Hàm lượng iodine = 1,1642 / 0,03 = 38,81 ≈ <b>39 mg/kg</b>."
+  }
+]

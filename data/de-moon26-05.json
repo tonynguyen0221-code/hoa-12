@@ -1,0 +1,513 @@
+[
+  {
+    "id": "moon05-q01",
+    "type": "mcq",
+    "grade": "11",
+    "level": "Cơ bản",
+    "chapter": "Hợp chất carbonyl – Carboxylic acid",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Một loại giấm ăn có chứa hàm lượng 3,5% acetic acid về thể tích. Tính khối lượng acetic acid trong một can giấm có dung tích 10 L. Biết khối lượng riêng của acetic acid là D = 1,05 g/mL.",
+    "options": [
+      "367,5 gam.",
+      "612,5 gam.",
+      "256,7 gam.",
+      "61,3 gam."
+    ],
+    "answer": 0,
+    "solution": "V(acetic acid) = 10 000 × 3,5% = 350 mL ⇒ m = 350 × 1,05 = <b>367,5 gam</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "moon05-q02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 1: Ester – Lipid",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Thuỷ phân ester C₂H₅COOCH₃ trong môi trường acid HCl thì thu được sản phẩm gồm các chất là",
+    "options": [
+      "HCOOH và CH₃OH.",
+      "CH₃COOH và C₂H₅OH.",
+      "C₂H₅COOH và CH₃OH.",
+      "CH₃COONa và CH₃OH."
+    ],
+    "answer": 2,
+    "solution": "C₂H₅COOCH₃ + H₂O ⇌ <b>C₂H₅COOH + CH₃OH</b> (xúc tác H⁺). Chọn <b>C</b>."
+  },
+  {
+    "id": "moon05-q03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Cho E°(Zn²⁺/Zn) = −0,763 V và E°(Fe²⁺/Fe) = −0,440 V. Sức điện động chuẩn của một pin Galvani được tạo thành từ hai cặp oxi hoá – khử Zn²⁺/Zn và Fe²⁺/Fe là",
+    "options": [
+      "−0,323 V.",
+      "−1,170 V.",
+      "0,323 V.",
+      "1,170 V."
+    ],
+    "answer": 2,
+    "solution": "E°<sub>pin</sub> = E°(Fe²⁺/Fe) − E°(Zn²⁺/Zn) = −0,440 − (−0,763) = <b>0,323 V</b>. Chọn <b>C</b>."
+  },
+  {
+    "id": "moon05-q04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 4: Polymer",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Trùng hợp propylene thu được polymer có tên gọi là",
+    "options": [
+      "polyethylene.",
+      "polystyrene.",
+      "polypropylene.",
+      "poly(vinyl chloride)."
+    ],
+    "answer": 2,
+    "solution": "Trùng hợp propylene (CH₂=CH–CH₃) thu được <b>polypropylene</b> (PP). Chọn <b>C</b>."
+  },
+  {
+    "id": "moon05-q05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 1: Ester – Lipid",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Số nhóm chức ester có trong mỗi phân tử chất béo là",
+    "options": [
+      "1.",
+      "4.",
+      "2.",
+      "3."
+    ],
+    "answer": 3,
+    "solution": "Chất béo là triester của glycerol và acid béo nên có <b>3</b> nhóm chức ester (–COO–). Chọn <b>D</b>."
+  },
+  {
+    "id": "moon05-q06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "image": "images/moon05_q06.webp",
+    "stem": "Adrenaline là hormon tuyến thượng thận có tác dụng làm tăng huyết áp, có công thức cấu tạo như hình trên. Adrenaline <b>không</b> chứa loại nhóm chức nào sau đây?",
+    "options": [
+      "phenol.",
+      "alcohol.",
+      "amide.",
+      "amine."
+    ],
+    "answer": 2,
+    "solution": "Adrenaline chứa 2 nhóm –OH phenol (gắn vòng benzene), 1 nhóm –OH alcohol và 1 nhóm –NH– (amine bậc 2), <b>không chứa nhóm amide</b> (–CONH–). Chọn <b>C</b>."
+  },
+  {
+    "id": "moon05-q07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Nguyên tắc tách kim loại ra khỏi hợp chất của chúng là",
+    "options": [
+      "khử ion kim loại trong hợp chất thành nguyên tử.",
+      "oxi hoá ion kim loại trong hợp chất thành nguyên tử.",
+      "hoà tan các khoáng vật có trong quặng để thu được kim loại.",
+      "dựa trên tính chất của kim loại như từ tính, khối lượng riêng lớn để tách chúng ra khỏi quặng."
+    ],
+    "answer": 0,
+    "solution": "Nguyên tắc chung điều chế/tách kim loại là <b>khử ion kim loại thành nguyên tử kim loại</b>: Mⁿ⁺ + ne → M. Chọn <b>A</b>."
+  },
+  {
+    "id": "moon05-q08",
+    "type": "mcq",
+    "grade": "10",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ & Thực tiễn",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "⁴⁰₁₉K là một đồng vị phóng xạ của nguyên tố potassium có mặt trong cơ thể con người. Tổng số các loại hạt (proton, neutron và electron) trong đồng vị này là",
+    "options": [
+      "40.",
+      "59.",
+      "21.",
+      "61."
+    ],
+    "answer": 1,
+    "solution": "Z = 19 ⇒ p = e = 19; n = 40 − 19 = 21 ⇒ tổng số hạt = 19 + 19 + 21 = <b>59</b>. Chọn <b>B</b>."
+  },
+  {
+    "id": "moon05-q09",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Phương pháp Solvay dùng để sản xuất soda và baking soda sử dụng nguồn nguyên liệu dễ tìm trong tự nhiên là …(1)…, đá vôi và …(2)… Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+    "options": [
+      "muối ăn, ammonia.",
+      "muối ăn, carbon dioxide.",
+      "cát, ammonia.",
+      "cát, carbon dioxide."
+    ],
+    "answer": 0,
+    "solution": "Quy trình Solvay sử dụng nguyên liệu chính là <b>muối ăn</b> (NaCl), đá vôi (CaCO₃) và <b>ammonia</b> (NH₃). Chọn <b>A</b>."
+  },
+  {
+    "id": "moon05-q10",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 2: Carbohydrate",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Hàm lượng glucose trong mẫu dược phẩm có thể xác định bằng chuẩn độ iodine: cho dung dịch glucose vào thể tích chính xác và dư nước iodine; sau đó thêm vài giọt dung dịch X rồi nhỏ từ từ dung dịch Na₂S₂O₃ đến khi mất màu xanh thì dừng (I₂ + 2Na₂S₂O₃ → 2NaI + Na₂S₄O₆). Dung dịch X được sử dụng nhằm mục đích chính là",
+    "options": [
+      "nhận biết hàm lượng glucose dư trong dung dịch.",
+      "nhận biết hàm lượng iodine dư trong dung dịch.",
+      "nhận biết hàm lượng sodium thiosulfate dư trong dung dịch.",
+      "phản ứng với lượng dư dung dịch sodium thiosulfate."
+    ],
+    "answer": 1,
+    "solution": "Dung dịch X là <b>hồ tinh bột</b>, tạo màu xanh tím với I₂ để <b>nhận biết điểm kết thúc chuẩn độ lượng iodine dư</b> (mất màu xanh khi I₂ vừa hết). Chọn <b>B</b>."
+  },
+  {
+    "id": "moon05-q11",
+    "type": "mcq",
+    "grade": "10",
+    "level": "Cơ bản",
+    "chapter": "Năng lượng hóa học & Nhiệt hóa học",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "image": "images/moon05_q11.webp",
+    "stem": "Biến thiên enthalpy của một phản ứng được ghi ở sơ đồ hình trên. Kết luận nào sau đây là đúng?",
+    "options": [
+      "Phản ứng tỏa nhiệt.",
+      "Năng lượng chất tham gia phản ứng nhỏ hơn năng lượng sản phẩm.",
+      "Biến thiên enthalpy của phản ứng là a kJ/mol.",
+      "Phản ứng thu nhiệt."
+    ],
+    "answer": 0,
+    "solution": "Sơ đồ cho thấy ΔᵣH°₂₉₈ &lt; 0 (mức năng lượng sản phẩm thấp hơn chất phản ứng) ⇒ <b>phản ứng tỏa nhiệt</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "moon05-q12",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 3: Hợp chất chứa nitrogen",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Thủy phân hoàn toàn 1 mol pentapeptide X, thu được 2 mol glycine (Gly), 1 mol alanine (Ala), 1 mol valine (Val) và 1 mol phenylalanine (Phe). Thủy phân không hoàn toàn X thu được dipeptide Val-Phe và tripeptide Gly-Ala-Val nhưng không thu được dipeptide Gly-Gly. Chất X có công thức là",
+    "options": [
+      "Gly-Phe-Gly-Ala-Val.",
+      "Gly-Ala-Val-Val-Phe.",
+      "Gly-Ala-Val-Phe-Gly.",
+      "Val-Phe-Gly-Ala-Gly."
+    ],
+    "answer": 2,
+    "solution": "Ghép Gly-Ala-Val với Val-Phe được mạch 4 gốc Gly-Ala-Val-Phe; còn 1 gốc Gly nữa, do không thu được Gly-Gly nên gốc Gly còn lại gắn ở đầu C ⇒ <b>Gly-Ala-Val-Phe-Gly</b>. Chọn <b>C</b>."
+  },
+  {
+    "id": "moon05-q13",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "“Khi tan trong nước, muối của các kim loại chuyển tiếp …(1)… thành các ion. Sau đó, cation kim loại chuyển tiếp (Mⁿ⁺) thường nhận các cặp electron hoá trị riêng từ các phân tử H₂O để hình thành các liên kết cho – nhận, tạo ra phức chất aqua có dạng tổng quát là …(2)…”. Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+    "options": [
+      "điện li, [M(OH₂)ₘ]ⁿ⁺.",
+      "điện li, [M(OH₂)ₙ]⁺.",
+      "phân li, [M(OH₂)ₙ]⁺.",
+      "phân li, [M(OH₂)ₘ]ⁿ⁺."
+    ],
+    "answer": 3,
+    "solution": "Theo SGK Hóa 12 GDPT 2018: muối tan trong nước <b>phân li</b> thành ion, tạo phức chất aqua dạng tổng quát <b>[M(OH₂)ₘ]ⁿ⁺</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "moon05-q14",
+    "type": "mcq",
+    "grade": "11",
+    "level": "Cơ bản",
+    "chapter": "Cân bằng hóa học & pH",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "image": "images/moon05_q14.webp",
+    "stem": "Cho phản ứng thuận nghịch giữa hydrogen và iodine để tạo thành hydrogen iodide: H₂(g) + I₂(g) ⇌ 2HI(g). Biểu đồ trên cho thấy sự thay đổi nồng độ của chất phản ứng và sản phẩm theo thời gian. Trạng thái cân bằng đạt được tại điểm nào trên biểu đồ?",
+    "options": [
+      "(1).",
+      "(2).",
+      "(3).",
+      "(4)."
+    ],
+    "answer": 2,
+    "solution": "Trạng thái cân bằng bắt đầu đạt được khi nồng độ chất phản ứng và sản phẩm <b>bắt đầu không đổi</b> theo thời gian (hai đường cong trở thành nằm ngang) ⇒ tại thời điểm <b>(3)</b>. Chọn <b>C</b>."
+  },
+  {
+    "id": "moon05-q15",
+    "type": "mcq",
+    "grade": "10",
+    "level": "Cơ bản",
+    "chapter": "Năng lượng hóa học & Nhiệt hóa học",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Để khinh khí cầu bay lên, khí H₂ nhẹ nhưng dễ gây nổ theo phản ứng: (*) 2H₂(g) + O₂(g) → 2H₂O(l); ΔᵣH°₂₉₈ = −571,6 kJ.\nĐể thay thế H₂, một số khí được đề xuất:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Khí đề xuất</th><th>He</th><th>N₂</th><th>O₂</th><th>Cl₂</th></tr></thead><tbody><tr><td>Phân tử khối</td><td>4</td><td>28</td><td>32</td><td>71</td></tr></tbody></table></div>\nCho các phát biểu sau:\n(a) Phản ứng (*) là phản ứng tỏa nhiệt, sự giãn nở thể tích đột ngột nên gây ra sự nổ.\n(b) Có thể sử dụng khí O₂ thay thế cho H₂ để bơm vào khinh khí cầu.\n(c) Không sử dụng khí Cl₂ thay thế vì Cl₂ là khí độc và nặng hơn không khí.\n(d) Sự nổ khí hydrogen có thể được kiểm soát bằng cách ngăn chặn khí hydrogen tuyệt đối không tiếp xúc với khí oxygen.\nCác phát biểu đúng là",
+    "options": [
+      "(a), (c).",
+      "(b), (c), (d).",
+      "(a), (b), (c).",
+      "(a), (c), (d)."
+    ],
+    "answer": 3,
+    "solution": "• (a) <b>Đúng</b>.<br>• (b) Sai: O₂ nặng hơn không khí (32 &gt; 29) nên không thể nâng khinh khí cầu.<br>• (c), (d) đều <b>Đúng</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "moon05-q16",
+    "type": "mcq",
+    "grade": "11",
+    "level": "Cơ bản",
+    "chapter": "Nitrogen – Sulfur – Halogen",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Nitrogen trong không khí có vai trò nào sau đây?",
+    "options": [
+      "Hình thành sấm sét.",
+      "Tham gia quá trình quang hợp của cây.",
+      "Tham gia hình thành mây.",
+      "Cung cấp đạm tự nhiên cho cây trồng."
+    ],
+    "answer": 3,
+    "solution": "Nitrogen trong không khí nhờ tia lửa điện (sấm sét) hoặc vi khuẩn cố định đạm chuyển hóa thành ion nitrate/ammonium, <b>cung cấp đạm tự nhiên cho cây trồng</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "moon05-q17",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "<b>Sử dụng thông tin sau để trả lời câu hỏi:</b>\nNồng độ tổng cộng của Ca²⁺ và Mg²⁺ trong 1 lít mẫu nước cứng được chuẩn độ bằng dung dịch EDTA⁴⁻ 0,0104 M theo phản ứng: Mg²⁺ + EDTA⁴⁻ → [Mg(EDTA)]²⁻ và Ca²⁺ + EDTA⁴⁻ → [Ca(EDTA)]²⁻, cần 31,5 mL. Mẫu 1 lít thứ hai được kết tủa loại bỏ hết Ca²⁺, sau đó chuẩn độ Mg²⁺ cần 18,7 mL dung dịch EDTA⁴⁻ 0,0104 M.\nNguyên tử kim loại trung tâm trong cả hai phức chất [Mg(EDTA)]²⁻ và [Ca(EDTA)]²⁻ đều có số oxi hóa là",
+    "options": [
+      "−2.",
+      "0.",
+      "+1.",
+      "+2."
+    ],
+    "answer": 3,
+    "solution": "Mg²⁺ và Ca²⁺ có số oxi hóa <b>+2</b> (không đổi khi tạo phức với EDTA⁴⁻). Chọn <b>D</b>."
+  },
+  {
+    "id": "moon05-q18",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Từ số liệu chuẩn độ 1 lít mẫu nước cứng bằng dung dịch EDTA⁴⁻ 0,0104 M (tổng Ca²⁺ và Mg²⁺ tốn 31,5 mL; riêng Mg²⁺ tốn 18,7 mL), nồng độ của Mg²⁺ và Ca²⁺ trong nước cứng theo mg/L lần lượt là",
+    "options": [
+      "1,9448×10⁻⁴ và 1,3312×10⁻⁴.",
+      "4,6675 và 5,3248.",
+      "8,6258×10⁻³ và 4,2458×10⁻³.",
+      "1,2458 và 2,4871."
+    ],
+    "answer": 1,
+    "solution": "• n(Mg²⁺) trong 1 L = 18,7 × 0,0104 = 0,19448 mmol ⇒ m(Mg²⁺) = 0,19448 × 24 = <b>4,6675 mg/L</b>.<br>• n(Ca²⁺) trong 1 L = (31,5 − 18,7) × 0,0104 = 0,13312 mmol ⇒ m(Ca²⁺) = 0,13312 × 40 = <b>5,3248 mg/L</b>. Chọn <b>B</b>."
+  },
+  {
+    "id": "moon05-tf1",
+    "type": "tf",
+    "grade": "11",
+    "level": "Vận dụng",
+    "chapter": "Đại cương hữu cơ & Hydrocarbon",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Các hydrocarbon X, Y, Z (M<sub>X</sub> < M<sub>Y</sub> < M<sub>Z</sub>) đều có 7,7% khối lượng hydrogen trong phân tử. Tỉ khối hơi của Z so với không khí bé hơn 4,0. Các chất trên thỏa mãn:\n▪ 1 mol chất Z tác dụng tối đa 1 mol Br₂ trong CCl₄.\n▪ Chất X có thể tác dụng tối đa với dung dịch bromine theo tỉ lệ 1 : 2.\n▪ Chất Y được điều chế từ chất X và không tác dụng được với dung dịch bromine.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Chất X, Y, Z có tên gọi lần lượt là styrene, acetylene, benzene.",
+        "answer": false
+      },
+      {
+        "label": "b",
+        "text": "Chất Y có thể làm mất màu dung dịch KMnO₄ ở nhiệt độ thường.",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Từ X mà điều chế ra Z cần ít nhất 3 phản ứng.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Nếu dùng 100 mL KMnO₄ 1 M thì khối lượng Z cần lấy để tham gia phản ứng ở nhiệt độ thường là 0,84 gam.",
+        "answer": false
+      }
+    ],
+    "solution": "• %H = 7,7% ⇒ công thức thực nghiệm (CH)ₙ; M &lt; 4 × 29 = 116 ⇒ X là <b>acetylene</b> (C₂H₂, M = 26), Y là <b>benzene</b> (C₆H₆, M = 78), Z là <b>styrene</b> (C₈H₈, M = 104).<br>• <b>a. Sai:</b> Thứ tự đúng là acetylene, benzene, styrene.<br>• <b>b. Sai:</b> Benzene (Y) không làm mất màu dung dịch KMnO₄.<br>• <b>c. Đúng:</b> C₂H₂ → C₆H₆ (trime hóa) → C₆H₅C₂H₅ (alkyl hóa bằng C₂H₄) → C₆H₅CH=CH₂ (tách H₂) hoặc C₂H₂ → C₄H₄ → C₄H₆ → styrene (tối thiểu 3 phản ứng).<br>• <b>d. Sai:</b> 3C₆H₅CH=CH₂ + 2KMnO₄ + 4H₂O → 3C₆H₅CH(OH)CH₂OH + 2MnO₂ + 2KOH ⇒ n(Z) = 1,5 × 0,1 = 0,15 mol ⇒ m(Z) = 0,15 × 104 = <b>15,6 gam</b> (≠ 0,84 gam)."
+  },
+  {
+    "id": "moon05-tf2",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "image": "images/moon05_tf2.webp",
+    "stem": "Trong cơ thể người, mức độ độc hại của chì được giảm bớt bằng cách tiêm truyền dung dịch Na₂[Ca(EDTA)] để tạo phức [Pb(EDTA)]²⁻ rất bền (β(Pb) = 10<sup>18,0</sup> &gt; β(Ca) = 10<sup>10,7</sup>) và được thận bài tiết. Hàm lượng chì trong máu của một bệnh nhân là 0,828 µg/mL (cho M<sub>Pb</sub> = 207).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Nồng độ chì trong máu của bệnh nhân này là 4 (µmol/L).",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "[Pb(EDTA)]²⁻ là phức đa càng, trong đó EDTA hoạt động như phối tử đa càng, liên kết với Pb²⁺ qua bốn nhóm chức.",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Phức [Pb(EDTA)]²⁻ bền hơn phức [Ca(EDTA)]²⁻ nên xảy ra phản ứng thế Ca²⁺ bằng Pb²⁺ trong phức chất.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Phức [Pb(EDTA)]²⁻ là một phức bền, có kích thước lớn và khó hòa tan trong nước, cho phép nó đi qua màng lọc của cầu thận và được bài tiết ra ngoài qua nước tiểu.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a. Đúng:</b> 0,828 µg/mL = 828 µg/L ⇒ C(Pb²⁺) = 828 / 207 = <b>4 µmol/L</b>.<br>• <b>b. Sai:</b> EDTA⁴⁻ là phối tử <b>6 càng</b> (liên kết với Pb²⁺ qua 4 nguyên tử O của 4 nhóm –COO⁻ và 2 nguyên tử N của 2 nhóm amine ⇒ 6 vị trí phối trí).<br>• <b>c. Đúng:</b> β(Pb) = 10<sup>18</sup> &gt; β(Ca) = 10<sup>10,7</sup>.<br>• <b>d. Sai:</b> Phức [Pb(EDTA)]²⁻ <b>tan tốt trong nước</b> nên mới được lọc qua cầu thận và đào thải qua nước tiểu."
+  },
+  {
+    "id": "moon05-tf3",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Tổng hợp vô cơ & Thực tiễn",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Để kiểm tra một mẫu tiền xu bạc có phải là giả hay không (tiền xu bạc thật có phần trăm bạc lớn hơn 90%), người ta hòa tan mẫu 10,00 g tiền xu trong nitric acid dư thu được 100,0 mL dung dịch trong cốc (1). Lấy 25,00 mL dung dịch này cho vào cốc (2), chuẩn độ bằng dung dịch NaCl 1,00 M thì cần 10,45 mL để kết tủa hết tất cả ion Ag⁺.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ion sodium có thể kết tủa với ion nitrate.",
+        "answer": false
+      },
+      {
+        "label": "b",
+        "text": "Nồng độ bạc trong cốc (1) bằng cốc (2) trước chuẩn độ.",
+        "answer": true
+      },
+      {
+        "label": "c",
+        "text": "Phần trăm bạc trong tiền xu là 11,29%.",
+        "answer": false
+      },
+      {
+        "label": "d",
+        "text": "Từ phần trăm bạc trong tiền xu có thể kết luận mẫu tiền xu này là giả.",
+        "answer": true
+      }
+    ],
+    "solution": "• <b>a. Sai:</b> NaNO₃ tan hoàn toàn trong nước.<br>• <b>b. Đúng:</b> Cốc (2) chỉ là phần chiết ra từ cốc (1) nên nồng độ Ag⁺ như nhau.<br>• <b>c. Sai:</b> n(Ag⁺ trong 25 mL) = 0,01045 mol ⇒ trong 100 mL có 4 × 0,01045 = 0,0418 mol Ag⁺ ⇒ m(Ag) = 0,0418 × 108 = 4,5144 g ⇒ %Ag = <b>45,14%</b> (11,29% là do quên nhân 4).<br>• <b>d. Đúng:</b> 45,14% &lt; 90% ⇒ mẫu tiền xu là giả."
+  },
+  {
+    "id": "moon05-tf4",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 2: Carbohydrate",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Hàm lượng glucose trong mẫu dược phẩm được xác định bằng phương pháp chuẩn độ iodine:\n▪ Bước 1: Cho 20,00 mL mẫu dung dịch glucose vào 15,00 mL dung dịch iodine 0,10 M dư (C₆H₁₂O₆ + I₂ + H₂O → C₆H₁₂O₇ + 2HI).\n▪ Bước 2: Thêm vài giọt dung dịch X rồi chuẩn độ lượng I₂ dư bằng dung dịch Na₂S₂O₃ 0,05 M (I₂ + 2Na₂S₂O₃ → 2NaI + Na₂S₄O₆). Kết quả 3 lần chuẩn độ:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Thí nghiệm</th><th>1</th><th>2</th><th>3</th></tr></thead><tbody><tr><td>V dung dịch Na₂S₂O₃ 0,05 M</td><td>11,5 mL</td><td>12,0 mL</td><td>12,0 mL</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phương pháp chuẩn độ trên thuộc loại chuẩn độ oxi hóa – khử.",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "Dung dịch X là hồ tinh bột có tác dụng chỉ thị lượng iodine dư.",
+        "answer": true
+      },
+      {
+        "label": "c",
+        "text": "Nồng độ glucose trong mẫu dung dịch ban đầu là 0,06 M.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Nếu tăng nồng độ Na₂S₂O₃ lên 2 lần thì thể tích Na₂S₂O₃ cần dùng sẽ là 24,0 mL.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a. Đúng.</b><br>• <b>b. Đúng.</b><br>• <b>c. Đúng:</b> V<sub>tb</sub> = (11,5 + 12,0 + 12,0)/3 = 11,83 mL ⇒ n(I₂ dư) = 0,5 × 0,05 × 11,83 = 0,2958 mmol ⇒ n(glucose) = 15 × 0,10 − 0,2958 = 1,2042 mmol ⇒ C = 1,2042 / 20 ≈ <b>0,06 M</b>.<br>• <b>d. Sai:</b> Tăng nồng độ Na₂S₂O₃ lên 2 lần thì thể tích cần dùng phải <b>giảm đi 2 lần</b> (khoảng 5,9 mL), không phải tăng lên 24,0 mL."
+  },
+  {
+    "id": "moon05-sa1",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Để xác định độ tinh khiết của muối Mohr ((NH₄)₂Fe(SO₄)₂·6H₂O), cân chính xác 7,237 gam muối Mohr pha thành 100 mL dung dịch X. Lấy 10 mL dung dịch X, thêm 10 mL H₂SO₄ 10% rồi chuẩn độ bằng dung dịch KMnO₄ 0,023 M thì thể tích trung bình sau 3 lần chuẩn độ là 15,86 mL. Độ tinh khiết (% khối lượng) của muối Mohr là bao nhiêu phần trăm (làm tròn đến hàng phần mười)?",
+    "answer": "98,8",
+    "unit": "%",
+    "solution": "• 5Fe²⁺ + MnO₄⁻ + 8H⁺ → 5Fe³⁺ + Mn²⁺ + 4H₂O.<br>• n(Fe²⁺) trong 10 mL = 5 × 15,86×10⁻³ × 0,023 = 1,8239×10⁻³ mol ⇒ trong 100 mL có 0,018239 mol muối Mohr (M = 392).<br>• m(muối Mohr) = 0,018239 × 392 = 7,1497 g ⇒ độ tinh khiết = (7,1497 / 7,237) × 100% = 98,79% ≈ <b>98,8%</b>."
+  },
+  {
+    "id": "moon05-sa2",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 6: Đại cương về kim loại",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Trong công nghiệp sản xuất nhôm từ quặng bauxite theo quy trình Hall–Heroult: từ 4 tấn quặng tinh chế được 2 tấn Al₂O₃ và thu được 1 tấn Al, đồng thời thải ra môi trường 1,574 tấn CO₂. Nếu sử dụng 10 000 tấn quặng thì lượng khí CO₂ thải ra môi trường là bao nhiêu tấn?",
+    "answer": "3935",
+    "unit": "tấn",
+    "solution": "m(CO₂) = (10 000 / 4) × 1,574 = 2500 × 1,574 = <b>3935 tấn</b>."
+  },
+  {
+    "id": "moon05-sa3",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 1: Ester – Lipid",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Cho các ester sau: CH₃COOC₂H₅, HCOOC(CH₃)=CH₂, C₂H₅COOC₆H₄CH₃ (có vòng benzene), C₆H₅COOCH₃. Ở điều kiện thích hợp, có bao nhiêu ester thủy phân không hoàn toàn trong môi trường acid?",
+    "answer": "3",
+    "unit": "ester",
+    "solution": "Các ester thường (CH₃COOC₂H₅, C₂H₅COOC₆H₄CH₃, C₆H₅COOCH₃) thủy phân thuận nghịch (không hoàn toàn) trong môi trường acid; riêng HCOOC(CH₃)=CH₂ thủy phân tạo acetone (ketone) nên xảy ra một chiều ⇒ có <b>3</b> ester thủy phân không hoàn toàn."
+  },
+  {
+    "id": "moon05-sa4",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 1: Ester – Lipid",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "image": "images/moon05_sa4.webp",
+    "stem": "Một loại chất giặt rửa tổng hợp có thành phần chính là muối sodium alkylbenzenesulfonate có công thức cấu tạo như hình trên. Nhánh hydrocarbon đính vào vòng benzene của muối trên có bao nhiêu nguyên tử carbon?",
+    "answer": "12",
+    "unit": "nguyên tử C",
+    "solution": "Đếm trực tiếp các đỉnh gấp khúc của mạch alkyl thẳng đính vào vòng benzene: mạch gồm <b>12 nguyên tử carbon</b> (gốc dodecyl, C₁₂H₂₅–)."
+  },
+  {
+    "id": "moon05-sa5",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp hữu cơ & Hóa học chung",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Cho các mẫu chất và dán nhãn tương ứng như sau: Ammonium formate (1), lysine (2), fructose (3), aniline (4). Tiến hành thí nghiệm với dung dịch X, Y, Z và T. Kết quả được ghi ở bảng:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Mẫu thử</th><th>Thuốc thử</th><th>Hiện tượng</th></tr></thead><tbody><tr><td>Y</td><td>Quỳ tím</td><td>Quỳ chuyển sang màu xanh</td></tr><tr><td>X, Z</td><td>Dung dịch AgNO₃ trong NH₃, đun nóng</td><td>Tạo kết tủa Ag</td></tr><tr><td>T</td><td>Nước bromine</td><td>Kết tủa trắng</td></tr><tr><td>Z</td><td>Cu(OH)₂</td><td>Tạo dung dịch màu xanh lam</td></tr></tbody></table></div>\nGán nhãn dán các chất tương ứng với hiện tượng của dung dịch X, Y, Z, T theo trình tự dãy bốn số (ví dụ: 1234, 4213, …).",
+    "answer": "1234",
+    "unit": "",
+    "solution": "• Y làm quỳ tím hóa xanh ⇒ <b>2</b> (lysine).<br>• T tạo kết tủa trắng với nước Br₂ ⇒ <b>4</b> (aniline).<br>• Z vừa tráng bạc vừa hòa tan Cu(OH)₂ tạo dung dịch xanh lam ⇒ <b>3</b> (fructose).<br>• X tráng bạc (nhóm HCOO⁻) ⇒ <b>1</b> (ammonium formate).<br>⇒ Thứ tự X, Y, Z, T là <b>1234</b>."
+  },
+  {
+    "id": "moon05-sa6",
+    "type": "sa",
+    "grade": "10",
+    "level": "Vận dụng",
+    "chapter": "Năng lượng hóa học & Nhiệt hóa học",
+    "source": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+    "stem": "Methane và carbon cháy theo các phương trình sau:\nCH₄(g) + 2O₂(g) → CO₂(g) + 2H₂O; ΔᵣH°₂₉₈ = −890 kJ/mol\nC(s) + O₂(g) → CO₂(g); ΔᵣH°₂₉₈ = −394 kJ/mol\nTính tỉ lệ (%) giảm phát thải khí CO₂ (tính cho 1 kJ) khi đốt cháy khí methane so với khi đốt cháy than (làm tròn đến hàng phần mười).",
+    "answer": "55,7",
+    "unit": "%",
+    "solution": "• Để tỏa ra 1 kJ: đốt CH₄ thải 1/890 mol CO₂; đốt C thải 1/394 mol CO₂.<br>• Tỉ lệ giảm phát thải CO₂ = [(1/394 − 1/890) / (1/394)] × 100% = (1 − 394/890) × 100% = 55,73% ≈ <b>55,7%</b>."
+  }
+]

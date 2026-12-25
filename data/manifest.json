@@ -1,8 +1,8 @@
 {
-  "version": "2.20.0",
+  "version": "2.21.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 5109,
-  "totalImages": 972,
+  "totalQuestions": 5249,
+  "totalImages": 1012,
   "banks": [
     {
       "id": "de-nap-35-lan1-hoi-hoa-hoc-nghe-an-2025",
@@ -4284,8 +4284,195 @@
       ],
       "path": "data/de-nap-25-lan1-chuyen-ha-long-qn-2025.json",
       "sizeKB": 28.5
+    },
+    {
+      "id": "de-moon26-01",
+      "title": "Đề Minh Họa 01 – 60 Đề Moon 2026 (ID 68301)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 21,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Chương 8: Kim loại chuyển tiếp & Phức chất",
+        "Cân bằng hóa học & pH",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Nitrogen – Sulfur – Halogen",
+        "Năng lượng hóa học & Nhiệt hóa học",
+        "Tổng hợp hữu cơ & Hóa học chung",
+        "Tổng hợp vô cơ & Thực tiễn",
+        "Đại cương hữu cơ & Hydrocarbon"
+      ],
+      "path": "data/de-moon26-01.json",
+      "sizeKB": 32.8
+    },
+    {
+      "id": "de-moon26-02",
+      "title": "Đề Minh Họa 02 – 60 Đề Moon 2026 (ID 68302)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 22,
+        "Vận dụng": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 8: Kim loại chuyển tiếp & Phức chất",
+        "Nitrogen – Sulfur – Halogen",
+        "Năng lượng hóa học & Nhiệt hóa học",
+        "Tổng hợp vô cơ & Thực tiễn",
+        "Đại cương hữu cơ & Hydrocarbon"
+      ],
+      "path": "data/de-moon26-02.json",
+      "sizeKB": 30.9
+    },
+    {
+      "id": "de-moon26-03",
+      "title": "Đề Minh Họa 03 – 60 Đề Moon 2026 (ID 68303)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 26,
+        "Vận dụng": 2
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Chương 8: Kim loại chuyển tiếp & Phức chất",
+        "Dẫn xuất halogen – Alcohol – Phenol",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Năng lượng hóa học & Nhiệt hóa học",
+        "Đại cương hữu cơ & Hydrocarbon"
+      ],
+      "path": "data/de-moon26-03.json",
+      "sizeKB": 28.0
+    },
+    {
+      "id": "de-moon26-04",
+      "title": "Đề Minh Họa 04 – 60 Đề Moon 2026 (ID 68304)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 4
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Chương 8: Kim loại chuyển tiếp & Phức chất",
+        "Dẫn xuất halogen – Alcohol – Phenol",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Nitrogen – Sulfur – Halogen",
+        "Năng lượng hóa học & Nhiệt hóa học",
+        "Tổng hợp vô cơ & Thực tiễn",
+        "Đại cương hữu cơ & Hydrocarbon"
+      ],
+      "path": "data/de-moon26-04.json",
+      "sizeKB": 28.5
+    },
+    {
+      "id": "de-moon26-05",
+      "title": "Đề Minh Họa 05 – 60 Đề Moon 2026 (ID 68305)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 21,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Chương 1: Ester – Lipid",
+        "Chương 2: Carbohydrate",
+        "Chương 3: Hợp chất chứa nitrogen",
+        "Chương 4: Polymer",
+        "Chương 5: Pin điện và điện phân",
+        "Chương 6: Đại cương về kim loại",
+        "Chương 7: Nguyên tố nhóm IA và IIA",
+        "Chương 8: Kim loại chuyển tiếp & Phức chất",
+        "Cân bằng hóa học & pH",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Nitrogen – Sulfur – Halogen",
+        "Năng lượng hóa học & Nhiệt hóa học",
+        "Tổng hợp hữu cơ & Hóa học chung",
+        "Tổng hợp vô cơ & Thực tiễn",
+        "Đại cương hữu cơ & Hydrocarbon"
+      ],
+      "path": "data/de-moon26-05.json",
+      "sizeKB": 29.2
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 143
+  "totalBanks": 153
 }
