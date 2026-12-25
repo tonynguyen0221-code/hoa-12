@@ -1,0 +1,516 @@
+[
+  {
+    "id": "nap35-q01",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp hữu cơ",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Cho điểm chớp cháy của các nhiên liệu:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Nhiên liệu</th><th>Điểm chớp cháy (°C)</th><th>Nhiên liệu</th><th>Điểm chớp cháy (°C)</th></tr></thead><tbody><tr><td>Xăng</td><td>−43</td><td>Biodiesel</td><td>130</td></tr><tr><td>Propane</td><td>−105</td><td>Dầu hỏa</td><td>38 – 72</td></tr><tr><td>Pentane</td><td>−57</td><td>Ethanol</td><td>13</td></tr></tbody></table></div>\nChất lỏng có điểm chớp cháy nhỏ hơn 37,8 °C gọi là chất lỏng dễ cháy, chất lỏng có điểm chớp cháy lớn hơn 37,8 °C gọi là chất lỏng có thể gây cháy. Cho các phát biểu sau:\n(a) Các chất lỏng dễ cháy: xăng, propane, pentane, ethanol, dầu hỏa.\n(b) Một mẫu dầu biodiesel có điểm chớp cháy thấp bất thường có thể chứa tạp chất là xăng.\n(c) Ở nhiệt độ phòng, cần bảo quản xăng cẩn thận hơn dầu hỏa do xăng dễ bốc cháy hơn.\n(d) Trong số các nhiên liệu trên, propane có khả năng gây cháy, nổ cao nhất.\nSố phát biểu đúng là",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": 2,
+    "solution": "• (a) <b>Sai:</b> Dầu hỏa có điểm chớp cháy 38–72 °C > 37,8 °C nên là chất lỏng có thể gây cháy (và propane là chất khí ở điều kiện thường).<br>• (b), (c), (d) <b>Đúng</b> (xăng có điểm chớp cháy −43 °C < dầu hỏa; propane thấp nhất −105 °C). ⇒ Có <b>3</b> phát biểu đúng. Chọn <b>C</b>."
+  },
+  {
+    "id": "nap35-q02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Phân lân có tác dụng giúp cho cành lá khỏe mạnh, hạt chắc, quả hoặc củ to. Độ dinh dưỡng của phân lân là phần trăm về khối lượng tương ứng của chất nào sau đây?",
+    "options": [
+      "Ca(H₂PO₄)₂.",
+      "P₂O₅.",
+      "P.",
+      "Ca₃(PO₄)₂."
+    ],
+    "answer": 1,
+    "solution": "Độ dinh dưỡng của phân lân được đánh giá bằng phần trăm khối lượng <b>P₂O₅</b> tương ứng với lượng phosphorus có trong thành phần của phân bón. Chọn <b>B</b>."
+  },
+  {
+    "id": "nap35-q03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp hữu cơ",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "image": "images/nap35_q03.webp",
+    "stem": "Cho biểu đồ nhiệt độ sôi của 6 alkane như hình vẽ. Trong 6 alkane ở trên, số alkane tồn tại thể khí ở điều kiện thường 25 °C là",
+    "options": [
+      "5.",
+      "4.",
+      "3.",
+      "6."
+    ],
+    "answer": 1,
+    "solution": "25 °C = 25 + 273 = <b>298 K</b>. Alkane tồn tại thể khí ở 298 K có nhiệt độ sôi < 298 K, gồm <b>4</b> alkane (111,5; 184,4; 230,9; 272,5 K). Chọn <b>B</b>."
+  },
+  {
+    "id": "nap35-q04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp hữu cơ",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Khi cho acetone phản ứng với iodine trong môi trường kiềm tạo ra kết tủa của iodoform màu",
+    "options": [
+      "đỏ.",
+      "vàng.",
+      "xanh.",
+      "tím."
+    ],
+    "answer": 1,
+    "solution": "CH₃COCH₃ + 3I₂ + 4NaOH → CH₃COONa + CHI₃↓ (màu <b>vàng</b>) + 3NaI + 3H₂O. Chọn <b>B</b>."
+  },
+  {
+    "id": "nap35-q05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Polymer",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Khi đun nóng poly(vinyl acetate) với dung dịch NaOH, xảy ra phản ứng:\n(–CH₂–CH(OOCCH₃)–)ₙ + nNaOH →(t°) (–CH₂–CH(OH)–)ₙ + nCH₃COONa\nPhản ứng trên thuộc loại phản ứng nào sau đây?",
+    "options": [
+      "Phản ứng cắt mạch polymer.",
+      "Phản ứng tăng mạch polymer.",
+      "Phản ứng giữ nguyên mạch polymer.",
+      "Phản ứng trùng ngưng."
+    ],
+    "answer": 2,
+    "solution": "Mạch carbon chính của polymer không bị thay đổi, chỉ thủy phân nhóm chức ester nhánh –OOCCH₃ thành –OH ⇒ <b>Phản ứng giữ nguyên mạch polymer</b>. Chọn <b>C</b>."
+  },
+  {
+    "id": "nap35-q06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "image": "images/nap35_q06.webp",
+    "stem": "Methyl salicylate có mùi bạc hà và thường được sử dụng trong cao dán giảm đau, kháng viêm ngoài da. Methyl salicylate có công thức cấu tạo như hình vẽ. Khi cho methyl salicylate tác dụng với dung dịch NaOH (dư, đun nóng), thu được sản phẩm hữu cơ gồm CH₃OH và chất X. Công thức cấu tạo của X là",
+    "options": [
+      "Công thức A (như hình vẽ).",
+      "Công thức B (như hình vẽ).",
+      "Công thức C (như hình vẽ).",
+      "Công thức D (như hình vẽ)."
+    ],
+    "answer": 3,
+    "solution": "Methyl salicylate (o-HO–C₆H₄–COOCH₃) có cả nhóm ester và nhóm –OH phenol nên tác dụng với NaOH dư theo tỉ lệ 1 : 2 tạo muối <b>o-NaO–C₆H₄–COONa</b> (công thức <b>D</b>) và CH₃OH. Chọn <b>D</b>."
+  },
+  {
+    "id": "nap35-q07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Carbohydrate",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Trong quả chuối xanh, carbohydrate nào chiếm hàm lượng lớn nhất?",
+    "options": [
+      "Glucose.",
+      "Fructose.",
+      "Saccharose.",
+      "Tinh bột."
+    ],
+    "answer": 3,
+    "solution": "Quả chuối xanh chứa hàm lượng lớn <b>tinh bột</b> (khi chín, tinh bột thủy phân dần thành đường glucose/fructose làm quả ngọt). Chọn <b>D</b>."
+  },
+  {
+    "id": "nap35-q08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Aniline là chất lỏng không màu, rất độc, ít tan trong nước, có thể gây bỏng khi tiếp xúc với da. Aniline có công thức là",
+    "options": [
+      "C₆H₅NH₂.",
+      "H₂NCH(CH₃)COOH.",
+      "C₂H₅NH₂.",
+      "H₂NCH₂COOH."
+    ],
+    "answer": 0,
+    "solution": "Aniline (phenylamine) có công thức phân tử là <b>C₆H₅NH₂</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "nap35-q09",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "image": "images/nap35_q09.webp",
+    "stem": "Papain là một enzyme có tác dụng thủy phân protein, được tìm thấy nhiều trong quả đu đủ, đặc biệt trong nhựa đu đủ xanh. Papain hỗ trợ hệ tiêu hóa bằng cách giúp cơ thể phân giải và hấp thu các thực phẩm giàu protein dễ dàng hơn.\nCho các phát biểu sau:\n(a) Papain có công thức phân tử C₉H₁₅N₄O₃.\n(b) Thủy phân hoàn toàn papain thu được sản phẩm có chứa alanine.\n(c) Trong phân tử có 1 liên kết peptide.\n(d) Thịt được ướp với nước ép đu đủ thì khi nấu sẽ nhanh mềm hơn.\nSố phát biểu đúng là",
+    "options": [
+      "1.",
+      "2.",
+      "3.",
+      "4."
+    ],
+    "answer": 0,
+    "solution": "• (a) <b>Sai:</b> Công thức cấu tạo trong hình (carnosine) có công thức phân tử C₉H₁₄N₄O₃ (H chẵn vì có 4 nguyên tử N).<br>• (b) <b>Sai:</b> Đầu mạch là β-alanine (H₂N–CH₂–CH₂–COOH), không phải α-alanine.<br>• (c) <b>Sai:</b> Nhóm –CO–NH– nối với gốc β-amino acid nên không phải liên kết peptide chuẩn giữa hai α-amino acid (theo đáp án gốc của đề).<br>• (d) <b>Đúng:</b> Enzyme papain trong nước ép đu đủ giúp thủy phân một phần protein làm thịt nhanh mềm hơn.<br>⇒ Có <b>1</b> phát biểu đúng. Chọn <b>A</b>."
+  },
+  {
+    "id": "nap35-q10",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Polymer",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Polymer nào sau đây được dùng làm chất kết dính trong gỗ ván ép, chất dẻo?",
+    "options": [
+      "Poly(phenol-formaldehyde).",
+      "Poly(urea-formaldehyde).",
+      "Polyisoprene.",
+      "Poly(methyl methacrylate)."
+    ],
+    "answer": 1,
+    "solution": "Keo <b>poly(urea-formaldehyde)</b> (keo UF) là loại keo dán tổng hợp phổ biến nhất dùng làm chất kết dính trong gỗ ván ép, chất dẻo. Chọn <b>B</b>."
+  },
+  {
+    "id": "nap35-q11",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Đại cương kim loại",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Kim loại X được điều chế bằng phương pháp điện phân muối chloride nóng chảy của X. Kim loại Y được điều chế bằng cách khử oxide của Y bởi CO ở nhiệt độ cao. Cho Y tác dụng với dung dịch muối của M thì thu được kim loại M. Các kim loại X, Y, M lần lượt là",
+    "options": [
+      "Fe, Al, Cu.",
+      "Mg, Cu, Fe.",
+      "Al, Mg, Cu.",
+      "Mg, Fe, Cu."
+    ],
+    "answer": 3,
+    "solution": "• X điện phân muối chloride nóng chảy ⇒ <b>Mg</b> (Al điện phân Al₂O₃ nóng chảy).<br>• Y khử oxide bằng CO ⇒ kim loại sau Al (<b>Fe</b>).<br>• Y đẩy M ra khỏi dung dịch muối ⇒ Fe đẩy <b>Cu</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "nap35-q12",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp hữu cơ",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Khi chiếu sáng hoặc khi đun nóng hỗn hợp methane với chlorine xảy ra phản ứng:\nCH₄ + Cl₂ →(hv, t°) CH₃Cl + HCl\nPhát biểu nào sau đây đúng khi nói về cơ chế của phản ứng trên?",
+    "options": [
+      "Phản ứng xảy ra theo cơ chế thế nucleophile.",
+      "Phản ứng xảy ra qua hai giai đoạn chính.",
+      "Sản phẩm CH₃Cl chủ yếu sinh ra ở giai đoạn khơi mào.",
+      "Phản ứng trên còn sinh ra sản phẩm phụ là ethane."
+    ],
+    "answer": 3,
+    "solution": "Phản ứng thế halogen vào alkane xảy ra theo cơ chế gốc tự do qua 3 giai đoạn (khơi mào, phát triển mạch, tắt mạch). Ở giai đoạn tắt mạch, 2 gốc •CH₃ kết hợp tạo sản phẩm phụ là <b>ethane (C₂H₆)</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "nap35-q13",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Pin điện và điện phân",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Cho biết: E°(X⁺/X) = −2,924 V; E°(Y⁺/Y) = +0,799 V (trong đó X, Y là kim loại). Phát biểu nào sau đây đúng?",
+    "options": [
+      "Kim loại Y có tính khử mạnh hơn kim loại X.",
+      "Kim loại Y tác dụng được với dung dịch HCl loãng.",
+      "Ion X⁺ có tính oxi hóa yếu hơn ion Y⁺.",
+      "Trong pin điện hóa X–Y thì kim loại X đóng vai trò cathode."
+    ],
+    "answer": 2,
+    "solution": "Vì E°(X⁺/X) = −2,924 V < E°(Y⁺/Y) = +0,799 V nên tính khử X > Y và tính oxi hóa <b>X⁺ < Y⁺</b> (Y có E° > 0 nên không tác dụng HCl loãng; trong pin X–Y thì X là anode). Chọn <b>C</b>."
+  },
+  {
+    "id": "nap35-q14",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "image": "images/nap35_q14.webp",
+    "stem": "Omega-6 là một acid béo có tác dụng rất tốt trong việc hỗ trợ và ngăn ngừa các bệnh tim mạch, tham gia vào quá trình kháng viêm và giảm nguy cơ mắc bệnh loãng xương. Acid béo nào sau đây thuộc nhóm omega-6?",
+    "options": [
+      "Công thức A (như hình vẽ).",
+      "Công thức B (như hình vẽ).",
+      "Công thức C (như hình vẽ).",
+      "Công thức D (như hình vẽ)."
+    ],
+    "answer": 1,
+    "solution": "Đếm từ đầu nhóm –CH₃ (bên trái): công thức <b>B</b> có liên kết đôi C=C đầu tiên nằm ở vị trí carbon số 6 ⇒ thuộc nhóm acid béo omega-6 (A và D là omega-3, C là omega-9). Chọn <b>B</b>."
+  },
+  {
+    "id": "nap35-q15",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Pin điện và điện phân",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "image": "images/nap35_q15.webp",
+    "stem": "Tiến hành điện phân dung dịch NaCl theo các bước sau:\n– Bước 1: Lắp thiết bị thí nghiệm điện phân dung dịch NaCl với điện cực trơ như hình bên.\n– Bước 2: Rót khoảng 80 mL dung dịch NaCl bão hòa vào cốc rồi nhúng hai điện cực than chì vào dung dịch.\n– Bước 3: Nối hai điện cực than chì với hai điện cực của nguồn điện và tiến hành điện phân trong khoảng 5 phút.\n– Bước 4: Cho một mẩu cánh hoa hồng vào cốc chứa khoảng 5 mL dung dịch sau điện phân.\nPhát biểu nào sau đây <b>không đúng</b>?",
+    "options": [
+      "Ở Bước 3, trên bề mặt hai điện cực đều có khí thoát ra.",
+      "Ở Bước 4, cánh hoa màu hồng dần bị nhạt màu.",
+      "Trong quá trình điện phân cần đậy nắp để hạn chế sự thoát khí Cl₂.",
+      "Ở anode xảy ra sự khử ion Cl⁻."
+    ],
+    "answer": 3,
+    "solution": "Tại anode (cực dương) xảy ra sự <b>oxi hóa</b> ion Cl⁻ (2Cl⁻ → Cl₂ + 2e), không phải sự khử ⇒ D sai. Chọn <b>D</b>."
+  },
+  {
+    "id": "nap35-q16",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Đại cương kim loại",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "image": "images/nap35_q16.webp",
+    "stem": "Các đồ vật bằng gang, thép để trong không khí ẩm trên bề mặt luôn có một lớp nước mỏng (đã hòa tan khí oxygen và carbon dioxide), nếu không được bảo vệ một thời gian sẽ bị ăn mòn tạo thành lớp gỉ sắt có màu nâu đỏ.\nCho các phát biểu sau:\n(a) Lớp gỉ sắt có thành phần chính là Fe₂O₃·nH₂O.\n(b) Quá trình ăn mòn tạo nên vô số pin điện hóa rất nhỏ mà anode là carbon và cathode là sắt.\n(c) Các đồ vật bằng gang, thép để trong không khí khô, quá trình ăn mòn xảy ra tương tự khi để trong không khí ẩm.\n(d) Tại cathode xảy ra quá trình khử: O₂(g) + 2H₂O(l) + 4e → 4OH⁻(aq).\nSố phát biểu đúng là",
+    "options": [
+      "1.",
+      "3.",
+      "2.",
+      "4."
+    ],
+    "answer": 2,
+    "solution": "• (a) <b>Đúng.</b><br>• (b) <b>Sai:</b> Fe là anode (bị oxi hóa), C là cathode.<br>• (c) <b>Sai:</b> Không khí khô chỉ xảy ra ăn mòn hóa học (rất chậm), khác với ăn mòn điện hóa trong không khí ẩm.<br>• (d) <b>Đúng.</b><br>⇒ Có <b>2</b> phát biểu đúng. Chọn <b>C</b>."
+  },
+  {
+    "id": "nap35-q17",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Nước cứng gây nhiều trở ngại đến đời sống và hoạt động sản xuất. Tác hại nào sau đây <b>không</b> do nước cứng gây ra?",
+    "options": [
+      "Làm thực phẩm lâu chín, giảm mùi vị.",
+      "Làm giảm khả năng tẩy rửa của xà phòng.",
+      "Gây ngộ độc cho người khi uống.",
+      "Gây tắc nghẽn đường ống dẫn nước nóng."
+    ],
+    "answer": 2,
+    "solution": "Nước cứng chứa nhiều ion Ca²⁺, Mg²⁺ nên không gây ngộ độc cấp tính cho người khi uống ⇒ C không phải tác hại của nước cứng. Chọn <b>C</b>."
+  },
+  {
+    "id": "nap35-q18",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Để bảo quản một số kim loại mạnh, người ta thường ngâm chìm các kim loại đó vào trong dầu hỏa. Cho khối lượng riêng của các chất ở bảng sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>Ba</th><th>Li</th><th>Na</th><th>K</th><th>Dầu hỏa</th></tr></thead><tbody><tr><td>Khối lượng riêng (g/cm³)</td><td>3,510</td><td>0,534</td><td>0,968</td><td>0,890</td><td>0,800</td></tr></tbody></table></div>\nTrong các kim loại trên, số kim loại được bảo quản bằng cách ngâm trong dầu hỏa là",
+    "options": [
+      "1.",
+      "3.",
+      "2.",
+      "4."
+    ],
+    "answer": 1,
+    "solution": "Để ngâm chìm được trong dầu hỏa (D = 0,800 g/cm³), kim loại phải có khối lượng riêng lớn hơn 0,800 g/cm³ ⇒ gồm <b>3</b> kim loại: <b>Ba, Na, K</b> (Li nhẹ hơn dầu hỏa nên nổi lên). Chọn <b>B</b>."
+  },
+  {
+    "id": "nap35-tf1",
+    "type": "tf",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "image": "images/nap35_tf1.webp",
+    "stem": "Tiến hành thí nghiệm xà phòng hóa chất béo được minh họa như hình bên:\n– Bước 1: Cho vào bát sứ nhỏ khoảng 2 mL dầu ăn và 5 mL dung dịch NaOH 40%.\n– Bước 2: Đun sôi nhẹ hỗn hợp, liên tục khuấy đều bằng đũa thủy tinh khoảng 20 phút và thỉnh thoảng thêm nước cất để giữ cho thể tích hỗn hợp không đổi rồi để nguội hỗn hợp.\n– Bước 3: Rót thêm vào hỗn hợp 15–20 mL dung dịch NaCl bão hòa, khuấy nhẹ rồi để yên hỗn hợp.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sau Bước 3, thấy có lớp chất rắn màu trắng nổi lên là glycerol.",
+        "answer": false
+      },
+      {
+        "label": "b",
+        "text": "Trong thí nghiệm này thực hiện phản ứng xà phòng hóa triglyceride.",
+        "answer": true
+      },
+      {
+        "label": "c",
+        "text": "Trong thí nghiệm này, có thể thay dầu ăn bằng dầu nhờn bôi trơn máy.",
+        "answer": false
+      },
+      {
+        "label": "d",
+        "text": "Trong thí nghiệm này, nếu thay dung dịch NaCl bão hòa bằng dung dịch CaCl₂ bão hòa sẽ cho hiện tượng tương tự.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a. Sai:</b> Lớp chất rắn màu trắng nổi lên là <b>xà phòng</b> (muối sodium của acid béo), còn glycerol tan tốt trong nước.<br>• <b>b. Đúng.</b><br>• <b>c. Sai:</b> Dầu nhờn bôi trơn máy có thành phần chính là hydrocarbon, không phải chất béo nên không phản ứng với NaOH.<br>• <b>d. Sai:</b> Dùng CaCl₂ bão hòa sẽ tạo kết tủa muối calcium của acid béo (vón cục, không phải xà phòng tan)."
+  },
+  {
+    "id": "nap35-tf2",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Insulin là một loại hormone được tiết ra bởi tuyến tụy và đóng vai trò quan trọng trong quá trình chuyển hóa glucose, lipid và protein trong cơ thể. Thủy phân một phần insulin thu được heptapeptide X mạch hở. Khi thủy phân không hoàn toàn X, thu được hỗn hợp chứa các peptide: Glu-Gln-Cys, Gly-Ile-Val, Gln-Cys-Cys, Val-Glu-Gln.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Trong phân tử X, nếu đánh số thứ tự amino acid đầu N là số 1 thì valine ở vị trí số 3.",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "Trong phân tử X có chứa 5 liên kết peptide.",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Thủy phân không hoàn toàn X có thể thu được tối đa 8 sản phẩm peptide (chứa đồng thời mắt xích Val và Glu) có phản ứng màu biuret.",
+        "answer": false
+      },
+      {
+        "label": "d",
+        "text": "Thủy phân hoàn toàn 375 gam X thu được 429 gam hỗn hợp các amino acid. Biết phân tử khối của Ile, Gln, Cys lần lượt là 131; 146; 121.",
+        "answer": true
+      }
+    ],
+    "solution": "Ghép các mảnh tripeptide ⇒ trình tự heptapeptide X: <b>Gly(1)–Ile(2)–Val(3)–Glu(4)–Gln(5)–Cys(6)–Cys(7)</b>.<br>• <b>a. Đúng:</b> Val ở vị trí số 3.<br>• <b>b. Sai:</b> Heptapeptide có 7 gốc amino acid ⇒ chứa <b>6</b> liên kết peptide.<br>• <b>c. Sai:</b> Peptide có phản ứng màu biuret (từ tripeptide trở lên, không tính chính X) chứa đồng thời Val(3)–Glu(4): chọn đầu trái ∈ {1,2,3} (3 cách), đầu phải ∈ {4,5,6,7} (4 cách) ⇒ 3×4 = 12 đoạn, trừ dipeptide Val–Glu (1) và chính X (1) còn tối đa <b>10</b> sản phẩm peptide (không phải 8).<br>• <b>d. Đúng:</b> M<sub>X</sub> = 75 + 131 + 117 + 147 + 146 + 2×121 − 6×18 = 750 ⇒ n<sub>X</sub> = 375/750 = 0,5 mol ⇒ m<sub>a.a</sub> = 375 + 0,5×6×18 = <b>429 gam</b>."
+  },
+  {
+    "id": "nap35-tf3",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Pin điện và điện phân",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "image": "images/nap35_tf3.webp",
+    "stem": "Mạ vàng bằng phương pháp điện phân (mạ điện) được dùng để mạ một lớp vàng mỏng bên ngoài vật cần mạ để trang trí bề mặt, tạo độ thẩm mỹ. Trong quá trình mạ vàng, vật cần mạ được gắn với cathode, thanh Au đóng vai trò là anode và cùng nhúng trong dung dịch muối cyanide của vàng ([Au(CN)₂]⁻). Sơ đồ mạ được lắp đặt như hình bên.\nCho biết:\n– Quá trình khử tại cathode: [Au(CN)₂]⁻ + 1e → Au + 2CN⁻.\n– Điện lượng q = I·t = nₑ·F với F = 96 500 C/mol.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Khi có dòng điện chạy qua, các ion [Au(CN)₂]⁻ sẽ di chuyển về cathode, bị khử thành Au và phủ lên bề mặt cần mạ.",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "Nồng độ [Au(CN)₂]⁻ giảm dần theo thời gian điện phân.",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Trong quá trình điện phân, anode tan dần ra, khối lượng dung dịch tăng lên.",
+        "answer": false
+      },
+      {
+        "label": "d",
+        "text": "Để mạ 3,25 gam vàng lên một chiếc đồng hồ khi điện phân dung dịch chứa ion [Au(CN)₂]⁻ với dòng điện có cường độ 2 A không đổi cần thời gian là 7,5 phút.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a. Đúng.</b><br>• <b>b. Sai:</b> Ở anode tan, Au + 2CN⁻ → [Au(CN)₂]⁻ + 1e bổ sung đúng bằng lượng bị khử ở cathode nên nồng độ [Au(CN)₂]⁻ <b>không đổi</b>.<br>• <b>c. Sai:</b> Lượng Au tan ở anode bằng đúng lượng Au bám ở cathode nên khối lượng dung dịch <b>không đổi</b>.<br>• <b>d. Sai:</b> n<sub>Au</sub> = 3,25/197 mol = nₑ ⇒ t = (3,25/197 × 96 500)/2 ≈ 796 giây ≈ <b>13,27 phút</b> (không phải 7,5 phút)."
+  },
+  {
+    "id": "nap35-tf4",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Các muối carbonate của kim loại nhóm IIA là những muối phổ biến trong tự nhiên, có nhiều ứng dụng quan trọng, chúng đều bị phân hủy bởi nhiệt theo phản ứng sau:\nMCO₃(s) →(t°) MO(s) + CO₂(g)   (ΔrH°₂₉₈)\nBiến thiên enthalpy chuẩn của phản ứng trên được cho trong bảng sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Muối</th><th>MgCO₃(s)</th><th>CaCO₃(s)</th><th>SrCO₃(s)</th><th>BaCO₃(s)</th></tr></thead><tbody><tr><td>ΔrH°₂₉₈ (kJ)</td><td>101,08</td><td>183,31</td><td>234,55</td><td>274,68</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Độ bền nhiệt của các muối carbonate tăng dần từ MgCO₃ đến BaCO₃.",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "Trong quá trình sản xuất vôi sống từ đá vôi xảy ra phản ứng nhiệt phân CaCO₃.",
+        "answer": true
+      },
+      {
+        "label": "c",
+        "text": "Trong các lò nung, để tăng hiệu suất của phản ứng nung muối carbonate cần loại bỏ CO₂ ra khỏi lò.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Khi phân hủy cùng một khối lượng các muối carbonate, nhiệt lượng cần dùng tăng dần từ MgCO₃ đến BaCO₃.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a, b, c. Đúng</b> (ΔrH°₂₉₈ dương và tăng dần từ MgCO₃ đến BaCO₃ ⇒ độ bền nhiệt tăng dần; loại bỏ CO₂ làm cân bằng chuyển dịch theo chiều thuận).<br>• <b>d. Sai:</b> Nhiệt lượng cần cho 100 g mỗi muối: MgCO₃ = 100×101,08/84 = 120,33 kJ; CaCO₃ = 183,31 kJ; SrCO₃ = 100×234,55/148 = 158,48 kJ; BaCO₃ = 100×274,68/197 = 139,43 kJ ⇒ <b>không tăng dần</b>."
+  },
+  {
+    "id": "nap35-sa1",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Hợp chất hữu cơ đơn chức X ở điều kiện thường là chất lỏng, có mùi thơm hoa quả, được ứng dụng làm dung môi vecni, sơn mài, hương liệu nhân tạo,… Kết quả phân tích nguyên tố cho thấy X có thành phần phần trăm về khối lượng của C và H lần lượt là 64,615% và 10,760%, còn lại là O. Trên phổ MS của X thấy xuất hiện tín hiệu của ion phân tử [M⁺] có giá trị m/z = 130. Khi cho X tác dụng với NaOH sinh ra chất hữu cơ Y và muối sodium của carboxylic acid Z. Trong đó, Y được tạo ra khi cho isovaleraldehyde (3-methylbutanal) tác dụng với LiAlH₄. Để điều chế X trong phòng thí nghiệm, một học sinh đã đun nóng 12,00 mL Y với 6,00 mL Z, có dung dịch H₂SO₄ đặc làm xúc tác, thu được 6,00 mL X. Cho khối lượng riêng (g·mL⁻¹) của X, Y, Z lần lượt là: 0,876; 0,81; 1,05. Hiệu suất của phản ứng điều chế X là x%. Tính giá trị của x (làm tròn đến hàng phần mười).",
+    "answer": "38,5",
+    "unit": "%",
+    "solution": "• Từ %C = 64,615%, %H = 10,760%, M = 130 ⇒ C = 7, H = 14, O = 2 ⇒ X là C₇H₁₄O₂.<br>• Y là isoamyl alcohol (CH₃)₂CHCH₂CH₂OH (M = 88) ⇒ Z là CH₃COOH (M = 60), X là isoamyl acetate (M = 130).<br>• n<sub>Y</sub> = (12,00 × 0,81)/88 = 0,11045 mol; n<sub>Z</sub> = (6,00 × 1,05)/60 = 0,105 mol (Z hết trước).<br>• n<sub>X thực tế</sub> = (6,00 × 0,876)/130 = 0,04043 mol ⇒ H = (0,04043 / 0,105) × 100% ≈ <b>38,5%</b>."
+  },
+  {
+    "id": "nap35-sa2",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Carbohydrate",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Cho 2 mL dung dịch NaOH 10% vào ống nghiệm, sau đó thêm 0,5 mL dung dịch CuSO₄ 5% vào lắc nhẹ, ống nghiệm thấy xuất hiện kết tủa màu xanh. Cho tiếp 3 mL dung dịch glucose 2% vào ống nghiệm, lắc đều, kết tủa màu xanh bị hòa tan và dung dịch có màu (1)…, chứng tỏ glucose có tính chất của một (2)… Đun nóng ống nghiệm thấy xuất hiện kết tủa màu (3)…, chứng tỏ glucose có tính chất của một (4)…\nGắn các số thứ tự ở trên theo thứ tự các cụm từ sau: đỏ gạch, polyalcohol, aldehyde, xanh lam và sắp xếp theo trình tự thành dãy bốn số (ví dụ: 1234, 4321,…).",
+    "answer": "3241",
+    "unit": "",
+    "solution": "Điền lần lượt: (1) xanh lam, (2) polyalcohol, (3) đỏ gạch, (4) aldehyde.<br>Gắn số theo thứ tự đề hỏi (đỏ gạch – polyalcohol – aldehyde – xanh lam) ⇒ <b>3241</b>."
+  },
+  {
+    "id": "nap35-sa3",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Các chất X, Y, Z (không theo thứ tự) là glycine, lysine, glutamic acid. Đặt hỗn hợp gồm X, Y, Z ở pH = 6 vào trong một điện trường thu được kết quả:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody><tr><td>Sự di chuyển về các điện cực</td><td>Di chuyển về phía cực âm</td><td>Hầu như không di chuyển</td><td>Di chuyển về phía cực dương</td></tr></tbody></table></div>\nHòa tan tinh thể của Z vào nước, thu được dung dịch bão hòa. Dùng dung dịch NaOH 40% để trung hòa dung dịch bão hòa ở trên đến pH = 6,8. Lọc, cô cạn bớt nước thu được dung dịch bão hòa H, để nguội và kết tinh, thu được tinh thể T·H₂O (trong T, phần trăm khối lượng Na là 13,609%). Tính khối lượng tinh thể T·H₂O (theo gam, làm tròn đến hàng đơn vị) kết tinh khi làm nguội 530 gam dung dịch bão hòa H ở 60 °C xuống 25 °C. Biết độ tan trong nước của T ở 60 °C là 112 g/100 g nước; ở 25 °C là 74 g/100 g nước.",
+    "answer": "114",
+    "unit": "gam",
+    "solution": "• Ở pH = 6: Z về cực dương ⇒ Z là glutamic acid ⇒ T là monosodium glutamate C₅H₈NO₄Na (M<sub>T</sub> = 169, %Na = 23/169 = 13,609%); M<sub>T·H₂O</sub> = 187.<br>• Trong 530 g dung dịch bão hòa ở 60 °C (S = 112): m<sub>H₂O</sub> = 530 × 100/212 = 250 g; m<sub>T</sub> = 280 g.<br>• Gọi n<sub>T·H₂O tách ra</sub> = x mol ⇒ ở 25 °C (S = 74): (280 − 169x) / (250 − 18x) = 74/100 ⇒ x ≈ 0,6099 mol.<br>• m<sub>T·H₂O</sub> = 0,6099 × 187 ≈ <b>114 gam</b>."
+  },
+  {
+    "id": "nap35-sa4",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Polymer",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Ngày nay, các nhà khoa học nghiên cứu thành công tổng hợp adipic acid từ glucose theo sơ đồ dưới đây:\nGlucose →(enzyme, H = 80%) HOOC–CH=CH–CH=CH–COOH →(+H₂, xt, H = 75%) Adipic acid\nTrong công nghiệp, adipic acid được dùng để sản xuất poly(hexamethylene adipamide) bằng phản ứng trùng ngưng giữa hexamethylenediamine và adipic acid với hiệu suất đạt 90% (hiệu suất tính theo adipic acid). Poly(hexamethylene adipamide) tạo ra được dùng để sản xuất chỉ nha khoa dùng trong y học. Tính khối lượng glucose (theo kg, làm tròn đến hàng đơn vị) để sản xuất 309 kg chỉ nha khoa (chứa 90% poly(hexamethylene adipamide)).",
+    "answer": "410",
+    "unit": "kg",
+    "solution": "• M<sub>mắt xích nylon-6,6</sub> = 226; M<sub>glucose</sub> = 180; tỉ lệ mol 1 : 1.<br>• m<sub>nylon-6,6</sub> = 309 × 90% = 278,1 kg ⇒ n<sub>mắt xích</sub> = 278,1 / 226 = 1,23053 kmol.<br>• Hiệu suất toàn quá trình: H = 0,80 × 0,75 × 0,90 = 0,54.<br>• m<sub>glucose</sub> = (1,23053 × 180) / 0,54 ≈ <b>410 kg</b>."
+  },
+  {
+    "id": "nap35-sa5",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Đại cương kim loại",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Trong công nghiệp, nhôm (aluminium) được sản xuất từ quặng bauxite bằng phương pháp điện phân nóng chảy. Từ 10 tấn quặng bauxite (chứa 43,5% Al₂O₃ về khối lượng, còn lại là các tạp chất không chứa aluminium) điều chế được bao nhiêu tấn aluminium (làm tròn đến hàng phần trăm)? Biết hiệu suất của toàn bộ quá trình là 94,5%.",
+    "answer": "2,18",
+    "unit": "tấn",
+    "solution": "• m<sub>Al₂O₃</sub> = 10 × 43,5% = 4,35 tấn.<br>• m<sub>Al</sub> = 4,35 × (54 / 102) × 94,5% = 2,1762 ≈ <b>2,18 tấn</b>."
+  },
+  {
+    "id": "nap35-sa6",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Pin điện và điện phân",
+    "source": "Đề 35: Hội Hóa học – Nghệ An – Lần 1 (2024–2025)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử như sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Cặp oxi hóa – khử</th><th>Cu²⁺/Cu</th><th>Zn²⁺/Zn</th><th>Fe²⁺/Fe</th><th>Mg²⁺/Mg</th><th>Fe³⁺/Fe²⁺</th><th>Ag⁺/Ag</th></tr></thead><tbody><tr><td>Thế điện cực chuẩn (V)</td><td>0,340</td><td>−0,762</td><td>−0,440</td><td>−2,356</td><td>0,771</td><td>0,799</td></tr></tbody></table></div>\nTrong số các kim loại gồm Fe, Cu, Mg, Ag và Zn, ở điều kiện chuẩn có bao nhiêu kim loại khi dùng dư có thể khử được ion Fe³⁺ thành nguyên tử Fe?",
+    "answer": "2",
+    "unit": "",
+    "solution": "Để khử được Fe³⁺ về Fe²⁺ rồi tiếp tục khử Fe²⁺ về kim loại Fe, kim loại phải có E°(Mⁿ⁺/M) < E°(Fe²⁺/Fe) = −0,440 V ⇒ gồm <b>2</b> kim loại là <b>Mg</b> (−2,356 V) và <b>Zn</b> (−0,762 V)."
+  }
+]

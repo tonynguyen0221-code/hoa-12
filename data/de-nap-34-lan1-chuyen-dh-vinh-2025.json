@@ -1,0 +1,513 @@
+[
+  {
+    "id": "nap34-q01",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "image": "images/nap34_q01.webp",
+    "stem": "Glycine là một amino acid được cơ thể sử dụng để tạo ra protein và tạo ra các chất quan trọng khác gồm hormone, enzyme,… Cho m gam glycine tác dụng vừa đủ với 200 mL dung dịch NaOH 1 M, thu được dung dịch X. Phổ khối lượng của glycine như hình vẽ. Phát biểu nào sau đây <b>sai</b>?",
+    "options": [
+      "Công thức phân tử của glycine là C₂H₅O₂N.",
+      "Phổ khối lượng của glycine có peak ion phân tử [Gly⁺] có giá trị m/z = 75.",
+      "Giá trị của m là 7,5.",
+      "Glycine có tính lưỡng tính."
+    ],
+    "answer": 2,
+    "solution": "n<sub>NaOH</sub> = 0,2 mol ⇒ n<sub>glycine</sub> = 0,2 mol ⇒ m = 0,2 × 75 = <b>15 gam</b> (không phải 7,5 gam) ⇒ C sai. Chọn <b>C</b>."
+  },
+  {
+    "id": "nap34-q02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Cho bảng độ tan (g/100 g nước) ở 20 °C của một số muối sulfate và nitrate của kim loại nhóm IIA như sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Anion \\ Cation</th><th>Mg²⁺</th><th>Ca²⁺</th><th>Sr²⁺</th><th>Ba²⁺</th></tr></thead><tbody><tr><td>NO₃⁻</td><td>69,5</td><td>152</td><td>69,5</td><td>9,02</td></tr><tr><td>SO₄²⁻</td><td>33,7</td><td>0,20</td><td>0,0132</td><td>0,0028</td></tr></tbody></table></div>\nMột học sinh hòa tan hoàn toàn 150 gam muối X vào 200 gam H₂O ở 20 °C, thu được dung dịch Y. Vậy muối X có thể là",
+    "options": [
+      "Ca(NO₃)₂.",
+      "MgSO₄.",
+      "Ba(NO₃)₂.",
+      "Sr(NO₃)₂."
+    ],
+    "answer": 0,
+    "solution": "150 g muối tan hoàn toàn trong 200 g nước ⇒ độ tan tối thiểu ở 20 °C là 150/2 = 75 g/100 g nước. Trong bảng chỉ có <b>Ca(NO₃)₂</b> (152 g/100 g nước > 75). Chọn <b>A</b>."
+  },
+  {
+    "id": "nap34-q03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Polymer",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Poly(vinyl chloride) được điều chế từ phản ứng trùng hợp chất nào sau đây?",
+    "options": [
+      "CH₂=CHCl.",
+      "CH₃COOCH=CH₂.",
+      "CH₂=CH₂.",
+      "CH₂=CH–CH₃."
+    ],
+    "answer": 0,
+    "solution": "PVC được điều chế bằng phản ứng trùng hợp vinyl chloride: <b>CH₂=CHCl</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "nap34-q04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Chất hữu cơ X được dùng trong sản xuất thuốc chữa bệnh, các chất phòng trừ dịch hại, chất dẫn dụ côn trùng, chất tăng tốc lưu hóa cao su và chất ức chế ăn mòn kim loại. Dung dịch X làm quỳ tím hóa xanh. Kết quả phân tích phổ khối lượng cho thấy phân tử khối của X là 45. Chất X có thể là",
+    "options": [
+      "methylamine.",
+      "methyl formate.",
+      "ethylamine.",
+      "formic acid."
+    ],
+    "answer": 2,
+    "solution": "X làm quỳ tím hóa xanh (amine) và M = 45 ⇒ <b>ethylamine</b> (C₂H₅NH₂, M = 45). Chọn <b>C</b>."
+  },
+  {
+    "id": "nap34-q05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "image": "images/nap34_q05.webp",
+    "stem": "Cho phản ứng: CH₃–CH₂–CH=O + HCN → CH₃–CH₂–CH(OH)–CN với cơ chế hai giai đoạn như hình vẽ. Phát biểu nào sau đây <b>sai</b>?",
+    "options": [
+      "Trong giai đoạn (2), có sự tạo thành liên kết O–H.",
+      "Trong giai đoạn (1), có sự phân cắt liên kết π và hình thành liên kết σ.",
+      "Phản ứng trên là phản ứng cộng nucleophile vào hợp chất carbonyl.",
+      "Thay CH₃CH₂CHO bằng CH₃COCH₃ thì phản ứng trên không xảy ra."
+    ],
+    "answer": 3,
+    "solution": "Acetone (CH₃COCH₃) cũng là hợp chất carbonyl nên vẫn tham gia phản ứng cộng nucleophile với HCN tạo cyanohydrin ⇒ D sai. Chọn <b>D</b>."
+  },
+  {
+    "id": "nap34-q06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Polymer",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Một nhà kho chứa các đồ vật gia dụng làm từ nhựa polypropylene (PP) như hộp bảo quản thực phẩm, chai đựng nước, bình sữa trẻ nhỏ, đồ chơi trẻ em, dụng cụ học tập, ghế nhựa, giá nhựa, tủ, bàn học,… bị bốc cháy, tạo nên khói đám cháy có nhiệt độ rất cao và chứa các khí độc như CO, CO₂,… Cho các phát biểu sau:\n(a) PP là polymer mạch không nhánh, bền trong môi trường acid và môi trường base, khó phân hủy sinh học.\n(b) Trong khi di chuyển ra xa đám cháy, cần cúi thấp người (nhằm tránh khói đám cháy), đồng thời dùng khăn ướt che mũi và miệng (để hạn chế khí độc đi vào cơ thể).\n(c) Nguyên tắc chữa cháy là cách li chất cháy, cách li hoặc làm giảm ảnh hưởng của nhiệt độ, nồng độ oxygen.\n(d) Để dập tắt đám cháy trên ta có thể dùng nước và khí carbon dioxide.\nSố phát biểu đúng là",
+    "options": [
+      "2.",
+      "3.",
+      "1.",
+      "4."
+    ],
+    "answer": 3,
+    "solution": "Cả 4 phát biểu (a), (b), (c), (d) đều <b>đúng</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "nap34-q07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Ethyl butyrate là ester có mùi thơm của dứa. Công thức của ethyl butyrate là",
+    "options": [
+      "C₂H₅COOCH₂CH₂CH₂CH₃.",
+      "CH₃CH=CHCOOCH₂CH₃.",
+      "CH₃CH₂COOCH₂CH₃.",
+      "CH₃CH₂CH₂COOCH₂CH₃."
+    ],
+    "answer": 3,
+    "solution": "Ethyl butyrate tạo bởi butyric acid (CH₃CH₂CH₂COOH) và ethanol ⇒ <b>CH₃CH₂CH₂COOCH₂CH₃</b>. Chọn <b>D</b>."
+  },
+  {
+    "id": "nap34-q08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Đại cương kim loại",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Tiến hành các thí nghiệm sau:\n(a) Điện phân MgCl₂ nóng chảy.\n(b) Nhiệt phân hoàn toàn BaCO₃.\n(c) Cho kim loại K vào dung dịch CuSO₄ dư.\n(d) Dẫn khí CO dư đi qua bột Fe₂O₃ nung nóng.\n(e) Cho dung dịch Fe(NO₃)₂ vào dung dịch AgNO₃ dư.\nSau khi các phản ứng kết thúc, số thí nghiệm thu được kim loại là",
+    "options": [
+      "4.",
+      "5.",
+      "3.",
+      "2."
+    ],
+    "answer": 2,
+    "solution": "Các thí nghiệm thu được kim loại là: <b>(a)</b> thu Mg; <b>(d)</b> thu Fe; <b>(e)</b> Fe²⁺ + Ag⁺ → Fe³⁺ + Ag↓ ⇒ có <b>3</b> thí nghiệm ((b) tạo BaO; (c) K tác dụng nước tạo KOH rồi tạo Cu(OH)₂↓). Chọn <b>C</b>."
+  },
+  {
+    "id": "nap34-q09",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Chất nào sau đây là amine bậc hai?",
+    "options": [
+      "CH₃CH₂N(CH₃)₂.",
+      "CH₃NHCH₃.",
+      "CH₃CH₂NH₂.",
+      "CH₃NH₂."
+    ],
+    "answer": 1,
+    "solution": "<b>CH₃NHCH₃</b> (dimethylamine) có nhóm –NH– liên kết với 2 gốc hydrocarbon nên là amine bậc hai. Chọn <b>B</b>."
+  },
+  {
+    "id": "nap34-q10",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Pin điện và điện phân",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hóa – khử như sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Cặp oxi hóa – khử</th><th>Zn²⁺/Zn</th><th>Fe²⁺/Fe</th><th>Cu²⁺/Cu</th><th>Ag⁺/Ag</th><th>Ni²⁺/Ni</th></tr></thead><tbody><tr><td>Thế điện cực chuẩn (V)</td><td>−0,762</td><td>−0,440</td><td>+0,340</td><td>+0,799</td><td>−0,257</td></tr></tbody></table></div>\nDãy gồm các ion có tính oxi hóa tăng dần từ trái sang phải ở điều kiện chuẩn là",
+    "options": [
+      "Zn²⁺, Fe²⁺, Ni²⁺, Cu²⁺, Ag⁺.",
+      "Ag⁺, Cu²⁺, Ni²⁺, Fe²⁺, Zn²⁺.",
+      "Zn²⁺, Ni²⁺, Fe²⁺, Cu²⁺, Ag⁺.",
+      "Zn²⁺, Fe²⁺, Cu²⁺, Ag⁺, Ni²⁺."
+    ],
+    "answer": 0,
+    "solution": "E° tăng dần: −0,762 < −0,440 < −0,257 < +0,340 < +0,799 ⇒ tính oxi hóa tăng dần: <b>Zn²⁺, Fe²⁺, Ni²⁺, Cu²⁺, Ag⁺</b>. Chọn <b>A</b>."
+  },
+  {
+    "id": "nap34-q11",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Đại cương kim loại",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Phát biểu nào sau đây <b>sai</b>?",
+    "options": [
+      "Kim loại có tính ánh kim là do các electron tự do trong mạng tinh thể kim loại phản xạ hầu hết những tia sáng mà con người nhìn thấy được.",
+      "Kim loại có tính dẻo là nhờ lực hút tĩnh điện giữa các cation kim loại và các electron hóa trị tự do trong mạng tinh thể.",
+      "Tungsten (vonfram) được dùng làm dây tóc bóng đèn vì là kim loại dẫn điện tốt nhất trong số các kim loại.",
+      "Ở nhiệt độ phòng, các đơn chất kim loại ở thể rắn và có cấu tạo tinh thể (trừ thủy ngân)."
+    ],
+    "answer": 2,
+    "solution": "Tungsten (W) dùng làm dây tóc bóng đèn vì có <b>nhiệt độ nóng chảy cao nhất</b> (3410 °C), không phải vì dẫn điện tốt nhất (Ag dẫn điện tốt nhất) ⇒ C sai. Chọn <b>C</b>."
+  },
+  {
+    "id": "nap34-q12",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Phản ứng nào sau đây được gọi là phản ứng xà phòng hóa?",
+    "options": [
+      "H₂NCH₂COOH + NaOH → H₂NCH₂COONa + H₂O.",
+      "CH₃COOC₂H₅ + NaOH →(t°) CH₃COONa + C₂H₅OH.",
+      "CH₃COOH + NaOH → CH₃COONa + H₂O.",
+      "C₁₇H₃₅COONa + HCl → C₁₇H₃₅COOH + NaCl."
+    ],
+    "answer": 1,
+    "solution": "Phản ứng thủy phân ester trong môi trường kiềm (<b>CH₃COOC₂H₅ + NaOH → CH₃COONa + C₂H₅OH</b>) là phản ứng xà phòng hóa. Chọn <b>B</b>."
+  },
+  {
+    "id": "nap34-q13",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Đại cương kim loại",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Kim loại nào sau đây tan trong nước ở điều kiện thường?",
+    "options": [
+      "K.",
+      "Cu.",
+      "Al.",
+      "Fe."
+    ],
+    "answer": 0,
+    "solution": "Kim loại kiềm <b>K</b> phản ứng mạnh và tan trong nước ở điều kiện thường: 2K + 2H₂O → 2KOH + H₂↑. Chọn <b>A</b>."
+  },
+  {
+    "id": "nap34-q14",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Đại cương kim loại",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Một trong các phương pháp bảo vệ chống ăn mòn kim loại được sử dụng rộng rãi là phương pháp điện hóa. Trong phương pháp này, người ta nối hoặc cho kim loại cần bảo vệ tiếp xúc với kim loại hoạt động hóa học mạnh hơn (kim loại hi sinh). Phát biểu nào sau đây <b>sai</b>?",
+    "options": [
+      "Để bảo vệ vỏ tàu bằng thép, người ta gắn các lá kẽm vào phía ngoài vỏ tàu ở phần chìm trong nước biển.",
+      "Các electron chuyển từ kim loại hi sinh tới kim loại cần bảo vệ.",
+      "Sắt bị gỉ nhanh hơn khi tiếp xúc với đồng trong không khí ẩm.",
+      "Kim loại hi sinh luôn có thế điện cực chuẩn cao hơn kim loại cần bảo vệ."
+    ],
+    "answer": 3,
+    "solution": "Kim loại hi sinh hoạt động mạnh hơn (tính khử mạnh hơn) nên có thế điện cực chuẩn <b>nhỏ hơn</b> (âm hơn) kim loại cần bảo vệ ⇒ D sai. Chọn <b>D</b>."
+  },
+  {
+    "id": "nap34-q15",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "image": "images/nap34_q15.webp",
+    "stem": "Tyrosine là một trong những loại amino acid cần thiết và có thể bổ sung cho cơ thể thông qua các thực phẩm ăn uống hằng ngày. Với mỗi môi trường có giá trị pH bằng 0,10; 5,65; 9,59 và 12,90, coi tyrosine chỉ tồn tại ở dạng cho ở bảng trong hình vẽ. Trong quá trình điện di, ion sẽ chuyển về phía điện cực trái dấu với ion.\nCho các nhận định sau về quá trình điện di của tyrosine:\n(a) Với môi trường pH = 0,10 thì dạng (I) di chuyển về phía cực âm.\n(b) Với môi trường pH = 5,65 thì dạng (II) hầu như không di chuyển về phía các điện cực.\n(c) Với môi trường pH = 9,59 thì dạng (III) di chuyển về phía cực dương.\n(d) Với môi trường pH = 12,90 thì dạng (IV) di chuyển về phía cực âm.\nCác nhận định đúng là",
+    "options": [
+      "(b), (c), (d).",
+      "(a), (b), (c).",
+      "(a), (c), (d).",
+      "(a), (b), (d)."
+    ],
+    "answer": 1,
+    "solution": "Dạng (I) mang điện +1 → về cực âm (a đúng); Dạng (II) lưỡng cực trung hòa → đứng yên (b đúng); Dạng (III) mang điện −1 → về cực dương (c đúng); Dạng (IV) mang điện −2 → về cực dương (d sai). Chọn <b>B</b>."
+  },
+  {
+    "id": "nap34-q16",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Trên bao bì một loại phân bón NPK của công ty phân bón Việt Nhật có ghi độ dinh dưỡng là 16 – 16 – 8. Khối lượng phosphorus có trong 355 kg phân bón NPK này là",
+    "options": [
+      "28,4 kg.",
+      "24,8 kg.",
+      "56,8 kg.",
+      "12,4 kg."
+    ],
+    "answer": 1,
+    "solution": "m<sub>P₂O₅</sub> = 355 × 16% = 56,8 kg ⇒ m<sub>P</sub> = 56,8 × (62/142) = <b>24,8 kg</b>. Chọn <b>B</b>."
+  },
+  {
+    "id": "nap34-q17",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Chất nào sau đây gọi là xút ăn da?",
+    "options": [
+      "Na₂CO₃.",
+      "NaNO₃.",
+      "NaOH.",
+      "NaHCO₃."
+    ],
+    "answer": 2,
+    "solution": "<b>NaOH</b> (sodium hydroxide) còn gọi là xút ăn da. Chọn <b>C</b>."
+  },
+  {
+    "id": "nap34-q18",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Carbohydrate",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Chất nào sau đây thuộc loại disaccharide?",
+    "options": [
+      "Maltose.",
+      "Cellulose.",
+      "Fructose.",
+      "Glucose."
+    ],
+    "answer": 0,
+    "solution": "<b>Maltose</b> (C₁₂H₂₂O₁₁) thuộc loại disaccharide. Chọn <b>A</b>."
+  },
+  {
+    "id": "nap34-tf1",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Pin điện và điện phân",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Để mạ đồng cho một tấm huy chương bằng sắt với độ dày và diện tích lớp mạ lần lượt là 0,1 mm và 88,5 cm², người ta tiến hành điện phân dung dịch CuSO₄ (điện cực âm là tấm huy chương và điện cực dương là lá đồng (copper) thô, hiệu suất điện phân 100%) với cường độ dòng điện 2 A không đổi. Khi kết thúc điện phân (quá trình mạ hoàn thành) thì hết t giây.\nCho biết:\n– Khối lượng riêng của kim loại Cu là 8,96 g/cm³ và giả thiết toàn bộ lượng kim loại Cu sinh ra đều bám hết vào tấm huy chương, nước không bị điện phân ở cả hai điện cực.\n– Điện lượng: q = I·t = nₑ·F (F = 96 500 C/mol).",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Lá đồng thô đóng vai trò là cathode và tại điện cực này xảy ra quá trình oxi hóa kim loại Cu.",
+        "answer": false
+      },
+      {
+        "label": "b",
+        "text": "Giá trị của t là 23 912.",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Lượng CuSO₄ trong dung dịch không đổi trong quá trình điện phân.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Tấm huy chương đóng vai trò là anode và tại điện cực này xảy ra quá trình khử ion Cu²⁺.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a. Sai:</b> Lá đồng thô là <b>anode</b> (cực dương), xảy ra sự oxi hóa Cu → Cu²⁺ + 2e.<br>• <b>b. Sai:</b> V<sub>Cu</sub> = 0,01 × 88,5 = 0,885 cm³ ⇒ m<sub>Cu</sub> = 8,96 × 0,885 = 7,9296 g ⇒ n<sub>Cu</sub> = 0,1239 mol ⇒ nₑ = 0,2478 mol ⇒ t = (0,2478 × 96 500)/2 ≈ <b>11 956 giây</b>.<br>• <b>c. Đúng:</b> Anode tan bổ sung Cu²⁺ đúng bằng lượng Cu²⁺ bị khử ở cathode.<br>• <b>d. Sai:</b> Tấm huy chương là <b>cathode</b> (cực âm)."
+  },
+  {
+    "id": "nap34-tf2",
+    "type": "tf",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Tiến hành thí nghiệm phản ứng màu biuret theo các bước sau:\n– Bước 1: Cho vào ống nghiệm khoảng 1 mL dung dịch NaOH 30%, thêm vài giọt dung dịch CuSO₄ 2%, lắc đều.\n– Bước 2: Thêm tiếp vào ống nghiệm khoảng 3 mL dung dịch protein (lòng trắng trứng), lắc đều hỗn hợp, rồi đặt lên giá ống nghiệm khoảng 2–3 phút.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Sau bước 1, trong ống nghiệm xuất hiện kết tủa màu xanh.",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "Sau bước 2, kết tủa trong ống nghiệm bị hòa tan và tạo thành dung dịch có màu vàng.",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Thí nghiệm này còn được dùng để nhận biết dung dịch protein.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Kết quả thí nghiệm chứng tỏ phân tử protein có nhiều liên kết peptide.",
+        "answer": true
+      }
+    ],
+    "solution": "• <b>a. Đúng:</b> Tạo kết tủa Cu(OH)₂ màu xanh lam.<br>• <b>b. Sai:</b> Phản ứng màu biuret tạo dung dịch phức màu <b>tím</b>, không phải màu vàng.<br>• <b>c, d. Đúng.</b>"
+  },
+  {
+    "id": "nap34-tf3",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Pin điện và điện phân",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "image": "images/nap34_tf3.webp",
+    "stem": "Một pin Galvani được thiết lập ở điều kiện chuẩn theo sơ đồ như hình vẽ. Cho biết:\n– Thế điện cực chuẩn: E°(Zn²⁺/Zn) = −0,762 V; E°(Ag⁺/Ag) = +0,799 V.\n– Điện lượng mà pin đã cung cấp: q = nₑ·F.\n– Điện năng cực đại (công cực đại) mà pin đã cung cấp cho bóng đèn ở điều kiện chuẩn: A<sub>max</sub> = q·E°<sub>pin</sub> = P·t.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Ở cathode xảy ra quá trình oxi hóa ion Ag⁺.",
+        "answer": false
+      },
+      {
+        "label": "b",
+        "text": "Coi toàn bộ điện năng cực đại (công cực đại) do pin sinh ra khi tiêu thụ hết 65 gam Zn ở điều kiện chuẩn dùng để thắp sáng một bóng đèn với công suất 20 W thì thời gian bóng đèn được thắp sáng liên tục là 75 531 giây.",
+        "answer": false
+      },
+      {
+        "label": "c",
+        "text": "Khối lượng Zn cần sử dụng trong pin để pin cung cấp một điện lượng bằng 17 370 mAh là 21,06 gam (giả thiết hiệu suất các quá trình đều bằng 100%).",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Sức điện động chuẩn của pin là 0,037 V.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a. Sai:</b> Tại cathode xảy ra quá trình <b>khử</b> Ag⁺ + e → Ag.<br>• <b>b. Sai:</b> E°<sub>pin</sub> = 0,799 − (−0,762) = 1,561 V. Với 65 g Zn (1 mol ⇒ nₑ = 2 mol): t = (2 × 96 500 × 1,561)/20 ≈ <b>15 064 giây</b>.<br>• <b>c. Đúng:</b> q = 17,37 × 3600 = 62 532 C ⇒ nₑ = 62 532/96 500 = 0,648 mol ⇒ n<sub>Zn</sub> = 0,324 mol ⇒ m<sub>Zn</sub> = 0,324 × 65 = <b>21,06 gam</b>.<br>• <b>d. Sai:</b> E°<sub>pin</sub> = <b>1,561 V</b>."
+  },
+  {
+    "id": "nap34-tf4",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "image": "images/nap34_tf4.webp",
+    "stem": "Ethyl benzoate là hợp chất chính tạo mùi thơm của quả anh đào (cherry). Một học sinh tiến hành tổng hợp ethyl benzoate từ benzoic acid và ethyl alcohol theo phương trình hóa học trong hình vẽ. Sau thí nghiệm, tiến hành phân tách sản phẩm và ghi phổ hồng ngoại của ethyl benzoate, benzoic acid và ethyl alcohol. Cho biết số sóng hấp thụ đặc trưng của một số liên kết trên phổ hồng ngoại như sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Liên kết</th><th>O–H (alcohol)</th><th>O–H (carboxylic acid)</th><th>C=O (ester, carboxylic acid)</th></tr></thead><tbody><tr><td>Số sóng (cm⁻¹)</td><td>3650 – 3200</td><td>3300 – 2500</td><td>1780 – 1650</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Phổ hồng ngoại có số sóng hấp thụ đặc trưng ở 3391 cm⁻¹ là phổ của ethyl alcohol.",
+        "answer": true
+      },
+      {
+        "label": "b",
+        "text": "Phổ hồng ngoại có số sóng hấp thụ đặc trưng ở 1726 cm⁻¹ mà không có số sóng hấp thụ đặc trưng của liên kết O–H là của ethyl benzoate.",
+        "answer": true
+      },
+      {
+        "label": "c",
+        "text": "Dựa vào phổ hồng ngoại phân biệt được benzoic acid, ethyl alcohol và ethyl benzoate.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Phản ứng ester hóa ở trên có sự tách nguyên tử H từ phân tử benzoic acid và nhóm OH từ phân tử ethyl alcohol.",
+        "answer": false
+      }
+    ],
+    "solution": "• <b>a, b, c. Đúng</b> (3391 cm⁻¹ thuộc vùng O–H alcohol; 1726 cm⁻¹ không có O–H là ester; benzoic acid có cả O–H acid và C=O).<br>• <b>d. Sai:</b> Phản ứng ester hóa tách nhóm <b>–OH từ carboxylic acid</b> và <b>H từ alcohol</b>."
+  },
+  {
+    "id": "nap34-sa1",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Hợp chất chứa nitrogen",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Có tổng số bao nhiêu đồng phân amine ứng với công thức phân tử C₃H₉N?",
+    "answer": "4",
+    "unit": "",
+    "solution": "C₃H₉N có <b>4</b> đồng phân amine: CH₃CH₂CH₂NH₂, (CH₃)₂CHNH₂, CH₃CH₂NHCH₃, (CH₃)₃N."
+  },
+  {
+    "id": "nap34-sa2",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Carbohydrate",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Cho sơ đồ điều chế ethanol bằng phương pháp lên men tinh bột như sau:\nTinh bột →(1, +H₂O, enzyme) Glucose →(2, enzyme) Ethanol\nLên men 121,5 kg sắn khô (chứa 36% khối lượng là tinh bột, còn lại là các chất không có khả năng lên men thành ethanol) với hiệu suất mỗi quá trình (1) và (2) lần lượt là 90% và 80%. Dùng toàn bộ lượng ethanol sinh ra để pha chế xăng E5 (có chứa 5% thể tích ethanol). Biết khối lượng riêng của ethanol nguyên chất là 0,8 g/mL. Tính thể tích xăng E5 thu được sau pha trộn (theo lít, làm tròn đến hàng đơn vị).",
+    "answer": "447",
+    "unit": "lít",
+    "solution": "• m<sub>tinh bột</sub> = 121,5 × 36% = 43,74 kg ⇒ n<sub>C₆H₁₀O₅</sub> = 43,74/162 = 0,27 kmol.<br>• n<sub>C₂H₅OH</sub> = 0,27 × 2 × 0,9 × 0,8 = 0,3888 kmol ⇒ m<sub>C₂H₅OH</sub> = 17,8848 kg ⇒ V<sub>C₂H₅OH</sub> = 17,8848/0,8 = 22,356 lít.<br>• V<sub>E5</sub> = 22,356 / 0,05 = 447,12 ≈ <b>447 lít</b>."
+  },
+  {
+    "id": "nap34-sa3",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Pin điện và điện phân",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Trong công nghiệp, aluminium được sản xuất bằng phương pháp điện phân aluminium oxide nóng chảy với hai điện cực bằng than chì, hiệu suất điện phân 100%. Quá trình điện phân được tiến hành với dòng điện có hiệu điện thế 5 V không đổi.\nCho biết: 1 kWh = 3,6·10⁶ J; điện lượng q = nₑ·F (F = 96 500 C/mol); điện năng tiêu thụ A<sub>tiêu thụ</sub> = q·U.\nTính điện năng tiêu thụ để sản xuất được 27 kg aluminium (theo kWh, làm tròn đến hàng đơn vị).",
+    "answer": "402",
+    "unit": "kWh",
+    "solution": "• n<sub>Al</sub> = 27 000 / 27 = 1000 mol ⇒ nₑ = 3000 mol.<br>• A = nₑ·F·U = 3000 × 96 500 × 5 = 1,4475·10⁹ J = 1,4475·10⁹ / (3,6·10⁶) ≈ <b>402 kWh</b>."
+  },
+  {
+    "id": "nap34-sa4",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Calcium oxide (CaO) còn được gọi là vôi sống, phần lớn được dùng làm vật liệu xây dựng. Có thể sản xuất vôi sống bằng cách nung đá vôi (CaCO₃) trong lò nung theo phương trình hóa học (1):\nCaCO₃(s) → CaO(s) + CO₂(g)   (1)\nPhản ứng (1) là phản ứng thu nhiệt. Lượng nhiệt này được cung cấp từ quá trình đốt cháy hoàn toàn carbon trong lò nung theo phương trình hóa học (2):\nC(graphite) + O₂(g) → CO₂(g)   (2)\nXét các phản ứng ở điều kiện chuẩn, hiệu suất chuyển hóa calcium carbonate thành calcium oxide là 100%. Tính khối lượng calcium oxide sản xuất được (theo tấn, làm tròn đến hàng đơn vị) trong các quá trình trên khi đốt cháy hoàn toàn 14,4 tấn carbon (graphite). Biết có 85% nhiệt lượng tỏa ra từ phản ứng (2) được cung cấp cho phản ứng (1) và các giá trị nhiệt tạo thành chuẩn được cho trong bảng sau:\n<div class=\"table-wrap\"><table class=\"data-table\"><thead><tr><th>Chất</th><th>CaCO₃(s)</th><th>CO₂(g)</th><th>CaO(s)</th><th>C(graphite)</th></tr></thead><tbody><tr><td>ΔfH°₂₉₈ (kJ·mol⁻¹)</td><td>−1206,9</td><td>−393,5</td><td>−635,1</td><td>0,0</td></tr></tbody></table></div>",
+    "answer": "126",
+    "unit": "tấn",
+    "solution": "• ΔrH°(1) = (−635,1) + (−393,5) − (−1206,9) = +178,3 kJ/mol; ΔrH°(2) = −393,5 kJ/mol.<br>• n<sub>C</sub> = 14,4/12 = 1,2 Mmol ⇒ Q<sub>cung cấp</sub> = 1,2·10⁶ × 393,5 × 0,85 = 4,0137·10⁸ kJ.<br>• n<sub>CaO</sub> = 4,0137·10⁸ / 178,3 ≈ 2,2511·10⁶ mol ⇒ m<sub>CaO</sub> = 2,2511·10⁶ × 56 g ≈ <b>126 tấn</b>."
+  },
+  {
+    "id": "nap34-sa5",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Tổng hợp vô cơ",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Sodium carbonate (Na₂CO₃) là chất thường dùng để làm mềm nước cứng theo phương pháp kết tủa. Độ cứng của nước có thể được tính theo số mg CaCO₃ trong 1 lít nước, trong đó độ cứng không vượt quá 60 mg·L⁻¹ là nước mềm. Để xử lí một mẫu nước cứng vĩnh cửu có độ cứng a (mg CaCO₃/L) người ta cho 1 lít dung dịch Na₂CO₃ 0,020 M vào 19 lít mẫu nước cứng, lắc đều, thu được kết tủa CaCO₃ và nước mềm Y. Nồng độ Ca²⁺ và CO₃²⁻ có trong nước mềm Y lần lượt là 5,00·10⁻⁴ M và 8,93·10⁻⁶ M. Giả thiết rằng mẫu nước cứng chứa Ca²⁺ và các ion khác không tham gia phản ứng, ion CO₃²⁻ và ion Ca²⁺ không bị thủy phân trong nước. Tính giá trị của a (làm tròn đến hàng đơn vị).",
+    "answer": "157",
+    "unit": "mg/L",
+    "solution": "• Tổng thể tích sau trộn V = 20 L; n<sub>Na₂CO₃</sub> = 0,020 mol.<br>• Trong Y: n<sub>CO₃²⁻ dư</sub> = 8,93·10⁻⁶ × 20 = 1,786·10⁻⁴ mol ⇒ n<sub>Ca²⁺ kết tủa</sub> = 0,020 − 1,786·10⁻⁴ = 0,0198214 mol.<br>• n<sub>Ca²⁺ còn trong Y</sub> = 5,00·10⁻⁴ × 20 = 0,010 mol ⇒ tổng n<sub>Ca²⁺ ban đầu</sub> = 0,0298214 mol.<br>• m<sub>CaCO₃ tương đương</sub> = 0,0298214 × 100 × 1000 = 2982,14 mg trong 19 L ⇒ a = 2982,14 / 19 ≈ <b>157 mg/L</b>."
+  },
+  {
+    "id": "nap34-sa6",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Ester – Lipid",
+    "source": "Đề 34: THPT Chuyên Đại học Vinh – Lần 1 (2024–2025)",
+    "stem": "Xà phòng là hỗn hợp muối sodium hoặc potassium của các acid béo và các chất phụ gia. Hỗn hợp X gồm tristearin, tripalmitin, stearic acid và palmitic acid (tỉ lệ mol n<sub>tristearin</sub> : n<sub>tripalmitin</sub> = 1 : 1 và n<sub>palmitic acid</sub> : n<sub>stearic acid</sub> = 2 : 1). Để sản xuất b bánh xà phòng (mỗi bánh đều nặng 75 gam và chứa 75% muối của các acid béo theo khối lượng), người ta cho 863,92 gam hỗn hợp X tác dụng vừa đủ với 306 gam dung dịch NaOH 40%, đun nóng. Biết hiệu suất toàn bộ quá trình sản xuất xà phòng là 100%. Tính giá trị của b (làm tròn đến hàng đơn vị).",
+    "answer": "16",
+    "unit": "bánh",
+    "solution": "• n<sub>NaOH</sub> = (306 × 40%)/40 = 3,06 mol.<br>• Đặt n<sub>tristearin</sub> = n<sub>tripalmitin</sub> = x; n<sub>stearic acid</sub> = y; n<sub>palmitic acid</sub> = 2y.<br>• Hệ: 6x + 3y = 3,06 và (890 + 806)x + (284 + 512)y = 863,92 ⇒ x = 0,5 mol; y = 0,02 mol.<br>• Bảo toàn khối lượng: m<sub>muối</sub> = 863,92 + 122,4 − 92×1,0 − 18×0,06 = 893,24 g.<br>• Số bánh xà phòng: b = 893,24 / (75 × 75%) = 15,88 ≈ <b>16 bánh</b>."
+  }
+]
