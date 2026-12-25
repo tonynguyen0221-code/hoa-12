@@ -95,38 +95,40 @@
   }
 
   function saveCurrentZones() {
-    if (currentQuestionKey === null) return;
     const card = getCard();
     if (!card) return;
     const zones = card.querySelectorAll('.hl-zone[data-hl-zone]');
-    const map = {};
-    let hasAny = false;
+    const grouped = Object.create(null);
+    const seenKeys = new Set();
     zones.forEach(z => {
+      const qk = z.dataset.hlQ !== undefined ? String(z.dataset.hlQ) : (currentQuestionKey !== null ? String(currentQuestionKey) : null);
+      if (qk === null) return;
+      seenKeys.add(qk);
       if (z.querySelector('mark.hl-mark')) {
-        map[z.dataset.hlZone] = z.innerHTML;
-        hasAny = true;
+        if (!grouped[qk]) grouped[qk] = {};
+        grouped[qk][z.dataset.hlZone] = z.innerHTML;
       }
     });
-    if (hasAny) {
-      savedByQuestion[currentQuestionKey] = map;
-    } else {
-      delete savedByQuestion[currentQuestionKey];
-    }
+    seenKeys.forEach(qk => {
+      if (grouped[qk]) savedByQuestion[qk] = grouped[qk];
+      else delete savedByQuestion[qk];
+    });
     updateToolbarUI();
   }
 
   function restoreForQuestion(cardEl, qKey) {
-    currentQuestionKey = String(qKey);
+    currentQuestionKey = qKey !== undefined && qKey !== null ? String(qKey) : null;
     hideFloatingBar();
     const card = cardEl || getCard();
     if (!card) return;
-    const saved = savedByQuestion[currentQuestionKey];
-    if (saved) {
-      card.querySelectorAll('.hl-zone[data-hl-zone]').forEach(z => {
-        const key = z.dataset.hlZone;
-        if (saved[key]) z.innerHTML = saved[key];
-      });
-    }
+    card.querySelectorAll('.hl-zone[data-hl-zone]').forEach(z => {
+      const qk = z.dataset.hlQ !== undefined ? String(z.dataset.hlQ) : currentQuestionKey;
+      if (qk === null) return;
+      const saved = savedByQuestion[qk];
+      if (saved && saved[z.dataset.hlZone]) {
+        z.innerHTML = saved[z.dataset.hlZone];
+      }
+    });
     updateToolbarUI();
   }
 
@@ -412,7 +414,7 @@
   }
 
   global.Hoa12Highlighter = {
-    version: '1.0.0',
+    version: '1.1.0',
     init,
     isEnabled: () => enabled,
     setEnabled,

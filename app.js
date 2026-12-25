@@ -13,6 +13,7 @@
       examHistory: [],   // [{ date, presetLabel, score, maxScore, scale10, p1, p2, p3, durationSec }]
       trapMode: false,
       activeTab: 'chapters',
+      examViewMode: (function(){ try { return localStorage.getItem('hoa12_exam_view_mode') || 'single'; } catch(_){ return 'single'; } })(),
       notebookView: 'wrong',
       examPreset: 'standard',
       exam: null
@@ -765,12 +766,69 @@
     }
 
     // =========================================================================
+
+    // =========================================================================
+    // CANONICAL CHAPTER NORMALIZER (148 raw labels -> 16 clean GDPT 2018 topics)
+    // =========================================================================
+    const CANONICAL_CHAPTER_ORDER = [
+      'Chương 1: Ester – Lipid',
+      'Chương 2: Carbohydrate',
+      'Chương 3: Hợp chất chứa nitrogen',
+      'Chương 4: Polymer',
+      'Chương 5: Pin điện và điện phân',
+      'Chương 6: Đại cương về kim loại',
+      'Chương 7: Nguyên tố nhóm IA và IIA',
+      'Chương 8: Kim loại chuyển tiếp & Phức chất',
+      'Cân bằng hóa học & pH',
+      'Nitrogen – Sulfur – Halogen',
+      'Đại cương hữu cơ & Hydrocarbon',
+      'Dẫn xuất halogen – Alcohol – Phenol',
+      'Hợp chất carbonyl – Carboxylic acid',
+      'Năng lượng hóa học & Nhiệt hóa học',
+      'Tổng hợp vô cơ & Thực tiễn',
+      'Tổng hợp hữu cơ & Hóa học chung'
+    ];
+
+    function canonicalChapter(raw) {
+      const s = String(raw || '').trim();
+      const lo = s.toLowerCase();
+      if (lo.includes('ester') || lo.includes('lipid') || lo.includes('biodiesel')) return 'Chương 1: Ester – Lipid';
+      if (lo.includes('carbohydrate')) return 'Chương 2: Carbohydrate';
+      if (lo.includes('hợp chất chứa nitrogen') || lo.includes('amine') || lo.includes('amino acid') || lo.includes('peptide') || lo.includes('protein')) return 'Chương 3: Hợp chất chứa nitrogen';
+      if (lo.includes('polymer')) return 'Chương 4: Polymer';
+      if (lo.includes('pin điện') || lo.includes('điện phân') || lo.includes('mạ điện') || lo.includes('chlorine-kiềm')) return 'Chương 5: Pin điện và điện phân';
+      if (lo.includes('đại cương kim loại') || lo.includes('đại cương về kim loại') || lo.includes('ăn mòn kim loại')) return 'Chương 6: Đại cương về kim loại';
+      if (lo.includes('nhóm ia') || lo.includes('nhóm iia') || lo.includes('ia và iia') || lo.includes('ia & iia') || lo.includes('ia - iia') || lo.includes('ia – iia')) return 'Chương 7: Nguyên tố nhóm IA và IIA';
+      if (lo.includes('chuyển tiếp') || lo.includes('phức chất')) return 'Chương 8: Kim loại chuyển tiếp & Phức chất';
+      if (lo.includes('cân bằng') || lo.includes('tốc độ') || lo.includes('haber') || lo.includes('chuẩn độ acid')) return 'Cân bằng hóa học & pH';
+      if ((lo.includes('nitrogen') || lo.includes('sulfur') || lo.includes('sulfuric') || lo.includes('phân bón') || lo.includes('phân đạm') || lo.includes('halogen') || lo.includes('phi kim') || lo.includes('anammox')) && !lo.includes('dẫn xuất halogen')) return 'Nitrogen – Sulfur – Halogen';
+      if (lo.includes('dẫn xuất halogen') || lo.includes('alcohol') || lo.includes('phenol') || lo.includes('iodoform')) return 'Dẫn xuất halogen – Alcohol – Phenol';
+      if (lo.includes('carbonyl') || lo.includes('carboxylic') || lo.includes('aldehyde')) return 'Hợp chất carbonyl – Carboxylic acid';
+      if (lo.includes('đại cương hữu cơ') || lo.includes('đại cương hóa hữu cơ') || lo.includes('đại cương hóa học hữu cơ') || lo.includes('hydrocarbon') || lo.includes('arene') || lo.includes('cơ chế phản ứng') || lo.includes('phổ hồng ngoại') || lo.includes('tách và tinh chế')) return 'Đại cương hữu cơ & Hydrocarbon';
+      if (lo.includes('nhiệt hóa học') || lo.includes('năng lượng') || lo.includes('cháy nổ') || lo.includes('bình gas') || lo.includes('cấu tạo nguyên tử') || lo.includes('bảng tuần hoàn') || lo.includes('liên kết') || lo.includes('phản ứng oxi hóa') || lo.includes('cấu tạo & dung dịch') || lo.includes('đại cương hóa học') || lo.includes('phổ ms')) return 'Năng lượng hóa học & Nhiệt hóa học';
+      if (lo.includes('vô cơ') || lo.includes('độ tan') || lo.includes('muối ngậm nước') || lo.includes('nhôm') || lo.includes('chuẩn độ oxi hóa') || lo.includes('môi trường') || lo.includes('hấp phụ') || lo.includes('thí nghiệm') || lo.includes('phân tích định lượng')) return 'Tổng hợp vô cơ & Thực tiễn';
+      return 'Tổng hợp hữu cơ & Hóa học chung';
+    }
+
+    function chapterOrderRank(ch) {
+      const idx = CANONICAL_CHAPTER_ORDER.indexOf(ch);
+      return idx === -1 ? 999 : idx;
+    }
+
+    function normalizeQuestionChapters(list) {
+      if (!Array.isArray(list)) return;
+      list.forEach(q => {
+        if (!q.rawChapter) q.rawChapter = q.chapter || '';
+        q.chapter = canonicalChapter(q.rawChapter);
+      });
+    }
+
     // TAB RENDERERS
     // =========================================================================
     function populateChapterDropdown() {
       const sel = document.getElementById('filter-chapter');
       const current = sel.value;
-      const chapters = [...new Set(state.questions.map(q => q.chapter))];
+      const chapters = [...new Set(state.questions.map(q => q.chapter))].sort((a, b) => chapterOrderRank(a) - chapterOrderRank(b));
       sel.innerHTML = `<option value="all">Tất cả chuyên đề</option>` +
         chapters.map(c => `<option value="${escapeHtml(c)}">${c}</option>`).join('');
       if ([...sel.options].some(o => o.value === current)) sel.value = current;
@@ -806,7 +864,7 @@
         if (g !== 'all' && q.grade !== g) return false;
         if (c !== 'all' && q.chapter !== c) return false;
         if (t !== 'all' && q.type !== t) return false;
-        if (kw && !(q.stem + ' ' + q.chapter + ' ' + (q.id || '') + ' ' + (q.source || '') + ' ' + (q.solution || '')).toLowerCase().includes(kw)) return false;
+        if (kw && !(q.stem + ' ' + q.chapter + ' ' + (q.rawChapter || '') + ' ' + (q.id || '') + ' ' + (q.source || '') + ' ' + (q.solution || '')).toLowerCase().includes(kw)) return false;
         return true;
       });
       const el = document.getElementById('chapters-list');
@@ -846,9 +904,10 @@
       const topic = document.getElementById('filter-vdc-topic').value;
       const list = state.questions.filter(q => {
         if (q.category !== 'vdc' && q.level !== 'VDC' && !q.image) return false;
-        if (topic === 'pin') return q.chapter.includes('Pin điện hóa');
-        if (topic === 'dp') return q.chapter.includes('Điện phân');
-        if (topic === 'nhiet') return q.chapter.includes('Nhiệt') || q.chapter.includes('Haber') || q.chapter.includes('Biodiesel') || q.chapter.includes('Amino');
+        const rawCh = (q.rawChapter || q.chapter || '');
+        if (topic === 'pin') return rawCh.includes('Pin điện');
+        if (topic === 'dp') return rawCh.includes('Điện phân') || rawCh.includes('Mạ điện');
+        if (topic === 'nhiet') return rawCh.includes('Nhiệt') || rawCh.includes('Năng lượng') || rawCh.includes('Haber') || rawCh.includes('Biodiesel') || rawCh.includes('Amino');
         return true;
       });
       const el = document.getElementById('vdc-list');
@@ -1536,20 +1595,45 @@
       }, 1000);
     }
 
-    function renderExamQuestion() {
-      const ex = state.exam;
-      if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) {
-        window.Hoa12StrictExam.persistSession();
+    function updateExamViewModeButtons() {
+      const isScroll = state.examViewMode === 'scroll';
+      const bS = document.getElementById('btn-exam-mode-single');
+      const bV = document.getElementById('btn-exam-mode-scroll');
+      const activeCls = 'exam-view-btn px-2.5 py-1 rounded-lg text-[11px] font-bold transition bg-white dark:bg-slate-900 text-blue-600 dark:text-blue-400 shadow-sm';
+      const idleCls = 'exam-view-btn px-2.5 py-1 rounded-lg text-[11px] font-bold transition text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white';
+      if (bS) bS.className = isScroll ? idleCls : activeCls;
+      if (bV) bV.className = isScroll ? activeCls : idleCls;
+      const navRow = document.getElementById('exam-nav-row');
+      if (navRow) navRow.classList.toggle('hidden', isScroll);
+      const clearHlBtn = document.getElementById('btn-hl-clear-q');
+      if (clearHlBtn) {
+        const sp = clearHlBtn.querySelector('span');
+        if (sp) sp.textContent = isScroll ? 'Xóa hết nét tô' : 'Xóa câu này';
       }
-      const item = ex.items[ex.idx];
-      const { q, part, displayOptions } = item;
+    }
+
+    function setExamViewMode(mode) {
+      state.examViewMode = mode === 'scroll' ? 'scroll' : 'single';
+      try { localStorage.setItem('hoa12_exam_view_mode', state.examViewMode); } catch (_) {}
+      updateExamViewModeButtons();
+      if (state.exam) renderExamQuestion();
+    }
+
+    function updateExamStatusAndPalette() {
+      const ex = state.exam;
+      if (!ex) return;
+      const isScroll = state.examViewMode === 'scroll';
+      const item = ex.items[ex.idx] || ex.items[0];
+      const { q, part } = item;
       const timerText = ex.remainingSec !== null ? formatClock(ex.remainingSec) : formatClock(ex.elapsedSec);
-      document.getElementById('exam-section-pill').textContent = `Câu ${ex.idx + 1}/${ex.items.length} • Phần ${part} • Lớp ${q.grade}`;
+      document.getElementById('exam-section-pill').textContent = isScroll
+        ? `Cả đề (${ex.items.length} câu) • Cuộn dọc`
+        : `Câu ${ex.idx + 1}/${ex.items.length} • Phần ${part} • Lớp ${q.grade}`;
       document.getElementById('exam-timer').textContent = timerText;
       const tm = document.getElementById('exam-timer-mobile');
       if (tm) tm.textContent = timerText;
       const pm = document.getElementById('exam-progress-mobile');
-      if (pm) pm.textContent = `Câu ${ex.idx + 1}/${ex.items.length} • Phần ${part}`;
+      if (pm) pm.textContent = isScroll ? `Cả đề (${ex.items.length} câu)` : `Câu ${ex.idx + 1}/${ex.items.length} • Phần ${part}`;
 
       const ansCount = Object.values(ex.answers).filter(x => x !== undefined && x !== '' && (!Array.isArray(x) || x.some(v => v !== null))).length;
       document.getElementById('exam-answered-count').textContent = `${ansCount}/${ex.items.length}`;
@@ -1567,16 +1651,25 @@
         b.addEventListener('click', () => {
           recordExamTime();
           ex.idx = Number(b.dataset.exJump);
-          renderExamQuestion();
-          if (window.innerWidth < 1024) {
-            const c = document.getElementById('exam-question-card');
-            if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          if (state.examViewMode === 'scroll') {
+            updateExamStatusAndPalette();
+            const target = document.getElementById(`exam-q-item-${ex.idx}`);
+            if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          } else {
+            renderExamQuestion();
+            if (window.innerWidth < 1024) {
+              const c = document.getElementById('exam-question-card');
+              if (c) c.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
           }
         });
       });
+    }
 
-      const card = document.getElementById('exam-question-card');
-      const curAns = ex.answers[ex.idx];
+    function buildExamQuestionBlockHtml(ex, qIdx, includeBanner) {
+      const item = ex.items[qIdx];
+      const { q, displayOptions } = item;
+      const curAns = ex.answers[qIdx];
       let inputHtml = '';
       if (q.type === 'mcq') {
         const opts = displayOptions || q.options;
@@ -1584,72 +1677,150 @@
           opts.map(op => {
             const letter = op.trim()[0];
             const sel = curAns === letter;
-            return `<button type="button" data-ex-mcq="${letter}" class="text-left px-4 py-3 rounded-xl border text-sm transition chem break-words overflow-hidden flex items-baseline ${sel ? 'bg-blue-600 text-white border-blue-600 font-semibold' : 'border-slate-200 dark:border-slate-700 hover:border-blue-400'}"><span class="hl-zone flex items-baseline w-full" data-hl-zone="mcq-${letter}">${formatExamOption(op)}</span></button>`;
+            return `<button type="button" data-ex-q="${qIdx}" data-ex-mcq="${letter}" class="text-left px-4 py-3 rounded-xl border text-sm transition chem break-words overflow-hidden flex items-baseline ${sel ? 'bg-blue-600 text-white border-blue-600 font-semibold' : 'border-slate-200 dark:border-slate-700 hover:border-blue-400'}"><span class="hl-zone flex items-baseline w-full" data-hl-q="${qIdx}" data-hl-zone="mcq-${letter}">${formatExamOption(op)}</span></button>`;
           }).join('') + `</div>`;
       } else if (q.type === 'tf') {
         const arr = Array.isArray(curAns) ? curAns : [];
         inputHtml = `<div class="space-y-2.5 mt-4">` +
           q.statements.map((st, sIdx) => `
             <div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <div class="text-sm chem hl-zone" data-hl-zone="tf-${sIdx}"><strong>${st.label})</strong> ${renderChemArrows(st.text)}</div>
+              <div class="text-sm chem hl-zone" data-hl-q="${qIdx}" data-hl-zone="tf-${sIdx}"><strong>${st.label})</strong> ${renderChemArrows(st.text)}</div>
               <div class="flex gap-1.5 shrink-0">
-                <button type="button" data-ex-tf="${sIdx}:true" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${arr[sIdx] === true ? 'bg-emerald-600 text-white border-emerald-600' : 'border-slate-300 dark:border-slate-600'}">Đúng</button>
-                <button type="button" data-ex-tf="${sIdx}:false" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${arr[sIdx] === false ? 'bg-rose-600 text-white border-rose-600' : 'border-slate-300 dark:border-slate-600'}">Sai</button>
+                <button type="button" data-ex-q="${qIdx}" data-ex-tf="${sIdx}:true" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${arr[sIdx] === true ? 'bg-emerald-600 text-white border-emerald-600' : 'border-slate-300 dark:border-slate-600'}">Đúng</button>
+                <button type="button" data-ex-q="${qIdx}" data-ex-tf="${sIdx}:false" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${arr[sIdx] === false ? 'bg-rose-600 text-white border-rose-600' : 'border-slate-300 dark:border-slate-600'}">Sai</button>
               </div>
             </div>`).join('') + `</div>`;
       } else {
         inputHtml = `<div class="mt-4">
-          <input type="text" id="ex-sa-inp" value="${escapeHtml(curAns || '')}" placeholder="Nhập đáp số${q.unit ? ' (' + q.unit + ')' : ''}..." class="w-full sm:w-64 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+          <input type="text" ${state.examViewMode === 'single' ? 'id="ex-sa-inp"' : ''} data-ex-q="${qIdx}" data-ex-sa="1" value="${escapeHtml(curAns || '')}" placeholder="Nhập đáp số${q.unit ? ' (' + q.unit + ')' : ''}..." class="w-full sm:w-64 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
         </div>`;
       }
 
-      card.innerHTML = `
-        ${getExamSectionBanner(ex)}
-        <div class="flex items-start justify-between gap-2 mb-3 flex-wrap">
-          <div class="flex items-center gap-2 flex-wrap">
-            <span class="px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold">Câu ${ex.idx + 1}</span>
-            ${gradeBadge(q.grade)}
-            ${typeBadge(q.type)}
-            <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500">${normLevel(q.level)}</span>
+      const bannerHtml = includeBanner ? getExamSectionBanner({ items: ex.items, idx: qIdx }) : '';
+      return `
+        <div id="exam-q-item-${qIdx}" class="${state.examViewMode === 'scroll' ? 'scroll-mt-32 pb-6 border-b border-slate-200 dark:border-slate-800 last:border-b-0 last:pb-0' : ''}">
+          ${bannerHtml}
+          <div class="flex items-start justify-between gap-2 mb-3 flex-wrap">
+            <div class="flex items-center gap-2 flex-wrap">
+              <span class="px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold">Câu ${qIdx + 1}</span>
+              ${gradeBadge(q.grade)}
+              ${typeBadge(q.type)}
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500">${normLevel(q.level)}</span>
+            </div>
+            <span class="text-xs text-slate-400">${q.chapter}</span>
           </div>
-          <span class="text-xs text-slate-400">${q.chapter}</span>
+          <div class="q-stem hl-zone text-[14px] sm:text-[15.5px] leading-relaxed chem" data-hl-q="${qIdx}" data-hl-zone="stem">${formatExamStem(q.stem, q.traps, false)}</div>
+          ${q.image ? `<div class="exam-fig-wrap"><img src="${q.image}" loading="lazy" decoding="async" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter)}" class="diagram-thumb max-h-72 w-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" alt="Sơ đồ" /><p class="text-[11px] text-slate-400 mt-1 flex items-center gap-1"><i data-lucide="zoom-in" class="w-3 h-3"></i>Nhấn vào hình để phóng to</p></div>` : ''}
+          ${inputHtml}
         </div>
-        <div class="q-stem hl-zone text-[14px] sm:text-[15.5px] leading-relaxed chem" data-hl-zone="stem">${formatExamStem(q.stem, q.traps, false)}</div>
-        ${q.image ? `<div class="exam-fig-wrap"><img src="${q.image}" loading="lazy" decoding="async" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter)}" class="diagram-thumb max-h-72 w-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" alt="Sơ đồ" /><p class="text-[11px] text-slate-400 mt-1 flex items-center gap-1"><i data-lucide="zoom-in" class="w-3 h-3"></i>Nhấn vào hình để phóng to</p></div>` : ''}
-        ${inputHtml}
       `;
+    }
 
-      const z = card.querySelector('[data-zoom-src]');
-      if (z) z.addEventListener('click', () => openLightbox(z.dataset.zoomSrc, z.dataset.zoomCap));
+    function renderExamQuestion() {
+      const ex = state.exam;
+      if (!ex) return;
+      if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) {
+        window.Hoa12StrictExam.persistSession();
+      }
+      updateExamViewModeButtons();
+      updateExamStatusAndPalette();
+
+      const card = document.getElementById('exam-question-card');
+      const isScroll = state.examViewMode === 'scroll';
+
+      if (isScroll) {
+        let lastPart = null;
+        const blocks = ex.items.map((it, i) => {
+          const showBanner = it.part !== lastPart;
+          lastPart = it.part;
+          return buildExamQuestionBlockHtml(ex, i, showBanner);
+        }).join('');
+        card.innerHTML = `<div class="space-y-6">${blocks}</div>
+          <div class="mt-6 pt-5 border-t border-slate-200 dark:border-slate-800 flex justify-center">
+            <button type="button" id="btn-submit-exam-bottom" class="w-full sm:w-auto px-8 min-h-[46px] py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition inline-flex items-center justify-center gap-2">
+              <i data-lucide="send" class="w-4 h-4"></i>Nộp bài &amp; Chấm điểm
+            </button>
+          </div>`;
+        card.querySelector('#btn-submit-exam-bottom')?.addEventListener('click', () => {
+          document.getElementById('btn-submit-exam')?.click();
+        });
+      } else {
+        card.innerHTML = buildExamQuestionBlockHtml(ex, ex.idx, true);
+      }
+
+      card.querySelectorAll('[data-zoom-src]').forEach(z => {
+        z.addEventListener('click', () => openLightbox(z.dataset.zoomSrc, z.dataset.zoomCap));
+      });
 
       if (window.Hoa12Highlighter) window.Hoa12Highlighter.restoreForQuestion(card, ex.idx);
+
       card.querySelectorAll('[data-ex-mcq]').forEach(b => {
         b.addEventListener('click', () => {
           if (window.Hoa12Highlighter && window.Hoa12Highlighter.consumeRecentDrag()) return;
           const sel = window.getSelection ? window.getSelection() : null;
           if (window.Hoa12Highlighter && window.Hoa12Highlighter.isEnabled() && sel && !sel.isCollapsed) return;
-          ex.answers[ex.idx] = b.dataset.exMcq;
-          renderExamQuestion();
+          const qIdx = Number(b.dataset.exQ);
+          ex.idx = qIdx;
+          ex.answers[qIdx] = b.dataset.exMcq;
+          if (state.examViewMode === 'scroll') {
+            const container = document.getElementById(`exam-q-item-${qIdx}`);
+            if (container) {
+              container.querySelectorAll('[data-ex-mcq]').forEach(btn => {
+                const on = btn.dataset.exMcq === ex.answers[qIdx];
+                btn.classList.toggle('bg-blue-600', on);
+                btn.classList.toggle('text-white', on);
+                btn.classList.toggle('border-blue-600', on);
+                btn.classList.toggle('font-semibold', on);
+                btn.classList.toggle('border-slate-200', !on);
+                btn.classList.toggle('dark:border-slate-700', !on);
+              });
+            }
+            updateExamStatusAndPalette();
+            if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) window.Hoa12StrictExam.persistSession();
+          } else {
+            renderExamQuestion();
+          }
         });
       });
+
       card.querySelectorAll('[data-ex-tf]').forEach(b => {
         b.addEventListener('click', () => {
-          const [sIdx, v] = b.dataset.exTf.split(':');
-          if (!Array.isArray(ex.answers[ex.idx])) ex.answers[ex.idx] = [null, null, null, null];
-          ex.answers[ex.idx][Number(sIdx)] = (v === 'true');
-          renderExamQuestion();
+          const qIdx = Number(b.dataset.exQ);
+          const [sIdxStr, v] = b.dataset.exTf.split(':');
+          const sIdx = Number(sIdxStr);
+          ex.idx = qIdx;
+          if (!Array.isArray(ex.answers[qIdx])) ex.answers[qIdx] = [null, null, null, null];
+          ex.answers[qIdx][sIdx] = (v === 'true');
+          if (state.examViewMode === 'scroll') {
+            const container = document.getElementById(`exam-q-item-${qIdx}`);
+            if (container) {
+              const btnTrue = container.querySelector(`[data-ex-tf="${sIdx}:true"]`);
+              const btnFalse = container.querySelector(`[data-ex-tf="${sIdx}:false"]`);
+              const cur = ex.answers[qIdx][sIdx];
+              if (btnTrue) {
+                btnTrue.className = `px-3 py-1.5 rounded-lg text-xs font-bold border ${cur === true ? 'bg-emerald-600 text-white border-emerald-600' : 'border-slate-300 dark:border-slate-600'}`;
+              }
+              if (btnFalse) {
+                btnFalse.className = `px-3 py-1.5 rounded-lg text-xs font-bold border ${cur === false ? 'bg-rose-600 text-white border-rose-600' : 'border-slate-300 dark:border-slate-600'}`;
+              }
+            }
+            updateExamStatusAndPalette();
+            if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) window.Hoa12StrictExam.persistSession();
+          } else {
+            renderExamQuestion();
+          }
         });
       });
-      const saInp = document.getElementById('ex-sa-inp');
-      if (saInp) {
+
+      card.querySelectorAll('[data-ex-sa]').forEach(saInp => {
         saInp.addEventListener('input', () => {
-          ex.answers[ex.idx] = saInp.value;
-          const cnt = Object.values(ex.answers).filter(x => x !== undefined && x !== '' && (!Array.isArray(x) || x.some(v => v !== null))).length;
-          document.getElementById('exam-answered-count').textContent = `${cnt}/${ex.items.length}`;
-          const am2 = document.getElementById('exam-answered-mobile');
-          if (am2) am2.textContent = `Đã làm ${cnt}/${ex.items.length}`;
+          const qIdx = Number(saInp.dataset.exQ);
+          ex.idx = qIdx;
+          ex.answers[qIdx] = saInp.value;
+          updateExamStatusAndPalette();
         });
-      }
+      });
+
       card.querySelectorAll('table').forEach(tbl => {
         if (!tbl.closest('.table-wrap')) {
           const wrap = document.createElement('div');
@@ -1934,7 +2105,7 @@
         stats[ch].total += 1;
         if (isVdc(q)) stats[ch].vdc += 1;
       });
-      const chapters = Object.keys(stats).sort((a, b) => a.localeCompare(b, 'vi'));
+      const chapters = Object.keys(stats).sort((a, b) => chapterOrderRank(a) - chapterOrderRank(b));
       wrap.innerHTML = chapters.map(ch => {
         const s = stats[ch];
         const vdcTag = s.vdc > 0 ? ` <span class="text-[10px] text-amber-600 dark:text-amber-400">• ${s.vdc} VDC</span>` : '';
@@ -2175,6 +2346,7 @@
       try {
         const qs = await window.DataManager.loadBank(bankMeta);
         if (!qs || !qs.length) { toast('Bộ đề này chưa có câu hỏi.'); return; }
+        normalizeQuestionChapters(qs);
         const doShuffle = document.getElementById('opt-shuffle-choices')?.checked !== false;
         const p1 = qs.filter(q => q.type === 'mcq');
         const p2 = qs.filter(q => q.type === 'tf');
@@ -2607,6 +2779,7 @@
         DEFAULT_QUESTIONS = res.questions;
         const existingIds = new Set(DEFAULT_QUESTIONS.map(q => q.id));
         state.questions = [...DEFAULT_QUESTIONS];
+        normalizeQuestionChapters(state.questions);
         if (Array.isArray(state._pendingCustomQuestions)) {
           state._pendingCustomQuestions.forEach(q => {
             if (!existingIds.has(q.id)) state.questions.push(q);
@@ -2652,6 +2825,9 @@
       if (window.Hoa12Highlighter) {
         window.Hoa12Highlighter.init();
       }
+      document.getElementById('btn-exam-mode-single')?.addEventListener('click', () => setExamViewMode('single'));
+      document.getElementById('btn-exam-mode-scroll')?.addEventListener('click', () => setExamViewMode('scroll'));
+      updateExamViewModeButtons();
       if (window.Hoa12StrictExam) {
         window.Hoa12StrictExam.initToggleUI();
         window.Hoa12StrictExam.checkAbandonedSession(state.questions, (examObj, reason) => {

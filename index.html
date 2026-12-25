@@ -22,7 +22,7 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=2.98" />
+  <link rel="stylesheet" href="styles.css?v=2.99" />
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
   <!-- Header -->
@@ -586,10 +586,17 @@
                 <span>Xóa câu này</span>
               </button>
             </div>
-            <span class="hidden md:inline text-[11px] text-slate-400">Bôi đen chữ để tô • Nhấn vùng tô để xóa</span>
+            <div class="inline-flex items-center rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 border border-slate-200 dark:border-slate-700 shrink-0" role="group" aria-label="Chế độ xem đề">
+              <button id="btn-exam-mode-single" type="button" class="exam-view-btn px-2.5 py-1 rounded-lg text-[11px] font-bold transition bg-white dark:bg-slate-900 text-blue-600 dark:text-blue-400 shadow-sm">
+                📄 Từng câu
+              </button>
+              <button id="btn-exam-mode-scroll" type="button" class="exam-view-btn px-2.5 py-1 rounded-lg text-[11px] font-bold transition text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white">
+                📜 Cuộn dọc
+              </button>
+            </div>
           </div>
           <div id="exam-question-card" class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm min-w-0 max-w-full overflow-hidden"></div>
-          <div class="grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-3">
+          <div id="exam-nav-row" class="grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-3">
             <button id="btn-exam-prev" type="button" class="min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 font-semibold text-sm hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 inline-flex items-center justify-center gap-1.5">
               <i data-lucide="chevron-left" class="w-4 h-4"></i>Câu trước
             </button>
@@ -767,8 +774,8 @@
   
   <script src="data-manager.js?v=2.3"></script>
   <script src="exam-formatter.js?v=2.97"></script>
-  <script src="strict-exam.js?v=2.98"></script>
-  <script src="exam-highlighter.js?v=2.98"></script>
-  <script src="app.js?v=2.98"></script>
+  <script src="strict-exam.js?v=2.99"></script>
+  <script src="exam-highlighter.js?v=2.99"></script>
+  <script src="app.js?v=2.99"></script>
 </body>
 </html>
