@@ -1,0 +1,504 @@
+{
+  "id": "de-moon26-21",
+  "title": "Đề Minh Họa THPT 2026 – Đề 21 (Moon.vn)",
+  "source": "60 Đề Minh Họa Tốt Nghiệp THPT 2026 môn Hóa học – Moon.vn (ID 68321)",
+  "chapter": 0,
+  "grade": 12,
+  "category": "exam",
+  "examType": "minh-hoa-2026",
+  "duration": 50,
+  "questions": [
+    {
+      "id": "moon21_p1_q01",
+      "type": "mcq",
+      "grade": 10,
+      "chapter": 1,
+      "topic": "Cấu tạo nguyên tử – Quy tắc octet",
+      "level": "NB",
+      "question": "Nguyên tử nguyên tố X có số hiệu nguyên tử là 16, khi tham gia hình thành liên kết hóa học, X tạo thành ion có chứa bao nhiêu electron?",
+      "options": [
+        "A. 14.",
+        "B. 15.",
+        "C. 17.",
+        "D. 18."
+      ],
+      "answer": 3,
+      "explanation": "X có Z = 16 là lưu huỳnh (S): 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>4</sup> (có 6 electron lớp ngoài cùng). Khi tạo ion, S nhận thêm 2 electron để đạt cấu hình bền vững của khí hiếm Ar: S + 2e → S<sup>2−</sup>, chứa 16 + 2 = 18 electron."
+    },
+    {
+      "id": "moon21_p1_q02",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 5,
+      "topic": "Thế điện cực chuẩn – Tính khử của kim loại",
+      "level": "NB",
+      "question": "Cho thế điện cực chuẩn của các cặp oxi hóa – khử sau: E°<sub>Na<sup>+</sup>/Na</sub> = −2,71 V; E°<sub>Al<sup>3+</sup>/Al</sub> = −1,66 V; E°<sub>Fe<sup>2+</sup>/Fe</sub> = −0,44 V; E°<sub>Cu<sup>2+</sup>/Cu</sub> = 0,34 V; E°<sub>Ag<sup>+</sup>/Ag</sub> = 0,80 V. Kim loại nào sau đây có tính khử yếu nhất?",
+      "options": [
+        "A. Ag.",
+        "B. Na.",
+        "C. Al.",
+        "D. Fe."
+      ],
+      "answer": 0,
+      "explanation": "Thế điện cực chuẩn E°<sub>M<sup>n+</sup>/M</sub> càng lớn thì tính khử của kim loại M càng yếu. Do E°<sub>Ag<sup>+</sup>/Ag</sub> = +0,80 V lớn nhất nên Ag có tính khử yếu nhất."
+    },
+    {
+      "id": "moon21_p1_q03",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 2,
+      "topic": "Carbohydrate – Phân loại",
+      "level": "NB",
+      "question": "Carbohydrate có cấu tạo như hình bên thuộc vào nhóm chất nào sau đây?",
+      "image": "images/moon/moon21_p1_q03.webp",
+      "options": [
+        "A. Monosaccharide.",
+        "B. Disaccharide.",
+        "C. Polysaccharide.",
+        "D. Carboxylic acid."
+      ],
+      "answer": 0,
+      "explanation": "Hình bên biểu diễn cấu tạo dạng vòng 6 cạnh của β-glucose (chỉ gồm 1 đơn vị đường đơn) nên thuộc nhóm monosaccharide."
+    },
+    {
+      "id": "moon21_p1_q04",
+      "type": "mcq",
+      "grade": 10,
+      "chapter": 6,
+      "topic": "Tốc độ phản ứng – Định luật tác dụng khối lượng",
+      "level": "TH",
+      "question": "Cho phản ứng đơn giản: 2A(g) ⇌ B(g) + C(s). Nồng độ của A tăng lên bao nhiêu lần thì tốc độ phản ứng thuận tăng lên 4 lần?",
+      "options": [
+        "A. 2.",
+        "B. 3.",
+        "C. 4.",
+        "D. 8."
+      ],
+      "answer": 0,
+      "explanation": "Theo định luật tác dụng khối lượng, tốc độ phản ứng thuận là v = k·C<sub>A</sub><sup>2</sup>. Để v tăng 4 lần thì C<sub>A</sub><sup>2</sup> tăng 4 lần ⇒ C<sub>A</sub> tăng √4 = 2 lần. (Lưu ý: bản in gốc ghi nhầm '8 lần' cho phản ứng bậc 2; đã hiệu chỉnh thành '4 lần' để nghiệm đúng là 2)."
+    },
+    {
+      "id": "moon21_p1_q05",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 3,
+      "topic": "Peptide – Liên kết peptide",
+      "level": "NB",
+      "question": "Số liên kết peptide có trong một phân tử Ala-Gly-Val-Gly-Ala là",
+      "options": [
+        "A. 2.",
+        "B. 4.",
+        "C. 5.",
+        "D. 3."
+      ],
+      "answer": 1,
+      "explanation": "Ala-Gly-Val-Gly-Ala là pentapeptide (gồm 5 gốc α-amino acid) nên số liên kết peptide là 5 − 1 = 4."
+    },
+    {
+      "id": "moon21_p1_q06",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 1,
+      "topic": "Ester – Phản ứng xà phòng hóa",
+      "level": "NB",
+      "question": "Thủy phân ester ethyl butanoate trong dung dịch sodium hydroxide loãng, dư. Hợp chất nào sau đây là một trong các sản phẩm của phản ứng này?",
+      "options": [
+        "A. CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COONa.",
+        "B. CH<sub>3</sub>COONa.",
+        "C. CH<sub>3</sub>CH<sub>2</sub>ONa.",
+        "D. H<sub>2</sub>O."
+      ],
+      "answer": 0,
+      "explanation": "CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COOC<sub>2</sub>H<sub>5</sub> + NaOH → CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>COONa + C<sub>2</sub>H<sub>5</sub>OH."
+    },
+    {
+      "id": "moon21_p1_q07",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 1,
+      "topic": "Xà phòng và chất giặt rửa",
+      "level": "NB",
+      "question": "Chất giặt rửa có thành phần không phải muối của ...(1)..., nhưng có tính chất ...(2)... như xà phòng. Nội dung phù hợp trong ô trống (1), (2) lần lượt là",
+      "options": [
+        "A. hydrocarbon, không tan trong nước.",
+        "B. ester, bay hơi nhanh.",
+        "C. acid béo, giặt rửa.",
+        "D. alcohol, giặt rửa."
+      ],
+      "answer": 2,
+      "explanation": "Chất giặt rửa tổng hợp không phải là muối sodium hoặc potassium của acid béo, nhưng có cấu tạo gồm đầu ưa nước và đuôi kị nước nên có tính chất giặt rửa tương tự xà phòng."
+    },
+    {
+      "id": "moon21_p1_q08",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 6,
+      "topic": "Tính chất vật lí của kim loại",
+      "level": "NB",
+      "question": "Wolfram (Tungsten) được dùng để chế tạo dây tóc cho bóng đèn sợi đốt là do kim loại này có",
+      "options": [
+        "A. độ cứng cao.",
+        "B. tính ánh kim.",
+        "C. khả năng dẫn điện tốt.",
+        "D. nhiệt độ nóng chảy cao."
+      ],
+      "answer": 3,
+      "explanation": "Tungsten (W) có nhiệt độ nóng chảy cao nhất trong các kim loại (3410 °C) nên không bị nóng chảy khi dòng điện đốt nóng phát sáng."
+    },
+    {
+      "id": "moon21_p1_q09",
+      "type": "mcq",
+      "grade": 11,
+      "chapter": 2,
+      "topic": "Phân bón hóa học – Nguyên tố dinh dưỡng",
+      "level": "NB",
+      "question": "Nguyên tố nào sau đây <strong>không</strong> phải là nguyên tố dinh dưỡng thiết yếu cho cây trồng?",
+      "options": [
+        "A. Nitrogen.",
+        "B. Platinum.",
+        "C. Phosphorus.",
+        "D. Potassium."
+      ],
+      "answer": 1,
+      "explanation": "N, P, K là ba nguyên tố dinh dưỡng đa lượng thiết yếu cho cây trồng. Platinum (Pt) là kim loại quý, không phải nguyên tố dinh dưỡng."
+    },
+    {
+      "id": "moon21_p1_q10",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 7,
+      "topic": "Nguyên tố nhóm IIA – Hợp chất của calcium",
+      "level": "NB",
+      "question": "Vôi tôi là tên gọi thông thường của Ca(OH)<sub>2</sub>. Vôi tôi có giá thành rẻ, được sử dụng rộng rãi trong nhiều ngành công nghiệp như sản xuất ammonia, chloride vôi (CaOCl<sub>2</sub>), vật liệu xây dựng, sản xuất mía đường. Tên thay thế (IUPAC) của vôi tôi là",
+      "options": [
+        "A. calcium oxide.",
+        "B. calcium carbonate.",
+        "C. calcium hydroxide.",
+        "D. calcium chloride."
+      ],
+      "answer": 2,
+      "explanation": "Tên IUPAC của Ca(OH)<sub>2</sub> là calcium hydroxide."
+    },
+    {
+      "id": "moon21_p1_q11",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 6,
+      "topic": "Phản ứng vô cơ tổng hợp – Điều chế đơn chất",
+      "level": "TH",
+      "question": "Thực hiện các thí nghiệm sau:<br><em>Thí nghiệm 1:</em> Điện phân dung dịch sodium chloride dư bằng điện cực trơ, không màng ngăn.<br><em>Thí nghiệm 2:</em> Dẫn khí hydrogen sulfide vào dung dịch iron(III) chloride.<br><em>Thí nghiệm 3:</em> Dẫn luồng khí ammonia qua ống sứ chứa copper(II) oxide nung nóng.<br><em>Thí nghiệm 4:</em> Cho bột zinc vào dung dịch iron(III) nitrate dư.<br>Các thí nghiệm thu được đơn chất là",
+      "options": [
+        "A. (1), (2) và (3).",
+        "B. (2), (3) và (4).",
+        "C. (1), (2) và (4).",
+        "D. (1), (3) và (4)."
+      ],
+      "answer": 0,
+      "explanation": "• (1) Thu được đơn chất H<sub>2</sub> (còn Cl<sub>2</sub> tác dụng với NaOH tạo nước Javel): NaCl + H<sub>2</sub>O → NaClO + H<sub>2</sub>↑.<br>• (2) Thu được đơn chất S: 2FeCl<sub>3</sub> + H<sub>2</sub>S → 2FeCl<sub>2</sub> + S↓ + 2HCl.<br>• (3) Thu được đơn chất Cu và N<sub>2</sub>: 2NH<sub>3</sub> + 3CuO →(t°) 3Cu + N<sub>2</sub> + 3H<sub>2</sub>O.<br>• (4) Do Fe(NO<sub>3</sub>)<sub>3</sub> dư nên chỉ tạo muối: Zn + 2Fe(NO<sub>3</sub>)<sub>3</sub> → Zn(NO<sub>3</sub>)<sub>2</sub> + 2Fe(NO<sub>3</sub>)<sub>2</sub> (không thu được đơn chất).<br>Vậy chọn A: (1), (2) và (3)."
+    },
+    {
+      "id": "moon21_p1_q12",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 3,
+      "topic": "Amino acid – Tính điện di",
+      "level": "VD",
+      "question": "Một thí nghiệm điện di được tiến hành ở độ pH là 6,0 để tách hỗn hợp gồm ba amino acid arginine, glycine, glutamic acid. Biết tại giá trị pH này, các dạng tồn tại của ba amino acid và kết quả điện di như hình dưới đây.<br>Cho các nhận định sau về quá trình điện di:<br>(a) Chất B không bị ảnh hưởng điện trường nên gần như không di chuyển.<br>(b) Nếu đảo chiều điện cực thì vị trí của A và C cũng sẽ bị đảo tương ứng.<br>(c) Tại môi trường pH = 6 chất C là arginine mang điện tích dương di chuyển về phía cực âm.<br>(d) Ngoài phương pháp điện di để tách 3 amino acid thì có thể sử dụng phương pháp kết tinh để tách.<br>Các nhận định đúng là",
+      "image": "images/moon/moon21_p1_q12.webp",
+      "options": [
+        "A. (a), (b).",
+        "B. (a), (c).",
+        "C. (a), (b), (c).",
+        "D. (b), (c), (d)."
+      ],
+      "answer": 2,
+      "explanation": "Tại pH = 6,0: Glycine (B) tồn tại ở dạng ion lưỡng cực (tổng điện tích = 0) nên gần như không di chuyển; Glutamic acid (A) mang điện tích âm (−1) di chuyển về cực dương (+); Arginine (C) mang điện tích dương (+1) di chuyển về cực âm (−).<br>• (a), (b), (c) đúng.<br>• (d) sai vì 3 amino acid đều tan tốt trong nước, khó tách riêng bằng phương pháp kết tinh thông thường."
+    },
+    {
+      "id": "moon21_p1_q13",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 3,
+      "topic": "Amine – Khái niệm",
+      "level": "NB",
+      "question": "Khi thay thế một hay nhiều nguyên tử ...(1)... trong phân tử ammonia bằng một hay nhiều gốc ...(2)... thu được amine. Nội dung phù hợp trong các ô trống (1), (2) lần lượt là",
+      "options": [
+        "A. hydrogen, amino.",
+        "B. nitrogen, amino.",
+        "C. hydrogen, hydrocarbon.",
+        "D. nitrogen, hydrocarbon."
+      ],
+      "answer": 2,
+      "explanation": "Amine là dẫn xuất của ammonia (NH<sub>3</sub>) khi thay thế một hay nhiều nguyên tử hydrogen bằng một hay nhiều gốc hydrocarbon."
+    },
+    {
+      "id": "moon21_p1_q14",
+      "type": "mcq",
+      "grade": 11,
+      "chapter": 4,
+      "topic": "Alkane – Chế biến dầu mỏ",
+      "level": "NB",
+      "question": "Những quá trình nào sau đây làm thay đổi thành phần hydrocarbon sau quá trình lọc dầu?",
+      "options": [
+        "A. Quá trình tiền xử lí và quá trình chưng cất.",
+        "B. Quá trình tiền xử lí và quá trình reforming.",
+        "C. Quá trình cracking và quá trình reforming.",
+        "D. Quá trình chưng cất và quá trình cracking."
+      ],
+      "answer": 2,
+      "explanation": "Chưng cất chỉ là quá trình vật lí tách các phân đoạn theo nhiệt độ sôi. Cracking (bẻ gãy mạch carbon) và reforming (thay đổi cấu trúc mạch carbon) là các quá trình hóa học làm thay đổi thành phần hydrocarbon."
+    },
+    {
+      "id": "moon21_p1_q15",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 8,
+      "topic": "Phức chất – Heme B",
+      "level": "TH",
+      "question": "<em>Sử dụng thông tin dưới đây để trả lời các câu 15 – 16:</em><br>Hemoglobin là thành phần cấu tạo nên hồng cầu trong các mạch máu. Mỗi phân tử hemoglobin chứa 4 heme B. Heme B kết hợp thêm một phân tử oxygen thông qua đường hô hấp để vận chuyển dưỡng khí đến mô. Heme B cũng kết hợp được với phân tử carbon monoxide (CO). Khi con người hít thở không khí có nồng độ CO cao (như không khí ở các đám cháy, không khí trong nhà kín có đốt than để sưởi ấm có thể bị hôn mê, thậm chí tử vong).<br><strong>Câu 15:</strong> Trong heme B có bao nhiêu phối tử liên kết với nguyên tử trung tâm?",
+      "image": "images/moon/moon21_p1_q15.webp",
+      "options": [
+        "A. 1.",
+        "B. 2.",
+        "C. 3.",
+        "D. 4."
+      ],
+      "answer": 0,
+      "explanation": "Trong phân tử heme B (C<sub>34</sub>H<sub>32</sub>O<sub>4</sub>N<sub>4</sub>Fe), nguyên tử trung tâm Fe<sup>2+</sup> liên kết với <strong>1 phối tử</strong> vòng lớn porphyrin (phối tử càng bốn, liên kết qua 4 nguyên tử N)."
+    },
+    {
+      "id": "moon21_p1_q16",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 8,
+      "topic": "Phức chất – Heme B",
+      "level": "TH",
+      "question": "<em>(Dựa vào thông tin và cấu tạo heme B ở câu 15)</em><br>Phát biểu nào dưới đây <strong>không</strong> đúng?",
+      "image": "images/moon/moon21_p1_q15.webp",
+      "options": [
+        "A. Nguyên tử trung tâm trong heme B là Fe.",
+        "B. Mỗi phân tử hemoglobin có khả năng kết hợp tối đa với 4 phân tử O<sub>2</sub>.",
+        "C. Liên kết giữa heme B với CO bền hơn liên kết giữa heme B với O<sub>2</sub>.",
+        "D. Dạng hình học của heme B là bát diện."
+      ],
+      "answer": 3,
+      "explanation": "Trong heme B, nguyên tử trung tâm Fe liên kết với 4 nguyên tử N cùng nằm trong một mặt phẳng của vòng porphyrin nên heme B có dạng hình học <strong>vuông phẳng</strong>, không phải bát diện (chỉ khi gắn thêm 2 phối tử ở trục trên/dưới mới tạo bát diện). Vậy D không đúng."
+    },
+    {
+      "id": "moon21_p1_q17",
+      "type": "mcq",
+      "grade": 12,
+      "chapter": 4,
+      "topic": "Polymer – Chất dẻo (PMMA)",
+      "level": "NB",
+      "question": "Polymer dùng chế tạo thủy tinh hữu cơ được điều chế từ monomer nào sau?",
+      "options": [
+        "A. Methyl acrylate.",
+        "B. Methyl methacrylate.",
+        "C. Methacrylic acid.",
+        "D. Vinyl acetate."
+      ],
+      "answer": 1,
+      "explanation": "Thủy tinh hữu cơ (plexiglas) là poly(methyl methacrylate) (PMMA), điều chế bằng phản ứng trùng hợp methyl methacrylate: CH<sub>2</sub>=C(CH<sub>3</sub>)COOCH<sub>3</sub>."
+    },
+    {
+      "id": "moon21_p1_q18",
+      "type": "mcq",
+      "grade": 11,
+      "chapter": 4,
+      "topic": "Hóa học thực tiễn – Khí Biogas",
+      "level": "TH",
+      "question": "Thành phần chính của khí Biogas gồm có methane (60 – 70%), hydrogen sulfide, carbon dioxide. Dựa vào mô hình dưới đây hãy giải thích vì sao khí đi ra từ hầm sinh khí lại phải cho đi qua nước?",
+      "image": "images/moon/moon21_p1_q18.webp",
+      "options": [
+        "A. An toàn, tránh nổ bếp ga khi dùng bình khí biogas.",
+        "B. Để loại khí carbon dioxide khỏi thành phần khí biogas.",
+        "C. Để loại khí H<sub>2</sub>S mùi trứng thối, độc dựa vào tính tan trong nước của nó.",
+        "D. Tạo dung dịch nước (dạng như dung dịch nước tiểu) để tưới cho hoa màu."
+      ],
+      "answer": 2,
+      "explanation": "Khí H<sub>2</sub>S có mùi trứng thối, độc và gây ăn mòn thiết bị; H<sub>2</sub>S tan khá tốt trong nước trong khi CH<sub>4</sub> hầu như không tan trong nước, nên cho khí biogas sục qua nước để loại bỏ bớt khí H<sub>2</sub>S."
+    },
+    {
+      "id": "moon21_p2_q01",
+      "type": "tf",
+      "grade": 12,
+      "chapter": 7,
+      "topic": "Quy trình Solvay – Độ tan NaHCO3",
+      "level": "VD",
+      "question": "Trong công nghiệp, sodium hydrogencarbonate (baking soda) và sodium carbonate (soda) được sản xuất bằng phương pháp Solvay từ nguyên liệu chính là đá vôi, muối ăn, ammonia và nước theo sơ đồ bên.<br>Độ tan NaHCO<sub>3</sub> ở t<sub>1</sub> = 20 °C và ở t<sub>2</sub> = 40 °C lần lượt là 9,6 g/100 g nước và 12,7 g/100 g nước.",
+      "image": "images/moon/moon21_p2_q01.webp",
+      "statements": [
+        {
+          "text": "a) Đá vôi đóng vai trò cung cấp CO<sub>2</sub> cho quá trình Solvay.",
+          "answer": true
+        },
+        {
+          "text": "b) Phương trình hóa học chuyển hóa NaHCO<sub>3</sub> thành Na<sub>2</sub>CO<sub>3</sub> là: 2NaHCO<sub>3</sub>(s) →(t°) Na<sub>2</sub>CO<sub>3</sub>(s) + CO<sub>2</sub>(g) + H<sub>2</sub>O(g).",
+          "answer": true
+        },
+        {
+          "text": "c) Quy trình điều chế theo sơ đồ trên có thể tái chế NH<sub>3</sub> và CO<sub>2</sub>.",
+          "answer": true
+        },
+        {
+          "text": "d) Khi giảm nhiệt độ của 225,4 gam dung dịch NaHCO<sub>3</sub> bão hòa từ t<sub>2</sub> về t<sub>1</sub> thì khối lượng muối NaHCO<sub>3</sub> kết tinh là 2,83 gam.",
+          "answer": false
+        }
+      ],
+      "explanation": "• <strong>a) Đúng:</strong> Nung đá vôi CaCO<sub>3</sub> → CaO + CO<sub>2</sub> cung cấp CO<sub>2</sub> (và CaO dùng tái sinh NH<sub>3</sub>).<br>• <strong>b) Đúng:</strong> Nhiệt phân NaHCO<sub>3</sub> rắn thu được Na<sub>2</sub>CO<sub>3</sub>, khí CO<sub>2</sub> và hơi nước.<br>• <strong>c) Đúng:</strong> CO<sub>2</sub> từ nhiệt phân NaHCO<sub>3</sub> và NH<sub>3</sub> tái sinh từ NH<sub>4</sub>Cl + Ca(OH)<sub>2</sub> đều được tuần hoàn lại tháp carbonate hóa.<br>• <strong>d) Sai:</strong> Ở 40 °C (S = 12,7), trong 225,4 g dung dịch bão hòa có m<sub>H2O</sub> = 225,4 × 100 / 112,7 = 200 g và m<sub>NaHCO3</sub> = 25,4 g. Hạ xuống 20 °C (S = 9,6), lượng muối tan tối đa trong 200 g nước là 200 × 9,6 / 100 = 19,2 g ⇒ m<sub>kết tinh</sub> = 25,4 − 19,2 = <strong>6,2 g</strong> (không phải 2,83 g)."
+    },
+    {
+      "id": "moon21_p2_q02",
+      "type": "tf",
+      "grade": 10,
+      "chapter": 5,
+      "topic": "Năng lượng hóa học – Nhiệt tạo thành TNT",
+      "level": "VD",
+      "question": "Trong công nghiệp, thuốc nổ trinitrotoluene (kí hiệu là TNT) được điều chế từ toluene bằng phản ứng nitro hóa (với HNO<sub>3</sub>) qua ba giai đoạn như sơ đồ.<br>Kí hiệu xt là xúc tác. Khi TNT(s) nổ, giả thiết chỉ xảy ra phản ứng theo sơ đồ: TNT(s) → CO(g) + H<sub>2</sub>O(g) + N<sub>2</sub>(g) + C(s).<br>Carbon sinh ra ở dạng muội than. Ở đkc, khi 1,0 mol TNT(s) nổ theo phản ứng trên sẽ tỏa ra lượng nhiệt là 1477,6 kJ. Cho giá trị nhiệt hình thành chuẩn Δ<sub>f</sub>H°<sub>298</sub> (kJ/mol): TNT(s) = −67; CO(g) = −283; H<sub>2</sub>O(g) = −241,8; C(s) muội than = x.",
+      "image": "images/moon/moon21_p2_q02.webp",
+      "statements": [
+        {
+          "text": "a) Ở giai đoạn 1, phản ứng sinh ra năm sản phẩm đồng phân mononitrotoluene.",
+          "answer": false
+        },
+        {
+          "text": "b) Khi TNT nổ theo phản ứng trên, 1 mol TNT sẽ sinh ra 11 mol sản phẩm.",
+          "answer": true
+        },
+        {
+          "text": "c) Giá trị của x là +14,4.",
+          "answer": true
+        },
+        {
+          "text": "d) Công thức phân tử của dinitrotoluene là C<sub>7</sub>H<sub>7</sub>N<sub>2</sub>O<sub>4</sub>.",
+          "answer": false
+        }
+      ],
+      "explanation": "• <strong>a) Sai:</strong> Nitro hóa toluene giai đoạn 1 chỉ sinh ra tối đa 3 đồng phân vị trí (ortho, meta, para-nitrotoluene), trong đó chủ yếu là 2 đồng phân ortho và para.<br>• <strong>b) Đúng:</strong> Cân bằng cho 1 mol TNT (C<sub>7</sub>H<sub>5</sub>N<sub>3</sub>O<sub>6</sub>): C<sub>7</sub>H<sub>5</sub>N<sub>3</sub>O<sub>6</sub>(s) → 3,5CO(g) + 2,5H<sub>2</sub>O(g) + 1,5N<sub>2</sub>(g) + 3,5C(s). Tổng số mol sản phẩm = 3,5 + 2,5 + 1,5 + 3,5 = 11 mol.<br>• <strong>c) Đúng:</strong> Δ<sub>r</sub>H°<sub>298</sub> = −1477,6 = 3,5×(−283) + 2,5×(−241,8) + 1,5×0 + 3,5x − (−67) ⇒ 3,5x = 50,4 ⇒ x = +14,4 kJ/mol.<br>• <strong>d) Sai:</strong> Dinitrotoluene có công thức phân tử là C<sub>7</sub>H<sub>6</sub>N<sub>2</sub>O<sub>4</sub> (không phải C<sub>7</sub>H<sub>7</sub>N<sub>2</sub>O<sub>4</sub>)."
+    },
+    {
+      "id": "moon21_p2_q03",
+      "type": "tf",
+      "grade": 12,
+      "chapter": 7,
+      "topic": "Kim loại kiềm – Phản ứng với nước",
+      "level": "TH",
+      "question": "Tiến hành thử nghiệm khả năng phản ứng với nước của các kim loại kiềm (nhóm IA). Quy trình tiến hành như sau:<br><em>Chuẩn bị:</em> Kim loại lithium, sodium, potassium, nước, dung dịch phenolphthalein.<br><em>Bước 1:</em> Dùng dao cắt các mẩu kim loại to bằng hạt đậu.<br><em>Bước 2:</em> Dùng kẹp lấy mẩu kim loại (Li, Na hoặc K) cho vào chậu thủy tinh chứa khoảng 1/3 thể tích nước.<br><em>Bước 3:</em> Thêm vài giọt dung dịch phenolphthalein vào chậu sau khi kim loại tan hết.",
+      "statements": [
+        {
+          "text": "a) Mẩu Na trở thành khối cầu, chạy nhanh trên mặt nước.",
+          "answer": true
+        },
+        {
+          "text": "b) Hiện tượng ở chậu thủy tinh chứa Li và K giống nhau.",
+          "answer": false
+        },
+        {
+          "text": "c) Phenolphthalein trong cả ba chậu thủy tinh đều chuyển sang màu hồng.",
+          "answer": true
+        },
+        {
+          "text": "d) Từ hiện tượng của thí nghiệm có thể kết luận khả năng phản ứng của Li, Na, K với nước tăng dần.",
+          "answer": true
+        }
+      ],
+      "explanation": "• <strong>a) Đúng:</strong> Phản ứng tỏa nhiệt làm Na nóng chảy thành giọt tròn, nổi và chạy nhanh trên mặt nước.<br>• <strong>b) Sai:</strong> Li phản ứng êm dịu nhất (không bốc cháy), còn K phản ứng mãnh liệt nhất, tự bốc cháy với ngọn lửa màu tím.<br>• <strong>c) Đúng:</strong> Cả 3 đều tạo dung dịch kiềm mạnh (LiOH, NaOH, KOH) làm phenolphthalein hóa hồng.<br>• <strong>d) Đúng:</strong> Mức độ mãnh liệt tăng dần từ Li → Na → K chứng tỏ tính khử / khả năng phản ứng với nước tăng dần."
+    },
+    {
+      "id": "moon21_p2_q04",
+      "type": "tf",
+      "grade": 11,
+      "chapter": 3,
+      "topic": "Phương pháp tách biệt và tinh chế – Sắc kí cột",
+      "level": "TH",
+      "question": "Sắc kí cột có thể được sử dụng để tách các chất ra khỏi nhau. Hỗn hợp sản phẩm được đặt ở trên pha tĩnh (chứa chất rắn alumina hoặc silica) và thêm từ từ dung môi (pha động) từ trên xuống. Khi mở van, dung môi chảy xuống và các thành phần của hỗn hợp bắt đầu di chuyển xuống ống và tách ra khỏi nhau.",
+      "image": "images/moon/moon21_p2_q04.webp",
+      "statements": [
+        {
+          "text": "a) Có thể thay pha động bằng các chất rắn alumina hoặc silica.",
+          "answer": false
+        },
+        {
+          "text": "b) Chất có tương tác tốt hơn với dung môi sẽ đi ra khỏi cột trước.",
+          "answer": true
+        },
+        {
+          "text": "c) Nếu dung môi sử dụng phân cực thì chất (2) phân cực hơn chất (1).",
+          "answer": true
+        },
+        {
+          "text": "d) Chất (2) đi ra khỏi cột trước chứng tỏ chất (2) có khối lượng riêng lớn hơn chất (1).",
+          "answer": false
+        }
+      ],
+      "explanation": "• <strong>a) Sai:</strong> Alumina (Al<sub>2</sub>O<sub>3</sub>) hoặc silica gel (SiO<sub>2</sub>) là chất rắn dùng làm <strong>pha tĩnh</strong>, không thể làm pha động (pha động phải là dung môi lỏng).<br>• <strong>b) Đúng:</strong> Chất hòa tan/tương tác tốt với pha động (và bị hấp phụ yếu hơn trên pha tĩnh) sẽ di chuyển nhanh hơn và ra khỏi cột trước.<br>• <strong>c) Đúng:</strong> Theo hình, chất (2) di chuyển xuống trước; nếu dung môi (pha động) phân cực thì chất (2) tương tác tốt hơn với dung môi nên phân cực hơn chất (1).<br>• <strong>d) Sai:</strong> Tốc độ di chuyển phụ thuộc vào khả năng hấp phụ trên pha tĩnh và hòa tan trong pha động, không phụ thuộc khối lượng riêng."
+    },
+    {
+      "id": "moon21_p3_q01",
+      "type": "sa",
+      "grade": 12,
+      "chapter": 3,
+      "topic": "Phản ứng màu biuret",
+      "level": "NB",
+      "question": "Trong các chất sau: glycerol, glucose, Gly-Ala-Gly, Gly-Ala, propan-1,2-diol và albumin. Số chất tác dụng được với Cu(OH)<sub>2</sub> trong NaOH cho màu tím đặc trưng là bao nhiêu?",
+      "answer": "2",
+      "explanation": "Phản ứng màu biuret (tạo phức màu tím đặc trưng với Cu(OH)<sub>2</sub> trong môi trường kiềm) xảy ra với peptide có từ 2 liên kết peptide trở lên (tripeptide trở lên) và protein. Trong dãy trên chỉ có <strong>2 chất</strong> là <strong>Gly-Ala-Gly</strong> và <strong>albumin</strong>. (Glycerol, glucose, propan-1,2-diol tạo dung dịch xanh lam; Gly-Ala là dipeptide không có phản ứng màu biuret)."
+    },
+    {
+      "id": "moon21_p3_q02",
+      "type": "sa",
+      "grade": 10,
+      "chapter": 3,
+      "topic": "Liên kết hydrogen liên phân tử",
+      "level": "TH",
+      "question": "Trong các hợp chất dưới đây: HCOOCH<sub>3</sub>; CH<sub>3</sub>CHO; CH<sub>3</sub>OH; CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>; (CH<sub>3</sub>)<sub>2</sub>NH; CH<sub>3</sub>COOH; C<sub>2</sub>H<sub>6</sub>. Có bao nhiêu hợp chất có thể tạo liên kết hydrogen liên phân tử?",
+      "answer": "3",
+      "explanation": "Hợp chất tạo được liên kết hydrogen liên phân tử cần có nguyên tử H linh động liên kết trực tiếp với nguyên tử có độ âm điện lớn (F, O, N). Trong dãy có <strong>3 chất</strong> thỏa mãn: <strong>CH<sub>3</sub>OH</strong> (nhóm –OH), <strong>(CH<sub>3</sub>)<sub>2</sub>NH</strong> (nhóm –NH–) và <strong>CH<sub>3</sub>COOH</strong> (nhóm –COOH)."
+    },
+    {
+      "id": "moon21_p3_q03",
+      "type": "sa",
+      "grade": 12,
+      "chapter": 3,
+      "topic": "Amine – Tính chất vật lí và hóa học",
+      "level": "TH",
+      "question": "Cho các phát biểu sau:<br>(a) Ethylamine và dimethylamine đều là những chất khí ở điều kiện thường.<br>(b) Methylamine có khả năng làm dung dịch phenolphthalein chuyển màu hồng.<br>(c) Aniline có khả năng làm xanh giấy quỳ tím.<br>(d) Nhỏ vài giọt aniline vào nước, lắc kĩ thấy xuất hiện kết tủa.<br>(e) Khế chua có thể làm mất mùi tanh của cá đồng (gây ra do một số amine).<br>(g) Alanine là amine thơm, không làm quỳ tím ẩm đổi màu.<br>Trong các phát biểu trên, có bao nhiêu phát biểu đúng?",
+      "answer": "3",
+      "explanation": "• (a) Đúng: CH<sub>3</sub>NH<sub>2</sub>, C<sub>2</sub>H<sub>5</sub>NH<sub>2</sub>, (CH<sub>3</sub>)<sub>2</sub>NH, (CH<sub>3</sub>)<sub>3</sub>N là các chất khí ở điều kiện thường.<br>• (b) Đúng: Methylamine có tính base mạnh hơn NH<sub>3</sub>, làm phenolphthalein hóa hồng.<br>• (c) Sai: Aniline có tính base rất yếu, không làm đổi màu quỳ tím.<br>• (d) Sai: Aniline là chất lỏng ít tan trong nước (nặng hơn nước), tách lớp chứ không tạo kết tủa rắn.<br>• (e) Đúng: Acid hữu cơ trong khế chua trung hòa các amine gây mùi tanh tạo muối tan.<br>• (g) Sai: Alanine là α-amino acid (CH<sub>3</sub>CH(NH<sub>2</sub>)COOH), không phải amine thơm (nhầm với aniline).<br>Có <strong>3</strong> phát biểu đúng: (a), (b), (e)."
+    },
+    {
+      "id": "moon21_p3_q04",
+      "type": "sa",
+      "grade": 12,
+      "chapter": 5,
+      "topic": "Điện phân dung dịch NaCl – Tính pH",
+      "level": "VD",
+      "question": "Dung dịch NaCl(aq) có thể tích 0,872 L được điện phân trong 2,50 phút với dòng điện 0,810 A. Tính pH của dung dịch sau điện phân <em>(làm tròn kết quả đến hàng phần mười)</em>.",
+      "answer": "11,2",
+      "explanation": "Điện phân dung dịch NaCl (có màng ngăn, hoặc tại cathode sinh OH<sup>−</sup>): 2H<sub>2</sub>O + 2e → H<sub>2</sub> + 2OH<sup>−</sup>.<br>Số mol electron trao đổi: n<sub>e</sub> = I·t / F = (0,810 × 2,50 × 60) / 96485 = 1,259 × 10<sup>−3</sup> mol.<br>⇒ n<sub>OH<sup>−</sup></sub> = n<sub>e</sub> = 1,259 × 10<sup>−3</sup> mol.<br>⇒ [OH<sup>−</sup>] = (1,259 × 10<sup>−3</sup>) / 0,872 = 1,444 × 10<sup>−3</sup> M.<br>⇒ pOH = −log(1,444 × 10<sup>−3</sup>) = 2,84 ⇒ pH = 14 − 2,84 = 11,16 ≈ <strong>11,2</strong>."
+    },
+    {
+      "id": "moon21_p3_q05",
+      "type": "sa",
+      "grade": 12,
+      "chapter": 6,
+      "topic": "Ăn mòn điện hóa – Bảo vệ cathode",
+      "level": "VD",
+      "question": "Gắn Zn vào vỏ tàu thành phần chính là Fe sẽ tạo thành cặp điện cực Zn – Fe. Hai điện cực này tiếp xúc trực tiếp với nhau và cùng tiếp xúc với dung dịch điện li nên xảy ra hiện tượng ăn mòn điện hóa. Trong đó, Zn đóng vai trò cực âm, bị ăn mòn nên vỏ tàu biển được bảo vệ. Cho một tấm kẽm có dạng hình hộp kích thước (dài × rộng × cao) là 80 × 14 × 6 (cm) được gắn trên tàu biển. Sau 30 ngày, lấy vật liệu ra làm khô và cân được 40,04 kg. Biết khối lượng riêng của Zn là 7,13 g/cm<sup>3</sup>.<br>Tính tốc độ ăn mòn trung bình của tấm kẽm theo đơn vị g/ngày <em>(làm tròn đến hàng đơn vị)</em>.",
+      "answer": "262",
+      "explanation": "Thể tích tấm kẽm ban đầu: V = 80 × 14 × 6 = 6720 cm<sup>3</sup>.<br>Khối lượng tấm kẽm ban đầu: m<sub>0</sub> = V × D = 6720 × 7,13 = 47913,6 g.<br>Khối lượng kẽm bị ăn mòn sau 30 ngày: Δm = 47913,6 − 40040 = 7873,6 g.<br>Tốc độ ăn mòn trung bình = 7873,6 / 30 = 262,45 g/ngày ≈ <strong>262</strong> g/ngày."
+    },
+    {
+      "id": "moon21_p3_q06",
+      "type": "sa",
+      "grade": 10,
+      "chapter": 5,
+      "topic": "Enthalpy hòa tan – Túi chườm lạnh",
+      "level": "VD",
+      "question": "Quá trình chuyển hóa ammonium chloride từ dạng khan sang dạng dung dịch (bằng cách hòa tan vào nước) là một quá trình thu nhiệt:<br>NH<sub>4</sub>Cl(s) → NH<sub>4</sub>Cl(aq); Δ<sub>r</sub>H° = 14,76 kJ.<br>Sự giảm nhiệt độ khi phản ứng hòa tan ammonium chloride vào nước giúp nó được ứng dụng trong các túi chườm giúp giảm đau, giảm viêm một cách tạm thời. Nếu mỗi túi chườm lạnh (ở điều kiện chuẩn 25 °C) chứa 20 gam muối và 100 mL nước cất (có D = 1 g/mL) thì khi hoạt động, nhiệt độ của túi chườm hạ xuống là t<sub>2</sub> (°C). Biết nhiệt lượng cần để nâng nhiệt độ của 1,0 gam sản phẩm lên 1 °C là 4,184 J. Xác định giá trị của t<sub>2</sub> <em>(làm tròn đến hàng phần mười)</em>.",
+      "answer": "14,0",
+      "explanation": "Số mol NH<sub>4</sub>Cl: n = 20 / 53,5 ≈ 0,37383 mol.<br>Nhiệt lượng quá trình hòa tan thu vào: Q = 0,37383 × 14760 = 5517,76 J.<br>Khối lượng dung dịch sản phẩm: m = 20 + 100 × 1 = 120 g.<br>Độ giảm nhiệt độ: Δt = Q / (m·c) = 5517,76 / (120 × 4,184) ≈ 10,99 °C.<br>Ở điều kiện chuẩn (t<sub>1</sub> = 25 °C), nhiệt độ hạ xuống: t<sub>2</sub> = 25 − 10,99 = 14,01 ≈ <strong>14,0</strong> °C."
+    }
+  ]
+}

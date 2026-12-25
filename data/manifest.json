@@ -1,7 +1,7 @@
 {
-  "version": "2.24.6",
+  "version": "2.24.8",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 6892,
+  "totalQuestions": 7031,
   "totalImages": 1019,
   "banks": [
     {
@@ -1321,12 +1321,12 @@
       "id": "vdc-02-luyen-kim-quang",
       "title": "VDC 02 — Luyện kim, Gang thép & Quặng kim loại",
       "group": "Chuyên đề VDC",
-      "count": 14,
+      "count": 13,
       "byType": {
-        "sa": 14
+        "sa": 13
       },
       "byLevel": {
-        "VDC": 14
+        "VDC": 13
       },
       "grades": [
         "12"
@@ -1335,7 +1335,7 @@
         "Đại cương kim loại"
       ],
       "path": "data/vdc-02-luyen-kim-quang.json",
-      "sizeKB": 23.1
+      "sizeKB": 21.9
     },
     {
       "id": "vdc-03-chat-beo-xa-phong",
@@ -5028,8 +5028,93 @@
         "11",
         "12"
       ]
+    },
+    {
+      "id": "de-moon26-21",
+      "title": "Đề Minh Họa 21 – 60 Đề Moon 2026 (ID 68321)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-21.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "de-moon26-22",
+      "title": "Đề Minh Họa 22 – 60 Đề Moon 2026 (ID 68322)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-22.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "de-moon26-23",
+      "title": "Đề Minh Họa 23 – 60 Đề Moon 2026 (ID 68323)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-23.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "de-moon26-24",
+      "title": "Đề Minh Họa 24 – 60 Đề Moon 2026 (ID 68324)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-24.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
+    },
+    {
+      "id": "de-moon26-25",
+      "title": "Đề Minh Họa 25 – 60 Đề Moon 2026 (ID 68325)",
+      "group": "60 Đề Minh Họa 2026 (Moon)",
+      "path": "data/de-moon26-25.json",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ]
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 183
+  "totalBanks": 188
 }
