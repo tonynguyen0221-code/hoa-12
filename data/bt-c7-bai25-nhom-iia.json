@@ -1,0 +1,2445 @@
+{
+  "id": "bt-c7-bai25-nhom-iia",
+  "title": "Chương 7 – Bài 25: Nguyên tố nhóm IIA & Nước cứng",
+  "group": "Chuyên đề Nhóm IA – IIA",
+  "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+  "questions": [
+    {
+      "id": "c7b25-m001",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Cho dãy các nguyên tố: Mg, K, Ba, Na, Al, Sr. Số nguyên tố thuộc nhóm IIA là",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "C",
+      "explanation": "Các nguyên tố nhóm IIA trong dãy gồm 3 nguyên tố: Mg, Ba, Sr."
+    },
+    {
+      "id": "c7b25-m002",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Ở trạng thái cơ bản, cấu hình e1ectron lớp ngoài cùng của các kim loại nhóm IIA có dạng chung là",
+      "options": [
+        "ns¹.",
+        "ns².",
+        "ns²np³.",
+        "ns²np⁵."
+      ],
+      "answer": "B",
+      "explanation": "Kim loại nhóm IIA có 2 electron lớp ngoài cùng dạng ns²."
+    },
+    {
+      "id": "c7b25-m003",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Ion X²⁺ có cấu hình e1ectron ở trạng thái cơ bản 1s²2s²2p⁶. Nguyên tố X là",
+      "options": [
+        "O (Z = 8).",
+        "Mg (Z = 12).",
+        "Na (Z = 11).",
+        "Ne (Z = 10)."
+      ],
+      "answer": "B",
+      "explanation": "X²⁺ có 10e → X có 12e (Z = 12) → Mg."
+    },
+    {
+      "id": "c7b25-m004",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Trong hợp chất, nguyên tử của các nguyên tố kim loại nhóm IIA thường thể hiện số oxi hóa là",
+      "options": [
+        "+1.",
+        "+3.",
+        "+2.",
+        "–2."
+      ],
+      "answer": "C",
+      "explanation": "Trong hợp chất, kim loại nhóm IIA luôn có số oxi hóa +2."
+    },
+    {
+      "id": "c7b25-m005",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Trong cơ thể người, ion Mg²⁺ (Z = 12) tham gia cấu trúc tế bào, tổng hợp protein và tổng hợp chất sinh năng lượng ATP. Tổng số hạt proton và e1ectron của ion Mg²⁺ là",
+      "options": [
+        "26.",
+        "24.",
+        "22.",
+        "12."
+      ],
+      "answer": "C",
+      "explanation": "Mg²⁺ (Z = 12) có 12 proton và 10 electron → tổng số hạt p + e = 22."
+    },
+    {
+      "id": "c7b25-m006",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Nhận định nào không đúng về cấu tạo và tính chất vật lí của các kim loại nhóm IIA?",
+      "options": [
+        "Khối lượng riêng tương đối nhỏ, là những kim loại nhẹ hơn nhôm (trừ Ba).",
+        "Độ cứng cao hơn kim loại nhóm IA, nhưng mềm hơn kim loại nhôm.",
+        "Mạng tinh thể của chúng đều có kiểu lập phương tâm khối.",
+        "Nhiệt độ nóng chảy và nhiệt độ sôi tương đối thấp (trừ Be)."
+      ],
+      "answer": "C",
+      "explanation": "Kim loại nhóm IIA có các kiểu mạng tinh thể khác nhau (Be, Mg: lục phương; Ca, Sr: lập phương tâm mặt; Ba: lập phương tâm khối)."
+    },
+    {
+      "id": "c7b25-m007",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Kim loại nhóm IIA có nhiệt độ nóng chảy, nhiệt độ sôi, khối lượng riêng biến đổi không theo quy luật như kim loại kiềm, do các kim loại nhóm IIA có",
+      "options": [
+        "điện tích hạt nhân khác nhau.",
+        "cấu hình e1ectron khác nhau.",
+        "bán kính nguyên tử khác nhau.",
+        "kiểu mạng tinh thể khác nhau."
+      ],
+      "answer": "D",
+      "explanation": "Do có kiểu mạng tinh thể khác nhau nên t_nc, t_s và khối lượng riêng của nhóm IIA biến đổi không theo quy luật đều."
+    },
+    {
+      "id": "c7b25-m008",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Mô tả nào dưới đây không phù hợp các nguyên tố nhóm IIA từ Be tới Ba?",
+      "options": [
+        "Bán kính nguyên tử tăng dần.",
+        "Tồn tại chủ yếu dạng đơn chất trong vỏ Trái Đất.",
+        "Có hai e1ectron hoá trị.",
+        "Thuộc nhóm kim loại nhẹ."
+      ],
+      "answer": "B",
+      "explanation": "Kim loại nhóm IIA hoạt động hóa học mạnh nên trong tự nhiên chỉ tồn tại ở dạng hợp chất."
+    },
+    {
+      "id": "c7b25-m009",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Trong nhóm IA và IIA, theo chiều từ trên xuống dưới trong mỗi nhóm, tính kim loại biến đổi như thế nào?",
+      "options": [
+        "Không đổi.",
+        "Giảm dần.",
+        "Tăng dần.",
+        "Không có quy luật."
+      ],
+      "answer": "C",
+      "explanation": "Từ trên xuống dưới trong nhóm IA và IIA, bán kính tăng → tính kim loại tăng dần."
+    },
+    {
+      "id": "c7b25-m010",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Kim loại nhóm IIA có tính khử mạnh, nguyên nhân nào sau đây là không phù hợp?",
+      "options": [
+        "Kim loại nhóm IIA có thế điện cực chuẩn rất nhỏ.",
+        "Kim loại nhóm IIA có bán kính nguyên tử lớn.",
+        "Tương tác giữa e1ectron hoá trị của với hạt nhân nguyên tử là yếu.",
+        "Mạng tinh thể nguyên tử có liên kết kim loại bền vững."
+      ],
+      "answer": "D",
+      "explanation": "Kim loại nhóm IIA có liên kết kim loại tương đối yếu (không bền vững như kim loại chuyển tiếp)."
+    },
+    {
+      "id": "c7b25-m011",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Kim loại nào sau đây thuộc nhóm IIA và có khả năng phát sáng màu đỏ khi cháy?",
+      "options": [
+        "Beryllium (Be).",
+        "Magnesium (Mg).",
+        "Strontium (Sr).",
+        "Barium (Ba)."
+      ],
+      "answer": "C",
+      "explanation": "Strontium (Sr) và hợp chất của Sr khi cháy cho ngọn lửa màu đỏ son."
+    },
+    {
+      "id": "c7b25-m012",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Ở nhiệt độ thường, kim loại nào sau đây phản ứng chậm với nước?",
+      "options": [
+        "Mg.",
+        "Ca.",
+        "Sr.",
+        "Ba."
+      ],
+      "answer": "A",
+      "explanation": "Ở nhiệt độ thường, Mg phản ứng rất chậm với nước (còn Ca, Sr, Ba phản ứng nhanh)."
+    },
+    {
+      "id": "c7b25-m013",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Kim loại không phản ứng được với nước ở nhiệt độ thường là",
+      "options": [
+        "Be.",
+        "Ca.",
+        "Li.",
+        "K."
+      ],
+      "answer": "A",
+      "explanation": "Be không phản ứng với nước ở nhiệt độ thường (và cả nhiệt độ cao do có lớp oxide bền bảo vệ)."
+    },
+    {
+      "id": "c7b25-m014",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Cho dãy các kim loại: Cu, Na, K, Ca, Ga. Số kim loại trong dãy tác dụng được với nước ở nhiệt độ thường là",
+      "options": [
+        "4.",
+        "1.",
+        "2.",
+        "3."
+      ],
+      "answer": "D",
+      "explanation": "3 kim loại tác dụng với nước ở nhiệt độ thường: Na, K, Ca."
+    },
+    {
+      "id": "c7b25-m015",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Phương trình hoá học của phản ứng nào sau đây không đúng?",
+      "options": [
+        "Ca + 2H₂O → Ca(OH)₂ + H₂.",
+        "BeO + H₂O → Be(OH)₂.",
+        "Mg + H₂SO₄ → MgSO₄ + H₂.",
+        "Be + 2NaOH → Na₂BeO₂ + H₂."
+      ],
+      "answer": "B",
+      "explanation": "BeO không tác dụng với nước."
+    },
+    {
+      "id": "c7b25-m016",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Dãy gồm các kim loại đều phản ứng với nước ở nhiệt độ thường, tạo ra dung dịch có môi trường kiềm là",
+      "options": [
+        "Na, Ba, K.",
+        "Be, Na, Ca.",
+        "Na, Fe, K.",
+        "Na, Cr, K."
+      ],
+      "answer": "A",
+      "explanation": "Na, Ba, K đều phản ứng mạnh với nước ở nhiệt độ thường tạo dung dịch kiềm."
+    },
+    {
+      "id": "c7b25-m017",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Dãy các kim loại nào sau đây tác dụng nhanh với nước ở điều kiện thường?",
+      "options": [
+        "Be, Na, Ba.",
+        "Mg, Ca, Ba.",
+        "Li, Ca, Ba.",
+        "Sr, Sn, Ba."
+      ],
+      "answer": "C",
+      "explanation": "Li, Ca, Ba đều phản ứng nhanh với nước ở điều kiện thường (Be không phản ứng, Mg rất chậm, Sn không phản ứng)."
+    },
+    {
+      "id": "c7b25-m018",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Kim loại nào sau đây có thể tác dụng với nước ở điều kiện thường tạo ra dung dịch làm xanh giấy quỳ tím là",
+      "options": [
+        "Be.",
+        "Ba.",
+        "Zn.",
+        "Fe."
+      ],
+      "answer": "B",
+      "explanation": "Ba + 2H₂O → Ba(OH)₂ + H₂↑; dung dịch Ba(OH)₂ làm xanh giấy quỳ tím."
+    },
+    {
+      "id": "c7b25-m019",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "VD",
+      "stem": "Lần lượt cho một mẫu Ba và các dung dịch K₂SO₄, NaHCO₃, HNO₃ và NH₄Cl. Số trường hợp xuất hiện kết tủa là",
+      "options": [
+        "3.",
+        "4.",
+        "2.",
+        "1."
+      ],
+      "answer": "C",
+      "explanation": "Ba + H₂O → Ba(OH)₂ + H₂. Tạo kết tủa với 2 dung dịch: K₂SO₄ (BaSO₄↓) và NaHCO₃ (BaCO₃↓)."
+    },
+    {
+      "id": "c7b25-m020",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Barium phản ứng với nước dễ dàng hơn so với magnesium ở điều kiện thường là do các nguyên nhân nào sau đây? (1) Barium có tính khử mạnh hơn magnesium. (2) Độ tan của barium hydroxide trong nước cao hơn nhiều so với magnesium hydroxide. (3) Bọt khí hydrogen sinh ra bám trên bề mặt magnesium nhiều hơn, cản trở phản ứng tiếp diễn.",
+      "options": [
+        "(1).",
+        "(1), (2) và (3).",
+        "(1) và (3).",
+        "(1) và (2)."
+      ],
+      "answer": "D",
+      "explanation": "Ba có tính khử mạnh hơn Mg và Ba(OH)₂ tan tốt hơn nhiều so với Mg(OH)₂ nên không tạo lớp màng cản trở bề mặt kim loại."
+    },
+    {
+      "id": "c7b25-m021",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Khi thực hiện thí nghiệm phản ứng của oxygen với kim loại nhóm IIA, hiện tượng nào sau đây không đúng?",
+      "options": [
+        "Ở điều kiện thường, beryllium bền trong không khí.",
+        "Magnesium không phản ứng với oxygen ở điều kiện thường.",
+        "Khi đốt nóng, các kim loại nhóm IIA đều cháy trong không khí.",
+        "Kim loại nhóm IIA khi cháy đều cho ngọn lửa có màu đặc trưng."
+      ],
+      "answer": "B",
+      "explanation": "Ở điều kiện thường, Mg vẫn phản ứng chậm với O₂ không khí tạo lớp màng oxide MgO mỏng bảo vệ bề mặt."
+    },
+    {
+      "id": "c7b25-m022",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Cho mỗi mảnh nhỏ kim loại Mg, Ca, Sr và Ba vào mỗi ống nghiệm chứa 5 mL nước. Quan sát hiện tượng thí nghiệm để dự đoán phản ứng với nước của kim loại nhóm IIA, nhận xét nào sau đây không đúng?",
+      "options": [
+        "Khí thoát ra trên bề mặt kim loại là khí hydrogen.",
+        "Barium có khối lượng riêng nhỏ nhất nên nổi trên mặt nước và tan nhanh.",
+        "Khả năng phản ứng với nước xếp theo thứ tự Mg < Ca < Sr < Ba.",
+        "Magnesium phản ứng chậm nhất do Mg(OH)₂ có độ tan nhỏ nhất."
+      ],
+      "answer": "B",
+      "explanation": "Ba có khối lượng riêng lớn nhất trong nhóm IIA (3,51 g/cm³ > 1 g/cm³) nên chìm trong nước, không nổi."
+    },
+    {
+      "id": "c7b25-m023",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Trong công nghiệp, kim loại kiềm thổ thường được điều chế bằng phương pháp điện phân nóng chảy muối chloride. Quá trình khử xảy ra tại cathode là",
+      "options": [
+        "M → M⁺ + 1e.",
+        "M⁺ + 1e → M.",
+        "M²⁺ + 2e → M.",
+        "M → M²⁺ + 2e."
+      ],
+      "answer": "C",
+      "explanation": "Tại cathode xảy ra quá trình khử cation kim loại: M²⁺ + 2e → M."
+    },
+    {
+      "id": "c7b25-m024",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Trong nhóm IIA, nguyên tố phổ biến trong vỏ Trái Đất là",
+      "options": [
+        "Rb và Sr.",
+        "Mg và Ba.",
+        "Mg và Ca.",
+        "Be và Ca."
+      ],
+      "answer": "C",
+      "explanation": "Mg và Ca là hai nguyên tố nhóm IIA phổ biến nhất trong vỏ Trái Đất."
+    },
+    {
+      "id": "c7b25-m025",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Trong chế độ dinh dưỡng hàng ngày, khi cơ thể không hấp thu được hoặc thiếu nguyên tố nào dưới đây sẽ dẫn đến nguy cơ loãng xương?",
+      "options": [
+        "Ba.",
+        "Mg.",
+        "Be.",
+        "Ca."
+      ],
+      "answer": "D",
+      "explanation": "Thiếu calcium (Ca) dẫn đến nguy cơ loãng xương."
+    },
+    {
+      "id": "c7b25-m026",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Kim loại nhóm IIA nào thường được thêm vào hợp kim nhôm để tăng độ bền và nhẹ?",
+      "options": [
+        "Beryllium (Be).",
+        "Magnesium (Mg).",
+        "Calcium (Ca).",
+        "Barium (Ba)."
+      ],
+      "answer": "B",
+      "explanation": "Magnesium (Mg) thường được thêm vào hợp kim nhôm (như hợp kim Al–Mg) để tăng độ bền và giữ khối lượng nhẹ."
+    },
+    {
+      "id": "c7b25-m027",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Calcium là nguyên tố kim loại đóng vai trò thiết yếu cho việc phát triển cơ thể động vật, đồng thời góp phần duy trì hoạt động của cơ bắp, truyền dẫn thần kinh, tăng cường khả năng miễn dịch,... Trong cơ thể người, phần lớn lượng calcium tập trung ở",
+      "options": [
+        "xương, răng.",
+        "máu.",
+        "cơ bắp.",
+        "tóc, móng."
+      ],
+      "answer": "A",
+      "explanation": "Trong cơ thể người, phần lớn calcium tập trung ở xương và răng (dưới dạng hydroxyapatite)."
+    },
+    {
+      "id": "c7b25-m028",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Những mô tả về ứng dụng hợp chất của calcium nào sau đây không chính xác?",
+      "options": [
+        "Đá vôi dùng để sản xuất xi măng, vôi sống, vôi tôi,…",
+        "Apatite dùng để sản xuất phân bón.",
+        "Vôi sống làm vật liệu xây dựng, khử chua đất, làm chất hút ẩm,…",
+        "Thạch cao dùng để làm vật liệu xây dựng, làm mềm nước cứng."
+      ],
+      "answer": "D",
+      "explanation": "Thạch cao (CaSO₄) không dùng để làm mềm nước cứng."
+    },
+    {
+      "id": "c7b25-m029",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Đơn chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Nguyên tố nhóm IIA được tìm thấy trong tự nhiên dưới dạng nào? (1) Các cation M²⁺ trong nước ao hồ, nước ngầm. (2) Các khoáng vật ít tan như carbonate, sulfate, silicate. (3) Các hợp chất ít tan trong răng, xương động vật.",
+      "options": [
+        "(1) và (2).",
+        "(1) và (3).",
+        "(1), (2) và (3).",
+        "(2) và (3)."
+      ],
+      "answer": "C",
+      "explanation": "Cả 3 dạng đều phổ biến trong tự nhiên."
+    },
+    {
+      "id": "c7b25-m030",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Khi đốt nóng tinh thể BaCl₂ trong ngọn lửa đèn khí không màu thì tạo ra ngọn lửa có màu",
+      "options": [
+        "tím nhạt.",
+        "đỏ son.",
+        "đỏ cam.",
+        "lục vàng."
+      ],
+      "answer": "D",
+      "explanation": "Hợp chất của Ba (như BaCl₂) khi đốt trên ngọn lửa đèn khí cho màu lục vàng (xanh lục)."
+    },
+    {
+      "id": "c7b25-m031",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Độ tan trong dãy muối sulfate từ MgSO₄ đến BaSO₄ biến đổi như thế nào?",
+      "options": [
+        "Tăng dần.",
+        "Giảm dần.",
+        "Không có quy luật.",
+        "Không đổi."
+      ],
+      "answer": "B",
+      "explanation": "Độ tan muối sulfate nhóm IIA giảm dần từ MgSO₄ (dễ tan) → CaSO₄ (ít tan) → SrSO₄ → BaSO₄ (không tan)."
+    },
+    {
+      "id": "c7b25-m032",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Ở nhiệt độ phòng, hydroxide nào sau đây có độ tan lớn nhất?",
+      "options": [
+        "Mg(OH)₂.",
+        "Sr(OH)₂.",
+        "Ba(OH)₂.",
+        "Ca(OH)₂."
+      ],
+      "answer": "C",
+      "explanation": "Độ tan hydroxide tăng dần từ Be(OH)₂ đến Ba(OH)₂ nên Ba(OH)₂ tan tốt nhất."
+    },
+    {
+      "id": "c7b25-m033",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Ở nhiệt thường, độ tan của các hydroxide tăng dần trong dãy từ Mg(OH)₂ đến Ba(OH)₂. Từ thông tin này có thể dự đoán được khả năng phản ứng với nước của các kim loại từ Mg đến Ba biến đổi như thế nào?",
+      "options": [
+        "Tăng dần.",
+        "Không đổi.",
+        "Không có quy luật.",
+        "Giảm dần."
+      ],
+      "answer": "A",
+      "explanation": "Độ tan hydroxide tăng dần làm lớp màng hydroxide dễ tách khỏi bề mặt kim loại → khả năng phản ứng với nước tăng dần từ Mg đến Ba."
+    },
+    {
+      "id": "c7b25-m034",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Trong dãy hydroxide của kim loại nhóm IIA từ Mg(OH)₂ đến Ba(OH)₂, hydroxide nào có độ tan nhỏ nhất ở 20 °C?",
+      "options": [
+        "Mg(OH)₂.",
+        "Sr(OH)₂.",
+        "Ba(OH)₂.",
+        "Ca(OH)₂."
+      ],
+      "answer": "A",
+      "explanation": "Trong dãy từ Mg(OH)₂ đến Ba(OH)₂, Mg(OH)₂ có độ tan nhỏ nhất."
+    },
+    {
+      "id": "c7b25-m035",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Tiến hành thí nghiệm theo các bước sau: Bước 1: Chuẩn bị hai ống nghiệm, ống (1) chứa 2 mL dung dịch CaCl₂, ống (2) chứa 2 mL dung dịch BaCl₂ 1M. Bước 2: Nhỏ đồng thời vào mỗi ống nghiệm 3 giọt dung dịch CuSO₄ 1 M, thấy ống (1) xuất hiện kết tủa chậm hơn và ít hơn so với ống (2). Nhận định nào sau đây đúng khi so sánh CaSO₄ với BaSO₄?",
+      "options": [
+        "Khó nhiệt phân hơn.",
+        "Khó thuỷ phân hơn.",
+        "Dễ kết tủa hơn.",
+        "Dễ tan hơn."
+      ],
+      "answer": "D",
+      "explanation": "Ống (1) kết tủa chậm và ít hơn → CaSO₄ dễ tan hơn BaSO₄."
+    },
+    {
+      "id": "c7b25-m036",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Muối nào sau đây chỉ tồn tại trong dung dịch và bị phân huỷ khi đun nóng?",
+      "options": [
+        "Ca(NO₃)₂.",
+        "CaSO₄.",
+        "CaCl₂.",
+        "Ca(HCO₃)₂."
+      ],
+      "answer": "D",
+      "explanation": "Ca(HCO₃)₂ chỉ tồn tại trong dung dịch và dễ bị phân hủy khi đun nóng: Ca(HCO₃)₂ → CaCO₃↓ + CO₂↑ + H₂O."
+    },
+    {
+      "id": "c7b25-m037",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Xét phản ứng phân hủy muối carbonate của kim loại nhóm IIA: MCO₃(s) →(t°) MO(s) + CO₂(g); Δ_rH°₂₉₈. Từ MgCO₃ đến BaCO₃, biến thiên enthalpy chuẩn của phản ứng biến đổi như thế nào?",
+      "options": [
+        "Không đổi.",
+        "Giảm dần.",
+        "Tăng dần.",
+        "Không có quy luật."
+      ],
+      "answer": "C",
+      "explanation": "Độ bền nhiệt muối carbonate tăng từ MgCO₃ đến BaCO₃ → Δ_rH°₂₉₈ của phản ứng nhiệt phân tăng dần."
+    },
+    {
+      "id": "c7b25-m038",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Trong dãy muối carbonate của kim loại nhóm IIA từ MgCO₃ đến BaCO₃, muối nào có nhiệt độ bắt đầu phân hủy cao nhất?",
+      "options": [
+        "BaCO₃.",
+        "CaCO₃.",
+        "MgCO₃.",
+        "SrCO₃."
+      ],
+      "answer": "A",
+      "explanation": "BaCO₃ bền nhiệt nhất nên có nhiệt độ bắt đầu phân hủy cao nhất (~1360 °C)."
+    },
+    {
+      "id": "c7b25-m039",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "NB",
+      "stem": "Độ bền nhiệt trong dãy muối carbonate từ MgCO₃ đến BaCO₃ biến đổi như thế nào?",
+      "options": [
+        "Tăng dần.",
+        "Giảm dần.",
+        "Không có quy luật.",
+        "Không đổi."
+      ],
+      "answer": "A",
+      "explanation": "Độ bền nhiệt muối carbonate tăng dần từ MgCO₃ đến BaCO₃."
+    },
+    {
+      "id": "c7b25-m040",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Cho phương trình hóa học của phản ứng nhiệt phân sau: 4M(NO₃)ₓ →(t°) 2M₂Oₓ + 4xNO₂ + xO₂. M là kim loại nào sau đây?",
+      "options": [
+        "Ca.",
+        "Mg.",
+        "K.",
+        "Ag."
+      ],
+      "answer": "B",
+      "explanation": "Muối nitrate của Mg nhiệt phân tạo oxide MgO, NO₂ và O₂ (Ca, K tạo nitrite ở t° thấp; Ag tạo kim loại Ag)."
+    },
+    {
+      "id": "c7b25-m041",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Nhiệt độ phân huỷ thành oxide của các muối carbonate của kim loại nhóm IIA giảm dần theo dãy",
+      "options": [
+        "MgCO₃, CaCO₃, SrCO₃, BaCO₃.",
+        "BaCO₃, SrCO₃, CaCO₃, MgCO₃.",
+        "BaCO₃, CaCO₃, SrCO₃, MgCO₃.",
+        "MgCO₃, BaCO₃, SrCO₃, CaCO₃."
+      ],
+      "answer": "B",
+      "explanation": "Nhiệt độ phân hủy giảm dần theo thứ tự độ bền nhiệt giảm: BaCO₃ > SrCO₃ > CaCO₃ > MgCO₃."
+    },
+    {
+      "id": "c7b25-m042",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Cho dung dịch Ca(OH)₂ vào dung dịch Ca(HCO₃)₂ sẽ",
+      "options": [
+        "có kết tủa trắng.",
+        "có bọt khí thoát ra.",
+        "có kết tủa trắng và bọt khí.",
+        "không có hiện tượng gì."
+      ],
+      "answer": "A",
+      "explanation": "Ca(OH)₂ + Ca(HCO₃)₂ → 2CaCO₃↓ (trắng) + 2H₂O."
+    },
+    {
+      "id": "c7b25-m043",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Cho dung dịch HCl vào dung dịch X thấy sủi bọt khí, nếu cho dung dịch Ca(OH)₂ vào dung dịch X sinh ra kết tủa. Dung dịch X là",
+      "options": [
+        "Na₂SO₄.",
+        "KNO₃.",
+        "Ca(HCO₃)₂.",
+        "BaCl₂."
+      ],
+      "answer": "C",
+      "explanation": "Ca(HCO₃)₂ + 2HCl → CaCl₂ + 2CO₂↑ + 2H₂O; Ca(HCO₃)₂ + Ca(OH)₂ → 2CaCO₃↓ + 2H₂O."
+    },
+    {
+      "id": "c7b25-m044",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Chất nào sau đây không bị phân huỷ khi đun nóng?",
+      "options": [
+        "Mg(NO₃)₂",
+        "CaCO₃.",
+        "Na₂CO₃.",
+        "Mg(OH)₂."
+      ],
+      "answer": "C",
+      "explanation": "Muối carbonate trung hòa của kim loại kiềm (Na₂CO₃) bền nhiệt, không bị phân hủy khi đun nóng."
+    },
+    {
+      "id": "c7b25-m045",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Trường hợp nào không xảy ra phản ứng đối với dung dịch Ca(HCO₃)₂ khi",
+      "options": [
+        "đun nóng.",
+        "trộn với dung dịch Ca(OH)₂.",
+        "trộn với dung dịch HCl.",
+        "cho NaCl vào."
+      ],
+      "answer": "D",
+      "explanation": "Dung dịch Ca(HCO₃)₂ không phản ứng với NaCl."
+    },
+    {
+      "id": "c7b25-m046",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Hợp chất của calcium nào sau đây không gặp trong tự nhiên?",
+      "options": [
+        "CaCO₃.",
+        "CaSO₄.",
+        "Ca(HCO₃)₂.",
+        "CaO."
+      ],
+      "answer": "D",
+      "explanation": "CaO (vôi sống) phản ứng mạnh với hơi ẩm và CO₂ nên không tồn tại trong tự nhiên."
+    },
+    {
+      "id": "c7b25-m047",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Phản ứng nào sau đây được gọi là phản ứng tôi vôi?",
+      "options": [
+        "CaCO₃ t o → CaO + CO₂.",
+        "2Ca + O₂ → 2CaO.",
+        "Ca + 2H₂O → Ca(OH)₂ + H₂.",
+        "CaO + H₂O → Ca(OH)₂."
+      ],
+      "answer": "D",
+      "explanation": "Phản ứng tôi vôi: CaO + H₂O → Ca(OH)₂."
+    },
+    {
+      "id": "c7b25-m048",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Phản ứng nào sau đây được gọi là phản ứng nung vôi?",
+      "options": [
+        "CaCO₃ t o → CaO + CO₂.",
+        "2Ca + O₂ → 2CaO.",
+        "Ca + 2H₂O → Ca(OH)₂ + H₂.",
+        "CaO + H₂O → Ca(OH)₂."
+      ],
+      "answer": "A",
+      "explanation": "Phản ứng nung vôi: CaCO₃ →(t°) CaO + CO₂."
+    },
+    {
+      "id": "c7b25-m049",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Hiện tượng “nước chảy đá mòn” và hiện tượng “xâm thực” của nước mưa vào các phiến đá vôi là do trong nước có hoà tan khí nào sau đây?",
+      "options": [
+        "O₂.",
+        "N₂.",
+        "CO₂.",
+        "CH₄."
+      ],
+      "answer": "C",
+      "explanation": "Nước mưa hòa tan khí CO₂ tạo phản ứng xâm thực đá vôi: CaCO₃ + CO₂ + H₂O ⇌ Ca(HCO₃)₂."
+    },
+    {
+      "id": "c7b25-m050",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Khi để vôi sống trong không khí ẩm một thời gian sẽ có hiện tượng một phần bị chuyển hoá trở lại thành đá vôi. Khí nào sau đây có trong không khí gây ra hiện tượng trên?",
+      "options": [
+        "Oxygen.",
+        "Methane.",
+        "Nitrogen.",
+        "Carbon dioxide."
+      ],
+      "answer": "D",
+      "explanation": "CaO hút ẩm thành Ca(OH)₂ rồi tác dụng với CO₂ trong không khí tạo lại CaCO₃ (đá vôi)."
+    },
+    {
+      "id": "c7b25-m051",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Phản ứng giải thích sự hình thành thạch nhũ trong các hang động núi đá vôi là:",
+      "options": [
+        "CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂.",
+        "CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O.",
+        "CaCO₃ →(t°) CaO + CO₂.",
+        "Ca(HCO₃)₂ → CaCO₃↓ + CO₂↑ + H₂O."
+      ],
+      "answer": "D",
+      "explanation": "Sự hình thành thạch nhũ là quá trình phân hủy chậm: Ca(HCO₃)₂ → CaCO₃↓ + CO₂↑ + H₂O."
+    },
+    {
+      "id": "c7b25-m052",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Vôi sống có tính hút ẩm mạnh nên được sử dụng để làm khô khí trong phòng thí nghiệm. Không sử dụng vôi sống để làm khô khí nào sau đây?",
+      "options": [
+        "O₂.",
+        "H₂.",
+        "CO₂.",
+        "N₂."
+      ],
+      "answer": "C",
+      "explanation": "CaO có tính base nên phản ứng với CO₂ (oxide acid), không dùng làm khô khí CO₂."
+    },
+    {
+      "id": "c7b25-m053",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Để vôi sống (CaO) lâu ngày trong không khí, vôi sống sẽ cứng lại và giảm chất lượng. Hiện tượng này được giải thích bằng phản ứng nào dưới đây?",
+      "options": [
+        "2CaO → 2Ca + O₂.",
+        "CaO + CO₂ → CaCO₃.",
+        "CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂.",
+        "CaO + H₂O → Ca(OH)₂."
+      ],
+      "answer": "B",
+      "explanation": "CaO tác dụng với CO₂ (và hơi ẩm) trong không khí tạo CaCO₃ làm vôi sống vón cứng, giảm chất lượng."
+    },
+    {
+      "id": "c7b25-m054",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Trong đời sống, người ta dùng sữa vôi để quét lên tường, tạo lớp rắn, mịn, màu trắng trên bức tường. Hiện tượng này được giải thích bằng phản ứng nào dưới đây?",
+      "options": [
+        "Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.",
+        "CaO + CO₂ → CaCO₃.",
+        "Ca(OH)₂ + 2CO₂ → Ca(HCO₃)₂.",
+        "CaO + H₂O → Ca(OH)₂."
+      ],
+      "answer": "A",
+      "explanation": "Sữa vôi Ca(OH)₂ hấp thụ CO₂ không khí tạo lớp CaCO₃ trắng mịn: Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O."
+    },
+    {
+      "id": "c7b25-m055",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Hang Sơn Đoòng tại tỉnh Quảng Bình, Việt Nam là hang động tự nhiên lớn nhất và có thạch nhũ đẹp nhất thế giới. Thạch nhũ trong hang động được tạo thành bởi phản ứng nào sau đây?",
+      "options": [
+        "Ca(HCO₃)₂ → CaCO₃↓ + CO₂↑ + H₂O.",
+        "Ca(OH)₂ + CO₂ → CaCO₃↓ + H₂O.",
+        "CaCO₃ + CO₂ + H₂O → Ca(HCO₃)₂.",
+        "CaCl₂ + Na₂CO₃ → CaCO₃↓ + 2NaCl."
+      ],
+      "answer": "A",
+      "explanation": "Thạch nhũ tạo thành nhờ phản ứng: Ca(HCO₃)₂ → CaCO₃↓ + CO₂↑ + H₂O."
+    },
+    {
+      "id": "c7b25-m056",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Có thể nhận biết dung dịch BaCl₂ bằng dung dịch chất nào sau đây?",
+      "options": [
+        "NaOH.",
+        "Na₂CO₃.",
+        "NaCl.",
+        "NaNO₃."
+      ],
+      "answer": "B",
+      "explanation": "BaCl₂ + Na₂CO₃ → BaCO₃↓ (trắng) + 2NaCl."
+    },
+    {
+      "id": "c7b25-m057",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "VD",
+      "stem": "Có thể phân biệt 3 dung dịch: KOH, HCl, H₂SO₄ (loãng) bằng một thuốc thử là",
+      "options": [
+        "giấy quỳ tím.",
+        "Zn.",
+        "Al.",
+        "BaCO₃."
+      ],
+      "answer": "D",
+      "explanation": "BaCO₃: không tan trong KOH; tan và sủi bọt khí trong HCl; tan, sủi bọt khí và tạo kết tủa trắng BaSO₄ trong H₂SO₄ loãng."
+    },
+    {
+      "id": "c7b25-m058",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "VD",
+      "stem": "Thuốc thử dùng để phân biệt 3 dung dịch riêng biệt: NaCl, NaHSO₄, HCl là",
+      "options": [
+        "NH₄Cl.",
+        "2 CO 3.",
+        "BaCO₃.",
+        "BaCl₂."
+      ],
+      "answer": "C",
+      "explanation": "BaCO₃: không tan trong NaCl; tan tạo khí và kết tủa trắng trong NaHSO₄; tan tạo khí không kết tủa trong HCl."
+    },
+    {
+      "id": "c7b25-m059",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "VD",
+      "stem": "Cho nước vôi trong lần lượt vào từng dung dịch: HNO₃, Na₂CO₃, Ba(HCO₃)₂, NaHSO₄. Số trường hợp có phản ứng xảy ra là",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "D",
+      "explanation": "Ca(OH)₂ tác dụng với cả 4 dung dịch: HNO₃ (trung hòa), Na₂CO₃ (CaCO₃↓), Ba(HCO₃)₂ (CaCO₃↓ + BaCO₃↓), NaHSO₄ (trung hòa + CaSO₄ ít tan)."
+    },
+    {
+      "id": "c7b25-m060",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Ở nơi tồn ứ rác thải, chất nào sau đây được các công nhân vệ sinh môi trường dùng để xử lí tạm thời nhằm sát trùng, diệt khuẩn, phòng chống dịch bệnh?",
+      "options": [
+        "Cát vàng.",
+        "Than đá.",
+        "Đá vôi.",
+        "Vôi bột."
+      ],
+      "answer": "D",
+      "explanation": "Vôi bột (CaO/Ca(OH)₂) có tính kiềm mạnh, dùng rắc khử trùng, diệt khuẩn nơi rác thải."
+    },
+    {
+      "id": "c7b25-m061",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Khi đun nóng đến 160 °C, thạch cao sống mất một phần nước trở thành thạch cao nung, được dùng để đúc khuôn trong điêu khắc, bó bột trong y học. Thành phần hoá học của thạch cao nung là",
+      "options": [
+        "CaSO₄.0,5H₂O.",
+        "Ca(H₂PO₄)₂.",
+        "CaCO₃.",
+        "Ca(OH)₂."
+      ],
+      "answer": "A",
+      "explanation": "Thạch cao nung có công thức CaSO₄·0,5H₂O (hoặc 2CaSO₄·H₂O)."
+    },
+    {
+      "id": "c7b25-m062",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Hợp chất nào của calcium là thành phần hoá học chính của quặng apatite và phosphorite, được dùng trong công nghiệp sản xuất phân bón superphosphate?",
+      "options": [
+        "CaCO₃.",
+        "Ca₃(PO₄)₂.",
+        "Ca₃P₂.",
+        "Ca(OH)₂."
+      ],
+      "answer": "B",
+      "explanation": "Thành phần chính của quặng apatite và phosphorite là Ca₃(PO₄)₂."
+    },
+    {
+      "id": "c7b25-m063",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Trong nông nghiệp, trộn urea hoặc phân đạm ammonium với chất nào sau đây thì sẽ làm giảm đáng kể tác dụng của phân đạm?",
+      "options": [
+        "KNO₃.",
+        "Ca(H₂PO₄)₂.",
+        "Ca(OH)₂.",
+        "KCl."
+      ],
+      "answer": "C",
+      "explanation": "Ca(OH)₂ có tính kiềm, phản ứng với phân đạm ammonium (NH₄⁺ + OH⁻ → NH₃↑ + H₂O) làm thất thoát đạm."
+    },
+    {
+      "id": "c7b25-m064",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Các hợp chất dễ tan của kim loại kiềm, kiềm thổ là thành phần cung cấp dinh dưỡng của nhiều loại phân bón hoá học phổ biến. Hợp chất nào sau đây dễ tan, là thành phần dinh dưỡng chính trong phân bón superphosphate?",
+      "options": [
+        "KCl.",
+        "CaSO₄.2H₂O.",
+        "NaNO₃.",
+        "Ca(H₂PO₄)₂."
+      ],
+      "answer": "D",
+      "explanation": "Thành phần dinh dưỡng dễ tan chính trong phân superphosphate là Ca(H₂PO₄)₂."
+    },
+    {
+      "id": "c7b25-m065",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Hợp chất Y của calcium là thành phần chính của vỏ các loại ốc, sò,… Ngoài ra Y được sử dụng rộng rãi trong sản xuất vôi, xi măng, thuỷ tinh, chất phụ gia trong công nghiệp thực phẩm. Hợp chất Y là",
+      "options": [
+        "CaO.",
+        "CaCO₃.",
+        "Ca(OH)₂.",
+        "Ca₃(PO₄)₂."
+      ],
+      "answer": "B",
+      "explanation": "Vỏ ốc, sò, đá vôi có thành phần chính là CaCO₃."
+    },
+    {
+      "id": "c7b25-m066",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Hợp chất kim loại kiềm thổ",
+      "level": "TH",
+      "stem": "Nước thải công nghiệp thường chứa các ion kim loại nặng như Hg²⁺, Pb²⁺, Fe³⁺. Để xử lí sơ bộ và làm giảm nồng độ các ion kim loại nặng với chi phí thấp, người ta sử dụng dung dịch chất nào sau đây?",
+      "options": [
+        "HCl.",
+        "NaCl.",
+        "Ca(OH)₂.",
+        "K₂SO₄."
+      ],
+      "answer": "C",
+      "explanation": "Ca(OH)₂ rẻ tiền, tạo kết tủa hydroxide ít tan với ion kim loại nặng (Fe(OH)₃, Pb(OH)₂...)."
+    },
+    {
+      "id": "c7b25-m067",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Nước cứng là nước chứa nhiều ion",
+      "options": [
+        "Ca²⁺, Mg²⁺.",
+        "Mg²⁺, Na⁺.",
+        "Ca²⁺, Ba²⁺.",
+        "Ca²⁺, K⁺."
+      ],
+      "answer": "A",
+      "explanation": "Nước cứng là nước chứa nhiều cation Ca²⁺ và Mg²⁺."
+    },
+    {
+      "id": "c7b25-m068",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Nước cứng gây nhiều tác hại trong đời sống và sản xuất như đóng cặn đường ống dẫn nước, làm cho xà phòng có ít bọt khi giặt quần áo, làm giảm mùi vị thực phẩm khi nấu ăn. Nước cứng là nước có chứa nhiều các ion",
+      "options": [
+        "Mg²⁺ và Ca²⁺.",
+        "Na⁺ và K⁺.",
+        "F⁻ và Cl⁻.",
+        "SO₄²⁻ và CO₃²⁻."
+      ],
+      "answer": "A",
+      "explanation": "Nước cứng chứa nhiều ion Mg²⁺ và Ca²⁺."
+    },
+    {
+      "id": "c7b25-m069",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Loại nước gặp nhiều trong tự nhiên (nước ngầm, nước mặt) là",
+      "options": [
+        "nước mềm.",
+        "nước cứng vĩnh cửu.",
+        "nước cứng tạm thời.",
+        "nước cứng toàn phần."
+      ],
+      "answer": "D",
+      "explanation": "Nước tự nhiên (nước ngầm, nước mặt) thường chứa đồng thời HCO₃⁻ và Cl⁻/SO₄²⁻ nên chủ yếu là nước cứng toàn phần."
+    },
+    {
+      "id": "c7b25-m070",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Một mẫu nước tự nhiên có chứa lượng lớn các ion: Ca²⁺, Mg²⁺, HCO₃⁻, Cl⁻. Mẫu nước trên thuộc loại",
+      "options": [
+        "nước có tính cứng toàn phần.",
+        "nước có tính cứng vĩnh cửu.",
+        "nước có tính cứng tạm thời.",
+        "nước mềm."
+      ],
+      "answer": "A",
+      "explanation": "Chứa đồng thời HCO₃⁻ (tạm thời) và Cl⁻ (vĩnh cửu) → nước có tính cứng toàn phần."
+    },
+    {
+      "id": "c7b25-m071",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Một mẫu nước sinh hoạt chứa một lượng nhiều các ion: Ca²⁺, Mg²⁺, Cl⁻, SO₄²⁻. Nước trong cốc trên thuộc loại gì?",
+      "options": [
+        "Nước mềm.",
+        "Nước có tính cứng vĩnh cửu.",
+        "Nước có tính cứng tạm thời.",
+        "Nước có tính cứng toàn phần."
+      ],
+      "answer": "B",
+      "explanation": "Chứa Ca²⁺, Mg²⁺ và Cl⁻, SO₄²⁻ (không có HCO₃⁻) → nước có tính cứng vĩnh cửu."
+    },
+    {
+      "id": "c7b25-m072",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Một mẫu nước cứng khi đun nóng thấy xuất hiện kết tủa. Mẫu nước đó thuộc loại nước cứng",
+      "options": [
+        "tạm thời.",
+        "vĩnh cửu.",
+        "toàn phần.",
+        "tạm thời hoặc toàn phần."
+      ],
+      "answer": "D",
+      "explanation": "Đun nóng có kết tủa chứng tỏ có HCO₃⁻ → có thể là nước cứng tạm thời hoặc nước cứng toàn phần."
+    },
+    {
+      "id": "c7b25-m073",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Nước cứng tạm thời có chứa nhiều ion Ca²⁺, Mg²⁺ và",
+      "options": [
+        "SO₄²⁻.",
+        "NO₃⁻.",
+        "Cl⁻.",
+        "HCO₃⁻."
+      ],
+      "answer": "D",
+      "explanation": "Nước cứng tạm thời chứa nhiều Ca²⁺, Mg²⁺ và anion HCO₃⁻."
+    },
+    {
+      "id": "c7b25-m074",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Một loại nước cứng khi đun sôi thì chỉ giảm bớt một phần tính cứng. Trong loại nước này có hoà tan những hợp chất nào sau đây?",
+      "options": [
+        "MgCl₂ và CaCl₂.",
+        "Ca(HCO₃)₂ và Mg(HCO₃)₂.",
+        "CaSO₄ và MgCl₂.",
+        "Ca(HCO₃)₂ và MgSO₄."
+      ],
+      "answer": "D",
+      "explanation": "Đun sôi chỉ giảm một phần tính cứng → nước cứng toàn phần, chứa cả muối HCO₃⁻ và muối SO₄²⁻/Cl⁻ → Ca(HCO₃)₂ và MgSO₄."
+    },
+    {
+      "id": "c7b25-m075",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Nhận định nào sau đây về nước cứng tạm thời không đúng?",
+      "options": [
+        "Chứa nhiều ion Mg²⁺, Ca²⁺.",
+        "Chứa nhiều ion HCO₃⁻.",
+        "Chứa nhiều ion Cl⁻, SO₄²⁻.",
+        "Đun sôi trở thành nước mềm."
+      ],
+      "answer": "C",
+      "explanation": "Nước cứng tạm thời chỉ chứa anion HCO₃⁻, không chứa nhiều Cl⁻, SO₄²⁻."
+    },
+    {
+      "id": "c7b25-m076",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Một cốc nước chứa nhiều các ion sau: Ca²⁺, Mg²⁺, Cl⁻, SO₄²⁻. Nước trong cốc trên thuộc loại",
+      "options": [
+        "có tính cứng vĩnh cửu.",
+        "không có tính cứng.",
+        "có tính cứng tạm thời.",
+        "có tính cứng toàn phần."
+      ],
+      "answer": "A",
+      "explanation": "Chứa Ca²⁺, Mg²⁺, Cl⁻, SO₄²⁻ → nước có tính cứng vĩnh cửu."
+    },
+    {
+      "id": "c7b25-m077",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Nước chứa nhiều các ion nào sau đây có tính cứng toàn phần?",
+      "options": [
+        "Mg²⁺, Ca²⁺, HCO₃⁻, SO₄²⁻.",
+        "Na⁺, K⁺, SO₄²⁻, Cl⁻.",
+        "Mg²⁺, Ca²⁺, HCO₃⁻.",
+        "Mg²⁺, Ca²⁺, SO₄²⁻, Cl⁻."
+      ],
+      "answer": "A",
+      "explanation": "Chứa Mg²⁺, Ca²⁺ cùng cả HCO₃⁻ và SO₄²⁻ → nước có tính cứng toàn phần."
+    },
+    {
+      "id": "c7b25-m078",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Một loại nước cứng khi đun sôi thì trở thành nước mềm. Trong loại nước này có hoà tan những hợp chất nào sau đây?",
+      "options": [
+        "Ca(HCO₃)₂ và Mg(HCO₃)₂.",
+        "Ca(HCO₃)₂ và MgSO₄.",
+        "CaSO₄ và MgCl₂.",
+        "MgCl₂ và CaCl₂."
+      ],
+      "answer": "A",
+      "explanation": "Đun sôi trở thành nước mềm → nước cứng tạm thời, chứa Ca(HCO₃)₂ và Mg(HCO₃)₂."
+    },
+    {
+      "id": "c7b25-m079",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Trong các mẫu nước cứng sau đây, nước cứng tạm thời là",
+      "options": [
+        "dung dịch Ca(HCO₃)₂.",
+        "dung dịch MgSO₄.",
+        "dung dịch CaCl₂.",
+        "dung dịch Mg(NO₃)₂."
+      ],
+      "answer": "A",
+      "explanation": "Dung dịch Ca(HCO₃)₂ là nước cứng tạm thời."
+    },
+    {
+      "id": "c7b25-m080",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "NB",
+      "stem": "Nhận định nào sau đây không đúng?",
+      "options": [
+        "Nước chứa ít hoặc không có các ion Ca²⁺, Mg²⁺ gọi là nước mềm.",
+        "Nước cứng có chứa anion HCO₃⁻ là nước cứng tạm thời, còn chứa anion Cl⁻ hoặc SO₄²⁻ hoặc cả hai là nước cứng vĩnh cửu.",
+        "Nước có nhiều Ca²⁺ và Mg²⁺ gọi là nước cứng vĩnh cửu.",
+        "Nước tự nhiên (nước mưa, tuyết, băng tan,...) thuộc loại nước mềm."
+      ],
+      "answer": "C",
+      "explanation": "Nước chứa nhiều Ca²⁺, Mg²⁺ chỉ kết luận là nước cứng (có thể tạm thời, vĩnh cửu hoặc toàn phần)."
+    },
+    {
+      "id": "c7b25-m081",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Bình thuỷ dùng để đun nước lâu ngày bị đóng cặn, có thể dùng dung dịch nào sau đây để hoà tan lớp cặn?",
+      "options": [
+        "Nước vôi.",
+        "Rượu uống.",
+        "Giấm ăn.",
+        "Muối ăn."
+      ],
+      "answer": "C",
+      "explanation": "Cặn ấm đun nước chủ yếu là CaCO₃, MgCO₃ → tan được trong giấm ăn (CH₃COOH)."
+    },
+    {
+      "id": "c7b25-m082",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Để tẩy lớp cặn bám dưới đáy dụng cụ đun, đựng nước nóng trong gia đình, người ta có thể sử dụng dung dịch nào sau đây?",
+      "options": [
+        "Ethyl alcohol.",
+        "Muối ăn.",
+        "Giấm ăn.",
+        "Đường kính."
+      ],
+      "answer": "C",
+      "explanation": "Dùng giấm ăn (dung dịch CH₃COOH) để hòa tan cặn carbonate CaCO₃/MgCO₃."
+    },
+    {
+      "id": "c7b25-m083",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Khi đun nóng nước tự nhiên, muối nào sau đây bị phân huỷ tạo thành cặn đá vôi trong phích nước, ấm đun nước?",
+      "options": [
+        "Ca₃(PO₄)₂.",
+        "CaCl₂.",
+        "CaSO₄.",
+        "Ca(HCO₃)₂."
+      ],
+      "answer": "D",
+      "explanation": "Khi đun nóng, Ca(HCO₃)₂ bị phân hủy tạo kết tủa CaCO₃ bám thành cặn."
+    },
+    {
+      "id": "c7b25-m084",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Đặc điểm nào dưới đây không phải của nước cứng?",
+      "options": [
+        "Làm tăng tính acid của nước, gây ngộ độc nước uống.",
+        "Làm giảm tác dụng của xà phòng.",
+        "Làm tắc các đường ống dẫn nước nóng trong sản xuất và trong đời sống.",
+        "Nấu đồ ăn bằng nước cứng sẽ giảm mùi vị thực phẩm."
+      ],
+      "answer": "A",
+      "explanation": "Nước cứng không làm tăng tính acid và không gây ngộ độc nước uống."
+    },
+    {
+      "id": "c7b25-m085",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Cho các nhận định sau về tác hại của nước cứng: (1) làm giảm bọt khi giặt quần áo bằng xà phòng; (2) làm đường ống dẫn nước đóng cặn, giảm lưu lượng nước; (3) làm thức ăn lâu chín và giảm mùi vị; (4) làm nồi hơi phủ cặn, gây tốn nhiên liệu và có nguy cơ gây nổ. Số nhận định đúng là",
+      "options": [
+        "2.",
+        "1.",
+        "3.",
+        "4."
+      ],
+      "answer": "D",
+      "explanation": "Cả 4 nhận định về tác hại của nước cứng đều đúng."
+    },
+    {
+      "id": "c7b25-m086",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Nguyên tắc làm mềm nước cứng là làm giảm nồng độ của các ion nào sau đây?",
+      "options": [
+        "Sulfate và chloride.",
+        "Nitrate và hydrogencarbonate.",
+        "Magnesium và calcium.",
+        "Sodium và potassium."
+      ],
+      "answer": "C",
+      "explanation": "Nguyên tắc làm mềm nước cứng là làm giảm nồng độ các ion Ca²⁺ và Mg²⁺."
+    },
+    {
+      "id": "c7b25-m087",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Nguyên tắc làm mềm nước là làm giảm nồng độ của",
+      "options": [
+        "ion Ca²⁺, Mg²⁺.",
+        "ion HCO₃⁻.",
+        "ion Cl⁻, SO₄²⁻.",
+        "ion Ca²⁺."
+      ],
+      "answer": "A",
+      "explanation": "Làm mềm nước cứng là làm giảm nồng độ các cation Ca²⁺, Mg²⁺."
+    },
+    {
+      "id": "c7b25-m088",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Chất nào sau đây không dùng để làm mềm nước cứng tạm thời?",
+      "options": [
+        "Na₃PO₄.",
+        "Ca(OH)₂.",
+        "Na₂CO₃.",
+        "CH₃COOH."
+      ],
+      "answer": "D",
+      "explanation": "CH₃COOH không làm giảm nồng độ Ca²⁺, Mg²⁺ nên không dùng làm mềm nước cứng."
+    },
+    {
+      "id": "c7b25-m089",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Chất nào sau đây có thể làm mềm nước cứng vĩnh cửu là",
+      "options": [
+        "Ca(OH)₂.",
+        "NaCl.",
+        "Na₃PO₄.",
+        "HCl."
+      ],
+      "answer": "C",
+      "explanation": "Na₃PO₄ tạo kết tủa Ca₃(PO₄)₂, Mg₃(PO₄)₂ nên làm mềm được nước cứng vĩnh cửu."
+    },
+    {
+      "id": "c7b25-m090",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Cách nào sau đây không sử dụng để làm mềm nước có tính cứng vĩnh cửu?",
+      "options": [
+        "Dùng dung dịch Na₂CO₃.",
+        "Đun sôi nước.",
+        "Dùng dung dịch Na₃PO₄.",
+        "Dùng phương pháp trao đổi ion."
+      ],
+      "answer": "B",
+      "explanation": "Đun sôi chỉ làm mềm nước cứng tạm thời, không làm mềm được nước cứng vĩnh cửu."
+    },
+    {
+      "id": "c7b25-m091",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Chất làm mềm nước có tính cứng toàn phần là",
+      "options": [
+        "CaSO₄.",
+        "NaCl.",
+        "Na₂CO₃.",
+        "CaCO₃."
+      ],
+      "answer": "C",
+      "explanation": "Na₂CO₃ kết tủa hết Ca²⁺, Mg²⁺ nên làm mềm được nước cứng toàn phần."
+    },
+    {
+      "id": "c7b25-m092",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Hai chất nào sau đây được dùng để làm mềm nước có tính cứng vĩnh cửu?",
+      "options": [
+        "NaCl và Ca(OH)₂.",
+        "Na₂CO₃ và Na₃PO₄.",
+        "Na₂CO₃ và Ca(OH)₂.",
+        "Na₂CO₃ và HCl."
+      ],
+      "answer": "B",
+      "explanation": "Na₂CO₃ và Na₃PO₄ đều làm mềm được nước cứng vĩnh cửu."
+    },
+    {
+      "id": "c7b25-m093",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Phân tích một mẫu nước tự nhiên thấy chứa nhiều các ion: Na⁺, Ca²⁺, HCO₃⁻, Cl⁻ và SO₄²⁻. Chất nào sau đây có thể làm mềm mẫu nước trên?",
+      "options": [
+        "Na₂CO₃.",
+        "Ca(OH)₂.",
+        "NaOH.",
+        "HCl."
+      ],
+      "answer": "A",
+      "explanation": "Mẫu nước có tính cứng toàn phần → dùng Na₂CO₃ kết tủa hết Ca²⁺."
+    },
+    {
+      "id": "c7b25-m094",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "VD",
+      "stem": "Trong cốc nước chứa 0,01 mol Na⁺; 0,02 mol Ca²⁺, 0,01 mol Mg²⁺; 0,05 mol HCO₃⁻ và 0,02 mol Cl⁻. Đun sôi cốc nước hồi lâu, nước thu được là",
+      "options": [
+        "nước cứng tạm thời.",
+        "nước cứng vĩnh cửu.",
+        "nước mềm.",
+        "nước cứng toàn phần."
+      ],
+      "answer": "B",
+      "explanation": "Đun sôi: 0,05 mol HCO₃⁻ tạo 0,025 mol CO₃²⁻ < tổng n(Ca²⁺ + Mg²⁺) = 0,03 mol → vẫn còn 0,005 mol Ca²⁺/Mg²⁺ và Cl⁻ → nước cứng vĩnh cửu."
+    },
+    {
+      "id": "c7b25-m095",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Đặc điểm nào sau đây là điểm chung của nước có tính cứng vĩnh cửu và nước có tính cứng toàn phần?",
+      "options": [
+        "Đều có thể làm mềm bằng Na₃PO₄.",
+        "Đều không chứa anion HCO₃⁻.",
+        "Đều bị mất một phần tính cứng khi đun sôi nước.",
+        "Thành phần anion giống nhau."
+      ],
+      "answer": "A",
+      "explanation": "Cả nước cứng vĩnh cửu và toàn phần đều làm mềm được bằng Na₃PO₄ (hoặc Na₂CO₃)."
+    },
+    {
+      "id": "c7b25-m096",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Nước cứng",
+      "level": "TH",
+      "stem": "Cho các phương pháp sau: (1) dùng nhiệt, (2) dùng dung dịch K₂CO₃, (3) dùng nhựa trao đổi ion, (4) dùng dung dịch Ca(OH)₂. Số phương pháp có khả năng làm mềm nước có tính cứng tạm thời là",
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": "D",
+      "explanation": "Cả 4 phương pháp đều làm mềm được nước cứng tạm thời (với Ca(OH)₂ dùng lượng vừa đủ)."
+    },
+    {
+      "id": "c7b25-t097",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Kim loại ở nhóm IA và IIA đều thuộc nguyên tố s, ở vị trí đứng đầu mỗi chu kì trong bảng tuần hoàn các nguyên tố hoá học và đều có màu trắng ánh kim. Về tính chất, chúng cũng có một số điểm tương đối giống nhau.",
+      "statements": [
+        {
+          "text": "Các kim loại nhóm IA và IIA đều có khối lượng riêng thấp và thuộc loại kim loại nhẹ.",
+          "answer": true
+        },
+        {
+          "text": "Tính khử của kim loại nhóm IA mạnh hơn nhóm IIA ở cùng chu kì.",
+          "answer": true
+        },
+        {
+          "text": "Một số kim loại nhóm IIA có tính chất vật lí biến đổi không theo xu hướng là do chúng không có cùng kiểu mạng tinh thể.",
+          "answer": true
+        },
+        {
+          "text": "Trong tự nhiên, các nguyên tố nhóm IA và IIA chỉ tồn tại dưới dạng đơn chất.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng (đều có D < 5 g/cm³). b) Đúng. c) Đúng. d) Sai: trong tự nhiên chỉ tồn tại dạng hợp chất."
+    },
+    {
+      "id": "c7b25-t098",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Thực hiện thí nghiệm đốt cháy kim loại nhóm IIA (R) trong khí oxygen: Cho mỗi mẩu kim loại Mg, Ca và Ba vào các muôi sắt, hơ nóng trên ngọn lửa đèn cồn, sau đó đưa nhanh vào các bình tam giác chịu nhiệt chứa khí oxygen.",
+      "statements": [
+        {
+          "text": "Các kim loại bốc cháy với mức độ tăng dần: Mg, Ca và Ba.",
+          "answer": true
+        },
+        {
+          "text": "Các kim loại đều cháy mạnh tạo ngọn lửa màu vàng.",
+          "answer": false
+        },
+        {
+          "text": "Các phản ứng trên xảy ra theo phương trình hoá học: 2M + O₂ → 2MO.",
+          "answer": true
+        },
+        {
+          "text": "Lấy các chất rắn thu được sau khi đốt, cho vào mỗi cốc nước và khuấy lên, thấy các chất rắn đều tan hoàn toàn trong nước.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Sai: Mg cháy sáng trắng, Ca đỏ cam, Ba lục vàng (Na mới màu vàng). c) Đúng. d) Sai: MgO hầu như không tan trong nước."
+    },
+    {
+      "id": "c7b25-t099",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Mỗi phát biểu nào sau đây là đúng hay sai?",
+      "statements": [
+        {
+          "text": "Thạch cao sống có công thức CaSO₄.2H₂O.",
+          "answer": true
+        },
+        {
+          "text": "Dùng dung dịch HCl có thể làm mềm nước cứng tạm thời.",
+          "answer": false
+        },
+        {
+          "text": "Dùng giấm ăn đặc có thể làm sạch cặn ở đáy ấm đun nước.",
+          "answer": true
+        },
+        {
+          "text": "Phản ứng giữa NaHCO₃ và Ba(OH)₂ tạo kết tủa và khí.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Sai: HCl không làm giảm nồng độ Ca²⁺, Mg²⁺. c) Đúng: CH₃COOH hòa tan CaCO₃. d) Sai: NaHCO₃ + Ba(OH)₂ chỉ tạo kết tủa BaCO₃, không sinh khí."
+    },
+    {
+      "id": "c7b25-t100",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "VD",
+      "stem": "Cho độ tan của các hydroxide kim loại nhóm IIA ở 20 °C như sau:\n<table><thead><tr><th>Hydroxide</th><th>Mg(OH)₂</th><th>Ca(OH)₂</th><th>Sr(OH)₂</th><th>Ba(OH)₂</th></tr></thead><tbody><tr><td>Độ tan (g/100 g nước)</td><td>0,00125</td><td>0,173</td><td>1,77</td><td>3,89</td></tr></tbody></table>",
+      "statements": [
+        {
+          "text": "Độ tan của các hydroxide giảm dần từ Mg(OH)₂ đến Ba(OH)₂.",
+          "answer": false
+        },
+        {
+          "text": "Mức độ phản ứng với nước tăng dần từ Mg đến Ba.",
+          "answer": true
+        },
+        {
+          "text": "Ở 20 °C, nồng độ dung dịch Ba(OH)₂ bão hoà là 3,89%.",
+          "answer": false
+        },
+        {
+          "text": "Mg(OH)₂ là chất không tan, Ca(OH)₂ là chất ít tan.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Sai: độ tan tăng dần từ Mg(OH)₂ đến Ba(OH)₂. b) Đúng. c) Sai: C% = 3,89 / (100 + 3,89) = 3,74%. d) Đúng."
+    },
+    {
+      "id": "c7b25-t101",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Cho 2 mL dung dịch CaCl₂ 0,1 M vào ống nghiệm (1) và 2 mL dung dịch BaCl₂ 0,1 M vào ống nghiệm (2). Thêm từng giọt dung dịch CuSO₄ 5% vào mỗi ống, lắc đều và quan sát hiện tượng xảy ra.",
+      "statements": [
+        {
+          "text": "Có thể dùng thí nghiệm để so sánh khả năng tạo kết tủa của CaSO₄ và BaSO₄.",
+          "answer": true
+        },
+        {
+          "text": "Kết tủa ở ống (2) xuất hiện sớm hơn ống (1).",
+          "answer": true
+        },
+        {
+          "text": "Độ tan của CaSO₄ kém hơn BaSO₄.",
+          "answer": false
+        },
+        {
+          "text": "Cả CaSO₄ và BaSO₄ đều là chất không tan.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng: BaSO₄ ít tan hơn nhiều nên kết tủa nhanh hơn. c) Sai: độ tan CaSO₄ lớn hơn BaSO₄. d) Sai: CaSO₄ là chất ít tan (không phải hoàn toàn không tan)."
+    },
+    {
+      "id": "c7b25-t102",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Tiến hành thí nghiệm sau: Bước 1. Cho lần lượt 2 mL mỗi dung dịch CaCl₂ 1 M; BaCl₂ 1 M và Na₂SO₄ 1 M vào các ống nghiệm tương ứng (1), (2) và (3). Bước 2. Thêm từ từ từng giọt 2 mL dung dịch Na₂SO₄ 1 M vào ống (1) và (2). Bước 3. Thêm từ từ từng giọt 2 mL dung dịch BaCl₂ 1 M vào ống (3).",
+      "statements": [
+        {
+          "text": "Thí nghiệm ở bước (3) nhằm kiểm tra sự có mặt của ion SO₄²⁻ trong dung dịch.",
+          "answer": true
+        },
+        {
+          "text": "Kết tủa ở ống (2) xuất hiện sớm hơn và nhiều hơn ống (1).",
+          "answer": true
+        },
+        {
+          "text": "Cả ba ống nghiệm đều có kết tủa màu trắng.",
+          "answer": true
+        },
+        {
+          "text": "Kết tủa ở ống (3) nhiều hơn ống (2).",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng: dùng Ba²⁺ nhận biết SO₄²⁻. b) Đúng. c) Đúng: đều có kết tủa trắng (CaSO₄ hoặc BaSO₄). d) Sai: ống (2) và (3) đều có cùng lượng Ba²⁺ và SO₄²⁻ (2 mmol) nên lượng BaSO₄ như nhau."
+    },
+    {
+      "id": "c7b25-t103",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Thực hiện thí nghiệm của kim loại nhóm IIA (M) với nước, độ tan (g/100 g H₂O ở 20 °C) của các hydroxide M(OH)₂ tương ứng được ghi ở bảng sau:\n<table><thead><tr><th>Kim loại M</th><th>Be</th><th>Mg</th><th>Ca</th><th>Sr</th><th>Ba</th></tr></thead><tbody><tr><td>Độ tan M(OH)₂</td><td>2,4·10⁻⁷</td><td>1,2·10⁻³</td><td>1,7·10⁻¹</td><td>1,77</td><td>3,89</td></tr></tbody></table>",
+      "statements": [
+        {
+          "text": "Qua độ tan của các hydroxide M(OH)₂ có thể dự đoán mức độ phản ứng với nước của kim loại nhóm IIA có xu hướng tăng dần từ Be tới Ba.",
+          "answer": true
+        },
+        {
+          "text": "Giá trị pH của các dung dịch Ca(OH)₂ 0,01 M, Sr(OH)₂ 0,01 M và Ba(OH)₂ 0,01 M xếp theo thứ tự tương ứng tăng dần.",
+          "answer": false
+        },
+        {
+          "text": "Phản ứng tổng quát như sau: M + 2H₂O → M(OH)₂ + H₂.",
+          "answer": true
+        },
+        {
+          "text": "Be(OH)₂ có độ tan nhỏ nhất nên dễ tách khỏi bề mặt kim loại, do đó Be sẽ phản ứng với nước ngay điều kiện thường.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Sai: Ca(OH)₂, Sr(OH)₂, Ba(OH)₂ đều là base mạnh nên cùng nồng độ 0,01 M có pH xấp xỉ nhau. c) Đúng. d) Sai: Be(OH)₂ không tan tạo màng chắn nên Be không phản ứng với nước."
+    },
+    {
+      "id": "c7b25-t104",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Độ tan trong nước của các hydroxide nhóm IIA ở 20 °C được cho ở bảng sau:\n<table><thead><tr><th>Hydroxide</th><th>Be(OH)₂</th><th>Mg(OH)₂</th><th>Ca(OH)₂</th><th>Sr(OH)₂</th><th>Ba(OH)₂</th></tr></thead><tbody><tr><td>Độ tan (g/100 g nước)</td><td>2,4·10⁻⁷</td><td>1,2·10⁻³</td><td>1,7·10⁻¹</td><td>1,77</td><td>3,89</td></tr></tbody></table>",
+      "statements": [
+        {
+          "text": "Độ tan của các hydroxide nhóm IIA tăng dần từ Mg(OH)₂ tới Ba(OH)₂.",
+          "answer": true
+        },
+        {
+          "text": "Độ tan của các hydroxide càng lớn thì mức độ phản ứng của các kim loại nhóm IIA với nước càng thuận lợi.",
+          "answer": true
+        },
+        {
+          "text": "Các kim loại nhóm IIA đều phản ứng mãnh liệt với nước ở 20 °C và tạo thành dung dịch base.",
+          "answer": false
+        },
+        {
+          "text": "Các kim loại nhóm IIA đều dễ dàng phản ứng với nước để tạo hydroxide kim loại.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng. c) Sai: Be không phản ứng, Mg phản ứng rất chậm ở 20 °C. d) Sai."
+    },
+    {
+      "id": "c7b25-t105",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "VD",
+      "stem": "Độ tan (g/100 g nước) của một số muối trong nước ở 20 °C:\n<table><thead><tr><th>Cation \\ Anion</th><th>NO₃⁻</th><th>SO₄²⁻</th><th>CO₃²⁻</th></tr></thead><tbody><tr><td>Be²⁺</td><td>108,00</td><td>39,10</td><td>phân hủy</td></tr><tr><td>Mg²⁺</td><td>69,50</td><td>33,70</td><td>1,00·10⁻²</td></tr><tr><td>Ca²⁺</td><td>130,95</td><td>0,24</td><td>1,30·10⁻³</td></tr><tr><td>Sr²⁺</td><td>69,55</td><td>1,30·10⁻²</td><td>1,10·10⁻³</td></tr><tr><td>Ba²⁺</td><td>9,02</td><td>1,04·10⁻⁵</td><td>5,08·10⁻⁵</td></tr></tbody></table>",
+      "statements": [
+        {
+          "text": "Muối nitrate của kim loại nhóm IIA có độ tan lớn hơn muối sulfate của kim loại nhóm IIA.",
+          "answer": true
+        },
+        {
+          "text": "Nhỏ dung dịch Ba(NO₃)₂ bão hoà vào dung dịch MgSO₄ bão hoà, xuất hiện kết tủa BaSO₄.",
+          "answer": true
+        },
+        {
+          "text": "Nhỏ dung dịch CaCO₃ bão hoà vào dung dịch BaSO₄ bão hoà, xuất hiện kết tủa CaSO₄.",
+          "answer": false
+        },
+        {
+          "text": "Nhỏ từ từ dung dịch H₂SO₄ loãng vào dung dịch chứa Ba²⁺ và Ca²⁺ cùng nồng độ mol, kết tủa BaSO₄ xuất hiện trước.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng (theo bảng, mọi muối nitrate đều tan lớn hơn sulfate cùng kim loại). b) Đúng: BaSO₄ kết tủa (độ tan 1,04·10⁻⁵). c) Sai: CaCO₃ và BaSO₄ đều ít tan/không tan nên nồng độ ion quá nhỏ để kết tủa CaSO₄. d) Đúng: BaSO₄ ít tan hơn nhiều nên kết tủa trước."
+    },
+    {
+      "id": "c7b25-t106",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "VD",
+      "stem": "Ở nhiệt độ cao, calcium carbonate bị nhiệt phân theo phản ứng: CaCO₃(s) →(t°) CaO(s) + CO₂(g). Cho biết:\n<table><thead><tr><th>Chất</th><th>CaCO₃(s)</th><th>CaO(s)</th><th>CO₂(g)</th></tr></thead><tbody><tr><td>Δ_fH°₂₉₈ (kJ·mol⁻¹)</td><td>–1207,6</td><td>–634,9</td><td>–393,5</td></tr></tbody></table>",
+      "statements": [
+        {
+          "text": "Trong công nghiệp, phản ứng trên xảy ra ở quá trình nung vôi.",
+          "answer": true
+        },
+        {
+          "text": "Thực hiện phản ứng trên ở lò nung vôi thủ công gây ô nhiễm môi trường.",
+          "answer": true
+        },
+        {
+          "text": "Biến thiên enthalpy chuẩn của phản ứng trên là –179,2 kJ.",
+          "answer": false
+        },
+        {
+          "text": "Quá trình Solvay thường sử dụng carbon dioxide sinh ra ở phản ứng trên.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng: lò thủ công phát thải nhiều CO₂, bụi, khí độc. c) Sai: Δ_rH° = –634,9 – 393,5 – (–1207,6) = +179,2 kJ. d) Đúng."
+    },
+    {
+      "id": "c7b25-t107",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Các muối carbonate của kim loại nhóm IIA đều bị phân hủy bởi nhiệt: MCO₃(s) →(t°) MO(s) + CO₂(g).\n<table><thead><tr><th>Muối</th><th>MgCO₃(s)</th><th>CaCO₃(s)</th><th>SrCO₃(s)</th><th>BaCO₃(s)</th></tr></thead><tbody><tr><td>Δ_rH°₂₉₈ (kJ)</td><td>100,7</td><td>179,2</td><td>234,6</td><td>271,5</td></tr></tbody></table>\nNhiệt độ bắt đầu xảy ra phản ứng nhiệt phân (sắp xếp ngẫu nhiên) của các muối trên là 882 °C; 1360 °C; 542 °C; 1155 °C.",
+      "statements": [
+        {
+          "text": "Độ bền nhiệt của các muối tăng dần từ MgCO₃ đến BaCO₃.",
+          "answer": true
+        },
+        {
+          "text": "Các phản ứng nhiệt phân ở trên đều là phản ứng toả nhiệt.",
+          "answer": false
+        },
+        {
+          "text": "Ở nhiệt độ 1 155 °C, phản ứng nhiệt phân SrCO₃ bắt đầu xảy ra.",
+          "answer": true
+        },
+        {
+          "text": "Trong quá trình nung vôi xảy ra phản ứng nhiệt phân CaCO₃.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng: Δ_rH° tăng dần → độ bền nhiệt tăng dần. b) Sai: Δ_rH° > 0 là phản ứng thu nhiệt. c) Đúng: thứ tự nhiệt độ tăng dần MgCO₃ (542) < CaCO₃ (882) < SrCO₃ (1155) < BaCO₃ (1360 °C). d) Đúng."
+    },
+    {
+      "id": "c7b25-t108",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Xét các phản ứng phân hủy sau:\n(1) CaCO₃(s) ⇌ CaO(s) + CO₂(g)\n(2) BaCO₃(s) ⇌ BaO(s) + CO₂(g)\nBiến thiên enthalpy chuẩn (Δ_rH°₂₉₈) của phản ứng thuận ở mỗi cân bằng (1) và (2) khi phân hủy 1 mol mỗi chất lần lượt là 179,2 kJ và 271,5 kJ.",
+      "statements": [
+        {
+          "text": "Nhiệt lượng toả ra khi phân huỷ 1 mol BaCO₃ lớn hơn nhiệt lượng toả ra khi phân huỷ 1 mol CaCO₃.",
+          "answer": false
+        },
+        {
+          "text": "BaCO₃ bị phân huỷ ở nhiệt độ cao hơn CaCO₃.",
+          "answer": true
+        },
+        {
+          "text": "Khi tăng nhiệt độ, cả hai phản ứng đều dịch chuyển theo chiều thuận.",
+          "answer": true
+        },
+        {
+          "text": "CO₂ cần được lấy ra khỏi lò nung để tăng hiệu suất của phản ứng.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Sai: cả hai đều là phản ứng thu nhiệt (nhiệt lượng thu vào, không phải tỏa ra). b) Đúng. c) Đúng: phản ứng thuận thu nhiệt nên tăng nhiệt độ cân bằng chuyển dịch chiều thuận. d) Đúng: giảm nồng độ sản phẩm CO₂ làm cân bằng chuyển dịch chiều thuận."
+    },
+    {
+      "id": "c7b25-t109",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Giá trị biến thiên enthalpy chuẩn của phản ứng nhiệt phân muối carbonate của kim loại nhóm IIA (RCO₃(s) →(t°) RO(s) + CO₂(g)) theo bảng sau:\n<table><thead><tr><th>Muối RCO₃(s)</th><th>MgCO₃</th><th>CaCO₃</th><th>SrCO₃</th><th>BaCO₃</th></tr></thead><tbody><tr><td>Δ_rH°₂₉₈ (kJ)</td><td>100,7</td><td>179,2</td><td>234,6</td><td>271,5</td></tr></tbody></table>",
+      "statements": [
+        {
+          "text": "Trong các muối carbonate của kim loại nhóm IIA, BaCO₃ có độ bền nhiệt nhất.",
+          "answer": true
+        },
+        {
+          "text": "Phản ứng nhiệt phân muối carbonate của kim loại nhóm IIA theo phương trình tổng quát: RCO₃(s) → RO(s) + CO₂(g).",
+          "answer": true
+        },
+        {
+          "text": "Sản phẩm ở dạng rắn thu được sau phản ứng nhiệt phân đều tan tốt trong nước tạo dung dịch hydroxide.",
+          "answer": false
+        },
+        {
+          "text": "Giá trị Δ_rH°₂₉₈ tăng dần từ MgCO₃ tới BaCO₃ nên nhiệt độ phân hủy giảm dần từ MgCO₃ tới BaCO₃.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng. c) Sai: MgO không tan trong nước. d) Sai: Δ_rH° tăng dần nên nhiệt độ phân hủy tăng dần từ MgCO₃ tới BaCO₃."
+    },
+    {
+      "id": "c7b25-t110",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Giá trị biến thiên enthalpy chuẩn của phản ứng nhiệt phân muối nitrate của kim loại nhóm IIA (R(NO₃)₂(s) →(t°) RO(s) + 2NO₂(g) + ½O₂(g)) theo bảng sau:\n<table><thead><tr><th>Muối R(NO₃)₂(s)</th><th>Mg(NO₃)₂</th><th>Ca(NO₃)₂</th><th>Sr(NO₃)₂</th><th>Ba(NO₃)₂</th></tr></thead><tbody><tr><td>Δ_rH°₂₉₈ (kJ)</td><td>255,2</td><td>369,5</td><td>452,4</td><td>506,2</td></tr></tbody></table>",
+      "statements": [
+        {
+          "text": "Độ bền nhiệt của các muối nitrate của kim loại nhóm IIA có xu hướng tăng dần từ Mg(NO₃)₂ tới Ba(NO₃)₂.",
+          "answer": true
+        },
+        {
+          "text": "Dựa vào bảng giá trị biến thiên enthalpy chuẩn ở trên có thể dự đoán xu hướng biến đổi độ bền nhiệt của R(NO₃)₂.",
+          "answer": true
+        },
+        {
+          "text": "Phản ứng nhiệt phân muối nitrate của kim loại nhóm IIA (R(NO₃)₂ ) là phản ứng oxi hoá – khử, trong đó vai trò chất oxi hoá là R²⁺.",
+          "answer": false
+        },
+        {
+          "text": "Nhiệt độ phân huỷ theo thứ tự sau: Mg(NO₃)₂ < Ca(NO₃)₂ < Sr(NO₃)₂ < Ba(NO₃)₂.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng. b) Đúng. c) Sai: trong R(NO₃)₂, số oxi hóa của R (+2) không đổi; N(+5) là chất oxi hóa, O(–2) là chất khử. d) Đúng."
+    },
+    {
+      "id": "c7b25-t111",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Để nhận biết bốn hợp chất không màu: NaCl, CaCl₂, SrCl₂ và BaCl₂, người ta đốt từng mẫu hợp chất trên ngọn lửa đèn khí (không màu), dựa vào màu ngọn lửa để nhận biết mỗi hợp chất.",
+      "statements": [
+        {
+          "text": "NaCl cháy cho ngọn lửa màu vàng.",
+          "answer": true
+        },
+        {
+          "text": "CaCl₂ cháy cho ngọn lửa màu đỏ cam.",
+          "answer": true
+        },
+        {
+          "text": "SrCl₂ cháy cho ngọn lửa màu tím.",
+          "answer": false
+        },
+        {
+          "text": "BaCl₂ cháy cho ngọn lửa màu lục.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Đúng: Na màu vàng. b) Đúng: Ca màu đỏ cam. c) Sai: Sr màu đỏ son (K mới màu tím). d) Đúng: Ba màu lục (lục vàng)."
+    },
+    {
+      "id": "c7b25-t112",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "VD",
+      "stem": "Một học sinh thực hiện các thí nghiệm để nhận biết hai dung dịch chất X và chất Y, thu được một số kết quả như sau: - Dung dịch chất X và chất Y đều làm dung dịch phenolphtha1ein chuyển sang màu hồng. - Trộn X và Y thu được kết tủa màu trắng. Chất X cháy với ngọn lửa màu lục trên đèn khí, trong khi chất Y cháy với ngọn lửa màu tím. Mỗi kết luận sau đây của học sinh đó về chất X và chất Y là đúng hay sai? Biết mỗi chất X, Y đều chỉ chứa một loại cation và một loại anion.",
+      "statements": [
+        {
+          "text": "Chất X có chứa cation Ba²⁺, chất Y chứa cation K⁺.",
+          "answer": true
+        },
+        {
+          "text": "Chất X không thể là barium chloride.",
+          "answer": true
+        },
+        {
+          "text": "Chất Y phải là potassium carbonate.",
+          "answer": false
+        },
+        {
+          "text": "Kết tủa màu trắng phải là hợp chất của barium.",
+          "answer": true
+        }
+      ],
+      "explanation": "X cháy màu lục → Ba²⁺, làm hồng phenolphthalein → X là Ba(OH)₂ (không thể là BaCl₂ trung tính → a, b đúng). Y cháy màu tím → K⁺, làm hồng phenolphthalein và tạo kết tủa trắng với Ba(OH)₂ → Y có thể là K₂CO₃ hoặc KHCO₃ hoặc K₃PO₄ (không bắt buộc phải là K₂CO₃ → c sai). Kết tủa trắng chắc chắn là hợp chất của Ba (d đúng)."
+    },
+    {
+      "id": "c7b25-t113",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Nước cứng là nguyên nhân gây ra nhiều tác hại trong các ngành công nghiệp. Do vậy, độ cứng của nước công nghiệp cần được kiểm soát chặt chẽ nhằm tránh những tổn hại cho các thiết bị sử dụng nước như lò hơi, tháp giải nhiệt,…",
+      "statements": [
+        {
+          "text": "Nước chứa nhiều ion HCO₃⁻ là nước cứng tạm thời.",
+          "answer": false
+        },
+        {
+          "text": "Phân loại nước cứng dựa vào thành phần anion trong nước.",
+          "answer": true
+        },
+        {
+          "text": "Dung dịch Na₂CO₃ được dùng để làm mềm nước cứng tạm thời và vĩnh cửu.",
+          "answer": true
+        },
+        {
+          "text": "Phương pháp trao đổi ion dùng sự thay thế cation Ca²⁺, Mg²⁺ bằng ion khác để làm mềm nước cứng.",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Sai: phải chứa nhiều Ca²⁺, Mg²⁺ và HCO₃⁻ (nếu chỉ có Na⁺ và HCO₃⁻ thì không phải nước cứng). b) Đúng. c) Đúng. d) Đúng."
+    },
+    {
+      "id": "c7b25-t114",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Làm mềm nước cứng bằng phương pháp trao đổi ion là một quá trình tách những ion Ca²⁺, Mg²⁺ ra khỏi dung dịch và được diễn ra trên các thiết bị chuyên dụng.",
+      "statements": [
+        {
+          "text": "Quá trình này giữ lại các ion Mg²⁺, Ca²⁺ trên vật liệu.",
+          "answer": true
+        },
+        {
+          "text": "Quá trình này hấp phụ các ion Ca²⁺, Mg²⁺ và tạo kết tủa, sau đó chúng bị giữ lại trong cột trao đổi ion.",
+          "answer": false
+        },
+        {
+          "text": "Quá trình này hấp phụ các ion Ca²⁺, Mg²⁺ trong nước và thế vào đó là K⁺, Na⁺,…",
+          "answer": true
+        },
+        {
+          "text": "Quá trình này sử dụng dòng điện để hút các ion vào cột nhựa.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Đúng. b) Sai: cơ chế trao đổi ion, không tạo kết tủa. c) Đúng. d) Sai: không sử dụng dòng điện."
+    },
+    {
+      "id": "c7b25-t115",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "TH",
+      "stem": "Nước cứng là loại nước tự nhiên chứa nhiều cation M²⁺, các ion này đi vào nguồn cung cấp nước từ quá trình rửa trôi từ các khoáng chất trong tầng nước ngầm.",
+      "statements": [
+        {
+          "text": "Nước cứng là tác nhân gây ô nhiễm nguồn nước hiện nay.",
+          "answer": false
+        },
+        {
+          "text": "Nước tự nhiên thường có cả tính cứng tạm thời và tính cứng vĩnh cửu.",
+          "answer": true
+        },
+        {
+          "text": "Chất giặt rửa tổng hợp dùng được với nước cứng vì chúng ít bị kết tủa bởi ion M²⁺.",
+          "answer": true
+        },
+        {
+          "text": "Nước cứng là nước chứa nhiều ion HCO₃⁻ và SO₄²⁻.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Sai: nước cứng là hiện tượng tự nhiên do hòa tan khoáng chất, không phải tác nhân ô nhiễm. b) Đúng. c) Đúng. d) Sai: nước cứng được định nghĩa bởi hàm lượng cao cation Ca²⁺, Mg²⁺."
+    },
+    {
+      "id": "c7b25-t116",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "VD",
+      "stem": "Cho các loại nước được đánh dấu X, Y, Z, T có chứa các ion theo bảng sau:\n<table><thead><tr><th>X</th><th>Y</th><th>Z</th><th>T</th></tr></thead><tbody><tr><td>Ca²⁺, Mg²⁺ (nhiều), Cl⁻, SO₄²⁻</td><td>Ca²⁺, Mg²⁺ (nhiều), HCO₃⁻</td><td>Ca²⁺, Mg²⁺ (nhiều), Cl⁻, SO₄²⁻, HCO₃⁻</td><td>Na⁺, K⁺, HCO₃⁻</td></tr></tbody></table>",
+      "statements": [
+        {
+          "text": "Nước X và Y đều là nước có tính cứng vĩnh cửu.",
+          "answer": false
+        },
+        {
+          "text": "Có thể loại bỏ tính cứng của nước T bằng cách đun nóng.",
+          "answer": false
+        },
+        {
+          "text": "Có thể loại bỏ tính cứng của nước Y bằng dung dịch Na₂CO₃ dư.",
+          "answer": true
+        },
+        {
+          "text": "Có thể phân biệt X, Y, Z và T bằng cách đun nóng nhẹ và dung dịch NaOH.",
+          "answer": true
+        }
+      ],
+      "explanation": "X cứng vĩnh cửu, Y cứng tạm thời, Z cứng toàn phần, T nước mềm.\na) Sai (Y tạm thời). b) Sai (T là nước mềm). c) Đúng. d) Đúng: đun nóng có kết tủa là Y, Z; thêm NaOH vào X, T thì X tạo kết tủa Mg(OH)₂ còn T không; phân biệt Y, Z bằng đun nóng rồi lọc và thêm NaOH (Z vẫn còn Mg²⁺ tạo kết tủa)."
+    },
+    {
+      "id": "c7b25-t117",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "VD",
+      "stem": "Beryllium carbonate (BeCO₃ ) khan là chất bột màu trắng, dễ phân huỷ ngay trong điều kiện thường, tạo thành beryllium oxide. Do đó, BeCO₃ thường được bảo quản trong khí quyển tạo bởi chất X. Giống như các muối carbonate của các kim loại nhóm IIA khác, BeCO₃ ít tan trong nước; tuy nhiên, điểm khác biệt là chất này dễ bị thuỷ phân tạo thành các dạng tồn tại khác của beryllium như Be(OH)₃⁻, Be(OH)₄²⁻. Điều này chủ yếu là do cation Be²⁺ có bán kính nhỏ hơn nhiều so với các cation kim loại cùng nhóm IIA. Việc thường xuyên hít phải BeCO₃ hay BeO đều có thể dẫn tới ung thư phổi. Nếu đi vào cơ thể, các cation Be²⁺ có thể vô hiệu hoá chức năng của các enzyme, đặc biệt là các enzyme chứa phức chất có nguyên tử trung tâm được hình thành từ cation Mg²⁺.",
+      "statements": [
+        {
+          "text": "Phần trăm khối lượng của beryllium trong beryllium carbonate tinh khiết khan là 6,25%.",
+          "answer": false
+        },
+        {
+          "text": "Khí X là carbon dioxide.",
+          "answer": true
+        },
+        {
+          "text": "Mật độ điện tích của ion bằng điện tích của ion chia cho thể tích của ion đó. Ion được coi có dạng cầu nên thể tích của ion tỉ lệ với luỹ thừa 3 của bán kính ion.",
+          "answer": true
+        },
+        {
+          "text": "Cation Be²⁺ dễ bị thuỷ phân hơn so với cation Ca²⁺ là do mật độ điện tích trên cation Be²⁺ nhỏ hơn so với cation Ca²⁺.",
+          "answer": false
+        }
+      ],
+      "explanation": "a) Sai: %m(Be) = 9 / 69 × 100% = 13,04%. b) Đúng: bảo quản trong khí quyển CO₂ để đẩy cân bằng BeCO₃ ⇌ BeO + CO₂ theo chiều nghịch. c) Đúng. d) Sai: bán kính Be²⁺ nhỏ hơn nhiều nên mật độ điện tích của Be²⁺ lớn hơn Ca²⁺."
+    },
+    {
+      "id": "c7b25-t118",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "VD",
+      "stem": "Cho các phản ứng xảy ra theo sơ đồ sau:\n(1) X₁ + H₂O →(đpdd, mn) X₂ + X₃ + H₂\n(2) X₂ + X₄ → BaCO₃ + K₂CO₃ + H₂O\n(3) X₄ + X₅ (tỉ lệ 1 : 1) → BaSO₄ + 2CO₂ + 2H₂O",
+      "statements": [
+        {
+          "text": "X₂ là KOH.",
+          "answer": true
+        },
+        {
+          "text": "X₃ là khí có màu lục nhạt.",
+          "answer": true
+        },
+        {
+          "text": "X₄ là muối acid.",
+          "answer": true
+        },
+        {
+          "text": "Đun nóng dung dịch X₄ thu được kết tủa trắng.",
+          "answer": true
+        }
+      ],
+      "explanation": "X₁ = KCl, X₂ = KOH, X₃ = Cl₂ (khí màu lục nhạt), X₄ = Ba(HCO₃)₂ (muối acid, đun nóng tạo kết tủa trắng BaCO₃), X₅ = H₂SO₄ → cả 4 phát biểu đều đúng."
+    },
+    {
+      "id": "c7b25-t119",
+      "type": "tf",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Tổng hợp nhóm IIA (Đúng/Sai)",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa: NaOH →(+X, 1) Z →(+Y, 2) NaOH →(+X, 3) E →(+Y, 4) CaCO₃.\nBiết X, Y, Z, E là các hợp chất khác nhau và khác CaCO₃; mỗi mũi tên ứng với một phương trình hóa học của phản ứng giữa hai chất tương ứng.",
+      "statements": [
+        {
+          "text": "Phản ứng (1), (2) thuộc loại phản ứng oxi hoá – khử.",
+          "answer": false
+        },
+        {
+          "text": "X là Ca(HCO₃)₂; Y là Ca(OH)₂.",
+          "answer": true
+        },
+        {
+          "text": "Z là NaHCO₃; E là NaOH.",
+          "answer": false
+        },
+        {
+          "text": "Phản ứng xảy ra ở: (3) 2NaOH + Ca(HCO₃)₂ → Na₂CO₃ + CaCO₃ + 2H₂O (4) Na₂CO₃ + Ca(OH)₂ → CaCO₃ + 2NaOH",
+          "answer": true
+        }
+      ],
+      "explanation": "a) Sai: đều là phản ứng trao đổi ion, không phải oxi hóa – khử. b) Đúng: X = Ca(HCO₃)₂, Y = Ca(OH)₂. c) Sai: Z = NaHCO₃, E = Na₂CO₃ (không phải NaOH). d) Đúng."
+    },
+    {
+      "id": "c7b25-s120",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho các nhận định sau về kim loại thuộc nhóm IA và IIA: (a) Là các nguyên tố họ s. (b) Có tính khử mạnh. (c) Các nguyên tử kim loại nhóm IIA có bán kính lớn hơn nhóm IA. (d) Các nguyên tử nhóm IIA có nhiệt nóng chảy và khối lượng riêng biến đổi không theo xu hướng rõ rệt như nhóm IA. Có bao nhiêu nhận định đúng khi nhận xét nguyên tử kim loại nhóm IIA với IA (ở cùng chu kì)?",
+      "answer": "3",
+      "explanation": "Có 3 nhận định đúng: (a), (b), (d). Ý (c) sai vì trong cùng chu kì, bán kính kim loại nhóm IIA nhỏ hơn nhóm IA."
+    },
+    {
+      "id": "c7b25-s121",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Tiến hành các thí nghiệm sau: (1) Cho mẩu nhỏ Na vào cốc đựng nước dư. (2) Điện phân dung dịch KCl bão hoà, có màng ngăn điện cực. (3) Cho dung dịch H₂SO₄ vào dung dịch Ba(HCO₃)₂. (4) Đun sôi dung dịch gồm CaCl₂ và NaHCO₃. Số thí nghiệm tạo ra chất khí là bao nhiêu?",
+      "answer": "4",
+      "explanation": "Cả 4 thí nghiệm đều sinh khí: (1) H₂, (2) Cl₂ và H₂, (3) CO₂, (4) CO₂ (do 2HCO₃⁻ → CO₃²⁻ + CO₂↑ + H₂O)."
+    },
+    {
+      "id": "c7b25-s122",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Tiến hành các thí nghiệm sau: (1) Sục khí CO₂ dư vào dung dịch Ca(OH)₂. (2) Cho dung dịch NaOH dư vào dung dịch Ba(HCO₃)₂. (3) Đun sôi một mẫu nước có tính cứng tạm thời. (4) Cho dung dịch KHSO₄ vào dung dịch Ba(OH)₂. Khi kết thúc phản ứng, số thí nghiệm thu được kết tủa là bao nhiêu?",
+      "answer": "3",
+      "explanation": "3 thí nghiệm thu kết tủa: (2) BaCO₃, (3) CaCO₃/MgCO₃, (4) BaSO₄. Ý (1) CO₂ dư hòa tan kết tủa tạo Ca(HCO₃)₂."
+    },
+    {
+      "id": "c7b25-s123",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho các phát biểu sau: (a) Tất cả các kim loại kiềm thổ đều tan trong nước. (b) Các kim loại kiềm có thể đẩy được kim loại yếu hơn ra khỏi dung dịch muối của chúng. (c) Các ion Na⁺, Mg²⁺, Al³⁺ có cùng cấu hình e1ectron ở trạng thái cơ bản và đều có tính oxi hoá yếu. (d) Các kim loại kiềm K, Rb, Cs tự bốc cháy khi tiếp xúc với nước. (e) Kim loại magnesium có cấu trúc mạng tinh thể lục phương. Trong các phát biểu trên số phát biểu đúng là bao nhiêu?",
+      "answer": "3",
+      "explanation": "Có 3 phát biểu đúng: (c), (d), (e). Ý (a) sai (Be không tan); ý (b) sai (kim loại kiềm tác dụng với H₂O trước)."
+    },
+    {
+      "id": "c7b25-s124",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho các phát biểu sau: (a) Số oxi hoá của các nguyên tố kim loại nhóm IIA trong hợp chất là +1 hoặc +2. (b) Beryllium là kim loại nhẹ nhất trong các kim loại nhóm IIA. (c) Magnesium là kim loại có nhiệt độ nóng chảy thấp nhất trong nhóm IIA. (d) Các kim loại nhóm IIA đều có cấu trúc mạng tinh thể lập phương tâm khối. (e) Các kim loại nhóm IIA đều dẫn điện. Số phát biểu đúng là bao nhiêu?",
+      "answer": "2",
+      "explanation": "Có 2 phát biểu đúng: (c) Mg có t_nc thấp nhất nhóm IIA (650 °C) và (e) đều dẫn điện. Ý (a) sai (chỉ +2); (b) sai (Ca nhẹ nhất: 1,55 < Be: 1,85); (d) sai (mạng tinh thể khác nhau)."
+    },
+    {
+      "id": "c7b25-s125",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Thực hiện phản ứng giữa các dung dịch sau: (a) Potassium carbonate và calcium hydroxide. (b) Sodium phosphate và barium chloride. (c) Magnesium hydrogencarbonate và sulfuric acid. (d) Sodium hydrogencarbonate và barium hydroxide. (e) Barium hydroxide và nitric acid. Số phản ứng thu được kết tủa là bao nhiêu?",
+      "answer": "3",
+      "explanation": "Có 3 phản ứng tạo kết tủa: (a) CaCO₃↓, (b) Ba₃(PO₄)₂↓, (d) BaCO₃↓. Ý (c) tạo MgSO₄ tan + CO₂; (e) tạo Ba(NO₃)₂ tan."
+    },
+    {
+      "id": "c7b25-s126",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho các phát biểu sau về ứng dụng của một số hợp chất của calcium: (a) Vôi tôi và vôi sống đều có thể dùng để khử chua đất trong nông nghiệp. (b) Đá vôi và thạch cao đều được dùng trong sản xuất vật liệu xây dựng. (c) Khoáng vật apatite được khai thác để sản xuất phân đạm. (d) Vôi tôi có thể được dùng để làm mềm nước cứng. (e) Thạch cao còn được dùng trong y tế như bó bột cố định xương. Số phát biểu đúng là bao nhiêu?",
+      "answer": "4",
+      "explanation": "Có 4 phát biểu đúng: (a), (b), (d), (e). Ý (c) sai: apatite sản xuất phân lân, không phải phân đạm."
+    },
+    {
+      "id": "c7b25-s127",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho các loại nước sau: (a) Nước có chứa nhiều ion Ca²⁺; (b) Nước có chứa nhiều ion Ca²⁺, Mg²⁺, HCO₃⁻; (c) Nước có chứa ít ion Ca²⁺, Mg²⁺; (d) Nước có chứa ít ion Ca²⁺ nhưng chứa nhiều ion Mg²⁺ và Cl⁻; (e) Nước chỉ chứa nhiều ion Na⁺, Cu²⁺, HCO₃⁻. Có bao nhiêu loại nước không phải là nước cứng?",
+      "answer": "2",
+      "explanation": "Có 2 loại nước không phải nước cứng: (c) chứa ít Ca²⁺, Mg²⁺ và (e) không chứa Ca²⁺, Mg²⁺."
+    },
+    {
+      "id": "c7b25-s128",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho các phát biểu sau: (a) Nước có chứa nhiều ion HCO₃⁻ được gọi là nước có tính cứng tạm thời. (b) Có thể làm mềm nước có tính cứng tạm thời bằng cách đun sôi nước. (c) Có thể loại bỏ một phần tính cứng của nước có tính cứng vĩnh cửu bằng cách dùng một lượng vừa đủ Ca(OH)₂. (d) Không thể dùng cách đun sôi để loại bỏ hoàn toàn tính cứng của nước có chứa nhiều các ion sau: Mg²⁺, Ca²⁺, Cl⁻, HCO₃⁻, SO₄²⁻. (e) Nước cứng có thể là nguyên nhân gây nổ nồi hơi. Số phát biểu đúng là bao nhiêu?",
+      "answer": "3",
+      "explanation": "Có 3 phát biểu đúng: (b), (d), (e). Ý (a) sai (thiếu Ca²⁺, Mg²⁺); ý (c) sai (Ca(OH)₂ không làm mềm nước cứng vĩnh cửu)."
+    },
+    {
+      "id": "c7b25-s129",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho các dung dịch: HNO₃, NaCl, Na₂SO₄, Ca(OH)₂, KHSO₄ và Mg(NO₃)₂. Số chất trong dãy đều tác dụng được với dung dịch Ba(HCO₃)₂ là bao nhiêu?",
+      "answer": "4",
+      "explanation": "4 chất tác dụng với Ba(HCO₃)₂: HNO₃, Na₂SO₄, Ca(OH)₂, KHSO₄."
+    },
+    {
+      "id": "c7b25-s130",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho dãy các chất: KOH, Ca(NO₃)₂, SO₃, NaHSO₄, Na₂SO₃, K₂SO₄. Số chất trong dãy tạo thành kết tủa khi phản ứng với dung dịch BaCl₂ là bao nhiêu?",
+      "answer": "4",
+      "explanation": "4 chất tạo kết tủa với BaCl₂: SO₃ (tạo H₂SO₄ → BaSO₄↓), NaHSO₄ (BaSO₄↓), Na₂SO₃ (BaSO₃↓), K₂SO₄ (BaSO₄↓)."
+    },
+    {
+      "id": "c7b25-s131",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho dung dịch Ba(HCO₃)₂ lần lượt vào các dung dịch: CaCl₂, Ca(NO₃)₂, NaOH, Na₂CO₃, KHSO₄, Na₂SO₄, Ca(OH)₂, H₂SO₄, HCl. Số trường hợp có tạo ra kết tủa là bao nhiêu?",
+      "answer": "6",
+      "explanation": "6 dung dịch tạo kết tủa với Ba(HCO₃)₂: NaOH, Na₂CO₃, KHSO₄, Na₂SO₄, Ca(OH)₂, H₂SO₄."
+    },
+    {
+      "id": "c7b25-s132",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho dung dịch Ba(HCO₃)₂ lần lượt vào các dung dịch sau: HNO₃, Na₂SO₄, Ba(OH)₂, NaHSO₄. Số trường hợp có phản ứng xảy ra là bao nhiêu?",
+      "answer": "4",
+      "explanation": "Cả 4 dung dịch đều phản ứng với Ba(HCO₃)₂: HNO₃ (khí), Na₂SO₄ (kết tủa), Ba(OH)₂ (kết tủa), NaHSO₄ (khí + kết tủa)."
+    },
+    {
+      "id": "c7b25-s133",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "TH",
+      "stem": "Cho các chất sau: Ca(OH)₂, NaCl, Na₂CO₃, CaCl₂, K₃PO₄. Có bao nhiêu chất có thể dùng để làm mềm nước có tính cứng tạm thời?",
+      "answer": "3",
+      "explanation": "3 chất làm mềm được nước cứng tạm thời: Ca(OH)₂ (vừa đủ), Na₂CO₃, K₃PO₄."
+    },
+    {
+      "id": "c7b25-s134",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Khi nung hoàn toàn 4,10 g một nitrate kim loại nhóm IIA trong không khí thì thu được 1,4 g oxide kim loại. Xác định nguyên tử khối của kim loại IIA.",
+      "answer": "40",
+      "explanation": "M(NO₃)₂ → MO: 1 mol giảm 108 g → n = (4,10 – 1,40) / 108 = 0,025 mol → M(MO) = 1,40 / 0,025 = 56 → M = 40 (Ca)."
+    },
+    {
+      "id": "c7b25-s135",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Để xác định công thức muối sulfate của một kim loại nhóm IIA, một bạn học sinh thực hiện thí nghiệm như sau: Bước 1: Cân chính xác 1,8 g muối trên hoà tan trong nước, rồi thêm nước cho đủ thu được 50 mL dung dịch. Bước 2: Lấy 10 mL dung dịch ở trên cho tác dụng từ từ với dung dịch BaCl₂ 0,15 M cho đến khi lượng kết tủa không tăng thêm nữa thì vừa hết 20 mL. Xác định nguyên tử khối của kim loại IIA.",
+      "answer": "24",
+      "explanation": "Trong 10 mL: n(MSO₄) = n(BaCl₂) = 0,02 × 0,15 = 0,003 mol → trong 50 mL: n = 0,015 mol → M(MSO₄) = 1,8 / 0,015 = 120 → M = 24 (Mg)."
+    },
+    {
+      "id": "c7b25-s136",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Một hộ gia đình mua vôi sống để khử chua cho một thửa ruộng có diện tích là 720 m² với liều lượng 2 kg/100 m². Biết giá vôi sống là 20 nghìn đồng/kg. Hộ gia đình trên cần bao nhiêu nghìn đồng để mua vôi sống?",
+      "answer": "288",
+      "explanation": "Khối lượng vôi sống = (720 / 100) × 2 = 14,4 kg → Số tiền = 14,4 × 20 = 288 nghìn đồng."
+    },
+    {
+      "id": "c7b25-s137",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Vôi tôi được sử dụng trong nuôi trồng thuỷ sản để cải tạo ao, đầm trước khi bắt đầu vụ mới. Khối lượng vôi tôi để cải tạo một đầm nuôi tôm rộng 3 000 m² với hàm lượng 8 kg/100 m² là bao nhiêu (kg)?",
+      "answer": "240",
+      "explanation": "Khối lượng vôi tôi = (3000 / 100) × 8 = 240 kg."
+    },
+    {
+      "id": "c7b25-s138",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Ở 20 °C, độ tan trong nước của Ca(OH)₂ là 0,173 g trong 100 g nước. Ở nhiệt độ này, nước vôi trong bão hoà (coi D = 1 g/mL) có nồng độ mol là a.10⁻² mol/L. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến phần mười).",
+      "answer": "2,3",
+      "explanation": "C_M = (0,173 / 74) / 0,100173 ≈ 2,33·10⁻² mol/L → a = 2,3."
+    },
+    {
+      "id": "c7b25-s139",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Ở 25 °C, độ tan của CaSO₄ trong nước là 1,47.10⁻² mol/L. Trộn 50 mL dung dịch Ca(NO₃)₂ 0,10 M với 50 mL dung dịch Na₂SO₄ 0,10 M, thu được lượng nhỏ kết tủa và 100 mL dung dịch. Bỏ qua sự thuỷ phân của các ion. Xác định % lượng Ca²⁺ đã kết tủa. (Làm tròn kết quả đến hàng phần mười).",
+      "answer": "70,6",
+      "explanation": "Sau trộn 100 mL: [Ca²⁺] = [SO₄²⁻] = 0,05 M. Sau kết tủa còn lại 0,0147 M → %Ca²⁺ kết tủa = (0,05 – 0,0147) / 0,05 × 100% = 70,6%."
+    },
+    {
+      "id": "c7b25-s140",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Độ tan trong nước của Ba(NO₃)₂ ở 10 °C và 20 °C lần lượt là 6,67 g/100 g nước và 9,02 g/100 g nước. Khi đưa 109,02 g dung dịch Ba(NO₃)₂ bão hoà ở 20 °C về 10 °C thì thu được bao nhiêu gam tinh thể Ba(NO₃)₂.6H₂O kết tinh? (làm tròn đến hàng phần trăm)",
+      "answer": "3,42",
+      "explanation": "109,02 g dd bão hòa ở 20 °C gồm 100 g H₂O và 9,02 g Ba(NO₃)₂. Gọi x = n(Ba(NO₃)₂·6H₂O) kết tinh:\n(9,02 – 261x) / (100 – 108x) = 6,67 / 100 → x = 0,00926 mol → m = 0,00926 × 369 = 3,42 gam."
+    },
+    {
+      "id": "c7b25-s141",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Ở 20 °C, độ tan của Ba(OH)₂ là 3,89 g/100 g nước. Nồng độ phần trăm của dung dịch Ba(OH)₂ bão hòa ở 20 °C là a%. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).",
+      "answer": "3,74",
+      "explanation": "C% = 3,89 / (100 + 3,89) × 100% = 3,74%."
+    },
+    {
+      "id": "c7b25-s142",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Cần bao nhiêu gam Na₂CO₃ vừa đủ để làm mềm 1 lít nước cứng, biết rằng nồng độ ion Ca²⁺ là 6.10⁻⁴ M và nồng độ ion Mg²⁺ là 3.10⁻⁵ M. (làm tròn đến hàng phần trăm)",
+      "answer": "0,07",
+      "explanation": "n(Na₂CO₃) = n(Ca²⁺) + n(Mg²⁺) = 6·10⁻⁴ + 3·10⁻⁵ = 6,3·10⁻⁴ mol → m = 6,3·10⁻⁴ × 106 = 0,0668 g ≈ 0,07 gam."
+    },
+    {
+      "id": "c7b25-s143",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Theo quy ước, một đơn vị độ cứng ứng với 0,5 milimol Ca²⁺ hoặc Mg²⁺ trong 1,0 lít nước. Một loại nước cứng chứa đồng thời các ion Ca²⁺, HCO₃⁻ và Cl⁻. Để làm mềm 10 lít nước cứng đó cần dùng vừa đủ 100 mL dung dịch chứa NaOH 0,2 M và Na₃PO₄ 0,2 M, thu được nước mềm (không chứa Ca²⁺). Số đơn vị độ cứng của nước là bao nhiêu?",
+      "answer": "10",
+      "explanation": "Trong 10 L nước: n(OH⁻) = 0,02 mol → tạo 0,02 mol CO₃²⁻ kết tủa 0,02 mol Ca²⁺; n(PO₄³⁻) = 0,02 mol → kết tủa 0,03 mol Ca²⁺.\nTổng n(Ca²⁺) = 0,05 mol = 50 mmol (5 mmol/L) → 5 / 0,5 = 10 đơn vị độ cứng."
+    },
+    {
+      "id": "c7b25-s144",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Một mẫu nước cứng có nồng độ các ion Na⁺, Ca²⁺, Mg²⁺, Cl⁻, SO₄²⁻ và HCO₃⁻ tương ứng là: 1,2 mM; 3,0 mM; 1,0 mM; 0,6 mM; 0,1 mM và x mM (1 mM = 1 mmol·L⁻¹), ngoài ra không chứa ion nào khác. Tính tổng khối lượng (mg) chất tan còn lại sau khi đun sôi kĩ 2 lít mẫu nước cứng này. Giả sử các muối MgCO₃, CaCO₃ hầu như không tan trong nước.",
+      "answer": "141",
+      "explanation": "BTĐT trong 1 L: 1,2 + 2×3,0 + 2×1,0 = 0,6 + 2×0,1 + x → x = 8,4 mmol/L.\nĐun sôi 1 L: 8,4 mmol HCO₃⁻ → 4,2 mmol CO₃²⁻ kết tủa hết 3,0 mmol Ca²⁺ và 1,0 mmol Mg²⁺, dư 0,2 mmol CO₃²⁻.\nChất tan còn lại trong 1 L: 1,2 Na⁺ + 0,6 Cl⁻ + 0,1 SO₄²⁻ + 0,2 CO₃²⁻ = 70,5 mg → trong 2 L là 141 mg."
+    },
+    {
+      "id": "c7b25-s145",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Tất cả các muối nitrate của kim loại nhóm IIA đều bị nhiệt phân bởi nhiệt: Ca(NO₃)₂(s) →(t°) CaO(s) + 2NO₂(g) + ½O₂(g). Cho biết:\n<table><thead><tr><th>Chất</th><th>Ca(NO₃)₂(s)</th><th>CaO(s)</th><th>NO₂(g)</th></tr></thead><tbody><tr><td>Δ_fH°₂₉₈ (kJ/mol)</td><td>–938,2</td><td>–634,9</td><td>+33,1</td></tr></tbody></table>\nBiến thiên enthalpy chuẩn của phản ứng phân hủy Ca(NO₃)₂ là bao nhiêu kJ? (Làm tròn kết quả đến hàng đơn vị).",
+      "answer": "370",
+      "explanation": "Δ_rH° = –634,9 + 2×33,1 – (–938,2) = +369,5 kJ ≈ 370 kJ."
+    },
+    {
+      "id": "c7b25-s146",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Ở nhiệt độ cao, magnesium nitrate bị phân hủy theo phản ứng: Mg(NO₃)₂(s) →(t°) MgO(s) + 2NO₂(g) + ½O₂(g). Cho biết:\n<table><thead><tr><th>Chất</th><th>Mg(NO₃)₂(s)</th><th>MgO(s)</th><th>NO₂(g)</th><th>O₂(g)</th></tr></thead><tbody><tr><td>Δ_fH°₂₉₈ (kJ/mol)</td><td>–790,6</td><td>–601,6</td><td>+33,1</td><td>0</td></tr></tbody></table>\nBiến thiên enthalpy chuẩn của phản ứng trên là bao nhiêu kJ? (Làm tròn kết quả đến phần nguyên).",
+      "answer": "255",
+      "explanation": "Δ_rH° = –601,6 + 2×33,1 – (–790,6) = +255,2 kJ ≈ 255 kJ."
+    },
+    {
+      "id": "c7b25-s147",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Bài tập tổng hợp nhóm IIA",
+      "level": "VD",
+      "stem": "Tất cả các muối carbonate của kim loại nhóm IIA đều bị phân hủy bởi nhiệt: CaCO₃(s) →(t°) CaO(s) + CO₂(g); Δ_rH°₂₉₈ = +179,2 kJ. Cho biết:\n<table><thead><tr><th>Chất</th><th>CaCO₃(s)</th><th>CO₂(g)</th></tr></thead><tbody><tr><td>Δ_fH°₂₉₈ (kJ/mol)</td><td>–1207,6</td><td>–393,5</td></tr></tbody></table>\nNhiệt tạo thành chuẩn của CaO(s) là bao nhiêu kJ/mol? (Làm tròn kết quả đến phần nguyên).",
+      "answer": "-635",
+      "explanation": "Δ_rH° = Δ_fH°(CaO) + (–393,5) – (–1207,6) = +179,2 → Δ_fH°(CaO) = –634,9 kJ/mol ≈ –635 kJ/mol."
+    }
+  ]
+}

@@ -1,0 +1,990 @@
+{
+  "id": "toan-c7-co2-kiem-muoi-carbonate",
+  "title": "Toán Chương 7 (P2): CO₂ + Dung dịch kiềm & Muối carbonate",
+  "group": "Chuyên đề Nhóm IA – IIA",
+  "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+  "questions": [
+    {
+      "id": "c7d3-01",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "NB",
+      "stem": "Hấp thụ hoàn toàn 2,479 lít khí CO₂ (đkc) vào dung dịch Ca(OH)₂ dư, thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "19,70.",
+        "10,00.",
+        "1,97.",
+        "5,00."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 2,479 / 24,79 = 0,1 mol → n(CaCO₃) = 0,1 mol → m = 10,00 gam."
+    },
+    {
+      "id": "c7d3-02",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "NB",
+      "stem": "Hấp thụ hoàn toàn 2,479 lít khí CO₂ (đkc) vào 750 mL dung dịch Ba(OH)₂ 0,2 M, thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "29,55.",
+        "19,70.",
+        "9,85.",
+        "39,40."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 0,1 mol; n(Ba(OH)₂) = 0,15 mol → Ba(OH)₂ dư → n(BaCO₃) = 0,1 mol → m = 19,70 gam."
+    },
+    {
+      "id": "c7d3-03",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "NB",
+      "stem": "Dẫn 2,479 lít khí CO₂ (đkc) vào 100 mL dung dịch NaOH 1 M. Sau phản ứng, dung dịch thu được chứa muối nào?",
+      "options": [
+        "Na₂CO₃.",
+        "NaHCO₃.",
+        "NaOH, Na₂CO₃.",
+        "NaHCO₃, Na₂CO₃."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 0,1 mol; n(NaOH) = 0,1 mol → T = n(OH⁻)/n(CO₂) = 1 → chỉ tạo muối NaHCO₃."
+    },
+    {
+      "id": "c7d3-04",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "NB",
+      "stem": "Cho a mol CO₂ vào dung dịch chứa b mol NaOH, dung dịch thu được chứa muối Na₂CO₃ và NaHCO₃. Quan hệ giữa a và b nào sau đây là đúng?",
+      "options": [
+        "a > b.",
+        "b > 2a.",
+        "a < b < 2a.",
+        "a = b."
+      ],
+      "answer": "C",
+      "explanation": "Để tạo đồng thời hai muối Na₂CO₃ và NaHCO₃ thì 1 < n(OH⁻)/n(CO₂) < 2 ⇔ a < b < 2a."
+    },
+    {
+      "id": "c7d3-05",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "NB",
+      "stem": "Hấp thụ hết 0,0255 mol khí CO₂ vào dung dịch Ca(OH)₂ dư, thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "2,55.",
+        "3,94.",
+        "1,97.",
+        "2,25."
+      ],
+      "answer": "A",
+      "explanation": "Ca(OH)₂ dư → n(CaCO₃) = n(CO₂) = 0,0255 mol → m = 0,0255 × 100 = 2,55 gam."
+    },
+    {
+      "id": "c7d3-06",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Hấp thụ hoàn toàn 3,7185 lít khí CO₂ (đkc) vào 125 mL dung dịch Ba(OH)₂ 1 M, thu được dung dịch X. Coi thể tích dung dịch không thay đổi, nồng độ mol của chất tan trong dung dịch X là",
+      "options": [
+        "0,6 M.",
+        "0,2 M.",
+        "0,1 M.",
+        "0,4 M."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 0,15 mol; n(OH⁻) = 0,25 mol → n(CO₃²⁻) = 0,25 − 0,15 = 0,10 mol; n(HCO₃⁻) = 0,05 mol.\nDung dịch X chứa Ba(HCO₃)₂: 0,025 mol → C_M = 0,025 / 0,125 = 0,2 M."
+    },
+    {
+      "id": "c7d3-07",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Sục a mol khí CO₂ vào dung dịch Ca(OH)₂ thu được 3 gam kết tủa. Lọc tách kết tủa rồi đun nóng nước lọc lại thu được thêm 2 gam kết tủa nữa. Giá trị của a là",
+      "options": [
+        "0,05 mol.",
+        "0,06 mol.",
+        "0,07 mol.",
+        "0,08 mol."
+      ],
+      "answer": "C",
+      "explanation": "n(CaCO₃ lần 1) = 0,03 mol; n(CaCO₃ lần 2) = 0,02 mol → n(Ca(HCO₃)₂) = 0,02 mol.\nBT C: a = 0,03 + 2 × 0,02 = 0,07 mol."
+    },
+    {
+      "id": "c7d3-08",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Nung 13,4 gam hỗn hợp 2 muối carbonate của 2 kim loại hóa trị II, thu được 6,8 gam chất rắn và khí X. Lượng khí X sinh ra cho hấp thụ vào 75 mL dung dịch NaOH 1 M, khối lượng muối khan thu được sau phản ứng là",
+      "options": [
+        "5,8 gam.",
+        "6,5 gam.",
+        "4,2 gam.",
+        "6,3 gam."
+      ],
+      "answer": "D",
+      "explanation": "m(CO₂) = 13,4 − 6,8 = 6,6 gam → n(CO₂) = 0,15 mol; n(NaOH) = 0,075 mol.\nT = 0,075 / 0,15 = 0,5 < 1 → chỉ tạo NaHCO₃ (0,075 mol) → m = 0,075 × 84 = 6,3 gam."
+    },
+    {
+      "id": "c7d3-09",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Hấp thụ hoàn toàn 7,437 lít khí CO₂ (đkc) vào dung dịch chứa a mol KOH, thu được dung dịch chứa 33,8 gam hỗn hợp muối. Giá trị của a là",
+      "options": [
+        "0,4.",
+        "0,3.",
+        "0,5.",
+        "0,6."
+      ],
+      "answer": "A",
+      "explanation": "n(CO₂) = 0,3 mol. Đặt x = n(K₂CO₃), y = n(KHCO₃): x + y = 0,3 và 138x + 100y = 33,8 → x = 0,1; y = 0,2.\na = 2x + y = 0,4 mol."
+    },
+    {
+      "id": "c7d3-10",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Hấp thụ hoàn toàn 0,16 mol CO₂ vào 2 lít dung dịch Ca(OH)₂ 0,05 M thu được kết tủa X và dung dịch Y. Khối lượng dung dịch Y tăng hay giảm bao nhiêu so với dung dịch Ca(OH)₂ ban đầu?",
+      "options": [
+        "tăng 4,40 gam.",
+        "tăng 3,04 gam.",
+        "giảm 4,00 gam.",
+        "giảm 8,80 gam."
+      ],
+      "answer": "B",
+      "explanation": "n(Ca(OH)₂) = 0,1 mol → n(OH⁻) = 0,2 mol → n(CaCO₃) = 0,2 − 0,16 = 0,04 mol.\nΔm(dd) = m(CO₂) − m(CaCO₃) = 0,16 × 44 − 0,04 × 100 = +3,04 gam (tăng 3,04 gam)."
+    },
+    {
+      "id": "c7d3-11",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Cho 2,479 lít khí CO₂ (đkc) vào 20 lít dung dịch Ca(OH)₂, thu được 6 gam kết tủa (biết có sự hòa tan một phần kết tủa). Nồng độ mol của dung dịch Ca(OH)₂ là",
+      "options": [
+        "0,004 M.",
+        "0,002 M.",
+        "0,0035 M.",
+        "0,006 M."
+      ],
+      "answer": "A",
+      "explanation": "n(CO₂) = 0,1 mol; n(CaCO₃) = 0,06 mol.\nDo kết tủa tan một phần: n(OH⁻) = n(CO₂) + n(CaCO₃) = 0,16 mol → n(Ca(OH)₂) = 0,08 mol → C_M = 0,08 / 20 = 0,004 M."
+    },
+    {
+      "id": "c7d3-12",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "VD",
+      "stem": "Hấp thụ hoàn toàn 1,408 g khí CO₂ vào 300 mL dung dịch Ba(OH)₂ a mol/L, thu được 3,152 g kết tủa. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).",
+      "answer": "0,08",
+      "explanation": "n(CO₂) = 1,408 / 44 = 0,032 mol; n(BaCO₃) = 3,152 / 197 = 0,016 mol < n(CO₂).\nSuy ra kết tủa bị tan một phần: n(OH⁻) = 0,032 + 0,016 = 0,048 mol → n(Ba(OH)₂) = 0,024 mol → a = 0,024 / 0,3 = 0,08 M."
+    },
+    {
+      "id": "c7d3-13",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "VD",
+      "stem": "Hấp thụ 0,06 mol CO₂ vào dung dịch chứa a mol Ba(OH)₂, thu được 2b mol kết tủa. Mặt khác, nếu hấp thụ 0,08 mol CO₂ vào dung dịch chứa a mol Ba(OH)₂, thu được b mol kết tủa. Giá trị của a là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).",
+      "answer": "0,05",
+      "explanation": "Khi tăng CO₂ từ 0,06 lên 0,08 mol mà kết tủa giảm từ 2b xuống b → TN2 chắc chắn ở nhánh tan: 2a − 0,08 = b.\nNếu TN1 ở nhánh tăng: 2b = 0,06 → b = 0,03 → a = 0,055 < 0,06 (vô lí).\nVậy cả 2 TN đều ở nhánh tan: 2a − 0,06 = 2b và 2a − 0,08 = b → b = 0,02; a = 0,05 mol."
+    },
+    {
+      "id": "c7d3-14",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Dẫn V lít CO₂ (đkc) vào 2 lít dung dịch Ba(OH)₂ 0,1 M thì thu được 19,7 gam kết tủa. Giá trị của V là",
+      "options": [
+        "2,479 lít.",
+        "4,958 lít.",
+        "4,958 lít hoặc 7,437 lít.",
+        "2,479 lít hoặc 7,437 lít."
+      ],
+      "answer": "D",
+      "explanation": "n(Ba(OH)₂) = 0,2 mol; n(BaCO₃) = 0,1 mol.\nTH1 (Ba(OH)₂ dư): n(CO₂) = 0,1 → V = 2,479 lít.\nTH2 (kết tủa tan một phần): n(CO₂) = 0,4 − 0,1 = 0,3 → V = 7,437 lít."
+    },
+    {
+      "id": "c7d3-15",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Hấp thụ hoàn toàn 2,9748 lít khí CO₂ (ở đkc) vào 2,5 lít dung dịch Ba(OH)₂ nồng độ a mol/L, thu được 15,76 gam kết tủa. Giá trị của a là",
+      "options": [
+        "0,032.",
+        "0,048.",
+        "0,06.",
+        "0,04."
+      ],
+      "answer": "D",
+      "explanation": "n(CO₂) = 0,12 mol; n(BaCO₃) = 0,08 mol < 0,12 → kết tủa tan một phần.\nn(OH⁻) = 0,12 + 0,08 = 0,20 mol → n(Ba(OH)₂) = 0,10 mol → a = 0,10 / 2,5 = 0,04 M."
+    },
+    {
+      "id": "c7d3-16",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Hấp thụ hoàn toàn 0,37185 lít khí CO₂ (đkc) vào 200 mL dung dịch gồm NaOH 0,1 M và KOH 0,1 M thu được dung dịch X. Cô cạn toàn bộ dung dịch X thu được bao nhiêu gam chất rắn khan?",
+      "options": [
+        "2,58 gam.",
+        "2,22 gam.",
+        "2,31 gam.",
+        "2,44 gam."
+      ],
+      "answer": "C",
+      "explanation": "n(CO₂) = 0,015 mol; n(Na⁺) = 0,02; n(K⁺) = 0,02; n(OH⁻) = 0,04 mol.\nDo T > 2: n(CO₃²⁻) = 0,015; n(OH⁻ dư) = 0,04 − 0,03 = 0,01.\nm(rắn) = 0,02×23 + 0,02×39 + 0,015×60 + 0,01×17 = 2,31 gam."
+    },
+    {
+      "id": "c7d3-17",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "VD",
+      "stem": "Cho 9,916 lít CO₂ (đkc) sục vào 100 mL dung dịch chứa hỗn hợp Ba(OH)₂ 2 M và NaOH 1,5 M thu được a gam kết tủa và dung dịch X. Đun nóng kĩ dung dịch X thu được thêm b gam kết tủa. Giá trị (a + b) là",
+      "options": [
+        "78,8 gam.",
+        "39,4 gam.",
+        "29,55 gam.",
+        "54,175 gam."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 0,4 mol; n(Ba²⁺) = 0,2; n(OH⁻) = 0,55 mol.\nn(CO₃²⁻) = 0,55 − 0,4 = 0,15 → a = 0,15 × 197 = 29,55 gam.\nDung dịch X còn Ba²⁺ (0,05) và HCO₃⁻ (0,25). Đun nóng: 2HCO₃⁻ → CO₃²⁻ (0,125) → kết tủa thêm hết 0,05 mol Ba²⁺ → b = 9,85 gam.\nTổng a + b = 0,2 × 197 = 39,4 gam."
+    },
+    {
+      "id": "c7d3-18",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Sục 4,958 lít khí CO₂ (đkc) vào 1 lít dung dịch hỗn hợp Ba(OH)₂ 0,12 M và NaOH 0,06 M. Sau khi các phản ứng xảy ra hoàn toàn thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "19,70.",
+        "23,64.",
+        "7,88.",
+        "13,79."
+      ],
+      "answer": "A",
+      "explanation": "n(CO₂) = 0,2 mol; n(OH⁻) = 0,30 mol → n(CO₃²⁻) = 0,30 − 0,20 = 0,10 mol < n(Ba²⁺) = 0,12.\nm(BaCO₃) = 0,10 × 197 = 19,70 gam."
+    },
+    {
+      "id": "c7d3-19",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Hấp thụ hoàn toàn 4,958 lít khí CO₂ (ở đkc) vào 500 mL dung dịch hỗn hợp gồm NaOH 0,1 M và Ba(OH)₂ 0,2 M, sinh ra m gam kết tủa. Giá trị của m là",
+      "options": [
+        "19,70.",
+        "17,73.",
+        "9,85.",
+        "11,82."
+      ],
+      "answer": "C",
+      "explanation": "n(CO₂) = 0,2 mol; n(OH⁻) = 0,05 + 0,20 = 0,25 mol → n(CO₃²⁻) = 0,25 − 0,20 = 0,05 mol < n(Ba²⁺) = 0,10.\nm = 0,05 × 197 = 9,85 gam."
+    },
+    {
+      "id": "c7d3-20",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "TH",
+      "stem": "Hấp thụ hoàn toàn 3,7185 lít khí CO₂ (đkc) vào dung dịch chứa 0,15 mol NaOH và 0,1 mol Ba(OH)₂, thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "14,775.",
+        "9,850.",
+        "29,550.",
+        "19,700."
+      ],
+      "answer": "D",
+      "explanation": "n(CO₂) = 0,15 mol; n(OH⁻) = 0,35 mol → n(CO₃²⁻) = 0,15 mol (vì T > 2) > n(Ba²⁺) = 0,10 mol.\nBa²⁺ hết → m(BaCO₃) = 0,10 × 197 = 19,700 gam."
+    },
+    {
+      "id": "c7d3-21",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "VD",
+      "stem": "Hoà tan mẫu hợp kim Na–Ba (tỉ lệ mol 1 : 1) vào nước được dung dịch X và 0,7437 lít khí H₂ (đkc). Sục 0,045 mol khí CO₂ vào dung dịch X được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "3,94.",
+        "2,955.",
+        "1,97.",
+        "2,364."
+      ],
+      "answer": "B",
+      "explanation": "Đặt n(Na) = n(Ba) = x → 0,5x + x = 0,03 → x = 0,02 mol → n(Ba²⁺) = 0,02; n(OH⁻) = 0,06 mol.\nn(CO₃²⁻) = 0,06 − 0,045 = 0,015 mol < n(Ba²⁺) → m = 0,015 × 197 = 2,955 gam."
+    },
+    {
+      "id": "c7d3-22",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "VDC",
+      "stem": "Cho V lít CO₂ (đkc) hấp thụ hết trong dung dịch chứa 0,2 mol Ba(OH)₂ và 0,1 mol NaOH. Sau phản ứng hoàn toàn thu được kết tủa và dung dịch chỉ chứa 21,35 gam muối. Giá trị của V là",
+      "options": [
+        "9,916 lít.",
+        "8,6765 lít.",
+        "2,479 lít.",
+        "7,437 lít."
+      ],
+      "answer": "B",
+      "explanation": "Dung dịch chứa 0,1 mol NaHCO₃ (8,4 gam) và x mol Ba(HCO₃)₂.\n8,4 + 259x = 21,35 → x = 0,05 mol → n(BaCO₃) = 0,2 − 0,05 = 0,15 mol.\nBT C: n(CO₂) = 0,15 + 0,1 + 2×0,05 = 0,35 mol → V = 0,35 × 24,79 = 8,6765 lít."
+    },
+    {
+      "id": "c7d3-23",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "VD",
+      "stem": "Hấp thụ hoàn toàn 1,7353 lít CO₂ (đkc) vào 500 mL dung dịch NaOH 0,16 M thu được dung dịch X. Thêm 250 mL dung dịch Y gồm BaCl₂ 0,16 M và Ba(OH)₂ a mol/L vào dung dịch X thu được 3,94 gam kết tủa và dung dịch Z. Giá trị của a là",
+      "options": [
+        "0,02.",
+        "0,015.",
+        "0,03.",
+        "0,04."
+      ],
+      "answer": "A",
+      "explanation": "n(CO₂) = 1,7353 / 24,79 = 0,07 mol; n(NaOH) = 0,08 mol → X gồm CO₃²⁻ (0,01) và HCO₃⁻ (0,06).\nTrong Y: n(Ba²⁺) = 0,04 + 0,25a > 0,02 mol = n(BaCO₃) → CO₃²⁻ hết.\nTổng n(CO₃²⁻) = 0,01 + n(OH⁻) = 0,01 + 0,5a = 0,02 → a = 0,02 M."
+    },
+    {
+      "id": "c7d3-24",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 3: CO₂ tác dụng với dung dịch kiềm",
+      "level": "VDC",
+      "stem": "Sục 14,874 lít CO₂ (đkc) vào 200 mL dung dịch X gồm Ba(OH)₂ 1,5 M và NaOH 1 M. Sau phản ứng thu được m₁ gam kết tủa và dung dịch Y. Cho dung dịch Y tác dụng với 200 mL dung dịch BaCl₂ 1,2 M và KOH 1,5 M thu được m₂ gam kết tủa. Giá trị của m₂ là",
+      "options": [
+        "47,28 gam.",
+        "66,98 gam.",
+        "39,40 gam.",
+        "59,10 gam."
+      ],
+      "answer": "D",
+      "explanation": "n(CO₂) = 0,6 mol; n(Ba²⁺) = 0,3; n(OH⁻) = 0,8 → n(CO₃²⁻) = 0,2 → Y gồm Ba²⁺ (0,1), Na⁺ (0,2), HCO₃⁻ (0,4).\nThêm Ba²⁺ (0,24) và OH⁻ (0,30) → n(CO₃²⁻ mới) = 0,30 < tổng n(Ba²⁺) = 0,34 → m₂ = 0,30 × 197 = 59,10 gam."
+    },
+    {
+      "id": "c7d4-01",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "NB",
+      "stem": "Cho 10 gam CaCO₃ tác dụng hết với dung dịch HCl dư, thu được V lít khí CO₂ (đkc). Giá trị của V là",
+      "options": [
+        "3,7185.",
+        "4,958.",
+        "2,479.",
+        "9,916."
+      ],
+      "answer": "C",
+      "explanation": "n(CaCO₃) = 0,1 mol → n(CO₂) = 0,1 mol → V = 2,479 lít."
+    },
+    {
+      "id": "c7d4-02",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Trong y học, dược phẩm nabica (NaHCO₃) dùng để trung hòa bớt lượng HCl dư trong dạ dày. Khi uống 0,336 gam NaHCO₃ tác dụng hết với HCl trong dạ dày, thể tích khí CO₂ (đkc) sinh ra là bao nhiêu mL? (Làm tròn kết quả đến hàng phần mười).",
+      "answer": "99,2",
+      "explanation": "n(NaHCO₃) = 0,336 / 84 = 0,004 mol = n(HCl) = n(CO₂).\nV(CO₂) = 0,004 × 24,79 × 1000 = 99,16 mL ≈ 99,2 mL (và V(HCl 0,035 M) ≈ 114,3 mL)."
+    },
+    {
+      "id": "c7d4-03",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Cho 26,8 gam hỗn hợp KHCO₃ và NaHCO₃ tác dụng với dung dịch HCl dư, thu được 7,437 lít khí (đkc) và dung dịch chứa m gam muối. Giá trị của m là",
+      "options": [
+        "19,15.",
+        "20,75.",
+        "24,55.",
+        "30,10."
+      ],
+      "answer": "A",
+      "explanation": "n(CO₂) = 0,3 mol. Thay 1 ion HCO₃⁻ (61) bằng 1 ion Cl⁻ (35,5) giảm 25,5 g/mol.\nm = 26,8 − 0,3 × 25,5 = 19,15 gam."
+    },
+    {
+      "id": "c7d4-04",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Hòa tan hoàn toàn 20,6 gam hỗn hợp gồm Na₂CO₃ và CaCO₃ bằng dung dịch HCl dư, thu được V lít khí CO₂ (đkc) và dung dịch chứa 22,8 gam hỗn hợp muối. Giá trị của V là",
+      "options": [
+        "4,958.",
+        "9,916.",
+        "6,1975.",
+        "2,479."
+      ],
+      "answer": "A",
+      "explanation": "Thay 1 ion CO₃²⁻ (60) bằng 2 ion Cl⁻ (71) tăng 11 g/mol.\nn(CO₂) = (22,8 − 20,6) / 11 = 0,2 mol → V = 0,2 × 24,79 = 4,958 lít."
+    },
+    {
+      "id": "c7d4-05",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Cho 2,96 gam hỗn hợp Na₂CO₃ và MgCO₃ tác dụng vừa đủ với dung dịch H₂SO₄, sau phản ứng thu được 0,7437 lít CO₂ (ở đkc). Tổng khối lượng muối sulfate sinh ra là",
+      "options": [
+        "3,04 gam.",
+        "4,04 gam.",
+        "4,03 gam.",
+        "4,02 gam."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 0,03 mol. Thay CO₃²⁻ (60) bằng SO₄²⁻ (96) tăng 36 g/mol.\nm = 2,96 + 0,03 × 36 = 4,04 gam."
+    },
+    {
+      "id": "c7d4-06",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Cho 30 gam hỗn hợp 3 muối gồm Na₂CO₃, K₂CO₃, MgCO₃ tác dụng hết với dung dịch H₂SO₄ dư thu được 6,1975 lít CO₂ (đkc) và dung dịch X. Khối lượng muối trong dung dịch X là",
+      "options": [
+        "42 gam.",
+        "39 gam.",
+        "34,5 gam.",
+        "48 gam."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 6,1975 / 24,79 = 0,25 mol → m = 30 + 0,25 × 36 = 39 gam."
+    },
+    {
+      "id": "c7d4-07",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Hoà tan hết 5 gam hỗn hợp gồm một muối carbonate của kim loại kiềm và một muối carbonate của kim loại kiềm thổ bằng dung dịch HCl thu được 1,85925 lít CO₂ (đkc). Cô cạn dung dịch sau phản ứng thu được hỗn hợp muối khan nặng",
+      "options": [
+        "7,800 gam.",
+        "5,825 gam.",
+        "11,100 gam.",
+        "8,900 gam."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 1,85925 / 24,79 = 0,075 mol → m = 5 + 0,075 × 11 = 5,825 gam."
+    },
+    {
+      "id": "c7d4-08",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Cho 1,9 g hỗn hợp gồm muối carbonate và hydrogencarbonate của một kim loại kiềm tác dụng với dung dịch HCl dư thu được 0,496 lít khí (ở đkc). Kim loại kiềm là",
+      "options": [
+        "K.",
+        "Li.",
+        "Na.",
+        "Rb."
+      ],
+      "answer": "C",
+      "explanation": "n(CO₂) ≈ 0,02 mol → M̄(muối) = 1,9 / 0,02 = 95. Vì 84 (NaHCO₃) < 95 < 106 (Na₂CO₃) nên kim loại kiềm là Na."
+    },
+    {
+      "id": "c7d4-09",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Cho 0,53 g muối carbonate của kim loại nhóm IA tác dụng với dung dịch HCl, thu được 123,95 mL khí CO₂ (đkc). Công thức của muối là",
+      "options": [
+        "Na₂CO₃.",
+        "NaHCO₃.",
+        "KHCO₃.",
+        "K₂CO₃."
+      ],
+      "answer": "A",
+      "explanation": "n(CO₂) = 0,12395 / 24,79 = 0,005 mol → M(muối) = 0,53 / 0,005 = 106 (Na₂CO₃)."
+    },
+    {
+      "id": "c7d4-10",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Cho 9,125 gam muối hydrogencarbonate phản ứng hết với dung dịch H₂SO₄ (dư), thu được dung dịch chứa 7,5 gam muối sulfate trung hoà. Công thức của muối hydrogencarbonate là",
+      "options": [
+        "NaHCO₃.",
+        "Ca(HCO₃)₂.",
+        "Ba(HCO₃)₂.",
+        "Mg(HCO₃)₂."
+      ],
+      "answer": "D",
+      "explanation": "Với M(HCO₃)₂ → MSO₄: 1 mol giảm 122 − 96 = 26 gam → n = (9,125 − 7,5) / 26 = 0,0625 mol.\nM + 122 = 9,125 / 0,0625 = 146 → M = 24 (Mg) → Mg(HCO₃)₂."
+    },
+    {
+      "id": "c7d4-11",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Nhỏ từ từ từng giọt đến hết 150 mL dung dịch HCl 1 M vào 100 mL dung dịch gồm Na₂CO₃ 0,5 M và NaHCO₃ 1 M. Sau phản ứng thu được số mol CO₂ là bao nhiêu?",
+      "answer": "0,1",
+      "explanation": "n(H⁺) = 0,15 mol; n(CO₃²⁻) = 0,05 mol; n(HCO₃⁻) = 0,1 mol.\nThứ tự: H⁺ + CO₃²⁻ → HCO₃⁻ (tốn 0,05 mol H⁺), sau đó H⁺ + HCO₃⁻ → CO₂ + H₂O → n(CO₂) = 0,15 − 0,05 = 0,1 mol."
+    },
+    {
+      "id": "c7d4-12",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Dung dịch X chứa hỗn hợp gồm Na₂CO₃ 1,5 M và KHCO₃ 1 M. Nhỏ từ từ từng giọt cho đến hết 200 mL dung dịch HCl 1 M vào 100 mL dung dịch X, sinh ra V lít khí (ở đkc). Giá trị của V là",
+      "options": [
+        "4,958.",
+        "1,2395.",
+        "2,479.",
+        "3,7185."
+      ],
+      "answer": "B",
+      "explanation": "n(H⁺) = 0,2 mol; n(CO₃²⁻) = 0,15 mol → n(CO₂) = 0,2 − 0,15 = 0,05 mol → V = 0,05 × 24,79 = 1,2395 lít."
+    },
+    {
+      "id": "c7d4-13",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Nhỏ từ từ từng giọt đến hết 30 mL dung dịch HCl 1 M vào 100 mL dung dịch chứa Na₂CO₃ 0,2 M và NaHCO₃ 0,2 M, sau phản ứng thu được số mol CO₂ là",
+      "options": [
+        "0,020.",
+        "0,030.",
+        "0,015.",
+        "0,010."
+      ],
+      "answer": "D",
+      "explanation": "n(H⁺) = 0,03 mol; n(CO₃²⁻) = 0,02 mol → n(CO₂) = 0,03 − 0,02 = 0,010 mol."
+    },
+    {
+      "id": "c7d4-14",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "TH",
+      "stem": "Nhỏ từ từ từng giọt đến hết 400 mL dung dịch HCl 2 M vào 100 mL dung dịch hỗn hợp X chứa K₂CO₃ 3 M và Na₂CO₃ 2 M, sau phản ứng thu được V lít khí CO₂ (đkc). Giá trị của V là",
+      "options": [
+        "6,1975.",
+        "9,916.",
+        "1,2395.",
+        "7,437."
+      ],
+      "answer": "D",
+      "explanation": "n(H⁺) = 0,8 mol; tổng n(CO₃²⁻) = 0,3 + 0,2 = 0,5 mol → n(CO₂) = 0,8 − 0,5 = 0,3 mol → V = 0,3 × 24,79 = 7,437 lít."
+    },
+    {
+      "id": "c7d4-15",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Nhỏ từ từ 200 mL dung dịch X (K₂CO₃ 1 M và NaHCO₃ 0,5 M) vào 200 mL dung dịch HCl 2 M thu được V lít CO₂ (đkc). Giá trị của V là",
+      "options": [
+        "5,9496.",
+        "1,9832.",
+        "9,916.",
+        "2,479."
+      ],
+      "answer": "A",
+      "explanation": "n(CO₃²⁻) = 0,2; n(HCO₃⁻) = 0,1 (tỉ lệ 2 : 1); n(H⁺) = 0,4 mol.\nNhỏ muối vào acid, hai ion phản ứng đồng thời theo tỉ lệ 2k và k: 2(2k) + k = 0,4 → k = 0,08.\nn(CO₂) = 3k = 0,24 mol → V = 0,24 × 24,79 = 5,9496 lít."
+    },
+    {
+      "id": "c7d4-16",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Nhỏ từ từ dung dịch H₂SO₄ loãng vào dung dịch X chứa 0,1 mol Na₂CO₃ và 0,2 mol NaHCO₃, thu được dung dịch Y và 4,958 lít khí (đkc). Khối lượng kết tủa thu được khi cho dung dịch Ba(OH)₂ dư vào dung dịch Y là",
+      "options": [
+        "54,65 gam.",
+        "46,60 gam.",
+        "19,70 gam.",
+        "66,30 gam."
+      ],
+      "answer": "A",
+      "explanation": "n(CO₂) = 0,2 mol → n(H⁺) = n(CO₃²⁻) + n(CO₂) = 0,3 mol → n(SO₄²⁻) = 0,15 mol.\nC còn trong Y: n(HCO₃⁻) = 0,1 + 0,2 − 0,2 = 0,1 mol.\nThêm Ba(OH)₂ dư: m = 0,15 × 233 (BaSO₄) + 0,1 × 197 (BaCO₃) = 54,65 gam."
+    },
+    {
+      "id": "c7d4-17",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Thêm từ từ từng giọt 100 mL dung dịch chứa Na₂CO₃ 1,2 M và NaHCO₃ 0,6 M vào 200 mL dung dịch HCl 1 M. Sau khi phản ứng hoàn toàn thu được dung dịch X. Cho dung dịch BaCl₂ đến dư vào X thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "9,85.",
+        "7,88.",
+        "23,64.",
+        "11,82."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₃²⁻) = 0,12; n(HCO₃⁻) = 0,06 (tỉ lệ 2 : 1); n(H⁺) = 0,2 mol.\nPhản ứng đồng thời 2k và k: 4k + k = 0,2 → k = 0,04 → CO₃²⁻ dư = 0,12 − 0,08 = 0,04 mol.\nThêm BaCl₂ dư: m(BaCO₃) = 0,04 × 197 = 7,88 gam."
+    },
+    {
+      "id": "c7d4-18",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Cho từ từ 100 mL dung dịch HCl 1,5 M vào 0,4 lít dung dịch X gồm Na₂CO₃ và KHCO₃ thu được 1,11555 lít CO₂ (đkc) và dung dịch Y. Thêm dung dịch Ba(OH)₂ dư vào dung dịch Y thu được 29,55 gam kết tủa. Nồng độ mol/L của Na₂CO₃ và KHCO₃ trong dung dịch X lần lượt là",
+      "options": [
+        "0,0375 M và 0,05 M.",
+        "0,74375 M và 0,225 M.",
+        "0,2625 M và 0,225 M.",
+        "0,2625 M và 0,1225 M."
+      ],
+      "answer": "C",
+      "explanation": "n(H⁺) = 0,15; n(CO₂) = 1,11555 / 24,79 = 0,045 mol → n(Na₂CO₃) = 0,15 − 0,045 = 0,105 mol → C_M = 0,2625 M.\nn(BaCO₃) = 0,15 mol → tổng n(C ban đầu) = 0,15 + 0,045 = 0,195 → n(KHCO₃) = 0,09 mol → C_M = 0,225 M."
+    },
+    {
+      "id": "c7d4-19",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Thêm từ từ đến hết 100 mL dung dịch X gồm NaHCO₃ 2 M và K₂CO₃ 3 M vào 150 mL dung dịch Y chứa HCl 2 M và H₂SO₄ 1 M, thu được dung dịch Z. Thêm Ba(OH)₂ dư vào Z thu được m gam kết tủa. Giá trị của m gần nhất với",
+      "options": [
+        "59,5.",
+        "74,5.",
+        "49,5.",
+        "24,5."
+      ],
+      "answer": "A",
+      "explanation": "n(HCO₃⁻) = 0,2; n(CO₃²⁻) = 0,3 (tỉ lệ 2 : 3); n(H⁺) = 0,6; n(SO₄²⁻) = 0,15.\nPhản ứng đồng thời: 2k + 2(3k) = 0,6 → k = 0,075 → n(CO₂) = 5k = 0,375 mol.\nC còn trong Z = 0,5 − 0,375 = 0,125 mol → m = 0,15 × 233 + 0,125 × 197 = 59,575 gam (gần nhất 59,5)."
+    },
+    {
+      "id": "c7d4-20",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Dung dịch X chứa 0,375 mol K₂CO₃ và 0,3 mol KHCO₃. Thêm từ từ dung dịch chứa 0,525 mol HCl vào dung dịch X được dung dịch Y và V lít CO₂ (đkc). Thêm dung dịch nước vôi trong dư vào Y thấy tạo thành m gam kết tủa. Giá trị của V và m lần lượt là",
+      "options": [
+        "3,7185 lít; 17,5 gam.",
+        "3,7185 lít; 52,5 gam.",
+        "7,437 lít; 26,25 gam.",
+        "7,437 lít; 52,5 gam."
+      ],
+      "answer": "B",
+      "explanation": "n(CO₂) = 0,525 − 0,375 = 0,15 mol → V = 3,7185 lít.\nC còn trong Y = 0,375 + 0,3 − 0,15 = 0,525 mol → m(CaCO₃) = 52,5 gam."
+    },
+    {
+      "id": "c7d4-21",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Nhỏ từ từ từng giọt đến hết 300 mL dung dịch HCl 1 M vào 100 mL dung dịch chứa Na₂CO₃ 2 M và NaHCO₃ 2 M, sau phản ứng thu được khí CO₂ và dung dịch X. Cho dung dịch Ba(OH)₂ dư vào dung dịch X đến phản ứng hoàn toàn, thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "39,4.",
+        "59,1.",
+        "29,55.",
+        "19,7."
+      ],
+      "answer": "B",
+      "explanation": "n(H⁺) = 0,3; n(CO₃²⁻) = 0,2; n(HCO₃⁻) = 0,2 → n(CO₂) = 0,3 − 0,2 = 0,1 mol.\nC còn trong X = 0,4 − 0,1 = 0,3 mol → m(BaCO₃) = 0,3 × 197 = 59,1 gam."
+    },
+    {
+      "id": "c7d4-22",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 4: Muối carbonate tác dụng với acid",
+      "level": "VD",
+      "stem": "Cho m gam hỗn hợp gồm Na₂CO₃ và NaHCO₃ vào nước thu được dung dịch X. Cho từ từ 250 mL dung dịch HCl 1 M vào dung dịch X thu được dung dịch Y và 2,479 lít khí CO₂ (đkc). Dung dịch Y tác dụng với dung dịch Ba(OH)₂ dư thu được 49,25 gam kết tủa. Giá trị của m là",
+      "options": [
+        "32,7.",
+        "33,8.",
+        "29,6.",
+        "35,16."
+      ],
+      "answer": "A",
+      "explanation": "n(H⁺) = 0,25; n(CO₂) = 0,1 → n(Na₂CO₃) = 0,25 − 0,1 = 0,15 mol.\nn(BaCO₃) = 0,25 → tổng n(C) = 0,35 → n(NaHCO₃) = 0,20 mol → m = 0,15×106 + 0,20×84 = 32,7 gam."
+    },
+    {
+      "id": "c7d5-01",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "NB",
+      "stem": "Nhiệt phân hoàn toàn 16,8 gam NaHCO₃ thu được m gam Na₂CO₃. Giá trị của m là",
+      "options": [
+        "21,2.",
+        "10,6.",
+        "13,2.",
+        "12,4."
+      ],
+      "answer": "B",
+      "explanation": "n(NaHCO₃) = 0,2 mol → n(Na₂CO₃) = 0,1 mol → m = 10,6 gam."
+    },
+    {
+      "id": "c7d5-02",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "NB",
+      "stem": "Nhiệt phân hoàn toàn 10 gam CaCO₃, thu được khối lượng CaO là",
+      "options": [
+        "8,4 gam.",
+        "4,4 gam.",
+        "5,6 gam.",
+        "7,2 gam."
+      ],
+      "answer": "C",
+      "explanation": "n(CaCO₃) = 0,1 mol → n(CaO) = 0,1 mol → m = 5,6 gam."
+    },
+    {
+      "id": "c7d5-03",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "TH",
+      "stem": "Nhiệt phân hoàn toàn 40 gam một loại quặng dolomite có lẫn tạp chất trơ sinh ra 9,916 lít khí CO₂ (ở đkc). Thành phần phần trăm về khối lượng của CaCO₃·MgCO₃ trong loại quặng nêu trên là",
+      "options": [
+        "40%.",
+        "50%.",
+        "84%.",
+        "92%."
+      ],
+      "answer": "D",
+      "explanation": "n(CO₂) = 9,916 / 24,79 = 0,4 mol → n(CaCO₃·MgCO₃) = 0,2 mol → m = 0,2 × 184 = 36,8 gam → % = 36,8 / 40 = 92%."
+    },
+    {
+      "id": "c7d5-04",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "TH",
+      "stem": "Cho 400 mL dung dịch Ba(OH)₂ 0,1 M vào 600 mL dung dịch NaHCO₃ 0,1 M. Sau phản ứng thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "5,91.",
+        "3,94.",
+        "7,88.",
+        "4,00."
+      ],
+      "answer": "C",
+      "explanation": "n(Ba²⁺) = 0,04; n(OH⁻) = 0,08; n(HCO₃⁻) = 0,06 → n(CO₃²⁻) = 0,06 > n(Ba²⁺) = 0,04 → m(BaCO₃) = 0,04 × 197 = 7,88 gam."
+    },
+    {
+      "id": "c7d5-05",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Một hỗn hợp A nặng 7,2 gam gồm 2 muối carbonate của 2 kim loại kiềm thổ thuộc hai chu kì liên tiếp. Hoà tan hết A bằng H₂SO₄ loãng thu được khí B, cho B hấp thụ hết vào 450 mL dung dịch Ba(OH)₂ 0,2 M được 15,76 gam kết tủa. Nếu thêm nước vôi trong vào dung dịch sau phản ứng lại thấy có kết tủa xuất hiện. Hai kim loại trong hỗn hợp A là",
+      "options": [
+        "Be và Mg.",
+        "Mg và Ca.",
+        "Ca và Sr.",
+        "Sr và Ba."
+      ],
+      "answer": "A",
+      "explanation": "Thêm Ca(OH)₂ có kết tủa → dung dịch chứa Ba(HCO₃)₂ → n(CO₂) = 2×0,09 − 0,08 = 0,10 mol.\nM̄(MCO₃) = 7,2 / 0,10 = 72 → M̄ = 12 → hai kim loại kiềm thổ kế tiếp là Be (9) và Mg (24)."
+    },
+    {
+      "id": "c7d5-06",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VDC",
+      "stem": "Hòa tan 27,32 gam hỗn hợp E gồm hai muối M₂CO₃ và MHCO₃ vào nước, thu được dung dịch X. Chia X thành hai phần bằng nhau. Cho phần một tác dụng hoàn toàn với dung dịch Ba(OH)₂ dư, thu được 31,52 gam kết tủa. Cho phần hai tác dụng hoàn toàn với dung dịch BaCl₂ dư, thu được 11,82 gam kết tủa. Phát biểu nào dưới đây đúng?",
+      "options": [
+        "Hai muối trong E có số mol bằng nhau.",
+        "Muối M₂CO₃ không bị nhiệt phân.",
+        "X tác dụng với NaOH dư, tạo ra chất khí.",
+        "X tác dụng được tối đa với 0,2 mol NaOH."
+      ],
+      "answer": "C",
+      "explanation": "Mỗi phần: n(CO₃²⁻) = 11,82/197 = 0,06; tổng n(C) = 31,52/197 = 0,16 → trong E có 0,12 mol M₂CO₃ và 0,20 mol MHCO₃.\n0,12(2M+60) + 0,20(M+61) = 27,32 → M = 18 (NH₄⁺). Vậy E gồm (NH₄)₂CO₃ và NH₄HCO₃ → tác dụng NaOH dư sinh khí NH₃."
+    },
+    {
+      "id": "c7d5-07",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Hấp thụ hoàn toàn V lít CO₂ (đkc) vào 200 mL dung dịch gồm NaOH 2 M và Na₂CO₃ 1,5 M thu được dung dịch X. Cho toàn bộ dung dịch X tác dụng hết với dung dịch CaCl₂ dư thu được 45 gam kết tủa. Giá trị lớn nhất của V là",
+      "options": [
+        "2,479.",
+        "12,395.",
+        "6,1975.",
+        "4,958."
+      ],
+      "answer": "C",
+      "explanation": "n(NaOH) = 0,4; n(Na₂CO₃) = 0,3 → tổng n(Na⁺) = 1,0 mol; n(CO₃²⁻ trong X) = 0,45 mol.\nĐể V lớn nhất, X gồm CO₃²⁻ (0,45) và HCO₃⁻: BTĐT → n(HCO₃⁻) = 1,0 − 2×0,45 = 0,10 mol.\nBT C: n(CO₂) = 0,45 + 0,10 − 0,30 = 0,25 mol → V = 0,25 × 24,79 = 6,1975 lít."
+    },
+    {
+      "id": "c7d5-08",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Hấp thụ hoàn toàn 991,6 mL khí CO₂ (đkc) vào 200 mL dung dịch gồm Ba(OH)₂ 0,1 M và NaOH 0,3 M, thu được dung dịch X và kết tủa Y. Cho từ từ dung dịch HCl 0,5 M vào X đến khi bắt đầu có khí thoát ra thì hết V mL. Giá trị của V là",
+      "options": [
+        "120.",
+        "60.",
+        "80.",
+        "40."
+      ],
+      "answer": "C",
+      "explanation": "n(CO₂) = 0,04; n(Ba²⁺) = 0,02; n(OH⁻) = 0,10 → n(CO₃²⁻) = 0,04; n(OH⁻ dư) = 0,02.\nSau khi kết tủa 0,02 mol BaCO₃, dung dịch X còn 0,02 mol CO₃²⁻ và 0,02 mol OH⁻.\nĐể bắt đầu có khí: n(H⁺) = 0,02 + 0,02 = 0,04 mol → V = 0,04 / 0,5 = 0,08 L = 80 mL."
+    },
+    {
+      "id": "c7d5-09",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Cho 3,7185 lít khí CO₂ (đkc) vào 400 mL dung dịch hỗn hợp KOH 0,25 M và K₂CO₃ 0,4 M thu được dung dịch X. Cho dung dịch BaCl₂ dư vào dung dịch X thu được kết tủa, lọc lấy kết tủa đem nung đến khối lượng không đổi thu được m gam chất rắn. Giá trị của m là",
+      "options": [
+        "49,916.",
+        "71,91.",
+        "16,83.",
+        "21,67."
+      ],
+      "answer": "C",
+      "explanation": "n(CO₂) = 0,15; n(KOH) = 0,1; n(K₂CO₃) = 0,16 → tổng n(K⁺) = 0,42; tổng n(C) = 0,31.\nTrong X: n(CO₃²⁻) = n(K⁺) − n(C) = 0,11 mol → n(BaCO₃) = 0,11 → nung tạo 0,11 mol BaO → m = 0,11 × 153 = 16,83 gam."
+    },
+    {
+      "id": "c7d5-10",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Hấp thụ hoàn toàn V lít CO₂ (ở đkc) vào bình đựng 200 mL dung dịch NaOH 1 M và Na₂CO₃ 0,5 M. Cô cạn dung dịch sau phản ứng thu được 19,9 gam chất rắn khan. Giá trị của V là",
+      "options": [
+        "1,2395.",
+        "4,958.",
+        "2,479.",
+        "3,7185."
+      ],
+      "answer": "A",
+      "explanation": "n(NaOH) = 0,2; n(Na₂CO₃) = 0,1 → nếu tạo toàn Na₂CO₃ (0,2 mol) thì nặng 21,2 g > 19,9 g → NaOH dư.\nĐặt n(CO₂) = x → 106(0,1 + x) + 40(0,2 − 2x) = 19,9 → 26x = 1,3 → x = 0,05 mol → V = 1,2395 lít."
+    },
+    {
+      "id": "c7d5-11",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Cho m gam NaOH vào 2 lít dung dịch NaHCO₃ nồng độ a mol/L, thu được 2 lít dung dịch X. Lấy 1 lít dung dịch X tác dụng với dung dịch BaCl₂ dư thu được 11,82 g kết tủa. Mặt khác, cho 1 lít dung dịch X vào dung dịch CaCl₂ dư rồi đun nóng, sau khi kết thúc các phản ứng thu được 7,0 g kết tủa. Giá trị của m là bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+      "answer": "4,8",
+      "explanation": "Trong 1 lít X: n(CO₃²⁻) = 11,82 / 197 = 0,06 mol.\nĐun nóng với CaCl₂ dư thu 0,07 mol CaCO₃ > 0,06 → X còn dư HCO₃⁻ → toàn bộ NaOH đã phản ứng tạo CO₃²⁻.\nSuy ra trong 2 lít X, n(NaOH) = 2 × 0,06 = 0,12 mol → m = 0,12 × 40 = 4,8 gam."
+    },
+    {
+      "id": "c7d5-12",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Hấp thụ hoàn toàn 2,479 lít CO₂ (đkc) vào 100 mL dung dịch gồm K₂CO₃ 0,2 M và KOH nồng độ x mol/L, sau khi các phản ứng xảy ra hoàn toàn thu được dung dịch Y. Cho toàn bộ Y tác dụng với dung dịch BaCl₂ dư, thu được 11,82 g kết tủa. Giá trị của x là bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+      "answer": "1,4",
+      "explanation": "n(CO₂) = 0,1; n(K₂CO₃) = 0,02 → tổng n(C) = 0,12 mol; n(CO₃²⁻ trong Y) = 11,82 / 197 = 0,06 mol.\nSuy ra n(HCO₃⁻) = 0,12 − 0,06 = 0,06 mol.\nBTĐT: n(K⁺) = 2×0,06 + 0,06 = 0,18 = 0,04 + 0,1x → x = 1,4 M."
+    },
+    {
+      "id": "c7d5-13",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Cho 200 mL dung dịch Ba(OH)₂ 0,1 M vào 300 mL dung dịch NaHCO₃ 0,1 M, thu được dung dịch X và kết tủa Y. Cho từ từ dung dịch HCl 0,25 M vào X đến khi bắt đầu có khí sinh ra thì hết V mL. Biết các phản ứng đều xảy ra hoàn toàn. Giá trị của V là bao nhiêu?",
+      "answer": "80",
+      "explanation": "n(Ba²⁺) = 0,02; n(OH⁻) = 0,04; n(HCO₃⁻) = 0,03 → tạo 0,03 mol CO₃²⁻ và còn 0,01 mol OH⁻.\nSau khi kết tủa 0,02 mol BaCO₃, dung dịch X còn 0,01 mol CO₃²⁻ và 0,01 mol OH⁻.\nĐể bắt đầu có khí: n(H⁺) = 0,01 + 0,01 = 0,02 mol → V = 0,02 / 0,25 = 0,08 L = 80 mL."
+    },
+    {
+      "id": "c7d5-14",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VDC",
+      "stem": "Hấp thụ hoàn toàn 3,7185 lít CO₂ (đkc) vào dung dịch chứa a mol NaOH và b mol Na₂CO₃, thu được dung dịch X. Chia X thành hai phần bằng nhau. Cho từ từ phần một vào 120 mL dung dịch HCl 1 M, thu được 2,2311 lít CO₂ (đkc). Cho phần hai phản ứng hết với dung dịch Ba(OH)₂ dư, thu được 29,55 gam kết tủa. Tỉ lệ a : b tương ứng là",
+      "options": [
+        "2 : 5.",
+        "2 : 3.",
+        "2 : 1.",
+        "1 : 2."
+      ],
+      "answer": "B",
+      "explanation": "Phần 1: n(H⁺) = 0,12; n(CO₂) = 2,2311 / 24,79 = 0,09 → n(CO₃²⁻ pư) = 0,03; n(HCO₃⁻ pư) = 0,06 → tỉ lệ CO₃²⁻ : HCO₃⁻ = 1 : 2.\nPhần 2: tổng C/2 = 0,15 → tổng C trong X = 0,30 → b = 0,30 − 0,15 = 0,15.\nTrong X: n(CO₃²⁻) = 0,10; n(HCO₃⁻) = 0,20 → n(Na⁺) = 0,40 = a + 2b → a = 0,10 → a : b = 2 : 3."
+    },
+    {
+      "id": "c7d5-15",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VDC",
+      "stem": "Nung m gam hỗn hợp X gồm KHCO₃ và CaCO₃ ở nhiệt độ cao đến khối lượng không đổi, thu được chất rắn Y. Cho Y vào nước dư, thu được 0,2m gam chất rắn Z và dung dịch E. Nhỏ từ từ dung dịch HCl 1 M vào E, khi khí bắt đầu thoát ra cần dùng V₁ lít dung dịch HCl và đến khi khí thoát ra vừa hết thì thể tích dung dịch HCl đã dùng là V₂ lít. Tỉ lệ V₁ : V₂ tương ứng là",
+      "options": [
+        "1 : 3.",
+        "3 : 4.",
+        "5 : 6.",
+        "1 : 2."
+      ],
+      "answer": "B",
+      "explanation": "Đặt n(KHCO₃) = x, n(CaCO₃) = y → m = 100(x + y). Z là CaCO₃: n(Z) = 0,2(x + y).\nY gồm 0,5x mol K₂CO₃ và y mol CaO. Nếu CaO hết: y = 0,2(x + y) → x = 4y.\nKhi đó E chứa 2y mol KOH và y mol K₂CO₃ → V₁ = 2y + y = 3y; V₂ = 3y + y = 4y → V₁ : V₂ = 3 : 4."
+    },
+    {
+      "id": "c7d5-16",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VD",
+      "stem": "Dung dịch X gồm KHCO₃ 1 M và Na₂CO₃ 1 M. Dung dịch Y gồm H₂SO₄ 1 M và HCl 1 M. Nhỏ từ từ 100 mL dung dịch Y vào 200 mL dung dịch X, thu được V lít khí CO₂ (đkc) và dung dịch E. Cho dung dịch Ba(OH)₂ tới dư vào E, thu được m gam kết tủa. Biết các phản ứng xảy ra hoàn toàn. Giá trị của m và V lần lượt là",
+      "options": [
+        "82,4 và 1,2395.",
+        "59,1 và 1,2395.",
+        "82,4 và 2,479.",
+        "59,1 và 2,479."
+      ],
+      "answer": "C",
+      "explanation": "n(H⁺) = 0,3; n(SO₄²⁻) = 0,1; n(CO₃²⁻) = 0,2; n(HCO₃⁻) = 0,2.\nn(CO₂) = 0,3 − 0,2 = 0,1 mol → V = 2,479 lít.\nC còn trong E = 0,3 mol → m = 0,1 × 233 (BaSO₄) + 0,3 × 197 (BaCO₃) = 82,4 gam."
+    },
+    {
+      "id": "c7d5-17",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VDC",
+      "stem": "Hấp thụ hoàn toàn V lít khí CO₂ (đkc) vào dung dịch chứa a mol NaOH và 1,5a mol Na₂CO₃, thu được dung dịch X. Chia X thành hai phần bằng nhau. Cho từ từ phần một vào 120 mL dung dịch HCl 1 M, thu được 2,2311 lít khí CO₂ (đkc). Cho phần hai phản ứng hết với dung dịch Ba(OH)₂ dư, thu được 29,55 gam kết tủa. Giá trị của V là",
+      "options": [
+        "1,2395.",
+        "1,85925.",
+        "2,479.",
+        "3,7185."
+      ],
+      "answer": "D",
+      "explanation": "Tương tự câu 14: tỉ lệ CO₃²⁻ : HCO₃⁻ = 1 : 2 và tổng C trong X = 0,30 mol → n(CO₃²⁻) = 0,10; n(HCO₃⁻) = 0,20.\nn(Na⁺) = 0,40 = a + 3a = 4a → a = 0,10 → n(Na₂CO₃ ban đầu) = 0,15.\nBT C: n(CO₂) = 0,30 − 0,15 = 0,15 mol → V = 0,15 × 24,79 = 3,7185 lít."
+    },
+    {
+      "id": "c7d5-18",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 5: Bài toán tổng hợp muối carbonate",
+      "level": "VDC",
+      "stem": "Cho hỗn hợp K₂CO₃ và NaHCO₃ (tỉ lệ mol 1 : 1) vào bình dung dịch Ba(HCO₃)₂ thu được kết tủa X và dung dịch Y. Thêm từ từ dung dịch HCl 0,5 M vào bình đến khi không còn khí thoát ra thì hết 560 mL. Biết toàn bộ Y phản ứng vừa đủ với 200 mL dung dịch NaOH 1 M. Khối lượng kết tủa X là",
+      "options": [
+        "3,94 gam.",
+        "7,88 gam.",
+        "11,28 gam.",
+        "9,85 gam."
+      ],
+      "answer": "B",
+      "explanation": "Đặt n(K₂CO₃) = n(NaHCO₃) = x; n(Ba(HCO₃)₂) = y.\nTổng n(H⁺) phản ứng với cả bình: 2x + x + 2y = 3x + 2y = 0,28.\nToàn bộ Y tác dụng với NaOH: n(HCO₃⁻ trong Y) = x + 2y = 0,20.\nGiải hệ: 2x = 0,08 → x = 0,04; y = 0,08 (x < y) → n(BaCO₃) = x = 0,04 mol → m = 0,04 × 197 = 7,88 gam."
+    }
+  ]
+}

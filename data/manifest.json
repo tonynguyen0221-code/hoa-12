@@ -1,7 +1,7 @@
 {
-  "version": "2.21.2",
+  "version": "2.21.3",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 5552,
+  "totalQuestions": 5921,
   "totalImages": 1019,
   "banks": [
     {
@@ -4563,9 +4563,85 @@
         "Chương 5: Pin điện và điện phân"
       ],
       "path": "data/bt-c5-bai16-dien-phan.json",
-      "sizeKB": 53.4
+      "sizeKB": 53.3
+    },
+    {
+      "id": "bt-c7-bai24-nhom-ia",
+      "title": "Chương 7 – Bài 24: Nguyên tố nhóm IA (Kim loại kiềm & Hợp chất)",
+      "group": "Chuyên đề Nhóm IA – IIA",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "path": "data/bt-c7-bai24-nhom-ia.json",
+      "count": 109,
+      "byType": {
+        "mcq": 68,
+        "tf": 21,
+        "sa": 20
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 7: Nguyên tố nhóm IA và IIA"
+      ]
+    },
+    {
+      "id": "bt-c7-bai25-nhom-iia",
+      "title": "Chương 7 – Bài 25: Nguyên tố nhóm IIA & Nước cứng",
+      "group": "Chuyên đề Nhóm IA – IIA",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "path": "data/bt-c7-bai25-nhom-iia.json",
+      "count": 147,
+      "byType": {
+        "mcq": 96,
+        "tf": 23,
+        "sa": 28
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 7: Nguyên tố nhóm IA và IIA"
+      ]
+    },
+    {
+      "id": "toan-c7-chuoi-pu-kl-kiem-nuoc",
+      "title": "Toán Chương 7 (P1): Sơ đồ chuỗi phản ứng & Kim loại kiềm/kiềm thổ + H₂O",
+      "group": "Chuyên đề Nhóm IA – IIA",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "path": "data/toan-c7-chuoi-pu-kl-kiem-nuoc.json",
+      "count": 49,
+      "byType": {
+        "mcq": 47,
+        "tf": 0,
+        "sa": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 7: Nguyên tố nhóm IA và IIA"
+      ]
+    },
+    {
+      "id": "toan-c7-co2-kiem-muoi-carbonate",
+      "title": "Toán Chương 7 (P2): CO₂ + Dung dịch kiềm & Muối carbonate",
+      "group": "Chuyên đề Nhóm IA – IIA",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "path": "data/toan-c7-co2-kiem-muoi-carbonate.json",
+      "count": 64,
+      "byType": {
+        "mcq": 57,
+        "tf": 0,
+        "sa": 7
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 7: Nguyên tố nhóm IA và IIA"
+      ]
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 157
+  "totalBanks": 161
 }

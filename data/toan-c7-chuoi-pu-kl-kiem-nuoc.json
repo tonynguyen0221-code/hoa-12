@@ -1,0 +1,780 @@
+{
+  "id": "toan-c7-chuoi-pu-kl-kiem-nuoc",
+  "title": "Toán Chương 7 (P1): Sơ đồ chuỗi phản ứng & Kim loại kiềm/kiềm thổ + H₂O",
+  "group": "Chuyên đề Nhóm IA – IIA",
+  "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+  "questions": [
+    {
+      "id": "c7d1-01",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Thực hiện các sơ đồ phản ứng hoá học sau:\n(1) X₁ + H₂O →(đpdd, mn) X₂ + X₃↑ + H₂↑\n(2) X₂ + X₄ → BaCO₃↓ + Na₂CO₃ + H₂O\n(3) X₄ + X₅ → BaSO₄↓ + K₂SO₄ + CO₂↑ + H₂O\nNhận định nào sau đây đúng?",
+      "options": [
+        "X₂ là KOH.",
+        "X₅ là KHSO₄.",
+        "X₄ là NaHCO₃.",
+        "X₁ là KCl."
+      ],
+      "answer": "B",
+      "explanation": "(1) 2NaCl + 2H₂O →(đpdd, mn) 2NaOH (X₂) + Cl₂ (X₃) + H₂.\n(2) 2NaOH + Ba(HCO₃)₂ (X₄) → BaCO₃↓ + Na₂CO₃ + 2H₂O.\n(3) Ba(HCO₃)₂ + 2KHSO₄ (X₅) → BaSO₄↓ + K₂SO₄ + 2CO₂↑ + 2H₂O. Vậy X₅ là KHSO₄."
+    },
+    {
+      "id": "c7d1-02",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho các sơ đồ phản ứng sau:\n(1) X₁ + H₂O →(đpdd, có mn) X₂ + X₃↑ + H₂↑\n(2) X₂ + X₄ → BaCO₃↓ + Na₂CO₃ + H₂O\n(3) X₂ + X₃ → X₁ + X₅ + H₂O\n(4) X₄ + X₆ → BaSO₄↓ + K₂SO₄ + CO₂↑ + H₂O\nCác chất X₂, X₅, X₆ lần lượt là",
+      "options": [
+        "KOH, KClO₃, H₂SO₄.",
+        "NaOH, NaClO, KHSO₄.",
+        "NaHCO₃, NaClO, KHSO₄.",
+        "NaOH, NaClO, H₂SO₄."
+      ],
+      "answer": "B",
+      "explanation": "Từ (1) và (2): X₁ là NaCl, X₂ là NaOH, X₃ là Cl₂, X₄ là Ba(HCO₃)₂.\n(3) 2NaOH + Cl₂ → NaCl + NaClO (X₅) + H₂O.\n(4) Ba(HCO₃)₂ + 2KHSO₄ (X₆) → BaSO₄↓ + K₂SO₄ + 2CO₂↑ + 2H₂O."
+    },
+    {
+      "id": "c7d1-03",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ các phản ứng sau:\n(a) X₁ + H₂O →(đpdd, có mn) X₂ + X₃↑ + H₂↑\n(b) X₂ + X₄ → BaCO₃ + K₂CO₃ + H₂O\n(c) X₂ + X₃ → X₁ + X₅ + H₂O\n(d) X₄ + X₆ → BaSO₄ + K₂SO₄ + CO₂ + H₂O\nCác chất X₅ và X₆ thỏa mãn sơ đồ trên lần lượt là",
+      "options": [
+        "Ba(HCO₃)₂, KHSO₄.",
+        "KClO, KHSO₄.",
+        "Ba(HCO₃)₂, H₂SO₄.",
+        "KClO, H₂SO₄."
+      ],
+      "answer": "B",
+      "explanation": "Từ (a), (b): X₁ là KCl, X₂ là KOH, X₃ là Cl₂, X₄ là Ba(HCO₃)₂.\n(c) 2KOH + Cl₂ → KCl + KClO (X₅) + H₂O.\n(d) Ba(HCO₃)₂ + 2KHSO₄ (X₆) → BaSO₄↓ + K₂SO₄ + 2CO₂↑ + 2H₂O."
+    },
+    {
+      "id": "c7d1-04",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho các phản ứng xảy ra theo sơ đồ sau:\n(1) X₁ + H₂O →(đpdd, có mn) X₂ + X₃↑ + H₂↑\n(2) X₂ + X₄ → BaCO₃↓ + K₂CO₃ + H₂O\nHai chất X₂, X₄ lần lượt là",
+      "options": [
+        "NaOH, Ba(HCO₃)₂.",
+        "KOH, Ba(HCO₃)₂.",
+        "KHCO₃, Ba(OH)₂.",
+        "NaHCO₃, Ba(OH)₂."
+      ],
+      "answer": "B",
+      "explanation": "(1) 2KCl + 2H₂O →(đpdd, mn) 2KOH (X₂) + Cl₂ + H₂.\n(2) 2KOH + Ba(HCO₃)₂ (X₄) → BaCO₃↓ + K₂CO₃ + 2H₂O."
+    },
+    {
+      "id": "c7d1-05",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Từ hai muối X và Y thực hiện các sơ đồ phản ứng hoá học sau:\n(a) X →(t°) X₁ + CO₂;\n(b) X₁ + H₂O → X₂;\n(c) X₂ + Y → X + Y₁ + H₂O;\n(d) X₂ + 2Y → X + Y₂ + 2H₂O.\nHai chất Y₁, Y₂ thoả mãn sơ đồ trên lần lượt là",
+      "options": [
+        "Na₂CO₃, NaOH.",
+        "NaHCO₃, Ca(OH)₂.",
+        "Ca(OH)₂, NaHCO₃.",
+        "NaOH, Na₂CO₃."
+      ],
+      "answer": "D",
+      "explanation": "X là CaCO₃ → X₁ là CaO → X₂ là Ca(OH)₂; Y là NaHCO₃.\n(c) Ca(OH)₂ + NaHCO₃ → CaCO₃↓ + NaOH (Y₁) + H₂O.\n(d) Ca(OH)₂ + 2NaHCO₃ → CaCO₃↓ + Na₂CO₃ (Y₂) + 2H₂O."
+    },
+    {
+      "id": "c7d1-06",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Thực hiện các phản ứng sau:\n(1) X + CO₂ → Y;\n(2) 2X + CO₂ → Z + H₂O;\n(3) Y + T → Q + X + H₂O;\n(4) 2Y + T → Q + Z + 2H₂O.\nHai chất X, T tương ứng là",
+      "options": [
+        "Ca(OH)₂, NaOH.",
+        "Ca(OH)₂, Na₂CO₃.",
+        "NaOH, NaHCO₃.",
+        "NaOH, Ca(OH)₂."
+      ],
+      "answer": "D",
+      "explanation": "X là NaOH, Y là NaHCO₃, Z là Na₂CO₃, T là Ca(OH)₂, Q là CaCO₃.\n(3) NaHCO₃ + Ca(OH)₂ → CaCO₃ + NaOH + H₂O.\n(4) 2NaHCO₃ + Ca(OH)₂ → CaCO₃ + Na₂CO₃ + 2H₂O."
+    },
+    {
+      "id": "c7d1-07",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Từ hai muối X và Y thực hiện các phản ứng sau:\n(a) X →(t°) X₁ + CO₂;\n(b) X₁ + H₂O → X₂;\n(c) X₂ + Y → X + Y₁ + H₂O;\n(d) X₂ + 2Y → X + Y₂ + 2H₂O.\nHai muối X, Y tương ứng là",
+      "options": [
+        "CaCO₃, NaHSO₄.",
+        "BaCO₃, Na₂CO₃.",
+        "CaCO₃, NaHCO₃.",
+        "MgCO₃, NaHCO₃."
+      ],
+      "answer": "C",
+      "explanation": "X là CaCO₃ (X₁ = CaO, X₂ = Ca(OH)₂), Y là NaHCO₃ (Y₁ = NaOH, Y₂ = Na₂CO₃). Lưu ý MgO không tan trong nước tạo base mạnh như (b)."
+    },
+    {
+      "id": "c7d1-08",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "TH",
+      "stem": "X, Y, Z là các hợp chất vô cơ của sodium, biết rằng:\n(a) X + Z → Y + H₂O;\n(b) X →(t°) Y + CO₂ + H₂O.\nCác hợp chất X, Z lần lượt là",
+      "options": [
+        "Na₂CO₃, NaHCO₃.",
+        "NaHCO₃, NaOH.",
+        "NaOH, Na₂CO₃.",
+        "NaHCO₃, Na₂CO₃."
+      ],
+      "answer": "B",
+      "explanation": "2NaHCO₃ (X) →(t°) Na₂CO₃ (Y) + CO₂ + H₂O; NaHCO₃ + NaOH (Z) → Na₂CO₃ + H₂O."
+    },
+    {
+      "id": "c7d1-09",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ các phản ứng sau:\n(1) X + Ba(OH)₂ → Y + Z;\n(2) X + T → MgCl₂ + Z;\n(3) MgCl₂ + Ba(OH)₂ → Y + T.\nCác chất X, T thỏa mãn sơ đồ trên lần lượt là",
+      "options": [
+        "MgSO₄, NaCl.",
+        "MgSO₄, BaCl₂.",
+        "MgSO₄, HCl.",
+        "MgO, HCl."
+      ],
+      "answer": "B",
+      "explanation": "X là MgSO₄, Y là Mg(OH)₂, Z là BaSO₄, T là BaCl₂.\n(1) MgSO₄ + Ba(OH)₂ → Mg(OH)₂↓ + BaSO₄↓.\n(2) MgSO₄ + BaCl₂ → MgCl₂ + BaSO₄↓.\n(3) MgCl₂ + Ba(OH)₂ → Mg(OH)₂↓ + BaCl₂."
+    },
+    {
+      "id": "c7d1-10",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "TH",
+      "stem": "Cho sơ đồ phản ứng: NaCl → X → NaHCO₃ → Y → NaNO₃.\nChất X và Y phù hợp có thể là",
+      "options": [
+        "NaOH và Na₂CO₃.",
+        "NaOH và NaClO.",
+        "Na₂CO₃ và NaClO.",
+        "NaClO và Na₂CO₃."
+      ],
+      "answer": "A",
+      "explanation": "NaCl →(đpdd, mn) NaOH (X) →(+CO₂) NaHCO₃ →(t°) Na₂CO₃ (Y) →(+HNO₃) NaNO₃."
+    },
+    {
+      "id": "c7d1-11",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "TH",
+      "stem": "Cho dãy chuyển hoá sau: X →(+CO₂, +H₂O) Y →(+NaOH) X.\nCông thức của Y có thể là",
+      "options": [
+        "CaO.",
+        "Ca(OH)₂.",
+        "CaCO₃.",
+        "Ca(HCO₃)₂."
+      ],
+      "answer": "D",
+      "explanation": "CaCO₃ (X) + CO₂ + H₂O → Ca(HCO₃)₂ (Y); Ca(HCO₃)₂ + 2NaOH → CaCO₃↓ (X) + Na₂CO₃ + 2H₂O."
+    },
+    {
+      "id": "c7d1-12",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "TH",
+      "stem": "Cho dãy chuyển hoá sau: X →(+CO₂, +H₂O) Y →(+NaOH) X.\nCông thức của X là",
+      "options": [
+        "NaHCO₃.",
+        "Na₂O.",
+        "NaOH.",
+        "Na₂CO₃."
+      ],
+      "answer": "D",
+      "explanation": "Na₂CO₃ (X) + CO₂ + H₂O → 2NaHCO₃ (Y); NaHCO₃ + NaOH → Na₂CO₃ (X) + H₂O."
+    },
+    {
+      "id": "c7d1-13",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "TH",
+      "stem": "Cho sơ đồ chuyển hoá sau: CaO →(+X) CaCl₂ →(+Y) Ca(NO₃)₂ →(+Z) CaCO₃.\nCông thức của X, Y, Z lần lượt là",
+      "options": [
+        "HCl, HNO₃, Na₂CO₃.",
+        "Cl₂, HNO₃, CO₂.",
+        "HCl, AgNO₃, (NH₄)₂CO₃.",
+        "Cl₂, AgNO₃, MgCO₃."
+      ],
+      "answer": "C",
+      "explanation": "CaO + 2HCl → CaCl₂ + H₂O; CaCl₂ + 2AgNO₃ → Ca(NO₃)₂ + 2AgCl↓; Ca(NO₃)₂ + (NH₄)₂CO₃ → CaCO₃↓ + 2NH₄NO₃."
+    },
+    {
+      "id": "c7d1-14",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "TH",
+      "stem": "Thực hiện bốn phản ứng hoá học theo sơ đồ:\nNaOH →(+CO₂) X →(+NaOH) Y →(+Ca(OH)₂) T →(t°) Z.\nBiết X, Y, Z, T là các hợp chất của kim loại. Công thức hoá học của T là",
+      "options": [
+        "NaOH.",
+        "CaCO₃.",
+        "Na₂CO₃.",
+        "CaO."
+      ],
+      "answer": "B",
+      "explanation": "X là NaHCO₃, Y là Na₂CO₃, T là CaCO₃ (nhiệt phân tạo Z là CaO)."
+    },
+    {
+      "id": "c7d1-15",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hoá sau:\nCaO →(+X) Y →(+Z) CaCO₃ →(+X+Z) T →(+E) CaSO₄.\nBiết X, Y, Z, T, E là các hợp chất khác nhau; mỗi mũi tên ứng với một phương trình hoá học. Các chất Z, E thoả mãn sơ đồ trên lần lượt là",
+      "options": [
+        "Na₂CO₃, H₂SO₄.",
+        "CO₂, KHSO₄.",
+        "NaHCO₃, Na₂SO₄.",
+        "CO₂, BaSO₄."
+      ],
+      "answer": "B",
+      "explanation": "X là H₂O, Y là Ca(OH)₂, Z là CO₂, T là Ca(HCO₃)₂, E là KHSO₄.\nCa(HCO₃)₂ + 2KHSO₄ → CaSO₄↓ + K₂SO₄ + 2CO₂↑ + 2H₂O."
+    },
+    {
+      "id": "c7d1-16",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa hai nhánh từ chất X:\nNhánh 1: X → B₁ →(+HCl) B₂ →(+Na₂SO₄) B₃↓ + ...\nNhánh 2: X → A₁ →(+Ca(OH)₂) A₂↓ →(900 °C) CO₂ + ...\nChất X trong sơ đồ có thể là",
+      "options": [
+        "CaCO₃.",
+        "BaCO₃.",
+        "BaSO₄.",
+        "MgCO₃."
+      ],
+      "answer": "B",
+      "explanation": "X là BaCO₃: nhiệt phân tạo BaO (B₁) và CO₂ (A₁).\nNhánh 1: BaO + 2HCl → BaCl₂ (B₂); BaCl₂ + Na₂SO₄ → BaSO₄↓ (B₃) + 2NaCl.\nNhánh 2: CO₂ + Ca(OH)₂ → CaCO₃↓ (A₂) →(900 °C) CaO + CO₂."
+    },
+    {
+      "id": "c7d1-17",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa: NaHCO₃ →(+X) E →(+Y) NaHCO₃ →(+X) F →(+Z) NaHCO₃.\nBiết X, Y, Z, E, F là các hợp chất khác nhau, mỗi mũi tên ứng với một phương trình hoá học của phản ứng xảy ra giữa hai chất tương ứng. Các chất X, Y, Z thỏa mãn sơ đồ trên lần lượt là",
+      "options": [
+        "Ca(OH)₂, HCl, NaOH.",
+        "HCl, NaOH, CO₂.",
+        "Ba(OH)₂, CO₂, HCl.",
+        "NaOH, CO₂, HCl."
+      ],
+      "answer": "C",
+      "explanation": "X = Ba(OH)₂, Y = CO₂, Z = HCl:\n• NaHCO₃ + Ba(OH)₂ → NaOH (E) + BaCO₃↓ + H₂O; NaOH + CO₂ → NaHCO₃.\n• 2NaHCO₃ + Ba(OH)₂ → Na₂CO₃ (F) + BaCO₃↓ + 2H₂O; Na₂CO₃ + HCl → NaHCO₃ + NaCl."
+    },
+    {
+      "id": "c7d1-18",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa: NaOH →(+X) Z →(+Y) NaOH →(+X) E →(+Y) CaCO₃.\nBiết X, Y, Z, E là các hợp chất khác nhau và khác CaCO₃; mỗi mũi tên ứng với một phương trình hóa học của phản ứng giữa hai chất tương ứng. Các chất X, Y thỏa mãn sơ đồ trên lần lượt là",
+      "options": [
+        "NaHCO₃, Ca(OH)₂.",
+        "CO₂, CaCl₂.",
+        "Ca(HCO₃)₂, Ca(OH)₂.",
+        "NaHCO₃, CaCl₂."
+      ],
+      "answer": "C",
+      "explanation": "X = Ca(HCO₃)₂, Y = Ca(OH)₂:\n• 2NaOH + Ca(HCO₃)₂ → Na₂CO₃ (Z) + CaCO₃↓ + 2H₂O; Na₂CO₃ + Ca(OH)₂ → 2NaOH + CaCO₃↓.\n• NaOH + Ca(HCO₃)₂ → NaHCO₃ (E) + CaCO₃↓ + H₂O; NaHCO₃ + Ca(OH)₂ → CaCO₃↓ + NaOH + H₂O."
+    },
+    {
+      "id": "c7d1-19",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa: NaOH →(+X) Z →(+Y) NaOH →(+X) E →(+Y) BaCO₃.\nBiết X, Y, Z, E là các hợp chất khác nhau và khác BaCO₃; mỗi mũi tên ứng với một phương trình hóa học của phản ứng giữa hai chất tương ứng. Các chất X, Y thỏa mãn sơ đồ trên lần lượt là",
+      "options": [
+        "NaHCO₃, BaCl₂.",
+        "NaHCO₃, Ba(OH)₂.",
+        "CO₂, Ba(OH)₂.",
+        "CO₂, BaCl₂."
+      ],
+      "answer": "C",
+      "explanation": "X = CO₂, Y = Ba(OH)₂, Z = Na₂CO₃, E = NaHCO₃:\n• 2NaOH + CO₂ → Na₂CO₃ + H₂O; Na₂CO₃ + Ba(OH)₂ → 2NaOH + BaCO₃↓.\n• NaOH + CO₂ → NaHCO₃; NaHCO₃ + Ba(OH)₂ → BaCO₃↓ + NaOH + H₂O."
+    },
+    {
+      "id": "c7d1-20",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hoá sau: Z ←(+G) X ←(+E) Ba(OH)₂ →(+E) Y →(+G) Z.\nBiết X, Y, Z, E, G là các hợp chất khác nhau, mỗi mũi tên ứng với một phương trình hoá học của phản ứng xảy ra giữa hai chất tương ứng. Các chất E, G trong sơ đồ trên lần lượt là",
+      "options": [
+        "Na₂SO₄, NaOH.",
+        "NaHCO₃, BaCl₂.",
+        "CO₂, NaHSO₄.",
+        "Na₂CO₃, HCl."
+      ],
+      "answer": "C",
+      "explanation": "E = CO₂, G = NaHSO₄:\n• Ba(OH)₂ + CO₂ → BaCO₃ (X) + H₂O; Ba(OH)₂ + 2CO₂ → Ba(HCO₃)₂ (Y).\n• Cả BaCO₃ và Ba(HCO₃)₂ đều tác dụng với NaHSO₄ tạo BaSO₄↓ (Z)."
+    },
+    {
+      "id": "c7d1-21",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa: Ba(OH)₂ →(+X) Y →(+Z) BaCO₃ →(+T) X.\nBiết X, Y, Z, T là các hợp chất khác nhau, mỗi mũi tên ứng với một phương trình hóa học của phản ứng giữa hai chất tương ứng. Hai chất Z và T thỏa mãn sơ đồ trên lần lượt là",
+      "options": [
+        "Ca(OH)₂ và Na₂SO₄.",
+        "NaHSO₄ và HNO₃.",
+        "Na₂CO₃ và NaCl.",
+        "NaOH và HCl."
+      ],
+      "answer": "D",
+      "explanation": "X = CO₂, Y = Ba(HCO₃)₂, Z = NaOH, T = HCl:\nBa(OH)₂ + 2CO₂ → Ba(HCO₃)₂; Ba(HCO₃)₂ + 2NaOH → BaCO₃↓ + Na₂CO₃ + 2H₂O; BaCO₃ + 2HCl → BaCl₂ + CO₂↑ + H₂O."
+    },
+    {
+      "id": "c7d1-22",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa sau: X →(+CO₂, +H₂O) Y →(+NaHSO₄) Z →(+Ba(OH)₂) T →(+Y) X.\nBiết X, Y, Z, T đều là hợp chất của sodium. Các chất X và T tương ứng là",
+      "options": [
+        "Na₂CO₃ và Na₂SO₄.",
+        "NaOH và Na₂SO₄.",
+        "Na₂CO₃ và NaOH.",
+        "Na₂SO₃ và Na₂SO₄."
+      ],
+      "answer": "C",
+      "explanation": "X = Na₂CO₃ → Y = NaHCO₃ → Z = Na₂SO₄ → T = NaOH → NaOH + NaHCO₃ → Na₂CO₃ (X) + H₂O."
+    },
+    {
+      "id": "c7d1-23",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa sau: Na₂CO₃ →(+X) E →(+Y) Na₂CO₃ →(+Y) F →(+Z) Na₂CO₃.\nBiết X, Y, Z, E, F là các hợp chất khác nhau, mỗi mũi tên ứng với một phương trình hóa học của phản ứng xảy ra trong dung dịch. Các chất X, Y, Z thỏa mãn sơ đồ trên lần lượt là",
+      "options": [
+        "Ba(OH)₂, CO₂, NaOH.",
+        "HCl, CO₂, NaOH.",
+        "Ba(OH)₂, HCl, CO₂.",
+        "Ca(OH)₂, CO₂, KOH."
+      ],
+      "answer": "A",
+      "explanation": "X = Ba(OH)₂ → E = NaOH; Y = CO₂ → Na₂CO₃ và F = NaHCO₃; Z = NaOH → Na₂CO₃."
+    },
+    {
+      "id": "c7d1-24",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa: Y ←(+F dư) X ←(+E) CaO →(+F) Z →(+E+F) Y.\nBiết X, Y, Z là các hợp chất khác nhau, mỗi mũi tên ứng với một phương trình hóa học. Các chất E, F thỏa mãn sơ đồ trên lần lượt là",
+      "options": [
+        "CO₂, Na₂CO₃.",
+        "CO₂, H₂O.",
+        "H₂O, CO₂.",
+        "H₂O, NaOH."
+      ],
+      "answer": "C",
+      "explanation": "E = H₂O, F = CO₂:\nCaO + H₂O → Ca(OH)₂ (X) →(+CO₂ dư) Ca(HCO₃)₂ (Y).\nCaO + CO₂ → CaCO₃ (Z) →(+H₂O+CO₂) Ca(HCO₃)₂ (Y)."
+    },
+    {
+      "id": "c7d1-25",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 1: Sơ đồ – Chuỗi phản ứng nhóm IA, IIA",
+      "level": "VD",
+      "stem": "Cho sơ đồ chuyển hóa sau: X →(+Y) Z →(+Y) T →(+X) Z →(+E) BaCO₃.\nChất X còn được gọi là xút ăn da; Y, Z, T là các hợp chất khác nhau; mỗi mũi tên ứng với một phương trình hóa học. Các chất T và E thỏa mãn sơ đồ trên là",
+      "options": [
+        "Na₂CO₃ và Ba(OH)₂.",
+        "NaHCO₃ và Ba(OH)₂.",
+        "NaHCO₃ và Ba₃(PO₄)₂.",
+        "CO₂ và Ba(OH)₂."
+      ],
+      "answer": "B",
+      "explanation": "X = NaOH (xút ăn da), Y = CO₂, Z = Na₂CO₃, T = NaHCO₃, E = Ba(OH)₂ (Ba₃(PO₄)₂ không tan nên không phản ứng với Na₂CO₃)."
+    },
+    {
+      "id": "c7d2-01",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "NB",
+      "stem": "Cho 0,78 gam kim loại kiềm M tác dụng hết với H₂O, thu được 0,01 mol khí H₂. Kim loại M là",
+      "options": [
+        "Li.",
+        "Na.",
+        "K.",
+        "Rb."
+      ],
+      "answer": "C",
+      "explanation": "n(M) = 2n(H₂) = 0,02 mol → M = 0,78 / 0,02 = 39 (K)."
+    },
+    {
+      "id": "c7d2-02",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "NB",
+      "stem": "Hòa tan hết 4,68 gam kim loại kiềm M vào H₂O dư, thu được 0,06 mol khí H₂ (đkc). Kim loại M là",
+      "options": [
+        "Rb.",
+        "Li.",
+        "K.",
+        "Na."
+      ],
+      "answer": "C",
+      "explanation": "n(M) = 2n(H₂) = 0,12 mol → M = 4,68 / 0,12 = 39 (K)."
+    },
+    {
+      "id": "c7d2-03",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Khi hòa tan hoàn toàn m gam mỗi kim loại vào nước dư, từ kim loại nào sau đây thu được thể tích khí H₂ (cùng điều kiện nhiệt độ và áp suất) là nhỏ nhất?",
+      "options": [
+        "K.",
+        "Na.",
+        "Li.",
+        "Ca."
+      ],
+      "answer": "A",
+      "explanation": "Với cùng khối lượng m gam: n(H₂) = m / (2M) với kim loại kiềm (K: m/78, Na: m/46, Li: m/14) và n(H₂) = m / M với Ca (m/40). Nhỏ nhất là K."
+    },
+    {
+      "id": "c7d2-04",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hòa tan một lượng gồm 2 kim loại kiềm vào nước thu được 1 lít dung dịch X và 0,05 mol khí H₂. Giá trị pH của dung dịch X là",
+      "options": [
+        "13.",
+        "12.",
+        "1.",
+        "2."
+      ],
+      "answer": "A",
+      "explanation": "n(OH⁻) = 2n(H₂) = 0,1 mol → [OH⁻] = 0,1 M → pOH = 1 → pH = 13."
+    },
+    {
+      "id": "c7d2-05",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "VD",
+      "stem": "Cho 3,36 gam hỗn hợp gồm K và một kim loại kiềm A vào nước thấy thoát ra 1,9832 lít H₂ (đkc). Thành phần phần trăm về khối lượng của A trong hỗn hợp kim loại ban đầu là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).",
+      "answer": "18,75",
+      "explanation": "n(H₂) = 1,9832 / 24,79 = 0,08 mol → n(hh) = 0,16 mol → M̄ = 3,36 / 0,16 = 21 < 39.\nDo M_A < 21 nên A là Li (M = 7).\nGiải hệ: x + y = 0,16 và 39x + 7y = 3,36 → x = 0,07 (K), y = 0,09 (Li).\n%m(Li) = 0,09 × 7 / 3,36 × 100% = 18,75%."
+    },
+    {
+      "id": "c7d2-06",
+      "type": "sa",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "VD",
+      "stem": "Cho 3,1 gam hỗn hợp hai kim loại kiềm ở hai chu kì kế tiếp trong bảng tuần hoàn tác dụng hết với nước thu được 0,05 mol khí H₂. Thành phần phần trăm khối lượng của kim loại có nguyên tử khối nhỏ hơn trong hỗn hợp là bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+      "answer": "37,1",
+      "explanation": "n(hh) = 2n(H₂) = 0,1 mol → M̄ = 3,1 / 0,1 = 31 → Hai kim loại là Na (23) và K (39).\nGiải hệ: x + y = 0,1 và 23x + 39y = 3,1 → x = 0,05 (Na), y = 0,05 (K).\n%m(Na) = 0,05 × 23 / 3,1 × 100% = 37,1%."
+    },
+    {
+      "id": "c7d2-07",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hòa tan hết 10,1 gam hỗn hợp hai kim loại kiềm thuộc 2 chu kì liên tiếp vào nước thu được 3 lít dung dịch có pH = 13. Hai kim loại kiềm đó là",
+      "options": [
+        "Na, K.",
+        "Li, Na.",
+        "K, Rb.",
+        "Rb, Cs."
+      ],
+      "answer": "A",
+      "explanation": "pH = 13 → [OH⁻] = 0,1 M → n(OH⁻) = n(hh) = 0,3 mol → M̄ = 10,1 / 0,3 = 33,67 → Na (23) và K (39)."
+    },
+    {
+      "id": "c7d2-08",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hòa tan 2,3 gam một hỗn hợp K và một kim loại kiềm R vào nước thì thu được 0,05 mol khí H₂ (đkc). Kim loại R là",
+      "options": [
+        "Li.",
+        "Na.",
+        "Rb.",
+        "Cs."
+      ],
+      "answer": "A",
+      "explanation": "n(hh) = 2n(H₂) = 0,1 mol → M̄ = 2,3 / 0,1 = 23 < 39 → M_R < 23 → R là Li (7)."
+    },
+    {
+      "id": "c7d2-09",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hòa tan hoàn toàn 1,15 gam kim loại X vào nước, thu được dung dịch Y. Để trung hòa Y cần vừa đủ 50 gam dung dịch HCl 3,65%. Kim loại X là",
+      "options": [
+        "Ca.",
+        "Ba.",
+        "Na.",
+        "K."
+      ],
+      "answer": "C",
+      "explanation": "n(HCl) = n(OH⁻) = 50 × 3,65% / 36,5 = 0,05 mol.\nNếu X hóa trị I: M = 1,15 / 0,05 = 23 (Na). Nếu X hóa trị II: M = 46 (loại)."
+    },
+    {
+      "id": "c7d2-10",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Cho 2,22 gam hỗn hợp kim loại gồm K, Na và Ba vào nước được 500 mL dung dịch X có pH = 13. Cô cạn dung dịch X được m gam chất rắn. Giá trị của m là",
+      "options": [
+        "4,02.",
+        "3,42.",
+        "3,07.",
+        "3,05."
+      ],
+      "answer": "C",
+      "explanation": "pH = 13 → [OH⁻] = 0,1 M → n(OH⁻) = 0,05 mol.\nm = m(KL) + m(OH⁻) = 2,22 + 0,05 × 17 = 3,07 gam."
+    },
+    {
+      "id": "c7d2-11",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "VD",
+      "stem": "Cho 6,2 gam hỗn hợp gồm Na và một kim loại kiềm M có tỉ lệ số mol là 1 : 1 tác dụng với 104 gam nước, người ta thu được 110 gam dung dịch. Kim loại kiềm M là",
+      "options": [
+        "Li.",
+        "K.",
+        "Rb.",
+        "Cs."
+      ],
+      "answer": "B",
+      "explanation": "BTKL: m(H₂) = 6,2 + 104 − 110 = 0,2 gam → n(H₂) = 0,1 mol → n(hh) = 0,2 mol → n(Na) = n(M) = 0,1 mol.\n0,1 × (23 + M) = 6,2 → M = 39 (K)."
+    },
+    {
+      "id": "c7d2-12",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hoà tan hoàn toàn hỗn hợp gồm K và Na vào nước, thu được dung dịch X và V lít khí H₂ (đkc). Trung hòa X cần 200 mL dung dịch H₂SO₄ 0,1 M. Giá trị của V là",
+      "options": [
+        "0,7437.",
+        "0,2479.",
+        "0,4958.",
+        "0,9916."
+      ],
+      "answer": "C",
+      "explanation": "n(H⁺) = 2 × 0,2 × 0,1 = 0,04 mol = n(OH⁻) = 2n(H₂) → n(H₂) = 0,02 mol → V = 0,02 × 24,79 = 0,4958 lít."
+    },
+    {
+      "id": "c7d2-13",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Cho 0,425 gam hỗn hợp X gồm Na và K vào nước dư, thu được 0,0075 mol khí H₂. Khối lượng kim loại Na trong X là",
+      "options": [
+        "0,115 gam.",
+        "0,230 gam.",
+        "0,276 gam.",
+        "0,345 gam."
+      ],
+      "answer": "B",
+      "explanation": "n(Na) + n(K) = 2n(H₂) = 0,015; 23n(Na) + 39n(K) = 0,425 → n(Na) = 0,01 mol → m(Na) = 0,230 gam."
+    },
+    {
+      "id": "c7d2-14",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Cho một mẫu hợp kim K–Ca tác dụng với nước (dư), thu được dung dịch X và 3,7185 lít H₂ (ở đkc). Thể tích dung dịch acid HCl 2 M cần dùng để trung hoà dung dịch X là",
+      "options": [
+        "150 mL.",
+        "75 mL.",
+        "60 mL.",
+        "30 mL."
+      ],
+      "answer": "A",
+      "explanation": "n(H₂) = 3,7185 / 24,79 = 0,15 mol → n(OH⁻) = n(HCl) = 0,3 mol → V = 0,3 / 2 = 0,15 L = 150 mL."
+    },
+    {
+      "id": "c7d2-15",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hòa tan hỗn hợp Na và K vào nước dư, thu được dung dịch X và 0,7437 lít khí H₂ (đkc). Thể tích dung dịch HCl 0,1 M cần dùng để trung hòa X là",
+      "options": [
+        "150 mL.",
+        "300 mL.",
+        "600 mL.",
+        "900 mL."
+      ],
+      "answer": "C",
+      "explanation": "n(H₂) = 0,7437 / 24,79 = 0,03 mol → n(OH⁻) = n(HCl) = 0,06 mol → V = 0,06 / 0,1 = 0,6 L = 600 mL."
+    },
+    {
+      "id": "c7d2-16",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hòa tan hết một lượng hỗn hợp gồm K và Na vào H₂O dư, thu được dung dịch X và 0,7437 lít khí H₂ (đkc). Cho X vào dung dịch FeCl₃ dư, đến khi phản ứng xảy ra hoàn toàn, thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "2,14.",
+        "6,42.",
+        "1,07.",
+        "3,21."
+      ],
+      "answer": "A",
+      "explanation": "n(H₂) = 0,03 mol → n(OH⁻) = 0,06 mol → n(Fe(OH)₃) = 0,06 / 3 = 0,02 mol → m = 0,02 × 107 = 2,14 gam."
+    },
+    {
+      "id": "c7d2-17",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Cho một mẫu hợp kim Na–Ba tác dụng với nước (dư), thu được dung dịch X và 3,7185 lít H₂ (ở đkc). Thể tích dung dịch acid H₂SO₄ 2 M cần dùng để trung hoà dung dịch X là",
+      "options": [
+        "150 mL.",
+        "75 mL.",
+        "60 mL.",
+        "30 mL."
+      ],
+      "answer": "B",
+      "explanation": "n(H₂) = 0,15 mol → n(OH⁻) = n(H⁺) = 0,3 mol → n(H₂SO₄) = 0,15 mol → V = 0,15 / 2 = 0,075 L = 75 mL."
+    },
+    {
+      "id": "c7d2-18",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Cho 1,24 gam hỗn hợp Na và K tác dụng hết với nước, sau phản ứng thu được 1,92 gam hỗn hợp 2 base NaOH và KOH và V lít H₂ (đkc). Giá trị của V là",
+      "options": [
+        "0,2479 lít.",
+        "0,9916 lít.",
+        "0,37185 lít.",
+        "0,4958 lít."
+      ],
+      "answer": "D",
+      "explanation": "n(OH⁻) = (1,92 − 1,24) / 17 = 0,04 mol → n(H₂) = 0,02 mol → V = 0,02 × 24,79 = 0,4958 lít."
+    },
+    {
+      "id": "c7d2-19",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Cho hỗn hợp X gồm 2 kim loại kiềm tan hết trong nước tạo ra dung dịch Y và thoát ra 0,12 mol H₂. Thể tích dung dịch H₂SO₄ 2 M cần trung hòa dung dịch Y là",
+      "options": [
+        "120 mL.",
+        "60 mL.",
+        "150 mL.",
+        "200 mL."
+      ],
+      "answer": "B",
+      "explanation": "n(OH⁻) = 2n(H₂) = 0,24 mol → n(H₂SO₄) = 0,12 mol → V = 0,12 / 2 = 0,06 L = 60 mL."
+    },
+    {
+      "id": "c7d2-20",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Cho 8,5 gam hỗn hợp Na và K tác dụng với nước thu được 3,7185 lít khí H₂ (đkc) và dung dịch X. Cho X tác dụng vừa đủ với dung dịch Fe₂(SO₄)₃ thu được m gam kết tủa. Giá trị của m là",
+      "options": [
+        "5,35 gam.",
+        "16,05 gam.",
+        "10,70 gam.",
+        "21,40 gam."
+      ],
+      "answer": "C",
+      "explanation": "n(H₂) = 0,15 mol → n(OH⁻) = 0,3 mol → n(Fe(OH)₃) = 0,3 / 3 = 0,1 mol → m = 0,1 × 107 = 10,70 gam."
+    },
+    {
+      "id": "c7d2-21",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hòa tan hoàn toàn m gam hỗn hợp Na, K vào nước dư thu được dung dịch X và 3,7185 lít H₂ (đkc). Thể tích dung dịch chứa HCl 1 M và H₂SO₄ 1 M cần dùng để trung hòa hết dung dịch X là",
+      "options": [
+        "150 mL.",
+        "200 mL.",
+        "300 mL.",
+        "100 mL."
+      ],
+      "answer": "D",
+      "explanation": "n(H₂) = 0,15 mol → n(OH⁻) = n(H⁺) = 0,3 mol. Nồng độ [H⁺] = 1 + 2×1 = 3 M → V = 0,3 / 3 = 0,1 L = 100 mL."
+    },
+    {
+      "id": "c7d2-22",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "TH",
+      "stem": "Hòa tan 13,1 gam hỗn hợp X gồm Li, Na, K vào nước thu được V lít khí H₂ (đkc) và dung dịch Y. Trung hòa Y bằng dung dịch HCl thu được dung dịch chứa 30,85 gam muối. Giá trị của V là",
+      "options": [
+        "6,1975 lít.",
+        "9,916 lít.",
+        "14,874 lít.",
+        "7,437 lít."
+      ],
+      "answer": "A",
+      "explanation": "n(Cl⁻) = (30,85 − 13,1) / 35,5 = 0,5 mol = n(OH⁻) = 2n(H₂) → n(H₂) = 0,25 mol → V = 0,25 × 24,79 = 6,1975 lít."
+    },
+    {
+      "id": "c7d2-23",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "VD",
+      "stem": "Hoà tan hoàn toàn 8,94 gam hỗn hợp gồm Na, K và Ba vào nước, thu được dung dịch X và 2,9748 lít khí H₂ (đkc). Dung dịch Y gồm HCl và H₂SO₄, tỉ lệ mol tương ứng là 4 : 1. Trung hoà dung dịch X bởi dung dịch Y, tổng khối lượng các muối được tạo ra là",
+      "options": [
+        "13,70 gam.",
+        "12,78 gam.",
+        "18,46 gam.",
+        "14,62 gam."
+      ],
+      "answer": "C",
+      "explanation": "n(H₂) = 2,9748 / 24,79 = 0,12 mol → n(OH⁻) = n(H⁺) = 0,24 mol.\nĐặt n(H₂SO₄) = x → n(HCl) = 4x → 4x + 2x = 0,24 → x = 0,04.\nm(muối) = 8,94 + 0,16 × 35,5 + 0,04 × 96 = 18,46 gam."
+    },
+    {
+      "id": "c7d2-24",
+      "type": "mcq",
+      "chapter": "Chương 7: Nguyên tố nhóm IA và IIA",
+      "topic": "Dạng 2: Kim loại kiềm, kiềm thổ tác dụng với nước",
+      "level": "VD",
+      "stem": "Hỗn hợp X gồm hai kim loại kiềm và một kim loại kiềm thổ. Hòa tan hoàn toàn 1,788 gam X vào nước, thu được dung dịch Y và 0,024 mol khí H₂. Dung dịch Z gồm H₂SO₄ và HCl, trong đó số mol của HCl gấp hai lần số mol của H₂SO₄. Trung hòa dung dịch Y bằng dung dịch Z tạo ra m gam hỗn hợp muối. Giá trị của m là",
+      "options": [
+        "4,460.",
+        "4,656.",
+        "3,792.",
+        "2,790."
+      ],
+      "answer": "C",
+      "explanation": "n(OH⁻) = n(H⁺) = 2 × 0,024 = 0,048 mol.\nĐặt n(H₂SO₄) = x → n(HCl) = 2x → 2x + 2x = 0,048 → x = 0,012.\nm = 1,788 + 0,024 × 35,5 + 0,012 × 96 = 3,792 gam."
+    }
+  ]
+}
