@@ -1,7 +1,7 @@
 {
-  "version": "2.24.7",
+  "version": "2.24.6",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 6891,
+  "totalQuestions": 6892,
   "totalImages": 1019,
   "banks": [
     {
@@ -1321,12 +1321,12 @@
       "id": "vdc-02-luyen-kim-quang",
       "title": "VDC 02 — Luyện kim, Gang thép & Quặng kim loại",
       "group": "Chuyên đề VDC",
-      "count": 13,
+      "count": 14,
       "byType": {
-        "sa": 13
+        "sa": 14
       },
       "byLevel": {
-        "VDC": 13
+        "VDC": 14
       },
       "grades": [
         "12"
@@ -1335,7 +1335,7 @@
         "Đại cương kim loại"
       ],
       "path": "data/vdc-02-luyen-kim-quang.json",
-      "sizeKB": 21.9
+      "sizeKB": 23.1
     },
     {
       "id": "vdc-03-chat-beo-xa-phong",
