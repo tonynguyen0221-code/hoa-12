@@ -174,11 +174,40 @@ def sanitize_text(txt, is_stem=False):
                      lambda m: m.group(1) + {'2+': '²⁺', '3+': '³⁺', '+': '⁺'}[m.group(2)], seg)
         # Glued superscript ion + Vietnamese word (e.g. Ca²⁺được)
         seg = re.sub(r'([⁺⁻])([a-zàáảãạăắằẳẵặâấầẩẫậđèéẻẽẹêếềểễệìíỉĩịòóỏõọôốồổỗộơớờởỡợùúủũụưứừửữựỳýỷỹỵ]{2,})', r'\1 \2', seg)
-        # Common OCR broken Vietnamese words
+        # Common OCR broken Vietnamese words & Chemistry OCR typos (v3.0)
         seg = re.sub(r'\bc\s+ủa\b', 'của', seg)
         seg = re.sub(r'\bch\s+ất\b', 'chất', seg)
+        seg = re.sub(r'\bthan tồn tính\b', 'than hoạt tính', seg)
+        seg = re.sub(r'\bThan tồn tính\b', 'Than hoạt tính', seg)
+        seg = re.sub(r'\bchuyến hóa\b', 'chuyển hóa', seg)
+        seg = re.sub(r'\bchuyến hoá\b', 'chuyển hoá', seg)
+        seg = re.sub(r'\bdung dich\b', 'dung dịch', seg)
+        seg = re.sub(r'\bDung dich\b', 'Dung dịch', seg)
+        seg = re.sub(r'\bnguyên tủ\b', 'nguyên tử', seg)
+        seg = re.sub(r'\bphản ứmg\b|\bphản ưng\b', 'phản ứng', seg)
+        seg = re.sub(r'\bnhiêt độ\b|\bnhiẹt độ\b', 'nhiệt độ', seg)
+        seg = re.sub(r'\bđiện cưc\b', 'điện cực', seg)
+        seg = re.sub(r'\bphát biếu\b|\bphát biêu\b', 'phát biểu', seg)
+        seg = re.sub(r'\bthí nghiẹm\b|\bthí nghiêm\b', 'thí nghiệm', seg)
+        seg = re.sub(r'\bThí nghiẹm\b|\bThí nghiêm\b', 'Thí nghiệm', seg)
+        seg = re.sub(r'\bnồng đọ\b|\bnông độ\b', 'nồng độ', seg)
+        seg = re.sub(r'\bgiải phó?ng khi\s+(O₂|H₂|CO₂|Cl₂|SO₂|NO₂|NH₃)', r'giải phóng khí \1', seg)
+        seg = re.sub(r'[Δ∆]f\s*H298\b', 'ΔfH°₂₉₈', seg)
+        seg = re.sub(r'[Δ∆]r\s*H298\b', 'ΔrH°₂₉₈', seg)
+        # Mangled 4-digit numbers turned into superscripts (e.g. 10⁸⁵ -> 1085, 0,10²⁵ -> 0,1025), preserving ×10²³ / .10²²
+        seg = re.sub(
+            r'(?<![×x\*·\.])10([⁰¹²³⁴⁵⁶⁷⁸⁹]{2,4})(?!\d)',
+            lambda m: '10' + m.group(1).translate(SUP_TO_ASCII),
+            seg
+        )
         parts[i] = seg
     txt = ''.join(parts)
+
+    # 5b. Broken HTML enthalpy subscripts & stray section headers (v3.0)
+    txt = re.sub(r'[Δ∆]f\s*H<sub>2</sub>98', 'ΔfH°₂₉₈', txt)
+    txt = re.sub(r'[Δ∆]r\s*H<sub>2</sub>98', 'ΔrH°₂₉₈', txt)
+    if is_stem:
+        txt = re.sub(r'\s*(?:BÀI TẬP TỰ LUYỆN|DẠNG\s+\d+\s*:[^\n]*)$', '', txt).strip()
 
     # 6. Authentic THPT Exam Layout Normalization (stems only)
     if is_stem:
@@ -212,9 +241,40 @@ def audit_repo(repo_dir, target_files=None):
         'asciiChemReal', 'unitExpReal', 'sciNotReal', 'corrupt10_00', 'caretSup',
         'watermark', 'dapanTail', 'badStmtLabel', 'htmlWrappedPipeTable',
         'unbalancedHtml', 'ocrChartNoise', 'spacedWordMT', 'vnBroken',
-        'missingImg', 'invalidJson', 'flatTable', 'asciiIonGeneric'
+        'missingImg', 'invalidJson', 'flatTable', 'asciiIonGeneric',
+        'manifestSchema', 'chemOcrTypo', 'mangledSup4', 'strayHeader',
+        'gluedCaption', 'saListingUnit', 'mcqStructure'
     ]}
     warnings = []  # Needs human review (e.g. mentions "bảng sau" without table/image)
+
+    # v3.0 Manifest Schema & Integrity Check (prevents 'file' vs 'path' silent drop bugs)
+    mp = os.path.join(repo_dir, 'data', 'manifest.json')
+    if not target_files and os.path.exists(mp):
+        try:
+            m = json.load(open(mp, encoding='utf-8'))
+            m_banks = m.get('banks', [])
+            actual_total = 0
+            for idx, b in enumerate(m_banks):
+                bp = b.get('path')
+                if not bp:
+                    rules['manifestSchema'].append(('data/manifest.json', b.get('id', f'#{idx}'), 'path', f"Missing 'path' key (keys={list(b.keys())})"))
+                    continue
+                full_bp = os.path.join(repo_dir, bp)
+                if not os.path.exists(full_bp):
+                    rules['manifestSchema'].append(('data/manifest.json', b.get('id', '?'), 'path', f"File not found: {bp}"))
+                else:
+                    bd = json.load(open(full_bp, encoding='utf-8'))
+                    bqs = bd if isinstance(bd, list) else bd.get('questions', [])
+                    actual_total += len(bqs)
+                    if b.get('count') != len(bqs):
+                        rules['manifestSchema'].append(('data/manifest.json', b.get('id', '?'), 'count', f"manifest={b.get('count')} != actual={len(bqs)}"))
+                for req_k in ('group', 'byType', 'grades'):
+                    if req_k not in b:
+                        rules['manifestSchema'].append(('data/manifest.json', b.get('id', '?'), req_k, f"Missing '{req_k}' metadata"))
+            if m.get('totalQuestions') != actual_total:
+                rules['manifestSchema'].append(('data/manifest.json', '-', 'totalQuestions', f"manifest={m.get('totalQuestions')} != sum={actual_total}"))
+        except Exception as e:
+            rules['manifestSchema'].append(('data/manifest.json', '-', 'file', str(e)))
 
     files = target_files if target_files else sorted(glob.glob(os.path.join(repo_dir, 'data', '*.json')))
     total_banks = 0
@@ -256,9 +316,38 @@ def audit_repo(repo_dir, target_files=None):
             if m_ion:
                 rules['asciiIonGeneric'].append((rel, qid, 'stem', m_ion.group(0)))
 
-            # Quarantine warning: mentions table but has no |, no <table>, no image
-            if re.search(r'(?:trong bảng sau|theo bảng sau|bảng dưới đây)', stem, re.I) and '|' not in stem and '<table' not in stem and not img:
-                warnings.append((rel, qid, 'Possible flat table (no |, <table>, or image)', stem[:140]))
+            # Quarantine warning: mentions table OR has >=4 space-separated values on one line without <table> or |
+            if '|' not in stem and '<table' not in stem:
+                if re.search(r'(?:trong bảng sau|theo bảng sau|bảng dưới đây)', stem, re.I) and not img:
+                    warnings.append((rel, qid, 'Possible flat table (no |, <table>, or image)', stem[:140]))
+                else:
+                    _val = r'[+-−–]?\d+(?:[.,]\d+)?(?:\s*(?:lít|L|mL|g|kg|%|°C|K|V|M|s|phút|kJ|J))?'
+                    _seq = re.search(rf'(?<!\w){_val}(?:\s+{_val}){{3,}}(?!\w)', stem)
+                    if _seq:
+                        warnings.append((rel, qid, 'Possible flattened table row (4+ inline values, no <table>)', _seq.group(0)[:100]))
+
+            # v3.0 Glued caption check (Sơ đồ 1. / Hình 1. glued mid-paragraph)
+            if re.search(r'\S[ \t]+(?:Sơ đồ|Hình|Bảng)[ \t]+\d+\.[ \t]+[^\n]{5,80}[ \t]+[A-ZÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĐ]', stem):
+                rules['gluedCaption'].append((rel, qid, 'stem', stem[:120]))
+
+            # v3.0 Stray section header check
+            if re.search(r'(?:BÀI TẬP TỰ LUYỆN|DẠNG\s+\d+\s*:)', stem):
+                rules['strayHeader'].append((rel, qid, 'stem', stem[-80:]))
+
+            # v3.0 SA listing stem with physical unit check
+            if q.get('type') == 'sa':
+                unit = str(q.get('unit', '') or '').strip()
+                if re.search(r'Liệt kê.*theo thứ tự tăng dần', stem, re.I) and unit not in ('', 'phát biểu'):
+                    rules['saListingUnit'].append((rel, qid, 'unit', f"Listing stem has unit={unit!r}"))
+
+            # v3.0 MCQ structural integrity check
+            if q.get('type') == 'mcq':
+                opts = q.get('options') or []
+                ans = q.get('answer')
+                if len(opts) != 4 or any(not str(o).strip() for o in opts) or len(set(str(o).strip() for o in opts)) < 4:
+                    rules['mcqStructure'].append((rel, qid, 'options', f"Invalid/duplicate MCQ options ({len(opts)})"))
+                if ans not in (0, 1, 2, 3, '0', '1', '2', '3', 'A', 'B', 'C', 'D'):
+                    rules['mcqStructure'].append((rel, qid, 'answer', f"Invalid MCQ answer={ans!r}"))
 
             fields = [('stem', stem)]
             for i, o in enumerate(q.get('options') or []):
@@ -328,6 +417,10 @@ def audit_repo(repo_dir, target_files=None):
                     rules['asciiChemReal'].append((rel, qid, fn, masked[:90]))
                 if re.search(r'10\s*[–-]\s*\d+\s*m\b|\d[.,]\d+\s*[\.×·]\s*10\d+[A-Za-z]', masked):
                     rules['sciNotReal'].append((rel, qid, fn, masked[:90]))
+                if re.search(r'\b(?:than tồn tính|chuyến h[oó]a|dung dich|nguyên tủ|phản ứmg|phản ưng|nhiêt độ|nhiẹt độ|điện cưc|phát biếu|phát biêu|thí nghiẹm|thí nghiêm|nồng đọ|nông độ)\b|\bgiải phó?ng khi\s+(?:O₂|H₂|CO₂)', masked, re.I):
+                    rules['chemOcrTypo'].append((rel, qid, fn, masked[:90]))
+                if re.search(r'(?<![×x\*·\.])10[⁰¹²³⁴⁵⁶⁷⁸⁹]{2,4}(?!\d)', masked):
+                    rules['mangledSup4'].append((rel, qid, fn, masked[:90]))
 
     return total_banks, total_q, rules, warnings
 
@@ -415,12 +508,12 @@ th{{background:#f1f5f9}} code{{background:#f1f5f9;padding:1px 5px;border-radius:
 <div class="cards">
   <div class="card">Ngân hàng câu hỏi<b>{total_banks}</b></div>
   <div class="card">Tổng số câu hỏi<b>{total_q}</b></div>
-  <div class="card">Lỗi nghiêm trọng (26 quy tắc)<b class="{"ok" if total_errs==0 else "err"}">{total_errs}</b></div>
+  <div class="card">Lỗi nghiêm trọng (35 quy tắc — v3.0)<b class="{"ok" if total_errs==0 else "err"}">{total_errs}</b></div>
   <div class="card">Cảnh báo cần kiểm tra tay<b class="{"ok" if len(warnings)==0 else "warn"}">{len(warnings)}</b></div>
 </div>
-<h2>Tổng hợp 26 quy tắc kiểm tra</h2>
+<h2>Tổng hợp 35 quy tắc kiểm tra</h2>
 <table><thead><tr><th>Quy tắc</th><th>Số lỗi</th></tr></thead><tbody>{rows}</tbody></table>
-{"<h2>Chi tiết lỗi nghiêm trọng</h2><table><thead><tr><th>Quy tắc</th><th>File</th><th>Câu</th><th>Đoạn trích</th></tr></thead><tbody>" + err_details + "</tbody></table>" if err_details else "<p class='ok'>✓ Không phát hiện lỗi nghiêm trọng nào trên toàn bộ 26 quy tắc.</p>"}
+{"<h2>Chi tiết lỗi nghiêm trọng</h2><table><thead><tr><th>Quy tắc</th><th>File</th><th>Câu</th><th>Đoạn trích</th></tr></thead><tbody>" + err_details + "</tbody></table>" if err_details else "<p class='ok'>✓ Không phát hiện lỗi nghiêm trọng nào trên toàn bộ 35 quy tắc.</p>"}
 {"<h2>Cảnh báo cần mắt người đối chiếu (bảng/bố cục)</h2><table><thead><tr><th>File</th><th>Câu</th><th>Lý do</th><th>Đoạn trích</th></tr></thead><tbody>" + warn_details + "</tbody></table>" if warn_details else "<p class='ok'>✓ Không có cảnh báo bảng dẹt nào.</p>"}
 </body></html>"""
     os.makedirs(os.path.dirname(report_path), exist_ok=True)
