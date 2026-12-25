@@ -1,0 +1,653 @@
+{
+  "version": "2.23.1",
+  "methods": [
+    {
+      "id": "mm-01-ester-lipid",
+      "cat": "org",
+      "chapterTag": "Chương 1 • Ester – Lipid",
+      "title": "Thủy phân Ester & Chỉ số Chất béo (Acid – Xà phòng hóa)",
+      "subtitle": "Bảo toàn khối lượng, tính số mol KOH/NaOH, glycerol và chỉ số acid – xà phòng hóa",
+      "recognize": [
+        "Đề cho ester đơn/đa chức hoặc chất béo (triglyceride) tác dụng với NaOH / KOH đun nóng.",
+        "Xuất hiện cụm từ: <strong>chỉ số acid</strong>, <strong>chỉ số xà phòng hóa</strong>, <strong>chỉ số ester</strong>, hoặc tính khối lượng xà phòng / glycerol."
+      ],
+      "formulas": [
+        "<strong>Bảo toàn khối lượng:</strong> m<sub>ester</sub> + m<sub>NaOH pư</sub> = m<sub>muối</sub> + m<sub>alcohol</sub> (nhớ trừ NaOH dư nếu đề hỏi chất rắn khan).",
+        "<strong>Chỉ số acid (I<sub>a</sub>):</strong> số mg KOH trung hòa acid béo tự do trong 1 g chất béo ⇒ n<sub>KOH (acid)</sub> = (m<sub>cb</sub> · I<sub>a</sub>) / 56 000.",
+        "<strong>Chỉ số xà phòng hóa (I<sub>xp</sub>):</strong> tổng mg KOH dùng cho cả acid tự do + triglyceride ⇒ I<sub>ester</sub> = I<sub>xp</sub> − I<sub>a</sub>.",
+        "<strong>Liên hệ glycerol:</strong> n<sub>glycerol</sub> = n<sub>KOH (ester)</sub> / 3 = (m<sub>cb</sub> · (I<sub>xp</sub> − I<sub>a</sub>)) / (3 · 56 000)."
+      ],
+      "steps": [
+        "Xác định chất béo nguyên chất hay có lẫn acid béo tự do (nếu có I<sub>a</sub> > 0 thì có acid béo tự do).",
+        "Tính tổng n<sub>KOH</sub> từ I<sub>xp</sub> và n<sub>KOH trung hòa acid</sub> từ I<sub>a</sub>.",
+        "Lấy hiệu để ra n<sub>KOH xà phòng hóa ester</sub>, chia 3 ra n<sub>glycerol</sub> (M = 92).",
+        "Áp dụng bảo toàn khối lượng: m<sub>cb</sub> + m<sub>KOH</sub> = m<sub>muối</sub> + m<sub>glycerol</sub> + m<sub>H₂O</sub> (với n<sub>H₂O</sub> = n<sub>KOH (acid)</sub>)."
+      ],
+      "example": {
+        "problem": "Xà phòng hóa hoàn toàn 100 g một loại chất béo có chỉ số acid bằng 7 và chỉ số xà phòng hóa bằng 196 bằng lượng KOH vừa đủ. Tính khối lượng glycerol (gam) thu được.",
+        "solution": "Tổng n<sub>KOH</sub> = (100 × 0,196) / 56 = 0,35 mol. Lượng KOH trung hòa acid tự do = (100 × 0,007) / 56 = 0,0125 mol ⇒ n<sub>KOH (ester)</sub> = 0,35 − 0,0125 = 0,3375 mol ⇒ n<sub>glycerol</sub> = 0,3375 / 3 = 0,1125 mol ⇒ m<sub>glycerol</sub> = 0,1125 × 92 = <strong>10,35 g</strong>.",
+        "answer": "10,35 g"
+      },
+      "traps": [
+        "Quên đổi <strong>mg KOH → gam KOH</strong> (chia 1 000) khi dùng chỉ số acid/xà phòng hóa.",
+        "Quên tách phần KOH trung hòa acid béo tự do nên chia nhầm tổng n<sub>KOH</sub> cho 3 để tính glycerol.",
+        "Ester của phenol (RCOOC<sub>6</sub>H<sub>4</sub>R') tác dụng với NaOH theo tỉ lệ <strong>1 : 2</strong> và sinh ra <strong>H<sub>2</sub>O</strong>, không sinh alcohol."
+      ],
+      "bankIds": [
+        "vdc-03-chat-beo-xa-phong",
+        "vdc-17-chi-so-chat-beo",
+        "sa-huu-co-05",
+        "sa-huu-co-06"
+      ],
+      "essence": [
+        "Phản ứng xà phòng hóa là <strong>phản ứng một chiều</strong> vì muối carboxylate (RCOO<sup>−</sup>) sinh ra rất bền, không thể kết hợp ngược lại với alcohol để tái tạo ester như trong môi trường acid.",
+        "Trong chất béo tự nhiên luôn có một phần acid béo tự do (do thủy phân/oxi hóa nhẹ). Khi đun với KOH, kiềm làm 2 việc song song: trung hòa acid béo tự do (tạo nước, <em>không</em> sinh glycerol) và cắt 3 liên kết ester của triglyceride (tạo 1 phân tử glycerol).",
+        "Ester của phenol (RCOOC<sub>6</sub>H<sub>4</sub>R') cần tới 2 mol NaOH vì sản phẩm phenol sinh ra có tính acid yếu nên phản ứng tiếp ngay với NaOH tạo muối phenolate + H<sub>2</sub>O."
+      ]
+    },
+    {
+      "id": "mm-02-carbohydrate",
+      "cat": "org",
+      "chapterTag": "Chương 2 • Carbohydrate",
+      "title": "Lên men, Thủy phân & Tráng bạc Carbohydrate",
+      "subtitle": "Chuỗi phản ứng tinh bột / cellulose → glucose → ethanol và bài toán hiệu suất nhiều giai đoạn",
+      "recognize": [
+        "Đề cho tinh bột, cellulose, saccharose thủy phân rồi tráng bạc (AgNO<sub>3</sub>/NH<sub>3</sub>) hoặc lên men rượu tạo C<sub>2</sub>H<sub>5</sub>OH + CO<sub>2</sub>.",
+        "Có độ rượu (VD: rượu 40°), khối lượng riêng D = 0,8 g/mL và hiệu suất H% của từng giai đoạn."
+      ],
+      "formulas": [
+        "<strong>Sơ đồ lên men:</strong> (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> (162) → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (180) → 2C<sub>2</sub>H<sub>5</sub>OH (2 × 46) + 2CO<sub>2</sub>.",
+        "<strong>Tráng bạc:</strong> 1 Glucose / Fructose → <strong>2 Ag</strong>; 1 Saccharose (thủy phân hoàn toàn) → <strong>4 Ag</strong>.",
+        "<strong>Độ rượu:</strong> V<sub>C₂H₅OH nguyên chất</sub> = V<sub>dd rượu</sub> × (Độ rượu / 100); m<sub>C₂H₅OH</sub> = V<sub>nguyên chất</sub> × D.",
+        "<strong>Hiệu suất nối tiếp:</strong> H<sub>tổng</sub> = H<sub>1</sub> × H<sub>2</sub> × ... (tính sản phẩm thì <strong>× H</strong>; tính nguyên liệu đầu thì <strong>÷ H</strong>)."
+      ],
+      "steps": [
+        "Viết sơ đồ rút gọn theo 1 mắt xích (bỏ hệ số n của tinh bột/cellulose, lấy M = 162).",
+        "Tính số mol chất đề cho (chú ý tạp chất trong gạo/ngô/gỗ: m<sub>nguyên chất</sub> = m<sub>quặng/nguyên liệu</sub> × % tinh khiết).",
+        "Nhân hệ số tỉ lệ mol trên sơ đồ rồi áp dụng quy tắc <strong>Phải nhân – Trái chia</strong> với hiệu suất H%.",
+        "Quy đổi sang thể tích khí ở đkc (V = 24,79 × n) hoặc thể tích dung dịch rượu theo độ rượu."
+      ],
+      "example": {
+        "problem": "Lên men hoàn toàn 162 g tinh bột thành ethanol với hiệu suất cả quá trình đạt 80%. Tính thể tích khí CO<sub>2</sub> (lít, ở đkc 25 °C, 1 bar) thoát ra.",
+        "solution": "n<sub>mắt xích</sub> = 162 / 162 = 1 mol. Theo sơ đồ C<sub>6</sub>H<sub>10</sub>O<sub>5</sub> → 2CO<sub>2</sub> ⇒ n<sub>CO₂</sub> = 1 × 2 × 80% = 1,6 mol ⇒ V<sub>CO₂</sub> = 1,6 × 24,79 = <strong>39,66 lít</strong>.",
+        "answer": "39,66 lít"
+      },
+      "traps": [
+        "Dùng nhầm 22,4 thay vì <strong>24,79 L/mol</strong> ở điều kiện chuẩn mới (25 °C, 1 bar).",
+        "Quên nhân 2 hệ số của C<sub>2</sub>H<sub>5</sub>OH và CO<sub>2</sub> từ 1 mol glucose.",
+        "Saccharose không tráng bạc trực tiếp — chỉ khi <strong>đã thủy phân</strong> mới tạo glucose + fructose cho 4 Ag."
+      ],
+      "bankIds": [
+        "sa-huu-co-07",
+        "sa-huu-co-08"
+      ],
+      "essence": [
+        "Tinh bột và cellulose được ghép từ hàng nghìn mắt xích glucose qua liên kết glycoside (C–O–C) kèm loại nước. Khi thủy phân, nước cắt đứt các liên kết này để trả về từng phân tử glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) nguyên vẹn.",
+        "Glucose có nhóm –CHO nên khử được Ag<sup>+</sup> → Ag; còn fructose dù là ketone nhưng trong môi trường kiềm (NH<sub>3</sub>) tự <strong>chuyển hóa thuận nghịch thành glucose</strong> nên cả hai đều tráng bạc theo tỉ lệ 1 : 2.",
+        "Lên men rượu thực chất là quá trình oxi hóa – khử nội phân tử dưới xúc tác enzyme: một phần carbon bị khử thành C<sub>2</sub>H<sub>5</sub>OH, phần còn lại bị oxi hóa lên CO<sub>2</sub> theo đúng tỉ lệ 1 : 2 : 2."
+      ]
+    },
+    {
+      "id": "mm-03-amine-amino-peptide",
+      "cat": "org",
+      "chapterTag": "Chương 3 • Hợp chất chứa Nitrogen",
+      "title": "Amine – Amino acid – Peptide & Điện di (pI)",
+      "subtitle": "Bảo toàn mol H⁺/OH⁻, thủy phân peptide trong acid/kiềm và dự đoán hướng di chuyển theo pH",
+      "recognize": [
+        "Cho amine, amino acid hoặc peptide (Gly, Ala, Val, Glu, Lys) tác dụng với HCl hoặc NaOH.",
+        "Bài toán cho pH dung dịch và điểm đẳng điện pI, hỏi amino acid di chuyển về cực dương (+) hay cực âm (−)."
+      ],
+      "formulas": [
+        "<strong>Amino acid đơn + HCl/NaOH:</strong> m<sub>muối</sub> = m<sub>aa</sub> + 36,5·n<sub>HCl</sub> (hoặc + 22·n<sub>NaOH</sub> với 1 nhóm –COOH).",
+        "<strong>Thủy phân k-peptide mạch hở (tạo từ α-aa 1 –NH<sub>2</sub>, 1 –COOH):</strong><br/>• Với HCl: Peptide + (k − 1)H<sub>2</sub>O + k HCl → Muối.<br/>• Với NaOH: Peptide + k NaOH → Muối + H<sub>2</sub>O.",
+        "<strong>Quy tắc điện di:</strong><br/>• pH &lt; pI ⇒ tồn tại dạng <strong>cation (+)</strong> ⇒ di chuyển về cực âm (−).<br/>• pH &gt; pI ⇒ tồn tại dạng <strong>anion (−)</strong> ⇒ di chuyển về cực dương (+).<br/>• pH ≈ pI ⇒ lưỡng cực trung hòa ⇒ đứng yên."
+      ],
+      "steps": [
+        "Đếm số nhóm –NH<sub>2</sub> (phản ứng HCl) và số nhóm –COOH (phản ứng NaOH); lưu ý <strong>Glu</strong> có 2 –COOH, <strong>Lys</strong> có 2 –NH<sub>2</sub>.",
+        "Với peptide, xác định số mắt xích k (dipeptide k = 2, tripeptide k = 3...) để suy ra số mol H<sub>2</sub>O tham gia hoặc tạo thành.",
+        "Dùng trực tiếp <strong>Bảo toàn khối lượng</strong> để ra khối lượng muối mà không cần viết phương trình chi tiết."
+      ],
+      "example": {
+        "problem": "Thủy phân hoàn toàn 0,1 mol dipeptide Gly–Ala trong dung dịch HCl dư. Tính khối lượng muối khan (gam) thu được.",
+        "solution": "Gly–Ala + H<sub>2</sub>O + 2HCl → Gly·HCl (M = 111,5) + Ala·HCl (M = 125,5).<br/>m<sub>muối</sub> = 0,1 × (111,5 + 125,5) = <strong>23,7 g</strong>.",
+        "answer": "23,7 g"
+      },
+      "traps": [
+        "Quên trừ (k − 1) × 18 khi tính phân tử khối M của k-peptide (VD: M<sub>Gly–Ala</sub> = 75 + 89 − 18 = 146).",
+        "Quên cộng thêm khối lượng <strong>(k − 1) mol H<sub>2</sub>O</strong> khi bảo toàn khối lượng thủy phân peptide trong HCl.",
+        "Nhầm dấu cực trong điện di: ion dương (+) luôn bị hút về cực <strong>âm (−)</strong> (trái dấu hút nhau)."
+      ],
+      "bankIds": [
+        "sa-huu-co-09",
+        "sa-huu-co-10",
+        "vdc-25-tach-tinh-che-huu-co"
+      ],
+      "essence": [
+        "Amino acid chứa đồng thời nhóm base (–NH<sub>2</sub>) và nhóm acid (–COOH) nên trong dung dịch tồn tại cân bằng ion lưỡng cực (<sup>+</sup>H<sub>3</sub>N–R–COO<sup>−</sup>). Thay đổi pH làm dịch chuyển cân bằng proton hóa (pH &lt; pI → tích điện dương; pH &gt; pI → tích điện âm), tạo nên hiện tượng điện di.",
+        "Liên kết peptide (–CO–NH–) bền ở điều kiện thường nhưng bị cắt đứt khi đun trong acid/kiềm mạnh. Với k-peptide có (k − 1) liên kết peptide nên cần đúng (k − 1) phân tử H<sub>2</sub>O để thủy phân hoàn toàn thành k phân tử α-amino acid.",
+        "Vì phản ứng chỉ là cộng H<sup>+</sup> vào –NH<sub>2</sub> hoặc tách H<sup>+</sup> từ –COOH, việc đếm tổng số nhóm chức quyết định trực tiếp lượng HCl/NaOH tiêu thụ mà không phụ thuộc vào mạch carbon dài hay ngắn."
+      ]
+    },
+    {
+      "id": "mm-04-polymer",
+      "cat": "org",
+      "chapterTag": "Chương 4 • Polymer",
+      "title": "Hệ số Polymer hóa & Hiệu suất Tổng hợp Polymer",
+      "subtitle": "Tính hệ số mắt xích n, khối lượng monomer cần dùng và lưu hóa cao su",
+      "recognize": [
+        "Đề cho phân tử khối trung bình của PE, PVC, PS, nylon-6,6, tơ capron... yêu cầu tính hệ số polymer hóa n.",
+        "Tính khối lượng nguyên liệu (ethylene, acetylene, buta-1,3-diene...) để sản xuất m tấn nhựa/cao su với hiệu suất H%."
+      ],
+      "formulas": [
+        "<strong>Hệ số mắt xích:</strong> n = M<sub>polymer</sub> / M<sub>1 mắt xích</sub>.",
+        "<strong>Mắt xích hay gặp:</strong> PE (28), PP (42), PVC (62,5), PS (104), PMMA (100), Cao su buna (54), Nylon-6 / Capron (113), Nylon-6,6 (226), Tơ nitron/olon (53).",
+        "<strong>Cao su lưu hóa chứa a% S:</strong> đặt 1 cầu –S–S– (64) ứng với k mắt xích isoprene (68k − 2) ⇒ %S = 64 / (68k − 2 + 64)."
+      ],
+      "steps": [
+        "Xác định đúng công thức 1 mắt xích (trùng hợp giữ nguyên công thức monomer; trùng ngưng nhớ trừ H<sub>2</sub>O).",
+        "Tính số mol mắt xích = m<sub>polymer</sub> / M<sub>mắt xích</sub> (đổi tấn → kg hoặc giữ kmol cho gọn số).",
+        "Truy ngược về monomer đầu theo tỉ lệ mol và chia hiệu suất H% của cả chuỗi phản ứng."
+      ],
+      "example": {
+        "problem": "Để sản xuất 1 tấn nhựa PVC từ ethylene (C<sub>2</sub>H<sub>4</sub>) với hiệu suất toàn quá trình đạt 80%, cần dùng bao nhiêu kg ethylene?",
+        "solution": "Sơ đồ: C<sub>2</sub>H<sub>4</sub> (28) → (–CH<sub>2</sub>–CHCl–) (62,5).<br/>n<sub>mắt xích PVC</sub> = 1 000 / 62,5 = 16 kmol ⇒ n<sub>C₂H₄ cần</sub> = 16 / 0,80 = 20 kmol ⇒ m<sub>C₂H₄</sub> = 20 × 28 = <strong>560 kg</strong>.",
+        "answer": "560 kg"
+      },
+      "traps": [
+        "Tính nhầm M<sub>nylon-6,6</sub> do quên trừ <strong>2 phân tử H<sub>2</sub>O</strong> (116 + 146 − 36 = 226).",
+        "Quên lấy hệ số nguyên gần nhất khi đề yêu cầu làm tròn hệ số polymer hóa n."
+      ],
+      "bankIds": [
+        "sa-huu-co-09",
+        "sa-huu-co-10"
+      ],
+      "essence": [
+        "<strong>Trùng hợp</strong> là quá trình bẻ gãy liên kết π kém bền (C=C) để nối các monomer thành mạch dài nên <em>không mất nguyên tử nào</em> (M<sub>mắt xích</sub> = M<sub>monomer</sub>).",
+        "<strong>Trùng ngưng</strong> là phản ứng giữa các nhóm chức hai đầu (–NH<sub>2</sub>, –COOH, –OH) có loại phân tử nhỏ (thường là H<sub>2</sub>O), nên khối lượng 1 mắt xích luôn nhỏ hơn tổng khối lượng monomer tương ứng đúng bằng khối lượng nước tách ra.",
+        "Lưu hóa cao su tạo các cầu nối disulfide (–S–S–) bắc ngang giữa các mạch polymer, biến mạng mạch thẳng mềm dẻo thành mạng không gian đàn hồi và chịu nhiệt."
+      ]
+    },
+    {
+      "id": "mm-05-pin-dien-kim-loai-muoi",
+      "cat": "electro",
+      "chapterTag": "Chương 5 • Pin điện hóa",
+      "title": "Thế điện cực chuẩn, Sức điện động Pin & Kim loại + Muối",
+      "subtitle": "Tính E°pin, xác định cực âm/dương, thứ tự phản ứng theo quy tắc alpha và tăng giảm khối lượng lá kim loại",
+      "recognize": [
+        "Cho bảng thế điện cực chuẩn E°(M<sup>n+</sup>/M), yêu cầu tính E°<sub>pin</sub> hoặc xác định phản ứng tự diễn biến.",
+        "Nhúng thanh kim loại vào dung dịch muối (CuSO<sub>4</sub>, AgNO<sub>3</sub>, Fe(NO<sub>3</sub>)<sub>3</sub>) hỏi độ tăng/giảm khối lượng thanh kim loại hoặc chất rắn sau phản ứng."
+      ],
+      "formulas": [
+        "<strong>Sức điện động chuẩn:</strong> E°<sub>pin</sub> = E°<sub>cathode (+)</sub> − E°<sub>anode (−)</sub> &gt; 0 (luôn lấy số lớn trừ số nhỏ).",
+        "<strong>Tăng/giảm khối lượng lá kim loại:</strong> Δm = m<sub>KL bám vào</sub> − m<sub>KL tan ra</sub>.",
+        "<strong>Quy tắc α (ưu tiên phản ứng):</strong> Chất oxi hóa mạnh nhất (E° lớn nhất) phản ứng với chất khử mạnh nhất (E° nhỏ nhất) trước.",
+        "<strong>Bảo toàn electron:</strong> Σ (n<sub>KL tan</sub> × hóa trị) = Σ (n<sub>ion muối bị khử</sub> × số e nhận)."
+      ],
+      "steps": [
+        "Sắp xếp các cặp oxi hóa – khử theo chiều tăng dần E° từ trái sang phải.",
+        "Trong pin: cặp E° nhỏ hơn là <strong>Anode (−, bị oxi hóa, thanh KL mòn dần)</strong>; cặp E° lớn hơn là <strong>Cathode (+, xảy ra khử, KL bám thêm)</strong>.",
+        "Với bài kim loại + hỗn hợp muối, lập thứ tự phản ứng rồi dùng <strong>Bảo toàn e</strong> để tìm nhanh số mol từng giai đoạn."
+      ],
+      "example": {
+        "problem": "Cho E°(Zn<sup>2+</sup>/Zn) = −0,76 V và E°(Cu<sup>2+</sup>/Cu) = +0,34 V. Tính E°<sub>pin</sub> của pin Zn–Cu và độ thay đổi khối lượng thanh Zn khi nhúng vào 100 mL dung dịch CuSO<sub>4</sub> 1 M đến khi phản ứng hoàn toàn.",
+        "solution": "E°<sub>pin</sub> = (+0,34) − (−0,76) = <strong>1,10 V</strong>.<br/>n<sub>CuSO₄</sub> = 0,1 mol ⇒ 0,1 mol Zn tan ra và 0,1 mol Cu bám vào ⇒ Δm = 0,1 × (64 − 65) = −0,1 g (thanh Zn <strong>giảm 0,1 g</strong>).",
+        "answer": "1,10 V; giảm 0,1 g"
+      },
+      "traps": [
+        "Cộng nhầm thay vì trừ số âm: (+0,34) − (−0,76) = +1,10 V (không phải 0,42 V).",
+        "Quên cặp <strong>Fe<sup>3+</sup>/Fe<sup>2+</sup> (+0,77 V)</strong> nằm giữa Cu<sup>2+</sup>/Cu (+0,34 V) và Ag<sup>+</sup>/Ag (+0,80 V) ⇒ Fe + AgNO<sub>3</sub> dư tạo Fe(NO<sub>3</sub>)<sub>3</sub>!"
+      ],
+      "bankIds": [
+        "toan-c5-pin-dien-kim-loai-muoi",
+        "chuyen-de-pin-dien-hoa"
+      ],
+      "essence": [
+        "Thế điện cực chuẩn E° đo <strong>khả năng nhận electron</strong> (tính oxi hóa) của dạng oxi hóa so với điện cực hydrogen chuẩn (0 V). Cặp có E° càng lớn thì ion kim loại càng dễ nhận e, còn kim loại tương ứng càng khó nhường e.",
+        "Trong pin điện hóa, electron tự chảy từ nơi có thế thấp hơn (Anode −, kim loại khử mạnh hơn bị oxi hóa tan ra) sang nơi có thế cao hơn (Cathode +, ion kim loại oxi hóa mạnh hơn bị khử bám vào), tạo nên hiệu điện thế E°<sub>pin</sub> = E°<sub>(+)</sub> − E°<sub>(−)</sub> &gt; 0.",
+        "Khi cho kim loại vào hỗn hợp muối, phản ứng luôn ưu tiên cặp có chênh lệch thế ΔE° lớn nhất trước (quy tắc α) vì đó là hướng giảm năng lượng tự do mạnh nhất."
+      ]
+    },
+    {
+      "id": "mm-06-dien-phan-ma-dien",
+      "cat": "electro",
+      "chapterTag": "Chương 5 • Điện phân",
+      "title": "Điện phân 1 chất, Hỗn hợp 2 chất & Mạ điện (Faraday)",
+      "subtitle": "Tính số mol e trao đổi, thứ tự điện phân ở 2 điện cực, đồ thị khí và độ dày lớp mạ",
+      "recognize": [
+        "Cho cường độ dòng điện I (A), thời gian t (giây/phút/giờ) điện phân dung dịch CuSO<sub>4</sub>, NaCl, hỗn hợp CuSO<sub>4</sub> + NaCl...",
+        "Bài toán mạ điện cho diện tích bề mặt S, bề dày lớp mạ d, khối lượng riêng D hoặc điện năng tiêu thụ (kWh)."
+      ],
+      "formulas": [
+        "<strong>Định luật Faraday:</strong> n<sub>e</sub> = (I · t) / F (với F = 96 500 hoặc 96 485 C/mol theo đề); m = (A · I · t) / (n · F).",
+        "<strong>Thứ tự Cathode (−):</strong> Ag<sup>+</sup> → Fe<sup>3+</sup> → Cu<sup>2+</sup> → H<sup>+</sup> → ... → H<sub>2</sub>O (2H<sub>2</sub>O + 2e → H<sub>2</sub>↑ + 2OH<sup>−</sup>).",
+        "<strong>Thứ tự Anode (+, điện cực trơ):</strong> Cl<sup>−</sup> (2Cl<sup>−</sup> → Cl<sub>2</sub> + 2e) → H<sub>2</sub>O (2H<sub>2</sub>O → O<sub>2</sub> + 4H<sup>+</sup> + 4e).",
+        "<strong>Mạ điện & Điện năng:</strong> m = D · S · d (đồng bộ cm, cm<sup>2</sup>, g/cm<sup>3</sup>); A = U · I · t (J), 1 kWh = 3,6 × 10<sup>6</sup> J."
+      ],
+      "steps": [
+        "Đổi thời gian t sang <strong>giây</strong> rồi tính ngay tổng số mol electron: n<sub>e</sub> = I·t / F.",
+        "Xét riêng từng cực (Cathode và Anode): so sánh n<sub>e</sub> với nhu cầu điện phân của từng ion để biết nước đã bị điện phân ở cực nào chưa.",
+        "Cộng tổng số mol khí thoát ra ở 2 cực (n<sub>Cl₂</sub> + n<sub>O₂</sub> + n<sub>H₂</sub>) và tính khối lượng dung dịch giảm: Δm<sub>dd</sub> = m<sub>KL</sub> + m<sub>khí</sub>."
+      ],
+      "example": {
+        "problem": "Điện phân 200 mL dung dịch CuSO<sub>4</sub> 0,5 M (điện cực trơ) với cường độ I = 5 A trong 3 860 giây (F = 96 500). Tính khối lượng Cu bám ở cathode.",
+        "solution": "n<sub>e</sub> = (5 × 3 860) / 96 500 = 0,2 mol. Có n<sub>Cu²⁺</sub> = 0,2 × 0,5 = 0,1 mol ⇒ cần đúng 2 × 0,1 = 0,2 mol e ⇒ Cu<sup>2+</sup> bị khử vừa hết ⇒ m<sub>Cu</sub> = 0,1 × 64 = <strong>6,4 g</strong>.",
+        "answer": "6,4 g"
+      },
+      "traps": [
+        "Quên đổi <strong>phút / giờ sang giây</strong> trước khi tính n<sub>e</sub> = I·t / F.",
+        "Trong bài mạ điện, bề dày lớp mạ thường cho bằng <strong>mm hoặc μm</strong> (1 mm = 0,1 cm; 1 μm = 10<sup>−4</sup> cm) — phải đổi cùng hệ cm với D (g/cm<sup>3</sup>).",
+        "Nếu anode là kim loại tan (VD: điện phân CuSO<sub>4</sub> với anode bằng Cu) thì <strong>Cu bị oxi hóa tan ra</strong> chứ không có khí O<sub>2</sub>!"
+      ],
+      "bankIds": [
+        "toan-c5-dien-phan-1chat-hon-hop",
+        "chuyen-de-dien-phan-ma-dien"
+      ],
+      "essence": [
+        "Khác với pin (tự sinh điện), điện phân dùng <strong>nguồn điện một chiều cưỡng bức</strong> phản ứng oxi hóa – khử không tự diễn biến: cực âm (Cathode) bơm electron để khử các cation, cực dương (Anode) hút electron để oxi hóa anion hoặc chính kim loại làm anode.",
+        "Tại Cathode, ion nào <em>dễ nhận e nhất</em> (E° lớn nhất) bị khử trước; khi hết ion kim loại mạnh mới đến H<sub>2</sub>O bị khử sinh H<sub>2</sub> + OH<sup>−</sup>. Tại Anode trơ, ion nào <em>dễ nhường e nhất</em> (Cl<sup>−</sup>, Br<sup>−</sup>, I<sup>−</sup>) bị oxi hóa trước rồi mới đến H<sub>2</sub>O sinh O<sub>2</sub> + H<sup>+</sup>.",
+        "Bản chất định luật Faraday (n<sub>e</sub> = I·t / F) chỉ đơn giản là <strong>đếm tổng số mol electron</strong> mà dòng điện đã chạy qua mạch trong thời gian t; mỗi mol e ứng với điện lượng 1 Faraday ≈ 96 500 C."
+      ]
+    },
+    {
+      "id": "mm-07-luyen-kim-quang",
+      "cat": "inorg",
+      "chapterTag": "Chương 6 • Đại cương Kim loại",
+      "title": "Luyện kim, Gang thép, Quặng kim loại & Điện phân nóng chảy",
+      "subtitle": "Bảo toàn nguyên tố kim loại từ quặng (hematite, bauxite, pyrite) ra sản phẩm kèm độ tinh khiết và hiệu suất",
+      "recognize": [
+        "Sản xuất gang/thép từ quặng hematite (Fe<sub>2</sub>O<sub>3</sub>), magnetite (Fe<sub>3</sub>O<sub>4</sub>) hoặc sản xuất nhôm từ quặng bauxite (Al<sub>2</sub>O<sub>3</sub>·2H<sub>2</sub>O).",
+        "Đề cho nhiều % nối tiếp: % tạp chất trong quặng, % kim loại trong gang/hợp kim và hiệu suất H%."
+      ],
+      "formulas": [
+        "<strong>Bảo toàn nguyên tố:</strong> n<sub>Fe</sub> = 2·n<sub>Fe₂O₃</sub> = 3·n<sub>Fe₃O₄</sub>; n<sub>Al</sub> = 2·n<sub>Al₂O₃</sub>.",
+        "<strong>Khử oxide bằng CO/H<sub>2</sub>:</strong> n<sub>O bị khử</sub> = n<sub>CO pư</sub> = n<sub>CO₂</sub> = n<sub>H₂O</sub> ⇒ m<sub>rắn sau</sub> = m<sub>oxide</sub> − 16·n<sub>CO₂</sub>.",
+        "<strong>Chuỗi phần trăm:</strong> m<sub>SP</sub> = m<sub>quặng</sub> × (% quặng sạch) × (M<sub>KL</sub> · k / M<sub>oxide</sub>) × H% / (% KL trong SP)."
+      ],
+      "steps": [
+        "Xác định đúng công thức quặng chính: Hematite (Fe<sub>2</sub>O<sub>3</sub>, 160), Magnetite (Fe<sub>3</sub>O<sub>4</sub>, 232), Bauxite (Al<sub>2</sub>O<sub>3</sub>, 102).",
+        "Tính khối lượng oxide nguyên chất từ khối lượng quặng, đổi sang số mol nguyên tố kim loại.",
+        "Nhân hiệu suất H% (nếu tính sản phẩm) hoặc chia H% (nếu tính quặng cần dùng), cuối cùng quy đổi theo % kim loại trong gang/hợp kim."
+      ],
+      "example": {
+        "problem": "Từ 1 tấn quặng hematite chứa 80% Fe<sub>2</sub>O<sub>3</sub> (hiệu suất 90%), sản xuất được bao nhiêu kg gang chứa 95% Fe?",
+        "solution": "m<sub>Fe₂O₃</sub> = 800 kg ⇒ n<sub>Fe₂O₃</sub> = 800 / 160 = 5 kmol ⇒ n<sub>Fe thu được</sub> = 5 × 2 × 0,90 = 9 kmol ⇒ m<sub>Fe</sub> = 9 × 56 = 504 kg ⇒ m<sub>gang</sub> = 504 / 0,95 ≈ <strong>530,5 kg</strong>.",
+        "answer": "530,5 kg"
+      },
+      "traps": [
+        "Nhân nhầm 0,95 thay vì <strong>chia 0,95</strong> khi quy đổi từ khối lượng Fe nguyên chất sang khối lượng gang (gang nặng hơn Fe!).",
+        "Quên hệ số 2 (trong Fe<sub>2</sub>O<sub>3</sub>, Al<sub>2</sub>O<sub>3</sub>) hoặc hệ số 3 (trong Fe<sub>3</sub>O<sub>4</sub>) khi bảo toàn nguyên tố."
+      ],
+      "bankIds": [
+        "vdc-02-luyen-kim-quang",
+        "vdc-19-so-do-bien-hoa-vo-co",
+        "sa-vo-co-09"
+      ],
+      "essence": [
+        "Trong tự nhiên, hầu hết kim loại tồn tại ở dạng hợp chất (ion dương M<sup>n+</sup> trong quặng oxide/sulfide). Bản chất của mọi phương pháp tách kim loại là <strong>khử ion M<sup>n+</sup> thành kim loại tự do M</strong>: M<sup>n+</sup> + ne → M.",
+        "Kim loại càng hoạt động mạnh (E° càng âm) thì ion M<sup>n+</sup> càng bền, càng khó bị khử: kim loại trung bình (Fe, Zn, Cu) dùng chất khử hóa học (CO, C, H<sub>2</sub>) ở nhiệt độ cao; kim loại mạnh (Al, Na, Mg, Ca) buộc phải dùng dòng điện mạnh (điện phân nóng chảy).",
+        "Vì nguyên tử kim loại (Fe, Al...) không tự sinh ra hay mất đi trong lò luyện, bảo toàn nguyên tố luôn liên kết trực tiếp lượng quặng đầu với lượng sản phẩm cuối."
+      ]
+    },
+    {
+      "id": "mm-08-kiem-nuoc",
+      "cat": "inorg",
+      "chapterTag": "Chương 7 • Nhóm IA – IIA",
+      "title": "Kim loại Kiềm / Kiềm thổ + H₂O & Chuỗi phản ứng",
+      "subtitle": "Quy đổi hỗn hợp kim loại – oxide thành (KL, O) và bảo toàn electron tìm nhanh n_OH⁻, V_H₂",
+      "recognize": [
+        "Cho Na, K, Ba, Ca hoặc hỗn hợp kim loại + oxide (Na, Na<sub>2</sub>O, Ba, BaO...) tác dụng với H<sub>2</sub>O dư thu được dung dịch kiềm và khí H<sub>2</sub>.",
+        "Chuỗi sơ đồ biến hóa giữa Na/NaOH/Na<sub>2</sub>CO<sub>3</sub>/NaHCO<sub>3</sub> hoặc Ca/CaO/Ca(OH)<sub>2</sub>/CaCO<sub>3</sub>."
+      ],
+      "formulas": [
+        "<strong>Hệ thức vàng:</strong> n<sub>OH⁻ tạo thành</sub> = 2·n<sub>H₂</sub> + 2·n<sub>O (trong oxide)</sub>.",
+        "<strong>Chỉ có kim loại + H<sub>2</sub>O (không có oxide):</strong> n<sub>OH⁻</sub> = 2·n<sub>H₂</sub> = Σ (n<sub>KL</sub> × hóa trị).",
+        "<strong>Quy đổi hỗn hợp (Na, Ba, O):</strong> 1·n<sub>Na</sub> + 2·n<sub>Ba</sub> = 2·n<sub>O</sub> + 2·n<sub>H₂</sub>."
+      ],
+      "steps": [
+        "Nếu hỗn hợp gồm nhiều kim loại + oxide của chúng, quy đổi ngay về các nguyên tố (Na, K, Ba, Ca, O).",
+        "Dùng công thức <strong>n<sub>OH⁻</sub> = 2n<sub>H₂</sub> + 2n<sub>O</sub></strong> để tìm ngay lượng kiềm sinh ra mà không cần viết từng phương trình.",
+        "Nếu sục tiếp CO<sub>2</sub> hoặc thêm acid vào dung dịch sau, dùng trực tiếp n<sub>OH⁻</sub> vừa tính."
+      ],
+      "example": {
+        "problem": "Hòa tan hoàn toàn 3,9 g kim loại K vào nước dư. Tính thể tích khí H<sub>2</sub> (lít, đkc 25 °C, 1 bar) thoát ra.",
+        "solution": "n<sub>K</sub> = 3,9 / 39 = 0,1 mol. Vì K hóa trị I: n<sub>H₂</sub> = n<sub>K</sub> / 2 = 0,05 mol ⇒ V<sub>H₂</sub> = 0,05 × 24,79 = <strong>1,24 lít</strong>.",
+        "answer": "1,24 lít"
+      },
+      "traps": [
+        "Quên nhóm IIA (Ca, Ba) hóa trị II nên 1 mol Ca/Ba sinh ra <strong>1 mol H<sub>2</sub></strong> (khác nhóm IA sinh 0,5 mol H<sub>2</sub>).",
+        "Bỏ sót lượng OH<sup>−</sup> sinh ra từ phần oxide (Na<sub>2</sub>O, BaO) không sinh khí H<sub>2</sub>."
+      ],
+      "bankIds": [
+        "toan-c7-chuoi-pu-kl-kiem-nuoc",
+        "sa-vo-co-10"
+      ],
+      "essence": [
+        "Kim loại nhóm IA và Ca, Sr, Ba (nhóm IIA) có thế điện cực chuẩn rất âm (E° &lt; −2,7 V) nên dễ dàng nhường electron trực tiếp cho H<sup>+</sup> của nước ở nhiệt độ thường để giải phóng H<sub>2</sub> và để lại ion OH<sup>−</sup> trong dung dịch.",
+        "Vì dung dịch sau phản ứng phải trung hòa về điện tích, tổng số mol điện tích âm OH<sup>−</sup> sinh ra luôn bằng đúng tổng số mol điện tích dương kim loại (M<sup>+</sup>, M<sup>2+</sup>). Đó là lý do chỉ cần biết lượng H<sub>2</sub> và O trong oxide là suy ra ngay n<sub>OH⁻</sub> = 2n<sub>H₂</sub> + 2n<sub>O</sub>."
+      ]
+    },
+    {
+      "id": "mm-09-co2-kiem-carbonate",
+      "cat": "inorg",
+      "chapterTag": "Chương 7 • Nhóm IA – IIA",
+      "title": "Bài toán CO₂ + Dung dịch Kiềm & Muối Carbonate",
+      "subtitle": "Xét tỉ lệ T = n_OH⁻ / n_CO₂, công thức tính nhanh kết tủa và bài toán cho từ từ H⁺ vào CO₃²⁻/HCO₃⁻",
+      "recognize": [
+        "Sục khí CO<sub>2</sub> vào dung dịch NaOH, KOH, Ca(OH)<sub>2</sub>, Ba(OH)<sub>2</sub> hoặc hỗn hợp kiềm.",
+        "Nhỏ từ từ HCl vào dung dịch chứa Na<sub>2</sub>CO<sub>3</sub> và NaHCO<sub>3</sub> (hoặc ngược lại nhỏ muối vào acid)."
+      ],
+      "formulas": [
+        "<strong>Tỉ lệ T = n<sub>OH⁻</sub> / n<sub>CO₂</sub>:</strong><br/>• T ≤ 1: chỉ tạo HCO<sub>3</sub><sup>−</sup> (n<sub>HCO₃⁻</sub> = n<sub>OH⁻</sub>).<br/>• 1 &lt; T &lt; 2: tạo 2 muối ⇒ <strong>n<sub>CO₃²⁻</sub> = n<sub>OH⁻</sub> − n<sub>CO₂</sub></strong>; n<sub>HCO₃⁻</sub> = n<sub>CO₂</sub> − n<sub>CO₃²⁻</sub>.<br/>• T ≥ 2: chỉ tạo CO<sub>3</sub><sup>2−</sup> (n<sub>CO₃²⁻</sub> = n<sub>CO₂</sub>; OH<sup>−</sup> dư).",
+        "<strong>Tính kết tủa CaCO<sub>3</sub>/BaCO<sub>3</sub>:</strong> n<sub>↓</sub> = min(n<sub>Ca²⁺/Ba²⁺</sub>, n<sub>CO₃²⁻</sub>).",
+        "<strong>Nhỏ từ từ H<sup>+</sup> vào (CO<sub>3</sub><sup>2−</sup>, HCO<sub>3</sub><sup>−</sup>):</strong> H<sup>+</sup> + CO<sub>3</sub><sup>2−</sup> → HCO<sub>3</sub><sup>−</sup> trước, sau đó mới sinh khí ⇒ <strong>n<sub>CO₂</sub> = n<sub>H⁺</sub> − n<sub>CO₃²⁻</sub></strong>."
+      ],
+      "steps": [
+        "Tính tổng n<sub>OH⁻</sub> (nhớ nhân 2 với Ca(OH)<sub>2</sub>, Ba(OH)<sub>2</sub>) và n<sub>CO₂</sub>.",
+        "Lập tỉ lệ T = n<sub>OH⁻</sub> / n<sub>CO₂</sub> để xác định miền sản phẩm rồi áp công thức tính nhanh n<sub>CO₃²⁻</sub>.",
+        "So sánh n<sub>CO₃²⁻</sub> với n<sub>Ca²⁺/Ba²⁺</sub> để ra chính xác số mol kết tủa (lấy giá trị nhỏ hơn)."
+      ],
+      "example": {
+        "problem": "Hấp thụ hoàn toàn 0,15 mol khí CO<sub>2</sub> vào dung dịch chứa 0,20 mol NaOH. Tính tổng khối lượng muối (gam) thu được sau phản ứng.",
+        "solution": "T = 0,20 / 0,15 = 1,33 (1 &lt; T &lt; 2) ⇒ tạo 2 muối.<br/>n<sub>Na₂CO₃</sub> = 0,20 − 0,15 = 0,05 mol; n<sub>NaHCO₃</sub> = 0,15 − 0,05 = 0,10 mol.<br/>m<sub>muối</sub> = 0,05 × 106 + 0,10 × 84 = 5,3 + 8,4 = <strong>13,7 g</strong>.",
+        "answer": "13,7 g"
+      },
+      "traps": [
+        "Nhầm chiều nhỏ từ từ: nhỏ <strong>acid vào muối</strong> thì tạo khí sau (n<sub>CO₂</sub> = n<sub>H⁺</sub> − n<sub>CO₃²⁻</sub>), còn nhỏ <strong>muối vào acid dư</strong> thì 2 ion phản ứng đồng thời theo đúng tỉ lệ mol ban đầu!",
+        "Tính khối lượng dung dịch thay đổi sau sục CO<sub>2</sub>: Δm<sub>dd</sub> = m<sub>CO₂</sub> − m<sub>kết tủa</sub>."
+      ],
+      "bankIds": [
+        "toan-c7-co2-kiem-muoi-carbonate"
+      ],
+      "essence": [
+        "CO<sub>2</sub> tan trong nước tạo acid hai nấc yếu H<sub>2</sub>CO<sub>3</sub>, nên khi gặp kiềm (OH<sup>−</sup>) phản ứng xảy ra theo <strong>2 nấc liên tiếp</strong>: nếu OH<sup>−</sup> dư thì trung hòa hết 2 nấc tạo CO<sub>3</sub><sup>2−</sup>; khi CO<sub>2</sub> tiếp tục vào sẽ hòa tan CO<sub>3</sub><sup>2−</sup> thành muối acid HCO<sub>3</sub><sup>−</sup>.",
+        "Ngược lại, khi nhỏ từ từ acid (H<sup>+</sup>) vào hỗn hợp CO<sub>3</sub><sup>2−</sup> và HCO<sub>3</sub><sup>−</sup>, ion CO<sub>3</sub><sup>2−</sup> có tính base mạnh hơn nên nhận H<sup>+</sup> trước để biến thành HCO<sub>3</sub><sup>−</sup> (chưa có bọt khí); chỉ khi hết CO<sub>3</sub><sup>2−</sup> thì H<sup>+</sup> mới phản ứng với HCO<sub>3</sub><sup>−</sup> sinh khí CO<sub>2</sub>.",
+        "Bản chất của công thức nhanh n<sub>CO₃²⁻</sub> = n<sub>OH⁻</sub> − n<sub>CO₂</sub> đến từ bảo toàn điện tích và bảo toàn nguyên tố C trong miền tạo 2 muối."
+      ]
+    },
+    {
+      "id": "mm-10-do-tan-muoi-ngam-nuoc",
+      "cat": "inorg",
+      "chapterTag": "Tổng hợp Vô cơ • Thực tiễn",
+      "title": "Độ tan (S) & Kết tinh Muối ngậm nước",
+      "subtitle": "Thiết lập phương trình 1 ẩn tìm khối lượng tinh thể tách ra khi làm lạnh hoặc cô cạn dung dịch bão hòa",
+      "recognize": [
+        "Đề cho độ tan S (gam chất tan / 100 g nước) ở nhiệt độ cao t<sub>1</sub> và nhiệt độ thấp t<sub>2</sub>.",
+        "Làm lạnh m gam dung dịch bão hòa thấy tách ra x gam tinh thể muối ngậm nước (CuSO<sub>4</sub>·5H<sub>2</sub>O, FeSO<sub>4</sub>·7H<sub>2</sub>O, Na<sub>2</sub>CO<sub>3</sub>·10H<sub>2</sub>O...)."
+      ],
+      "formulas": [
+        "<strong>Quan hệ độ tan S và C%:</strong> C% = [S / (100 + S)] × 100% ⇒ m<sub>ct</sub> = m<sub>dd</sub> · S / (100 + S).",
+        "<strong>Phương trình kết tinh muối M·kH<sub>2</sub>O (gọi x là khối lượng tinh thể tách ra):</strong><br/>(m<sub>ct đầu</sub> − x · M<sub>khan</sub> / M<sub>tinh thể</sub>) / (m<sub>H₂O đầu</sub> − x · 18k / M<sub>tinh thể</sub>) = S<sub>2</sub> / 100."
+      ],
+      "steps": [
+        "Ở nhiệt độ t<sub>1</sub>: tính chính xác m<sub>chất tan đầu</sub> và m<sub>H₂O đầu</sub> trong dung dịch bão hòa ban đầu.",
+        "Đặt x (gam) là khối lượng tinh thể muối ngậm nước tách ra (tính trước tỉ lệ M<sub>khan</sub> / M<sub>tinh thể</sub> và 18k / M<sub>tinh thể</sub>).",
+        "Lập tỉ số (m<sub>ct còn lại</sub> / m<sub>H₂O còn lại</sub>) = S<sub>2</sub> / 100 ở nhiệt độ t<sub>2</sub> rồi bấm Shift-Solve tìm x."
+      ],
+      "example": {
+        "problem": "Làm lạnh 500 g dung dịch CuSO<sub>4</sub> bão hòa từ 80 °C (S = 55,5 g) xuống 20 °C (S = 20,7 g). Tính khối lượng tinh thể CuSO<sub>4</sub>·5H<sub>2</sub>O (M = 250) tách ra.",
+        "solution": "Ở 80 °C: m<sub>CuSO₄</sub> = 500 × 55,5 / 155,5 = 178,46 g; m<sub>H₂O</sub> = 321,54 g.<br/>Gọi x là khối lượng CuSO<sub>4</sub>·5H<sub>2</sub>O tách ra ⇒ (178,46 − 0,64x) / (321,54 − 0,36x) = 20,7 / 100 ⇒ x ≈ <strong>197,9 g</strong>.",
+        "answer": "197,9 g"
+      },
+      "traps": [
+        "Quên trừ lượng <strong>nước kết tinh</strong> (18k / M<sub>tinh thể</sub> · x) ra khỏi m<sub>H₂O còn lại</sub> ở mẫu số — đây là lỗi sai phổ biến nhất!",
+        "Nhầm mẫu số của độ tan là 100 g dung dịch thay vì <strong>100 g nước</strong>."
+      ],
+      "bankIds": [
+        "vdc-16-do-tan-muoi-ngam-nuoc"
+      ],
+      "essence": [
+        "Độ tan S (g/100 g nước) biểu thị <strong>trạng thái cân bằng động</strong> giữa tốc độ hòa tan và tốc độ kết tinh ở một nhiệt độ xác định. Đa số muối rắn thu nhiệt khi tan nên khi hạ nhiệt độ, độ tan giảm mạnh làm phần muối vượt ngưỡng bão hòa phải tách ra thành tinh thể.",
+        "Nhiều ion kim loại (Cu<sup>2+</sup>, Fe<sup>2+</sup>, Mg<sup>2+</sup>...) tạo liên kết phối trí bền với phân tử nước nên khi kết tinh sẽ kéo theo một số phân tử H<sub>2</sub>O cố định vào mạng tinh thể (muối ngậm nước M·kH<sub>2</sub>O).",
+        "Vì tinh thể mang theo cả muối khan <em>lẫn</em> nước kết tinh, cả tử số (lượng muối còn lại) và mẫu số (lượng nước dung môi còn lại) đều giảm đồng thời cho đến khi tỉ lệ của chúng đúng bằng S<sub>2</sub>/100."
+      ]
+    },
+    {
+      "id": "mm-11-nuoc-cung-xu-ly-nuoc",
+      "cat": "inorg",
+      "chapterTag": "Chương 7 • Thực tiễn Môi trường",
+      "title": "Độ cứng nước (EDTA), Làm mềm nước & Xử lý nước nhiễm phèn",
+      "subtitle": "Tính tổng mol Ca²⁺/Mg²⁺, lượng hóa chất Na₂CO₃/Ca(OH)₂ làm mềm và liều lượng phèn chua/vôi xử lý nước",
+      "recognize": [
+        "Đề cho mẫu nước chứa Ca<sup>2+</sup>, Mg<sup>2+</sup>, HCO<sub>3</sub><sup>−</sup>, Cl<sup>−</sup>, SO<sub>4</sub><sup>2−</sup> yêu cầu tính lượng Na<sub>2</sub>CO<sub>3</sub>, Na<sub>3</sub>PO<sub>4</sub> hoặc Ca(OH)<sub>2</sub> vừa đủ làm mềm.",
+        "Chuẩn độ nước cứng bằng EDTA (tỉ lệ 1 : 1) hoặc xử lý nước ngầm nhiễm sắt (Fe<sup>2+</sup>), phèn chua KAl(SO<sub>4</sub>)<sub>2</sub>·12H<sub>2</sub>O."
+      ],
+      "formulas": [
+        "<strong>Chuẩn độ EDTA (Y<sup>4−</sup>):</strong> n<sub>Ca²⁺</sub> + n<sub>Mg²⁺</sub> = n<sub>EDTA</sub> (luôn tỉ lệ <strong>1 : 1</strong>).",
+        "<strong>Làm mềm nước cứng tạm thời bằng Ca(OH)<sub>2</sub> vừa đủ:</strong> n<sub>Ca(OH)₂</sub> = n<sub>Ca(HCO₃)₂</sub> + 2·n<sub>Mg(HCO₃)₂</sub> (hoặc n<sub>OH⁻</sub> = n<sub>HCO₃⁻</sub> với Ca<sup>2+</sup>).",
+        "<strong>Làm mềm toàn phần bằng Na<sub>2</sub>CO<sub>3</sub>:</strong> n<sub>CO₃²⁻</sub> = n<sub>Ca²⁺</sub> + n<sub>Mg²⁺</sub>.",
+        "<strong>Độ cứng quy đổi (mg CaCO<sub>3</sub>/L):</strong> 1 mmol (Ca<sup>2+</sup> + Mg<sup>2+</sup>)/L = 100 mg CaCO<sub>3</sub>/L (100 ppm)."
+      ],
+      "steps": [
+        "Kiểm tra điều kiện bảo toàn điện tích trong mẫu nước nếu còn ẩn số nồng độ ion.",
+        "Xác định loại nước cứng (tạm thời, vĩnh cửu hay toàn phần) để chọn đúng tác nhân làm mềm.",
+        "Tính số mol hóa chất cho 1 lít (hoặc 1 m<sup>3</sup> = 1 000 lít) rồi nhân phân tử khối."
+      ],
+      "example": {
+        "problem": "Cần dùng tối thiểu bao nhiêu gam Ca(OH)<sub>2</sub> để làm mềm 1 m<sup>3</sup> nước cứng tạm thời chỉ chứa Ca(HCO<sub>3</sub>)<sub>2</sub> nồng độ 0,002 M?",
+        "solution": "1 m<sup>3</sup> = 1 000 L ⇒ n<sub>Ca(HCO₃)₂</sub> = 1 000 × 0,002 = 2 mol.<br/>Ca(HCO<sub>3</sub>)<sub>2</sub> + Ca(OH)<sub>2</sub> → 2CaCO<sub>3</sub>↓ + 2H<sub>2</sub>O ⇒ n<sub>Ca(OH)₂</sub> = 2 mol ⇒ m = 2 × 74 = <strong>148 g</strong>.",
+        "answer": "148 g"
+      },
+      "traps": [
+        "Quên đổi <strong>1 m<sup>3</sup> = 1 000 lít</strong> khi tính hóa chất xử lý quy mô bể nước.",
+        "Với nước cứng có Mg(HCO<sub>3</sub>)<sub>2</sub>, cần <strong>2 mol Ca(OH)<sub>2</sub></strong> cho 1 mol Mg(HCO<sub>3</sub>)<sub>2</sub> để tạo Mg(OH)<sub>2</sub>↓ + 2CaCO<sub>3</sub>↓."
+      ],
+      "bankIds": [
+        "vdc-07-do-cung-nuoc-edta",
+        "vdc-06-xu-ly-nuoc-phen"
+      ],
+      "essence": [
+        "Nước cứng là nước chứa nhiều cation Ca<sup>2+</sup> và Mg<sup>2+</sup>; hai ion này tạo kết tủa với gốc acid béo trong xà phòng (làm mất bọt) và tạo cặn CaCO<sub>3</sub>/MgCO<sub>3</sub> bám vào thành nồi hơi khi đun nóng.",
+        "Nguyên tắc làm mềm nước cứng là <strong>làm giảm nồng độ Ca<sup>2+</sup> và Mg<sup>2+</sup> tự do</strong> bằng 3 cơ chế: kết tủa chúng (dùng nhiệt cho HCO<sub>3</sub><sup>−</sup>, hoặc dùng CO<sub>3</sub><sup>2−</sup>, PO<sub>4</sub><sup>3−</sup>), trao đổi ion (thay bằng Na<sup>+</sup>), hoặc tạo phức bền tan trong nước (với EDTA<sup>4−</sup> tỉ lệ 1 : 1).",
+        "Phèn chua KAl(SO<sub>4</sub>)<sub>2</sub>·12H<sub>2</sub>O làm trong nước nhờ ion Al<sup>3+</sup> thủy phân tạo kết tủa keo Al(OH)<sub>3</sub> có diện tích bề mặt lớn, kéo theo các hạt phù sa lơ lửng lắng xuống đáy."
+      ]
+    },
+    {
+      "id": "mm-12-chuan-do-redox",
+      "cat": "titration",
+      "chapterTag": "Chương 8 • Chuẩn độ Oxi hóa – Khử",
+      "title": "Chuẩn độ Oxi hóa – Khử (Fe²⁺/KMnO₄ & Iodine–Thiosulfate)",
+      "subtitle": "Dùng bảo toàn electron nhanh gọn cho chuẩn độ thuốc tím, dichromate và chuẩn độ ngược I₂/Na₂S₂O₃",
+      "recognize": [
+        "Chuẩn độ dung dịch FeSO<sub>4</sub>, muối Mohr, H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>, H<sub>2</sub>O<sub>2</sub> bằng KMnO<sub>4</sub> (hoặc K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>) trong môi trường H<sub>2</sub>SO<sub>4</sub> loãng.",
+        "Chuẩn độ I<sub>2</sub> sinh ra bằng dung dịch Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub> (dùng hồ tinh bột làm chỉ thị, mất màu xanh tím)."
+      ],
+      "formulas": [
+        "<strong>Chuẩn độ Fe<sup>2+</sup> bằng KMnO<sub>4</sub>:</strong> 5Fe<sup>2+</sup> + MnO<sub>4</sub><sup>−</sup> + 8H<sup>+</sup> → 5Fe<sup>3+</sup> + Mn<sup>2+</sup> + 4H<sub>2</sub>O ⇒ <strong>n<sub>Fe²⁺</sub> = 5·n<sub>KMnO₄</sub></strong>.",
+        "<strong>Chuẩn độ với K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>:</strong> Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> nhận 6e ⇒ <strong>n<sub>Fe²⁺</sub> = 6·n<sub>K₂Cr₂O₇</sub></strong>.",
+        "<strong>Chuẩn độ Oxalate / H<sub>2</sub>O<sub>2</sub> bằng KMnO<sub>4</sub>:</strong> 2·n<sub>H₂C₂O₄ / H₂O₂</sub> = 5·n<sub>KMnO₄</sub>.",
+        "<strong>Chuẩn độ Iodine – Thiosulfate:</strong> I<sub>2</sub> + 2S<sub>2</sub>O<sub>3</sub><sup>2−</sup> → 2I<sup>−</sup> + S<sub>4</sub>O<sub>6</sub><sup>2−</sup> ⇒ <strong>n<sub>I₂</sub> = 0,5·n<sub>Na₂S₂O₃</sub></strong>."
+      ],
+      "steps": [
+        "Xác định hệ số pha loãng k = V<sub>bình định mức</sub> / V<sub>mẫu lấy chuẩn độ</sub> (rất hay gặp k = 10 hoặc k = 25!).",
+        "Tính số mol chất chuẩn (KMnO<sub>4</sub> hoặc Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>) từ thể tích trung bình của 3 lần chuẩn độ.",
+        "Dùng ngay bảo toàn electron (×5 cho MnO<sub>4</sub><sup>−</sup>, ×6 cho Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>, ÷2 cho S<sub>2</sub>O<sub>3</sub><sup>2−</sup>) rồi nhân ngược hệ số pha loãng k."
+      ],
+      "example": {
+        "problem": "Chuẩn độ 10,0 mL dung dịch FeSO<sub>4</sub> (trong H<sub>2</sub>SO<sub>4</sub> loãng) cần vừa đủ 12,0 mL dung dịch KMnO<sub>4</sub> 0,02 M. Tính nồng độ mol của dung dịch FeSO<sub>4</sub>.",
+        "solution": "Theo bảo toàn e: n<sub>FeSO₄</sub> = 5·n<sub>KMnO₄</sub> ⇒ C<sub>M</sub> × 10,0 = 5 × 12,0 × 0,02 ⇒ C<sub>M</sub> = <strong>0,12 M</strong>.",
+        "answer": "0,12 M"
+      },
+      "traps": [
+        "<strong>Quên nhân hệ số pha loãng</strong> (VD: pha thành 250 mL nhưng chỉ hút 25 mL đi chuẩn độ ⇒ phải nhân 10).",
+        "Trong muối Mohr (FeSO<sub>4</sub>·(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>·6H<sub>2</sub>O, M = 392), chỉ có 1 mol Fe<sup>2+</sup> nhưng M rất lớn — đừng nhầm với FeSO<sub>4</sub> (152)."
+      ],
+      "bankIds": [
+        "vdc-11-chuan-do-oxi-hoa-khu",
+        "vdc-15-chuan-do-sat-ii-mo-rong",
+        "sa-chuan-do-sat-ii-01",
+        "vdc-05-chuan-do-iodine"
+      ],
+      "essence": [
+        "Chuẩn độ oxi hóa – khử dựa trên định luật <strong>bảo toàn electron tại điểm tương đương</strong>: tổng số mol electron chất khử nhường bằng đúng tổng số mol electron chất oxi hóa nhận.",
+        "Khi chuẩn độ Fe<sup>2+</sup> bằng KMnO<sub>4</sub> bắt buộc dùng môi trường <strong>H<sub>2</sub>SO<sub>4</sub> loãng</strong> để cung cấp H<sup>+</sup> giúp MnO<sub>4</sub><sup>−</sup> (+7, màu tím) bị khử triệt để về Mn<sup>2+</sup> (+2, gần như không màu), dễ nhận ra điểm dừng khi xuất hiện màu hồng nhạt bền. Không dùng HCl vì Cl<sup>−</sup> sẽ bị KMnO<sub>4</sub> oxi hóa thành Cl<sub>2</sub> gây sai số.",
+        "Trong chuẩn độ I<sub>2</sub> bằng Na<sub>2</sub>S<sub>2</sub>O<sub>3</sub>, hồ tinh bột tạo phức màu xanh tím đặc trưng với I<sub>2</sub>; ngay khi giọt S<sub>2</sub>O<sub>3</sub><sup>2−</sup> khử hết phân tử I<sub>2</sub> cuối cùng thành I<sup>−</sup>, dung dịch mất màu xanh tím tức thì."
+      ]
+    },
+    {
+      "id": "mm-13-chuan-do-acid-base-ph",
+      "cat": "titration",
+      "chapterTag": "Lớp 11–12 • Cân bằng & pH",
+      "title": "Chuẩn độ Acid – Base, pH Dung dịch & Hằng số Cân bằng K_c",
+      "subtitle": "Quy tắc C₁V₁ = C₂V₂, bảng BĐ–PƯ–CB tính K_c và bài toán pH acid/base yếu (K_a, K_b)",
+      "recognize": [
+        "Chuẩn độ HCl, H<sub>2</sub>SO<sub>4</sub>, CH<sub>3</sub>COOH bằng NaOH (chỉ thị phenolphthalein chuyển hồng nhạt) hoặc chuẩn độ ngược NH<sub>3</sub>.",
+        "Tính pH của dung dịch acid yếu (CH<sub>3</sub>COOH, HF) biết K<sub>a</sub>, hoặc tính hằng số cân bằng K<sub>c</sub> từ bảng nồng độ/đồ thị."
+      ],
+      "formulas": [
+        "<strong>Chuẩn độ trực tiếp:</strong> n<sub>H⁺</sub> = n<sub>OH⁻</sub> ⇒ a·C<sub>acid</sub>·V<sub>acid</sub> = b·C<sub>base</sub>·V<sub>base</sub>.",
+        "<strong>Tính pH acid yếu (HA ⇌ H<sup>+</sup> + A<sup>−</sup>):</strong> K<sub>a</sub> = x<sup>2</sup> / (C − x) ⇒ nếu C/K<sub>a</sub> &gt; 100 thì x ≈ √(K<sub>a</sub>·C) ⇒ pH = −lg(x).",
+        "<strong>Hằng số cân bằng:</strong> K<sub>c</sub> = [C]<sup>c</sup>[D]<sup>d</sup> / ([A]<sup>a</sup>[B]<sup>b</sup>) — <em>không đưa chất rắn vào biểu thức K<sub>c</sub></em>."
+      ],
+      "steps": [
+        "Với chuẩn độ: lấy giá trị trung bình của các lần chuẩn độ hợp lệ, dùng n<sub>H⁺</sub> = n<sub>OH⁻</sub> (chú ý H<sub>2</sub>SO<sub>4</sub> có 2 H<sup>+</sup>, Ba(OH)<sub>2</sub> có 2 OH<sup>−</sup>).",
+        "Với cân bằng hóa học: lập 3 dòng <strong>Ban đầu – Phản ứng – Cân bằng</strong> theo nồng độ mol/L (nhớ chia thể tích bình V!).",
+        "Với acid/base yếu: giải phương trình bậc 2 K<sub>a</sub> = x<sup>2</sup>/(C − x) để ra chính xác [H<sup>+</sup>] rồi tính pH."
+      ],
+      "example": {
+        "problem": "Chuẩn độ 20,0 mL dung dịch giấm ăn (chứa CH<sub>3</sub>COOH) bằng dung dịch NaOH 0,10 M thấy thể tích NaOH trung bình sau 3 lần chuẩn độ là 16,0 mL. Tính nồng độ mol của CH<sub>3</sub>COOH.",
+        "solution": "CH<sub>3</sub>COOH + NaOH → CH<sub>3</sub>COONa + H<sub>2</sub>O (tỉ lệ 1 : 1).<br/>C<sub>M</sub> = (16,0 × 0,10) / 20,0 = <strong>0,08 M</strong>.",
+        "answer": "0,08 M"
+      },
+      "traps": [
+        "Quên chia cho thể tích bình V (lít) khi thay vào biểu thức K<sub>c</sub> (đặc biệt khi tổng hệ số khí 2 vế khác nhau).",
+        "Với base yếu (NH<sub>3</sub>), x là nồng độ <strong>[OH<sup>−</sup>]</strong> ⇒ phải tính pOH = −lg(x) rồi lấy pH = 14 − pOH."
+      ],
+      "bankIds": [
+        "vdc-10-chuan-do-acid-base",
+        "vdc-12-chuan-do-acid-base-02",
+        "vdc-13-ph-acid-base-yeu",
+        "vdc-14-hang-so-can-bang"
+      ],
+      "essence": [
+        "Bản chất chuẩn độ acid – base là phản ứng trung hòa <strong>H<sup>+</sup> + OH<sup>−</sup> → H<sub>2</sub>O</strong>. Điểm tương đương đạt được khi lượng acid và base vừa đủ phản ứng hết với nhau, nhưng pH tại điểm tương đương không nhất thiết bằng 7 (muối của acid yếu + base mạnh như CH<sub>3</sub>COONa bị thủy phân tạo môi trường kiềm nhẹ nên dùng phenolphthalein).",
+        "Acid/base yếu chỉ điện li một phần nhỏ trong nước tạo cân bằng động đặc trưng bởi hằng số K<sub>a</sub>/K<sub>b</sub> (chỉ phụ thuộc nhiệt độ). K<sub>a</sub> càng nhỏ thì acid càng yếu, nồng độ [H<sup>+</sup>] càng nhỏ so với nồng độ ban đầu C.",
+        "Hằng số cân bằng K<sub>c</sub> phản ánh mức độ diễn ra thuận nghịch của phản ứng; chất rắn nguyên chất có nồng độ không đổi nên không ảnh hưởng đến vị trí cân bằng và không xuất hiện trong biểu thức K<sub>c</sub>."
+      ]
+    },
+    {
+      "id": "mm-14-nhiet-hoa-hoc",
+      "cat": "titration",
+      "chapterTag": "Lớp 10–12 • Năng lượng Hóa học",
+      "title": "Nhiệt hóa học (ΔrH°), Đốt cháy Nhiên liệu & Hiệu suất Nhiệt",
+      "subtitle": "Tính biến thiên enthalpy theo nhiệt tạo thành / năng lượng liên kết và bài toán đun nước thực tế",
+      "recognize": [
+        "Đề cho bảng Δ<sub>f</sub>H°<sub>298</sub> (nhiệt tạo thành chuẩn) hoặc E<sub>b</sub> (năng lượng liên kết), yêu cầu tính Δ<sub>r</sub>H°<sub>298</sub>.",
+        "Đốt bình gas (propane/butane), cồn sinh học, than đá để đun sôi m kg nước từ t<sub>1</sub> lên t<sub>2</sub> với hiệu suất hấp thụ nhiệt H%."
+      ],
+      "formulas": [
+        "<strong>Theo nhiệt tạo thành (Sau − Trước):</strong> Δ<sub>r</sub>H°<sub>298</sub> = Σ Δ<sub>f</sub>H°(sản phẩm) − Σ Δ<sub>f</sub>H°(chất đầu).",
+        "<strong>Theo năng lượng liên kết (Trước − Sau):</strong> Δ<sub>r</sub>H°<sub>298</sub> = Σ E<sub>b</sub>(chất đầu) − Σ E<sub>b</sub>(sản phẩm).",
+        "<strong>Nhiệt đun nước:</strong> Q<sub>thu</sub> = m<sub>nước</sub> · c · (t<sub>2</sub> − t<sub>1</sub>) (c = 4,18 hoặc 4,2 J/g·°C).",
+        "<strong>Hiệu suất nhiệt:</strong> Q<sub>cần đốt</sub> = Q<sub>thu</sub> / H% ⇒ n<sub>nhiên liệu</sub> = Q<sub>cần đốt</sub> / |Δ<sub>r</sub>H°<sub>đốt 1 mol</sub>|."
+      ],
+      "steps": [
+        "Kiểm tra kỹ bảng số liệu là Δ<sub>f</sub>H° (lấy Sản phẩm − Chất đầu) hay E<sub>b</sub> (lấy Chất đầu − Sản phẩm).",
+        "Tính Q<sub>thu</sub> (đổi sang <strong>kJ</strong> bằng cách chia 1 000 nếu m tính theo gam và c theo J/g·°C).",
+        "Chia cho hiệu suất hấp thụ nhiệt H% để ra tổng nhiệt lượng Q<sub>cần đốt</sub>, rồi quy ra số mol / khối lượng nhiên liệu."
+      ],
+      "example": {
+        "problem": "Cần đốt bao nhiêu gam khí gas (nhiệt tỏa ra 50 kJ/g) để đun 2 kg nước từ 25 °C lên 100 °C? Biết c<sub>nước</sub> = 4,2 J/(g·°C) và hiệu suất hấp thụ nhiệt là 70%.",
+        "solution": "Q<sub>thu</sub> = 2 000 × 4,2 × (100 − 25) = 630 000 J = 630 kJ.<br/>Q<sub>cần đốt</sub> = 630 / 0,70 = 900 kJ ⇒ m<sub>gas</sub> = 900 / 50 = <strong>18,0 g</strong>.",
+        "answer": "18,0 g"
+      },
+      "traps": [
+        "Lộn dấu giữa 2 công thức: nhớ mẹo <strong>Nhiệt tạo thành: Sau trừ Trước; Liên kết: Trước trừ Sau</strong>.",
+        "Quên đồng bộ đơn vị <strong>J và kJ</strong> (lệch 1 000 lần) hoặc quên đếm đủ số liên kết trong phân tử (VD: CH<sub>4</sub> có 4 liên kết C–H; CO<sub>2</sub> có 2 liên kết C=O)."
+      ],
+      "bankIds": [
+        "vdc-04-nhiet-hoa-hoc-nang-luong",
+        "vdc-18-nang-luong-hoa-hoc",
+        "chuyen-de-nhiet-hydrocarbon"
+      ],
+      "essence": [
+        "Mọi phản ứng hóa học gồm hai quá trình: <strong>phá vỡ liên kết cũ</strong> ở chất đầu (luôn <em>thu nhiệt</em>, +E<sub>b</sub>) và <strong>hình thành liên kết mới</strong> ở sản phẩm (luôn <em>tỏa nhiệt</em>, −E<sub>b</sub>). Nếu năng lượng tỏa ra khi tạo liên kết mới lớn hơn năng lượng cần phá liên kết cũ, phản ứng tỏa nhiệt (Δ<sub>r</sub>H° &lt; 0).",
+        "Enthalpy là hàm trạng thái (chỉ phụ thuộc điểm đầu và điểm cuối, không phụ thuộc đường đi), nên có thể cộng trừ Δ<sub>f</sub>H° của sản phẩm trừ chất đầu để tính nhiệt phản ứng gián tiếp mà không cần đo thực nghiệm từng bước.",
+        "Trong thực tế đun nấu, một phần nhiệt tỏa ra bị thất thoát ra không khí và nồi đun nên lượng nhiệt đốt nhiên liệu luôn phải lớn hơn lượng nhiệt nước thu được (Q<sub>đốt</sub> = Q<sub>thu</sub> / H%)."
+      ]
+    },
+    {
+      "id": "mm-15-oleum-haber-phan-bon",
+      "cat": "titration",
+      "chapterTag": "Công nghiệp & Môi trường",
+      "title": "Oleum, Quy trình Haber–Bosch, Phân bón & Môi trường",
+      "subtitle": "Tính công thức oleum, hiệu suất tổng hợp NH₃, độ dinh dưỡng phân bón NPK và xử lý khí thải SO₂/mưa acid",
+      "recognize": [
+        "Hòa tan oleum H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> vào nước rồi chuẩn độ bằng NaOH, hoặc tính khối lượng SO<sub>3</sub> hấp thụ vào H<sub>2</sub>SO<sub>4</sub> 98%.",
+        "Tính khối lượng phân đạm/lân/kali bón cho 1 hecta đất theo tỉ lệ NPK, hoặc tính lượng CaCO<sub>3</sub>/CaO khử SO<sub>2</sub> khí thải."
+      ],
+      "formulas": [
+        "<strong>Oleum H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> (M = 98 + 80n):</strong> 1 mol oleum + n H<sub>2</sub>O → <strong>(n + 1) mol H<sub>2</sub>SO<sub>4</sub></strong>.",
+        "<strong>Độ dinh dưỡng phân bón:</strong> Đạm = %N; Lân = %P<sub>2</sub>O<sub>5</sub>; Kali = %K<sub>2</sub>O.",
+        "<strong>Haber–Bosch (N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>):</strong> n<sub>khí giảm</sub> = n<sub>NH₃ sinh ra</sub> = 2·n<sub>N₂ pư</sub>.",
+        "<strong>Khử khí thải SO<sub>2</sub>:</strong> CaCO<sub>3</sub> + SO<sub>2</sub> + ½O<sub>2</sub> → CaSO<sub>4</sub> + CO<sub>2</sub> (tỉ lệ 1 : 1)."
+      ],
+      "steps": [
+        "Với Oleum: quy đổi oleum thành H<sub>2</sub>SO<sub>4</sub> và SO<sub>3</sub> (1 mol SO<sub>3</sub> tạo 1 mol H<sub>2</sub>SO<sub>4</sub>) hoặc đặt công thức H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> rồi bảo toàn nguyên tố S.",
+        "Với Phân bón NPK: từ tỉ lệ %N, %P<sub>2</sub>O<sub>5</sub>, %K<sub>2</sub>O tính ngay khối lượng nguyên tố N, P<sub>2</sub>O<sub>5</sub>, K<sub>2</sub>O rồi giải hệ 3 ẩn tìm khối lượng từng loại phân đơn.",
+        "Với Môi trường: chú ý đơn vị <strong>ppm</strong> (1 ppm = 1 mg/L = 1 g/m<sup>3</sup>) và quy đổi thể tích khí ở đkc."
+      ],
+      "example": {
+        "problem": "Hòa tan hoàn toàn 3,38 g oleum có công thức H<sub>2</sub>SO<sub>4</sub>·3SO<sub>3</sub> vào nước thu được dung dịch X. Cần bao nhiêu mol NaOH để trung hòa hết dung dịch X?",
+        "solution": "M<sub>oleum</sub> = 98 + 3 × 80 = 338 ⇒ n<sub>oleum</sub> = 3,38 / 338 = 0,01 mol.<br/>1 mol oleum tạo (3 + 1) = 4 mol H<sub>2</sub>SO<sub>4</sub> ⇒ n<sub>H₂SO₄</sub> = 0,04 mol ⇒ n<sub>NaOH</sub> = 2 × 0,04 = <strong>0,08 mol</strong>.",
+        "answer": "0,08 mol"
+      },
+      "traps": [
+        "Quên cộng thêm 1 khi tính số mol H<sub>2</sub>SO<sub>4</sub> sinh ra từ H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub> (phải là <strong>n + 1</strong>, không phải n).",
+        "Tính độ dinh dưỡng phân lân theo %P thay vì <strong>%P<sub>2</sub>O<sub>5</sub></strong>, phân kali theo %K thay vì <strong>%K<sub>2</sub>O</strong>."
+      ],
+      "bankIds": [
+        "vdc-01-oleum-nhiet-ozone",
+        "vdc-08-moi-truong-mua-acid",
+        "vdc-09-haber-ammonia-phan-bon",
+        "vdc-24-nitrogen-sulfur-oleum",
+        "vdc-26-pccc-phan-bon-co-che"
+      ],
+      "essence": [
+        "Trong công nghiệp sản xuất H<sub>2</sub>SO<sub>4</sub>, người ta không cho SO<sub>3</sub> hấp thụ trực tiếp vào nước vì phản ứng tỏa nhiệt quá mạnh tạo sương mù acid khó ngưng tụ; thay vào đó dùng H<sub>2</sub>SO<sub>4</sub> 98% hấp thụ SO<sub>3</sub> tạo <strong>oleum</strong> (H<sub>2</sub>SO<sub>4</sub>·nSO<sub>3</sub>) rồi mới pha loãng an toàn.",
+        "Quy trình Haber–Bosch (N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>, Δ<sub>r</sub>H° &lt; 0) là bài toán cân bằng giữa <em>nhiệt động học</em> (cần nhiệt độ thấp, áp suất cao để chuyển dịch thuận) và <em>động học</em> (phân tử N≡N cực bền nên cần nhiệt độ ~450 °C + xúc tác Fe để phản ứng đủ nhanh).",
+        "Độ dinh dưỡng phân bón là quy ước thương mại quy đổi toàn bộ nguyên tố dinh dưỡng (N, P, K) về % khối lượng của các dạng chuẩn (%N, %P<sub>2</sub>O<sub>5</sub>, %K<sub>2</sub>O) để nông dân dễ so sánh giữa các loại phân khác nhau."
+      ]
+    },
+    {
+      "id": "mm-16-do-thi-thuc-te",
+      "cat": "titration",
+      "chapterTag": "Kỹ năng VDC • Đồ thị & Bảng biểu",
+      "title": "Đọc Đồ thị (Kết tủa – Điện phân – pH) & Bảng số liệu Thực nghiệm",
+      "subtitle": "Kỹ thuật bắt điểm gãy khúc, độ dốc đường thẳng và kiểm tra tính đối xứng trên đồ thị hóa học",
+      "recognize": [
+        "Đề cho hình đồ thị hình thang cân / tam giác cân (CO<sub>2</sub> + kiềm, OH<sup>−</sup> + Al<sup>3+</sup>), đồ thị đường gấp khúc (điện phân theo thời gian t) hoặc bảng đo tốc độ/pH.",
+        "Yêu cầu tìm giá trị x, a, m tại một điểm trên trục hoành hoặc nhận định Đúng/Sai từ bảng số liệu."
+      ],
+      "formulas": [
+        "<strong>Đồ thị CO<sub>2</sub> vào Ca(OH)<sub>2</sub>/Ba(OH)<sub>2</sub> (tam giác cân):</strong><br/>• Nhánh lên: n<sub>↓</sub> = n<sub>CO₂</sub>.<br/>• Đỉnh: n<sub>↓ max</sub> = n<sub>Ca(OH)₂</sub>.<br/>• Nhánh xuống: <strong>n<sub>↓</sub> = 2·n<sub>↓ max</sub> − n<sub>CO₂</sub></strong>.",
+        "<strong>Đồ thị CO<sub>2</sub> vào hỗn hợp (Ca(OH)<sub>2</sub> + NaOH) (hình thang cân):</strong> đáy nhỏ nằm ngang ứng với đoạn phản ứng của NaOH (n<sub>đáy nhỏ</sub> = n<sub>NaOH</sub>).",
+        "<strong>Đồ thị điện phân (n<sub>khí</sub> theo t):</strong> mỗi đoạn thẳng có <strong>độ dốc = Δn<sub>khí</sub> / Δt</strong> tỉ lệ thuận với tốc độ sinh khí (VD: Cl<sub>2</sub> + H<sub>2</sub> có độ dốc gấp 4/3 lần O<sub>2</sub> + H<sub>2</sub> khi nước điện phân cả 2 cực)."
+      ],
+      "steps": [
+        "Đọc kỹ tên <strong>trục tung (y)</strong>, <strong>trục hoành (x)</strong> và đơn vị (mol, gam, giây, phút) trước khi tính.",
+        "Đánh dấu các <strong>điểm gãy khúc</strong> — mỗi điểm gãy ứng với thời điểm 1 ion vừa phản ứng hết.",
+        "So sánh độ dốc giữa các đoạn thẳng (Δy / Δx) để xác định phản ứng nào đang xảy ra ở từng đoạn."
+      ],
+      "example": {
+        "problem": "Sục khí CO<sub>2</sub> từ từ đến dư vào dung dịch Ca(OH)<sub>2</sub>. Đồ thị biểu diễn số mol kết tủa CaCO<sub>3</sub> đạt cực đại là 0,20 mol. Tại thời điểm n<sub>CO₂</sub> = 0,35 mol, khối lượng kết tủa còn lại là bao nhiêu gam?",
+        "solution": "Vì 0,35 &gt; 0,20 nên điểm nằm trên nhánh xuống (kết tủa đang tan).<br/>n<sub>CaCO₃</sub> = 2 × 0,20 − 0,35 = 0,05 mol ⇒ m<sub>CaCO₃</sub> = 0,05 × 100 = <strong>5,0 g</strong>.",
+        "answer": "5,0 g"
+      },
+      "traps": [
+        "Không kiểm tra gốc tọa độ (0; 0) — nhiều đồ thị bắt đầu tại giá trị khác 0 (do có sẵn H<sup>+</sup> hoặc chất nền ban đầu).",
+        "Quên xét <strong>cả 2 nghiệm</strong> (nhánh lên và nhánh xuống) khi đề chỉ cho giá trị kết tủa y mà không nói CO<sub>2</sub> dư hay thiếu."
+      ],
+      "bankIds": [
+        "vdc-20-do-thi-thuc-te-01",
+        "vdc-21-do-thi-thuc-te-02",
+        "vdc-22-do-thi-thuc-te-03",
+        "vdc-23-do-thi-thuc-te-04"
+      ],
+      "essence": [
+        "Mỗi đoạn thẳng trên đồ thị hóa học tương ứng với <strong>một phương trình phản ứng chủ đạo</strong> có tỉ lệ hệ số mol không đổi; vì vậy <em>độ dốc (hệ số góc)</em> của đoạn thẳng chính là tỉ lệ mol giữa đại lượng trục tung và trục hoành.",
+        "Mỗi <strong>điểm gãy khúc</strong> trên đồ thị đánh dấu chính xác thời điểm một chất/ion vừa phản ứng hết và một phản ứng mới bắt đầu tiếp nối (VD: CO<sub>3</sub><sup>2−</sup> tạo cực đại rồi bắt đầu bị hòa tan; Cl<sup>−</sup> hết ở anode chuyển sang điện phân H<sub>2</sub>O).",
+        "Tính đối xứng (tam giác cân / hình thang cân) của đồ thị kết tủa CO<sub>2</sub> + kiềm bắt nguồn từ việc tỉ lệ mol tạo kết tủa (1 : 1) và tỉ lệ mol hòa tan kết tủa (1 : 1) hoàn toàn bằng nhau."
+      ]
+    }
+  ]
+}
