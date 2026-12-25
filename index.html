@@ -22,7 +22,7 @@
       }
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=2.220" />
+  <link rel="stylesheet" href="styles.css?v=2.230" />
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
   <!-- Header -->
@@ -68,7 +68,7 @@
           <i data-lucide="timer" class="w-4 h-4 shrink-0"></i><span>Thi thử</span>
         </button>
         <button type="button" data-tab="formulas" class="tab-btn whitespace-nowrap inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
-          <i data-lucide="sigma" class="w-4 h-4 shrink-0"></i><span>Công thức</span>
+          <i data-lucide="sigma" class="w-4 h-4 shrink-0"></i><span>Công thức &amp; PP</span>
         </button>
         <button type="button" data-tab="notebook" class="tab-btn whitespace-nowrap inline-flex items-center justify-center gap-1.5 px-2.5 sm:px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
           <i data-lucide="bookmark" class="w-4 h-4 shrink-0"></i><span class="truncate">Sổ tay</span>
@@ -764,8 +764,56 @@
       <div id="exam-result" class="hidden space-y-5"></div>
     </section>
 
-    <!-- VIEW 5: ÔN NHANH CÔNG THỨC -->
-    <section id="view-formulas" class="hidden grid md:grid-cols-2 gap-4">
+    <!-- VIEW 5: CÔNG THỨC & PHÒNG PHƯƠNG PHÁP GIẢI TOÁN -->
+    <section id="view-formulas" class="hidden space-y-4">
+      <div class="bg-white dark:bg-slate-900 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-wrap items-center justify-between gap-2.5">
+        <div id="formulas-sub-bar" class="inline-flex items-center gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200/80 dark:border-slate-700/80" role="tablist">
+          <button type="button" data-formula-sub="methods" class="formula-sub-pill active px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition inline-flex items-center gap-1.5">
+            <i data-lucide="compass" class="w-4 h-4"></i>
+            <span>Phương pháp giải toán</span>
+            <span id="mm-total-pill" class="text-[10px] px-1.5 py-0.5 rounded-full bg-blue-100 dark:bg-blue-900/60 text-blue-700 dark:text-blue-300">16 dạng</span>
+          </button>
+          <button type="button" data-formula-sub="cheatsheet" class="formula-sub-pill px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition inline-flex items-center gap-1.5">
+            <i data-lucide="sigma" class="w-4 h-4"></i>
+            <span>Bảng công thức nhanh</span>
+          </button>
+        </div>
+        <span class="text-[11px] text-slate-500 dark:text-slate-400 hidden sm:inline">Liên kết trực tiếp 1 chạm với kho 34 dạng Toán &amp; VDC</span>
+      </div>
+
+      <!-- Sub-pane A: Phòng Phương pháp giải toán -->
+      <div id="formulas-methods-pane" class="space-y-4">
+        <div class="bg-gradient-to-r from-blue-50 via-indigo-50/70 to-white dark:from-blue-950/35 dark:via-indigo-950/25 dark:to-slate-900 rounded-2xl p-4 sm:p-5 border border-blue-200/80 dark:border-blue-900/60 space-y-3">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
+            <div>
+              <h2 class="text-base sm:text-lg font-bold text-blue-950 dark:text-blue-100 flex items-center gap-2">
+                <i data-lucide="book-open-check" class="w-5 h-5 text-blue-600 dark:text-blue-400"></i>Phòng Lý thuyết &amp; Phương pháp Giải toán Hóa 12
+              </h2>
+              <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 mt-0.5">Mỗi dạng gồm: <strong>Nhận diện → Bản chất hóa học → Công thức cốt lõi → Quy trình giải → Ví dụ mẫu → Bẫy hay gặp</strong> + nút luyện ngay.</p>
+            </div>
+            <button id="btn-mm-toggle-all" type="button" class="self-start sm:self-center px-3 py-1.5 rounded-xl border border-blue-200 dark:border-blue-800 bg-white dark:bg-slate-900 text-xs font-bold text-blue-700 dark:text-blue-300 hover:bg-blue-50 dark:hover:bg-blue-950/50 transition shrink-0">
+              Mở tất cả
+            </button>
+          </div>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 pt-1">
+            <div id="mm-cat-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
+              <button type="button" data-mm-cat="all" class="mm-cat-pill active whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-semibold border transition">Tất cả (16)</button>
+              <button type="button" data-mm-cat="org" class="mm-cat-pill whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-semibold border transition">Hữu cơ (Ch.1–4)</button>
+              <button type="button" data-mm-cat="electro" class="mm-cat-pill whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-semibold border transition">Điện hóa (Ch.5)</button>
+              <button type="button" data-mm-cat="inorg" class="mm-cat-pill whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-semibold border transition">Kim loại &amp; Vô cơ (Ch.6–8)</button>
+              <button type="button" data-mm-cat="titration" class="mm-cat-pill whitespace-nowrap px-3 py-1.5 rounded-full text-xs font-semibold border transition">Chuẩn độ, Nhiệt &amp; Đồ thị</button>
+            </div>
+            <div class="relative w-full sm:w-64 shrink-0">
+              <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+              <input id="mm-search" type="search" placeholder="Tìm dạng toán (điện phân, độ tan, CO₂...)" class="w-full text-xs pl-8 pr-3 py-2 rounded-xl border border-blue-200 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            </div>
+          </div>
+        </div>
+        <div id="math-methods-list" class="space-y-3"></div>
+      </div>
+
+      <!-- Sub-pane B: Bảng công thức nhanh -->
+      <div id="formulas-cheatsheet-pane" class="hidden grid md:grid-cols-2 gap-4">
       <div class="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 space-y-3">
         <div class="flex items-center gap-2 text-blue-600 dark:text-blue-400 font-bold">
           <i data-lucide="zap" class="w-5 h-5"></i>1. Định luật Faraday &amp; Mạ điện
@@ -836,6 +884,7 @@
             <li>Một số E<sup>o</sup> hay dùng: Mg<sup>2+</sup>/Mg (−2,36 V); Al<sup>3+</sup>/Al (−1,66 V); Zn<sup>2+</sup>/Zn (−0,76 V); Fe<sup>2+</sup>/Fe (−0,44 V); Ni<sup>2+</sup>/Ni (−0,26 V); Cu<sup>2+</sup>/Cu (+0,34 V); Ag<sup>+</sup>/Ag (+0,80 V).</li>
           </ul>
         </div>
+      </div>
       </div>
     </section>
 
@@ -912,6 +961,6 @@
   <script src="exam-formatter.js?v=2.97"></script>
   <script src="strict-exam.js?v=2.100"></script>
   <script src="exam-highlighter.js?v=2.100"></script>
-  <script src="app.js?v=2.220"></script>
+  <script src="app.js?v=2.231"></script>
 </body>
 </html>

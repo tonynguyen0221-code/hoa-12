@@ -2385,6 +2385,10 @@
     let chapterExamPreset = 'standard50';
     let specialMathCat = 'all';
     let specialMathOpen = false;
+    let mathMethods = [];
+    let formulaSubTab = 'methods';
+    let mathMethodCat = 'all';
+    const expandedMathMethods = new Set(['mm-01-ester-lipid']);
 
     function renderPaginatedList(el, list, key, cardOpts = {}) {
       const limit = PAGE_LIMIT[key] || 25;
@@ -2843,6 +2847,9 @@
             <div class="text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 leading-snug line-clamp-2">${escapeHtml(b.title)}</div>
           </div>
           <div class="flex items-center gap-1.5 pt-1">
+            <button type="button" data-sm-method="${escapeHtml(b.id)}" title="Xem phương pháp giải dạng này" class="py-1.5 px-2 rounded-lg border border-blue-200 dark:border-blue-800 bg-blue-50/70 dark:bg-blue-950/40 hover:bg-blue-100 dark:hover:bg-blue-900/60 text-blue-700 dark:text-blue-300 text-[11px] font-bold transition shrink-0">
+              📖 PP
+            </button>
             <button type="button" data-sm-practice="${escapeHtml(b.id)}" class="flex-1 py-1.5 px-2.5 rounded-lg border border-amber-300 dark:border-amber-700 bg-white dark:bg-slate-900 hover:bg-amber-50 dark:hover:bg-amber-950/40 text-amber-800 dark:text-amber-300 text-[11px] font-bold transition">
               Luyện tập
             </button>
@@ -2853,6 +2860,9 @@
         </div>`;
       }).join('') || '<p class="text-xs text-slate-500 col-span-2 text-center py-4">Không tìm thấy dạng toán phù hợp.</p>';
 
+      grid.querySelectorAll('[data-sm-method]').forEach(btn => {
+        btn.addEventListener('click', () => openMathMethodForBank(btn.dataset.smMethod));
+      });
       grid.querySelectorAll('[data-sm-practice]').forEach(btn => {
         btn.addEventListener('click', () => {
           const b = banks.find(x => x.id === btn.dataset.smPractice);
@@ -2865,6 +2875,235 @@
           if (b) startSpecificBankExam(b);
         });
       });
+    }
+
+    // =========================================================================
+    // v2.23.0: PHÒNG LÝ THUYẾT & PHƯƠNG PHÁP GIẢI TOÁN (16 CHUYÊN ĐỀ)
+    // =========================================================================
+    async function loadMathMethods() {
+      try {
+        const res = await fetch('data/math-methods.json?v=2.231', { cache: 'no-cache' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        mathMethods = Array.isArray(data) ? data : (Array.isArray(data.methods) ? data.methods : []);
+        const pill = document.getElementById('mm-total-pill');
+        if (pill) pill.textContent = `${mathMethods.length} dạng`;
+        renderMathMethods();
+      } catch (e) {
+        console.warn('Không tải được math-methods.json:', e);
+      }
+    }
+
+    function switchFormulaSubTab(sub) {
+      formulaSubTab = sub;
+      document.querySelectorAll('#formulas-sub-bar [data-formula-sub]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.formulaSub === sub);
+      });
+      document.getElementById('formulas-methods-pane')?.classList.toggle('hidden', sub !== 'methods');
+      document.getElementById('formulas-cheatsheet-pane')?.classList.toggle('hidden', sub !== 'cheatsheet');
+      if (sub === 'methods') renderMathMethods();
+    }
+
+    function openMathMethodForBank(bankId) {
+      const found = mathMethods.find(m => Array.isArray(m.bankIds) && m.bankIds.includes(bankId));
+      switchTab('formulas');
+      switchFormulaSubTab('methods');
+      if (!found) {
+        toast('Đã mở Phòng Phương pháp giải toán.');
+        return;
+      }
+      mathMethodCat = 'all';
+      document.querySelectorAll('#mm-cat-pills [data-mm-cat]').forEach(x => {
+        x.classList.toggle('active', x.dataset.mmCat === 'all');
+      });
+      const searchEl = document.getElementById('mm-search');
+      if (searchEl) searchEl.value = '';
+      expandedMathMethods.add(found.id);
+      renderMathMethods();
+      setTimeout(() => {
+        const card = document.querySelector(`[data-mm-card="${found.id}"]`);
+        if (card) {
+          card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          card.classList.add('mm-highlight-pulse');
+          setTimeout(() => card.classList.remove('mm-highlight-pulse'), 1800);
+        }
+      }, 60);
+    }
+
+    function renderMathMethods() {
+      const container = document.getElementById('math-methods-list');
+      if (!container) return;
+      if (!mathMethods.length) {
+        container.innerHTML = '<div class="bg-white dark:bg-slate-900 rounded-2xl p-8 text-center text-xs sm:text-sm text-slate-500 border border-slate-200 dark:border-slate-800">Đang tải danh sách phương pháp giải toán...</div>';
+        return;
+      }
+
+      const kw = (document.getElementById('mm-search')?.value || '').trim().toLowerCase();
+      const kwNoAcc = stripAccents(kw);
+      const banks = window.DataManager?.manifest?.banks || [];
+      const bankById = new Map(banks.map(b => [b.id, b]));
+
+      const filtered = mathMethods.filter(m => {
+        if (mathMethodCat !== 'all' && m.cat !== mathMethodCat) return false;
+        if (kw) {
+          const hay = [
+            m.title, m.subtitle, m.chapterTag,
+            ...(m.recognize || []), ...(m.essence || []), ...(m.formulas || []), ...(m.steps || []), ...(m.traps || [])
+          ].join(' ').toLowerCase();
+          if (!hay.includes(kw) && !stripAccents(hay).includes(kwNoAcc)) return false;
+        }
+        return true;
+      });
+
+      const toggleAllBtn = document.getElementById('btn-mm-toggle-all');
+      if (toggleAllBtn) {
+        const allOpen = filtered.length > 0 && filtered.every(m => expandedMathMethods.has(m.id));
+        toggleAllBtn.textContent = allOpen ? 'Thu gọn tất cả' : 'Mở tất cả';
+      }
+
+      if (!filtered.length) {
+        container.innerHTML = '<div class="bg-white dark:bg-slate-900 rounded-2xl p-8 text-center text-xs sm:text-sm text-slate-500 border border-slate-200 dark:border-slate-800">Không tìm thấy chuyên đề phương pháp nào khớp từ khóa.</div>';
+        return;
+      }
+
+      container.innerHTML = filtered.map((m, idx) => {
+        const isOpen = expandedMathMethods.has(m.id) || !!kw;
+        const linkedBanks = (m.bankIds || []).map(id => bankById.get(id)).filter(Boolean);
+        const primaryBank = linkedBanks[0] || null;
+        const totalLinkedQ = linkedBanks.reduce((s, b) => s + (Number(b.count) || 0), 0);
+
+        const bodyHtml = !isOpen ? '' : `
+          <div class="px-4 sm:px-5 pb-5 pt-2 border-t border-slate-100 dark:border-slate-800 space-y-4 chem">
+            <!-- 1. Nhận diện đề -->
+            <div class="space-y-1.5">
+              <div class="text-xs font-extrabold uppercase tracking-wide text-slate-500 dark:text-slate-400 flex items-center gap-1.5">
+                <i data-lucide="scan-search" class="w-3.5 h-3.5 text-blue-600 dark:text-blue-400"></i>1. Dấu hiệu nhận diện đề
+              </div>
+              <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                ${(m.recognize || []).map(r => `<li>${r}</li>`).join('')}
+              </ul>
+            </div>
+
+            <!-- 2. Bản chất hóa học -->
+            ${Array.isArray(m.essence) && m.essence.length ? `
+            <div class="p-3.5 rounded-xl bg-violet-50/80 dark:bg-violet-950/30 border border-violet-200/80 dark:border-violet-800/60 space-y-1.5">
+              <div class="text-xs font-extrabold uppercase tracking-wide text-violet-800 dark:text-violet-300 flex items-center gap-1.5">
+                <i data-lucide="atom" class="w-3.5 h-3.5"></i>2. Bản chất hóa học (Hiểu gốc để nhớ lâu)
+              </div>
+              <ul class="list-disc pl-5 space-y-1.5 text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+                ${m.essence.map(e => `<li>${e}</li>`).join('')}
+              </ul>
+            </div>` : ''}
+
+            <!-- 3. Công thức cốt lõi -->
+            <div class="p-3.5 rounded-xl bg-blue-50/80 dark:bg-blue-950/30 border border-blue-200/80 dark:border-blue-800/60 space-y-1.5">
+              <div class="text-xs font-extrabold uppercase tracking-wide text-blue-800 dark:text-blue-300 flex items-center gap-1.5">
+                <i data-lucide="sigma" class="w-3.5 h-3.5"></i>3. Kiến thức &amp; Công thức cốt lõi
+              </div>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-slate-800 dark:text-slate-200 leading-relaxed">
+                ${(m.formulas || []).map(f => `<li class="pl-2 border-l-2 border-blue-400/70">${f}</li>`).join('')}
+              </ul>
+            </div>
+
+            <!-- 3. Quy trình giải -->
+            <div class="space-y-1.5">
+              <div class="text-xs font-extrabold uppercase tracking-wide text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5">
+                <i data-lucide="list-ordered" class="w-3.5 h-3.5"></i>4. Quy trình giải nhanh
+              </div>
+              <ol class="list-decimal pl-5 space-y-1 text-xs sm:text-sm text-slate-700 dark:text-slate-300">
+                ${(m.steps || []).map(s => `<li>${s}</li>`).join('')}
+              </ol>
+            </div>
+
+            <!-- 4. Ví dụ mẫu -->
+            ${m.example ? `
+            <div class="p-3.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/25 border border-emerald-200/80 dark:border-emerald-800/60 space-y-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="text-xs font-extrabold uppercase tracking-wide text-emerald-800 dark:text-emerald-300 flex items-center gap-1.5">
+                  <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>5. Ví dụ mẫu chuẩn THPT
+                </div>
+                <span class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-600 text-white">Đáp số: ${m.example.answer}</span>
+              </div>
+              <p class="text-xs sm:text-sm font-medium text-slate-800 dark:text-slate-100 leading-relaxed">${m.example.problem}</p>
+              <div class="text-xs sm:text-sm text-slate-700 dark:text-slate-300 bg-white/80 dark:bg-slate-900/70 p-2.5 rounded-lg border border-emerald-200/60 dark:border-emerald-800/50 leading-relaxed">
+                <strong class="text-emerald-700 dark:text-emerald-400">Lời giải:</strong> ${m.example.solution}
+              </div>
+            </div>` : ''}
+
+            <!-- 6. Bẫy hay mất điểm -->
+            <div class="p-3.5 rounded-xl bg-rose-50/80 dark:bg-rose-950/25 border border-rose-200/80 dark:border-rose-800/60 space-y-1.5">
+              <div class="text-xs font-extrabold uppercase tracking-wide text-rose-700 dark:text-rose-300 flex items-center gap-1.5">
+                <i data-lucide="alert-triangle" class="w-3.5 h-3.5"></i>5. Bẫy hay mất điểm
+              </div>
+              <ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-rose-900/90 dark:text-rose-200/90">
+                ${(m.traps || []).map(t => `<li>${t}</li>`).join('')}
+              </ul>
+            </div>
+
+            <!-- 6. Liên kết 1 chạm tới kho bài tập -->
+            ${linkedBanks.length ? `
+            <div class="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-2">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-wide text-slate-500 dark:text-slate-400">Thực hành ngay (${linkedBanks.length} bộ đề • ${totalLinkedQ} câu)</span>
+                ${primaryBank ? `
+                <div class="flex items-center gap-1.5">
+                  <button type="button" data-mm-practice="${escapeHtml(primaryBank.id)}" class="px-3 py-1.5 rounded-lg border border-blue-300 dark:border-blue-700 bg-blue-50 dark:bg-blue-950/40 hover:bg-blue-100 dark:hover:bg-blue-900/60 text-blue-700 dark:text-blue-300 text-xs font-bold transition">
+                    Luyện dạng này
+                  </button>
+                  <button type="button" data-mm-exam="${escapeHtml(primaryBank.id)}" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">
+                    Thi thử ngay
+                  </button>
+                </div>` : ''}
+              </div>
+              ${linkedBanks.length > 1 ? `
+              <div class="flex flex-wrap gap-1.5">
+                ${linkedBanks.map(b => `<button type="button" data-mm-practice="${escapeHtml(b.id)}" class="text-[11px] font-semibold px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-blue-50 dark:hover:bg-blue-950/50 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700 transition truncate max-w-full">${escapeHtml(b.title)} (${b.count})</button>`).join('')}
+              </div>` : ''}
+            </div>` : ''}
+          </div>`;
+
+        return `<article data-mm-card="${escapeHtml(m.id)}" class="mm-card bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+          <button type="button" data-mm-toggle="${escapeHtml(m.id)}" aria-expanded="${isOpen ? 'true' : 'false'}" class="w-full p-4 sm:p-5 text-left flex items-start justify-between gap-3 hover:bg-slate-50/70 dark:hover:bg-slate-800/40 transition">
+            <div class="min-w-0 space-y-1">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="text-[10px] font-extrabold uppercase tracking-wide px-2 py-0.5 rounded-full bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-300">${escapeHtml(m.chapterTag)}</span>
+                ${totalLinkedQ > 0 ? `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${totalLinkedQ} câu luyện</span>` : ''}
+              </div>
+              <h3 class="font-bold text-sm sm:text-base text-slate-900 dark:text-white leading-snug">${escapeHtml(m.title)}</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400 leading-snug">${escapeHtml(m.subtitle)}</p>
+            </div>
+            <span class="p-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 shrink-0 mt-0.5">
+              <i data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}"></i>
+            </span>
+          </button>
+          ${bodyHtml}
+        </article>`;
+      }).join('');
+
+      container.querySelectorAll('[data-mm-toggle]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.mmToggle;
+          if (expandedMathMethods.has(id)) expandedMathMethods.delete(id);
+          else expandedMathMethods.add(id);
+          renderMathMethods();
+        });
+      });
+      container.querySelectorAll('[data-mm-practice]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const b = bankById.get(btn.dataset.mmPractice);
+          if (b) openBankInPractice(b);
+        });
+      });
+      container.querySelectorAll('[data-mm-exam]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const b = bankById.get(btn.dataset.mmExam);
+          if (b) {
+            switchTab('exam');
+            startSpecificBankExam(b);
+          }
+        });
+      });
+      if (window.lucide) lucide.createIcons({ nodes: [container] });
     }
 
     function renderBankLibrary() {
@@ -3329,9 +3568,30 @@
       });
       document.getElementById('special-math-search')?.addEventListener('input', renderSpecialMathDrawer);
 
+      // v2.23.0: Phòng Phương pháp giải toán listeners
+      document.querySelectorAll('#formulas-sub-bar [data-formula-sub]').forEach(btn => {
+        btn.addEventListener('click', () => switchFormulaSubTab(btn.dataset.formulaSub));
+      });
+      document.querySelectorAll('#mm-cat-pills [data-mm-cat]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          mathMethodCat = btn.dataset.mmCat;
+          document.querySelectorAll('#mm-cat-pills [data-mm-cat]').forEach(x => x.classList.toggle('active', x === btn));
+          renderMathMethods();
+        });
+      });
+      document.getElementById('mm-search')?.addEventListener('input', renderMathMethods);
+      document.getElementById('btn-mm-toggle-all')?.addEventListener('click', () => {
+        const visible = mathMethods.filter(m => mathMethodCat === 'all' || m.cat === mathMethodCat);
+        const allOpen = visible.length > 0 && visible.every(m => expandedMathMethods.has(m.id));
+        if (allOpen) visible.forEach(m => expandedMathMethods.delete(m.id));
+        else visible.forEach(m => expandedMathMethods.add(m.id));
+        renderMathMethods();
+      });
+
       updateTinhHoaPoolBadge();
       renderChapterExamGrid();
       renderSpecialMathDrawer();
+      loadMathMethods();
       renderBankLibrary();
       renderChapters();
       if (window.Hoa12Highlighter) {
