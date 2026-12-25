@@ -1,7 +1,7 @@
 {
-  "version": "2.21.0",
+  "version": "2.21.1",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 5249,
+  "totalQuestions": 5351,
   "totalImages": 1012,
   "banks": [
     {
@@ -4471,8 +4471,55 @@
       ],
       "path": "data/de-moon26-05.json",
       "sizeKB": 29.2
+    },
+    {
+      "id": "toan-c5-pin-dien-kim-loai-muoi",
+      "title": "Chuyên Toán Ch.5 (P1): Sức điện động, Thế điện cực & Kim loại + Muối (72 câu)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 72,
+      "byType": {
+        "mcq": 53,
+        "sa": 19
+      },
+      "byLevel": {
+        "Cơ bản": 44,
+        "Vận dụng": 26,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 5: Pin điện và điện phân"
+      ],
+      "path": "data/toan-c5-pin-dien-kim-loai-muoi.json",
+      "sizeKB": 60.3
+    },
+    {
+      "id": "toan-c5-dien-phan-1chat-hon-hop",
+      "title": "Chuyên Toán Ch.5 (P2): Điện phân 1 chất & Hỗn hợp 2 chất (30 câu)",
+      "group": "Chuyên đề Điện hóa",
+      "count": 30,
+      "byType": {
+        "mcq": 14,
+        "sa": 15,
+        "tf": 1
+      },
+      "byLevel": {
+        "Cơ bản": 14,
+        "Vận dụng": 14,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 5: Pin điện và điện phân"
+      ],
+      "path": "data/toan-c5-dien-phan-1chat-hon-hop.json",
+      "sizeKB": 28.8
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 153
+  "totalBanks": 155
 }

@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "c5d1-01",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Nếu thế khử chuẩn của điện cực dương là 0,80 V và thế khử chuẩn của điện cực âm là –0,76 V thì sức điện động chuẩn của pin Galvani tạo từ hai điện cực trên là bao nhiêu?",
+    "options": [
+      "1,56 V.",
+      "–1,56 V.",
+      "0,04 V.",
+      "–0,04 V."
+    ],
+    "answer": 0,
+    "solution": "E°<sub>pin</sub> = E°<sub>cathode (+)</sub> – E°<sub>anode (–)</sub> = 0,80 – (–0,76) = <b>1,56 V</b>."
+  },
+  {
+    "id": "c5d1-02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Lắp ráp pin điện hóa Fe – Sn ở điều kiện chuẩn. Cho biết các giá trị thế điện cực chuẩn: E°(Fe²⁺/Fe) = –0,44 V và E°(Sn²⁺/Sn) = –0,137 V. Sức điện động chuẩn của pin điện hóa trên là",
+    "options": [
+      "–0,577 V.",
+      "0,303 V.",
+      "0,577 V.",
+      "–0,303 V."
+    ],
+    "answer": 1,
+    "solution": "Vì E°(Fe²⁺/Fe) < E°(Sn²⁺/Sn) nên Fe là anode, Sn là cathode.<br>E°<sub>pin</sub> = E°(Sn²⁺/Sn) – E°(Fe²⁺/Fe) = (–0,137) – (–0,44) = <b>0,303 V</b>."
+  },
+  {
+    "id": "c5d1-03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho E°(Ag⁺/Ag) = +0,80 V; E°(Sn²⁺/Sn) = –0,14 V. Suất điện động chuẩn của pin điện hóa Sn – Ag là",
+    "options": [
+      "0,66 V.",
+      "0,79 V.",
+      "0,94 V.",
+      "1,09 V."
+    ],
+    "answer": 2,
+    "solution": "E°<sub>pin</sub> = E°(Ag⁺/Ag) – E°(Sn²⁺/Sn) = (+0,80) – (–0,14) = <b>0,94 V</b>."
+  },
+  {
+    "id": "c5d1-04",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho pin điện hóa tạo bởi hai cặp oxi hóa – khử ở điều kiện chuẩn: Pb²⁺/Pb và Zn²⁺/Zn với thế điện cực chuẩn tương ứng là –0,126 V và –0,762 V. Sức điện động chuẩn của pin bằng bao nhiêu volt (V)?",
+    "answer": "0,636",
+    "unit": "V",
+    "solution": "Vì E°(Zn²⁺/Zn) < E°(Pb²⁺/Pb) nên Zn là anode (Zn → Zn²⁺ + 2e), Pb là cathode (Pb²⁺ + 2e → Pb).<br>Phản ứng trong pin: Zn + Pb²⁺ → Zn²⁺ + Pb.<br>E°<sub>pin</sub> = E°(Pb²⁺/Pb) – E°(Zn²⁺/Zn) = (–0,126) – (–0,762) = <b>0,636 V</b>."
+  },
+  {
+    "id": "c5d1-05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Phản ứng hóa học xảy ra trong pin điện hóa: 2Cr + 3Cu²⁺ → 2Cr³⁺ + 3Cu. Biết E°(Cu²⁺/Cu) = +0,34 V và E°(Cr³⁺/Cr) = –0,74 V. Sức điện động chuẩn E° của pin điện hóa là",
+    "options": [
+      "0,40 V.",
+      "1,08 V.",
+      "1,25 V.",
+      "2,50 V."
+    ],
+    "answer": 1,
+    "solution": "Anode là Cr, cathode là Cu.<br>E°<sub>pin</sub> = E°(Cu²⁺/Cu) – E°(Cr³⁺/Cr) = (+0,34) – (–0,74) = <b>1,08 V</b>."
+  },
+  {
+    "id": "c5d1-06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Phản ứng hóa học xảy ra trong pin điện hóa: 2Au³⁺ + 3Ni → 2Au + 3Ni²⁺. Biết E°(Au³⁺/Au) = +1,50 V và E°(Ni²⁺/Ni) = –0,26 V. Sức điện động chuẩn E° của pin điện hóa là",
+    "options": [
+      "3,75 V.",
+      "2,25 V.",
+      "1,76 V.",
+      "1,25 V."
+    ],
+    "answer": 2,
+    "solution": "Anode là Ni, cathode là Au.<br>E°<sub>pin</sub> = E°(Au³⁺/Au) – E°(Ni²⁺/Ni) = (+1,50) – (–0,26) = <b>1,76 V</b>."
+  },
+  {
+    "id": "c5d1-07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Phản ứng hóa học xảy ra trong pin điện hóa: 2Cr + 3Ni²⁺ → 2Cr³⁺ + 3Ni. Biết E°(Cr³⁺/Cr) = –0,74 V và E°(Ni²⁺/Ni) = –0,26 V. Sức điện động chuẩn E° của pin điện hóa là",
+    "options": [
+      "1,00 V.",
+      "0,48 V.",
+      "0,78 V.",
+      "0,96 V."
+    ],
+    "answer": 1,
+    "solution": "Anode là Cr, cathode là Ni.<br>E°<sub>pin</sub> = E°(Ni²⁺/Ni) – E°(Cr³⁺/Cr) = (–0,26) – (–0,74) = <b>0,48 V</b>."
+  },
+  {
+    "id": "c5d1-08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Suất điện động chuẩn của pin điện hóa được tạo thành từ cặp oxi hóa – khử Au³⁺/Au và Sn²⁺/Sn (biết E°(Au³⁺/Au) = +1,50 V; E°(Sn²⁺/Sn) = –0,14 V) là",
+    "options": [
+      "1,24 V.",
+      "1,46 V.",
+      "1,64 V.",
+      "0,98 V."
+    ],
+    "answer": 2,
+    "solution": "E°<sub>pin</sub> = E°(Au³⁺/Au) – E°(Sn²⁺/Sn) = (+1,50) – (–0,14) = <b>1,64 V</b>."
+  },
+  {
+    "id": "c5d1-09",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Lắp ráp pin điện hóa Sn – Cu ở điều kiện chuẩn. Cho biết các giá trị thế điện cực chuẩn: E°(Sn²⁺/Sn) = –0,137 V và E°(Cu²⁺/Cu) = +0,340 V. Sức điện động chuẩn của pin điện hóa trên là bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0,48",
+    "unit": "V",
+    "solution": "E°<sub>pin</sub> = E°(Cu²⁺/Cu) – E°(Sn²⁺/Sn) = (+0,340) – (–0,137) = 0,477 V ≈ <b>0,48 V</b>."
+  },
+  {
+    "id": "c5d1-10",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho pin điện hóa Fe – Cu. Biết E°(Fe²⁺/Fe) = –0,44 V và E°(Cu²⁺/Cu) = +0,34 V. Sức điện động chuẩn của pin điện hóa Fe – Cu là",
+    "options": [
+      "1,66 V.",
+      "0,10 V.",
+      "0,78 V.",
+      "0,92 V."
+    ],
+    "answer": 2,
+    "solution": "E°<sub>pin</sub> = E°(Cu²⁺/Cu) – E°(Fe²⁺/Fe) = (+0,34) – (–0,44) = <b>0,78 V</b>."
+  },
+  {
+    "id": "c5d1-11",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho pin điện hóa Al – Pb. Biết E°(Al³⁺/Al) = –1,66 V và E°(Pb²⁺/Pb) = –0,13 V. Sức điện động chuẩn của pin điện hóa Al – Pb là",
+    "options": [
+      "1,79 V.",
+      "–1,79 V.",
+      "–1,53 V.",
+      "1,53 V."
+    ],
+    "answer": 3,
+    "solution": "E°<sub>pin</sub> = E°(Pb²⁺/Pb) – E°(Al³⁺/Al) = (–0,13) – (–1,66) = <b>1,53 V</b>."
+  },
+  {
+    "id": "c5d1-12",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho pin điện hóa Al – Cu. Biết E°(Al³⁺/Al) = –1,66 V và E°(Cu²⁺/Cu) = +0,34 V. Sức điện động chuẩn của pin điện hóa Al – Cu bằng bao nhiêu volt (V)?",
+    "answer": "2",
+    "unit": "V",
+    "solution": "E°<sub>pin</sub> = E°(Cu²⁺/Cu) – E°(Al³⁺/Al) = (+0,34) – (–1,66) = <b>2,0 V</b>."
+  },
+  {
+    "id": "c5d1-13",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Một pin Galvani được lắp ghép từ hai điện cực tạo bởi hai cặp oxi hóa – khử là Pb²⁺/Pb (E° = –0,126 V) và Fe³⁺/Fe²⁺ (E° = +0,771 V). Sức điện động chuẩn của pin Galvani trên là bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0,90",
+    "unit": "V",
+    "solution": "E°<sub>pin</sub> = E°(Fe³⁺/Fe²⁺) – E°(Pb²⁺/Pb) = (+0,771) – (–0,126) = 0,897 V ≈ <b>0,90 V</b>."
+  },
+  {
+    "id": "c5d1-14",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Lắp ráp pin điện hóa Ni – Pb ở điều kiện chuẩn. Cho biết các giá trị thế điện cực chuẩn: E°(Ni²⁺/Ni) = –0,257 V và E°(Pb²⁺/Pb) = –0,126 V. Sức điện động chuẩn của pin điện hóa trên là bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0,13",
+    "unit": "V",
+    "solution": "E°<sub>pin</sub> = E°(Pb²⁺/Pb) – E°(Ni²⁺/Ni) = (–0,126) – (–0,257) = 0,131 V ≈ <b>0,13 V</b>."
+  },
+  {
+    "id": "c5d1-15",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Thiết lập pin điện hóa ở điều kiện chuẩn gồm hai điện cực tạo bởi các cặp oxi hóa – khử Ni²⁺/Ni (E° = –0,257 V) và Cd²⁺/Cd (E° = –0,403 V). Sức điện động chuẩn của pin điện hóa trên là",
+    "options": [
+      "+0,146 V.",
+      "0,000 V.",
+      "–0,146 V.",
+      "+0,660 V."
+    ],
+    "answer": 0,
+    "solution": "E°<sub>pin</sub> = E°(Ni²⁺/Ni) – E°(Cd²⁺/Cd) = (–0,257) – (–0,403) = <b>+0,146 V</b>."
+  },
+  {
+    "id": "c5d1-16",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Một pin điện hóa được thiết lập từ hai điện cực tạo bởi hai cặp oxi hóa – khử là M²⁺/M và Ag⁺/Ag. Biết thế điện cực chuẩn (V) của các cặp Fe²⁺/Fe, Ni²⁺/Ni, Sn²⁺/Sn, Cu²⁺/Cu, Ag⁺/Ag lần lượt là –0,44; –0,257; –0,137; +0,340; +0,799. Nếu M là một trong các kim loại Fe, Ni, Sn, Cu thì sức điện động chuẩn lớn nhất của pin bằng bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "1,24",
+    "unit": "V",
+    "solution": "Sức điện động chuẩn của pin M – Ag lớn nhất khi E°(M²⁺/M) nhỏ nhất ⇒ M là Fe (–0,44 V).<br>E°<sub>pin(Fe–Ag)</sub> = (+0,799) – (–0,44) = 1,239 V ≈ <b>1,24 V</b>."
+  },
+  {
+    "id": "c5d1-17",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho các cặp oxi hóa – khử và thế điện cực chuẩn tương ứng: Cu²⁺/Cu (+0,34 V); Zn²⁺/Zn (–0,762 V); Fe²⁺/Fe (–0,44 V); Ag⁺/Ag (+0,799 V). Trong các pin sau, pin có sức điện động chuẩn lớn nhất là",
+    "options": [
+      "Pin Zn – Cu.",
+      "Pin Fe – Cu.",
+      "Pin Cu – Ag.",
+      "Pin Fe – Ag."
+    ],
+    "answer": 3,
+    "solution": "Tính E° của từng pin:<br>• Pin Zn – Cu: 0,34 – (–0,762) = 1,102 V.<br>• Pin Fe – Cu: 0,34 – (–0,44) = 0,780 V.<br>• Pin Cu – Ag: 0,799 – 0,34 = 0,459 V.<br>• Pin Fe – Ag: 0,799 – (–0,44) = <b>1,239 V</b> (lớn nhất)."
+  },
+  {
+    "id": "c5d1-18",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho các thế điện cực chuẩn: E°(Al³⁺/Al) = –1,66 V; E°(Zn²⁺/Zn) = –0,76 V; E°(Pb²⁺/Pb) = –0,13 V và E°(Cu²⁺/Cu) = +0,34 V. Trong các pin sau đây, pin nào có suất điện động chuẩn lớn nhất?",
+    "options": [
+      "Pin Zn – Cu.",
+      "Pin Zn – Pb.",
+      "Pin Al – Zn.",
+      "Pin Pb – Cu."
+    ],
+    "answer": 0,
+    "solution": "Tính E° của 4 pin:<br>• Pin Zn – Cu: (+0,34) – (–0,76) = <b>1,10 V</b> (lớn nhất).<br>• Pin Zn – Pb: (–0,13) – (–0,76) = 0,63 V.<br>• Pin Al – Zn: (–0,76) – (–1,66) = 0,90 V.<br>• Pin Pb – Cu: (+0,34) – (–0,13) = 0,47 V."
+  },
+  {
+    "id": "c5d1-19",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho thế điện cực chuẩn của các cặp oxi hóa – khử Ag⁺/Ag, Cu²⁺/Cu, Pb²⁺/Pb, Zn²⁺/Zn có giá trị lần lượt là +0,80 V; +0,34 V; –0,13 V; –0,76 V. Trong các pin sau, pin nào có suất điện động chuẩn lớn nhất?",
+    "options": [
+      "Pin Pb – Cu.",
+      "Pin Zn – Cu.",
+      "Pin Zn – Ag.",
+      "Pin Pb – Ag."
+    ],
+    "answer": 2,
+    "solution": "Pin có sức điện động chuẩn lớn nhất gồm cặp có E° nhỏ nhất (Zn²⁺/Zn) và lớn nhất (Ag⁺/Ag):<br>E°<sub>pin(Zn–Ag)</sub> = (+0,80) – (–0,76) = <b>1,56 V</b>."
+  },
+  {
+    "id": "c5d1-20",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho biết: E°(Mg²⁺/Mg) = –2,37 V; E°(Zn²⁺/Zn) = –0,76 V; E°(Pb²⁺/Pb) = –0,13 V và E°(Cu²⁺/Cu) = +0,34 V. Pin điện hóa có suất điện động chuẩn bằng 1,61 V được cấu tạo bởi hai cặp oxi hóa – khử",
+    "options": [
+      "Zn²⁺/Zn và Pb²⁺/Pb.",
+      "Zn²⁺/Zn và Cu²⁺/Cu.",
+      "Pb²⁺/Pb và Cu²⁺/Cu.",
+      "Mg²⁺/Mg và Zn²⁺/Zn."
+    ],
+    "answer": 3,
+    "solution": "Tính E° từng pin:<br>• Zn – Pb: 0,63 V; Zn – Cu: 1,10 V; Pb – Cu: 0,47 V.<br>• Mg – Zn: (–0,76) – (–2,37) = <b>1,61 V</b>."
+  },
+  {
+    "id": "c5d1-21",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho E°<sub>pin(Zn–Cu)</sub> = 1,10 V; E°(Zn²⁺/Zn) = –0,76 V và E°(Ag⁺/Ag) = +0,80 V. Suất điện động chuẩn của pin điện hóa Cu – Ag là",
+    "options": [
+      "0,46 V.",
+      "0,56 V.",
+      "1,14 V.",
+      "0,34 V."
+    ],
+    "answer": 0,
+    "solution": "Từ E°<sub>pin(Zn–Cu)</sub> = E°(Cu²⁺/Cu) – E°(Zn²⁺/Zn) ⇒ E°(Cu²⁺/Cu) = 1,10 + (–0,76) = +0,34 V.<br>E°<sub>pin(Cu–Ag)</sub> = E°(Ag⁺/Ag) – E°(Cu²⁺/Cu) = 0,80 – 0,34 = <b>0,46 V</b>."
+  },
+  {
+    "id": "c5d1-22",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Ở trạng thái chuẩn, pin Ni – Sn có sức điện động 0,12 V, pin Zn – Cu có sức điện động 1,102 V, pin Sn – Cu có sức điện động 0,597 V. Sức điện động chuẩn của pin Zn – Ni bằng bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0,39",
+    "unit": "V",
+    "solution": "Ta có:<br>(1) E°(Sn²⁺/Sn) – E°(Ni²⁺/Ni) = 0,12 V<br>(2) E°(Cu²⁺/Cu) – E°(Sn²⁺/Sn) = 0,597 V<br>(3) E°(Cu²⁺/Cu) – E°(Zn²⁺/Zn) = 1,102 V<br>Lấy (3) – (2) – (1) ta được:<br>E°<sub>pin(Zn–Ni)</sub> = E°(Ni²⁺/Ni) – E°(Zn²⁺/Zn) = 1,102 – 0,597 – 0,12 = 0,385 V ≈ <b>0,39 V</b>."
+  },
+  {
+    "id": "c5d1-23",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Cho pin điện hóa Pb – Cu có sức điện động chuẩn E°<sub>pin(Pb–Cu)</sub> = 0,47 V, pin Zn – Cu có sức điện động chuẩn E°<sub>pin(Zn–Cu)</sub> = 1,10 V. Sức điện động chuẩn của pin Zn – Pb bằng bao nhiêu volt (V)?",
+    "answer": "0,63",
+    "unit": "V",
+    "solution": "Ta có:<br>(1) E°(Cu²⁺/Cu) – E°(Zn²⁺/Zn) = 1,10 V<br>(2) E°(Cu²⁺/Cu) – E°(Pb²⁺/Pb) = 0,47 V<br>Lấy (1) – (2): E°<sub>pin(Zn–Pb)</sub> = E°(Pb²⁺/Pb) – E°(Zn²⁺/Zn) = 1,10 – 0,47 = <b>0,63 V</b>."
+  },
+  {
+    "id": "c5d1-24",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 1: Xác định sức điện động chuẩn của pin điện hóa",
+    "stem": "Pin X – Y có sức điện động chuẩn là 1,10 V với hai cặp oxi hóa – khử là X²⁺/X và Y²⁺/Y. Pin Y – Z có sức điện động chuẩn là 0,82 V với hai cặp oxi hóa – khử là Y²⁺/Y và Z²⁺/Z. Pin X – Z (với hai cặp oxi hóa – khử là X²⁺/X và Z²⁺/Z) có sức điện động chuẩn là bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "1,92",
+    "unit": "V",
+    "solution": "Ta có:<br>(1) E°(Y²⁺/Y) – E°(X²⁺/X) = 1,10 V<br>(2) E°(Z²⁺/Z) – E°(Y²⁺/Y) = 0,82 V<br>Cộng (1) và (2): E°<sub>pin(X–Z)</sub> = E°(Z²⁺/Z) – E°(X²⁺/X) = 1,10 + 0,82 = <b>1,92 V</b>."
+  },
+  {
+    "id": "c5d2-01",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Sức điện động chuẩn của một pin Galvani (được lắp ghép từ hai điện cực tạo bởi hai cặp oxi hóa – khử là 2H⁺/H₂ và Ag⁺/Ag) đo được bằng vôn kế có điện trở vô cùng lớn là 0,771 V. Từ kết quả trên, xác định được thế điện cực chuẩn của cặp Ag⁺/Ag là bao nhiêu volt (V)?",
+    "answer": "0,771",
+    "unit": "V",
+    "solution": "Với điện cực hydrogen chuẩn E°(2H⁺/H₂) = 0,000 V:<br>E°<sub>pin(H₂–Ag)</sub> = E°(Ag⁺/Ag) – E°(2H⁺/H₂) ⇒ E°(Ag⁺/Ag) = 0,771 + 0 = <b>+0,771 V</b>."
+  },
+  {
+    "id": "c5d2-02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Sức điện động chuẩn của pin điện hóa H₂ – Cu (gồm hai điện cực ứng với hai cặp oxi hóa – khử là 2H⁺/H₂ và Cu²⁺/Cu) đo được bằng vôn kế có điện trở vô cùng lớn là 0,340 V. Từ đó, xác định được thế điện cực chuẩn của cặp Cu²⁺/Cu là",
+    "options": [
+      "–0,340 V.",
+      "0,000 V.",
+      "0,680 V.",
+      "+0,340 V."
+    ],
+    "answer": 3,
+    "solution": "E°(Cu²⁺/Cu) = E°<sub>pin(H₂–Cu)</sub> + E°(2H⁺/H₂) = 0,340 + 0 = <b>+0,340 V</b>."
+  },
+  {
+    "id": "c5d2-03",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Biết sức điện động chuẩn của pin Zn – Cu là E°<sub>pin(Zn–Cu)</sub> = 1,10 V và thế điện cực chuẩn E°(Cu²⁺/Cu) = +0,34 V. Thế điện cực chuẩn của cặp oxi hóa – khử Zn²⁺/Zn bằng bao nhiêu volt (V)?",
+    "answer": "-0,76",
+    "unit": "V",
+    "solution": "E°(Zn²⁺/Zn) = E°(Cu²⁺/Cu) – E°<sub>pin(Zn–Cu)</sub> = 0,34 – 1,10 = <b>–0,76 V</b>."
+  },
+  {
+    "id": "c5d2-04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Biết E°<sub>pin(Ni–Ag)</sub> = 1,06 V và E°(Ni²⁺/Ni) = –0,26 V. Thế điện cực chuẩn của cặp oxi hóa – khử Ag⁺/Ag là",
+    "options": [
+      "0,80 V.",
+      "1,32 V.",
+      "0,76 V.",
+      "0,85 V."
+    ],
+    "answer": 0,
+    "solution": "E°(Ag⁺/Ag) = E°(Ni²⁺/Ni) + E°<sub>pin(Ni–Ag)</sub> = –0,26 + 1,06 = <b>+0,80 V</b>."
+  },
+  {
+    "id": "c5d2-05",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Suất điện động chuẩn của pin điện hóa Cr – Ni là +0,48 V. Biết thế điện cực chuẩn E°(Ni²⁺/Ni) = –0,26 V. Thế điện cực chuẩn của cặp oxi hóa – khử Cr³⁺/Cr bằng bao nhiêu volt (V)?",
+    "answer": "-0,74",
+    "unit": "V",
+    "solution": "E°(Cr³⁺/Cr) = E°(Ni²⁺/Ni) – E°<sub>pin(Cr–Ni)</sub> = –0,26 – 0,48 = <b>–0,74 V</b>."
+  },
+  {
+    "id": "c5d2-06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Cho E°<sub>pin(Ni–Cu)</sub> = 0,59 V và E°(Cu²⁺/Cu) = +0,34 V. Thế điện cực chuẩn của cặp oxi hóa – khử Ni²⁺/Ni là",
+    "options": [
+      "0,34 V.",
+      "0,35 V.",
+      "–0,34 V.",
+      "–0,25 V."
+    ],
+    "answer": 3,
+    "solution": "E°(Ni²⁺/Ni) = E°(Cu²⁺/Cu) – E°<sub>pin(Ni–Cu)</sub> = 0,34 – 0,59 = <b>–0,25 V</b>."
+  },
+  {
+    "id": "c5d2-07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Cho pin điện hóa Mn – Cd có E°<sub>pin(Mn–Cd)</sub> = 0,79 V và E°(Cd²⁺/Cd) = –0,40 V. Thế điện cực chuẩn của cặp oxi hóa – khử Mn²⁺/Mn có giá trị là",
+    "options": [
+      "0,39 V.",
+      "–1,19 V.",
+      "+1,19 V.",
+      "–0,39 V."
+    ],
+    "answer": 1,
+    "solution": "E°(Mn²⁺/Mn) = E°(Cd²⁺/Cd) – E°<sub>pin(Mn–Cd)</sub> = –0,40 – 0,79 = <b>–1,19 V</b>."
+  },
+  {
+    "id": "c5d2-08",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Cho E°<sub>pin(Mg–Ag)</sub> = 3,17 V và E°(Mg²⁺/Mg) = –2,37 V. Thế điện cực chuẩn của cặp oxi hóa – khử Ag⁺/Ag bằng bao nhiêu volt (V)?",
+    "answer": "0,8",
+    "unit": "V",
+    "solution": "E°(Ag⁺/Ag) = E°(Mg²⁺/Mg) + E°<sub>pin(Mg–Ag)</sub> = –2,37 + 3,17 = <b>+0,80 V</b>."
+  },
+  {
+    "id": "c5d2-09",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Thiết lập một pin điện hóa gồm hai điện cực tạo bởi hai cặp oxi hóa – khử là Sn²⁺/Sn và Ag⁺/Ag (E° = +0,799 V). Sức điện động chuẩn của pin điện hóa là 0,936 V. Giá trị thế điện cực chuẩn của cặp Sn²⁺/Sn là bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "-0,14",
+    "unit": "V",
+    "solution": "E°(Sn²⁺/Sn) = E°(Ag⁺/Ag) – E°<sub>pin(Sn–Ag)</sub> = 0,799 – 0,936 = –0,137 V ≈ <b>–0,14 V</b>."
+  },
+  {
+    "id": "c5d2-10",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 2: Bài tập tính thế điện cực chuẩn",
+    "stem": "Cho suất điện động chuẩn của các pin điện hóa: Zn – Cu là 1,10 V; Cu – Ag là 0,46 V. Biết thế điện cực chuẩn E°(Ag⁺/Ag) = +0,80 V. Thế điện cực chuẩn E°(Zn²⁺/Zn) và E°(Cu²⁺/Cu) có giá trị lần lượt là",
+    "options": [
+      "+1,56 V và +0,64 V.",
+      "–1,46 V và –0,34 V.",
+      "–0,76 V và +0,34 V.",
+      "–1,56 V và +0,64 V."
+    ],
+    "answer": 2,
+    "solution": "• E°(Cu²⁺/Cu) = E°(Ag⁺/Ag) – E°<sub>pin(Cu–Ag)</sub> = 0,80 – 0,46 = <b>+0,34 V</b>.<br>• E°(Zn²⁺/Zn) = E°(Cu²⁺/Cu) – E°<sub>pin(Zn–Cu)</sub> = 0,34 – 1,10 = <b>–0,76 V</b>."
+  },
+  {
+    "id": "c5d3-01",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 0,384 gam kim loại R (hóa trị II) tác dụng hết với dung dịch AgNO₃ dư, thu được 1,296 gam Ag. Kim loại R là",
+    "options": [
+      "Zn.",
+      "Cu.",
+      "Mg.",
+      "Fe."
+    ],
+    "answer": 1,
+    "solution": "n<sub>Ag</sub> = 1,296 / 108 = 0,012 mol.<br>R + 2Ag⁺ → R²⁺ + 2Ag ⇒ n<sub>R</sub> = 0,012 / 2 = 0,006 mol.<br>M<sub>R</sub> = 0,384 / 0,006 = <b>64 (Cu)</b>."
+  },
+  {
+    "id": "c5d3-02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho m gam bột Zn tác dụng hoàn toàn với dung dịch CuSO₄ dư, thu được 9,6 gam Cu. Giá trị của m là",
+    "options": [
+      "6,50.",
+      "3,25.",
+      "9,75.",
+      "13,00."
+    ],
+    "answer": 2,
+    "solution": "Zn + Cu²⁺ → Zn²⁺ + Cu.<br>n<sub>Zn</sub> = n<sub>Cu</sub> = 9,6 / 64 = 0,15 mol ⇒ m = 0,15 × 65 = <b>9,75 gam</b>."
+  },
+  {
+    "id": "c5d3-03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 6 gam Fe vào 100 mL dung dịch CuSO₄ 1 M. Sau khi phản ứng xảy ra hoàn toàn, thu được m gam hỗn hợp kim loại. Giá trị của m là",
+    "options": [
+      "7,0.",
+      "6,8.",
+      "6,4.",
+      "12,4."
+    ],
+    "answer": 1,
+    "solution": "n<sub>Fe</sub> = 6 / 56 ≈ 0,107 mol > n<sub>CuSO₄</sub> = 0,1 mol ⇒ Fe dư, Cu²⁺ hết.<br>m = m<sub>Fe dư</sub> + m<sub>Cu</sub> = (6 – 0,1 × 56) + 0,1 × 64 = <b>6,8 gam</b>."
+  },
+  {
+    "id": "c5d3-04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho m gam Fe tác dụng hết với dung dịch CuSO₄ dư, thu được 19,2 gam Cu. Giá trị của m là",
+    "options": [
+      "11,2.",
+      "14,0.",
+      "8,4.",
+      "16,8."
+    ],
+    "answer": 3,
+    "solution": "Fe + Cu²⁺ → Fe²⁺ + Cu.<br>n<sub>Fe</sub> = n<sub>Cu</sub> = 19,2 / 64 = 0,3 mol ⇒ m = 0,3 × 56 = <b>16,8 gam</b>."
+  },
+  {
+    "id": "c5d3-05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 2,24 gam Fe tác dụng hết với dung dịch Cu(NO₃)₂ dư, thu được m gam kim loại Cu. Giá trị của m là",
+    "options": [
+      "3,20.",
+      "6,40.",
+      "5,12.",
+      "2,56."
+    ],
+    "answer": 3,
+    "solution": "Fe + Cu²⁺ → Fe²⁺ + Cu.<br>n<sub>Cu</sub> = n<sub>Fe</sub> = 2,24 / 56 = 0,04 mol ⇒ m = 0,04 × 64 = <b>2,56 gam</b>."
+  },
+  {
+    "id": "c5d3-06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Nhúng một lá kim loại M (chỉ có hóa trị II trong hợp chất) có khối lượng 50 gam vào 200 mL dung dịch AgNO₃ 1 M cho đến khi phản ứng xảy ra hoàn toàn. Lọc dung dịch, đem cô cạn thu được 18,8 gam muối khan. Kim loại M là",
+    "options": [
+      "Fe.",
+      "Cu.",
+      "Mg.",
+      "Zn."
+    ],
+    "answer": 1,
+    "solution": "M + 2AgNO₃ (0,2 mol) → M(NO₃)₂ (0,1 mol) + 2Ag↓.<br>M<sub>M(NO₃)₂</sub> = 18,8 / 0,1 = 188 ⇒ M + 2 × 62 = 188 ⇒ M = <b>64 (Cu)</b>."
+  },
+  {
+    "id": "c5d3-07",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Trong phòng thí nghiệm, một học sinh nhúng thanh đồng có khối lượng 12,340 gam vào 255 mL dung dịch AgNO₃ 0,125 M. Khi phản ứng kết thúc, giả thiết toàn bộ lượng Ag giải phóng đều bám vào thanh đồng, khối lượng của thanh đồng là bao nhiêu gam? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "14,76",
+    "unit": "gam",
+    "solution": "n<sub>Cu</sub> ≈ 0,193 mol; n<sub>Ag⁺</sub> = 0,255 × 0,125 = 0,031875 mol.<br>Cu + 2Ag⁺ → Cu²⁺ + 2Ag ⇒ Ag⁺ hết, n<sub>Cu pứ</sub> = 0,0159375 mol.<br>m<sub>thanh đồng</sub> = 12,340 + (108 × 0,031875 – 64 × 0,0159375) = 14,7625 gam ≈ <b>14,76 gam</b>."
+  },
+  {
+    "id": "c5d3-08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Tiến hành hai thí nghiệm sau:<br>– Thí nghiệm 1: Cho m gam bột Fe (dư) vào V₁ lít dung dịch Cu(NO₃)₂ 1 M;<br>– Thí nghiệm 2: Cho m gam bột Fe (dư) vào V₂ lít dung dịch AgNO₃ 0,1 M.<br>Sau khi các phản ứng xảy ra hoàn toàn, khối lượng chất rắn thu được ở hai thí nghiệm đều bằng nhau. Quan hệ giữa V₁ và V₂ là",
+    "options": [
+      "V₁ = V₂.",
+      "V₁ = 10V₂.",
+      "V₁ = 5V₂.",
+      "V₁ = 2V₂."
+    ],
+    "answer": 0,
+    "solution": "• TN1: Fe + Cu²⁺ (V₁) → Fe²⁺ + Cu (V₁) ⇒ Δm₁ = (64 – 56)V₁ = 8V₁.<br>• TN2: Fe + 2Ag⁺ (0,1V₂) → Fe²⁺ + 2Ag (0,1V₂) ⇒ Δm₂ = 108 × 0,1V₂ – 56 × 0,05V₂ = 8V₂.<br>Vì khối lượng rắn bằng nhau nên Δm₁ = Δm₂ ⇔ 8V₁ = 8V₂ ⇒ <b>V₁ = V₂</b>."
+  },
+  {
+    "id": "c5d3-09",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Nhúng thanh kim loại M hóa trị II vào 1 120 mL dung dịch CuSO₄ 0,2 M. Sau khi phản ứng kết thúc, khối lượng thanh kim loại tăng 1,344 gam và nồng độ CuSO₄ còn lại là 0,05 M. Cho rằng Cu kim loại giải phóng ra bám hết vào thanh kim loại. Kim loại M là",
+    "options": [
+      "Mg.",
+      "Al.",
+      "Fe.",
+      "Zn."
+    ],
+    "answer": 2,
+    "solution": "n<sub>Cu²⁺ pứ</sub> = 1,12 × (0,2 – 0,05) = 0,168 mol.<br>M + Cu²⁺ → M²⁺ + Cu.<br>Δm<sub>tăng</sub> = (64 – M) × 0,168 = 1,344 ⇒ 64 – M = 8 ⇒ M = <b>56 (Fe)</b>."
+  },
+  {
+    "id": "c5d3-10",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Nhúng một thanh Mg vào 200 mL dung dịch Fe(NO₃)₃ 1 M, sau một thời gian lấy thanh kim loại ra cân lại thấy khối lượng tăng 0,8 gam. Số gam Mg đã tan vào dung dịch là",
+    "options": [
+      "1,4 gam.",
+      "4,8 gam.",
+      "8,4 gam.",
+      "4,1 gam."
+    ],
+    "answer": 1,
+    "solution": "n<sub>Fe³⁺</sub> = 0,2 mol.<br>• Giai đoạn 1: Mg (0,1 mol) + 2Fe³⁺ (0,2 mol) → Mg²⁺ + 2Fe²⁺.<br>• Giai đoạn 2: Mg (x mol) + Fe²⁺ → Mg²⁺ + Fe (x mol).<br>Δm<sub>tăng</sub> = 56x – 24(x + 0,1) = 0,8 ⇒ 32x = 3,2 ⇒ x = 0,1 mol.<br>m<sub>Mg tan</sub> = (0,1 + 0,1) × 24 = <b>4,8 gam</b>."
+  },
+  {
+    "id": "c5d3-11",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Nhúng thanh Fe vào dung dịch CuSO₄. Sau một thời gian, khối lượng dung dịch giảm 0,8 gam so với khối lượng dung dịch ban đầu. Khối lượng Fe đã phản ứng là",
+    "options": [
+      "8,4 gam.",
+      "6,4 gam.",
+      "11,2 gam.",
+      "5,6 gam."
+    ],
+    "answer": 3,
+    "solution": "Khối lượng dung dịch giảm = khối lượng thanh Fe tăng = (64 – 56)a = 8a = 0,8 ⇒ a = 0,1 mol.<br>m<sub>Fe pứ</sub> = 0,1 × 56 = <b>5,6 gam</b>."
+  },
+  {
+    "id": "c5d3-12",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Ngâm một đinh sắt vào 200 mL dung dịch CuSO₄ có nồng độ x M. Sau khi phản ứng kết thúc, lấy đinh ra khỏi dung dịch, rửa nhẹ, làm khô thấy khối lượng đinh sắt tăng thêm 0,8 gam. Giá trị của x là bao nhiêu?",
+    "answer": "0,5",
+    "unit": "M",
+    "solution": "Fe + Cu²⁺ → Fe²⁺ + Cu.<br>Δm<sub>tăng</sub> = (64 – 56)n<sub>Cu²⁺</sub> = 0,8 ⇒ n<sub>Cu²⁺</sub> = 0,1 mol.<br>x = 0,1 / 0,2 = <b>0,5 M</b>."
+  },
+  {
+    "id": "c5d3-13",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho m gam bột Zn vào 500 mL dung dịch Fe₂(SO₄)₃ 0,24 M. Sau khi các phản ứng xảy ra hoàn toàn, khối lượng dung dịch tăng thêm 9,6 gam so với khối lượng dung dịch ban đầu. Giá trị của m là",
+    "options": [
+      "20,80.",
+      "29,25.",
+      "48,75.",
+      "32,50."
+    ],
+    "answer": 0,
+    "solution": "n<sub>Fe³⁺</sub> = 0,5 × 0,24 × 2 = 0,24 mol.<br>• Phản ứng 1: Zn (0,12 mol) + 2Fe³⁺ (0,24 mol) → Zn²⁺ + 2Fe²⁺ ⇒ Δm<sub>dd tăng (1)</sub> = 0,12 × 65 = 7,8 gam.<br>• Phản ứng 2: Zn (x mol) + Fe²⁺ → Zn²⁺ + Fe (x mol) ⇒ Δm<sub>dd tăng (2)</sub> = (65 – 56)x = 9,6 – 7,8 = 1,8 ⇒ x = 0,2 mol.<br>Tổng n<sub>Zn</sub> = 0,12 + 0,2 = 0,32 mol ⇒ m = 0,32 × 65 = <b>20,80 gam</b>."
+  },
+  {
+    "id": "c5d3-14",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 16,25 gam Zn vào 200 mL dung dịch FeSO₄ 1 M, sau phản ứng thu được m gam hỗn hợp kim loại X. Hòa tan m gam X bằng dung dịch HCl dư thấy thoát ra a mol H₂. Biết các phản ứng xảy ra hoàn toàn. Giá trị của a là",
+    "options": [
+      "0,05.",
+      "0,54.",
+      "0,20.",
+      "0,25."
+    ],
+    "answer": 3,
+    "solution": "n<sub>Zn</sub> = 16,25 / 65 = 0,25 mol; n<sub>Fe²⁺</sub> = 0,2 mol.<br>X gồm Zn dư (0,05 mol) và Fe (0,2 mol). Cả hai kim loại đều tác dụng với HCl tạo H₂ với tỉ lệ 1 : 1.<br>Bảo toàn electron: n<sub>H₂</sub> = n<sub>Zn ban đầu</sub> = <b>0,25 mol</b>."
+  },
+  {
+    "id": "c5d3-15",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 3: 1 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Nhúng một thanh Zn vào 100 mL dung dịch CuSO₄, sau một thời gian phản ứng lấy thanh Zn ra khỏi dung dịch, làm khô và đem cân thấy khối lượng thanh Zn giảm 0,01 gam. Cho dung dịch loãng NaOH dư vào dung dịch sau phản ứng thu được 0,49 gam kết tủa. Nồng độ mol của dung dịch CuSO₄ ban đầu là",
+    "options": [
+      "0,15 M.",
+      "0,015 M.",
+      "0,10 M.",
+      "0,05 M."
+    ],
+    "answer": 0,
+    "solution": "• Zn + Cu²⁺ → Zn²⁺ + Cu. Δm<sub>giảm</sub> = (65 – 64)a = 0,01 ⇒ n<sub>Cu²⁺ pứ</sub> = a = 0,01 mol.<br>• Khi cho NaOH dư vào dung dịch sau phản ứng, Zn(OH)₂ tan hết, chỉ còn kết tủa Cu(OH)₂: n<sub>Cu²⁺ dư</sub> = 0,49 / 98 = 0,005 mol.<br>• Tổng n<sub>CuSO₄</sub> = 0,01 + 0,005 = 0,015 mol ⇒ C<sub>M</sub> = 0,015 / 0,1 = <b>0,15 M</b>."
+  },
+  {
+    "id": "c5d4-01",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 1,68 gam bột Fe và 0,36 gam bột Mg tác dụng với 375 mL dung dịch CuSO₄, khuấy nhẹ cho đến khi dung dịch mất màu xanh. Nhận thấy khối lượng kim loại thu được sau phản ứng là 2,82 gam. Nồng độ mol của dung dịch CuSO₄ trước phản ứng bằng bao nhiêu M?",
+    "answer": "0,1",
+    "unit": "M",
+    "solution": "n<sub>Mg</sub> = 0,36 / 24 = 0,015 mol; n<sub>Fe ban đầu</sub> = 1,68 / 56 = 0,03 mol.<br>Dung dịch mất màu xanh ⇒ Cu²⁺ hết. Mg phản ứng hết, giả sử Fe phản ứng x mol:<br>Δm<sub>tăng</sub> = 64(x + 0,015) – (0,36 + 56x) = 2,82 – (1,68 + 0,36) = 0,78 ⇒ 8x = 0,18 ⇒ x = 0,0225 mol (< 0,03 mol, thỏa mãn).<br>n<sub>CuSO₄</sub> = 0,015 + 0,0225 = 0,0375 mol ⇒ C<sub>M</sub> = 0,0375 / 0,375 = <b>0,1 M</b>."
+  },
+  {
+    "id": "c5d4-02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho hỗn hợp bột gồm 2,7 gam Al và 5,6 gam Fe vào 550 mL dung dịch AgNO₃ 1 M. Sau khi các phản ứng xảy ra hoàn toàn, thu được m gam chất rắn. Biết cặp Fe³⁺/Fe²⁺ đứng trước cặp Ag⁺/Ag trong dãy thế điện hóa. Giá trị của m là",
+    "options": [
+      "59,4.",
+      "64,8.",
+      "32,4.",
+      "54,0."
+    ],
+    "answer": 0,
+    "solution": "n<sub>Al</sub> = 0,1 mol; n<sub>Fe</sub> = 0,1 mol; n<sub>Ag⁺</sub> = 0,55 mol.<br>So sánh: 3n<sub>Al</sub> + 2n<sub>Fe</sub> = 0,5 < n<sub>Ag⁺</sub> (0,55) < 3n<sub>Al</sub> + 3n<sub>Fe</sub> = 0,6.<br>⇒ Al và Fe tan hết, Ag⁺ hết (một phần Fe²⁺ bị oxi hóa lên Fe³⁺).<br>m<sub>rắn</sub> = m<sub>Ag</sub> = 0,55 × 108 = <b>59,4 gam</b>."
+  },
+  {
+    "id": "c5d4-03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 19,3 gam hỗn hợp bột gồm Zn và Cu có tỉ lệ mol tương ứng là 1 : 2 vào dung dịch chứa 0,2 mol Fe₂(SO₄)₃. Sau khi các phản ứng xảy ra hoàn toàn, thu được m gam kim loại. Giá trị của m là",
+    "options": [
+      "12,80.",
+      "12,00.",
+      "6,40.",
+      "16,53."
+    ],
+    "answer": 2,
+    "solution": "Đặt n<sub>Zn</sub> = x, n<sub>Cu</sub> = 2x ⇒ 65x + 64 × 2x = 19,3 ⇒ x = 0,1 mol (Zn: 0,1; Cu: 0,2); n<sub>Fe³⁺</sub> = 0,4 mol.<br>• Zn (0,1) + 2Fe³⁺ (0,2) → Zn²⁺ + 2Fe²⁺ (còn 0,2 mol Fe³⁺).<br>• Cu (0,1) + 2Fe³⁺ (0,2) → Cu²⁺ + 2Fe²⁺ ⇒ Cu dư 0,1 mol.<br>m<sub>kim loại</sub> = 0,1 × 64 = <b>6,40 gam</b>."
+  },
+  {
+    "id": "c5d4-04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 4,825 gam hỗn hợp bột Al và Fe (có tỉ lệ mol n<sub>Al</sub> : n<sub>Fe</sub> = 3 : 2) vào 350 mL dung dịch AgNO₃ 1 M. Khuấy kĩ cho phản ứng xảy ra hoàn toàn, thu được m gam chất rắn. Giá trị của m là",
+    "options": [
+      "37,8.",
+      "13,5.",
+      "35,1.",
+      "27,0."
+    ],
+    "answer": 0,
+    "solution": "Đặt n<sub>Al</sub> = 3x, n<sub>Fe</sub> = 2x ⇒ 27(3x) + 56(2x) = 4,825 ⇒ x = 0,025 (Al: 0,075 mol; Fe: 0,05 mol); n<sub>Ag⁺</sub> = 0,35 mol.<br>Vì 3n<sub>Al</sub> + 2n<sub>Fe</sub> = 0,325 < 0,35 < 3n<sub>Al</sub> + 3n<sub>Fe</sub> = 0,375 ⇒ kim loại hết, Ag⁺ hết.<br>m<sub>rắn</sub> = m<sub>Ag</sub> = 0,35 × 108 = <b>37,8 gam</b>."
+  },
+  {
+    "id": "c5d4-05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho m gam hỗn hợp bột Zn và Fe vào lượng dư dung dịch CuSO₄. Sau khi kết thúc các phản ứng, lọc bỏ phần dung dịch thu được m gam bột rắn. Thành phần phần trăm theo khối lượng của Zn trong hỗn hợp bột ban đầu gần nhất với",
+    "options": [
+      "90,27%.",
+      "85,30%.",
+      "82,20%.",
+      "12,67%."
+    ],
+    "answer": 0,
+    "solution": "Đặt n<sub>Zn</sub> = x, n<sub>Fe</sub> = y.<br>• Zn (x) + Cu²⁺ → Zn²⁺ + Cu (x): giảm (65 – 64)x = x gam.<br>• Fe (y) + Cu²⁺ → Fe²⁺ + Cu (y): tăng (64 – 56)y = 8y gam.<br>Vì khối lượng rắn không đổi nên x = 8y. Chọn y = 1, x = 8:<br>%m<sub>Zn</sub> = (8 × 65) / (8 × 65 + 56) × 100% ≈ <b>90,28%</b> (chọn 90,27%)."
+  },
+  {
+    "id": "c5d4-06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 29,8 gam hỗn hợp bột gồm Zn và Fe vào 600 mL dung dịch CuSO₄ 0,5 M. Sau khi các phản ứng xảy ra hoàn toàn, thu được dung dịch X và 30,4 gam hỗn hợp kim loại. Phần trăm về khối lượng của Fe trong hỗn hợp ban đầu gần nhất với",
+    "options": [
+      "56,37%.",
+      "64,42%.",
+      "43,62%.",
+      "37,58%."
+    ],
+    "answer": 0,
+    "solution": "n<sub>Cu²⁺</sub> = 0,3 mol ⇒ m<sub>Cu</sub> = 19,2 gam < 30,4 gam ⇒ Fe dư = 30,4 – 19,2 = 11,2 gam (0,2 mol).<br>Đặt n<sub>Zn</sub> = x, n<sub>Fe ban đầu</sub> = y:<br>• 65x + 56y = 29,8<br>• Bảo toàn e: 2x + 2(y – 0,2) = 0,3 × 2 ⇒ x + y = 0,5.<br>Giải hệ được x = 0,2; y = 0,3 ⇒ %m<sub>Fe</sub> = (0,3 × 56 / 29,8) × 100% ≈ <b>56,38%</b> (chọn 56,37%)."
+  },
+  {
+    "id": "c5d4-07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 0,42 gam hỗn hợp bột Fe và Al vào 250 mL dung dịch AgNO₃ 0,12 M. Sau khi các phản ứng xảy ra hoàn toàn, thu được dung dịch X và 3,333 gam chất rắn. Khối lượng Fe trong hỗn hợp ban đầu là",
+    "options": [
+      "0,168 gam.",
+      "0,123 gam.",
+      "0,177 gam.",
+      "0,150 gam."
+    ],
+    "answer": 2,
+    "solution": "n<sub>Ag⁺</sub> = 0,03 mol ⇒ m<sub>Ag</sub> = 3,24 gam < 3,333 gam ⇒ Fe còn dư: m<sub>Fe dư</sub> = 3,333 – 3,24 = 0,093 gam.<br>Đặt n<sub>Al</sub> = x, n<sub>Fe ban đầu</sub> = y:<br>• 27x + 56y = 0,42<br>• Bảo toàn e: 3x + 2(y – 0,093/56) = 0,03.<br>Giải hệ được x = 0,009 mol; y × 56 = <b>0,177 gam</b>."
+  },
+  {
+    "id": "c5d4-08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 2,7 gam hỗn hợp bột X gồm Fe và Zn tác dụng với dung dịch CuSO₄. Sau một thời gian, thu được dung dịch Y và 2,84 gam chất rắn Z. Cho toàn bộ Z vào dung dịch H₂SO₄ (loãng, dư), sau khi các phản ứng kết thúc thì khối lượng chất rắn giảm 0,28 gam và dung dịch thu được chỉ chứa một muối duy nhất. Phần trăm khối lượng của Fe trong X là",
+    "options": [
+      "41,48%.",
+      "58,52%.",
+      "48,15%.",
+      "51,85%."
+    ],
+    "answer": 3,
+    "solution": "Z tác dụng với H₂SO₄ loãng chỉ tạo 1 muối ⇒ Zn đã hết, Z gồm Fe dư (0,28 gam = 0,005 mol) và Cu (2,84 – 0,28 = 2,56 gam = 0,04 mol).<br>Đặt n<sub>Zn</sub> = x, n<sub>Fe ban đầu</sub> = y:<br>• 65x + 56y = 2,7<br>• Bảo toàn e: 2x + 2(y – 0,005) = 0,04 × 2 ⇒ x + y = 0,045.<br>Giải hệ được x = 0,02; y = 0,025 ⇒ %m<sub>Fe</sub> = (0,025 × 56 / 2,7) × 100% = <b>51,85%</b>."
+  },
+  {
+    "id": "c5d4-09",
+    "type": "mcq",
+    "grade": "12",
+    "level": "VDC",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho hỗn hợp X gồm 0,01 mol Al và a mol Fe vào dung dịch AgNO₃ đến khi phản ứng hoàn toàn, thu được m gam chất rắn Y và dung dịch Z chứa 3 cation kim loại. Cho Z phản ứng với dung dịch NaOH dư trong điều kiện không có không khí, thu được 1,97 gam kết tủa T. Nung T trong không khí đến khối lượng không đổi, thu được 1,6 gam chất rắn chỉ chứa một chất duy nhất. Giá trị của m là",
+    "options": [
+      "6,48.",
+      "3,24.",
+      "8,64.",
+      "9,72."
+    ],
+    "answer": 2,
+    "solution": "Z chứa 3 cation: Al³⁺ (0,01 mol), Fe²⁺ (x mol), Fe³⁺ (y mol).<br>Kết tủa T gồm Fe(OH)₂ (x) và Fe(OH)₃ (y); nung T được 0,01 mol Fe₂O₃:<br>• 90x + 107y = 1,97 và x + y = 2 × 0,01 = 0,02 ⇒ x = 0,01; y = 0,01.<br>Bảo toàn e: n<sub>Ag</sub> = 3n<sub>Al</sub> + 2n<sub>Fe²⁺</sub> + 3n<sub>Fe³⁺</sub> = 0,03 + 0,02 + 0,03 = 0,08 mol.<br>m = 0,08 × 108 = <b>8,64 gam</b>."
+  },
+  {
+    "id": "c5d4-10",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 5,6 gam hỗn hợp gồm Mg và Cu tác dụng với 400 mL dung dịch AgNO₃ 1 M. Phản ứng hoàn toàn thu được 32,4 gam chất rắn A và dung dịch nước lọc B. Khối lượng mỗi kim loại (Mg và Cu) trong hỗn hợp đầu lần lượt là",
+    "options": [
+      "2,4 gam và 3,2 gam.",
+      "4,15 gam và 1,45 gam.",
+      "3,52 gam và 2,08 gam.",
+      "2,6 gam và 2,08 gam."
+    ],
+    "answer": 0,
+    "solution": "Nếu Ag⁺ (0,4 mol) hết thì m<sub>Ag</sub> = 43,2 gam > 32,4 gam (loại) ⇒ Ag⁺ dư, chất rắn A chỉ gồm Ag: n<sub>Ag</sub> = 32,4 / 108 = 0,3 mol.<br>Đặt n<sub>Mg</sub> = x, n<sub>Cu</sub> = y:<br>• 24x + 64y = 5,6 và 2x + 2y = 0,3 ⇒ x = 0,1; y = 0,05.<br>⇒ m<sub>Mg</sub> = <b>2,4 gam</b>; m<sub>Cu</sub> = <b>3,2 gam</b>."
+  },
+  {
+    "id": "c5d4-11",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Cho 0,456 gam hỗn hợp bột Fe và Al vào 250 mL dung dịch AgNO₃ 0,12 M. Sau khi các phản ứng xảy ra hoàn toàn, thu được dung dịch X và 3,312 gam chất rắn. Khối lượng Fe trong hỗn hợp ban đầu là bao nhiêu gam?",
+    "answer": "0,24",
+    "unit": "gam",
+    "solution": "n<sub>Ag⁺</sub> = 0,03 mol ⇒ m<sub>Ag</sub> = 3,24 gam < 3,312 gam ⇒ Fe dư = 3,312 – 3,24 = 0,072 gam.<br>Đặt n<sub>Al</sub> = a, n<sub>Fe pứ</sub> = b:<br>• 3a + 2b = 0,03<br>• 27a + 56b = 0,456 – 0,072 = 0,384.<br>Giải hệ được a = 0,008 mol; b = 0,003 mol ⇒ m<sub>Fe ban đầu</sub> = 0,072 + 0,003 × 56 = <b>0,24 gam</b>."
+  },
+  {
+    "id": "c5d4-12",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 4: 2 kim loại tác dụng với 1 dung dịch muối",
+    "stem": "Hòa tan hỗn hợp bột kim loại gồm 8,4 gam Fe và 6,4 gam Cu vào 350 mL dung dịch AgNO₃ 2 M. Sau khi các phản ứng xảy ra hoàn toàn, thu được bao nhiêu gam chất rắn?",
+    "answer": "70,2",
+    "unit": "gam",
+    "solution": "n<sub>Fe</sub> = 0,15 mol; n<sub>Cu</sub> = 0,1 mol; n<sub>Ag⁺</sub> = 0,7 mol.<br>Tổng số mol e tối đa kim loại nhường (Fe lên Fe³⁺, Cu lên Cu²⁺) = 3 × 0,15 + 2 × 0,1 = 0,65 mol < 0,7 mol ⇒ Ag⁺ dư.<br>m<sub>rắn</sub> = m<sub>Ag</sub> = 0,65 × 108 = <b>70,2 gam</b>."
+  },
+  {
+    "id": "c5d5-01",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Cho 2,24 gam bột Fe vào 200 mL dung dịch chứa hỗn hợp gồm AgNO₃ 0,1 M và Cu(NO₃)₂ 0,5 M. Sau khi các phản ứng xảy ra hoàn toàn, thu được dung dịch X và m gam chất rắn Y. Giá trị của m là",
+    "options": [
+      "2,80.",
+      "2,16.",
+      "4,08.",
+      "0,64."
+    ],
+    "answer": 2,
+    "solution": "n<sub>Fe</sub> = 0,04 mol; n<sub>Ag⁺</sub> = 0,02 mol; n<sub>Cu²⁺</sub> = 0,1 mol.<br>Thứ tự phản ứng: Fe khử hết 0,02 mol Ag⁺ (tốn 0,01 mol Fe), còn lại 0,03 mol Fe khử 0,03 mol Cu²⁺ tạo 0,03 mol Cu.<br>m = 0,02 × 108 + 0,03 × 64 = <b>4,08 gam</b>."
+  },
+  {
+    "id": "c5d5-02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Nhúng 19,5 gam thanh kim loại Zn vào dung dịch chứa 0,2 mol Cu(NO₃)₂ và 0,2 mol Pb(NO₃)₂. Chất rắn thu được sau khi phản ứng xảy ra hoàn toàn có khối lượng là",
+    "options": [
+      "10,2 gam.",
+      "12,5 gam.",
+      "33,5 gam.",
+      "46,5 gam."
+    ],
+    "answer": 2,
+    "solution": "n<sub>Zn</sub> = 19,5 / 65 = 0,3 mol.<br>Zn khử hết 0,2 mol Cu²⁺ trước (tạo 0,2 mol Cu), sau đó 0,1 mol Zn còn lại khử 0,1 mol Pb²⁺ (tạo 0,1 mol Pb).<br>m<sub>rắn</sub> = 0,2 × 64 + 0,1 × 207 = <b>33,5 gam</b>."
+  },
+  {
+    "id": "c5d5-03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Cho 2,8 gam bột Fe vào 200 mL dung dịch gồm AgNO₃ 0,1 M và Cu(NO₃)₂ 0,5 M. Khi các phản ứng xảy ra hoàn toàn thu được m gam chất rắn X. Giá trị của m là",
+    "options": [
+      "4,72.",
+      "4,48.",
+      "3,20.",
+      "4,08."
+    ],
+    "answer": 0,
+    "solution": "n<sub>Fe</sub> = 0,05 mol; n<sub>Ag⁺</sub> = 0,02 mol; n<sub>Cu²⁺</sub> = 0,1 mol.<br>Fe khử hết 0,02 mol Ag⁺ (tốn 0,01 mol Fe), còn lại 0,04 mol Fe khử 0,04 mol Cu²⁺.<br>m = 0,02 × 108 + 0,04 × 64 = <b>4,72 gam</b>."
+  },
+  {
+    "id": "c5d5-04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Cho 4,8 gam bột kim loại Mg tác dụng hoàn toàn với 500 mL dung dịch chứa FeSO₄ 0,2 M và CuSO₄ 0,3 M, sau phản ứng thu được m gam chất rắn. Giá trị của m là",
+    "options": [
+      "12,8.",
+      "12,4.",
+      "12,0.",
+      "10,8."
+    ],
+    "answer": 1,
+    "solution": "n<sub>Mg</sub> = 0,2 mol; n<sub>Cu²⁺</sub> = 0,15 mol; n<sub>Fe²⁺</sub> = 0,1 mol.<br>Mg khử hết 0,15 mol Cu²⁺ (tạo 0,15 mol Cu), còn 0,05 mol Mg khử 0,05 mol Fe²⁺ (tạo 0,05 mol Fe).<br>m = 0,15 × 64 + 0,05 × 56 = <b>12,4 gam</b>."
+  },
+  {
+    "id": "c5d5-05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Nhúng một thanh Fe nặng 100 gam vào 100 mL dung dịch hỗn hợp gồm Cu(NO₃)₂ 0,2 M và AgNO₃ 0,2 M. Sau một thời gian lấy thanh kim loại ra, rửa sạch làm khô cân được 101,72 gam (giả thiết các kim loại tạo thành đều bám hết vào thanh Fe). Khối lượng Fe đã phản ứng là",
+    "options": [
+      "1,40 gam.",
+      "2,16 gam.",
+      "0,84 gam.",
+      "1,72 gam."
+    ],
+    "answer": 0,
+    "solution": "n<sub>Ag⁺</sub> = 0,02 mol; n<sub>Cu²⁺</sub> = 0,02 mol.<br>• Phản ứng 1: Fe (0,01) + 2Ag⁺ (0,02) → Fe²⁺ + 2Ag (0,02) ⇒ Δm₁ = 108 × 0,02 – 56 × 0,01 = 1,60 gam < 1,72 gam.<br>• Phản ứng 2: Fe (x) + Cu²⁺ (x) → Fe²⁺ + Cu (x) ⇒ Δm₂ = (64 – 56)x = 1,72 – 1,60 = 0,12 ⇒ x = 0,015 mol.<br>Tổng n<sub>Fe pứ</sub> = 0,01 + 0,015 = 0,025 mol ⇒ m<sub>Fe pứ</sub> = 0,025 × 56 = <b>1,40 gam</b>."
+  },
+  {
+    "id": "c5d5-06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Nhúng một thanh Fe vào dung dịch hỗn hợp chứa 0,02 mol AgNO₃ và 0,05 mol Cu(NO₃)₂. Sau khi các phản ứng xảy ra hoàn toàn, khối lượng thanh sắt tăng m gam (coi toàn bộ kim loại sinh ra bám vào thanh Fe). Giá trị của m là",
+    "options": [
+      "2,00.",
+      "3,60.",
+      "1,44.",
+      "5,36."
+    ],
+    "answer": 0,
+    "solution": "• Fe (0,01) + 2Ag⁺ (0,02) → Fe²⁺ + 2Ag (0,02)<br>• Fe (0,05) + Cu²⁺ (0,05) → Fe²⁺ + Cu (0,05)<br>m = Δm<sub>tăng</sub> = 0,02 × 108 + 0,05 × 64 – 0,06 × 56 = <b>2,00 gam</b>."
+  },
+  {
+    "id": "c5d5-07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Cho m gam Fe vào dung dịch X chứa 0,1 mol Fe(NO₃)₃ và 0,4 mol Cu(NO₃)₂. Sau khi các phản ứng xảy ra hoàn toàn, thu được dung dịch Y và m gam chất rắn Z. Giá trị của m là",
+    "options": [
+      "25,2.",
+      "19,6.",
+      "22,4.",
+      "28,0."
+    ],
+    "answer": 2,
+    "solution": "• Fe (0,05) + 2Fe³⁺ (0,1) → 3Fe²⁺ ⇒ khối lượng rắn giảm 0,05 × 56 = 2,8 gam.<br>• Fe (x) + Cu²⁺ (x) → Fe²⁺ + Cu (x) ⇒ khối lượng rắn tăng (64 – 56)x = 8x.<br>Vì m<sub>rắn Z</sub> = m<sub>Fe ban đầu</sub> nên 8x = 2,8 ⇒ x = 0,35 mol (< 0,4 mol).<br>Fe đã phản ứng hết: m = (0,05 + 0,35) × 56 = <b>22,4 gam</b>."
+  },
+  {
+    "id": "c5d5-08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Cho một lượng bột Zn vào dung dịch X gồm FeCl₂ và CuCl₂. Khối lượng chất rắn sau khi các phản ứng xảy ra hoàn toàn nhỏ hơn khối lượng bột Zn ban đầu là 0,5 gam. Cô cạn phần dung dịch sau phản ứng thu được 13,6 gam muối khan. Tổng khối lượng các muối trong X là",
+    "options": [
+      "13,1 gam.",
+      "17,0 gam.",
+      "19,5 gam.",
+      "14,1 gam."
+    ],
+    "answer": 0,
+    "solution": "Bảo toàn khối lượng: m<sub>Zn</sub> + m<sub>X</sub> = m<sub>rắn</sub> + m<sub>muối sau</sub> = (m<sub>Zn</sub> – 0,5) + 13,6 ⇒ m<sub>X</sub> = <b>13,1 gam</b>."
+  },
+  {
+    "id": "c5d5-09",
+    "type": "mcq",
+    "grade": "12",
+    "level": "VDC",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Cho m gam Mg vào dung dịch X gồm 0,03 mol Zn(NO₃)₂ và 0,05 mol Cu(NO₃)₂, sau một thời gian thu được 5,25 gam kim loại và dung dịch Y. Cho dung dịch NaOH vào Y, khối lượng kết tủa lớn nhất thu được là 6,67 gam. Giá trị của m là",
+    "options": [
+      "3,60.",
+      "2,02.",
+      "4,05.",
+      "2,86."
+    ],
+    "answer": 2,
+    "solution": "Trong Y, tổng số mol điện tích dương của cation kim loại bằng n<sub>NO₃⁻</sub> = 0,03 × 2 + 0,05 × 2 = 0,16 mol.<br>Khi tạo kết tủa lớn nhất: n<sub>OH⁻ (trong kết tủa)</sub> = 0,16 mol ⇒ m<sub>KL trong Y</sub> = 6,67 – 0,16 × 17 = 3,95 gam.<br>Bảo toàn khối lượng kim loại: m + 0,03 × 65 + 0,05 × 64 = 3,95 + 5,25 ⇒ m = <b>4,05 gam</b>."
+  },
+  {
+    "id": "c5d5-10",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Cho m₁ gam Al vào 100 mL dung dịch gồm Cu(NO₃)₂ 0,3 M và AgNO₃ 0,3 M. Sau khi các phản ứng xảy ra hoàn toàn thì thu được m₂ gam chất rắn X. Nếu cho m₂ gam X tác dụng với lượng dư dung dịch HCl thì thu được 0,015 mol khí H₂. Giá trị của m₁ và m₂ lần lượt là",
+    "options": [
+      "0,54 và 5,16.",
+      "1,08 và 5,43.",
+      "8,10 và 5,43.",
+      "1,08 và 5,16."
+    ],
+    "answer": 1,
+    "solution": "X tác dụng với HCl sinh khí H₂ ⇒ X có Al dư (n<sub>Al dư</sub> = 2/3 × 0,015 = 0,01 mol), Cu²⁺ (0,03 mol) và Ag⁺ (0,03 mol) bị khử hết.<br>• Bảo toàn e: 3n<sub>Al pứ</sub> = 2 × 0,03 + 0,03 = 0,09 ⇒ n<sub>Al pứ</sub> = 0,03 mol ⇒ n<sub>Al ban đầu</sub> = 0,04 mol ⇒ m₁ = 0,04 × 27 = <b>1,08 gam</b>.<br>• m₂ = 0,03 × 108 + 0,03 × 64 + 0,01 × 27 = <b>5,43 gam</b>."
+  },
+  {
+    "id": "c5d5-11",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 5: 1 kim loại tác dụng với 2 dung dịch muối",
+    "stem": "Cho 14 gam bột Fe vào 400 mL dung dịch X gồm AgNO₃ 0,5 M và Cu(NO₃)₂ x M. Khuấy nhẹ cho tới khi phản ứng kết thúc thu được dung dịch Y và 30,4 gam chất rắn Z. Giá trị của x là",
+    "options": [
+      "0,15.",
+      "0,125.",
+      "0,20.",
+      "0,10."
+    ],
+    "answer": 1,
+    "solution": "n<sub>Fe</sub> = 0,25 mol; n<sub>Ag⁺</sub> = 0,2 mol; n<sub>Cu²⁺</sub> = 0,4x mol.<br>Fe (0,1) + 2Ag⁺ (0,2) → Fe²⁺ + 2Ag (0,2 mol = 21,6 gam), còn lại 0,15 mol Fe.<br>• Nếu Fe phản ứng hết với Cu²⁺: m<sub>Z</sub> = 21,6 + 0,15 × 64 = 31,2 gam > 30,4 gam (loại).<br>• Vậy Fe còn dư, Cu²⁺ hết: 21,6 + 0,4x × 64 + (0,15 – 0,4x) × 56 = 30,4 ⇒ 30 + 3,2x = 30,4 ⇒ x = <b>0,125</b>."
+  }
+]

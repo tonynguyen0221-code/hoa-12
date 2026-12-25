@@ -1,0 +1,452 @@
+[
+  {
+    "id": "c5d6-01",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân dung dịch AgNO₃ trong thời gian 15 phút với cường độ dòng điện 5 A. Khối lượng Ag thu được ở cathode là",
+    "options": [
+      "6,037 gam.",
+      "5,036 gam.",
+      "7,001 gam.",
+      "5,531 gam."
+    ],
+    "answer": 1,
+    "solution": "Áp dụng công thức Faraday: m<sub>Ag</sub> = (A · I · t) / (n · F) = (108 × 5 × 15 × 60) / (1 × 96 500) ≈ <b>5,036 gam</b>."
+  },
+  {
+    "id": "c5d6-02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân nóng chảy hoàn toàn 5,96 gam muối MClₙ, thu được 0,04 mol Cl₂. Kim loại M là",
+    "options": [
+      "Ca.",
+      "Na.",
+      "Mg.",
+      "K."
+    ],
+    "answer": 3,
+    "solution": "MClₙ → M + (n/2)Cl₂.<br>n<sub>Cl⁻</sub> = 2n<sub>Cl₂</sub> = 0,08 mol ⇒ n<sub>MClₙ</sub> = 0,08 / n.<br>M<sub>MClₙ</sub> = 5,96 / (0,08 / n) = 74,5n ⇒ M = 74,5n – 35,5n = 39n ⇒ với n = 1, M = <b>39 (K)</b>."
+  },
+  {
+    "id": "c5d6-03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân dung dịch chứa 0,1 mol CuSO₄ với điện cực trơ. Khi ở cathode bắt đầu có khí thoát ra thì ở anode thu được a mol khí. Giá trị của a là",
+    "options": [
+      "0,050.",
+      "0,075.",
+      "0,025.",
+      "0,100."
+    ],
+    "answer": 0,
+    "solution": "Khi cathode bắt đầu thoát khí thì Cu²⁺ vừa điện phân hết (n<sub>e</sub> = 2n<sub>Cu²⁺</sub> = 0,2 mol).<br>Tại anode: 2H₂O → O₂ + 4H⁺ + 4e ⇒ a = n<sub>O₂</sub> = 0,2 / 4 = <b>0,050 mol</b>."
+  },
+  {
+    "id": "c5d6-04",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Khi cho một dòng điện cường độ 2,5 A đi qua dung dịch CuSO₄ trong 1 giờ, số gam Cu được giải phóng ở cathode bằng bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "2,98",
+    "unit": "gam",
+    "solution": "n<sub>e</sub> = (2,5 × 3 600) / 96 500 = 18/193 mol.<br>m<sub>Cu</sub> = (n<sub>e</sub> / 2) × 64 = (64 × 2,5 × 3 600) / (2 × 96 500) ≈ <b>2,98 gam</b>."
+  },
+  {
+    "id": "c5d6-05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân dung dịch CuSO₄ với điện cực trơ. Sau một thời gian, ở cathode thu được 1,28 gam Cu và ở anode có V mL khí O₂ (25 °C, 1 bar) bay ra. Giá trị của V là",
+    "options": [
+      "495,8.",
+      "124,0.",
+      "247,9.",
+      "743,7."
+    ],
+    "answer": 2,
+    "solution": "n<sub>Cu</sub> = 1,28 / 64 = 0,02 mol.<br>Bảo toàn electron: 2n<sub>Cu</sub> = 4n<sub>O₂</sub> ⇒ n<sub>O₂</sub> = 0,01 mol ⇒ V = 0,01 × 24 790 = <b>247,9 mL</b>."
+  },
+  {
+    "id": "c5d6-06",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Tiến hành điện phân dung dịch CuSO₄ với anode bằng đồng. Để hòa tan 100 gam đồng ở anode trong 8 giờ thì cần cường độ dòng điện bằng bao nhiêu ampe (A)? (Làm tròn kết quả đến hàng phần mười).",
+    "answer": "10,5",
+    "unit": "A",
+    "solution": "n<sub>Cu</sub> = 100 / 64 = 1,5625 mol ⇒ n<sub>e</sub> = 2n<sub>Cu</sub> = 3,125 mol.<br>I = (n<sub>e</sub> · F) / t = (3,125 × 96 500) / (8 × 3 600) ≈ <b>10,5 A</b>."
+  },
+  {
+    "id": "c5d6-07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân 500 mL dung dịch CuSO₄ 0,2 M (điện cực trơ) cho đến khi ở cathode thu được 3,2 gam kim loại thì thể tích khí (đkc) thu được ở anode là",
+    "options": [
+      "1,24 lít.",
+      "2,48 lít.",
+      "0,62 lít.",
+      "3,72 lít."
+    ],
+    "answer": 2,
+    "solution": "n<sub>Cu</sub> = 3,2 / 64 = 0,05 mol (< n<sub>CuSO₄</sub> = 0,1 mol).<br>Bảo toàn e: 4n<sub>O₂</sub> = 2n<sub>Cu</sub> ⇒ n<sub>O₂</sub> = 0,025 mol ⇒ V = 0,025 × 24,79 ≈ <b>0,62 lít</b>."
+  },
+  {
+    "id": "c5d6-08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân dung dịch M(NO₃)ₙ (điện cực trơ, cường độ dòng điện không đổi), ở cathode chỉ thu được 5,4 gam kim loại M và ở anode thu được 0,31 lít khí (đkc). Kim loại M là",
+    "options": [
+      "Fe.",
+      "Cu.",
+      "Ag.",
+      "Pb."
+    ],
+    "answer": 2,
+    "solution": "n<sub>O₂</sub> ≈ 0,31 / 24,79 ≈ 0,0125 mol ⇒ n<sub>e</sub> = 4n<sub>O₂</sub> = 0,05 mol.<br>n<sub>M</sub> = 0,05 / n ⇒ M = 5,4 / (0,05 / n) = 108n ⇒ với n = 1, M = <b>108 (Ag)</b>."
+  },
+  {
+    "id": "c5d6-09",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân V lít dung dịch CuCl₂ 0,5 M với điện cực trơ. Khi dừng điện phân thu được dung dịch X và 1,86 lít khí Cl₂ (đkc) duy nhất ở anode. Toàn bộ dung dịch X tác dụng vừa đủ với 12,6 gam Fe. Giá trị của V là bao nhiêu lít?",
+    "answer": "0,6",
+    "unit": "lít",
+    "solution": "n<sub>Cl₂</sub> = 1,86 / 24,79 ≈ 0,075 mol ⇒ n<sub>CuCl₂ đp</sub> = 0,075 mol.<br>Dung dịch X chứa CuCl₂ dư tác dụng vừa đủ với Fe (n<sub>Fe</sub> = 12,6 / 56 = 0,225 mol) ⇒ n<sub>CuCl₂ dư</sub> = 0,225 mol.<br>Tổng n<sub>CuCl₂</sub> = 0,075 + 0,225 = 0,3 mol ⇒ V = 0,3 / 0,5 = <b>0,6 lít</b>."
+  },
+  {
+    "id": "c5d6-10",
+    "type": "sa",
+    "grade": "12",
+    "level": "VDC",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân 200 mL dung dịch CuSO₄ nồng độ x mol/L với điện cực trơ. Sau một thời gian thu được dung dịch Y vẫn còn màu xanh, có khối lượng giảm 8 gam so với dung dịch ban đầu. Cho 16,8 gam bột Fe vào Y, sau khi các phản ứng xảy ra hoàn toàn, thu được 12,4 gam kim loại. Giá trị của x là bao nhiêu?",
+    "answer": "1,25",
+    "unit": "M",
+    "solution": "Y còn màu xanh ⇒ Cu²⁺ dư. Đặt n<sub>O₂</sub> = a mol ⇒ n<sub>Cu đp</sub> = 2a mol, n<sub>H⁺</sub> = 4a mol.<br>Δm<sub>dd giảm</sub> = 64(2a) + 32a = 8 ⇒ a = 0,05 mol (Cu²⁺ đp = 0,1 mol; H⁺ = 0,2 mol).<br>Cho 16,8 gam Fe vào Y: Fe phản ứng với 0,2 mol H⁺ (mất 0,1 mol Fe = 5,6 gam) và b mol Cu²⁺ dư (tăng 8b gam):<br>5,6 – 8b = 16,8 – 12,4 = 4,4 ⇒ b = 0,15 mol.<br>Tổng n<sub>CuSO₄</sub> = 0,1 + 0,15 = 0,25 mol ⇒ x = 0,25 / 0,2 = <b>1,25 M</b>."
+  },
+  {
+    "id": "c5d6-11",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân 500 mL dung dịch AgNO₃ với điện cực trơ cho đến khi cathode bắt đầu có khí thoát ra thì dừng. Để trung hòa dung dịch sau điện phân cần 80 mL dung dịch NaOH 0,1 M. Biết cường độ dòng điện là 0,2 A, thời gian điện phân là bao nhiêu giây?",
+    "answer": "3860",
+    "unit": "giây",
+    "solution": "Tại anode: 2H₂O → O₂ + 4H⁺ + 4e ⇒ n<sub>e</sub> = n<sub>H⁺</sub> = n<sub>NaOH</sub> = 0,08 × 0,1 = 0,008 mol.<br>t = (n<sub>e</sub> · F) / I = (0,008 × 96 500) / 0,2 = <b>3 860 giây</b>."
+  },
+  {
+    "id": "c5d6-12",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Để mạ 5,0 gam bạc lên một đĩa sắt khi điện phân dung dịch chứa ion [Ag(NH₃)₂]⁺ với dòng điện có cường độ 1,5 A không đổi cần thời gian t phút. Biết quá trình khử tại cathode là [Ag(NH₃)₂]⁺ + 1e → Ag + 2NH₃. Giá trị của t là bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+    "answer": "49,6",
+    "unit": "phút",
+    "solution": "n<sub>e</sub> = n<sub>Ag</sub> = 5,0 / 108 ≈ 0,0463 mol.<br>t = (n<sub>e</sub> · F) / (I × 60) = (5,0 × 96 500) / (108 × 1,5 × 60) ≈ <b>49,6 phút</b>."
+  },
+  {
+    "id": "c5d6-13",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân dung dịch NaCl có màng ngăn với cường độ dòng điện 10 A trong 2 giờ. Giả thiết chỉ có phản ứng điện phân dung dịch NaCl, bỏ qua lượng nước bay hơi, khối lượng dung dịch giảm sau khi điện phân là bao nhiêu gam? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "27,23",
+    "unit": "gam",
+    "solution": "n<sub>e</sub> = (10 × 2 × 3 600) / 96 500 ≈ 0,7461 mol.<br>n<sub>H₂</sub> = n<sub>Cl₂</sub> = n<sub>e</sub> / 2 ≈ 0,3731 mol.<br>Δm<sub>dd giảm</sub> = m<sub>H₂</sub> + m<sub>Cl₂</sub> = 0,3731 × (2 + 71) ≈ <b>27,23 gam</b>."
+  },
+  {
+    "id": "c5d6-14",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân 2 lít dung dịch NaCl 0,5 M với điện cực trơ, màng ngăn xốp bằng dòng điện có cường độ không đổi 0,2 A. Sau 1 930 giây thì dừng điện phân, thu được dung dịch X (giả thiết thể tích dung dịch không đổi). Dung dịch X có pH bằng bao nhiêu? (Làm tròn kết quả đến hàng phần mười).",
+    "answer": "11,3",
+    "unit": "",
+    "solution": "n<sub>e</sub> = (0,2 × 1 930) / 96 500 = 0,004 mol (< n<sub>NaCl</sub> = 1,0 mol).<br>Tại cathode: 2H₂O + 2e → H₂ + 2OH⁻ ⇒ n<sub>OH⁻</sub> = n<sub>e</sub> = 0,004 mol.<br>[OH⁻] = 0,004 / 2 = 2×10⁻³ M ⇒ pOH = 2,7 ⇒ pH = 14 – 2,7 = <b>11,3</b>."
+  },
+  {
+    "id": "c5d6-15",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Tiến hành điện phân dung dịch NaCl bão hòa (với điện cực trơ, có màng ngăn xốp) trong 5 giờ với cường độ dòng điện 1,5 A không đổi. Giả thiết hiệu suất điện phân là 80%. Thể tích khí chlorine (đkc) tạo ra là bao nhiêu lít? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "2,77",
+    "unit": "lít",
+    "solution": "n<sub>e</sub> = (1,5 × 5 × 3 600) / 96 500 ≈ 0,2798 mol.<br>n<sub>Cl₂ lí thuyết</sub> = n<sub>e</sub> / 2 ≈ 0,1399 mol.<br>Với hiệu suất 80%: n<sub>Cl₂ thực tế</sub> = 0,1399 × 0,80 ≈ 0,1119 mol.<br>V<sub>Cl₂</sub> = 0,1119 × 24,79 ≈ <b>2,77 lít</b>."
+  },
+  {
+    "id": "c5d6-16",
+    "type": "sa",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Trong phòng thí nghiệm, có thể điều chế lượng nhỏ H₂ và O₂ bằng phương pháp điện phân nước. Một dòng điện 1,04 A đi qua dung dịch sulfuric acid loãng trong 6,00 phút trong một thiết bị điện phân. Tổng số mol H₂ và O₂ thu được là n × 10⁻³ mol. Giá trị của n là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "2,91",
+    "unit": "",
+    "solution": "n<sub>e</sub> = (1,04 × 6 × 60) / 96 500 ≈ 3,880×10⁻³ mol.<br>• Cathode: 2H⁺ + 2e → H₂ ⇒ n<sub>H₂</sub> = n<sub>e</sub> / 2 ≈ 1,940×10⁻³ mol.<br>• Anode: 2H₂O → O₂ + 4H⁺ + 4e ⇒ n<sub>O₂</sub> = n<sub>e</sub> / 4 ≈ 0,970×10⁻³ mol.<br>Tổng số mol khí = 2,91×10⁻³ mol ⇒ n = <b>2,91</b>."
+  },
+  {
+    "id": "c5d6-17",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Một loại quặng nhôm có chứa 40% khối lượng Al ở dạng Al₂O₃. Để điện phân toàn bộ lượng Al₂O₃ nóng chảy thu được từ 1 000 kg loại quặng trên bởi dòng điện một chiều có cường độ 10 000 A thì về lí thuyết cần bao nhiêu giờ điện phân liên tục? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "119,14",
+    "unit": "giờ",
+    "solution": "Trong 1 000 kg quặng có 400 kg Al (tương ứng 755,56 kg Al₂O₃, 24,44% tạp chất).<br>n<sub>Al</sub> = 400 000 / 27 mol ⇒ n<sub>e</sub> = 3n<sub>Al</sub> = 400 000 / 9 mol.<br>t = (n<sub>e</sub> · F) / (I × 3 600) = (400 000 × 96 500) / (9 × 10 000 × 3 600) ≈ <b>119,14 giờ</b>."
+  },
+  {
+    "id": "c5d6-18",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Điện phân nóng chảy hỗn hợp gồm Al₂O₃ (10%) và cryolite (90%) với anode là than cốc và cathode là than chì. Sau thời gian điện phân thu được 5,4 tấn Al tại cathode và hỗn hợp khí tại anode gồm CO₂ (80% theo thể tích) và CO (20% theo thể tích). Giả thiết không có thêm sản phẩm nào được sinh ra. Khối lượng carbon đã bị oxi hóa tại anode là bao nhiêu tấn? (Làm tròn kết quả đến hàng đơn vị).",
+    "answer": "2",
+    "unit": "tấn",
+    "solution": "n<sub>Al</sub> = 5 400 / 27 = 200 kmol ⇒ n<sub>e</sub> = 600 kmol ⇒ n<sub>O₂ sinh ra</sub> = 150 kmol (300 kmol nguyên tử O).<br>Đặt tổng số mol khí (CO₂, CO) là a kmol (0,8a kmol CO₂; 0,2a kmol CO).<br>Bảo toàn O: 2(0,8a) + 0,2a = 300 ⇒ 1,8a = 300 ⇒ a = 500/3 kmol.<br>Bảo toàn C: n<sub>C</sub> = a ⇒ m<sub>C</sub> = (500/3) × 12 = 2 000 kg = <b>2 tấn</b>."
+  },
+  {
+    "id": "c5d6-19",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Trong quá trình sản xuất nhôm bằng phương pháp điện phân nóng chảy aluminium oxide, điện cực dương bằng than chì bị ăn mòn liên tục do phản ứng giữa carbon và oxygen tạo thành hỗn hợp khí O₂, CO và CO₂. Giả sử các khí trong hỗn hợp trên có tỉ lệ mol bằng nhau và các phản ứng xảy ra hoàn toàn, mỗi kg nhôm sinh ra tương ứng với bao nhiêu kg than chì bị đốt cháy ở cực dương? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0,27",
+    "unit": "kg",
+    "solution": "Xét 1 kg Al: n<sub>Al</sub> = 1 000 / 27 mol ⇒ n<sub>O(trong O₂)</sub> = 1,5 × 1 000 / 27 = 500/9 mol.<br>Đặt n<sub>CO₂</sub> = n<sub>CO</sub> = n<sub>O₂ dư</sub> = a mol.<br>Bảo toàn O: 2a + a + 2a = 5a = 500/9 ⇒ a = 100/9 mol.<br>Bảo toàn C: n<sub>C</sub> = 2a = 200/9 mol ⇒ m<sub>C</sub> = (200/9) × 12 = 266,67 gam ≈ <b>0,27 kg</b>."
+  },
+  {
+    "id": "c5d6-20",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 6: Bài tập điện phân 1 chất (nóng chảy – dung dịch)",
+    "stem": "Xét quá trình sản xuất nhôm được thực hiện theo phương pháp điện phân Al₂O₃ nóng chảy với điện cực than chì. Giả thiết thành phần khí bay ra ở cực dương gồm 50% CO và 50% CO₂ về thể tích, trung bình để sản xuất được 1 tấn Al thì lượng điện cực than chì bị tiêu hao do phản ứng oxi hóa là bao nhiêu tấn? (Làm tròn kết quả đến hàng phần trăm).",
+    "answer": "0,44",
+    "unit": "tấn",
+    "solution": "Xét 1 tấn Al: n<sub>Al</sub> = 1 000 / 27 kmol ⇒ n<sub>O(tạo ra ở anode)</sub> = 500/9 kmol.<br>Đặt n<sub>CO</sub> = n<sub>CO₂</sub> = a kmol. Bảo toàn O: a + 2a = 500/9 ⇒ a = 500/27 kmol.<br>Bảo toàn C: n<sub>C</sub> = 2a = 1 000/27 kmol ⇒ m<sub>C</sub> = (1 000/27) × 12 = 444,44 kg ≈ <b>0,44 tấn</b>."
+  },
+  {
+    "id": "c5d7-01",
+    "type": "sa",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Điện phân 500 mL dung dịch X gồm Cu(NO₃)₂ và AgNO₃ với cường độ dòng điện 0,804 A đến khi bọt khí bắt đầu thoát ra ở cathode thì mất 2 giờ, khi đó khối lượng cathode tăng thêm 4,2 gam. Nồng độ mol của Cu(NO₃)₂ trong dung dịch X là bao nhiêu M?",
+    "answer": "0,03",
+    "unit": "M",
+    "solution": "n<sub>e</sub> = (0,804 × 2 × 3 600) / 96 500 ≈ 0,06 mol.<br>Khi cathode bắt đầu thoát khí thì Ag⁺ (x mol) và Cu²⁺ (y mol) vừa hết:<br>• Bảo toàn e: x + 2y = 0,06<br>• Khối lượng cathode tăng: 108x + 64y = 4,2.<br>Giải hệ được x = 0,03; y = 0,015 ⇒ C<sub>M(Cu(NO₃)₂)</sub> = 0,015 / 0,5 = <b>0,03 M</b>."
+  },
+  {
+    "id": "c5d7-02",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Điện phân (điện cực trơ) dung dịch X chứa 0,2 mol CuSO₄ và 0,12 mol NaCl bằng dòng điện có cường độ 2 A. Số mol khí thoát ra ở anode sau 9 650 giây điện phân là",
+    "options": [
+      "0,06.",
+      "0,10.",
+      "0,08.",
+      "0,09."
+    ],
+    "answer": 2,
+    "solution": "n<sub>e</sub> = (2 × 9 650) / 96 500 = 0,2 mol.<br>Tại anode:<br>• 2Cl⁻ (0,12) → Cl₂ (0,06) + 2e (0,12)<br>• 2H₂O → O₂ (0,02) + 4H⁺ + 4e (0,08).<br>Tổng số mol khí ở anode = 0,06 + 0,02 = <b>0,08 mol</b>."
+  },
+  {
+    "id": "c5d7-03",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Điện phân dung dịch chứa a mol CuSO₄ và b mol NaCl (với điện cực trơ, có màng ngăn xốp). Để dung dịch sau điện phân làm phenolphthalein chuyển sang màu hồng thì điều kiện của a và b là",
+    "options": [
+      "b > 2a.",
+      "b = 2a.",
+      "b < 2a.",
+      "2b = a."
+    ],
+    "answer": 0,
+    "solution": "Dung dịch sau điện phân làm phenolphthalein hóa hồng ⇒ môi trường kiềm (có OH⁻) ⇒ nước phải bị điện phân ở cathode trước khi nước điện phân ở anode ⇒ Cu²⁺ hết trước Cl⁻ ⇒ n<sub>Cl⁻</sub> > 2n<sub>Cu²⁺</sub> ⇔ <b>b > 2a</b>."
+  },
+  {
+    "id": "c5d7-04",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Điện phân có màng ngăn 500 mL dung dịch chứa hỗn hợp gồm CuCl₂ 0,1 M và NaCl 0,5 M (điện cực trơ, hiệu suất điện phân 100%) với cường độ dòng điện 5 A trong 3 860 giây. Dung dịch thu được sau điện phân có khả năng hòa tan tối đa m gam Al. Giá trị của m là",
+    "options": [
+      "4,05.",
+      "2,70.",
+      "1,35.",
+      "5,40."
+    ],
+    "answer": 1,
+    "solution": "n<sub>Cu²⁺</sub> = 0,05 mol; n<sub>Cl⁻</sub> = 0,35 mol; n<sub>e</sub> = (5 × 3 860) / 96 500 = 0,2 mol.<br>Tại cathode: Cu²⁺ (0,05) nhận 0,1 mol e; còn 0,1 mol e điện phân H₂O tạo 0,1 mol OH⁻ (Cl⁻ ở anode còn dư nên chưa sinh H⁺).<br>Al + OH⁻ + H₂O → AlO₂⁻ + 3/2H₂ ⇒ n<sub>Al</sub> = n<sub>OH⁻</sub> = 0,1 mol ⇒ m = <b>2,70 gam</b>."
+  },
+  {
+    "id": "c5d7-05",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Có 400 mL dung dịch chứa HCl và KCl đem điện phân trong bình điện phân có vách ngăn với cường độ dòng điện 9,65 A trong 20 phút thì dung dịch thu được chỉ chứa một chất tan và có pH = 13 (coi thể tích dung dịch không đổi). Nồng độ mol/L của HCl và KCl trong dung dịch ban đầu lần lượt là",
+    "options": [
+      "0,2 M và 0,2 M.",
+      "0,1 M và 0,2 M.",
+      "0,2 M và 0,1 M.",
+      "0,1 M và 0,1 M."
+    ],
+    "answer": 2,
+    "solution": "n<sub>e</sub> = (9,65 × 20 × 60) / 96 500 = 0,12 mol; pH = 13 ⇒ [OH⁻] = 0,1 M ⇒ n<sub>OH⁻</sub> = 0,04 mol.<br>Dung dịch sau điện phân chỉ chứa 1 chất tan duy nhất là KOH (0,04 mol) ⇒ Cl⁻ điện phân hết và n<sub>KCl</sub> = n<sub>K⁺</sub> = 0,04 mol.<br>n<sub>Cl⁻</sub> = n<sub>e</sub> = 0,12 mol ⇒ n<sub>HCl</sub> = 0,12 – 0,04 = 0,08 mol.<br>⇒ C<sub>M(HCl)</sub> = 0,08 / 0,4 = <b>0,2 M</b>; C<sub>M(KCl)</sub> = 0,04 / 0,4 = <b>0,1 M</b>."
+  },
+  {
+    "id": "c5d7-06",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Điện phân dung dịch X gồm 0,1 mol CuSO₄ và 0,1 mol KCl (điện cực trơ, có màng ngăn). Khi ở cathode bắt đầu thoát khí thì ngừng điện phân. Khối lượng kim loại trên cathode và số mol khí thu được ở anode lần lượt là",
+    "options": [
+      "10,3 gam; 0,15 mol.",
+      "6,4 gam; 0,075 mol.",
+      "6,4 gam; 0,20 mol.",
+      "10,3 gam; 0,10 mol."
+    ],
+    "answer": 1,
+    "solution": "Khi cathode bắt đầu thoát khí thì Cu²⁺ vừa hết: m<sub>Cu</sub> = 0,1 × 64 = <b>6,4 gam</b>; n<sub>e</sub> = 0,2 mol.<br>Tại anode: 0,1 mol Cl⁻ tạo 0,05 mol Cl₂ (0,1 mol e); còn 0,1 mol e điện phân H₂O tạo 0,025 mol O₂.<br>Tổng số mol khí ở anode = 0,05 + 0,025 = <b>0,075 mol</b>."
+  },
+  {
+    "id": "c5d7-07",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Cơ bản",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Điện phân 500 mL dung dịch A chứa CuCl₂ 0,2 M và NaCl 0,1 M với cường độ dòng điện I = 4 A trong thời gian t giây đến khi bắt đầu có khí thoát ra ở cathode thì dừng lại. Giá trị của t là",
+    "options": [
+      "4 250 giây.",
+      "3 425 giây.",
+      "4 825 giây.",
+      "2 225 giây."
+    ],
+    "answer": 2,
+    "solution": "n<sub>Cu²⁺</sub> = 0,5 × 0,2 = 0,1 mol.<br>Khi cathode bắt đầu thoát khí thì Cu²⁺ vừa hết ⇒ n<sub>e</sub> = 2n<sub>Cu²⁺</sub> = 0,2 mol.<br>t = (0,2 × 96 500) / 4 = <b>4 825 giây</b>."
+  },
+  {
+    "id": "c5d7-08",
+    "type": "mcq",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Điện phân 100 mL dung dịch A chứa đồng thời HCl 0,1 M và NaCl 0,2 M với điện cực trơ có màng ngăn xốp tới khi ở anode thoát ra 0,01 mol khí thì ngừng điện phân. Dung dịch sau khi điện phân có pH (coi thể tích dung dịch thay đổi không đáng kể) là",
+    "options": [
+      "6.",
+      "7.",
+      "12.",
+      "13."
+    ],
+    "answer": 3,
+    "solution": "n<sub>H⁺</sub> = 0,01 mol; n<sub>Cl⁻</sub> = 0,03 mol.<br>Anode thu được 0,01 mol Cl₂ ⇒ n<sub>e</sub> = 0,02 mol (Cl⁻ chưa hết).<br>Tại cathode: H⁺ (0,01) nhận 0,01 mol e; còn 0,01 mol e điện phân H₂O sinh 0,01 mol OH⁻.<br>[OH⁻] = 0,01 / 0,1 = 0,1 M ⇒ pH = <b>13</b>."
+  },
+  {
+    "id": "c5d7-09",
+    "type": "mcq",
+    "grade": "12",
+    "level": "VDC",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Hòa tan hoàn toàn hỗn hợp X gồm CuSO₄ và KCl vào H₂O, thu được dung dịch Y. Điện phân Y (có màng ngăn, điện cực trơ) đến khi H₂O bắt đầu điện phân ở cả hai điện cực thì dừng điện phân. Số mol khí thoát ra ở anode bằng 4 lần số mol khí thoát ra từ cathode. Phần trăm khối lượng của CuSO₄ trong X là",
+    "options": [
+      "61,70%.",
+      "44,61%.",
+      "34,93%.",
+      "50,63%."
+    ],
+    "answer": 1,
+    "solution": "Vì n<sub>khí anode</sub> > n<sub>khí cathode</sub> nên H₂O điện phân ở cathode trước, đến khi Cl⁻ vừa hết (H₂O bắt đầu điện phân ở anode) thì dừng.<br>Chọn n<sub>H₂ (cathode)</sub> = 1 mol ⇒ n<sub>Cl₂ (anode)</sub> = 4 mol ⇒ n<sub>e</sub> = 8 mol và n<sub>KCl</sub> = 8 mol.<br>Bảo toàn e ở cathode: 2n<sub>Cu²⁺</sub> + 2n<sub>H₂</sub> = 8 ⇒ n<sub>CuSO₄</sub> = 3 mol.<br>%m<sub>CuSO₄</sub> = (3 × 160) / (3 × 160 + 8 × 74,5) × 100% = <b>44,61%</b>."
+  },
+  {
+    "id": "c5d7-10",
+    "type": "tf",
+    "grade": "12",
+    "level": "Vận dụng",
+    "chapter": "Chương 5: Pin điện và điện phân",
+    "source": "Ch.5 – Dạng 7: Bài tập điện phân hỗn hợp 2 chất trong dung dịch",
+    "stem": "Điện phân 200 mL dung dịch chứa hai muối Cu(NO₃)₂ x M và AgNO₃ y M với cường độ dòng điện 0,804 A. Sau thời gian điện phân là 2 giờ, khối lượng cathode tăng thêm 3,44 gam và bắt đầu thoát khí.",
+    "statements": [
+      {
+        "label": "a",
+        "text": "Kim loại nào có nồng độ cao hơn sẽ được tạo thành trước.",
+        "answer": false
+      },
+      {
+        "label": "b",
+        "text": "Giá trị của x và y đều bằng 0,1.",
+        "answer": true
+      },
+      {
+        "label": "c",
+        "text": "Sau 2 giờ trong bình điện phân chỉ còn 1 chất tan.",
+        "answer": true
+      },
+      {
+        "label": "d",
+        "text": "Số mol khí thoát ra ở anode sau 2 giờ điện phân là 0,2.",
+        "answer": false
+      }
+    ],
+    "solution": "n<sub>e</sub> = (0,804 × 2 × 3 600) / 96 500 ≈ 0,06 mol. Khi cathode bắt đầu thoát khí thì Ag⁺ (a mol) và Cu²⁺ (b mol) vừa hết:<br>a + 2b = 0,06 và 108a + 64b = 3,44 ⇒ a = 0,02 mol; b = 0,02 mol.<br>• <b>a. Sai:</b> Cation có tính oxi hóa mạnh hơn (Ag⁺) bị khử trước Cu²⁺, không phụ thuộc nồng độ.<br>• <b>b. Đúng:</b> x = 0,02 / 0,2 = <b>0,1 M</b>; y = 0,02 / 0,2 = <b>0,1 M</b>.<br>• <b>c. Đúng:</b> Cu²⁺ và Ag⁺ đã điện phân hết, trong dung dịch chỉ còn duy nhất 1 chất tan là HNO₃.<br>• <b>d. Sai:</b> n<sub>O₂ (anode)</sub> = n<sub>e</sub> / 4 = 0,06 / 4 = <b>0,015 mol</b> (≠ 0,2 mol)."
+  }
+]
