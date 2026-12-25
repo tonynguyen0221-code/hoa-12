@@ -1,7 +1,7 @@
 {
-  "version": "2.21.4",
+  "version": "2.21.5",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 6206,
+  "totalQuestions": 6472,
   "totalImages": 1019,
   "banks": [
     {
@@ -4716,8 +4716,65 @@
       "chapters": [
         "Chương 6: Đại cương về kim loại"
       ]
+    },
+    {
+      "id": "bt-c8-bai27-kim-loai-chuyen-tiep",
+      "title": "Chương 8 – Bài 27: Đại cương về kim loại chuyển tiếp dãy thứ nhất",
+      "group": "Chuyên đề Kim loại chuyển tiếp & Phức chất",
+      "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+      "path": "data/bt-c8-bai27-kim-loai-chuyen-tiep.json",
+      "count": 116,
+      "byType": {
+        "mcq": 69,
+        "tf": 25,
+        "sa": 22
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Kim loại chuyển tiếp & Phức chất"
+      ]
+    },
+    {
+      "id": "bt-c8-bai28-so-luoc-phuc-chat",
+      "title": "Chương 8 – Bài 28: Sơ lược về phức chất",
+      "group": "Chuyên đề Kim loại chuyển tiếp & Phức chất",
+      "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+      "path": "data/bt-c8-bai28-so-luoc-phuc-chat.json",
+      "count": 84,
+      "byType": {
+        "mcq": 39,
+        "tf": 24,
+        "sa": 21
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Kim loại chuyển tiếp & Phức chất"
+      ]
+    },
+    {
+      "id": "bt-c8-bai29-tinh-chat-ung-dung-phuc-chat",
+      "title": "Chương 8 – Bài 29: Một số tính chất và ứng dụng của phức chất",
+      "group": "Chuyên đề Kim loại chuyển tiếp & Phức chất",
+      "chapter": "Chương 8: Kim loại chuyển tiếp & Phức chất",
+      "path": "data/bt-c8-bai29-tinh-chat-ung-dung-phuc-chat.json",
+      "count": 66,
+      "byType": {
+        "mcq": 29,
+        "tf": 25,
+        "sa": 12
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Chương 8: Kim loại chuyển tiếp & Phức chất"
+      ]
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 165
+  "totalBanks": 168
 }
