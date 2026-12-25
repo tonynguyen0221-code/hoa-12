@@ -2048,6 +2048,18 @@
           : scale10 >= 6.5 ? '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-extrabold bg-purple-600 text-white">🔥 Vượt Thử Thách Tinh Hoa</span>'
           : '<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200">💪 Đang Rèn Bản Lĩnh Tinh Hoa</span>')
         : '';
+      const isTinhHoaExam = ex.preset === 'tinhhoa' || /tinh\s*hoa/i.test(ex.presetLabel || '');
+      const verdictObj = window.Hoa12Verdict ? window.Hoa12Verdict.getVerdict(scale10, isTinhHoaExam) : null;
+      const verdictBannerHtml = (window.Hoa12Verdict && verdictObj) ? window.Hoa12Verdict.renderInlineBanner(verdictObj) : '';
+      const verdictPayload = {
+        scale10,
+        score,
+        maxScore,
+        isTinhHoa: isTinhHoaExam,
+        presetLabel: ex.presetLabel,
+        durationText: formatClock(totalSpent)
+      };
+
       const res = document.getElementById('exam-result');
       res.classList.remove('hidden');
       const strictNoticeHtml = strictReason
@@ -2056,6 +2068,7 @@
       res.innerHTML = `
         <div class="bg-white dark:bg-slate-900 rounded-2xl p-6 border border-slate-200 dark:border-slate-800 space-y-5">
           ${strictNoticeHtml}
+          ${verdictBannerHtml}
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-4">
             <div>
               <div class="flex flex-wrap items-center gap-2"><h2 class="text-xl font-bold">Kết quả: ${escapeHtml(ex.presetLabel)}</h2>${thBadgeHtml}</div>
@@ -2100,8 +2113,14 @@
         res.classList.add('hidden');
         document.getElementById('exam-lobby').classList.remove('hidden');
       });
+      document.getElementById('btn-replay-verdict')?.addEventListener('click', () => {
+        if (window.Hoa12Verdict) window.Hoa12Verdict.showPopup(verdictPayload);
+      });
       bindCardEvents(res);
       if (window.lucide) lucide.createIcons({ nodes: [res] });
+      if (window.Hoa12Verdict) {
+        window.Hoa12Verdict.showPopup(verdictPayload);
+      }
     }
 
     // --- Custom Builder & Anti-repeat & History ---
