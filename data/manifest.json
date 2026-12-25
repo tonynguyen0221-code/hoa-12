@@ -1,7 +1,7 @@
 {
-  "version": "2.29.0",
+  "version": "2.30.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 8817,
+  "totalQuestions": 9034,
   "totalImages": 1019,
   "banks": [
     {
@@ -5511,8 +5511,53 @@
         "tf": 12,
         "sa": 15
       }
+    },
+    {
+      "id": "hoa11-tong-on-huu-co-01",
+      "title": "Tổng ôn Hóa Hữu cơ 11 – Số 01",
+      "group": "Chuyên đề Hóa 11 – Hữu cơ",
+      "path": "data/hoa11-tong-on-huu-co-01.json",
+      "grades": [
+        "11"
+      ],
+      "count": 68,
+      "byType": {
+        "mcq": 41,
+        "tf": 13,
+        "sa": 14
+      }
+    },
+    {
+      "id": "hoa11-tong-on-huu-co-02",
+      "title": "Tổng ôn Hóa Hữu cơ 11 – Số 02",
+      "group": "Chuyên đề Hóa 11 – Hữu cơ",
+      "path": "data/hoa11-tong-on-huu-co-02.json",
+      "grades": [
+        "11"
+      ],
+      "count": 75,
+      "byType": {
+        "mcq": 43,
+        "tf": 16,
+        "sa": 16
+      }
+    },
+    {
+      "id": "hoa11-tong-on-huu-co-03",
+      "title": "Tổng ôn Hóa Hữu cơ 11 – Số 03",
+      "group": "Chuyên đề Hóa 11 – Hữu cơ",
+      "path": "data/hoa11-tong-on-huu-co-03.json",
+      "grades": [
+        "11"
+      ],
+      "count": 74,
+      "byType": {
+        "mcq": 45,
+        "tf": 14,
+        "sa": 15
+      }
     }
   ],
   "updatedAt": "2026-12-25",
-  "totalBanks": 211
+  "totalBanks": 214
 }
