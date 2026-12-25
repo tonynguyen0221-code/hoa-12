@@ -21,10 +21,16 @@
   let onToastFn = null;
   let warningModalEl = null;
 
+  function getToggleCheckboxes() {
+    return ['toggle-strict-exam', 'toggle-strict-exam-banks']
+      .map(id => document.getElementById(id))
+      .filter(Boolean);
+  }
+
   function isEnabled() {
     try {
-      const cb = document.getElementById('toggle-strict-exam');
-      if (cb) return !!cb.checked;
+      const cbs = getToggleCheckboxes();
+      if (cbs.length) return !!cbs[0].checked;
       return localStorage.getItem(KEY_ENABLED) === '1';
     } catch (_) {
       return false;
@@ -32,26 +38,28 @@
   }
 
   function setEnabled(val) {
-    try { localStorage.setItem(KEY_ENABLED, val ? '1' : '0'); } catch (_) {}
-    const cb = document.getElementById('toggle-strict-exam');
-    if (cb) cb.checked = !!val;
-    const badge = document.getElementById('strict-exam-status-badge');
-    if (badge) {
-      badge.textContent = val ? 'Đang bật' : 'Đang tắt';
-      badge.className = val
+    const on = !!val;
+    try { localStorage.setItem(KEY_ENABLED, on ? '1' : '0'); } catch (_) {}
+    getToggleCheckboxes().forEach(cb => { cb.checked = on; });
+    ['strict-exam-status-badge', 'strict-exam-banks-badge'].forEach(id => {
+      const badge = document.getElementById(id);
+      if (!badge) return;
+      badge.textContent = on ? 'Đang bật' : 'Đang tắt';
+      badge.className = on
         ? 'text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-rose-600 text-white'
         : 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300';
-    }
+    });
   }
 
   function initToggleUI() {
     const saved = localStorage.getItem(KEY_ENABLED) === '1';
     setEnabled(saved);
-    const cb = document.getElementById('toggle-strict-exam');
-    if (cb && !cb.dataset.strictBound) {
-      cb.dataset.strictBound = '1';
-      cb.addEventListener('change', () => setEnabled(cb.checked));
-    }
+    getToggleCheckboxes().forEach(cb => {
+      if (!cb.dataset.strictBound) {
+        cb.dataset.strictBound = '1';
+        cb.addEventListener('change', () => setEnabled(cb.checked));
+      }
+    });
   }
 
   function requestSafeFullscreen() {
@@ -224,6 +232,12 @@
     persistSession({ exited: true });
   }
 
+  function onPopState() {
+    if (!active) return;
+    try { history.pushState({ hoa12StrictLock: true }, '', location.href); } catch (_) {}
+    if (onToastFn) onToastFn('🛡️ Chế độ thi nghiêm túc: Không thể bấm Quay lại khi đang làm bài — hãy nộp bài trước!');
+  }
+
   function onContextMenu(e) {
     if (!active) return;
     e.preventDefault();
@@ -267,6 +281,8 @@
     document.addEventListener('visibilitychange', onVisibilityChange);
     document.addEventListener('fullscreenchange', onFullscreenChange);
     document.addEventListener('webkitfullscreenchange', onFullscreenChange);
+    try { history.pushState({ hoa12StrictLock: true }, '', location.href); } catch (_) {}
+    window.addEventListener('popstate', onPopState);
     window.addEventListener('beforeunload', onBeforeUnload);
     window.addEventListener('pagehide', onPageHide);
     document.addEventListener('contextmenu', onContextMenu);
@@ -287,6 +303,7 @@
     document.removeEventListener('visibilitychange', onVisibilityChange);
     document.removeEventListener('fullscreenchange', onFullscreenChange);
     document.removeEventListener('webkitfullscreenchange', onFullscreenChange);
+    window.removeEventListener('popstate', onPopState);
     window.removeEventListener('beforeunload', onBeforeUnload);
     window.removeEventListener('pagehide', onPageHide);
     document.removeEventListener('contextmenu', onContextMenu);
@@ -346,7 +363,7 @@
   }
 
   global.Hoa12StrictExam = {
-    version: '1.0.0',
+    version: '1.1.0',
     isEnabled,
     setEnabled,
     initToggleUI,

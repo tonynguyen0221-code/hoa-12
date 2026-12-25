@@ -1501,6 +1501,7 @@
       updateAntiRepeatBadge();
 
       state.exam = built;
+      if (window.Hoa12Highlighter) window.Hoa12Highlighter.resetSession();
       document.getElementById('exam-lobby').classList.add('hidden');
       document.getElementById('exam-result').classList.add('hidden');
       document.getElementById('exam-active').classList.remove('hidden');
@@ -1583,14 +1584,14 @@
           opts.map(op => {
             const letter = op.trim()[0];
             const sel = curAns === letter;
-            return `<button type="button" data-ex-mcq="${letter}" class="text-left px-4 py-3 rounded-xl border text-sm transition chem break-words overflow-hidden flex items-baseline ${sel ? 'bg-blue-600 text-white border-blue-600 font-semibold' : 'border-slate-200 dark:border-slate-700 hover:border-blue-400'}">${formatExamOption(op)}</button>`;
+            return `<button type="button" data-ex-mcq="${letter}" class="text-left px-4 py-3 rounded-xl border text-sm transition chem break-words overflow-hidden flex items-baseline ${sel ? 'bg-blue-600 text-white border-blue-600 font-semibold' : 'border-slate-200 dark:border-slate-700 hover:border-blue-400'}"><span class="hl-zone flex items-baseline w-full" data-hl-zone="mcq-${letter}">${formatExamOption(op)}</span></button>`;
           }).join('') + `</div>`;
       } else if (q.type === 'tf') {
         const arr = Array.isArray(curAns) ? curAns : [];
         inputHtml = `<div class="space-y-2.5 mt-4">` +
           q.statements.map((st, sIdx) => `
             <div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <div class="text-sm chem"><strong>${st.label})</strong> ${renderChemArrows(st.text)}</div>
+              <div class="text-sm chem hl-zone" data-hl-zone="tf-${sIdx}"><strong>${st.label})</strong> ${renderChemArrows(st.text)}</div>
               <div class="flex gap-1.5 shrink-0">
                 <button type="button" data-ex-tf="${sIdx}:true" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${arr[sIdx] === true ? 'bg-emerald-600 text-white border-emerald-600' : 'border-slate-300 dark:border-slate-600'}">Đúng</button>
                 <button type="button" data-ex-tf="${sIdx}:false" class="px-3 py-1.5 rounded-lg text-xs font-bold border ${arr[sIdx] === false ? 'bg-rose-600 text-white border-rose-600' : 'border-slate-300 dark:border-slate-600'}">Sai</button>
@@ -1613,7 +1614,7 @@
           </div>
           <span class="text-xs text-slate-400">${q.chapter}</span>
         </div>
-        <div class="q-stem text-[14px] sm:text-[15.5px] leading-relaxed chem">${formatExamStem(q.stem, q.traps, false)}</div>
+        <div class="q-stem hl-zone text-[14px] sm:text-[15.5px] leading-relaxed chem" data-hl-zone="stem">${formatExamStem(q.stem, q.traps, false)}</div>
         ${q.image ? `<div class="exam-fig-wrap"><img src="${q.image}" loading="lazy" decoding="async" data-zoom-src="${q.image}" data-zoom-cap="${escapeHtml(q.chapter)}" class="diagram-thumb max-h-72 w-auto max-w-full rounded-xl border border-slate-200 dark:border-slate-700 bg-white p-1.5 object-contain" alt="Sơ đồ" /><p class="text-[11px] text-slate-400 mt-1 flex items-center gap-1"><i data-lucide="zoom-in" class="w-3 h-3"></i>Nhấn vào hình để phóng to</p></div>` : ''}
         ${inputHtml}
       `;
@@ -1621,8 +1622,12 @@
       const z = card.querySelector('[data-zoom-src]');
       if (z) z.addEventListener('click', () => openLightbox(z.dataset.zoomSrc, z.dataset.zoomCap));
 
+      if (window.Hoa12Highlighter) window.Hoa12Highlighter.restoreForQuestion(card, ex.idx);
       card.querySelectorAll('[data-ex-mcq]').forEach(b => {
         b.addEventListener('click', () => {
+          if (window.Hoa12Highlighter && window.Hoa12Highlighter.consumeRecentDrag()) return;
+          const sel = window.getSelection ? window.getSelection() : null;
+          if (window.Hoa12Highlighter && window.Hoa12Highlighter.isEnabled() && sel && !sel.isCollapsed) return;
           ex.answers[ex.idx] = b.dataset.exMcq;
           renderExamQuestion();
         });
@@ -1662,6 +1667,7 @@
       if (!state.exam) return;
       const strictReason = (typeof autoReason === 'string' && autoReason.trim()) ? autoReason.trim() : '';
       if (window.Hoa12StrictExam) window.Hoa12StrictExam.stop();
+      if (window.Hoa12Highlighter) window.Hoa12Highlighter.resetSession();
       recordExamTime();
       clearInterval(examTimerId);
       const ex = state.exam;
@@ -2192,14 +2198,25 @@
           preset: bankMeta.id.includes('tinh-hoa') ? 'tinhhoa' : 'bank',
           presetLabel: `${bankMeta.title} (${mins} phút)`
         };
+        if (window.Hoa12Highlighter) window.Hoa12Highlighter.resetSession();
         document.getElementById('exam-lobby').classList.add('hidden');
         document.getElementById('exam-result').classList.add('hidden');
         document.getElementById('exam-active').classList.remove('hidden');
         document.getElementById('hero-stats')?.classList.add('hidden');
+        if (window.Hoa12StrictExam && window.Hoa12StrictExam.isEnabled()) {
+          window.Hoa12StrictExam.start({
+            getExam: () => state.exam,
+            onAutoSubmit: (reason) => submitExam(reason),
+            onToast: toast
+          });
+        }
         renderExamQuestion();
         examTimerId = setInterval(() => {
           if (!state.exam) return;
           state.exam.elapsedSec += 1;
+          if (window.Hoa12StrictExam && window.Hoa12StrictExam.isActive()) {
+            window.Hoa12StrictExam.persistSession();
+          }
           if (state.exam.remainingSec !== null) {
             state.exam.remainingSec -= 1;
             const tStr = formatClock(state.exam.remainingSec);
@@ -2632,6 +2649,9 @@
       updateTinhHoaPoolBadge();
       renderBankLibrary();
       renderChapters();
+      if (window.Hoa12Highlighter) {
+        window.Hoa12Highlighter.init();
+      }
       if (window.Hoa12StrictExam) {
         window.Hoa12StrictExam.initToggleUI();
         window.Hoa12StrictExam.checkAbandonedSession(state.questions, (examObj, reason) => {

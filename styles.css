@@ -956,3 +956,66 @@ body.strict-exam-active #exam-question-card textarea {
     flex: 1 1 0%;
   }
 }
+
+/* Exam Highlighter Tool — Compatible with Strict Exam Mode (select-to-highlight only, copy stays locked) */
+body.strict-exam-active.hl-mode-active #exam-question-card .hl-zone {
+  user-select: text;
+  -webkit-user-select: text;
+}
+body.hl-mode-active #exam-question-card .hl-zone {
+  cursor: text;
+}
+body.hl-eraser-active #exam-question-card mark.hl-mark {
+  cursor: pointer;
+  outline: 1.5px dashed rgba(225, 29, 72, 0.7);
+}
+mark.hl-mark {
+  color: inherit;
+  border-radius: 0.22rem;
+  padding: 0.02rem 0.14rem;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: filter 0.15s ease;
+}
+body.hl-mode-active mark.hl-mark:hover {
+  filter: brightness(0.92);
+  cursor: pointer;
+}
+mark.hl-mark.hl-yellow { background-color: #fef08a; }
+mark.hl-mark.hl-green  { background-color: #bbf7d0; }
+mark.hl-mark.hl-pink   { background-color: #fbcfe8; }
+mark.hl-mark.hl-blue   { background-color: #bae6fd; }
+
+.dark mark.hl-mark.hl-yellow { background-color: rgba(250, 204, 21, 0.34); }
+.dark mark.hl-mark.hl-green  { background-color: rgba(74, 222, 128, 0.30); }
+.dark mark.hl-mark.hl-pink   { background-color: rgba(244, 114, 182, 0.32); }
+.dark mark.hl-mark.hl-blue   { background-color: rgba(56, 189, 248, 0.30); }
+
+#btn-hl-toggle.hl-btn-on {
+  background-color: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+.dark #btn-hl-toggle.hl-btn-on {
+  background-color: rgba(245, 158, 11, 0.2);
+  border-color: #f59e0b;
+  color: #fde68a;
+}
+#btn-hl-toggle.hl-btn-on [data-hl-state] {
+  background-color: #f59e0b;
+  color: #ffffff;
+}
+#btn-hl-eraser.hl-btn-eraser-on {
+  background-color: #ffe4e6;
+  border-color: #e11d48;
+  color: #be123c;
+}
+.dark #btn-hl-eraser.hl-btn-eraser-on {
+  background-color: rgba(225, 29, 72, 0.25);
+  border-color: #fb7185;
+  color: #fecdd3;
+}
+.hl-swatch-btn.hl-swatch-active {
+  box-shadow: 0 0 0 2.5px #2563eb;
+  transform: scale(1.12);
+}

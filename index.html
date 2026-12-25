@@ -523,6 +523,13 @@
               <input id="bank-search" type="search" placeholder="Tìm tên đề (Tinh Hoa, Bắc Ninh...)" class="w-full text-xs pl-8 pr-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
             </div>
           </div>
+          <div class="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-xl bg-rose-50/75 dark:bg-rose-950/25 border border-rose-200/80 dark:border-rose-800/60">
+            <label for="toggle-strict-exam-banks" class="flex items-center gap-2 cursor-pointer select-none text-xs font-bold text-rose-800 dark:text-rose-200">
+              <input id="toggle-strict-exam-banks" type="checkbox" class="w-4 h-4 rounded accent-rose-600 cursor-pointer shrink-0" />
+              <span>🛡️ Áp dụng Chế độ thi nghiêm túc cho bộ đề gốc</span>
+            </label>
+            <span id="strict-exam-banks-badge" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300">Đang tắt</span>
+          </div>
           <div id="bank-group-pills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
             <button type="button" data-bank-group="all" class="bank-group-pill active whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">Tất cả</button>
             <button type="button" data-bank-group="exam" class="bank-group-pill whitespace-nowrap px-3 py-1 rounded-full text-xs font-semibold border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800">Đề Tinh Hoa &amp; Thi thử</button>
@@ -559,6 +566,28 @@
         </div>
 
         <div class="lg:col-span-8 min-w-0 max-w-full space-y-4">
+          <!-- Exam Highlighter Toolbar -->
+          <div id="exam-hl-toolbar" class="flex flex-wrap items-center justify-between gap-2 px-3 py-2 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+            <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+              <button id="btn-hl-toggle" type="button" aria-pressed="false" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-bold text-slate-700 dark:text-slate-200 hover:border-amber-400 transition">
+                <span>🖍️ Highlight</span>
+                <span data-hl-state class="text-[10px] font-extrabold px-1.5 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-700 text-slate-600 dark:text-slate-300">Tắt</span>
+              </button>
+              <div class="flex items-center gap-1.5 pl-1">
+                <button type="button" data-hl-color="yellow" title="Màu vàng" aria-label="Highlight vàng" class="hl-swatch-btn w-6 h-6 rounded-full border-2 border-white dark:border-slate-800 shadow-sm transition hover:scale-110" style="background:#fde047"></button>
+                <button type="button" data-hl-color="green" title="Màu xanh lá" aria-label="Highlight xanh lá" class="hl-swatch-btn w-6 h-6 rounded-full border-2 border-white dark:border-slate-800 shadow-sm transition hover:scale-110" style="background:#86efac"></button>
+                <button type="button" data-hl-color="pink" title="Màu hồng" aria-label="Highlight hồng" class="hl-swatch-btn w-6 h-6 rounded-full border-2 border-white dark:border-slate-800 shadow-sm transition hover:scale-110" style="background:#f9a8d4"></button>
+                <button type="button" data-hl-color="blue" title="Màu xanh dương" aria-label="Highlight xanh dương" class="hl-swatch-btn w-6 h-6 rounded-full border-2 border-white dark:border-slate-800 shadow-sm transition hover:scale-110" style="background:#7dd3fc"></button>
+              </div>
+              <button id="btn-hl-eraser" type="button" aria-pressed="false" title="Chạm vào chữ đã tô để xóa" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-semibold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                <span>🧹 Tẩy</span>
+              </button>
+              <button id="btn-hl-clear-q" type="button" disabled title="Xóa hết highlight ở câu này" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition opacity-40">
+                <span>Xóa câu này</span>
+              </button>
+            </div>
+            <span class="hidden md:inline text-[11px] text-slate-400">Bôi đen chữ để tô • Nhấn vùng tô để xóa</span>
+          </div>
           <div id="exam-question-card" class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-6 border border-slate-200 dark:border-slate-800 shadow-sm min-w-0 max-w-full overflow-hidden"></div>
           <div class="grid grid-cols-2 sm:flex sm:items-center sm:justify-between gap-3">
             <button id="btn-exam-prev" type="button" class="min-h-[44px] px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 font-semibold text-sm hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-40 inline-flex items-center justify-center gap-1.5">
@@ -738,7 +767,8 @@
   
   <script src="data-manager.js?v=2.3"></script>
   <script src="exam-formatter.js?v=2.97"></script>
-  <script src="strict-exam.js?v=2.97"></script>
-  <script src="app.js?v=2.97"></script>
+  <script src="strict-exam.js?v=2.98"></script>
+  <script src="exam-highlighter.js?v=2.98"></script>
+  <script src="app.js?v=2.98"></script>
 </body>
 </html>
