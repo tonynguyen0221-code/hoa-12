@@ -888,8 +888,79 @@
       return idx === -1 ? 999 : idx;
     }
 
+    // =========================================================================
+    // RUNTIME SELF-HEALING QUESTION GUARD (v2.334)
+    // Tự động làm sạch lỗi nhẹ và chặn câu lỗi nặng không cho hiện ra đề thi
+    // =========================================================================
+    window.__hoa12Quarantined = window.__hoa12Quarantined || [];
+
+    function guardAndRepairQuestions(list) {
+      if (!Array.isArray(list)) return;
+      const cleanTxt = s => String(s || '').replace(/<[^>]+>/g, ' ').trim();
+      const idxToLet = { 0: 'A', 1: 'B', 2: 'C', 3: 'D', '0': 'A', '1': 'B', '2': 'C', '3': 'D' };
+      for (let i = list.length - 1; i >= 0; i--) {
+        const q = list[i];
+        if (!q || typeof q !== 'object') { list.splice(i, 1); continue; }
+        if (q._disabled === true) {
+          window.__hoa12Quarantined.push({ id: q.id, reason: 'Flagged _disabled by auto-audit' });
+          list.splice(i, 1);
+          continue;
+        }
+        // Auto-strip stray JS artifacts
+        if (typeof q.stem === 'string' && /\b(?:undefined|NaN|\[object Object\])\b/.test(q.stem)) {
+          q.stem = q.stem.replace(/\b(?:undefined|NaN|\[object Object\])\b/g, '').trim();
+        }
+        if (typeof q.solution === 'string' && /\b(?:undefined|NaN|\[object Object\])\b/.test(q.solution)) {
+          q.solution = q.solution.replace(/\b(?:undefined|NaN|\[object Object\])\b/g, '').trim();
+        }
+        const stem = cleanTxt(q.stem);
+        const sol = cleanTxt(q.solution);
+        let fatal = null;
+
+        if (!stem) {
+          fatal = 'Empty stem';
+        } else if (q.type === 'mcq') {
+          if (!Array.isArray(q.options) || q.options.length < 4) fatal = 'Missing MCQ options';
+          else {
+            const ansLet = idxToLet[q.answer] || String(q.answer || '').trim().toUpperCase();
+            if (!['A', 'B', 'C', 'D'].includes(ansLet)) fatal = 'Invalid MCQ answer';
+            else {
+              const mAll = [...sol.matchAll(/(?:chọn|đáp án(?:\s+đúng)?(?:\s+là)?)\s*[:\-]?\s*([A-D])(?:\.|\b)(?!\w)/gi)];
+              if (mAll.length && mAll[mAll.length - 1][1].toUpperCase() !== ansLet && !/in nhầm|sai đáp án/i.test(sol)) {
+                fatal = `MCQ answer (${ansLet}) != solution (${mAll[mAll.length - 1][1].toUpperCase()})`;
+              }
+            }
+          }
+        } else if (q.type === 'tf') {
+          if (!Array.isArray(q.statements) || q.statements.length < 4) fatal = 'Missing TF statements';
+        }
+
+        // Cross-style marker guard: stem has (1)..(k) without lettered items, while sol cites (a)..(h)
+        if (!fatal && (q.type === 'mcq' || q.type === 'sa')) {
+          const stemNums = new Set([...stem.matchAll(/\(([1-9])\)/g)].map(m => m[1]));
+          const stemLets = new Set([...stem.matchAll(/(?:^|\s|\()([a-h])(?:\)|\.)/g)].map(m => m[1]));
+          const solLets = new Set([...sol.matchAll(/\(([a-h])\)/g)].map(m => m[1]).filter(c => c !== 'g'));
+          if (stemNums.size >= 3 && stemLets.size === 0 && solLets.size >= 1 && !/chùm \(a\)|\(a\).*\([1-9]\)/i.test(sol)) {
+            fatal = 'Cross-style numbering mismatch (1..N vs a..h)';
+          }
+          // Auto-fix Đúng/Sai prompt inversion on the fly
+          const asksDung = /(?:số phát biểu đúng|bao nhiêu phát biểu đúng|số nhận định đúng)/i.test(stem);
+          const asksSai = /(?:số phát biểu sai|bao nhiêu phát biểu sai|số phát biểu không đúng)/i.test(stem);
+          if (asksDung && !asksSai && /\d+\s*(?:phát biểu|nhận định)\s*(?:sai|không đúng)[\.\)\s,;]*(?:chọn|đáp án|⇒|→)/i.test(sol)) {
+            q.stem = String(q.stem).replace(/((?:Số|bao nhiêu)\s+(?:phát biểu|nhận định)\s+)đúng/i, '$1sai');
+          }
+        }
+
+        if (fatal) {
+          window.__hoa12Quarantined.push({ id: q.id || '?', reason: fatal });
+          list.splice(i, 1);
+        }
+      }
+    }
+
     function normalizeQuestionChapters(list) {
       if (!Array.isArray(list)) return;
+      guardAndRepairQuestions(list);
       list.forEach(q => {
         if (!q.rawChapter) q.rawChapter = q.chapter || '';
         q.chapter = canonicalChapter(q.rawChapter);
