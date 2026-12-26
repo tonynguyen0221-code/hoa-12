@@ -889,7 +889,7 @@
     }
 
     // =========================================================================
-    // RUNTIME SELF-HEALING QUESTION GUARD (v2.334)
+    // RUNTIME SELF-HEALING QUESTION GUARD (v2.335)
     // Tự động làm sạch lỗi nhẹ và chặn câu lỗi nặng không cho hiện ra đề thi
     // =========================================================================
     window.__hoa12Quarantined = window.__hoa12Quarantined || [];
@@ -948,6 +948,13 @@
           const asksSai = /(?:số phát biểu sai|bao nhiêu phát biểu sai|số phát biểu không đúng)/i.test(stem);
           if (asksDung && !asksSai && /\d+\s*(?:phát biểu|nhận định)\s*(?:sai|không đúng)[\.\)\s,;]*(?:chọn|đáp án|⇒|→)/i.test(sol)) {
             q.stem = String(q.stem).replace(/((?:Số|bao nhiêu)\s+(?:phát biểu|nhận định)\s+)đúng/i, '$1sai');
+          }
+        }
+
+        // Missing-image guard: hide questions that ask to look at a diagram/figure when no image exists
+        if (!fatal && !q.image && !q.img && !q.images && !/<img|<svg/i.test(String(q.stem || ''))) {
+          if (/(?:hình dưới đây|như hình dưới|như hình vẽ|ở hình bên|như hình bên|trong hình vẽ bên|được biểu diễn như hình)/i.test(stem)) {
+            fatal = 'References missing diagram/image';
           }
         }
 
