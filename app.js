@@ -930,6 +930,19 @@
         sumEl.textContent = `Hiển thị ${list.length.toLocaleString('vi-VN')} ${kindTxt}`;
       }
 
+      if (window.Hoa12Theory) {
+        window.Hoa12Theory.renderInlineBox(document.getElementById('chapter-theory-box'), c, {
+          onSelectChapter: (ch) => {
+            const sel = document.getElementById('filter-chapter');
+            if (sel) sel.value = ch;
+            PAGE_LIMIT.chapters = PAGE_SIZE;
+            renderChapters();
+          },
+          onJumpToExercises: () => {
+            document.getElementById('chapters-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+      }
       const el = document.getElementById('chapters-list');
       if (!list.length) {
         el.innerHTML = `<div class="bg-white dark:bg-slate-900 rounded-2xl p-10 text-center text-slate-500 border border-slate-200 dark:border-slate-800">Không tìm thấy câu hỏi phù hợp bộ lọc.</div>`;
@@ -945,6 +958,11 @@
       );
       const badge = document.getElementById('basic-count-badge');
       if (badge) badge.textContent = `${list.length} câu`;
+      if (window.Hoa12Theory) {
+        window.Hoa12Theory.renderInlineBox(document.getElementById('basic-theory-bar'), 'all', {
+          onSelectChapter: (ch) => window.Hoa12Theory.openModal(ch)
+        });
+      }
       renderPaginatedList(el, list, 'basic', { forceTrap: false });
     }
 
@@ -2652,6 +2670,9 @@
             <button type="button" data-ch-exam="${escapeHtml(d.canonical)}" class="flex-1 py-1.5 px-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold transition inline-flex items-center justify-center gap-1">
               <i data-lucide="play" class="w-3 h-3"></i>Thi thử
             </button>
+            <button type="button" data-ch-theory="${escapeHtml(d.canonical)}" title="Đọc lý thuyết cơ bản chương này" class="py-1.5 px-2 rounded-lg border border-indigo-200 dark:border-indigo-700 bg-indigo-50/80 dark:bg-indigo-950/50 hover:border-indigo-400 text-indigo-700 dark:text-indigo-200 text-[11px] font-semibold transition">
+              📖 LT
+            </button>
             <button type="button" data-ch-practice="${escapeHtml(d.canonical)}" title="Luyện tập chương này" class="py-1.5 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 hover:border-blue-400 text-slate-700 dark:text-slate-200 text-[11px] font-semibold transition">
               Ôn
             </button>
@@ -2659,6 +2680,29 @@
         </div>`;
       }).join('');
 
+      grid.querySelectorAll('[data-ch-theory]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (!window.Hoa12Theory) return;
+          const ch = btn.dataset.chTheory;
+          window.Hoa12Theory.openModal(ch, {
+            onExam: (targetCh) => startChapterExam(targetCh),
+            onPractice: (targetCh) => {
+              activeBankFilter = null;
+              chapterKindFilter = 'all';
+              syncKindFilterPills();
+              document.getElementById('filter-grade').value = 'all';
+              document.getElementById('filter-type').value = 'all';
+              document.getElementById('filter-search').value = '';
+              const sel = document.getElementById('filter-chapter');
+              if (sel) sel.value = targetCh;
+              PAGE_LIMIT.chapters = PAGE_SIZE;
+              switchTab('practice');
+              renderChapters();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+          });
+        });
+      });
       grid.querySelectorAll('[data-ch-exam]').forEach(btn => {
         btn.addEventListener('click', () => startChapterExam(btn.dataset.chExam));
       });
