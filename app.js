@@ -605,25 +605,69 @@
             return `<button type="button" data-pick-mcq="${q.id}" data-val="${letter}" class="text-left px-3.5 py-2.5 rounded-xl border text-xs sm:text-sm transition chem flex items-baseline gap-1 ${cls}"><span class="flex-1 min-w-0 flex items-baseline">${formatExamOption(op)}</span>${tagHtml}</button>`;
           }).join('') + `</div>`;
       } else if (q.type === 'tf') {
+        const revealed = !!prev;
+        let tfCorrectCnt = 0;
+        const tfWrongLabels = [];
+        const tfRowsHtml = q.statements.map((st, idx) => {
+          const u = prev
+            ? (Array.isArray(prev.userAns) ? prev.userAns[idx] : null)
+            : (tempTf[q.id] && tempTf[q.id][idx] !== undefined ? tempTf[q.id][idx] : null);
+          const isAnswered = (u === true || u === false);
+          const isRight = revealed && isAnswered && (u === st.ans);
+          const isWrong = revealed && isAnswered && (u !== st.ans);
+          const isBlank = revealed && !isAnswered;
+          if (isRight) tfCorrectCnt++;
+          else if (revealed) tfWrongLabels.push(st.label + ')');
+
+          const rowCls = isRight
+            ? 'border-emerald-400/80 dark:border-emerald-600/70 bg-emerald-50/75 dark:bg-emerald-950/30'
+            : isWrong
+              ? 'border-rose-400/90 dark:border-rose-600/80 bg-rose-50/80 dark:bg-rose-950/35'
+              : isBlank
+                ? 'border-amber-400/80 dark:border-amber-600/70 bg-amber-50/70 dark:bg-amber-950/25'
+                : 'border-slate-200 dark:border-slate-700/80 bg-slate-50/70 dark:bg-slate-800/40';
+
+          let statusPill = '';
+          if (isRight) {
+            statusPill = `<div class="mt-1.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300">✓ Đúng rồi • Đáp án: ${st.ans ? 'Đúng' : 'Sai'}</span></div>`;
+          } else if (isWrong) {
+            statusPill = `<div class="mt-1.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 dark:bg-rose-900/60 text-rose-700 dark:text-rose-300">✗ Bạn sai (bạn chọn ${u ? 'Đúng' : 'Sai'} → Đáp án: ${st.ans ? 'Đúng' : 'Sai'})</span></div>`;
+          } else if (isBlank) {
+            statusPill = `<div class="mt-1.5"><span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-300">○ Chưa chọn • Đáp án: ${st.ans ? 'Đúng' : 'Sai'}</span></div>`;
+          }
+
+          const trueBtnCls = u === true
+            ? (revealed ? (st.ans === true ? 'bg-emerald-600 text-white border-emerald-600 font-bold' : 'bg-rose-600 text-white border-rose-600 font-bold line-through') : 'tf-picked-true')
+            : (revealed && st.ans === true ? 'border-emerald-500 text-emerald-700 dark:text-emerald-300 bg-emerald-50/80 dark:bg-emerald-950/40 font-bold ring-1 ring-emerald-500/60' : 'border-slate-300 dark:border-slate-600 hover:bg-emerald-50 dark:hover:bg-emerald-950/30');
+          const falseBtnCls = u === false
+            ? (revealed ? (st.ans === false ? 'bg-emerald-600 text-white border-emerald-600 font-bold' : 'bg-rose-600 text-white border-rose-600 font-bold line-through') : 'tf-picked-false')
+            : (revealed && st.ans === false ? 'border-emerald-500 text-emerald-700 dark:text-emerald-300 bg-emerald-50/80 dark:bg-emerald-950/40 font-bold ring-1 ring-emerald-500/60' : 'border-slate-300 dark:border-slate-600 hover:bg-rose-50 dark:hover:bg-rose-950/30');
+
+          return `<div class="p-3 rounded-xl border ${rowCls} flex flex-col sm:flex-row sm:items-center justify-between gap-2 transition">
+            <div class="text-xs sm:text-sm chem">
+              <strong class="text-blue-600 dark:text-blue-400">${st.label})</strong> ${highlightTraps(renderChemArrows(st.text), q.traps, trapOn)}
+              ${(trapOn && st.trap) ? `<div class="mt-1 text-[11px] text-rose-600 dark:text-rose-400 font-medium">💡 Soi bẫy: ${st.trap}</div>` : ''}
+              ${statusPill}
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button type="button" data-tf-btn="${q.id}:${idx}:true" class="px-3 py-1 rounded-lg text-xs font-semibold border transition ${trueBtnCls}">${revealed && st.ans === true ? '✓ ' : (isWrong && u === true ? '✗ ' : '')}Đúng</button>
+              <button type="button" data-tf-btn="${q.id}:${idx}:false" class="px-3 py-1 rounded-lg text-xs font-semibold border transition ${falseBtnCls}">${revealed && st.ans === false ? '✓ ' : (isWrong && u === false ? '✗ ' : '')}Sai</button>
+            </div>
+          </div>`;
+        }).join('');
+
+        const tfPtsTable = [0, 0.1, 0.25, 0.5, 1.0];
+        const tfSummaryHtml = revealed
+          ? `<div class="mt-2 px-3 py-2 rounded-xl text-xs font-bold flex flex-wrap items-center justify-between gap-2 ${tfCorrectCnt === 4 ? 'bg-emerald-100/90 dark:bg-emerald-950/50 text-emerald-800 dark:text-emerald-200 border border-emerald-300 dark:border-emerald-800' : 'bg-rose-50/90 dark:bg-rose-950/40 text-rose-800 dark:text-rose-200 border border-rose-200 dark:border-rose-800/70'}">
+              <span>${tfCorrectCnt === 4 ? '✓ Đúng trọn 4/4 ý' : `Đúng ${tfCorrectCnt}/4 ý • Chưa đúng: ${tfWrongLabels.join(', ')}`}</span>
+              <span>+${tfPtsTable[tfCorrectCnt].toFixed(2).replace('.', ',')} điểm</span>
+            </div>`
+          : '';
+
         bodyHtml = `<div class="space-y-2 mt-3" data-q-tf="${q.id}">` +
-          q.statements.map((st, idx) => {
-            const u = prev
-              ? (Array.isArray(prev.userAns) ? prev.userAns[idx] : null)
-              : (tempTf[q.id] && tempTf[q.id][idx] !== undefined ? tempTf[q.id][idx] : null);
-            const revealed = !!prev;
-            return `<div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700/80 bg-slate-50/70 dark:bg-slate-800/40 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-              <div class="text-xs sm:text-sm chem">
-                <strong class="text-blue-600 dark:text-blue-400">${st.label})</strong> ${highlightTraps(renderChemArrows(st.text), q.traps, trapOn)}
-                ${(trapOn && st.trap) ? `<div class="mt-1 text-[11px] text-rose-600 dark:text-rose-400 font-medium">💡 Soi bẫy: ${st.trap}</div>` : ''}
-                ${revealed ? `<span class="ml-2 text-[11px] font-bold ${st.ans ? 'text-emerald-600' : 'text-rose-600'}">[Đáp án: ${st.ans ? 'Đúng' : 'Sai'}]</span>` : ''}
-              </div>
-              <div class="flex items-center gap-1.5 shrink-0">
-                <button type="button" data-tf-btn="${q.id}:${idx}:true" class="px-3 py-1 rounded-lg text-xs font-semibold border transition ${u === true ? 'tf-picked-true' : 'border-slate-300 dark:border-slate-600 hover:bg-emerald-50 dark:hover:bg-emerald-950/30'}">Đúng</button>
-                <button type="button" data-tf-btn="${q.id}:${idx}:false" class="px-3 py-1 rounded-lg text-xs font-semibold border transition ${u === false ? 'tf-picked-false' : 'border-slate-300 dark:border-slate-600 hover:bg-rose-50 dark:hover:bg-rose-950/30'}">Sai</button>
-              </div>
-            </div>`;
-          }).join('') +
-          `<button type="button" data-check-tf="${q.id}" class="mt-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">Kiểm tra 4 ý</button></div>`;
+          tfRowsHtml +
+          tfSummaryHtml +
+          `<button type="button" data-check-tf="${q.id}" class="mt-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition">${revealed ? 'Kiểm tra lại 4 ý' : 'Kiểm tra 4 ý'}</button></div>`;
       } else {
         const val = prev && prev.userAns !== undefined ? prev.userAns : '';
         bodyHtml = `<div class="mt-3.5 space-y-2">
@@ -2147,18 +2191,107 @@
             </div>
           </div>
 
+          <div id="exam-result-map" class="p-4 rounded-2xl bg-slate-50/90 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 class="text-sm font-extrabold text-slate-900 dark:text-slate-100 flex items-center gap-1.5">
+                  <i data-lucide="layout-grid" class="w-4 h-4 text-blue-600 dark:text-blue-400"></i>
+                  Bảng số câu (bấm vào câu để nhảy tới ngay)
+                </h3>
+                <div class="flex flex-wrap items-center gap-3 mt-1 text-xs font-bold">
+                  <span class="inline-flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span>
+                    Đúng: ${details.filter(d => d.ok).length}
+                  </span>
+                  <span class="inline-flex items-center gap-1.5 text-rose-600 dark:text-rose-400">
+                    <span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block"></span>
+                    Sai: ${details.filter(d => !d.ok).length}
+                  </span>
+                </div>
+              </div>
+              <div class="inline-flex items-center gap-1 p-1 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-[11px] font-bold">
+                <button type="button" data-res-filter="all" class="px-2.5 py-1 rounded-lg bg-blue-600 text-white transition">Tất cả (${details.length})</button>
+                <button type="button" data-res-filter="wrong" class="px-2.5 py-1 rounded-lg text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition">Chỉ câu sai (${details.filter(d => !d.ok).length})</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-7 sm:grid-cols-10 md:grid-cols-14 gap-1.5">
+              ${details.map(d => {
+                const btnCls = d.ok
+                  ? 'bg-emerald-500 hover:bg-emerald-600 text-white border-emerald-600/30'
+                  : 'bg-rose-500 hover:bg-rose-600 text-white border-rose-600/30';
+                return `<button type="button" data-jump-res="${d.i}" title="Câu ${d.i} (Phần ${d.part}) — ${d.ok ? 'Đúng' : 'Sai'}" class="h-9 rounded-xl border text-xs font-extrabold shadow-xs transition active:scale-95 flex flex-col items-center justify-center leading-none ${btnCls}">
+                  <span>${d.i}</span>
+                  <span class="text-[8px] opacity-85 mt-0.5">P${d.part}</span>
+                </button>`;
+              }).join('')}
+            </div>
+          </div>
+
           <button id="btn-retry-exam" type="button" class="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm inline-flex items-center gap-2">
             <i data-lucide="rotate-ccw" class="w-4 h-4"></i>Trộn đề mới
           </button>
         </div>
 
-        <div class="space-y-3">
-          ${details.map(d => renderQuestionCard(d.q, { displayNum: d.i })).join('')}
+        <div id="exam-result-cards" class="space-y-3">
+          ${details.map(d => `<div id="exam-res-q-${d.i}" data-res-ok="${d.ok ? '1' : '0'}" class="scroll-mt-24 rounded-2xl transition-all duration-300">
+            <div class="flex items-center justify-between px-1 pb-1">
+              <span class="text-[11px] font-bold ${d.ok ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}">
+                ${d.ok ? `✓ Câu ${d.i} (Phần ${d.part}) — Đúng (+${d.pts.toFixed(2)}đ)` : `✗ Câu ${d.i} (Phần ${d.part}) — Chưa đúng (+${d.pts.toFixed(2)}/${d.mx.toFixed(2)}đ)`}
+              </span>
+              <button type="button" data-back-to-map class="text-[11px] font-semibold text-blue-600 dark:text-blue-400 hover:underline">↑ Về bảng số câu</button>
+            </div>
+            ${renderQuestionCard(d.q, { displayNum: d.i })}
+          </div>`).join('')}
         </div>
       `;
       document.getElementById('btn-retry-exam').addEventListener('click', () => {
         res.classList.add('hidden');
         document.getElementById('exam-lobby').classList.remove('hidden');
+      });
+
+      const applyResFilter = (mode) => {
+        res.querySelectorAll('[data-res-filter]').forEach(b => {
+          const active = b.dataset.resFilter === mode;
+          if (active) {
+            b.className = 'px-2.5 py-1 rounded-lg bg-blue-600 text-white transition';
+          } else {
+            b.className = b.dataset.resFilter === 'wrong'
+              ? 'px-2.5 py-1 rounded-lg text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition'
+              : 'px-2.5 py-1 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition';
+          }
+        });
+        res.querySelectorAll('#exam-result-cards > [data-res-ok]').forEach(wrap => {
+          wrap.classList.toggle('hidden', mode === 'wrong' && wrap.dataset.resOk === '1');
+        });
+      };
+
+      res.querySelectorAll('[data-res-filter]').forEach(btn => {
+        btn.addEventListener('click', () => applyResFilter(btn.dataset.resFilter));
+      });
+
+      res.querySelectorAll('[data-jump-res]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const num = btn.dataset.jumpRes;
+          const target = document.getElementById(`exam-res-q-${num}`);
+          if (!target) return;
+          if (target.classList.contains('hidden')) applyResFilter('all');
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          target.classList.add('ring-2', 'ring-blue-500', 'ring-offset-2', 'dark:ring-offset-slate-950');
+          if (target.dataset.resOk === '0') {
+            const solBox = target.querySelector('[data-sol-box]');
+            if (solBox) solBox.classList.remove('hidden');
+          }
+          setTimeout(() => {
+            target.classList.remove('ring-2', 'ring-blue-500', 'ring-offset-2', 'dark:ring-offset-slate-950');
+          }, 1600);
+        });
+      });
+
+      res.querySelectorAll('[data-back-to-map]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById('exam-result-map')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
       });
       document.getElementById('btn-replay-verdict')?.addEventListener('click', () => {
         if (window.Hoa12Verdict) window.Hoa12Verdict.showPopup(verdictPayload);
