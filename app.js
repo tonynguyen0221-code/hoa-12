@@ -54,8 +54,37 @@
       } catch (e) {}
     }
 
+    function buildImgRetryCandidates(origSrc) {
+      if (!origSrc || /^https?:|^data:/i.test(origSrc)) return [];
+      const clean = origSrc.replace(/^\.\//, '').replace(/^\//, '');
+      const parts = clean.split('/');
+      const base = parts[parts.length - 1];
+      const cands = [];
+      if (clean.startsWith('images/')) {
+        const rest = clean.slice('images/'.length);
+        if (rest.includes('/')) cands.push('images/' + base);
+        cands.push('images/images/' + rest);
+        if (rest.includes('/')) cands.push('images/images/' + base);
+        cands.push('images/moon/' + base);
+      } else {
+        cands.push('images/' + base);
+      }
+      return [...new Set(cands.filter(u => u !== clean && u !== origSrc))];
+    }
+
     function markImgFallback(img) {
       if (!img || img.dataset.fbApplied) return;
+      const orig = img.dataset.origSrc || img.getAttribute('src') || '';
+      if (!img.dataset.origSrc) img.dataset.origSrc = orig;
+      const tried = Number(img.dataset.retryIdx || '0');
+      const cands = buildImgRetryCandidates(orig);
+      if (tried < cands.length) {
+        const nextSrc = cands[tried];
+        img.dataset.retryIdx = String(tried + 1);
+        img.setAttribute('src', nextSrc);
+        if (img.dataset.zoomSrc) img.dataset.zoomSrc = nextSrc;
+        return;
+      }
       img.dataset.fbApplied = '1';
       const box = document.createElement('div');
       box.className = 'img-fallback-box';
