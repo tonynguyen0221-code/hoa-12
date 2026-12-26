@@ -23,6 +23,66 @@
     }
   </script>
   <link rel="stylesheet" href="styles.css?v=2.320" />
+  <style id="hoa12-table-fix-v2336">
+    .table-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 0.75rem 0;
+      border-radius: 0.75rem;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+    }
+    .dark .table-wrap {
+      border-color: #334155;
+      background: #0f172a;
+    }
+    .table-wrap table,
+    table.exam-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      line-height: 1.45;
+      margin: 0;
+    }
+    .table-wrap th,
+    .table-wrap td,
+    table.exam-table th,
+    table.exam-table td {
+      border: 1px solid #cbd5e1;
+      padding: 0.5rem 0.75rem;
+      text-align: left;
+      vertical-align: middle;
+      white-space: normal;
+      min-width: 72px;
+    }
+    .dark .table-wrap th,
+    .dark .table-wrap td,
+    .dark table.exam-table th,
+    .dark table.exam-table td {
+      border-color: #334155;
+    }
+    .table-wrap th,
+    table.exam-table th,
+    .table-wrap thead td {
+      background: #f1f5f9;
+      font-weight: 700;
+      color: #0f172a;
+    }
+    .dark .table-wrap th,
+    .dark table.exam-table th,
+    .dark .table-wrap thead td {
+      background: #1e293b;
+      color: #f8fafc;
+    }
+    .table-wrap tbody tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .dark .table-wrap tbody tr:nth-child(even) td {
+      background: rgba(30, 41, 59, 0.45);
+    }
+  </style>
 </head>
 <body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
   <!-- Header -->
@@ -965,6 +1025,6 @@
   <script src="exam-highlighter.js?v=2.100"></script>
   <script src="exam-verdict.js?v=2.320"></script>
   <script src="chapter-theory.js?v=2.330"></script>
-  <script src="app.js?v=2.335"></script>
+  <script src="app.js?v=2.336"></script>
 </body>
 </html>

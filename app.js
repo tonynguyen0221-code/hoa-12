@@ -889,7 +889,7 @@
     }
 
     // =========================================================================
-    // RUNTIME SELF-HEALING QUESTION GUARD (v2.335)
+    // RUNTIME SELF-HEALING QUESTION GUARD (v2.336)
     // Tự động làm sạch lỗi nhẹ và chặn câu lỗi nặng không cho hiện ra đề thi
     // =========================================================================
     window.__hoa12Quarantined = window.__hoa12Quarantined || [];
@@ -906,6 +906,20 @@
           list.splice(i, 1);
           continue;
         }
+        // Rule 23: Auto-wrap raw HTML <table> tags into responsive scrollable .table-wrap + .exam-table
+        const fixRawTables = html => {
+          if (typeof html !== 'string' || !/<table\b/i.test(html)) return html;
+          return html.replace(/(?:<div[^>]*class=["'][^"']*table-wrap[^"']*["'][^>]*>\s*)?<table([^>]*)>([\s\S]*?)<\/table>(?:\s*<\/div>)?/gi, (m, attrs, inner) => {
+            const cls = /class=/i.test(attrs)
+              ? attrs.replace(/class=(["'])(.*?)\1/i, (cm, qm, val) => val.includes('exam-table') ? cm : `class=${qm}${val} exam-table${qm}`)
+              : ` class="exam-table"${attrs}`;
+            return `<div class="table-wrap"><table${cls}>${inner}</table></div>`;
+          });
+        };
+        if (typeof q.stem === 'string') q.stem = fixRawTables(q.stem);
+        if (typeof q.question === 'string') q.question = fixRawTables(q.question);
+        if (typeof q.solution === 'string') q.solution = fixRawTables(q.solution);
+
         // Auto-strip stray JS artifacts
         if (typeof q.stem === 'string' && /\b(?:undefined|NaN|\[object Object\])\b/.test(q.stem)) {
           q.stem = q.stem.replace(/\b(?:undefined|NaN|\[object Object\])\b/g, '').trim();
