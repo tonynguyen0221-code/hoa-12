@@ -1,0 +1,508 @@
+[
+  {
+    "id": "ndc_hue27_p1c1",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho bảng giá trị thế điện cực chuẩn của các cặp oxi hoá – khử như sau:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Cặp oxi hóa – khử</th><th>Fe<sup>2+</sup>/Fe</th><th>Ni<sup>2+</sup>/Ni</th><th>Sn<sup>2+</sup>/Sn</th><th>Cu<sup>2+</sup>/Cu</th><th>Ag<sup>+</sup>/Ag</th></tr></thead><tbody><tr><td>Thế điện cực chuẩn (V)</td><td>−0,440</td><td>−0,257</td><td>−0,137</td><td>+0,340</td><td>+0,799</td></tr></tbody></table></div><p class=\"ask-box\">Pin Galvani được thiết lập từ 2 cặp oxi hóa – khử trong số các cặp trên có suất điện động lớn nhất là</p>",
+    "options": [
+      "Ni<sup>2+</sup>/Ni và Cu<sup>2+</sup>/Cu.",
+      "Sn<sup>2+</sup>/Sn và Ag<sup>+</sup>/Ag.",
+      "Fe<sup>2+</sup>/Fe và Cu<sup>2+</sup>/Cu.",
+      "Fe<sup>2+</sup>/Fe và Ag<sup>+</sup>/Ag."
+    ],
+    "answer": "D",
+    "solution": "<p>Suất điện động chuẩn của pin E°<sub>pin</sub> = E°<sub>cathode</sub> − E°<sub>anode</sub> đạt cực đại khi chọn cặp có E° lớn nhất (<strong>Ag<sup>+</sup>/Ag</strong>: +0,799 V) và cặp có E° nhỏ nhất (<strong>Fe<sup>2+</sup>/Fe</strong>: −0,440 V) ⇒ E°<sub>pin</sub> = 1,239 V. Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c2",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "image": "images/ndc_hue27_p1c2.webp",
+    "stem": "<p>Cho peptide X có công thức cấu tạo như hình bên:</p><p class=\"ask-box\">Phát biểu nào sau đây không đúng?</p>",
+    "options": [
+      "X có thể tham gia phản ứng với dung dịch acid HCl thu được muối.",
+      "Phân tử X có 3 liên kết peptide.",
+      "X phản ứng với Cu(OH)<sub>2</sub> trong môi trường kiềm tạo phức chất có màu tím.",
+      "Thủy phân hoàn toàn X trong NaOH dư thu được 4 muối."
+    ],
+    "answer": "D",
+    "solution": "<p>Từ công thức cấu tạo, X là tetrapeptide <strong>Gly–Ala–Gly–Val</strong> (gồm 4 đơn vị amino acid nhưng có 2 đơn vị Gly giống nhau, nên chỉ có <strong>3 loại α-amino acid</strong> là Gly, Ala, Val). Do đó khi thủy phân hoàn toàn X trong NaOH dư chỉ thu được <strong>3 muối</strong> (không phải 4 muối). Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Tinh bột là một trong những chất dinh dưỡng cơ bản của người và động vật.</p><p class=\"ask-box\">Tinh bột thuộc loại</p>",
+    "options": [
+      "Polysaccharide.",
+      "Lipid.",
+      "Monosaccharide.",
+      "Disaccharide."
+    ],
+    "answer": "A",
+    "solution": "<p>Tinh bột (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> thuộc loại <strong>polysaccharide</strong>. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c4",
+    "grade": "12",
+    "chapter": "Nhóm IA – IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Chất nào sau đây không phản ứng với dung dịch NaOH?</p>",
+    "options": [
+      "NaHCO<sub>3</sub>.",
+      "Al<sub>2</sub>O<sub>3</sub>.",
+      "Na<sub>2</sub>CO<sub>3</sub>.",
+      "HCl."
+    ],
+    "answer": "C",
+    "solution": "<p><strong>Na<sub>2</sub>CO<sub>3</sub></strong> không phản ứng với dung dịch NaOH. (NaHCO<sub>3</sub>, Al<sub>2</sub>O<sub>3</sub> và HCl đều phản ứng với NaOH). Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c5",
+    "grade": "12",
+    "chapter": "Nhóm IA – IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Hầu hết các loại rau và cây ăn trái phát triển tốt nhất trong đất có độ pH từ 6,0 đến 7,0. Nếu đất có pH = 4,5 đến 5,0 thì người nông dân sử dụng vôi sống để bón vào đất.</p><p class=\"ask-box\">Công thức vôi sống là</p>",
+    "options": [
+      "CaO.",
+      "Ca(OH)<sub>2</sub>.",
+      "CaCO<sub>3</sub>.",
+      "Ca(HCO<sub>3</sub>)<sub>2</sub>."
+    ],
+    "answer": "A",
+    "solution": "<p>Vôi sống có công thức hóa học là <strong>CaO</strong> (calcium oxide). Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c6",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cao su buna-S (hay cao su SBR) là loại cao su tổng hợp phổ biến, ước tính 50% lốp xe được làm từ SBR.</p><p class=\"ask-box\">Thực hiện phản ứng trùng hợp các chất nào dưới đây thu được sản phẩm là cao su buna-S?</p>",
+    "options": [
+      "CH<sub>2</sub>=CH–CH=CH<sub>2</sub> và CH<sub>2</sub>=CH–CN.",
+      "CH<sub>2</sub>=CH–CH=CH<sub>2</sub> và sulfur.",
+      "CH<sub>2</sub>=CH–CH=CH<sub>2</sub> và CH<sub>2</sub>=CHCl.",
+      "CH<sub>2</sub>=CH–CH=CH<sub>2</sub> và C<sub>6</sub>H<sub>5</sub>CH=CH<sub>2</sub>."
+    ],
+    "answer": "D",
+    "solution": "<p>Cao su buna-S được điều chế bằng phản ứng đồng trùng hợp buta-1,3-diene (<strong>CH<sub>2</sub>=CH–CH=CH<sub>2</sub></strong>) và styrene (<strong>C<sub>6</sub>H<sub>5</sub>CH=CH<sub>2</sub></strong>). Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c7",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>“...(1)... là vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau, tạo nên vật liệu mới có tính chất vượt trội so với các vật liệu thành phần. Trong đó vật liệu ...(2)... có vai trò đảm bảo cho các thành phần cốt của composite liên kết với nhau nhằm tạo ra tính nguyên khối và thống nhất”.</p><p class=\"ask-box\">Nội dung phù hợp trong các ô trống (1), (2) lần lượt là</p>",
+    "options": [
+      "Chất dẻo, cốt.",
+      "Chất dẻo, nền.",
+      "Vật liệu composite, nền.",
+      "Vật liệu composite, cốt."
+    ],
+    "answer": "C",
+    "solution": "<p><strong>Vật liệu composite</strong> gồm vật liệu cốt (tăng độ bền cơ học) và vật liệu <strong>nền</strong> (liên kết các thành phần cốt thành khối thống nhất). Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c8",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Copper (Cu) có độ tinh khiết cao dẫn điện tốt, bền về mặt hoá học nên được dùng rộng rãi trong thiết bị điện tử.</p><p class=\"ask-box\">Copper có độ tinh khiết cao có thể thu được từ copper có độ tinh khiết thấp qua quá trình tinh luyện bằng phương pháp</p>",
+    "options": [
+      "điện phân dung dịch CuSO<sub>4</sub> với anode làm bằng Platinum (Pt) và cathode là vật bằng Cu tinh khiết cao.",
+      "điện phân dung dịch CuSO<sub>4</sub> với cathode làm bằng Cu có độ tinh khiết cao và anode là vật bằng Cu với độ tinh khiết thấp.",
+      "điện phân dung dịch CuSO<sub>4</sub> với cathode làm bằng Cu có độ tinh khiết thấp và anode là vật bằng Cu với độ tinh khiết cao.",
+      "điện phân dung dịch CuSO<sub>4</sub> với cathode làm bằng than chì và anode là vật bằng Cu với độ tinh khiết cao."
+    ],
+    "answer": "B",
+    "solution": "<p>Trong tinh luyện đồng bằng phương pháp điện phân dung dịch CuSO<sub>4</sub>: <strong>anode là đồng thô</strong> (độ tinh khiết thấp, bị oxi hóa tan dần thành Cu<sup>2+</sup>) và <strong>cathode là tấm đồng tinh khiết cao</strong> (ion Cu<sup>2+</sup> bị khử bám vào thành Cu tinh khiết). Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c9",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Trong phản ứng với nước bromine, aniline thể hiện phản ứng nào sau đây?</p>",
+    "options": [
+      "Phản ứng cộng halogen vào nhóm –NH<sub>2</sub>.",
+      "Phản ứng thế hydrogen của nhóm –NH<sub>2</sub>.",
+      "Phản ứng thế hydrogen trên vòng benzene.",
+      "Phản ứng cộng hợp halogen vào vòng benzene."
+    ],
+    "answer": "C",
+    "solution": "<p>Aniline tác dụng với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline, thuộc loại phản ứng <strong>thế hydrogen trên vòng benzene</strong>. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c10",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Để làm xà phòng thủ công, người ta đun dầu thực vật hoặc mỡ động vật với dung dịch kiềm. Khi đó muối của kim loại kiềm với acid béo được tạo thành ở dạng keo, sau đó tách ra, trộn phụ gia và ép thành bánh xà phòng.</p><p class=\"ask-box\">Trong quá trình làm xà phòng thủ công, phản ứng hóa học nào đóng vai trò quan trọng nhất?</p>",
+    "options": [
+      "Phản ứng oxi hóa – khử giữa dầu thực vật và oxygen trong không khí.",
+      "Phản ứng ester hóa giữa glycerol và acid béo.",
+      "Phản ứng thủy phân chất béo bằng dung dịch kiềm.",
+      "Phản ứng phân hủy các hợp chất hữu cơ trong dầu thực vật."
+    ],
+    "answer": "C",
+    "solution": "<p>Phản ứng chính tạo xà phòng là <strong>phản ứng thủy phân chất béo bằng dung dịch kiềm</strong> (phản ứng xà phòng hóa). Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c11",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "image": "images/ndc_hue27_p1c11.webp",
+    "stem": "<p>Cho pin Galvani như hình vẽ bên. Cho E°(Zn<sup>2+</sup>/Zn) = −0,76 V; E°(Cu<sup>2+</sup>/Cu) = +0,34 V.</p><p class=\"ask-box\">Phát biểu nào sau đây không đúng?</p>",
+    "options": [
+      "Giá trị hiển thị trên vôn kế (sức điện động pin) là 1,1 V.",
+      "Thanh Zn đóng vai trò anode, tại đó xảy ra quá trình Zn → Zn<sup>2+</sup> + 2e.",
+      "Thanh Cu đóng vai trò cathode, tại đó xảy ra quá trình Cu<sup>2+</sup> + 2e → Cu.",
+      "Chiều dòng điện từ điện cực Zn sang điện cực Cu."
+    ],
+    "answer": "D",
+    "solution": "<p>Trong pin Galvani Zn–Cu: electron di chuyển ở mạch ngoài từ cực âm (Zn) sang cực dương (Cu), còn <strong>chiều dòng điện</strong> quy ước ngược chiều electron, tức là từ <strong>cực Cu sang cực Zn</strong>. Do đó D sai. Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c12",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "image": "images/ndc_hue27_p1c12.webp",
+    "stem": "<p>Cation [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> là một phức chất có cấu tạo như hình bên:</p><p class=\"ask-box\">Phát biểu nào sau đây không đúng?</p>",
+    "options": [
+      "Nguyên tử trung tâm là nguyên tử Fe (iron).",
+      "Liên kết giữa phối tử và nguyên tử trung tâm là liên kết cộng hóa trị.",
+      "Phức [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup> có dạng hình bát diện.",
+      "Trong phức chất có 6 phối tử H<sub>2</sub>O."
+    ],
+    "answer": "A",
+    "solution": "<p>Trong phức chất [Fe(OH<sub>2</sub>)<sub>6</sub>]<sup>3+</sup>, trung tâm tạo phức là <strong>ion Fe<sup>3+</sup></strong> (cation kim loại chuyển tiếp, không phải nguyên tử Fe trung hòa). Các phát biểu B (liên kết cho – nhận thuộc liên kết cộng hóa trị), C (dạng bát diện), D (6 phối tử H<sub>2</sub>O) đều đúng. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c13",
+    "grade": "12",
+    "chapter": "Nhóm IA – IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Nước cứng gây nhiều tác hại trong đời sống và sản xuất như đóng cặn đường ống dẫn nước, làm xà phòng ít bọt khi giặt quần áo.</p><p class=\"ask-box\">Nước cứng là nước có nhiều các ion</p>",
+    "options": [
+      "Na<sup>+</sup> và K<sup>+</sup>.",
+      "Ca<sup>2+</sup> và Mg<sup>2+</sup>.",
+      "Cl<sup>−</sup> và SO<sub>4</sub><sup>2−</sup>.",
+      "HCO<sub>3</sub><sup>−</sup> và Cl<sup>−</sup>."
+    ],
+    "answer": "B",
+    "solution": "<p>Nước cứng là nước chứa nhiều hai ion <strong>Ca<sup>2+</sup> và Mg<sup>2+</sup></strong>. Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c14",
+    "grade": "11",
+    "chapter": "Alcohol – Phenol",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Hợp chất hữu cơ X có công thức phân tử C<sub>x</sub>H<sub>y</sub>O. Trên phổ khối lượng MS, X có giá trị m/z lớn nhất là 60 và trên phổ hồng ngoại IR, X có tín hiệu hấp thụ trong vùng 3500 – 3200 cm<sup>−1</sup>.</p><p class=\"ask-box\">Số đồng phân cấu tạo của X là</p>",
+    "options": [
+      "4.",
+      "2.",
+      "5.",
+      "3."
+    ],
+    "answer": "B",
+    "solution": "<p>M<sub>X</sub> = 60, có 1 nguyên tử O ⇒ C<sub>x</sub>H<sub>y</sub> = 44 ⇒ <strong>C<sub>3</sub>H<sub>8</sub>O</strong>. Tín hiệu hấp thụ mạnh ở vùng 3500 – 3200 cm<sup>−1</sup> đặc trưng cho nhóm <strong>–OH</strong> (alcohol). Vậy X có <strong>2 đồng phân cấu tạo</strong> alcohol: CH<sub>3</sub>CH<sub>2</sub>CH<sub>2</sub>OH (propan-1-ol) và CH<sub>3</sub>CH(OH)CH<sub>3</sub> (propan-2-ol). Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c15",
+    "grade": "12",
+    "chapter": "Đại cương về kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Sắt (Iron) được sử dụng làm lõi trong nam châm điện, chế tạo động cơ điện, máy phát điện, máy biến áp và thiết bị y tế (máy MRI).</p><p class=\"ask-box\">Ứng dụng trên dựa trên tính chất nào sau đây của sắt?</p>",
+    "options": [
+      "Tính dẻo.",
+      "Tính nhiễm từ.",
+      "Tính khử.",
+      "Tính dẫn nhiệt."
+    ],
+    "answer": "B",
+    "solution": "<p>Làm lõi nam châm điện, động cơ điện, máy biến áp dựa trên <strong>tính nhiễm từ</strong> của sắt. Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c16",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Thuỷ phân ester X trong môi trường kiềm, thu được sodium acetate và ethyl alcohol.</p><p class=\"ask-box\">Công thức cấu tạo của X là</p>",
+    "options": [
+      "CH<sub>3</sub>COOCH<sub>3</sub>.",
+      "C<sub>2</sub>H<sub>5</sub>COOCH<sub>3</sub>.",
+      "CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
+      "C<sub>2</sub>H<sub>5</sub>COOC<sub>2</sub>H<sub>5</sub>."
+    ],
+    "answer": "C",
+    "solution": "<p>Muối sodium acetate (CH<sub>3</sub>COONa) + ethyl alcohol (C<sub>2</sub>H<sub>5</sub>OH) ⇒ ester X là <strong>CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub></strong>. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c17",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "image": "images/ndc_hue27_p1c17.webp",
+    "stem": "<p>Phenylalanine (Phe) là một amino acid thiết yếu có trong trứng, thịt, sữa. Công thức cấu tạo thu gọn của Phenylalanine như hình bên.</p><p class=\"ask-box\">Chọn phát biểu sai về phenylalanine trong các phát biểu sau</p>",
+    "options": [
+      "Phenylalanine là chất lưỡng tính.",
+      "Phenylalanine có công thức phân tử là C<sub>9</sub>H<sub>11</sub>O<sub>2</sub>N.",
+      "Phenylalanine là một amino acid thiết yếu có mặt trong các thực phẩm chứa protein.",
+      "Ở môi trường có pH = 2, phenylalanine di chuyển về phía điện cực dương trong điện trường."
+    ],
+    "answer": "D",
+    "solution": "<p>Ở pH = 2 (môi trường acid mạnh, pH &lt; pI), nhóm –NH<sub>2</sub> nhận proton H<sup>+</sup> tạo thành <strong>cation</strong> mang điện tích dương nên phenylalanine sẽ di chuyển về phía <strong>điện cực âm (cathode)</strong>, không phải điện cực dương. Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p1c18",
+    "grade": "12",
+    "chapter": "Nhóm IA – IIA",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Kim loại nào sau đây thuộc nhóm IA trong bảng tuần hoàn?</p>",
+    "options": [
+      "Al.",
+      "Fe.",
+      "Ba.",
+      "Na."
+    ],
+    "answer": "D",
+    "solution": "<p><strong>Na</strong> (sodium) là kim loại kiềm thuộc nhóm IA. Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p2c1",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Khi nghiên cứu về tính chất hóa học và ứng dụng của cellulose, nhóm học sinh dự đoán: “Cellulose có thể chuyển thành một hợp chất dễ cháy, không tạo khói bằng cách phản ứng với hỗn hợp acid HNO<sub>3</sub> đặc và H<sub>2</sub>SO<sub>4</sub> đặc”. Từ đó, học sinh tiến hành thí nghiệm:</p><div class=\"step-card\"><strong>Bước 1:</strong> Cho khoảng 5 mL dung dịch HNO<sub>3</sub> đặc vào cốc thuỷ tinh (100 mL) ngâm trong chậu nước đá. Thêm từ từ khoảng 10 mL dung dịch H<sub>2</sub>SO<sub>4</sub> đặc vào cốc và khuấy đều. Lấy cốc ra khỏi chậu nước đá, thêm một nhúm bông vào cốc và ấn ngập trong dung dịch.</div><div class=\"step-card\"><strong>Bước 2:</strong> Ngâm cốc trong chậu nước nóng khoảng 10 phút. Để nguội, lấy sản phẩm ra, rửa nhiều lần với nước lạnh (đến khi nước rửa không đổi màu quỳ tím), sau đó rửa lại bằng dung dịch NaHCO<sub>3</sub> loãng.</div><div class=\"step-card\"><strong>Bước 3:</strong> Ép sản phẩm giữa hai miếng giấy lọc để hút nước và làm khô tự nhiên. Để sản phẩm lên đĩa sứ rồi đốt cháy.</div>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Rửa sản phẩm nhiều lần với nước lạnh và dung dịch NaHCO<sub>3</sub> để loại bỏ hoàn toàn các tạp chất acid.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Việc nhỏ từ từ H<sub>2</sub>SO<sub>4</sub> đặc vào HNO<sub>3</sub> đặc trong chậu nước đá giúp kiểm soát tốt quá trình hình thành hỗn hợp nitrate hóa và tránh nguy cơ phân hủy hóa học.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Việc ngâm hỗn hợp phản ứng trong chậu nước nóng là để tăng tốc độ phản ứng.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Nhóm học sinh quan sát thấy miếng bông trên đĩa sứ cháy nhanh, không xuất hiện khói, không để lại tàn vậy dự đoán của nhóm học sinh là đúng.",
+        "answer": true
+      }
+    ],
+    "solution": "<ul><li><strong>a) Đúng:</strong> Nước lạnh rửa trôi phần lớn acid dư, sau đó NaHCO<sub>3</sub> loãng trung hòa triệt để lượng acid còn bám trên sợi cellulose trinitrate.</li><li><strong>b) Đúng:</strong> Pha trộn H<sub>2</sub>SO<sub>4</sub> đặc và HNO<sub>3</sub> đặc tỏa nhiệt mạnh; làm lạnh bằng nước đá giúp hạn chế HNO<sub>3</sub> bay hơi/phân hủy và an toàn khi pha hỗn hợp nitro hóa.</li><li><strong>c) Đúng:</strong> Đun cách thủy trong nước nóng giúp tăng tốc độ phản ứng ester hóa cellulose.</li><li><strong>d) Đúng:</strong> Cellulose trinitrate (thuốc súng không khói) cháy rất nhanh, không tạo khói và không để lại tàn, xác nhận dự đoán ban đầu là đúng.</li></ul>"
+  },
+  {
+    "id": "ndc_hue27_p2c2",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "image": "images/ndc_hue27_p2c2.webp",
+    "stem": "<p>Khi nghiên cứu về pin điện hóa, một nhóm học sinh đưa ra giả thuyết: “Hiệu điện thế giữa hai điện cực trong một pin điện hóa phụ thuộc không chỉ vào bản chất kim loại mà còn vào nồng độ ion trong dung dịch”. Nhóm tiến hành 2 thí nghiệm như hình bên:</p><ul><li><strong>Thí nghiệm 1:</strong> Điện cực Zn nhúng trong ZnSO<sub>4</sub> 1 M; điện cực Cu nhúng trong CuSO<sub>4</sub> 1 M; nối 2 nửa pin bằng cầu muối (NaNO<sub>3</sub>) và dây dẫn có vôn kế. Vôn kế chỉ khoảng 1,10 V.</li><li><strong>Thí nghiệm 2:</strong> Giữ nguyên Zn/ZnSO<sub>4</sub> 1 M, thay dung dịch CuSO<sub>4</sub> bằng CuSO<sub>4</sub> 0,01 M (loãng hơn 100 lần). Vôn kế chỉ khoảng 0,85 V.</li></ul>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Sự giảm hiệu điện thế chứng tỏ nồng độ ion Cu<sup>2+</sup> ảnh hưởng đến khả năng xảy ra phản ứng khử tại cathode, giả thuyết của nhóm học sinh là đúng.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Khi nồng độ ion Cu<sup>2+</sup> giảm làm giảm thế khử của điện cực Cu, nên hiệu điện thế của pin giảm.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Cầu muối cho phép các ion NO<sub>3</sub><sup>−</sup> di chuyển về cathode và Na<sup>+</sup> di chuyển về anode để trung hòa điện tích, nên dòng điện duy trì ổn định.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Sự thay đổi hiệu điện thế khi thay đổi nồng độ ion cho thấy khả năng điều chỉnh hiệu suất của pin điện hóa trong thực tiễn thông qua việc kiểm soát môi trường điện ly.",
+        "answer": true
+      }
+    ],
+    "solution": "<ul><li><strong>a) Đúng:</strong> Thay đổi nồng độ Cu<sup>2+</sup> làm thay đổi giá trị đo trên vôn kế ⇒ giả thuyết đúng.</li><li><strong>b) Đúng:</strong> Theo phương trình Nernst, khi [Cu<sup>2+</sup>] giảm thì E(Cu<sup>2+</sup>/Cu) giảm ⇒ E<sub>pin</sub> = E<sub>Cu</sub> − E<sub>Zn</sub> giảm.</li><li><strong>c) Sai:</strong> Tại anode (Zn → Zn<sup>2+</sup> + 2e) dư điện tích dương nên anion <strong>NO<sub>3</sub><sup>−</sup> di chuyển về anode</strong>; tại cathode (Cu<sup>2+</sup> + 2e → Cu) thiếu điện tích dương nên cation <strong>Na<sup>+</sup> di chuyển về cathode</strong> (đề nói ngược chiều).</li><li><strong>d) Đúng.</strong></li></ul>"
+  },
+  {
+    "id": "ndc_hue27_p2c3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "image": "images/ndc_hue27_p2c3.webp",
+    "stem": "<p>Methyl cinnamate là một ester có công thức phân tử C<sub>10</sub>H<sub>10</sub>O<sub>2</sub> (cấu tạo như hình bên) và có mùi thơm của dâu tây, được sử dụng trong ngành công nghiệp hương liệu và nước hoa.</p>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Methyl cinnamate phản ứng với NaOH theo tỉ lệ mol 1 : 2.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Methyl cinnamate phản ứng với Br<sub>2</sub>/CCl<sub>4</sub> theo tỉ lệ mol 1 : 4.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Methyl cinnamate có đồng phân hình học.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Đun nóng 22,2 gam cinnamic acid với methyl alcohol dư (H<sub>2</sub>SO<sub>4</sub> đặc), hiệu suất phản ứng 60% thu được 14,58 gam methyl cinnamate.",
+        "answer": true
+      }
+    ],
+    "solution": "<p>Methyl cinnamate có công thức C<sub>6</sub>H<sub>5</sub>–CH=CH–COOCH<sub>3</sub>.</p><ul><li><strong>a) Sai:</strong> Đây là ester đơn chức của alcohol (CH<sub>3</sub>OH) nên phản ứng với NaOH theo tỉ lệ mol <strong>1 : 1</strong>.</li><li><strong>b) Sai:</strong> Trong CCl<sub>4</sub>, Br<sub>2</sub> chỉ cộng vào liên kết đôi C=C ngoài vòng benzene theo tỉ lệ mol <strong>1 : 1</strong> (vòng benzene không cộng Br<sub>2</sub>/CCl<sub>4</sub>).</li><li><strong>c) Đúng:</strong> Ở nối đôi –CH=CH–, mỗi nguyên tử C gắn 2 nhóm thế khác nhau (H ≠ C<sub>6</sub>H<sub>5</sub> và H ≠ COOCH<sub>3</sub>) nên có đồng phân hình học <em>cis – trans</em>.</li><li><strong>d) Đúng:</strong> n<sub>cinnamic acid</sub> = 22,2 / 148 = 0,15 mol ⇒ m<sub>methyl cinnamate</sub> = 0,15 × 60% × 162 = <strong>14,58 gam</strong>.</li></ul>"
+  },
+  {
+    "id": "ndc_hue27_p2c4",
+    "grade": "12",
+    "chapter": "Chuẩn độ – Thực hành",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Tiến hành thí nghiệm xác định hàm lượng muối Fe(II) bằng dung dịch thuốc tím:</p><div class=\"step-card\"><strong>Bước 1:</strong> Dùng pipette hút chính xác 5 mL dung dịch FeSO<sub>4</sub> nồng độ a mol/L cho vào bình định mức loại 50 mL. Thêm tiếp nước cất và định mức đến vạch, thu được 50 mL dung dịch Y.</div><div class=\"step-card\"><strong>Bước 2:</strong> Dùng pipette lấy 10,0 mL dung dịch Y cho vào bình tam giác; thêm khoảng 10 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 10%. Cho dung dịch KMnO<sub>4</sub> 0,02 M vào burette, nhỏ từng giọt xuống bình tam giác, lắc đều đến khi màu hồng tồn tại bền trong khoảng 20 giây thì dừng.</div><p>Kết quả 3 lần chuẩn độ:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Lần chuẩn độ</th><th>Lần 1</th><th>Lần 2</th><th>Lần 3</th></tr></thead><tbody><tr><td>Thể tích KMnO<sub>4</sub> (mL)</td><td>8,7</td><td>8,9</td><td>8,8</td></tr></tbody></table></div>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phương trình phản ứng chuẩn độ là: 10FeSO<sub>4</sub> + 2KMnO<sub>4</sub> + 8H<sub>2</sub>SO<sub>4</sub> → 5Fe<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub> + K<sub>2</sub>SO<sub>4</sub> + 2MnSO<sub>4</sub> + 8H<sub>2</sub>O.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Điểm tương đương là lúc dung dịch xuất hiện màu hồng ổn định khoảng 20 giây.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Tiến hành ngược lại cho dung dịch KMnO<sub>4</sub> vào bình tam giác, dung dịch Y vào burette chúng ta cũng thu được kết quả tương tự.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Giá trị của a là 0,88.",
+        "answer": true
+      }
+    ],
+    "solution": "<ul><li><strong>a) Đúng:</strong> Phương trình phản ứng chuẩn độ đã cân bằng chính xác.</li><li><strong>b) Sai:</strong> Lúc dung dịch xuất hiện màu hồng bền khoảng 20 giây (dư rất nhỏ 1 giọt KMnO<sub>4</sub>) là <strong>điểm kết thúc chuẩn độ</strong> (điểm dừng), không phải điểm tương đương lí thuyết.</li><li><strong>c) Sai:</strong> Không đảo ngược vì khi nhỏ FeSO<sub>4</sub> vào KMnO<sub>4</sub> trong bình tam giác sẽ rất khó quan sát chính xác thời điểm mất hoàn toàn màu tím hồng (dễ quá điểm tương đương do màu vàng của Fe<sup>3+</sup> cản trở).</li><li><strong>d) Đúng:</strong> V<sub>tb</sub>(KMnO<sub>4</sub>) = (8,7 + 8,9 + 8,8)/3 = 8,8 mL. Trong 10 mL Y: n<sub>FeSO₄</sub> = 5 × n<sub>KMnO₄</sub> = 5 × 0,0088 × 0,02 = 8,8.10<sup>−4</sup> mol ⇒ C<sub>M(Y)</sub> = 0,088 M. Do pha loãng 10 lần (5 mL → 50 mL) ⇒ a = 10 × 0,088 = <strong>0,88 M</strong>.</li></ul>"
+  },
+  {
+    "id": "ndc_hue27_p3c1",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "<p>Copper(II) sulfate khi cho vào nước có tác dụng diệt rêu tảo. Một ao nuôi thủy sản có diện tích <strong>2500 m<sup>2</sup></strong>, độ sâu trung bình <strong>0,9 m</strong> đang bị phú dưỡng. Để xử lý tảo xanh, người dân cho CuSO<sub>4</sub>·5H<sub>2</sub>O vào ao trong <strong>3 ngày liên tiếp</strong>, mỗi ngày một lần, mỗi lần là <strong>0,3 gam</strong> cho 1,0 m<sup>3</sup> nước trong ao.</p><p class=\"ask-box\">Hãy tính tổng khối lượng copper(II) sulfate pentahydrate cần sử dụng (theo gam).</p>",
+    "answer": "2025",
+    "solution": "<p>Thể tích nước trong ao: V = 2500 × 0,9 = 2250 m<sup>3</sup>.</p><p>Tổng khối lượng CuSO<sub>4</sub>·5H<sub>2</sub>O cần dùng trong 3 ngày: m = 2250 × 0,3 × 3 = <strong>2025</strong> gam.</p>"
+  },
+  {
+    "id": "ndc_hue27_p3c2",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Ethanol dùng pha xăng E5 (5% thể tích ethanol) được sản xuất từ sắn khô theo sơ đồ:<br>(C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → C<sub>2</sub>H<sub>5</sub>OH<br>(hiệu suất lần lượt là 60% và 80%). Cho biết trong sắn khô có 68% khối lượng tinh bột; ethanol có khối lượng riêng là 0,80 g/mL.</p><p class=\"ask-box\">Từ 50 tấn sắn khô nhà máy sản xuất ethanol đủ để pha chế được V m<sup>3</sup> xăng E5. Tính giá trị của V (Chỉ làm tròn ở phép tính cuối và làm tròn đến hàng đơn vị).</p>",
+    "answer": "232",
+    "solution": "<p>Khối lượng tinh bột trong 50 tấn sắn khô: m<sub>tinh bột</sub> = 50000 × 68% = 34000 kg.</p><p>Khối lượng ethanol thu được: m<sub>C₂H₅OH</sub> = (34000 / 162) × 2 × 46 × 60% × 80% = 9268,15 kg.</p><p>Thể tích ethanol nguyên chất: V<sub>C₂H₅OH</sub> = 9268,15 / 0,80 = 11585,19 L = 11,58519 m<sup>3</sup>.</p><p>Thể tích xăng E5 pha chế được: V = 11,58519 / 0,05 = 231,70 m<sup>3</sup> ≈ <strong>232</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p3c3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Ester X có công thức phân tử là C<sub>4</sub>H<sub>8</sub>O<sub>2</sub> khi thủy phân trong môi trường NaOH đun nóng, thu được sản phẩm chứa muối sodium formate.</p><p class=\"ask-box\">X có bao nhiêu công thức cấu tạo phù hợp?</p>",
+    "answer": "2",
+    "solution": "<p>Tạo muối sodium formate (HCOONa) ⇒ X có dạng HCOOC<sub>3</sub>H<sub>7</sub>. Gốc –C<sub>3</sub>H<sub>7</sub> có 2 đồng phân cấu tạo (propyl và isopropyl): HCOOCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> và HCOOCH(CH<sub>3</sub>)<sub>2</sub>. Đáp số: <strong>2</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p3c4",
+    "grade": "12",
+    "chapter": "Đại cương về kim loại",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Khi nói về hiện tượng gỉ (rỉ) sắt khi để gang, thép trong không khí ẩm, một học sinh đưa ra các phát biểu sau:</p><p>(1) Hiện tượng trên xảy ra chủ yếu do gang thép bị ăn mòn điện hóa.</p><p>(2) Khi bị ăn mòn điện hóa, nguyên tử Fe trong gang, thép đóng vai trò anode.</p><p>(3) Nguyên tử Fe đã bị khử thành cation theo quá trình Fe → Fe<sup>2+</sup> + 2e.</p><p>(4) Nếu để gang thép trong không khí khô thì tốc độ rỉ sắt chậm hơn so với không khí ẩm.</p><p class=\"ask-box\">Sắp xếp các phát biểu đúng theo thứ tự tăng dần (ví dụ: 1234, 134).</p>",
+    "answer": "124",
+    "solution": "<p>(1) Đúng. (2) Đúng (Fe là cực âm – anode). (3) <strong>Sai</strong> vì Fe → Fe<sup>2+</sup> + 2e là quá trình Fe <strong>bị oxi hóa</strong> (không phải bị khử). (4) Đúng (không khí khô thiếu dung dịch chất điện li nên không xảy ra ăn mòn điện hóa). Đáp số: <strong>124</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p3c5",
+    "grade": "12",
+    "chapter": "Kim loại chuyển tiếp & Phức chất",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các phức chất sau: [PtCl<sub>4</sub>]<sup>2−</sup>, [Ni(H<sub>2</sub>O)<sub>6</sub>]<sup>2+</sup>, [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup>, [PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>], [Fe(H<sub>2</sub>O)<sub>5</sub>(SCN)]<sup>2+</sup>.</p><p class=\"ask-box\">Có bao nhiêu phức chất có số phối tử là 4?</p>",
+    "answer": "3",
+    "solution": "<p>Các phức chất có 4 phối tử gồm <strong>3 phức chất</strong>: [PtCl<sub>4</sub>]<sup>2−</sup> (4 Cl<sup>−</sup>), [Zn(NH<sub>3</sub>)<sub>4</sub>]<sup>2+</sup> (4 NH<sub>3</sub>) và [PtCl<sub>2</sub>(NH<sub>3</sub>)<sub>2</sub>] (2 Cl<sup>−</sup> + 2 NH<sub>3</sub> = 4 phối tử). Hai phức còn lại đều có 6 phối tử. Đáp số: <strong>3</strong>.</p>"
+  },
+  {
+    "id": "ndc_hue27_p3c6",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các polymer sau: polyethylene; poly(vinyl chloride); poly(methyl methacrylate); polystyrene; poly(ethylene terephthalate); nylon-6,6; tơ nitron.</p><p class=\"ask-box\">Có bao nhiêu polymer là sản phẩm của phản ứng trùng hợp?</p>",
+    "answer": "5",
+    "solution": "<p>Các polymer điều chế bằng phản ứng trùng hợp gồm <strong>5 chất</strong>: polyethylene (PE), poly(vinyl chloride) (PVC), poly(methyl methacrylate) (PMMA), polystyrene (PS), tơ nitron (polyacrylonitrile). Hai chất còn lại (PET và nylon-6,6) điều chế bằng phản ứng trùng ngưng. Đáp số: <strong>5</strong>.</p>"
+  }
+]

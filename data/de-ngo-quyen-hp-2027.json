@@ -1,0 +1,508 @@
+[
+  {
+    "id": "nq_hp27_p1c1",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Theo Hiệp hội Đái tháo đường Hoa Kỳ (ADA), glucose huyết tương lúc đói từ 100 đến 125 mg/dL thuộc khoảng tiền đái tháo đường. Anh A có kết quả xét nghiệm là <strong>108 mg/dL</strong>. Xét các nhận định:</p><p>(1) Đường huyết là nồng độ glucose trong máu.</p><p>(2) Kết quả xét nghiệm của anh A tương ứng với nồng độ glucose là 0,60 mmol/L.</p><p>(3) Tinh bột trong thức ăn được tiêu hóa thành glucose, góp phần làm tăng đường huyết sau ăn.</p><p>(4) Người bị hạ đường huyết, còn tỉnh táo và nuốt được, có thể uống dung dịch glucose để giúp tăng đường huyết.</p><p class=\"ask-box\">Số nhận định đúng là</p>",
+    "options": [
+      "2.",
+      "1.",
+      "3.",
+      "4."
+    ],
+    "answer": "C",
+    "solution": "<p>(1), (3), (4) đúng. Riêng (2) <strong>sai</strong> vì 108 mg/dL = 1080 mg/L ⇒ C<sub>M</sub> = 1080 / 180 = <strong>6,0 mmol/L</strong> (không phải 0,60 mmol/L). Vậy có <strong>3</strong> nhận định đúng. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c2",
+    "grade": "10",
+    "chapter": "Cấu tạo nguyên tử",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Một orbital nguyên tử chứa tối đa</p>",
+    "options": [
+      "2 electron.",
+      "3 electron.",
+      "4 electron.",
+      "1 electron."
+    ],
+    "answer": "A",
+    "solution": "<p>Theo nguyên lí Pauli, mỗi orbital nguyên tử (AO) chứa tối đa <strong>2 electron</strong> có chiều tự quay ngược nhau. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Thủy phân methyl acetate trong dung dịch KOH, đun nóng, thu được alcohol nào sau đây?</p>",
+    "options": [
+      "CH<sub>3</sub>OH.",
+      "C<sub>2</sub>H<sub>5</sub>OH.",
+      "C<sub>3</sub>H<sub>7</sub>OH.",
+      "CH<sub>3</sub>CHO."
+    ],
+    "answer": "A",
+    "solution": "<p>CH<sub>3</sub>COOCH<sub>3</sub> + KOH → CH<sub>3</sub>COOK + <strong>CH<sub>3</sub>OH</strong>. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c4",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Tripalmitin là triester của glycerol với palmitic acid.</p><p class=\"ask-box\">Công thức của tripalmitin là</p>",
+    "options": [
+      "(C<sub>17</sub>H<sub>31</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>.",
+      "(C<sub>15</sub>H<sub>31</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>.",
+      "(C<sub>17</sub>H<sub>33</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>.",
+      "(C<sub>17</sub>H<sub>35</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub>."
+    ],
+    "answer": "B",
+    "solution": "<p>Palmitic acid là C<sub>15</sub>H<sub>31</sub>COOH ⇒ tripalmitin là <strong>(C<sub>15</sub>H<sub>31</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub></strong>. Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c5",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Trong phân tử amino acid có đồng thời hai loại nhóm chức nào sau đây?</p>",
+    "options": [
+      "nhóm amino và nhóm carboxyl.",
+      "nhóm hydroxy và nhóm ester.",
+      "nhóm hydroxy và nhóm carboxyl.",
+      "nhóm amino và nhóm aldehyde."
+    ],
+    "answer": "A",
+    "solution": "<p>Amino acid là hợp chất hữu cơ tạp chức chứa đồng thời <strong>nhóm amino (–NH<sub>2</sub>) và nhóm carboxyl (–COOH)</strong>. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c6",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Polymer nào sau đây có chứa nguyên tố nitrogen?</p>",
+    "options": [
+      "Polyisoprene.",
+      "Nylon-6,6.",
+      "Polystyrene.",
+      "Poly(vinyl chloride)."
+    ],
+    "answer": "B",
+    "solution": "<p><strong>Nylon-6,6</strong> là polyamide (–HN–[CH<sub>2</sub>]<sub>6</sub>–NH–CO–[CH<sub>2</sub>]<sub>4</sub>–CO–)<sub>n</sub> có chứa nguyên tố nitrogen. Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c7",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Chuối xanh được xếp trong thùng carton có treo gói xốp tẩm KMnO<sub>4</sub> (không tiếp xúc trực tiếp với chuối). Biết ethylene do chuối sinh ra thúc đẩy quả chín.</p><p class=\"ask-box\">Gói này giúp chuối chín chậm hơn chủ yếu vì KMnO<sub>4</sub></p>",
+    "options": [
+      "giải phóng ethylene, làm tăng nồng độ khí này trong thùng.",
+      "hút hơi nước, làm giảm độ ẩm trong thùng.",
+      "giải phóng oxygen, làm tăng tốc độ hô hấp của chuối.",
+      "oxi hóa ethylene, làm giảm nồng độ khí này trong thùng."
+    ],
+    "answer": "D",
+    "solution": "<p>KMnO<sub>4</sub> có tính oxi hóa mạnh giúp <strong>oxi hóa khí ethylene</strong> do chuối tiết ra, làm giảm nồng độ ethylene trong thùng nên làm chậm quá trình chín. Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c8",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Enzyme tiêu hóa của người có thể thủy phân tinh bột nhưng không thể thủy phân cellulose.</p><p class=\"ask-box\">Sự khác biệt nào sau đây về cấu tạo của hai chất giải thích điều này?</p>",
+    "options": [
+      "Số nguyên tử carbon trong mỗi đơn vị glucose.",
+      "Kiểu liên kết glycoside giữa các đơn vị glucose.",
+      "Phần trăm khối lượng carbon của hai loại polysaccharide.",
+      "Tinh bột chỉ có mạch phân nhánh còn cellulose không phân nhánh."
+    ],
+    "answer": "B",
+    "solution": "<p>Tinh bột chứa liên kết <strong>α-1,4-glycoside</strong> (enzyme amylase ở người phân cắt được), còn cellulose chứa liên kết <strong>β-1,4-glycoside</strong> (người không có enzyme cellulase). Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c9",
+    "grade": "11",
+    "chapter": "Hydrocarbon",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "image": "images/nq_hp27_p1c9.webp",
+    "stem": "<p>Xét bước tạo carbocation khi propene cộng HBr theo hai hướng như hình bên (không có peroxide). Với các carbocation alkyl đơn giản, bậc cao hơn thường bền hơn.</p><p class=\"ask-box\">Nhận định nào sau đây đúng?</p>",
+    "options": [
+      "Carbocation (II) bền hơn (I) vì có mạch carbon dài hơn.",
+      "Hướng qua (I) được ưu tiên, dẫn đến sản phẩm chính là 2-bromopropane.",
+      "H<sup>+</sup> là tiểu phân nucleophile trong bước đầu.",
+      "Hai hướng tạo cùng một carbocation trung gian."
+    ],
+    "answer": "B",
+    "solution": "<p>Carbocation (I) CH<sub>3</sub>–CH<sup>+</sup>–CH<sub>3</sub> là carbocation bậc hai bền hơn carbocation (II) bậc một ⇒ <strong>hướng qua (I) được ưu tiên, tạo sản phẩm chính là 2-bromopropane</strong> (quy tắc Markovnikov). Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c10",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Tên gọi của ester CH<sub>3</sub>COOCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> là</p>",
+    "options": [
+      "isopropyl ethanoate.",
+      "ethyl ethanoate.",
+      "propyl ethanoate.",
+      "methyl propanoate."
+    ],
+    "answer": "C",
+    "solution": "<p>CH<sub>3</sub>COOCH<sub>2</sub>CH<sub>2</sub>CH<sub>3</sub> có tên thay thế là <strong>propyl ethanoate</strong> (propyl acetate). Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c11",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Phát biểu nào sau đây không đúng về glucose và fructose?</p>",
+    "options": [
+      "Đều tạo kết tủa Cu<sub>2</sub>O khi đun nóng với Cu(OH)<sub>2</sub> trong môi trường kiềm.",
+      "Đều tham gia phản ứng tráng bạc với thuốc thử Tollens.",
+      "Đều làm mất màu nước bromine ở điều kiện thường.",
+      "Đều hòa tan Cu(OH)<sub>2</sub> ở nhiệt độ thường, tạo dung dịch màu xanh lam."
+    ],
+    "answer": "C",
+    "solution": "<p>Chỉ có <strong>glucose</strong> (có nhóm –CHO) làm mất màu nước bromine; <strong>fructose không làm mất màu nước bromine</strong>. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c12",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Chất nào sau đây là amine bậc II?</p>",
+    "options": [
+      "C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>.",
+      "CH<sub>3</sub>CH<sub>2</sub>NH<sub>2</sub>.",
+      "(CH<sub>3</sub>)<sub>3</sub>N.",
+      "C<sub>2</sub>H<sub>5</sub>NHCH<sub>3</sub>."
+    ],
+    "answer": "D",
+    "solution": "<p><strong>C<sub>2</sub>H<sub>5</sub>NHCH<sub>3</sub></strong> có nguyên tử N liên kết với 2 gốc hydrocarbon (nhóm –NH–) nên là amine bậc II. Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c13",
+    "grade": "11",
+    "chapter": "Cân bằng hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Xét cân bằng khí: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) &nbsp;&nbsp; Δ<sub>r</sub>H°<sub>298</sub> = −92,2 kJ.</p><p class=\"ask-box\">Tác động nào sau đây làm cân bằng chuyển dịch theo chiều thuận?</p>",
+    "options": [
+      "Tăng áp suất bằng cách giảm thể tích bình ở nhiệt độ không đổi.",
+      "Giảm áp suất bằng cách tăng thể tích bình ở nhiệt độ không đổi.",
+      "Tăng nhiệt độ của hệ.",
+      "Thêm chất xúc tác vào hệ đang cân bằng."
+    ],
+    "answer": "A",
+    "solution": "<p>Chiều thuận làm giảm số mol khí (4 mol → 2 mol) nên <strong>tăng áp suất</strong> (giảm thể tích bình) làm cân bằng chuyển dịch theo chiều thuận. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c14",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Một cơ sở giặt là sử dụng nước cứng chứa nhiều Ca<sup>2+</sup>, Mg<sup>2+</sup>. Thử hai sản phẩm X (xà phòng) và Y (chất giặt rửa tổng hợp) trong nước cứng: X tạo kết tủa trắng và giảm khả năng giặt rửa, còn Y vẫn giặt rửa hiệu quả.</p><p class=\"ask-box\">Phương án sử dụng sản phẩm giặt rửa nào sau đây phù hợp nhất?</p>",
+    "options": [
+      "Thay cả X và Y bằng dung dịch sodium acetate vì chất này có khả năng giặt rửa tốt hơn.",
+      "Dùng Y với nguồn nước hiện có; nếu dùng X thì cần làm mềm nước để giảm nồng độ Ca<sup>2+</sup> và Mg<sup>2+</sup> trước khi giặt.",
+      "Dùng X với nguồn nước hiện có vì kết tủa trắng giúp tăng khả năng loại bỏ dầu mỡ.",
+      "Thêm dung dịch CaCl<sub>2</sub> vào nguồn nước trước khi dùng X để tăng hiệu quả giặt rửa."
+    ],
+    "answer": "B",
+    "solution": "<p>Chất giặt rửa tổng hợp (Y) dùng tốt với nước cứng; còn xà phòng (X) cần <strong>làm mềm nước</strong> (giảm Ca<sup>2+</sup>, Mg<sup>2+</sup>) trước khi giặt để tránh tạo kết tủa muối calcium/magnesium của acid béo. Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c15",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "image": "images/nq_hp27_p1c15.webp",
+    "stem": "<p>Khi đun nóng poly(vinyl acetate) với dung dịch NaOH, xảy ra phản ứng theo sơ đồ như hình bên:</p><p class=\"ask-box\">Phản ứng trên thuộc loại phản ứng nào?</p>",
+    "options": [
+      "Tăng mạch polymer.",
+      "Trùng ngưng.",
+      "Cắt mạch polymer.",
+      "Giữ nguyên mạch polymer."
+    ],
+    "answer": "D",
+    "solution": "<p>Phản ứng chỉ thủy phân nhóm chức ester –OCOCH<sub>3</sub> gắn nhánh thành nhóm –OH, <strong>không làm thay đổi mạch chính carbon</strong> ⇒ phản ứng <strong>giữ nguyên mạch polymer</strong>. Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c16",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "image": "images/nq_hp27_p1c16.webp",
+    "stem": "<p>Người ta đo tốc độ phản ứng ban đầu do một loại enzyme protease xúc tác thủy phân protein ở các nhiệt độ khác nhau như biểu đồ bên. Xét các phát biểu:</p><p>(1) Tốc độ phản ứng ban đầu ở 40 °C gấp 2,5 lần tốc độ ở 20 °C.</p><p>(2) Trong khoảng nhiệt độ được khảo sát, tốc độ phản ứng ban đầu luôn tăng khi nhiệt độ tăng.</p><p>(3) Với loại protease này, tốc độ thủy phân protein ban đầu ở 40 °C cao hơn ở 60 °C khi các điều kiện khác giữ nguyên.</p><p>(4) Có thể thay protease bằng amylase để xúc tác thủy phân liên kết peptide trong protein.</p><p class=\"ask-box\">Cặp phát biểu đúng là</p>",
+    "options": [
+      "(2), (4).",
+      "(3), (4).",
+      "(1), (3).",
+      "(1), (2)."
+    ],
+    "answer": "C",
+    "solution": "<p>Từ biểu đồ: v(20 °C) = 5; v(40 °C) = 12,5; v(60 °C) = 5,6 µmol/phút.</p><ul><li>(1) <strong>Đúng</strong>: 12,5 / 5 = 2,5 lần.</li><li>(2) <strong>Sai</strong>: từ 40 °C lên 60 °C tốc độ giảm mạnh do enzyme bắt đầu bị biến tính.</li><li>(3) <strong>Đúng</strong>: 12,5 &gt; 5,6.</li><li>(4) <strong>Sai</strong>: amylase chỉ xúc tác thủy phân tinh bột (tính đặc hiệu của enzyme).</li></ul><p>Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c17",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "<p>Trong sản xuất ethanol bằng phương pháp lên men, một mẻ nguyên liệu chứa <strong>180 kg</strong> glucose được lên men với hiệu suất đạt <strong>80%</strong>.</p><p class=\"ask-box\">Khối lượng ethanol thu được là bao nhiêu?</p>",
+    "options": [
+      "144,0 kg.",
+      "115,0 kg.",
+      "73,6 kg.",
+      "92,0 kg."
+    ],
+    "answer": "C",
+    "solution": "<p>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>2</sub>H<sub>5</sub>OH + 2CO<sub>2</sub>.<br>m<sub>ethanol</sub> = (180 / 180) × 2 × 46 × 80% = <strong>73,6 kg</strong>. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p1c18",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Bốn dung dịch glucose, ammonia, aniline và ethylamine có cùng nồng độ 0,10 mol/L được kí hiệu ngẫu nhiên là X, Y, Z, T. Giá trị pH đo trong cùng điều kiện:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Dung dịch</th><th>X</th><th>Y</th><th>Z</th><th>T</th></tr></thead><tbody><tr><td>pH</td><td>8,8</td><td>11,1</td><td>11,9</td><td>7,0</td></tr></tbody></table></div><p class=\"ask-box\">Các dung dịch glucose, ammonia, aniline và ethylamine lần lượt là</p>",
+    "options": [
+      "Z, X, Y, T.",
+      "T, X, Z, Y.",
+      "T, Y, X, Z.",
+      "X, T, Y, Z."
+    ],
+    "answer": "C",
+    "solution": "<p>Tính base tăng dần: glucose (trung tính, pH = 7,0 → <strong>T</strong>) &lt; aniline (pH = 8,8 → <strong>X</strong>) &lt; ammonia (pH = 11,1 → <strong>Y</strong>) &lt; ethylamine (pH = 11,9 → <strong>Z</strong>). Thứ tự glucose, ammonia, aniline, ethylamine là <strong>T, Y, X, Z</strong>. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p2c1",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Một trong những chất gây mùi tanh đặc trưng của cá kém tươi là trimethylamine (TMA, (CH<sub>3</sub>)<sub>3</sub>N). Chỉ số TVB-N biểu thị tổng lượng nitrogen trong các hợp chất base dễ bay hơi. Giả sử cá được coi là tươi khi hàm lượng TVB-N <strong>không vượt quá 25 mg N trên 100 g thịt cá</strong>.</p>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Nguyên tử nitrogen trong phân tử (CH<sub>3</sub>)<sub>3</sub>N còn một cặp electron tự do nên trimethylamine có khả năng nhận proton (H<sup>+</sup>) và thể hiện tính base.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Có thể dùng giấm ăn hoặc nước chanh để giảm mùi tanh của cá.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Ở điều kiện thường, trimethylamine là chất lỏng không màu, tan tốt trong nước.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Phân tích một mẫu 100 g thịt cá phát hiện có 110 mg trimethylamine. Giả sử toàn bộ TVB-N chỉ do trimethylamine gây ra, theo tiêu chuẩn trên mẫu cá này đạt tiêu chuẩn cá tươi.",
+        "answer": false
+      }
+    ],
+    "solution": "<ul><li><strong>a) Đúng.</strong></li><li><strong>b) Đúng:</strong> Acid hữu cơ trong giấm/chanh trung hòa amine tạo muối không mùi.</li><li><strong>c) Sai:</strong> Ở điều kiện thường, trimethylamine là <strong>chất khí</strong> (không phải chất lỏng).</li><li><strong>d) Sai:</strong> M((CH<sub>3</sub>)<sub>3</sub>N) = 59 ⇒ lượng N trong 110 mg TMA là: m<sub>N</sub> = 110 × (14 / 59) = <strong>26,10 mg N</strong> &gt; 25 mg N ⇒ <strong>không đạt</strong> tiêu chuẩn cá tươi.</li></ul>"
+  },
+  {
+    "id": "nq_hp27_p2c2",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "stem": "<p>Chất hữu cơ X chiết xuất từ cây lộc đề (dùng trong dầu nóng, cao dán giảm đau) có thành phần: 63,16% C; 5,26% H; 31,58% O. Phổ MS có peak [M]<sup>+</sup> tại m/z = 152. Phổ IR có các peak đặc trưng ở vùng 1780 – 1650 cm<sup>−1</sup> (C=O), 1300 – 1000 cm<sup>−1</sup> (C–O) và 3650 – 3200 cm<sup>−1</sup> (–OH alcohol/phenol). Đun nóng X với dung dịch NaOH dư thu được chất hữu cơ Y chứa vòng benzene và alcohol Z.</p>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Chất X tác dụng được với dung dịch bromine nhưng không tác dụng được với hydrogen (xt Ni, t°).",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Một loại Salonpas Gel có khối lượng 30 g mỗi tuýp, chứa 15% X theo khối lượng. Để sản xuất 1000 tuýp, cần tối thiểu 5,0 kg X, biết lượng X hao hụt trong sản xuất bằng 10% lượng ban đầu.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Hiện nay, alcohol Z được điều chế từ cellulose và tinh bột bằng phương pháp lên men sinh học.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Khi đun nóng với dung dịch NaOH thì 1 mol X tác dụng được tối đa với 2 mol NaOH.",
+        "answer": true
+      }
+    ],
+    "solution": "<p>Tìm CTPT X: C : H : O = (63,16/12) : (5,26/1) : (31,58/16) = 5,26 : 5,26 : 1,97 ≈ 8 : 8 : 3 ⇒ <strong>C<sub>8</sub>H<sub>8</sub>O<sub>3</sub></strong> (M = 152). X là <strong>methyl salicylate</strong> (<em>o</em>-HO–C<sub>6</sub>H<sub>4</sub>–COOCH<sub>3</sub>), thủy phân trong NaOH tạo muối <em>o</em>-NaO–C<sub>6</sub>H<sub>4</sub>–COONa và alcohol Z là CH<sub>3</sub>OH.</p><ul><li><strong>a) Sai:</strong> Vòng benzene trong X vẫn cộng được H<sub>2</sub> (xt Ni, t°).</li><li><strong>b) Đúng:</strong> Khối lượng X trong 1000 tuýp = 1000 × 30 × 15% = 4500 g = 4,5 kg. Hao hụt 10% ⇒ m<sub>cần</sub> = 4,5 / 0,90 = <strong>5,0 kg</strong>.</li><li><strong>c) Sai:</strong> Z là <strong>methanol (CH<sub>3</sub>OH)</strong>, không phải ethanol (lên men tinh bột/cellulose tạo ethanol).</li><li><strong>d) Đúng:</strong> 1 mol X có 1 nhóm –OH phenol và 1 nhóm ester –COOCH<sub>3</sub> nên phản ứng tối đa với <strong>2 mol NaOH</strong>.</li></ul>"
+  },
+  {
+    "id": "nq_hp27_p2c3",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Đường nghịch chuyển (invert sugar) là hỗn hợp gồm các lượng bằng nhau về khối lượng của fructose và glucose, tạo ra từ quá trình thuỷ phân saccharose.</p>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phân tử saccharose gồm một đơn vị α-glucose và một đơn vị β-fructose liên kết với nhau bằng liên kết β-1,2-glycoside.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Thủy phân hoàn toàn saccharose với xúc tác citric acid để sản xuất đường nghịch chuyển. Để thu được tổng cộng 10,5 tấn glucose và fructose (không tính nước trong siro), khối lượng saccharose cần dùng khoảng 10 tấn (làm tròn đến hàng đơn vị).",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Maltose, saccharose, glucose, fructose đều thuộc loại đường khử.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Có thể dùng dung dịch AgNO<sub>3</sub>/NH<sub>3</sub> (thuốc thử Tollens) để phân biệt glucose và fructose.",
+        "answer": false
+      }
+    ],
+    "solution": "<ul><li><strong>a) Sai:</strong> Liên kết trong saccharose là <strong>α-1,2-glycoside</strong> (giữa C1 của α-glucose và C2 của β-fructose).</li><li><strong>b) Đúng:</strong> C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> (342) + H<sub>2</sub>O (18) → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> + C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (360) ⇒ m<sub>saccharose</sub> = 10,5 × (342 / 360) = 9,975 tấn ≈ <strong>10 tấn</strong>.</li><li><strong>c) Sai:</strong> Saccharose <strong>không phải đường khử</strong> (không có nhóm –OH hemiacetal/hemiketal).</li><li><strong>d) Sai:</strong> Cả glucose và fructose đều cho phản ứng tráng bạc với thuốc thử Tollens nên không phân biệt được bằng thuốc thử này.</li></ul>"
+  },
+  {
+    "id": "nq_hp27_p2c4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "tf",
+    "level": "VDC",
+    "category": "calc",
+    "stem": "<p>Glycine (H<sub>2</sub>N–CH<sub>2</sub>–COOH, pI ≈ 5,97) tồn tại chủ yếu ở một trong 3 dạng: (1) <sup>+</sup>H<sub>3</sub>N–CH<sub>2</sub>–COO<sup>−</sup>; (2) H<sub>2</sub>N–CH<sub>2</sub>–COO<sup>−</sup>; (3) <sup>+</sup>H<sub>3</sub>N–CH<sub>2</sub>–COOH. Độ tan của glycine ở 40 °C là <strong>32,4 g/100 g nước</strong> và ở 20 °C là <strong>21,1 g/100 g nước</strong>.</p><p>Lấy <strong>1000 g</strong> dung dịch glycine bão hòa ở 40 °C, cô đặc để <strong>10,0%</strong> khối lượng nước ban đầu bay hơi, sau đó làm nguội toàn bộ hỗn hợp xuống 20 °C rồi lọc lấy tinh thể (không chứa nước).</p>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Trong dung dịch có pH = 5,97, glycine tồn tại chủ yếu ở dạng (1) và hầu như không dịch chuyển về điện cực nào khi điện di.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Do có hai nhóm chức trong phân tử, 1 mol glycine phản ứng tối đa với 2 mol NaOH trong dung dịch.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Khi tăng dần pH của dung dịch từ 1 đến 13, thứ tự các dạng tồn tại chủ yếu của glycine là (3) → (1) → (2).",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Khối lượng glycine kết tinh thu được trong quá trình trên là 101,28 g (làm tròn đến hàng phần trăm).",
+        "answer": true
+      }
+    ],
+    "solution": "<ul><li><strong>a) Đúng:</strong> Tại pH = pI = 5,97, glycine tồn tại chủ yếu ở dạng ion lưỡng cực (1), điện tích tổng bằng 0 nên hầu như không dịch chuyển.</li><li><strong>b) Sai:</strong> Chỉ có 1 nhóm –COOH phản ứng với NaOH nên 1 mol glycine tác dụng tối đa với <strong>1 mol NaOH</strong>.</li><li><strong>c) Đúng:</strong> Môi trường acid mạnh (pH = 1) → cation (3); pH ≈ 6 → lưỡng cực (1); kiềm mạnh (pH = 13) → anion (2).</li><li><strong>d) Đúng:</strong> Ở 40 °C: m<sub>Gly(40)</sub> = 1000 × 32,4 / 132,4 = 244,713 g; m<sub>H₂O(40)</sub> = 755,287 g. Sau khi bay hơi 10% nước: m<sub>H₂O còn</sub> = 755,287 × 0,90 = 679,758 g. Ở 20 °C, lượng Gly còn tan: 679,758 × 21,1 / 100 = 143,429 g ⇒ m<sub>Gly kết tinh</sub> = 244,713 − 143,429 = <strong>101,28 g</strong>.</li></ul>"
+  },
+  {
+    "id": "nq_hp27_p3c1",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các chất: CH<sub>3</sub>NH<sub>2</sub>, C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>, H<sub>2</sub>NCH<sub>2</sub>COOH, CH<sub>3</sub>CONH<sub>2</sub>, (CH<sub>3</sub>)<sub>2</sub>NH và CH<sub>3</sub>COONH<sub>4</sub>.</p><p class=\"ask-box\">Có bao nhiêu chất thuộc loại amine?</p>",
+    "answer": "3",
+    "solution": "<p>Các amine gồm <strong>3 chất</strong>: CH<sub>3</sub>NH<sub>2</sub>, C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub> và (CH<sub>3</sub>)<sub>2</sub>NH. (H<sub>2</sub>NCH<sub>2</sub>COOH là amino acid; CH<sub>3</sub>CONH<sub>2</sub> là amide; CH<sub>3</sub>COONH<sub>4</sub> là muối ammonium). Đáp số: <strong>3</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p3c2",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "image": "images/nq_hp27_p3c2.webp",
+    "stem": "<p>Polyethylene gồm ba dạng phổ biến LDPE, HDPE và LLDPE (cấu trúc như hình bên). Biết LDPE có nhiều nhánh phân bố ngẫu nhiên (D = 0,91–0,925 g/cm<sup>3</sup>, t<sub>nc</sub> = 105–115 °C, dẻo, làm màng bọc thực phẩm); HDPE gần như tuyến tính rất ít nhánh (D = 0,94–0,965 g/cm<sup>3</sup>, t<sub>nc</sub> = 130–135 °C, cứng, làm chai lọ/ống dẫn); LLDPE có chuỗi chính tuyến tính gắn các nhánh ngắn (t<sub>nc</sub> = 120–125 °C, chịu kéo tốt, dẻo dai, làm túi rác chất lượng cao). Cho các nhận định:</p><p>(1) LDPE có khối lượng riêng thấp hơn HDPE vì cấu trúc phân nhánh ngẫu nhiên ngăn cản các chuỗi polymer sắp xếp chặt chẽ, tạo nhiều khoảng trống.</p><p>(2) HDPE có nhiệt độ nóng chảy cao hơn LDPE vì cấu trúc ít phân nhánh tạo điều kiện cho các mạch sắp xếp chặt chẽ hơn và hình thành các vùng tinh thể bền hơn.</p><p>(3) LLDPE có nhiều nhánh dài và các nhánh tiếp tục phân nhánh như LDPE.</p><p>(4) Khi PE nóng chảy để tạo hình, các liên kết C–C trong mạch polymer bị cắt đứt hoàn toàn, tạo thành ethylene.</p><p>(5) LDPE lí tưởng cho màng bọc thực phẩm vì tính linh hoạt cao, còn HDPE phù hợp cho chai lọ và bình chứa vì độ cứng và khả năng chịu nhiệt tốt.</p><p>(6) LLDPE có khả năng chịu lực kéo tốt nhưng vẫn giữ được tính dẻo dai, nên phù hợp cho túi rác chất lượng cao.</p><p>(7) Polypropylene và polyethylene có cùng thành phần phần trăm khối lượng các nguyên tố nên các mắt xích của hai polymer có công thức cấu tạo giống nhau.</p><p class=\"ask-box\">Liệt kê các nhận định đúng theo thứ tự tăng dần (ví dụ: 123, 1234).</p>",
+    "answer": "1256",
+    "solution": "<p>(1) Đúng. (2) Đúng. (3) <strong>Sai</strong> vì LLDPE chỉ có các nhánh ngắn dọc mạch chính. (4) <strong>Sai</strong> vì nóng chảy là quá trình vật lí phá vỡ lực tương tác giữa các mạch polymer, không cắt đứt liên kết cộng hóa trị C–C. (5) Đúng. (6) Đúng. (7) <strong>Sai</strong> vì mắt xích PP là –CH<sub>2</sub>–CH(CH<sub>3</sub>)– khác với PE là –CH<sub>2</sub>–CH<sub>2</sub>–. Đáp số: <strong>1256</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p3c3",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "image": "images/nq_hp27_p3c3.webp",
+    "stem": "<p>Cho <strong>6,00 mL</strong> ethanol nguyên chất (D = 0,789 g/mL), <strong>9,00 mL</strong> acetic acid nguyên chất (D = 1,05 g/mL), vài giọt H<sub>2</sub>SO<sub>4</sub> đặc và đá bọt vào bình cầu, lắp dụng cụ như hình bên. Chưng cất rồi chiết tách bằng dung dịch NaCl bão hòa, làm khô thu được <strong>8,00 mL</strong> hỗn hợp có khối lượng riêng 0,900 g/mL, chứa <strong>88,0%</strong> ethyl acetate về khối lượng. Xét các phát biểu:</p><p>(1) Hơi từ bình cầu được làm lạnh và ngưng tụ trong ống sinh hàn.</p><p>(2) Nước làm mát đi vào ống sinh hàn ở đầu (1) và đi ra ở đầu (2).</p><p>(3) Trong phễu chiết, lớp dưới chứa phần lớn ethyl acetate.</p><p>(4) Dung dịch NaCl bão hòa trung hòa acetic acid còn lẫn trong chất lỏng thu được.</p><p>(5) Dùng dư acetic acid giúp cân bằng chuyển dịch theo chiều tạo ester.</p><p>(6) Hiệu suất điều chế ethyl acetate tính theo lượng ester thu được là 70,0% (làm tròn đến một chữ số sau dấu phẩy).</p><p class=\"ask-box\">Viết liền số thứ tự của các phát biểu đúng, từ nhỏ đến lớn.</p>",
+    "answer": "1256",
+    "solution": "<ul><li>(1) <strong>Đúng</strong>. (2) <strong>Đúng</strong> (vào đầu thấp (1), ra đầu cao (2)).</li><li>(3) <strong>Sai</strong>: Ethyl acetate (D ≈ 0,90 g/mL) nhẹ hơn dung dịch NaCl bão hòa nên nổi ở <strong>lớp trên</strong>.</li><li>(4) <strong>Sai</strong>: NaCl là muối trung hòa, không phản ứng trung hòa acetic acid (chỉ làm giảm độ tan và tăng tỉ trọng lớp nước để tách ester).</li><li>(5) <strong>Đúng</strong>.</li><li>(6) <strong>Đúng</strong>: n<sub>ethanol</sub> = (6,00×0,789)/46 = 0,10291 mol &lt; n<sub>acetic acid</sub> = (9,00×1,05)/60 = 0,15750 mol. n<sub>ester</sub> = (8,00×0,900×88%)/88 = 0,07200 mol ⇒ H = (0,07200 / 0,10291) × 100% = 69,96% ≈ <strong>70,0%</strong>.</li></ul><p>Đáp số: <strong>1256</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p3c4",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Một nhà máy muốn ước tính diện tích rừng keo cần trồng để tích lũy lượng carbon tương ứng với <strong>396 tấn CO<sub>2</sub></strong> theo phương trình quang hợp tạo cellulose:<br>6nCO<sub>2</sub> + 5nH<sub>2</sub>O → (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> + 6nO<sub>2</sub></p><p>Rừng được trồng với diện tích trung bình <strong>10 m<sup>2</sup>/cây</strong>. Đến chu kỳ khai thác, mỗi cây cho <strong>243 kg gỗ khô</strong> chứa <strong>50% cellulose</strong> về khối lượng.</p><p class=\"ask-box\">Diện tích rừng tối thiểu cần trồng theo mô hình là x × 10<sup>3</sup> m<sup>2</sup>. Giá trị của x là bao nhiêu?</p>",
+    "answer": "20",
+    "solution": "<p>n<sub>CO₂</sub> = 396000 / 44 = 9000 kmol ⇒ khối lượng cellulose tương ứng: m<sub>cellulose</sub> = (9000 / 6) × 162 = 243000 kg.</p><p>Mỗi cây tích lũy: 243 × 50% = 121,5 kg cellulose ⇒ số cây cần trồng = 243000 / 121,5 = 2000 cây.</p><p>Tổng diện tích rừng: S = 2000 × 10 = 20000 m<sup>2</sup> = <strong>20</strong> × 10<sup>3</sup> m<sup>2</sup> ⇒ x = <strong>20</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p3c5",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "image": "images/nq_hp27_p3c5.webp",
+    "stem": "<p>Procaine (novocaine) là thuốc gây tê cục bộ tổng hợp từ benzocaine (công thức cấu tạo như hình bên). Cho các phát biểu:</p><p>(1) Procaine và benzocaine đều thuộc loại hợp chất hữu cơ tạp chức.</p><p>(2) Các nhóm amine trong procaine và benzocaine đều có bậc một.</p><p>(3) Công thức phân tử của procaine là C<sub>13</sub>H<sub>20</sub>N<sub>2</sub>O<sub>2</sub>.</p><p>(4) Procaine thường được dùng ở dạng procaine hydrochloride là dạng muối, nhằm tăng khả năng hòa tan trong nước.</p><p>(5) Procaine và benzocaine là hai hợp chất hữu cơ lưỡng tính do đều có khả năng tác dụng được với HCl và NaOH.</p><p class=\"ask-box\">Liệt kê các phát biểu đúng theo thứ tự tăng dần (ví dụ: 123, 1234).</p>",
+    "answer": "134",
+    "solution": "<ul><li>(1) <strong>Đúng</strong>: Cả hai đều chứa nhóm chức amine và ester.</li><li>(2) <strong>Sai</strong>: Procaine có 1 nhóm amine bậc một (–NH<sub>2</sub>) và 1 nhóm <strong>amine bậc ba</strong> (–N(C<sub>2</sub>H<sub>5</sub>)<sub>2</sub>).</li><li>(3) <strong>Đúng</strong>: H<sub>2</sub>N–C<sub>6</sub>H<sub>4</sub>–COO–CH<sub>2</sub>CH<sub>2</sub>–N(C<sub>2</sub>H<sub>5</sub>)<sub>2</sub> có CTPT là C<sub>13</sub>H<sub>20</sub>N<sub>2</sub>O<sub>2</sub>.</li><li>(4) <strong>Đúng</strong>: Muối ammonium dễ tan trong nước hơn amine tự do.</li><li>(5) <strong>Sai</strong>: Tác dụng với NaOH là phản ứng thủy phân nhóm ester (không thể hiện tính acid), nên không phải chất lưỡng tính.</li></ul><p>Đáp số: <strong>134</strong>.</p>"
+  },
+  {
+    "id": "nq_hp27_p3c6",
+    "grade": "11",
+    "chapter": "Hợp chất carbonyl – Carboxylic acid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Cho các chất: but-1-yne, propanal, benzaldehyde, acetone, propene và acetylene.</p><p class=\"ask-box\">Có bao nhiêu chất trong dãy tạo ra bạc kim loại khi tác dụng với thuốc thử Tollens trong điều kiện thích hợp?</p>",
+    "answer": "2",
+    "solution": "<p>Chỉ có các aldehyde là <strong>propanal</strong> và <strong>benzaldehyde</strong> (<strong>2</strong> chất) mới khử Ag<sup>+</sup> trong thuốc thử Tollens tạo ra <strong>bạc kim loại (Ag↓)</strong>. (But-1-yne và acetylene chỉ phản ứng thế ion Ag<sup>+</sup> tạo kết tủa bạc acetylide, không tạo bạc kim loại; acetone và propene không phản ứng). Đáp số: <strong>2</strong>.</p>"
+  }
+]

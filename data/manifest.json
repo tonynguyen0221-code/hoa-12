@@ -1,8 +1,8 @@
 {
   "version": "2.31.0",
   "title": "Hóa Học 12 Studio",
-  "totalQuestions": 9181,
-  "totalImages": 1019,
+  "totalQuestions": 9377,
+  "totalImages": 1052,
   "banks": [
     {
       "id": "de-nap-35-lan1-hoi-hoa-hoc-nghe-an-2025",
@@ -5586,8 +5586,244 @@
         "tf": 17,
         "sa": 15
       }
+    },
+    {
+      "id": "de-le-quy-don-dn-2027",
+      "title": "THPT Lê Quý Đôn – Đà Nẵng (2026–2027)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 9,
+        "Cơ bản": 18,
+        "VDC": 1
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Liên kết hóa học",
+        "Nhóm IA – IIA",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Tổng hợp Hóa học 12",
+        "Đại cương về kim loại"
+      ],
+      "path": "data/de-le-quy-don-dn-2027.json",
+      "sizeKB": 36.3
+    },
+    {
+      "id": "de-quang-trung-dl-2027",
+      "title": "THPT Quang Trung – Đắk Lắk (2026–2027)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 20,
+        "Vận dụng": 7,
+        "VDC": 1
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Carbohydrate",
+        "Chuẩn độ – Thực hành",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Hợp chất chứa nitrogen",
+        "Nitrogen – Sulfur",
+        "Năng lượng hóa học",
+        "Đại cương Hóa học hữu cơ"
+      ],
+      "path": "data/de-quang-trung-dl-2027.json",
+      "sizeKB": 36.6
+    },
+    {
+      "id": "de-tran-phu-pt-2027",
+      "title": "THPT Trần Phú – Phú Thọ (2026–2027)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 8,
+        "VDC": 2
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất chứa nitrogen",
+        "Nitrogen – Sulfur",
+        "Phản ứng oxi hóa – khử",
+        "Polymer",
+        "Tổng hợp Hóa học 12",
+        "Đại cương Hóa học hữu cơ",
+        "Đại cương về kim loại"
+      ],
+      "path": "data/de-tran-phu-pt-2027.json",
+      "sizeKB": 34.4
+    },
+    {
+      "id": "de-hong-bang-hp-2027",
+      "title": "THPT Hồng Bàng – Hải Phòng (2026–2027)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 18,
+        "Vận dụng": 8,
+        "VDC": 2
+      },
+      "grades": [
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen"
+      ],
+      "path": "data/de-hong-bang-hp-2027.json",
+      "sizeKB": 31.8
+    },
+    {
+      "id": "de-ngo-quyen-hp-2027",
+      "title": "THPT Ngô Quyền – Hải Phòng (2026–2027)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Vận dụng": 9,
+        "Cơ bản": 16,
+        "VDC": 3
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Carbohydrate",
+        "Cân bằng hóa học",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Hợp chất carbonyl – Carboxylic acid",
+        "Hợp chất chứa nitrogen",
+        "Polymer"
+      ],
+      "path": "data/de-ngo-quyen-hp-2027.json",
+      "sizeKB": 35.9
+    },
+    {
+      "id": "de-nguyen-dinh-chieu-hue-2027",
+      "title": "THPT Nguyễn Đình Chiểu – Huế (2026–2027)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 21,
+        "Vận dụng": 7
+      },
+      "grades": [
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Alcohol – Phenol",
+        "Carbohydrate",
+        "Chuẩn độ – Thực hành",
+        "Ester – Lipid",
+        "Hợp chất chứa nitrogen",
+        "Kim loại chuyển tiếp & Phức chất",
+        "Nhóm IA – IIA",
+        "Pin điện và điện phân",
+        "Polymer",
+        "Đại cương về kim loại"
+      ],
+      "path": "data/de-nguyen-dinh-chieu-hue-2027.json",
+      "sizeKB": 35.0
+    },
+    {
+      "id": "de-binh-minh-nb-2027",
+      "title": "THPT Bình Minh – Ninh Bình (2026–2027)",
+      "group": "Đề thi thử",
+      "count": 28,
+      "byType": {
+        "mcq": 18,
+        "tf": 4,
+        "sa": 6
+      },
+      "byLevel": {
+        "Cơ bản": 24,
+        "Vận dụng": 3,
+        "VDC": 1
+      },
+      "grades": [
+        "10",
+        "11",
+        "12"
+      ],
+      "chapters": [
+        "Bảng tuần hoàn",
+        "Carbohydrate",
+        "Cấu tạo nguyên tử",
+        "Ester – Lipid",
+        "Hydrocarbon",
+        "Năng lượng hóa học",
+        "Tốc độ phản ứng",
+        "Tổng hợp Hóa học 12",
+        "Đại cương Hóa học hữu cơ"
+      ],
+      "path": "data/de-binh-minh-nb-2027.json",
+      "sizeKB": 33.5
     }
   ],
-  "updatedAt": "2026-12-25",
-  "totalBanks": 216
+  "updatedAt": "2026-12-27",
+  "totalBanks": 223
 }

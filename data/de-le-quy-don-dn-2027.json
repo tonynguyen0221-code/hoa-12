@@ -1,0 +1,504 @@
+[
+  {
+    "id": "lqd_dn27_p1c1",
+    "grade": "12",
+    "chapter": "Tổng hợp Hóa học 12",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Cho các phát biểu sau:</p><p>(1) Oleic acid và linoleic acid đều thuộc loại acid béo omega-6.</p><p>(2) Cellulose và tinh bột đều tan trong nước Schweizer.</p><p>(3) Trong môi trường có pH = 12, glycine và lysine đều di chuyển về cực dương của điện trường.</p><p>(4) Polymer khâu mạch (tăng mạch) khó nóng chảy và khó hoà tan hơn polymer chưa khâu mạch.</p><p>(5) Trong quá trình điện phân ở cực âm (cathode) luôn xảy ra sự khử.</p><p class=\"ask-box\">Tổng số phát biểu đúng là</p>",
+    "options": [
+      "4.",
+      "2.",
+      "3.",
+      "5."
+    ],
+    "answer": "C",
+    "solution": "<p>Xét từng phát biểu:</p><ul><li>(1) <strong>Sai</strong>: Oleic acid là acid béo <strong>omega-9</strong> (còn linoleic acid mới là omega-6).</li><li>(2) <strong>Sai</strong>: Chỉ có <strong>cellulose</strong> tan trong nước Schweizer, tinh bột không tan trong nước Schweizer.</li><li>(3) <strong>Đúng</strong>: Ở pH = 12 (môi trường kiềm mạnh, lớn hơn pI của cả glycine ≈ 6,0 và lysine ≈ 9,7), cả hai đều tồn tại chủ yếu ở dạng anion nên di chuyển về cực dương.</li><li>(4) <strong>Đúng</strong>: Polymer khâu mạch (mạng không gian) bền nhiệt, khó nóng chảy và khó hòa tan hơn polymer mạch thẳng.</li><li>(5) <strong>Đúng</strong>: Trong mọi quá trình điện phân, tại cathode (cực âm) luôn xảy ra quá trình khử (sự khử).</li></ul><p>Vậy có <strong>3</strong> phát biểu đúng: (3), (4), (5). Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c2",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các polymer sau: PE, PVC, cao su buna, poly(methyl methacrylate), tơ olon, tơ nylon-6,6.</p><p class=\"ask-box\">Số polymer được điều chế bằng phản ứng trùng hợp là</p>",
+    "options": [
+      "3.",
+      "5.",
+      "4.",
+      "2."
+    ],
+    "answer": "B",
+    "solution": "<p>Các polymer điều chế bằng phản ứng <strong>trùng hợp</strong> (5 chất): PE, PVC, cao su buna, poly(methyl methacrylate), tơ olon (polyacrylonitrile).</p><p>Riêng <strong>tơ nylon-6,6</strong> được điều chế bằng phản ứng <strong>trùng ngưng</strong> (giữa hexamethylenediamine và adipic acid). Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c3",
+    "grade": "11",
+    "chapter": "Alcohol – Phenol",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "<p>Xăng E5 chứa 5% thể tích ethanol hiện đang được sử dụng phổ biến ở nước ta để thay thế một phần xăng thông thường. Một người đi xe máy mua <strong>3 lít</strong> xăng E5 để đổ vào bình chứa nhiên liệu.</p><p class=\"ask-box\">Thể tích ethanol có trong 3 lít xăng trên là</p>",
+    "options": [
+      "75 mL.",
+      "100 mL.",
+      "150 mL.",
+      "138 mL."
+    ],
+    "answer": "C",
+    "solution": "<p>Thể tích ethanol trong 3 lít (3000 mL) xăng E5 là: V = 3000 × 5% = <strong>150 mL</strong>. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c4",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Phát biểu nào sau đây không đúng?</p>",
+    "options": [
+      "Glycine có tính chất lưỡng tính.",
+      "Dimethylamine là amine bậc hai.",
+      "Lòng trắng trứng tác dụng với nitric acid tạo thành hợp chất rắn có màu tím.",
+      "Ở pH = 2, glycine nhận proton trở thành cation."
+    ],
+    "answer": "C",
+    "solution": "<p>Lòng trắng trứng (chứa protein) tác dụng với HNO<sub>3</sub> đặc tạo kết tủa <strong>màu vàng</strong> (phản ứng xanthoproteic), không phải màu tím (màu tím là phản ứng màu biuret với Cu(OH)<sub>2</sub> trong môi trường kiềm). Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c5",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Phát biểu nào sau đây về thứ tự điện phân trong dung dịch của các ion kim loại ở điện cực là đúng?</p>",
+    "options": [
+      "Ion kim loại ứng với thế điện cực chuẩn âm hơn sẽ được điện phân trước ở cực âm.",
+      "Ion kim loại ứng với thế điện cực chuẩn dương hơn sẽ được điện phân trước ở cực dương.",
+      "Ion kim loại ứng với thế điện cực chuẩn âm hơn sẽ được điện phân trước ở cực dương.",
+      "Ion kim loại ứng với thế điện cực chuẩn lớn hơn sẽ được điện phân trước ở cực âm."
+    ],
+    "answer": "D",
+    "solution": "<p>Trong quá trình điện phân dung dịch, các cation kim loại di chuyển về <strong>cực âm (cathode)</strong>. Ion kim loại có thế điện cực chuẩn <strong>lớn hơn</strong> (tính oxi hóa mạnh hơn) sẽ bị khử (điện phân) trước ở cực âm. Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c6",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Thành phần chính của phân urea là hợp chất nào sau đây?</p>",
+    "options": [
+      "NH<sub>3</sub>.",
+      "(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>.",
+      "(NH<sub>4</sub>)<sub>2</sub>HPO<sub>4</sub>.",
+      "(NH<sub>2</sub>)<sub>2</sub>CO."
+    ],
+    "answer": "D",
+    "solution": "<p>Thành phần chính của phân đạm urea là <strong>(NH<sub>2</sub>)<sub>2</sub>CO</strong> (carbamide). Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c7",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Chất nào sau đây là chất khí ở điều kiện thường?</p>",
+    "options": [
+      "Methylamine.",
+      "Ethyl acetate.",
+      "Acetic acid.",
+      "Alanine."
+    ],
+    "answer": "A",
+    "solution": "<p>Ở điều kiện thường, methylamine (CH<sub>3</sub>NH<sub>2</sub>) là chất khí mùi khai; ethyl acetate và acetic acid là chất lỏng; alanine là chất rắn kết tinh. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c8",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Thuỷ phân ester nào sau đây trong dung dịch NaOH dư thu được sodium formate?</p>",
+    "options": [
+      "CH<sub>3</sub>COOCH<sub>3</sub>.",
+      "CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
+      "HCOOC<sub>2</sub>H<sub>5</sub>.",
+      "CH<sub>3</sub>COOC<sub>3</sub>H<sub>7</sub>."
+    ],
+    "answer": "C",
+    "solution": "<p>HCOOC<sub>2</sub>H<sub>5</sub> + NaOH → HCOONa (sodium formate) + C<sub>2</sub>H<sub>5</sub>OH. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c9",
+    "grade": "10",
+    "chapter": "Liên kết hóa học",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Chất nào sau đây không tạo được liên kết hydrogen giữa các phân tử?</p>",
+    "options": [
+      "H<sub>2</sub>O.",
+      "CH<sub>4</sub>.",
+      "NH<sub>3</sub>.",
+      "HF."
+    ],
+    "answer": "B",
+    "solution": "<p>Liên kết hydrogen hình thành khi H liên kết với nguyên tử có độ âm điện lớn và còn cặp electron hóa trị riêng (F, O, N). Phân tử CH<sub>4</sub> không có liên kết phân cực mạnh này nên không tạo liên kết hydrogen. Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c10",
+    "grade": "12",
+    "chapter": "Đại cương về kim loại",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho ba kim loại được tách từ quặng của chúng theo các cách tương ứng sau:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Kim loại</th><th>Phương pháp tách thông dụng</th></tr></thead><tbody><tr><td>X</td><td>Điện phân nóng chảy</td></tr><tr><td>Y</td><td>Nhiệt phân, nung nóng trực tiếp</td></tr><tr><td>Z</td><td>Nung nóng với carbon</td></tr></tbody></table></div><p class=\"ask-box\">Khả năng hoạt động hoá học của các kim loại giảm dần theo thứ tự nào sau đây?</p>",
+    "options": [
+      "Y, Z, X.",
+      "X, Z, Y.",
+      "Z, Y, X.",
+      "X, Y, Z."
+    ],
+    "answer": "B",
+    "solution": "<p>Kim loại hoạt động hóa học mạnh (từ Al trở về trước) tách bằng <strong>điện phân nóng chảy (X)</strong>; kim loại hoạt động trung bình (sau Al như Zn, Fe, Sn, Pb) tách bằng nhiệt luyện <strong>nung với carbon (Z)</strong>; kim loại rất yếu (như Hg, Ag) có thể tách bằng <strong>nhiệt phân trực tiếp (Y)</strong>. Thứ tự giảm dần độ hoạt động: <strong>X, Z, Y</strong>. Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c11",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Trong phản ứng với nước bromine, aniline thể hiện phản ứng nào sau đây?</p>",
+    "options": [
+      "Phản ứng cộng halogen vào nhóm –NH<sub>2</sub>.",
+      "Phản ứng cộng hợp halogen vào vòng benzene.",
+      "Phản ứng thế hydrogen trên vòng benzene.",
+      "Phản ứng thế hydrogen của nhóm –NH<sub>2</sub>."
+    ],
+    "answer": "C",
+    "solution": "<p>Nhóm –NH<sub>2</sub> đẩy electron vào vòng benzene làm tăng mật độ electron ở các vị trí <em>ortho</em> và <em>para</em>, giúp aniline dễ tham gia phản ứng <strong>thế nguyên tử H trên vòng benzene</strong> với nước bromine tạo kết tủa trắng 2,4,6-tribromoaniline. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c12",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Có 4 ester no, đơn chức, mạch hở được kí hiệu ngẫu nhiên lần lượt là X, Y, Z, T. Phân tử ester của mỗi chất nêu trên đều tạo bởi các carboxylic acid mạch không phân nhánh và ethyl alcohol. Độ tan của 4 ester được cho ở bảng sau:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Ester</th><th>X</th><th>Y</th><th>Z</th><th>T</th></tr></thead><tbody><tr><td>Độ tan (g/100 g nước, ở 25 °C)</td><td>8,7</td><td>10,5</td><td>2,2</td><td>4,9</td></tr></tbody></table></div><p class=\"ask-box\">Trong số 4 ester trên, ester có nhiều nguyên tử carbon nhất trong phân tử là</p>",
+    "options": [
+      "Z.",
+      "Y.",
+      "X.",
+      "T."
+    ],
+    "answer": "A",
+    "solution": "<p>Trong cùng dãy đồng đẳng ester no, đơn chức, mạch hở, khi số nguyên tử carbon tăng thì phần gốc hydrocarbon kị nước tăng lên nên <strong>độ tan trong nước giảm dần</strong>. Z có độ tan nhỏ nhất (2,2 g/100 g nước) nên Z có nhiều nguyên tử carbon nhất. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c13",
+    "grade": "12",
+    "chapter": "Polymer",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Nhận xét nào sau đây không đúng?</p>",
+    "options": [
+      "Những polymer khi đun nóng không bị nóng chảy mà bị phân huỷ thì được gọi là chất nhiệt rắn.",
+      "Dựa vào nguồn gốc, polymer được chia thành: polymer thiên nhiên, polymer tổng hợp và polymer bán tổng hợp.",
+      "Polymer không tan trong nước và trong bất kỳ dung môi nào.",
+      "Vật liệu composite có nhiều tính chất vượt trội nên được dùng phổ biến để thay các vật liệu truyền thống."
+    ],
+    "answer": "C",
+    "solution": "<p>Đa số polymer không tan trong nước, nhưng <strong>một số polymer tan được trong các dung môi hữu cơ thích hợp</strong> (ví dụ: polystyrene tan trong toluene/benzene, PVC tan trong THF/cyclohexanone, tinh bột tan một phần trong nước nóng). Do đó phát biểu “không tan trong bất kỳ dung môi nào” là <strong>sai</strong>. Chọn <strong>C</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c14",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các cặp oxi hoá – khử của các kim loại và thế điện cực chuẩn tương ứng:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Cặp oxi hoá – khử</th><th>Fe<sup>2+</sup>/Fe</th><th>Sn<sup>2+</sup>/Sn</th><th>Zn<sup>2+</sup>/Zn</th><th>Ni<sup>2+</sup>/Ni</th></tr></thead><tbody><tr><td>Thế điện cực chuẩn (V)</td><td>−0,440</td><td>−0,138</td><td>−0,762</td><td>−0,257</td></tr></tbody></table></div><p class=\"ask-box\">Trong số các kim loại trên, kim loại có tính khử yếu nhất là</p>",
+    "options": [
+      "Sn.",
+      "Ni.",
+      "Fe.",
+      "Zn."
+    ],
+    "answer": "A",
+    "solution": "<p>Giá trị E° càng lớn thì tính khử của dạng khử (kim loại) càng yếu. Do E°(Sn<sup>2+</sup>/Sn) = −0,138 V là lớn nhất trong 4 cặp nên <strong>Sn</strong> có tính khử yếu nhất. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c15",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p class=\"ask-box\">Glucose quan trọng đối với cơ thể sống vì nó</p>",
+    "options": [
+      "xúc tác cho các quá trình sinh hoá.",
+      "làm giảm quá trình oxi hoá của gốc tự do.",
+      "là nguồn cung cấp nước và carbon dioxide.",
+      "cung cấp năng lượng cho quá trình sinh hoá tế bào."
+    ],
+    "answer": "D",
+    "solution": "<p>Glucose là nguồn <strong>cung cấp năng lượng chính</strong> cho các quá trình sinh hoá trong tế bào (thông qua quá trình hô hấp tế bào oxi hóa glucose giải phóng năng lượng). Chọn <strong>D</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c16",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Cho các cặp oxi hoá – khử của các kim loại và thế điện cực chuẩn tương ứng:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Cặp oxi hoá – khử</th><th>Li<sup>+</sup>/Li</th><th>Mg<sup>2+</sup>/Mg</th><th>Zn<sup>2+</sup>/Zn</th><th>Ag<sup>+</sup>/Ag</th></tr></thead><tbody><tr><td>Thế điện cực chuẩn (V)</td><td>−3,040</td><td>−2,356</td><td>−0,762</td><td>+0,799</td></tr></tbody></table></div><p class=\"ask-box\">Nhận xét nào sau đây đúng?</p>",
+    "options": [
+      "Trong dung dịch Ag<sup>+</sup> oxi hóa được Zn thành Zn<sup>2+</sup>.",
+      "Trong dung dịch Mg oxi hóa được ion Zn<sup>2+</sup> thành Zn.",
+      "Tính khử của Mg lớn hơn tính khử của Li.",
+      "Thế điện cực chuẩn của pin Galvani Zn–Ag có giá trị 1,1 V."
+    ],
+    "answer": "A",
+    "solution": "<p>Vì E°(Ag<sup>+</sup>/Ag) = +0,799 V &gt; E°(Zn<sup>2+</sup>/Zn) = −0,762 V nên trong dung dịch <strong>Ag<sup>+</sup> oxi hóa được Zn thành Zn<sup>2+</sup></strong> (A đúng).</p><p>B sai vì Mg <em>khử</em> Zn<sup>2+</sup> chứ không oxi hóa. C sai vì E°(Li<sup>+</sup>/Li) &lt; E°(Mg<sup>2+</sup>/Mg) nên Li khử mạnh hơn Mg. D sai vì E°<sub>pin</sub>(Zn–Ag) = 0,799 − (−0,762) = 1,561 V. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c17",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "mcq",
+    "level": "Cơ bản",
+    "category": "theory",
+    "stem": "<p>Methyl acrylate là một chất kích thích mạnh, có thể gây chóng mặt, đau đầu, hoa mắt và khó thở khi tiếp xúc với da hoặc hít phải.</p><p class=\"ask-box\">Ester này có công thức cấu tạo thu gọn là</p>",
+    "options": [
+      "CH<sub>2</sub>=CHCOOCH<sub>3</sub>.",
+      "CH<sub>3</sub>COOC<sub>2</sub>H<sub>5</sub>.",
+      "C<sub>2</sub>H<sub>3</sub>COOC<sub>2</sub>H<sub>3</sub>.",
+      "CH<sub>3</sub>COOCH<sub>3</sub>."
+    ],
+    "answer": "A",
+    "solution": "<p>Methyl acrylate được tạo từ gốc methyl (–CH<sub>3</sub>) và gốc acrylate (CH<sub>2</sub>=CHCOO–), công thức là <strong>CH<sub>2</sub>=CHCOOCH<sub>3</sub></strong>. Chọn <strong>A</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p1c18",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "mcq",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Biết độ tan trong nước của monosodium glutamate (mì chính hay bột ngọt) ở 60 °C là <strong>112 g/100 g nước</strong>; ở 25 °C là <strong>74 g/100 g nước</strong>.</p><p class=\"ask-box\">Có bao nhiêu gam monosodium glutamate kết tinh khi làm nguội 1000 g dung dịch monosodium glutamate bão hoà ở 60 °C xuống 25 °C? (Giả thiết lượng nước bay hơi không đáng kể)</p>",
+    "options": [
+      "145,67 gam.",
+      "179,24 gam.",
+      "38 gam.",
+      "103,1 gam."
+    ],
+    "answer": "B",
+    "solution": "<p>Trong 1000 g dung dịch bão hòa ở 60 °C:</p><ul><li>Khối lượng chất tan: m<sub>ct(60)</sub> = 1000 × 112 / (100 + 112) = 528,302 g.</li><li>Khối lượng nước: m<sub>H₂O</sub> = 1000 − 528,302 = 471,698 g.</li></ul><p>Ở 25 °C, lượng chất tan tối đa hòa tan trong 471,698 g nước là: m<sub>ct(25)</sub> = 471,698 × 74 / 100 = 349,057 g.</p><p>Khối lượng MSG kết tinh: m = 528,302 − 349,057 = <strong>179,245 g ≈ 179,24 gam</strong>. Chọn <strong>B</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p2c1",
+    "grade": "12",
+    "chapter": "Carbohydrate",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Saccharose octaacetate có công thức C<sub>28</sub>H<sub>38</sub>O<sub>19</sub> hay (C<sub>2</sub>H<sub>3</sub>O<sub>2</sub>)<sub>8</sub>C<sub>12</sub>H<sub>14</sub>O<sub>3</sub>, là ester của acetic acid với saccharose. Saccharose octaacetate được dùng làm chất nhũ hoá, chất kháng nấm trong các chế phẩm thuộc lĩnh vực dược phẩm, mỹ phẩm. Cơ quan Quản lí Thực phẩm và Dược phẩm Mỹ (FDA) cho phép sử dụng saccharose octaacetate làm chất phụ gia thực phẩm, chất chống cắn móng tay và mút ngón tay ở trẻ do tính chất rất đắng của nó.</p>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Phân tử khối của saccharose octaacetate là 686.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Trong phân tử saccharose octaacetate có 6 nhóm chức ester.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Để tổng hợp saccharose octaacetate theo phương pháp “Hoá học xanh” (green chemistry), người ta tiến hành ester hoá saccharose trong điều kiện chiếu xạ siêu âm, cho 10 gam saccharose phản ứng với 30 mL acetic anhydride (D = 1,08 g/mL) với hiệu suất 75% thì thu được khối lượng saccharose octaacetate (làm tròn đến hàng phần mười) là 14,9 gam.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Saccharose octaacetate không độc nên được ứng dụng trong lĩnh vực dược phẩm, mỹ phẩm.",
+        "answer": true
+      }
+    ],
+    "solution": "<ul><li><strong>a) Sai:</strong> M(C<sub>28</sub>H<sub>38</sub>O<sub>19</sub>) = 28×12 + 38×1 + 19×16 = <strong>678</strong> (không phải 686).</li><li><strong>b) Sai:</strong> Tiền tố <em>octa-</em> và công thức (C<sub>2</sub>H<sub>3</sub>O<sub>2</sub>)<sub>8</sub>C<sub>12</sub>H<sub>14</sub>O<sub>3</sub> cho thấy có <strong>8 nhóm chức ester</strong>.</li><li><strong>c) Đúng:</strong> n<sub>saccharose</sub> = 10/342 ≈ 0,02924 mol; n<sub>(CH₃CO)₂O</sub> = (30×1,08)/102 ≈ 0,3176 mol &gt; 8 × 0,02924 (dư). Tính theo saccharose: m = (10/342) × 678 × 75% = 14,868 g ≈ <strong>14,9 gam</strong>.</li><li><strong>d) Đúng:</strong> FDA cho phép dùng làm phụ gia thực phẩm, dược phẩm, mỹ phẩm vì không độc.</li></ul>"
+  },
+  {
+    "id": "lqd_dn27_p2c2",
+    "grade": "12",
+    "chapter": "Pin điện và điện phân",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "theory",
+    "image": "images/lqd_dn27_p2c2.webp",
+    "stem": "<p>Điện phân dung dịch NaCl có màng bán thấm ngăn giữa anode với cathode (các điện cực đều là các điện cực trơ). Màng bán thấm chỉ cho ion Na<sup>+</sup> đi qua. Sơ đồ bình điện phân như hình sau:</p>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Tại cực dương xảy ra quá trình oxi hóa Cl<sup>−</sup>(aq) thành khí Cl<sub>2</sub>.",
+        "answer": true
+      },
+      {
+        "id": "b",
+        "text": "Lượng (số mol) Na<sup>+</sup> trong dung dịch giảm dần trong quá trình điện phân.",
+        "answer": false
+      },
+      {
+        "id": "c",
+        "text": "Tại cực âm (anode) xảy ra quá trình khử H<sub>2</sub>O thành khí H<sub>2</sub> và OH<sup>−</sup>.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Phản ứng chung trong bình điện phân là: 2NaCl + 2H<sub>2</sub>O ⟶ 2NaOH + H<sub>2</sub> + Cl<sub>2</sub>.",
+        "answer": true
+      }
+    ],
+    "solution": "<ul><li><strong>a) Đúng:</strong> Tại cực dương (anode): 2Cl<sup>−</sup> → Cl<sub>2</sub>↑ + 2e (quá trình oxi hóa).</li><li><strong>b) Sai:</strong> Ion Na<sup>+</sup> không bị điện phân mà chỉ di chuyển qua màng ngăn sang ngăn cathode để cân bằng điện tích với OH<sup>−</sup>, nên tổng số mol Na<sup>+</sup> không đổi.</li><li><strong>c) Sai:</strong> Cực âm là <strong>cathode</strong> (không phải anode).</li><li><strong>d) Đúng:</strong> Phương trình điện phân dung dịch NaCl có màng ngăn: 2NaCl + 2H<sub>2</sub>O → 2NaOH + H<sub>2</sub>↑ + Cl<sub>2</sub>↑.</li></ul>"
+  },
+  {
+    "id": "lqd_dn27_p2c3",
+    "grade": "12",
+    "chapter": "Nhóm IA – IIA",
+    "type": "tf",
+    "level": "Vận dụng",
+    "category": "theory",
+    "stem": "<p>Có 5 dung dịch đựng trong 5 lọ riêng biệt, mỗi dung dịch chỉ chứa 1 chất tan có nồng độ 0,1 M, gồm: (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub>, K<sub>2</sub>SO<sub>4</sub>, Ba(OH)<sub>2</sub>, Na<sub>2</sub>CO<sub>3</sub>, HCl. Tiến hành thí nghiệm với các dung dịch trên cho kết quả như sau:</p><ul><li>Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (3) có kết tủa và khí thoát ra.</li><li>Dung dịch ở lọ (2) tác dụng với dung dịch ở lọ (1) hoặc dung dịch ở lọ (4) đều có kết tủa.</li><li>Dung dịch ở lọ (4) tác dụng với dung dịch ở lọ (5) có khí thoát ra.</li></ul>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Cho dung dịch BaCl<sub>2</sub> vào dung dịch ở lọ (3), thấy xuất hiện kết tủa màu vàng.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Nhỏ vài giọt phenolphthalein vào dung dịch ở lọ (2), phenolphthalein chuyển sang màu hồng.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Chất tan trong lọ (5) có trong dịch vị của dạ dày của con người.",
+        "answer": true
+      },
+      {
+        "id": "d",
+        "text": "Độ pH của dung dịch ở lọ (4) lớn hơn độ pH của dung dịch ở lọ (1).",
+        "answer": true
+      }
+    ],
+    "solution": "<p>Xác định các lọ: Lọ (2) tạo kết tủa với 3 lọ khác ⇒ (2) là <strong>Ba(OH)<sub>2</sub></strong>. Lọ (3) vừa tạo kết tủa vừa tạo khí với Ba(OH)<sub>2</sub> ⇒ (3) là <strong>(NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub></strong> (BaSO<sub>4</sub>↓ và NH<sub>3</sub>↑). Lọ (4) tạo kết tủa với Ba(OH)<sub>2</sub> và tạo khí với lọ (5) ⇒ (4) là <strong>Na<sub>2</sub>CO<sub>3</sub></strong>, (5) là <strong>HCl</strong>, và (1) là <strong>K<sub>2</sub>SO<sub>4</sub></strong>.</p><ul><li><strong>a) Sai:</strong> BaCl<sub>2</sub> + (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> tạo kết tủa BaSO<sub>4</sub> <strong>màu trắng</strong> (không phải màu vàng).</li><li><strong>b) Đúng:</strong> Lọ (2) là Ba(OH)<sub>2</sub> có môi trường kiềm làm phenolphthalein hóa hồng.</li><li><strong>c) Đúng:</strong> Lọ (5) là HCl có trong dịch vị dạ dày.</li><li><strong>d) Đúng:</strong> Lọ (4) là Na<sub>2</sub>CO<sub>3</sub> bị thủy phân tạo môi trường kiềm (pH &gt; 7), còn lọ (1) là K<sub>2</sub>SO<sub>4</sub> trung tính (pH = 7).</li></ul>"
+  },
+  {
+    "id": "lqd_dn27_p2c4",
+    "grade": "11",
+    "chapter": "Nitrogen – Sulfur",
+    "type": "tf",
+    "level": "Cơ bản",
+    "category": "calc",
+    "stem": "<p>Học sinh T tiến hành thí nghiệm pha loãng <strong>10 mL</strong> dung dịch H<sub>2</sub>SO<sub>4</sub> 98% (D = 1,84 g/mL) bằng <strong>60 mL</strong> H<sub>2</sub>O (D = 1 g/mL).</p>",
+    "statements": [
+      {
+        "id": "a",
+        "text": "Quá trình pha H<sub>2</sub>SO<sub>4</sub> từ đặc thành loãng là quá trình thu nhiệt.",
+        "answer": false
+      },
+      {
+        "id": "b",
+        "text": "Nồng độ phần trăm của dung dịch H<sub>2</sub>SO<sub>4</sub> thu được sau khi pha loãng là 23,0%.",
+        "answer": true
+      },
+      {
+        "id": "c",
+        "text": "Khi pha loãng acid, học sinh T rót từ từ nước vào acid và dùng đũa thủy tinh khuấy đều.",
+        "answer": false
+      },
+      {
+        "id": "d",
+        "text": "Sulfuric acid đặc dễ gây bỏng khi rơi vào da.",
+        "answer": true
+      }
+    ],
+    "solution": "<ul><li><strong>a) Sai:</strong> Quá trình pha loãng H<sub>2</sub>SO<sub>4</sub> đặc <strong>tỏa rất nhiều nhiệt</strong>.</li><li><strong>b) Đúng:</strong> m<sub>dd acid</sub> = 10 × 1,84 = 18,4 g ⇒ m<sub>H₂SO₄</sub> = 18,4 × 98% = 18,032 g. Khối lượng dung dịch sau pha: m<sub>dd</sub> = 18,4 + 60 = 78,4 g ⇒ C% = (18,032 / 78,4) × 100% = <strong>23,0%</strong>.</li><li><strong>c) Sai:</strong> Phải rót từ từ <strong>acid vào nước</strong> (tuyệt đối không rót nước vào acid đặc để tránh sôi bắn gây bỏng).</li><li><strong>d) Đúng:</strong> H<sub>2</sub>SO<sub>4</sub> đặc háo nước mạnh và có tính oxi hóa mạnh nên gây bỏng hóa chất rất nặng.</li></ul>"
+  },
+  {
+    "id": "lqd_dn27_p3c1",
+    "grade": "12",
+    "chapter": "Ester – Lipid",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "theory",
+    "image": "images/lqd_dn27_p3c1.webp",
+    "stem": "<p>Cấu trúc của một loại triglyceride (X) được biểu diễn như hình bên. Khi thủy phân (X) trong môi trường acid thu được sản phẩm có chứa acid béo omega-3 và omega-9.</p><p class=\"ask-box\">Số nguyên tử hydrogen trong 1 phân tử acid béo omega-3 là bao nhiêu?</p>",
+    "answer": "30",
+    "solution": "<p>Đếm mạch carbon của 3 gốc acid béo trong triglyceride (X):</p><ul><li>Gốc (1): mạch no 16C (palmitic acid, C<sub>15</sub>H<sub>31</sub>COOH).</li><li>Gốc (2): mạch 18C có 1 nối đôi C=C ở vị trí C9 tính từ đầu –CH<sub>3</sub> (acid béo omega-9, oleic acid C<sub>17</sub>H<sub>33</sub>COOH).</li><li>Gốc (3): mạch 18C có 3 nối đôi C=C ở các vị trí C3, C6, C9 tính từ đầu –CH<sub>3</sub> ⇒ đây là <strong>acid béo omega-3</strong> (α-linolenic acid, công thức C<sub>17</sub>H<sub>29</sub>COOH hay C<sub>18</sub>H<sub>30</sub>O<sub>2</sub>).</li></ul><p>Số nguyên tử hydrogen trong 1 phân tử acid béo omega-3 là <strong>30</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p3c2",
+    "grade": "10",
+    "chapter": "Năng lượng hóa học",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Khí biogas (giả thiết chỉ chứa CH<sub>4</sub>) và khí gas (chứa 40% C<sub>3</sub>H<sub>8</sub> và 60% C<sub>4</sub>H<sub>10</sub> về thể tích) được dùng phổ biến làm nhiên liệu đun nấu. Nhiệt lượng tỏa ra khi đốt cháy hoàn toàn 1 mol các chất như bảng sau:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Chất</th><th>CH<sub>4</sub></th><th>C<sub>3</sub>H<sub>8</sub></th><th>C<sub>4</sub>H<sub>10</sub></th></tr></thead><tbody><tr><td>Nhiệt tỏa ra (kJ)</td><td>890</td><td>2220</td><td>2877</td></tr></tbody></table></div><p class=\"ask-box\">Nếu nhu cầu về năng lượng không đổi, hiệu suất sử dụng các loại nhiên liệu như nhau, khi dùng khí biogas thay thế khí gas để làm nhiên liệu đốt cháy thì lượng khí CO<sub>2</sub> thải ra môi trường sẽ giảm a%. Giá trị của a là bao nhiêu? (làm tròn tới hàng đơn vị)</p>",
+    "answer": "18",
+    "solution": "<p>Xét 1 mol khí gas (gồm 0,4 mol C<sub>3</sub>H<sub>8</sub> và 0,6 mol C<sub>4</sub>H<sub>10</sub>):</p><ul><li>Nhiệt lượng tỏa ra: Q = 0,4 × 2220 + 0,6 × 2877 = 2614,2 kJ.</li><li>Số mol CO<sub>2</sub> sinh ra từ gas: n<sub>CO₂(gas)</sub> = 0,4 × 3 + 0,6 × 4 = 3,6 mol.</li></ul><p>Để cung cấp cùng nhiệt lượng Q = 2614,2 kJ bằng biogas (CH<sub>4</sub>):</p><ul><li>n<sub>CH₄</sub> = n<sub>CO₂(biogas)</sub> = 2614,2 / 890 = 2,9373 mol.</li></ul><p>Phần trăm lượng CO<sub>2</sub> giảm được: a = (3,6 − 2,9373) / 3,6 × 100% = 18,41% ≈ <strong>18</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p3c3",
+    "grade": "12",
+    "chapter": "Đại cương về kim loại",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Xét hai giai đoạn đầu trong kĩ thuật tách vàng từ quặng bằng phương pháp cyanide:</p><p>Giai đoạn 1: Ngâm quặng vàng trong dung dịch NaCN rồi sục không khí liên tục để chuyển vàng thành hợp chất tan:<br>4Au + 8NaCN + O<sub>2</sub> + 2H<sub>2</sub>O ⟶ 4Na[Au(CN)<sub>2</sub>] + 4NaOH</p><p>Giai đoạn 2: Tách vàng từ dung dịch bằng phương pháp thủy luyện:<br>2Na[Au(CN)<sub>2</sub>] + Zn ⟶ Na<sub>2</sub>[Zn(CN)<sub>4</sub>] + 2Au</p><p class=\"ask-box\">Trong giai đoạn 2, để tạo ra 250 kg vàng người ta đã sử dụng m kg kẽm, biết kẽm dùng dư 25% so với lượng cần thiết. Giá trị của m bằng bao nhiêu? (Kết quả làm tròn đến hàng phần mười, cho Au = 197, Zn = 65)</p>",
+    "answer": "51,6",
+    "solution": "<p>Theo phương trình giai đoạn 2: n<sub>Zn pứ</sub> = ½ n<sub>Au</sub>.</p><p>Khối lượng Zn phản ứng: m<sub>Zn pứ</sub> = (250 / 197) × 0,5 × 65 = 41,244 kg.</p><p>Do dùng dư 25% so với lượng cần thiết: m = 41,244 × 1,25 = 51,555 kg ≈ <strong>51,6</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p3c4",
+    "grade": "12",
+    "chapter": "Đại cương về kim loại",
+    "type": "sa",
+    "level": "VDC",
+    "category": "calc",
+    "stem": "<p>Một công ty X sản xuất thép (chứa 1% C về khối lượng, còn lại là Fe) với công nghệ lò luyện thép Martin. Phản ứng luyện thép trong lò là:</p><p>Fe<sub>x</sub>O<sub>y</sub> + C ⟶ Fe + CO<sub>2</sub></p><p>Nguyên liệu công ty X sử dụng để luyện thép gồm sắt phế liệu (chứa 50% Fe<sub>3</sub>O<sub>4</sub>; 49% Fe; 1% C theo khối lượng) và gang (với 4% khối lượng C, còn lại là Fe). Một mẻ luyện thép vừa đủ cần <strong>100 tấn</strong> gang và <strong>m tấn</strong> sắt phế liệu.</p><p class=\"ask-box\">Giá trị của m là bao nhiêu? (Kết quả làm tròn tới hàng phần mười)</p>",
+    "answer": "60,2",
+    "solution": "<p>Phương trình khử Fe<sub>3</sub>O<sub>4</sub>: Fe<sub>3</sub>O<sub>4</sub> + 2C → 3Fe + 2CO<sub>2</sub>.</p><p>Trong 100 tấn gang và m tấn sắt phế liệu:</p><ul><li>Khối lượng C ban đầu: 100×4% + m×1% = 4 + 0,01m (tấn).</li><li>Khối lượng Fe<sub>3</sub>O<sub>4</sub>: 0,5m (tấn) ⇒ lượng C bị tiêu thụ = (0,5m / 232) × 2 × 12 = 12m/232 (tấn).</li><li>Khối lượng C còn lại trong thép: m<sub>C</sub> = 4 + 0,01m − 12m/232.</li><li>Khối lượng Fe trong thép: m<sub>Fe</sub> = 96 + 0,49m + (0,5m / 232) × 3 × 56 = 96 + 0,49m + 84m/232.</li></ul><p>Thép chứa 1% C và 99% Fe ⇒ 99 × m<sub>C</sub> = m<sub>Fe</sub>:</p><p>99(4 + 0,01m − 12m/232) = 96 + 0,49m + 84m/232 ⇒ 300 = m(0,49 − 0,99 + 1272/232) = 4,98276m ⇒ m = <strong>60,2</strong> tấn.</p>"
+  },
+  {
+    "id": "lqd_dn27_p3c5",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Công ty Vedan Việt Nam sản xuất bột ngọt (monosodium glutamate – MSG) từ nguyên liệu chính là tinh bột sắn theo quy trình gồm 3 bước:</p><ul><li>Bước 1: Thủy phân tinh bột sắn thành glucose (hiệu suất 95%).</li><li>Bước 2: Lên men glucose thành glutamic acid: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> ⟶ HOOC–CH(NH<sub>2</sub>)–(CH<sub>2</sub>)<sub>2</sub>–COOH (+ sản phẩm phụ) (hiệu suất 80%).</li><li>Bước 3: Cho glutamic acid phản ứng với dung dịch NaOH tạo monosodium glutamate (hiệu suất 90%).</li></ul><p class=\"ask-box\">Tính khối lượng monosodium glutamate (kg, làm tròn đến hàng đơn vị) thu được từ 1 tấn tinh bột sắn.</p>",
+    "answer": "714",
+    "solution": "<p>Sơ đồ chuyển hóa: (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> (M = 162) → C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → Glu (M = 147) → MSG (C<sub>5</sub>H<sub>8</sub>O<sub>4</sub>NNa, M = 169).</p><p>Từ 1 tấn = 1000 kg tinh bột sắn với hiệu suất các bước lần lượt 95%, 80%, 90%:</p><p>m<sub>MSG</sub> = (1000 / 162) × 0,95 × 0,80 × 0,90 × 169 = 713,56 kg ≈ <strong>714</strong>.</p>"
+  },
+  {
+    "id": "lqd_dn27_p3c6",
+    "grade": "12",
+    "chapter": "Hợp chất chứa nitrogen",
+    "type": "sa",
+    "level": "Vận dụng",
+    "category": "calc",
+    "stem": "<p>Aniline (C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub>) là chất độc cần xử lý trong nước thải công nghiệp. Một phương pháp xử lý là nitro hóa aniline tạo 2,4,6-trinitroaniline theo phương trình:</p><p>C<sub>6</sub>H<sub>5</sub>NH<sub>2</sub> + 3HNO<sub>3</sub> ⟶ C<sub>6</sub>H<sub>2</sub>(NO<sub>2</sub>)<sub>3</sub>NH<sub>2</sub> + 3H<sub>2</sub>O</p><p>Giả sử một nhà máy thải ra <strong>1000 lít</strong> nước (khối lượng riêng 1 g/mL) chứa <strong>0,05%</strong> khối lượng aniline. Để xử lý toàn bộ lượng aniline này, người ta sử dụng dung dịch HNO<sub>3</sub> 68% (khối lượng riêng 1,42 g/mL).</p><p class=\"ask-box\">Tính thể tích dung dịch HNO<sub>3</sub> 68% cần dùng (mL, làm tròn đến hàng đơn vị) để nitro hóa hoàn toàn lượng aniline trên.</p>",
+    "answer": "1052",
+    "solution": "<p>Khối lượng nước thải: m<sub>nước</sub> = 1000 × 1000 × 1 = 10<sup>6</sup> g ⇒ m<sub>aniline</sub> = 10<sup>6</sup> × 0,05% = 500 g.</p><p>n<sub>aniline</sub> = 500 / 93 mol ⇒ n<sub>HNO₃</sub> = 3 × 500 / 93 = 1500 / 93 mol.</p><p>m<sub>HNO₃</sub> = (1500 / 93) × 63 = 1016,129 g ⇒ m<sub>dd HNO₃</sub> = 1016,129 / 0,68 = 1494,307 g.</p><p>Thể tích dung dịch HNO<sub>3</sub> 68%: V = 1494,307 / 1,42 = 1052,33 mL ≈ <strong>1052</strong>.</p>"
+  }
+]
