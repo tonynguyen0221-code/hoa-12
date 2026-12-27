@@ -91,9 +91,10 @@
   }
 
   function initials(name) {
-    const parts = (name || 'HS').trim().split(/\s+/);
+    const clean = (name || 'HS').replace(/\([^)]*\)/g, ' ').replace(/[^\p{L}\p{N}\s]/gu, ' ').trim();
+    const parts = (clean || 'HS').split(/\s+/).filter(Boolean);
     if (parts.length >= 2) return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
-    return (name || 'HS').slice(0, 2).toUpperCase();
+    return (parts[0] || 'HS').slice(0, 2).toUpperCase();
   }
 
   function avatarGrad(name) {
