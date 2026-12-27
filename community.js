@@ -23,6 +23,7 @@
   const LS_PROFILE = 'hoa12_comm_profile_v1';
   const LS_LIKED = 'hoa12_comm_liked_v1';
   const LS_SAVED = 'hoa12_comm_saved_v1';
+  const LS_ADMIN_PIN = 'hoa12_comm_admin_pin_v1';
 
   let sb = null;
   let initialized = false;
@@ -47,7 +48,10 @@
     chatPreview: null,
     loadingFeed: false,
     loadingChat: false,
-    setupMissing: false
+    setupMissing: false,
+    adminPin: (() => { try { return localStorage.getItem(LS_ADMIN_PIN) || ''; } catch (_) { return ''; } })(),
+    isAdmin: false,
+    bans: []
   };
 
   function getProfile() {
@@ -109,6 +113,11 @@
     let h = 0;
     for (let i = 0; i < (name || '').length; i++) h = (h * 31 + name.charCodeAt(i)) % grads.length;
     return grads[Math.abs(h)];
+  }
+
+  function adminBadgeHtml(isAdm) {
+    if (!isAdm) return '';
+    return '<span class="inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-full text-[10px] font-extrabold bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-sm">★ Admin</span>';
   }
 
   function fmtTime(iso) {
@@ -216,6 +225,10 @@
             <button id="comm-btn-profile" type="button" class="inline-flex items-center gap-2 pl-1.5 pr-3 py-1 rounded-full border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 hover:border-blue-400 transition text-xs font-semibold">
               <span id="comm-my-avatar" class="w-7 h-7 rounded-full bg-gradient-to-br from-blue-600 to-indigo-600 text-white flex items-center justify-center text-[11px] font-bold">HS</span>
               <span id="comm-my-name" class="max-w-[130px] truncate">Đặt tên của bạn</span>
+            </button>
+            <button id="comm-btn-admin" type="button" title="Quản trị viên" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-amber-400 text-slate-600 dark:text-slate-300 text-xs font-bold transition">
+              <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+              <span id="comm-admin-label">Admin</span>
             </button>
             <button id="comm-btn-refresh" type="button" title="Làm mới" class="p-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 transition">
               <i data-lucide="refresh-cw" class="w-4 h-4"></i>
@@ -345,7 +358,7 @@
         </div>
 
         <!-- SUBTAB 2: REALTIME CHAT -->
-        <div id="comm-panel-chat" class="hidden bg-white/95 dark:bg-slate-900/95 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12 min-h-[540px] max-h-[76vh]">
+        <div id="comm-panel-chat" style="display:none" class="hidden bg-white/95 dark:bg-slate-900/95 rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-sm overflow-hidden grid grid-cols-1 md:grid-cols-12 min-h-[540px] max-h-[76vh]">
           <div id="comm-chat-sidebar" class="md:col-span-4 border-r border-slate-200/80 dark:border-slate-800 flex flex-col bg-slate-50/50 dark:bg-slate-950/30">
             <div class="p-4 border-b border-slate-200/80 dark:border-slate-800">
               <h3 class="font-extrabold text-sm">Phòng học nhóm Realtime</h3>
@@ -391,7 +404,7 @@
                 <input id="comm-chat-input" type="text" maxlength="2000" placeholder="Nhập tin nhắn... (Enter để gửi)" class="flex-1 bg-transparent px-1.5 py-1.5 text-sm focus:outline-none" />
                 <button type="submit" class="px-4 py-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:brightness-110 text-white text-xs sm:text-sm font-bold inline-flex items-center gap-1.5 shrink-0 transition">
                   <i data-lucide="send" class="w-3.5 h-3.5"></i>
-                  <span class="hidden sm:inline">Gửi</span>
+                  <span>Gửi</span>
                 </button>
               </form>
             </div>
@@ -400,7 +413,7 @@
       </div>
 
       <!-- Profile Modal -->
-      <div id="comm-profile-modal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+      <div id="comm-profile-modal" style="display:none" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
         <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl w-full max-w-sm p-5">
           <div class="flex items-center justify-between mb-3">
             <h3 class="font-extrabold text-base">Tên hiển thị của bạn</h3>
@@ -419,6 +432,41 @@
             <button id="comm-profile-save" type="button" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold text-sm hover:brightness-110 transition">
               Lưu &amp; Tiếp tục
             </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Admin Modal -->
+      <div id="comm-admin-modal" style="display:none" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl w-full max-w-md p-5 max-h-[85vh] overflow-y-auto">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="font-extrabold text-base flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-4 h-4 text-amber-500"></i>
+              <span>Bảng điều khiển Admin</span>
+            </h3>
+            <button id="comm-admin-close" type="button" class="p-1.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+
+          <div id="comm-admin-login-box" class="space-y-3">
+            <p class="text-xs text-slate-500 dark:text-slate-400">Nhập mã PIN bí mật đã cài trên Supabase để bật quyền xóa bài, xóa tin nhắn và Ban tài khoản vi phạm.</p>
+            <input id="comm-admin-pin-input" type="password" maxlength="40" placeholder="Nhập mã PIN Admin..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-amber-500" />
+            <button id="comm-admin-unlock" type="button" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:brightness-110 text-white text-sm font-bold shadow-md transition">Mở khóa quyền Admin</button>
+          </div>
+
+          <div id="comm-admin-panel-box" style="display:none" class="space-y-4">
+            <div class="p-3 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 text-xs text-emerald-800 dark:text-emerald-200 flex items-center justify-between gap-2">
+              <span><strong>Chế độ Admin đang BẬT.</strong> Bạn có thể bấm Xóa hoặc Ban ngay trên từng bài viết và tin nhắn.</span>
+              <button id="comm-admin-logout" type="button" class="shrink-0 px-2.5 py-1 rounded-lg bg-white dark:bg-slate-800 border border-emerald-300 dark:border-emerald-700 text-[11px] font-bold text-rose-600 hover:bg-rose-50">Tắt</button>
+            </div>
+            <div>
+              <div class="flex items-center justify-between mb-2">
+                <h4 class="font-bold text-xs uppercase tracking-wider text-slate-500">Danh sách đang bị Ban (<span id="comm-ban-count">0</span>)</h4>
+                <button id="comm-ban-refresh" type="button" class="text-[11px] font-semibold text-blue-600 hover:underline">Tải lại</button>
+              </div>
+              <div id="comm-ban-list" class="space-y-2 text-xs"></div>
+            </div>
           </div>
         </div>
       </div>
@@ -453,7 +501,7 @@
     const p = getProfile();
     document.getElementById('comm-input-name').value = p.name || '';
     document.getElementById('comm-input-role').value = p.role || 'Mục tiêu 9+ Hóa';
-    document.getElementById('comm-profile-modal').classList.remove('hidden');
+    const _pm = document.getElementById('comm-profile-modal'); _pm.classList.remove('hidden'); _pm.style.display = 'flex';
     document.getElementById('comm-input-name').focus();
   }
 
@@ -465,8 +513,16 @@
         ? 'comm-sub-btn px-4 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-sm inline-flex items-center gap-1.5'
         : 'comm-sub-btn px-4 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white inline-flex items-center gap-1.5';
     });
-    document.getElementById('comm-panel-feed').classList.toggle('hidden', tab !== 'feed');
-    document.getElementById('comm-panel-chat').classList.toggle('hidden', tab !== 'chat');
+    const feedEl = document.getElementById('comm-panel-feed');
+    const chatEl = document.getElementById('comm-panel-chat');
+    if (feedEl) {
+      feedEl.classList.toggle('hidden', tab !== 'feed');
+      feedEl.style.display = tab === 'feed' ? '' : 'none';
+    }
+    if (chatEl) {
+      chatEl.classList.toggle('hidden', tab !== 'chat');
+      chatEl.style.display = tab === 'chat' ? 'grid' : 'none';
+    }
     if (tab === 'chat') {
       state.unreadByRoom[state.activeRoom] = 0;
       updateUnreadBadges();
@@ -559,6 +615,7 @@
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5 flex-wrap">
                   <span class="font-bold text-xs sm:text-sm">${esc(p.author_name)}</span>
+                  ${adminBadgeHtml(p.is_admin)}
                   <span class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">${esc(p.author_role || 'Học sinh 12')}</span>
                 </div>
                 <div class="text-[11px] text-slate-400">${fmtTime(p.created_at)}</div>
@@ -594,10 +651,16 @@
                 <span>${cmts.length} bình luận</span>
               </button>
             </div>
-            <button type="button" data-comm-save="${p.id}" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold transition ${isSaved ? 'text-amber-600 dark:text-amber-400 bg-amber-500/10' : 'text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800'}">
-              <i data-lucide="bookmark" class="w-3.5 h-3.5 ${isSaved ? 'fill-current' : ''}"></i>
-              <span>${isSaved ? 'Đã lưu' : 'Lưu'}</span>
-            </button>
+            <div class="flex items-center gap-1.5 flex-wrap justify-end">
+              ${state.isAdmin ? `
+                <button type="button" data-admin-del="community_posts:${p.id}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-rose-500/10 text-rose-600 hover:bg-rose-500 hover:text-white transition">Xóa</button>
+                ${!isOwner && !p.is_admin ? `<button type="button" data-admin-ban="${esc(p.client_id)}" data-admin-ban-name="${esc(p.author_name)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300 hover:bg-amber-600 hover:text-white transition">Ban</button>` : ''}
+              ` : ''}
+              <button type="button" data-comm-save="${p.id}" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold transition ${isSaved ? 'text-amber-600 dark:text-amber-400 bg-amber-500/10' : 'text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800'}">
+                <i data-lucide="bookmark" class="w-3.5 h-3.5 ${isSaved ? 'fill-current' : ''}"></i>
+                <span>${isSaved ? 'Đã lưu' : 'Lưu'}</span>
+              </button>
+            </div>
           </div>
 
           ${open ? `
@@ -610,10 +673,15 @@
                       <div class="flex items-center gap-2 flex-wrap">
                         <span class="w-6 h-6 rounded-full bg-gradient-to-br ${avatarGrad(c.author_name)} text-white font-bold text-[10px] flex items-center justify-center">${esc(initials(c.author_name))}</span>
                         <span class="font-bold text-xs">${esc(c.author_name)}</span>
+                        ${adminBadgeHtml(c.is_admin)}
                         <span class="text-[10px] text-slate-400">${fmtTime(c.created_at)}</span>
                         ${isBest ? '<span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-600 text-white">Lời giải hay nhất</span>' : ''}
                       </div>
-                      ${isOwner ? `<button type="button" data-comm-best="${p.id}:${c.id}" class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">${isBest ? 'Bỏ ghim' : 'Chọn hay nhất'}</button>` : ''}
+                      <div class="flex items-center gap-2 shrink-0">
+                        ${isOwner ? `<button type="button" data-comm-best="${p.id}:${c.id}" class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">${isBest ? 'Bỏ ghim' : 'Chọn hay nhất'}</button>` : ''}
+                        ${state.isAdmin ? `<button type="button" data-admin-del="community_comments:${c.id}" class="text-[11px] font-bold text-rose-600 hover:underline">Xóa</button>` : ''}
+                        ${state.isAdmin && c.client_id !== myId && !c.is_admin ? `<button type="button" data-admin-ban="${esc(c.client_id)}" data-admin-ban-name="${esc(c.author_name)}" class="text-[11px] font-bold text-amber-600 hover:underline">Ban</button>` : ''}
+                      </div>
                     </div>
                     <p class="text-xs text-slate-700 dark:text-slate-200 pl-8 whitespace-pre-line leading-relaxed">${esc(c.body)}</p>
                   </div>
@@ -639,11 +707,11 @@
 
     const isMobile = window.innerWidth < 768;
     if (isMobile) {
-      sidebar.classList.toggle('hidden', state.mobileShowChat);
-      main.classList.toggle('hidden', !state.mobileShowChat);
+      sidebar.style.display = state.mobileShowChat ? 'none' : 'flex';
+      main.style.display = state.mobileShowChat ? 'flex' : 'none';
     } else {
-      sidebar.classList.remove('hidden');
-      main.classList.remove('hidden');
+      sidebar.style.display = 'flex';
+      main.style.display = 'flex';
     }
 
     const rList = document.getElementById('comm-room-list');
@@ -682,7 +750,12 @@
           <div class="flex ${isMe ? 'justify-end' : 'justify-start'} gap-2">
             ${!isMe ? `<span class="w-8 h-8 rounded-full bg-gradient-to-br ${avatarGrad(m.author_name)} text-white font-bold text-[10px] flex items-center justify-center shrink-0 mt-1">${esc(initials(m.author_name))}</span>` : ''}
             <div class="max-w-[82%] sm:max-w-[72%]">
-              <div class="text-[10px] text-slate-400 mb-0.5 px-1 ${isMe ? 'text-right' : ''}">${isMe ? fmtClock(m.created_at) : `${esc(m.author_name)} • ${fmtClock(m.created_at)}`}</div>
+              <div class="flex items-center gap-1.5 flex-wrap text-[10px] text-slate-400 mb-0.5 px-1 ${isMe ? 'justify-end' : ''}">
+                <span>${isMe ? fmtClock(m.created_at) : `${esc(m.author_name)} • ${fmtClock(m.created_at)}`}</span>
+                ${adminBadgeHtml(m.is_admin)}
+                ${state.isAdmin ? `<button type="button" data-admin-del="community_messages:${m.id}" class="text-[10px] font-bold text-rose-500 hover:underline">Xóa</button>` : ''}
+                ${state.isAdmin && !isMe && !m.is_admin ? `<button type="button" data-admin-ban="${esc(m.client_id)}" data-admin-ban-name="${esc(m.author_name)}" class="text-[10px] font-bold text-amber-600 hover:underline">Ban</button>` : ''}
+              </div>
               <div class="px-3.5 py-2 rounded-2xl text-xs sm:text-sm leading-relaxed ${isMe ? 'bg-gradient-to-br from-blue-600 to-indigo-600 text-white rounded-br-sm' : 'bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-800 dark:text-slate-100 rounded-bl-sm'}">
                 ${m.body ? `<p class="whitespace-pre-line">${esc(m.body)}</p>` : ''}
                 ${m.image_url ? `<img src="${esc(m.image_url)}" alt="Ảnh chat" loading="lazy" class="mt-1.5 max-h-52 max-w-full rounded-xl object-contain" />` : ''}
@@ -778,7 +851,156 @@
         arr.push(c);
         renderPosts();
       })
+      .on('postgres_changes', { event: 'DELETE', schema: 'public', table: 'community_messages' }, (payload) => {
+        const old = payload.old;
+        if (!old || !old.id) return;
+        Object.keys(state.messagesByRoom).forEach(r => {
+          state.messagesByRoom[r] = (state.messagesByRoom[r] || []).filter(m => m.id !== old.id);
+        });
+        renderChat();
+      })
+      .on('postgres_changes', { event: 'DELETE', schema: 'public', table: 'community_posts' }, (payload) => {
+        const old = payload.old;
+        if (!old || !old.id) return;
+        state.posts = state.posts.filter(p => p.id !== old.id);
+        renderPosts();
+      })
+      .on('postgres_changes', { event: 'DELETE', schema: 'public', table: 'community_comments' }, (payload) => {
+        const old = payload.old;
+        if (!old || !old.id) return;
+        Object.keys(state.commentsByPost).forEach(pid => {
+          state.commentsByPost[pid] = (state.commentsByPost[pid] || []).filter(c => c.id !== old.id);
+        });
+        renderPosts();
+      })
       .subscribe();
+  }
+
+
+  function syncAdminUI() {
+    const btn = document.getElementById('comm-btn-admin');
+    const lbl = document.getElementById('comm-admin-label');
+    if (btn && lbl) {
+      if (state.isAdmin) {
+        btn.className = 'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 text-white text-xs font-extrabold shadow-sm transition';
+        lbl.textContent = 'Admin ON';
+      } else {
+        btn.className = 'inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-amber-400 text-slate-600 dark:text-slate-300 text-xs font-bold transition';
+        lbl.textContent = 'Admin';
+      }
+    }
+    const loginBox = document.getElementById('comm-admin-login-box');
+    const panelBox = document.getElementById('comm-admin-panel-box');
+    if (loginBox && panelBox) {
+      loginBox.style.display = state.isAdmin ? 'none' : 'block';
+      panelBox.style.display = state.isAdmin ? 'block' : 'none';
+    }
+  }
+
+  async function verifyAdminPin(pin, silent) {
+    if (!ensureClient() || !pin) return false;
+    const { data, error } = await sb.rpc('admin_verify_pin', {
+      p_pin: pin,
+      p_client_id: getProfile().clientId
+    });
+    if (error) {
+      if (!silent) notify('Chưa chạy SQL Admin trên Supabase: ' + error.message);
+      return false;
+    }
+    if (data === true) {
+      state.adminPin = pin;
+      state.isAdmin = true;
+      try { localStorage.setItem(LS_ADMIN_PIN, pin); } catch (_) {}
+      syncAdminUI();
+      renderPosts();
+      renderChat();
+      loadBans();
+      if (!silent) notify('Đã bật chế độ Admin!');
+      return true;
+    }
+    if (!silent) notify('Sai mã PIN Admin!');
+    state.isAdmin = false;
+    state.adminPin = '';
+    try { localStorage.removeItem(LS_ADMIN_PIN); } catch (_) {}
+    syncAdminUI();
+    return false;
+  }
+
+  async function loadBans() {
+    if (!ensureClient()) return;
+    const { data, error } = await sb.from('community_bans').select('*').order('banned_at', { ascending: false });
+    if (!error && data) {
+      state.bans = data;
+      renderBans();
+    }
+  }
+
+  function renderBans() {
+    const cnt = document.getElementById('comm-ban-count');
+    const list = document.getElementById('comm-ban-list');
+    if (cnt) cnt.textContent = state.bans.length;
+    if (!list) return;
+    if (state.bans.length === 0) {
+      list.innerHTML = '<div class="text-slate-400 text-center py-3">Chưa có tài khoản nào bị Ban.</div>';
+      return;
+    }
+    list.innerHTML = state.bans.map(b => `
+      <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200/70 dark:border-slate-700">
+        <div class="min-w-0">
+          <div class="font-bold text-slate-800 dark:text-slate-100 truncate">${esc(b.display_name || b.client_id)}</div>
+          <div class="text-[10px] text-slate-400 truncate">${esc(b.reason || 'Vi phạm nội quy')} • ${fmtTime(b.banned_at)}</div>
+        </div>
+        <button type="button" data-admin-unban="${esc(b.client_id)}" class="shrink-0 px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-bold">Gỡ ban</button>
+      </div>
+    `).join('');
+  }
+
+  async function handleAdminAction(e) {
+    const delBtn = e.target.closest('[data-admin-del]');
+    if (delBtn && state.isAdmin) {
+      const [table, id] = delBtn.dataset.adminDel.split(':');
+      if (!confirm('Xóa nội dung này vĩnh viễn?')) return;
+      const { data, error } = await sb.rpc('admin_delete_item', {
+        p_pin: state.adminPin,
+        p_table: table,
+        p_id: id
+      });
+      if (error || !data) { notify('Không xóa được: ' + (error?.message || 'Sai quyền')); return; }
+      if (table === 'community_posts') {
+        state.posts = state.posts.filter(p => p.id !== id);
+        renderPosts();
+      } else if (table === 'community_comments') {
+        Object.keys(state.commentsByPost).forEach(pid => {
+          state.commentsByPost[pid] = (state.commentsByPost[pid] || []).filter(c => c.id !== id);
+        });
+        renderPosts();
+      } else if (table === 'community_messages') {
+        Object.keys(state.messagesByRoom).forEach(r => {
+          state.messagesByRoom[r] = (state.messagesByRoom[r] || []).filter(m => m.id !== id);
+        });
+        renderChat();
+      }
+      notify('Đã xóa nội dung!');
+      return true;
+    }
+
+    const banBtn = e.target.closest('[data-admin-ban]');
+    if (banBtn && state.isAdmin) {
+      const cid = banBtn.dataset.adminBan;
+      const name = banBtn.dataset.adminBanName || 'Người dùng';
+      if (!confirm('Ban (khóa quyền chat & đăng bài) của "' + name + '"?')) return;
+      const { data, error } = await sb.rpc('admin_ban_user', {
+        p_pin: state.adminPin,
+        p_client_id: cid,
+        p_name: name,
+        p_reason: 'Vi phạm nội quy cộng đồng'
+      });
+      if (error || !data) { notify('Không ban được: ' + (error?.message || 'Sai quyền')); return; }
+      notify('Đã Ban "' + name + '"!');
+      loadBans();
+      return true;
+    }
+    return false;
   }
 
   function bindEvents() {
@@ -788,7 +1010,7 @@
     document.getElementById('comm-go-chat').addEventListener('click', () => switchSubTab('chat'));
     document.getElementById('comm-btn-profile').addEventListener('click', () => openProfileModal());
     document.getElementById('comm-profile-close').addEventListener('click', () => {
-      document.getElementById('comm-profile-modal').classList.add('hidden');
+      const _pm = document.getElementById('comm-profile-modal'); _pm.classList.add('hidden'); _pm.style.display = 'none';
     });
     document.getElementById('comm-profile-save').addEventListener('click', () => {
       const name = document.getElementById('comm-input-name').value.trim();
@@ -796,7 +1018,7 @@
       if (!name) { notify('Vui lòng nhập tên hiển thị'); return; }
       const p = saveProfile(name, role);
       syncProfileUI();
-      document.getElementById('comm-profile-modal').classList.add('hidden');
+      const _pm = document.getElementById('comm-profile-modal'); _pm.classList.add('hidden'); _pm.style.display = 'none';
       notify('Đã lưu tên "' + p.name + '"');
       if (pendingAfterProfile) {
         const fn = pendingAfterProfile;
@@ -900,6 +1122,7 @@
     });
 
     document.getElementById('comm-posts-list').addEventListener('click', async (e) => {
+      if (await handleAdminAction(e)) return;
       const likeBtn = e.target.closest('[data-comm-like]');
       if (likeBtn) {
         const pid = likeBtn.dataset.commLike;
@@ -1006,29 +1229,86 @@
     document.getElementById('comm-chat-form').addEventListener('submit', (e) => {
       e.preventDefault();
       const input = document.getElementById('comm-chat-input');
+      const submitBtn = e.target.querySelector('button[type="submit"]');
       const body = input.value.trim();
       if (!body && !state.chatFile) return;
       requireName(async (profile) => {
-        if (!ensureClient()) return;
-        let imageUrl = null;
-        if (state.chatFile) imageUrl = await uploadImage(state.chatFile);
-        const { data, error } = await sb.from('community_messages').insert({
-          room_id: state.activeRoom,
-          client_id: profile.clientId,
-          author_name: profile.name,
-          body,
-          image_url: imageUrl
-        }).select().single();
-        if (error) { notify('Lỗi gửi tin: ' + error.message); return; }
-        input.value = '';
-        state.chatFile = null;
-        document.getElementById('comm-chat-img-wrap').classList.add('hidden');
-        if (data) {
-          const arr = state.messagesByRoom[state.activeRoom] || (state.messagesByRoom[state.activeRoom] = []);
-          if (!arr.some(m => m.id === data.id)) arr.push(data);
-          renderChat();
+        if (!ensureClient()) { notify('Chưa kết nối được Supabase, thử tải lại trang'); return; }
+        if (submitBtn) submitBtn.disabled = true;
+        try {
+          let imageUrl = null;
+          if (state.chatFile) imageUrl = await uploadImage(state.chatFile);
+          const { data, error } = await sb.from('community_messages').insert({
+            room_id: state.activeRoom,
+            client_id: profile.clientId,
+            author_name: profile.name,
+            body,
+            image_url: imageUrl
+          }).select().single();
+          if (error) { notify('Lỗi gửi tin: ' + error.message); return; }
+          input.value = '';
+          state.chatFile = null;
+          document.getElementById('comm-chat-img-wrap').classList.add('hidden');
+          if (data) {
+            const arr = state.messagesByRoom[state.activeRoom] || (state.messagesByRoom[state.activeRoom] = []);
+            if (!arr.some(m => m.id === data.id)) arr.push(data);
+            renderChat();
+          }
+        } catch (err) {
+          notify('Không gửi được tin: ' + (err?.message || 'Lỗi mạng'));
+        } finally {
+          if (submitBtn) submitBtn.disabled = false;
         }
       });
+    });
+
+    // Admin events
+    document.getElementById('comm-btn-admin').addEventListener('click', () => {
+      const m = document.getElementById('comm-admin-modal');
+      m.classList.remove('hidden');
+      m.style.display = 'flex';
+      syncAdminUI();
+      if (state.isAdmin) loadBans();
+      else document.getElementById('comm-admin-pin-input')?.focus();
+    });
+    document.getElementById('comm-admin-close').addEventListener('click', () => {
+      const m = document.getElementById('comm-admin-modal');
+      m.classList.add('hidden');
+      m.style.display = 'none';
+    });
+    document.getElementById('comm-admin-unlock').addEventListener('click', async () => {
+      const pin = document.getElementById('comm-admin-pin-input').value.trim();
+      if (!pin) { notify('Vui lòng nhập mã PIN'); return; }
+      const ok = await verifyAdminPin(pin, false);
+      if (ok) document.getElementById('comm-admin-pin-input').value = '';
+    });
+    document.getElementById('comm-admin-pin-input').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') document.getElementById('comm-admin-unlock').click();
+    });
+    document.getElementById('comm-admin-logout').addEventListener('click', () => {
+      state.isAdmin = false;
+      state.adminPin = '';
+      try { localStorage.removeItem(LS_ADMIN_PIN); } catch (_) {}
+      syncAdminUI();
+      renderPosts();
+      renderChat();
+      notify('Đã tắt chế độ Admin');
+    });
+    document.getElementById('comm-ban-refresh').addEventListener('click', () => loadBans());
+    document.getElementById('comm-ban-list').addEventListener('click', async (e) => {
+      const btn = e.target.closest('[data-admin-unban]');
+      if (!btn || !state.isAdmin) return;
+      const cid = btn.dataset.adminUnban;
+      const { data, error } = await sb.rpc('admin_unban_user', {
+        p_pin: state.adminPin,
+        p_client_id: cid
+      });
+      if (error || !data) { notify('Không gỡ ban được'); return; }
+      notify('Đã gỡ Ban!');
+      loadBans();
+    });
+    document.getElementById('comm-messages').addEventListener('click', (e) => {
+      handleAdminAction(e);
     });
 
     window.addEventListener('resize', () => {
@@ -1041,6 +1321,7 @@
       renderShell();
       if (!initialized) {
         initialized = true;
+        if (state.adminPin) verifyAdminPin(state.adminPin, true);
         loadFeed();
         loadMessages(state.activeRoom);
         startRealtime();
