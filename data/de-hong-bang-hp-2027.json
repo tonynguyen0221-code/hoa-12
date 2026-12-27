@@ -40,7 +40,7 @@
     "type": "mcq",
     "level": "Cơ bản",
     "category": "theory",
-    "stem": "<p>Tiến hành thí nghiệm tráng bạc glucose với thuốc thử Tollens (Bước 1: nhỏ NH<sub>3</sub> 5% vào AgNO<sub>3</sub> 1% đến tan kết tủa; Bước 2: thêm glucose 2% và ngâm nước nóng). Cho các phát biểu:</p><p>(a) Sau bước 1 thu được thuốc thử Tollens.</p><p>(b) Thí nghiệm trên chứng minh glucose có tính chất của polyalcohol.</p><p>(c) Sản phẩm hữu cơ thu được sau bước 2 là ammonium gluconate.</p><p>(d) Sau bước 2, có lớp bạc kim loại bám trên thành ống nghiệm.</p><p>(e) Ở bước 2 xảy ra phản ứng oxi hoá – khử giữa glucose và [Ag(NH<sub>3</sub>)<sub>2</sub>]OH.</p><p class=\"ask-box\">Có bao nhiêu phát biểu đúng trong các phát biểu trên?</p>",
+    "stem": "<p>Tiến hành thí nghiệm theo các bước sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Cho khoảng 2 mL dung dịch AgNO<sub>3</sub> 1% vào ống nghiệm, thêm từ từ dung dịch ammonia 5%, lắc đều đến khi kết tủa tan hết.</div><div class=\"step-card\"><strong>Bước 2:</strong> Thêm vào ống nghiệm khoảng 2 mL dung dịch glucose 2%, lắc đều. Sau đó, ngâm ống nghiệm vào cốc thuỷ tinh chứa nước nóng trong vài phút.</div><p>Cho các phát biểu:</p><p>(a) Sau bước 1 thu được thuốc thử Tollens.</p><p>(b) Thí nghiệm trên chứng minh glucose có tính chất của polyalcohol.</p><p>(c) Sản phẩm hữu cơ thu được sau bước 2 là ammonium gluconate.</p><p>(d) Sau bước 2, có lớp bạc kim loại bám trên thành ống nghiệm.</p><p>(e) Ở bước 2 xảy ra phản ứng oxi hoá – khử giữa glucose và [Ag(NH<sub>3</sub>)<sub>2</sub>]OH.</p><p class=\"ask-box\">Có bao nhiêu phát biểu đúng trong các phát biểu trên?</p>",
     "options": [
       "4.",
       "2.",
@@ -161,7 +161,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "image": "images/hb_hp27_p1c10.webp",
-    "stem": "<p>Trypsin là enzyme xúc tác thủy phân liên kết peptide ở phía carboxyl của gốc <strong>Arg</strong> hoặc <strong>Lys</strong>. Tuy nhiên, enzyme này <strong>không</strong> thủy phân liên kết peptide nếu amino acid ngay sau Arg hoặc Lys là <strong>Pro</strong>.</p><p>Cho peptide sau: <strong>Val–Lys–Gly–Arg–Pro–Ser–Lys–Ala–Phe–Arg–Leu–Gly–Lys</strong>.</p><p class=\"ask-box\">Khi cho enzyme trypsin xúc tác thủy phân peptide này đến khi phản ứng kết thúc, các sản phẩm thu được là</p>",
+    "stem": "<p>Trypsin là một enzyme do tuyến tụy tiết ra, hoạt động ở tá tràng (phần đầu của ruột non) và tham gia thủy phân protein thành các peptide ngắn hơn. Trypsin có tính đặc hiệu tương đối cao, xúc tác cho phản ứng thủy phân liên kết peptide ở phía carboxyl của gốc <strong>Arg</strong> hoặc <strong>Lys</strong>. Tuy nhiên, enzyme này <strong>không</strong> thủy phân liên kết peptide nếu amino acid ngay sau Arg hoặc Lys là <strong>Pro</strong>.</p><p>Cho peptide sau: <strong>Val–Lys–Gly–Arg–Pro–Ser–Lys–Ala–Phe–Arg–Leu–Gly–Lys</strong>.</p><p class=\"ask-box\">Khi cho enzyme trypsin xúc tác thủy phân peptide này đến khi phản ứng kết thúc, các sản phẩm thu được là</p>",
     "options": [
       "Val; Lys–Gly; Arg–Pro–Ser; Lys–Ala–Phe; Arg–Leu–Gly; Lys.",
       "Val–Lys; Gly–Arg; Pro–Ser–Lys; Ala–Phe–Arg; Leu–Gly–Lys.",
@@ -229,7 +229,7 @@
     "type": "mcq",
     "level": "Cơ bản",
     "category": "theory",
-    "stem": "<p>Mùi tanh của cá chủ yếu do các amine gây ra, điển hình là trimethylamine. Để khử mùi tanh này, người ta thường dùng giấm ăn là do</p>",
+    "stem": "<p>Mùi tanh của cá chủ yếu do các amine gây ra, trong đó phổ biến và điển hình nhất là trimethylamine.</p><p class=\"ask-box\">Để khử mùi tanh này trong quá trình sơ chế, người ta thường dùng giấm ăn là do:</p>",
     "options": [
       "Nước có trong giấm ăn đã hòa tan các amine thành dung dịch bão hòa, ngăn chặn sự bay hơi của mùi tanh.",
       "Acetic acid có trong giấm làm xúc tác cho quá trình phân hủy các amine thành những chất khí không mùi.",
@@ -246,7 +246,7 @@
     "type": "mcq",
     "level": "Vận dụng",
     "category": "theory",
-    "stem": "<p>Để khảo sát phản ứng thủy phân tinh bột, một nhóm học sinh chuẩn bị 3 ống nghiệm (I), (II), (III), mỗi ống chứa 2 mL hồ tinh bột 1%. Thêm 1 mL HCl 1 M vào (I); 1 mL HCl 2 M vào (II); 1 mL nước cất vào (III), đun cách thủy 10 phút rồi chia mỗi ống thành 2 phần thử với I<sub>2</sub> và thuốc thử Tollens (sau khi trung hòa bằng NaHCO<sub>3</sub>). Kết quả thu được:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Ống</th><th>Thuốc thử I<sub>2</sub></th><th>Thuốc thử Tollens</th></tr></thead><tbody><tr><td>(I)</td><td>xanh tím</td><td>có kết tủa Ag</td></tr><tr><td>(II)</td><td>không đổi màu</td><td>có kết tủa Ag</td></tr><tr><td>(III)</td><td>xanh tím</td><td>không có kết tủa Ag</td></tr></tbody></table></div><p class=\"ask-box\">Phát biểu nào sau đây không đúng?</p>",
+    "stem": "<p>Trong phòng thí nghiệm, để khảo sát phản ứng thủy phân tinh bột, một nhóm học sinh chuẩn bị 3 ống nghiệm được đánh số (I), (II), (III); mỗi ống chứa khoảng 2 mL dung dịch hồ tinh bột 1% và tiến hành thí nghiệm theo các bước sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Thêm 1 mL dung dịch HCl 1 M vào ống (I); 1 mL dung dịch HCl 2 M vào ống (II); 1 mL nước cất vào ống (III). Lắc đều mỗi ống.</div><div class=\"step-card\"><strong>Bước 2:</strong> Đặt cả 3 ống nghiệm trong nồi nước nóng, đun cách thủy trong 10 phút. Sau đó để nguội.</div><div class=\"step-card\"><strong>Bước 3:</strong> Chia mỗi ống nghiệm thành hai phần:<br>+ Phần 1: Cho tác dụng với dung dịch iodine.<br>+ Phần 2: Thêm từ từ tinh thể NaHCO<sub>3</sub> vào đến khi ngừng sủi bọt khí, sau đó cho 1 mL thuốc thử Tollens vào, đun cách thủy.</div><p>Sau thí nghiệm thu được bảng kết quả sau:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Ống</th><th>Thuốc thử I<sub>2</sub></th><th>Thuốc thử Tollens</th></tr></thead><tbody><tr><td>(I)</td><td>xanh tím</td><td>có kết tủa Ag</td></tr><tr><td>(II)</td><td>không đổi màu</td><td>có kết tủa Ag</td></tr><tr><td>(III)</td><td>xanh tím</td><td>không có kết tủa Ag</td></tr></tbody></table></div><p class=\"ask-box\">Phát biểu nào sau đây không đúng?</p>",
     "options": [
       "Dựa vào phản ứng Tollens, có thể kết luận mẫu không còn tinh bột.",
       "Sự có mặt của acid làm phản ứng thủy phân xảy ra nhanh hơn.",
@@ -263,7 +263,7 @@
     "type": "mcq",
     "level": "Cơ bản",
     "category": "theory",
-    "stem": "<p>Cho vào ba ống nghiệm, mỗi ống 1 mL ethyl acetate, sau đó thêm: ống (1) 2 mL nước cất; ống (2) 2 mL H<sub>2</sub>SO<sub>4</sub> 20%; ống (3) 2 mL NaOH 30%. Đun cách thuỷ ở 60 – 70 °C.</p><p class=\"ask-box\">Sau một thời gian, thể tích lớp ester còn lại trong ba ống theo thứ tự giảm dần là</p>",
+    "stem": "<p>Cho vào ba ống nghiệm, mỗi ống 1 mL ethyl acetate, sau đó cho vào mỗi ống các chất sau:</p><ul><li>Ống nghiệm (1): 2 mL nước cất.</li><li>Ống nghiệm (2): 2 mL dung dịch H<sub>2</sub>SO<sub>4</sub> 20%.</li><li>Ống nghiệm (3): 2 mL dung dịch NaOH 30%.</li></ul><p>Lắc đều ba ống nghiệm rồi đặt ba ống trong nồi cách thuỷ ở nhiệt độ 60 – 70 °C.</p><p class=\"ask-box\">Sau một thời gian, thể tích lớp ester còn lại trong ba ống theo thứ tự giảm dần là</p>",
     "options": [
       "(3) > (2) > (1).",
       "(1) > (3) > (2).",
@@ -280,7 +280,7 @@
     "type": "mcq",
     "level": "Vận dụng",
     "category": "calc",
-    "stem": "<p>Cho <strong>30,0 mL</strong> isoamyl alcohol (3-methylbutan-1-ol) phản ứng với <strong>20,0 mL</strong> acetic acid có xúc tác H<sub>2</sub>SO<sub>4</sub> đặc và đun nóng. Sau phản ứng thu được <strong>26,9 mL</strong> isoamyl acetate. Khối lượng riêng các chất:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Chất</th><th>Isoamyl alcohol</th><th>Acetic acid</th><th>Isoamyl acetate</th></tr></thead><tbody><tr><td>Khối lượng riêng (g/mL)</td><td>0,810</td><td>1,049</td><td>0,876</td></tr></tbody></table></div><p class=\"ask-box\">Hiệu suất của quá trình điều chế isoamyl acetate ở trên là h%. Giá trị của h gần nhất với giá trị nào sau đây?</p>",
+    "stem": "<p>Cho <strong>30,0 mL</strong> isoamyl alcohol (có tên thay thế là 3-methylbutan-1-ol) phản ứng với <strong>20,0 mL</strong> acetic acid có xúc tác H<sub>2</sub>SO<sub>4</sub> đặc và đun nóng. Sau phản ứng thu được <strong>26,9 mL</strong> isoamyl acetate. Khối lượng riêng của các chất được cho trong bảng sau:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Chất</th><th>isoamyl alcohol</th><th>acetic acid</th><th>isoamyl acetate</th></tr></thead><tbody><tr><td>Khối lượng riêng</td><td>0,810 g/mL</td><td>1,049 g/mL</td><td>0,876 g/mL</td></tr></tbody></table></div><p class=\"ask-box\">Hiệu suất của quá trình điều chế isoamyl acetate ở trên là h%. Giá trị của h gần nhất với giá trị nào sau đây?</p>",
     "options": [
       "26.",
       "66.",
@@ -315,7 +315,7 @@
     "level": "Vận dụng",
     "category": "theory",
     "image": "images/hb_hp27_p2c1.webp",
-    "stem": "<p>Để khảo sát ảnh hưởng của nhiệt độ đến quá trình tổng hợp ethyl acetate, người ta đun cách thủy các hỗn hợp như nhau gồm acetic acid, ethanol (tỉ lệ mol 1 : 1) và H<sub>2</sub>SO<sub>4</sub> đặc với hệ thống như hình bên. Kết quả thí nghiệm:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Nhiệt độ (°C)</th><th>60</th><th>65</th><th>70</th><th>75</th><th>80</th><th>85</th><th>90</th></tr></thead><tbody><tr><td>Hiệu suất tổng hợp (%)</td><td>64,35</td><td>68,65</td><td>73,29</td><td>76,34</td><td>78,28</td><td>69,58</td><td>65,12</td></tr></tbody></table></div>",
+    "stem": "<p>Để khảo sát ảnh hưởng của nhiệt độ đến quá trình tổng hợp ethyl acetate, người ta tiến hành thí nghiệm như sau: đun cách thủy các hỗn hợp như nhau gồm acetic acid, ethanol (tỉ lệ mol 1 : 1) và dung dịch H<sub>2</sub>SO<sub>4</sub> đặc với hệ thống được mô tả trong hình dưới (chỉ có điều kiện nhiệt độ thay đổi, các điều kiện khác là tương đồng). Kết quả thí nghiệm được thể hiện trong bảng sau:</p><div class=\"table-wrap\"><table class=\"exam-table\"><thead><tr><th>Nhiệt độ (°C)</th><th>60</th><th>65</th><th>70</th><th>75</th><th>80</th><th>85</th><th>90</th></tr></thead><tbody><tr><td>Hiệu suất tổng hợp (%)</td><td>64,35</td><td>68,65</td><td>73,29</td><td>76,34</td><td>78,28</td><td>69,58</td><td>65,12</td></tr></tbody></table></div>",
     "statements": [
       {
         "id": "a",
@@ -347,7 +347,7 @@
     "type": "tf",
     "level": "Vận dụng",
     "category": "calc",
-    "stem": "<p>Quá trình sản xuất ethanol từ cellulose được tóm tắt qua sơ đồ:<br>(1) Cellulose + H<sub>2</sub>O → (H<sup>+</sup>) Glucose &nbsp;&nbsp;|&nbsp;&nbsp; (2) Glucose → (enzyme) Ethanol + CO<sub>2</sub></p>",
+    "stem": "<p>Cellulose là carbohydrate được sử dụng trong nhiều lĩnh vực cuộc sống. Quá trình sản xuất ethanol từ cellulose được tóm tắt qua sơ đồ sau:<br>(1) Cellulose + H<sub>2</sub>O → (H<sup>+</sup>) Glucose<br>(2) Glucose → (enzyme) Ethanol + CO<sub>2</sub></p>",
     "statements": [
       {
         "id": "a",
@@ -361,7 +361,7 @@
       },
       {
         "id": "c",
-        "text": "Từ 5 tấn bã mía (chứa 45% cellulose), hiệu suất toàn bộ quá trình 60%, khối lượng riêng ethanol 0,8 g/mL, pha thành cồn 70° thu được 1369,05 lít dung dịch cồn 70° (làm tròn đến hàng phần trăm).",
+        "text": "Một cơ sở sản xuất sử dụng 5 tấn bã mía (chứa 45% cellulose về khối lượng) làm nguyên liệu sản xuất ethanol theo sơ đồ trên. Biết khối lượng riêng của ethanol là 0,8 g/mL. Hiệu suất toàn bộ quá trình chuyển hóa cellulose thành ethanol là 60%. Nếu pha chế lượng ethanol này thành cồn 70° (loại cồn sát khuẩn phổ biến), thì thể tích dung dịch cồn 70° thu được là 1369,05 lít (kết quả làm tròn đến hàng phần trăm, chỉ làm tròn kết quả ở phép tính cuối cùng).",
         "answer": true
       },
       {
@@ -379,7 +379,7 @@
     "type": "tf",
     "level": "Vận dụng",
     "category": "calc",
-    "stem": "<p>Khi vận động mạnh thiếu oxygen, cơ thể chuyển hoá glucose thành lactic acid theo phản ứng: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>3</sub>H<sub>6</sub>O<sub>3</sub> (1 mol glucose chuyển hóa cung cấp 150 kJ). Giả sử một người chạy bộ tiêu tốn <strong>400 kcal</strong> (1 cal = 4,184 J), sự chuyển hoá trên cung cấp <strong>2%</strong> năng lượng cần thiết. Khối lượng lactic acid tạo thành là m gam.</p>",
+    "stem": "<p>Glucose là một loại carbohydrate quan trọng. Trong cơ thể, glucose được chuyển hóa, giải phóng năng lượng phục vụ các hoạt động sống. Khi vận động mạnh, nếu không được cung cấp đủ oxygen thì cơ thể sẽ chuyển hoá glucose thành lactic acid ở các tế bào theo phản ứng:<br>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → 2C<sub>3</sub>H<sub>6</sub>O<sub>3</sub> (1 mol glucose chuyển hóa thành lactic acid sẽ cung cấp năng lượng cho cơ thể là 150 kJ).</p><p>Giả sử một người chạy bộ trong một thời gian, tiêu tốn <strong>400 kcal</strong> (biết 1 cal = 4,184 J). Sự chuyển hoá glucose thành lactic acid cung cấp <strong>2%</strong> năng lượng cần thiết cho quá trình chạy bộ trên. Khối lượng lactic acid tạo thành từ quá trình chuyển hoá glucose là m g.</p>",
     "statements": [
       {
         "id": "a",
@@ -398,7 +398,7 @@
       },
       {
         "id": "d",
-        "text": "Giá trị của m là 40,2 (làm tròn đến hàng phần mười).",
+        "text": "Giá trị của m là 40,2. (Kết quả làm tròn đến hàng phần mười, chỉ làm tròn kết quả của phép tính cuối cùng.)",
         "answer": true
       }
     ],
@@ -412,7 +412,7 @@
     "level": "Vận dụng",
     "category": "calc",
     "image": "images/hb_hp27_p2c4.webp",
-    "stem": "<p>Trong phòng thí nghiệm, aniline có thể được điều chế từ benzene theo sơ đồ ba giai đoạn như hình bên. Từ <strong>10,0 mL</strong> benzene (D = 0,878 g/mL) thu được <strong>8,50 g</strong> aniline (các chất vô cơ lấy dư). Hiệu suất chung của toàn bộ quá trình là h%.</p>",
+    "stem": "<p>Trong phòng thí nghiệm, aniline có thể được điều chế từ benzene theo sơ đồ gồm ba giai đoạn được đánh số (1), (2) và (3) như hình bên.</p><p>Trong một thí nghiệm tổng hợp aniline theo sơ đồ trên, từ <strong>10,0 mL</strong> benzene (khối lượng riêng bằng 0,878 g/mL) thu được <strong>8,50 g</strong> aniline. Biết các chất vô cơ trong thí nghiệm được lấy dư. Hiệu suất chung của toàn bộ quá trình tổng hợp aniline từ benzene là h%.</p>",
     "statements": [
       {
         "id": "a",
@@ -421,7 +421,7 @@
       },
       {
         "id": "b",
-        "text": "Giá trị của h là 81,2 (làm tròn đến hàng phần mười).",
+        "text": "Giá trị của h là 81,2. (Kết quả các phép tính trung gian không được làm tròn, chỉ kết quả cuối cùng được làm tròn đến hàng phần mười.)",
         "answer": true
       },
       {
@@ -456,7 +456,7 @@
     "type": "sa",
     "level": "VDC",
     "category": "calc",
-    "stem": "<p>Một cơ sở sản xuất xà phòng bánh từ <strong>1,0 tấn</strong> mỡ lợn (chứa 88,52% tristearin và 5,68% stearic acid, còn lại là tạp chất trơ) bằng phản ứng với NaOH dư (hiệu suất cả hai phản ứng đều đạt h%). Trong quá trình tách phôi xà phòng bằng NaCl bão hòa, hao hụt lượng sodium stearate là <strong>2%</strong> so với lượng tạo thành. Kết quả thu được <strong>11 200 bánh</strong> xà phòng thương phẩm (mỗi bánh 100 gam, chứa 76,5% muối sodium stearate khan).</p><p class=\"ask-box\">Xác định giá trị của h (không làm tròn kết quả trung gian, làm tròn kết quả cuối cùng đến hàng phần mười).</p>",
+    "stem": "<p>Một quy trình sản xuất xà phòng bánh thương phẩm từ mỡ lợn tại một cơ sở sản xuất được thực hiện qua các giai đoạn chính sau:</p><div class=\"step-card\"><strong>Giai đoạn 1:</strong> Đun sôi <strong>1,0 tấn</strong> mỡ lợn (chứa 88,52% tristearin, 5,68% stearic acid về khối lượng, còn lại là tạp chất trơ không phản ứng) với dung dịch NaOH 30% (lấy dư 10% so với lượng cần thiết), xảy ra các phản ứng sau:<br>(C<sub>17</sub>H<sub>35</sub>COO)<sub>3</sub>C<sub>3</sub>H<sub>5</sub> + 3NaOH → (t°) 3C<sub>17</sub>H<sub>35</sub>COONa + C<sub>3</sub>H<sub>5</sub>(OH)<sub>3</sub> &nbsp;(1)<br>C<sub>17</sub>H<sub>35</sub>COOH + NaOH → (t°) C<sub>17</sub>H<sub>35</sub>COONa + H<sub>2</sub>O &nbsp;(2)<br>Hiệu suất của phản ứng (1) và phản ứng (2) đều đạt h%.</div><div class=\"step-card\"><strong>Giai đoạn 2:</strong> Thêm dung dịch NaCl bão hòa vào hỗn hợp sau giai đoạn 1 để tách phôi xà phòng chứa sodium stearate. Trong quá trình tách, hao hụt lượng sodium stearate là <strong>2%</strong> so với lượng sodium stearate tạo thành sau phản ứng.</div><div class=\"step-card\"><strong>Giai đoạn 3:</strong> Phôi xà phòng sau khi tách được sấy để điều chỉnh độ ẩm, sau đó trộn thêm hương liệu và phụ gia chống oxi hoá rồi ép thành các bánh xà phòng.</div><p>Biết rằng từ 1,0 tấn mỡ lợn ban đầu đã sản xuất được <strong>11 200 bánh</strong> xà phòng thương phẩm (mỗi bánh có khối lượng tịnh 100 gam và hàm lượng muối sodium stearate khan chiếm 76,5% khối lượng bánh).</p><p class=\"ask-box\">Xác định giá trị của h. (Không làm tròn kết quả của các phép tính trung gian, kết quả cuối cùng làm tròn đến hàng phần mười.)</p>",
     "answer": "89,7",
     "solution": "<p>Trong 1,0 tấn = 1000 kg mỡ lợn:</p><ul><li>n<sub>tristearin</sub> = (1000 × 88,52%) / 890 = 0,99461 kmol ⇒ tạo tối đa 3 × 0,99461 = 2,98382 kmol C<sub>17</sub>H<sub>35</sub>COONa.</li><li>n<sub>stearic acid</sub> = (1000 × 5,68%) / 284 = 0,20000 kmol ⇒ tạo tối đa 0,20000 kmol C<sub>17</sub>H<sub>35</sub>COONa.</li><li>Tổng khối lượng sodium stearate lí thuyết tối đa: m<sub>LT</sub> = (2,98382 + 0,20000) × 306 = 974,249 kg.</li></ul><p>Khối lượng sodium stearate thực tế trong 11 200 bánh: m<sub>TT</sub> = 11200 × 0,100 × 76,5% = 856,8 kg.</p><p>Do hao hụt 2% ở giai đoạn tách (thu hồi 98%): 974,249 × (h/100) × 0,98 = 856,8 ⇒ h = 89,74% ≈ <strong>89,7</strong>.</p>"
   },
@@ -479,7 +479,7 @@
     "level": "VDC",
     "category": "calc",
     "image": "images/hb_hp27_p3c4.webp",
-    "stem": "<p>Bột ngọt (MSG, cấu tạo như hình bên) được sản xuất từ <strong>m tấn</strong> nguyên liệu (chứa 80% tinh bột) qua thủy phân thành glucose, lên men thành glutamic acid (tỉ lệ 1 : 1) và trung hòa bằng NaOH (tỉ lệ 1 : 1) với hiệu suất chung đến trước khi kết tinh là <strong>85%</strong>. Cô đặc tạo dung dịch bão hòa MSG ở 60 °C rồi làm nguội về 25 °C thu được <strong>1,25 tấn</strong> MSG kết tinh (dạng khan, bỏ qua nước bay hơi). Biết độ tan của MSG ở 60 °C là 112 g/100 g nước và ở 25 °C là 74 g/100 g nước.</p><p class=\"ask-box\">Tính giá trị của m (làm tròn đến hàng phần mười).</p>",
+    "stem": "<p>Bột ngọt (monosodium glutamate – MSG) là loại gia vị được sử dụng rộng rãi để tăng vị umami cho món ăn. Cấu tạo của MSG như hình bên. Bột ngọt hiện nay được sản xuất chủ yếu bằng phương pháp lên men vi sinh từ nguyên liệu giàu tinh bột (như sắn, ngô). Tiến hành các bước sau:</p><div class=\"step-card\"><strong>Bước 1:</strong> Thủy phân <strong>m tấn</strong> nguyên liệu (chứa 80% tinh bột về khối lượng) bằng enzyme để chuyển hóa tinh bột thành glucose.</div><div class=\"step-card\"><strong>Bước 2:</strong> Lên men glucose thành glutamic acid dưới tác dụng của vi khuẩn trong điều kiện được kiểm soát chặt chẽ về nhiệt độ, pH và các yếu tố khác để đảm bảo quá trình lên men diễn ra ổn định và hiệu quả. Coi 1 mol glucose tạo thành 1 mol glutamic acid (bỏ qua các chất khác tham gia và sản phẩm phụ).</div><div class=\"step-card\"><strong>Bước 3:</strong> Cho glutamic acid tác dụng vừa đủ với dung dịch NaOH theo tỉ lệ mol 1 : 1 để tạo MSG.</div><div class=\"step-card\"><strong>Bước 4:</strong> Lọc bỏ tạp chất và cô đặc, thu được dung dịch bão hòa MSG ở 60 °C. Làm nguội dung dịch này về 25 °C thì thu được <strong>1,25 tấn</strong> MSG kết tinh.</div><p>Biết rằng:</p><ul><li>Hiệu suất của quá trình chuyển hóa tinh bột thành MSG (tính đến khi thu được dung dịch MSG trước khi kết tinh) là <strong>85%</strong>.</li><li>Độ tan trong nước của MSG ở 60 °C là 112 gam/100 gam nước, ở 25 °C là 74 gam/100 gam nước.</li><li>Coi MSG kết tinh ở dạng khan (không chứa nước) và lượng nước bay hơi khi làm nguội không đáng kể.</li></ul><p class=\"ask-box\">Tính giá trị của m. (Không làm tròn kết quả các phép tính trung gian, chỉ làm tròn kết quả phép tính cuối cùng đến hàng phần mười.)</p>",
     "answer": "5,2",
     "solution": "<p>Khi làm nguội dung dịch bão hòa từ 60 °C (S = 112) về 25 °C (S = 74), cứ 112 phần khối lượng MSG trong dung dịch ở 60 °C sẽ tách ra (112 − 74) = 38 phần khối lượng kết tinh.</p><p>Tổng khối lượng MSG tạo ra trước khi kết tinh: m<sub>MSG tổng</sub> = 1,25 × (112 / 38) = 3,68421 tấn.</p><p>Sơ đồ: (C<sub>6</sub>H<sub>10</sub>O<sub>5</sub>)<sub>n</sub> (162) → MSG (169), H = 85%, nguyên liệu chứa 80% tinh bột:<br>m = (3,68421 / 169) × 162 / (0,85 × 0,80) = 5,1935 tấn ≈ <strong>5,2</strong>.</p>"
   },
