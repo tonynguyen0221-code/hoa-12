@@ -703,9 +703,14 @@
             <span class="px-2 py-0.5 rounded-full text-[11px] font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 truncate max-w-[200px] sm:max-w-none">${q.chapter}</span>
             <span class="text-[11px] text-slate-400 whitespace-nowrap">• ${q.level}</span>
           </div>
-          <button type="button" data-bm="${q.id}" title="Đánh dấu câu này" class="shrink-0 p-1.5 -mt-0.5 -mr-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition ${isBm ? 'text-amber-500' : 'text-slate-400'}">
-            <i data-lucide="bookmark" class="w-4 h-4 ${isBm ? 'fill-current' : ''}"></i>
-          </button>
+          <div class="flex items-center gap-1 shrink-0 -mt-0.5 -mr-1">
+            <button type="button" data-ask-comm="${q.id}" title="Hỏi cộng đồng câu này" class="p-1.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-indigo-950/50 text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">
+              <i data-lucide="message-circle-question" class="w-4 h-4"></i>
+            </button>
+            <button type="button" data-bm="${q.id}" title="Đánh dấu câu này" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition ${isBm ? 'text-amber-500' : 'text-slate-400'}">
+              <i data-lucide="bookmark" class="w-4 h-4 ${isBm ? 'fill-current' : ''}"></i>
+            </button>
+          </div>
         </div>
 
         <div class="q-stem text-[14px] sm:text-[15px] leading-relaxed chem text-slate-800 dark:text-slate-100">${formatExamStem(q.stem, q.traps, trapOn)}</div>
@@ -735,6 +740,12 @@
       });
       container.querySelectorAll('[data-bm]').forEach(btn => {
         btn.addEventListener('click', () => toggleBookmark(btn.dataset.bm));
+      });
+      container.querySelectorAll('[data-ask-comm]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const q = state.questions.find(x => x.id === btn.dataset.askComm);
+          if (q) window.Hoa12Community?.askQuestion(q);
+        });
       });
       container.querySelectorAll('[data-toggle-sol]').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -2734,7 +2745,7 @@
         p.classList.toggle('active', p.dataset.practiceMode === state.practiceMode);
       });
 
-      ['chapters', 'basic', 'theory', 'vdc', 'exam', 'formulas', 'notebook'].forEach(t => {
+      ['chapters', 'basic', 'theory', 'vdc', 'exam', 'formulas', 'notebook', 'community'].forEach(t => {
         const sec = document.getElementById(`view-${t}`);
         if (sec) sec.classList.toggle('hidden', t !== targetView);
       });
@@ -2758,6 +2769,7 @@
       else if (state.activeTab === 'theory') renderTheory();
       else if (state.activeTab === 'vdc') renderVDC();
       else if (state.activeTab === 'notebook') renderNotebook();
+      else if (state.activeTab === 'community') window.Hoa12Community?.onTabOpen();
     }
 
     let bankLibraryGroup = 'all';
