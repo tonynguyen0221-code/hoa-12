@@ -654,7 +654,7 @@
             <div class="flex items-center gap-1.5 flex-wrap justify-end">
               ${state.isAdmin ? `
                 <button type="button" data-admin-del="community_posts:${p.id}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-rose-500/10 text-rose-600 hover:bg-rose-500 hover:text-white transition">Xóa</button>
-                ${!isOwner && !p.is_admin ? `<button type="button" data-admin-ban="${esc(p.client_id)}" data-admin-ban-name="${esc(p.author_name)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300 hover:bg-amber-600 hover:text-white transition">Ban</button>` : ''}
+                ${!isOwner && !p.is_admin ? `<button type="button" data-admin-warn="${esc(p.client_id)}" data-admin-warn-name="${esc(p.author_name)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-yellow-500/15 text-yellow-700 dark:text-yellow-300 hover:bg-yellow-500 hover:text-white transition">Cảnh cáo</button><button type="button" data-admin-ban="${esc(p.client_id)}" data-admin-ban-name="${esc(p.author_name)}" class="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300 hover:bg-amber-600 hover:text-white transition">Chặn web</button>` : ''}
               ` : ''}
               <button type="button" data-comm-save="${p.id}" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-semibold transition ${isSaved ? 'text-amber-600 dark:text-amber-400 bg-amber-500/10' : 'text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800'}">
                 <i data-lucide="bookmark" class="w-3.5 h-3.5 ${isSaved ? 'fill-current' : ''}"></i>
@@ -680,7 +680,7 @@
                       <div class="flex items-center gap-2 shrink-0">
                         ${isOwner ? `<button type="button" data-comm-best="${p.id}:${c.id}" class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400 hover:underline">${isBest ? 'Bỏ ghim' : 'Chọn hay nhất'}</button>` : ''}
                         ${state.isAdmin ? `<button type="button" data-admin-del="community_comments:${c.id}" class="text-[11px] font-bold text-rose-600 hover:underline">Xóa</button>` : ''}
-                        ${state.isAdmin && c.client_id !== myId && !c.is_admin ? `<button type="button" data-admin-ban="${esc(c.client_id)}" data-admin-ban-name="${esc(c.author_name)}" class="text-[11px] font-bold text-amber-600 hover:underline">Ban</button>` : ''}
+                        ${state.isAdmin && c.client_id !== myId && !c.is_admin ? `<button type="button" data-admin-warn="${esc(c.client_id)}" data-admin-warn-name="${esc(c.author_name)}" class="text-[11px] font-bold text-yellow-600 hover:underline">Cảnh cáo</button><button type="button" data-admin-ban="${esc(c.client_id)}" data-admin-ban-name="${esc(c.author_name)}" class="text-[11px] font-bold text-amber-600 hover:underline">Chặn</button>` : ''}
                       </div>
                     </div>
                     <p class="text-xs text-slate-700 dark:text-slate-200 pl-8 whitespace-pre-line leading-relaxed">${esc(c.body)}</p>
@@ -754,7 +754,7 @@
                 <span>${isMe ? fmtClock(m.created_at) : `${esc(m.author_name)} • ${fmtClock(m.created_at)}`}</span>
                 ${adminBadgeHtml(m.is_admin)}
                 ${state.isAdmin ? `<button type="button" data-admin-del="community_messages:${m.id}" class="text-[10px] font-bold text-rose-500 hover:underline">Xóa</button>` : ''}
-                ${state.isAdmin && !isMe && !m.is_admin ? `<button type="button" data-admin-ban="${esc(m.client_id)}" data-admin-ban-name="${esc(m.author_name)}" class="text-[10px] font-bold text-amber-600 hover:underline">Ban</button>` : ''}
+                ${state.isAdmin && !isMe && !m.is_admin ? `<button type="button" data-admin-warn="${esc(m.client_id)}" data-admin-warn-name="${esc(m.author_name)}" class="text-[10px] font-bold text-yellow-600 hover:underline">Cảnh cáo</button><button type="button" data-admin-ban="${esc(m.client_id)}" data-admin-ban-name="${esc(m.author_name)}" class="text-[10px] font-bold text-amber-600 hover:underline">Chặn web</button>` : ''}
               </div>
               <div class="px-3.5 py-2 rounded-2xl text-xs sm:text-sm leading-relaxed ${isMe ? 'bg-gradient-to-br from-blue-600 to-indigo-600 text-white rounded-br-sm' : 'bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-800 dark:text-slate-100 rounded-bl-sm'}">
                 ${m.body ? `<p class="whitespace-pre-line">${esc(m.body)}</p>` : ''}
@@ -984,19 +984,37 @@
       return true;
     }
 
+    const warnBtn = e.target.closest('[data-admin-warn]');
+    if (warnBtn && state.isAdmin) {
+      const cid = warnBtn.dataset.adminWarn;
+      const name = warnBtn.dataset.adminWarnName || 'Người dùng';
+      const msg = prompt('Nhập nội dung cảnh cáo gửi trực tiếp lên màn hình của "' + name + '":', 'Vui lòng giữ lịch sự và tuân thủ nội quy web.');
+      if (!msg || !msg.trim()) return true;
+      const { data, error } = await sb.rpc('admin_warn_user', {
+        p_pin: state.adminPin,
+        p_client_id: cid,
+        p_name: name,
+        p_message: msg.trim()
+      });
+      if (error || !data) { notify('Không gửi cảnh cáo được: ' + (error?.message || 'Chưa chạy SQL cảnh cáo')); return true; }
+      notify('Đã gửi cảnh cáo tới "' + name + '"!');
+      return true;
+    }
+
     const banBtn = e.target.closest('[data-admin-ban]');
     if (banBtn && state.isAdmin) {
       const cid = banBtn.dataset.adminBan;
       const name = banBtn.dataset.adminBanName || 'Người dùng';
-      if (!confirm('Ban (khóa quyền chat & đăng bài) của "' + name + '"?')) return;
+      const reason = prompt('Nhập lý do CHẶN TOÀN WEB đối với "' + name + '" (bỏ qua nếu Hủy):', 'Vi phạm nội quy cộng đồng');
+      if (reason === null) return true;
       const { data, error } = await sb.rpc('admin_ban_user', {
         p_pin: state.adminPin,
         p_client_id: cid,
         p_name: name,
-        p_reason: 'Vi phạm nội quy cộng đồng'
+        p_reason: (reason.trim() || 'Vi phạm nội quy cộng đồng')
       });
-      if (error || !data) { notify('Không ban được: ' + (error?.message || 'Sai quyền')); return; }
-      notify('Đã Ban "' + name + '"!');
+      if (error || !data) { notify('Không chặn được: ' + (error?.message || 'Sai quyền')); return true; }
+      notify('Đã chặn truy cập toàn web đối với "' + name + '"!');
       loadBans();
       return true;
     }

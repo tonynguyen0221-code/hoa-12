@@ -704,6 +704,9 @@
             <span class="text-[11px] text-slate-400 whitespace-nowrap">• ${q.level}</span>
           </div>
           <div class="flex items-center gap-1 shrink-0 -mt-0.5 -mr-1">
+            <button type="button" data-ask-ai="${q.id}" title="Hỏi Gia sư AI Gemini câu này" class="p-1.5 rounded-lg hover:bg-violet-50 dark:hover:bg-violet-950/50 text-violet-500 hover:text-violet-600 dark:hover:text-violet-400 transition">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+            </button>
             <button type="button" data-ask-comm="${q.id}" title="Hỏi cộng đồng câu này" class="p-1.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-indigo-950/50 text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition">
               <i data-lucide="message-circle-question" class="w-4 h-4"></i>
             </button>
@@ -740,6 +743,12 @@
       });
       container.querySelectorAll('[data-bm]').forEach(btn => {
         btn.addEventListener('click', () => toggleBookmark(btn.dataset.bm));
+      });
+      container.querySelectorAll('[data-ask-ai]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const q = state.questions.find(x => x.id === btn.dataset.askAi);
+          if (q) window.Hoa12Gemini?.explainQuestion(q);
+        });
       });
       container.querySelectorAll('[data-ask-comm]').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -2745,7 +2754,7 @@
         p.classList.toggle('active', p.dataset.practiceMode === state.practiceMode);
       });
 
-      ['chapters', 'basic', 'theory', 'vdc', 'exam', 'formulas', 'notebook', 'community'].forEach(t => {
+      ['chapters', 'basic', 'theory', 'vdc', 'exam', 'formulas', 'notebook', 'study', 'community'].forEach(t => {
         const sec = document.getElementById(`view-${t}`);
         if (sec) sec.classList.toggle('hidden', t !== targetView);
       });
@@ -2769,6 +2778,7 @@
       else if (state.activeTab === 'theory') renderTheory();
       else if (state.activeTab === 'vdc') renderVDC();
       else if (state.activeTab === 'notebook') renderNotebook();
+      else if (state.activeTab === 'study') window.Hoa12StudyPlan?.onTabOpen();
       else if (state.activeTab === 'community') window.Hoa12Community?.onTabOpen();
     }
 
