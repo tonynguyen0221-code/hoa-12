@@ -69,9 +69,7 @@
           <!-- Top Mini Bar -->
           <div class="flex items-center justify-between gap-3">
             <div class="flex items-center gap-2.5">
-              <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 text-white flex items-center justify-center shadow-md shadow-blue-500/25">
-                <i data-lucide="flask-conical" class="w-5 h-5"></i>
-              </div>
+              <img src="images/logo.png" alt="Hóa Học 12 Studio" class="w-10 h-10 rounded-2xl object-cover shadow-md shadow-indigo-500/30 shrink-0" />
               <div>
                 <div class="font-extrabold text-sm sm:text-base leading-tight">Hóa Học 12 Studio</div>
                 <div class="text-[11px] text-slate-500 dark:text-slate-400">Ôn thi tốt nghiệp THPT • GDPT 2018</div>
